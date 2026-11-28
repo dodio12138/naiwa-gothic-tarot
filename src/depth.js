@@ -2,8 +2,9 @@
 // 只在：高画质 + 支持 WebGL2 + 这张牌有深度图（public/cards/depth/<id>.webp，近处白、远处黑）时启用；
 // 只有一个画布，盖在弹窗的画面层上；弹窗关闭就停。其余情况保持原来的 CSS 视差。
 import gsap from 'gsap';
+import { CARDS } from './cards.js';
 
-const DEPTH_IDS = new Set(Array.from({ length: 22 }, (_, i) => `major_${String(i).padStart(2, '0')}`));   // 22 张大牌都有深度图（小牌没有，保持 CSS 视差）
+const DEPTH_IDS = new Set(CARDS.map((c) => c.id));   // 78 张都有深度图（public/cards/depth/）
 const VS = `#version 300 es
 in vec2 p; out vec2 uv;
 void main() { uv = vec2(p.x * .5 + .5, .5 - p.y * .5); gl_Position = vec4(p, 0., 1.); }`;
