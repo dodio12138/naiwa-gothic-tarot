@@ -4,3 +4,10 @@ dist
 .claude/settings.local.json
 release/
 dist-bili/
+
+# AI 语料：大文件只提交压缩版（.jsonl.gz），原文件可由脚本重新生成
+ai/corpus/batches5/
+ai/corpus/batches4_full/
+ai/corpus/cases5.jsonl
+ai/corpus/jobs5.jsonl
+ai/corpus/cases4_full.jsonl
