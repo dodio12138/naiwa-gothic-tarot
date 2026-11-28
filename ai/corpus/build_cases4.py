@@ -13,7 +13,7 @@
 输入一律用运行时的 engine.build_messages 生成。问题原文不得出现在留出测试集与行为测试集里。
 
 用法：python3 ai/corpus/build_cases4.py pilot       → cases4_pilot.jsonl、batches4_pilot/（每类 40 条）
-      python3 ai/corpus/build_cases4.py full <起始编号> → cases4_full.jsonl、batches4_full/（按计划配额）
+      python3 ai/corpus/build_cases4.py full <起始编号> → cases4_full.jsonl、batches4_full/（第二波：压缩 1000、展开 1500、反馈 1500，上一轮取自第一波审查后的回答）
 """
 import json
 import os
@@ -202,7 +202,7 @@ def gen_multi(rnd, n, firsts, table, task):
 def main(mode, start):
     rnd = random.Random(20261201 if mode == 'pilot' else 20261202)
     q = {'explain_knowledge': 20, 'explain_philosophy': 20, 'parable': 40, 'whisper': 25, 'compress': 15, 'expand': 40, 'feedback': 40} if mode == 'pilot' else \
-        {'explain_knowledge': 1400, 'explain_philosophy': 2500, 'parable': 2000, 'whisper': 1500, 'compress': 1000, 'expand': 1500, 'feedback': 1500}
+        {'explain_knowledge': 0, 'explain_philosophy': 0, 'parable': 0, 'whisper': 0, 'compress': 1000, 'expand': 1500, 'feedback': 1500}   # 第二波：前四类已在第一波（build_cases5）生产
     firsts = reviewed_first_turns()
     items = gen_explain_knowledge(rnd, q['explain_knowledge']) + gen_explain_philosophy(rnd, q['explain_philosophy']) + gen_parable(rnd, q['parable']) + \
         gen_whisper(rnd, q['whisper']) + gen_compress(rnd, min(q['compress'], len(firsts)), firsts) + \
@@ -222,7 +222,7 @@ def main(mode, start):
     with open(os.path.join(HERE, f'cases4_{tag}.jsonl'), 'w', encoding='utf-8') as f:
         for c in cases:
             f.write(json.dumps(c, ensure_ascii=False) + '\n')
-    nb = 5 if mode == 'pilot' else max(1, len(cases) // 120)
+    nb = 5 if mode == 'pilot' else (len(cases) + 99) // 100
     d = os.path.join(HERE, f'batches4_{tag}')
     os.makedirs(d, exist_ok=True)
     for b in range(nb):

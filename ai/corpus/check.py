@@ -154,7 +154,7 @@ def check(case, resp, rejected=None, et=None):
 
 def main(out_dir):
     cases = {}
-    for name in ('cases.jsonl', 'cases2.jsonl', 'cases3.jsonl'):   # 第一批 + 第二批（assemble2.py 生成）
+    for name in ('cases.jsonl', 'cases2.jsonl', 'cases3.jsonl', 'cases4_used.jsonl', 'cases5.jsonl', 'cases5_jobs.jsonl', 'cases4_full.jsonl'):   # 第一批 + 第二批（assemble2.py 生成）
         p = os.path.join(HERE, name)
         if os.path.exists(p):
             for l in open(p, encoding='utf-8'):
@@ -178,7 +178,8 @@ def main(out_dir):
     for cid, c in cases.items():
         o = outs.get(cid)
         if not o:
-            flagged.append((cid, c['task'], ['缺少回答']))
+            if int(cid.split('.')[1]) < 941:   # 前三批必须齐全；之后的批次按写出多少并入多少
+                flagged.append((cid, c['task'], ['缺少回答']))
             continue
         iss = check(c, o['response'], o.get('rejected'), o.get('error_type'))
         c2 = dict(c, response=o['response'], rejected=o.get('rejected'), error_type=o.get('error_type'), issues=iss)
