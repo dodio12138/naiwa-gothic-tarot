@@ -41,7 +41,7 @@ let gl, prog, canvas, raf = 0, state = null;
 function setup() {
   canvas = document.createElement('canvas');
   canvas.className = 'depth-canvas';
-  gl = canvas.getContext('webgl2', { premultipliedAlpha: false, antialias: false });
+  gl = canvas.getContext('webgl2', { premultipliedAlpha: false, antialias: false, preserveDrawingBuffer: !!window.__depthDebug });   // 调试截图时保留画面
   if (!gl) return false;
   const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
     if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
@@ -73,16 +73,15 @@ const load = (src) => new Promise((res, rej) => { const i = new Image(); i.onloa
 /** 弹窗打开后调用：artWrap = 弹窗里的 .art-wrap，tiltEl = 带 --px / --py 的倾斜元素 */
 export async function startDepth({ id, artSrc, depthSrc, artWrap, tiltEl, reversed }) {
   stopDepth();
-  if (document.documentElement.dataset.q !== 'high' || !DEPTH_IDS.has(id)) return false;
+  if (document.documentElement.dataset.q !== 'high' || (!DEPTH_IDS.has(id) && !window.__depthDebug)) return false;
   if (!gl && !setup()) return false;
   const token = {};
   state = token;
   let art, depth;
   try { [art, depth] = await Promise.all([load(artSrc), load(depthSrc)]); } catch { return false; }
   if (state !== token) return false;
-  const r = artWrap.getBoundingClientRect();
-  const dpr = Math.min(devicePixelRatio || 1, 2);
-  canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr);
+  const dpr = Math.min(devicePixelRatio || 1, 2);   // 用布局尺寸（不受弹窗放大动画的缩放影响），否则画布分辨率会偏低发糊
+  canvas.width = Math.round(artWrap.offsetWidth * dpr); canvas.height = Math.round(artWrap.offsetHeight * dpr);
   gl.viewport(0, 0, canvas.width, canvas.height);
   gl.useProgram(prog);
   const tArt = texture(art, 0), tDep = texture(depth, 1);

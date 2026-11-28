@@ -1457,7 +1457,7 @@ shareSend.addEventListener('click', async () => {
 });
 shareEl.addEventListener('click', (e) => { if (e.target.closest('[data-close-share]')) closeShare(); });
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && !shareEl.hidden) closeShare(); });
-if (import.meta.env.DEV) window.__openShare = openShare;
+if (import.meta.env.DEV) Object.assign(window, { __openShare: openShare, __openModal: openModal, __makeCard: makeCard, __cardById: cardById });
 
 /* ════════ 重新开始 ════════ */
 async function restart() {
