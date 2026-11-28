@@ -275,10 +275,20 @@ function setHint(t) {
 // 正面三层：插画（随视差移动）→ 边框（静止，SVG 蒙版只露出窗口外一圈）→ 编号铭牌（悬停显示）
 // 光源数量随画质档位：桌面全部，手机只留最大的几个；大图详情至少保留 4 个
 const lightCount = (size) => (size === 'full' ? Math.max(4, Q.p.lights) : Math.max(3, Q.p.lights));
+// 牌框金属上的星芒点（相对牌框图 0~1），倾斜时高光扫过哪里，哪里就亮（参考 holo-card-3d 的「框上星芒」）
+const FRAME_GLINTS = [
+  [0.500, 0.036, 1.0], [0.047, 0.074, 0.7], [0.953, 0.074, 0.7], [0.500, 0.948, 0.9],
+  [0.062, 0.381, 0.55], [0.938, 0.381, 0.55], [0.098, 0.800, 0.6], [0.902, 0.800, 0.6],
+];
+const frameFx = (frameSrc) => `
+      <div class="foil foil-iri" style="--fm:url('${frameSrc}')"></div>
+      <div class="foil foil-gloss" style="--fm:url('${frameSrc}')"></div>
+      ${FRAME_GLINTS.map(([x, y, s], i) => `<i class="glint" style="--gx:${x};--gy:${y};--gs:${s};--gd:${(i * 0.73) % 4}s"></i>`).join('')}`;
+
 const frontLayers = (id, size = 'sm') => `
   <div class="layers">
     <div class="art-wrap"><img class="art" src="${artSrc(id, size)}" alt="" draggable="false">${lightsHTML(id, lightCount(size))}</div>
-    <div class="frame-wrap"><img class="frame" src="${UI(size === 'full' ? 'frame.webp' : 'frame-sm.webp')}" alt="" draggable="false"></div>
+    <div class="frame-wrap"><img class="frame" src="${UI(size === 'full' ? 'frame.webp' : 'frame-sm.webp')}" alt="" draggable="false">${frameFx(UI('frame-sm.webp'))}</div>
     <div class="plates" aria-hidden="true">
       <span class="plate pl-num"><b>${cardById(id).num}</b></span>
       <span class="plate pl-name"><b>${cardById(id).en}</b></span>

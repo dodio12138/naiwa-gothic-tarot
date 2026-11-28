@@ -289,6 +289,49 @@ body.is-intro .brand { opacity: 0; pointer-events: none; }   /* 首页已有标�
 }
 .card.shine .sheen { animation: sweep 1.4s var(--ease-out) forwards; }
 @keyframes sweep { to { transform: translateX(130%); } }
+/* ── 牌框全息 / 金属高光（只落在牌框像素上：用牌框图本身做遮罩）──
+   --px / --py 来自倾斜（-1~1），--dir 逆位时为 -1（牌面整体旋转 180°） */
+.foil {
+  position: absolute; inset: 0; pointer-events: none;
+  -webkit-mask: var(--fm) center / 100% 100% no-repeat; mask: var(--fm) center / 100% 100% no-repeat;
+}
+.foil-iri {   /* 薄薄一层彩虹光，随角度流动 */
+  background: repeating-linear-gradient(125deg,
+    hsl(0 90% 70%) 0%, hsl(45 95% 70%) 6%, hsl(140 80% 70%) 12%, hsl(200 90% 72%) 18%, hsl(280 80% 74%) 24%, hsl(0 90% 70%) 30%);
+  background-size: 300% 300%;
+  background-position: calc(50% + var(--px, 0) * var(--dir, 1) * 70%) calc(50% + var(--py, 0) * var(--dir, 1) * 70%);
+  mix-blend-mode: color-dodge;
+  opacity: calc(.05 + (max(var(--px, 0), -1 * var(--px, 0)) + max(var(--py, 0), -1 * var(--py, 0))) * .09);
+}
+.foil-gloss {   /* 一道金属反光，跟着倾斜扫过牌框 */
+  background: linear-gradient(115deg, transparent 40%, rgba(255,244,215,.9) 49%, rgba(255,222,160,.4) 52%, transparent 60%);
+  background-size: 260% 260%;
+  background-position: calc(50% - var(--px, 0) * var(--dir, 1) * 95%) calc(50% - var(--py, 0) * var(--dir, 1) * 95%);
+  mix-blend-mode: screen;
+  opacity: calc(.08 + (max(var(--px, 0), -1 * var(--px, 0)) + max(var(--py, 0), -1 * var(--py, 0))) * .26);
+}
+/* 星芒：高光点（和 .glare 同一个位置）扫到哪颗，哪颗就亮；平时只有很淡的呼吸 */
+.glint {
+  --hx: calc(.5 + var(--px, 0) * var(--dir, 1) * .45);
+  --hy: calc(.4 + var(--py, 0) * var(--dir, 1) * .45);
+  --dx: calc(var(--gx) - var(--hx)); --dy: calc(var(--gy) - var(--hy));
+  --near: clamp(0, calc(1 - (max(var(--dx), -1 * var(--dx)) + max(var(--dy), -1 * var(--dy))) * 2.6), 1);
+  position: absolute; pointer-events: none;
+  left: calc(var(--gx) * 100%); top: calc(var(--gy) * 100%);
+  width: calc(var(--gs) * 15cqw); aspect-ratio: 1; translate: -50% -50%;
+  background:   /* 四芒星：横竖两道细光 + 亮芯 */
+    radial-gradient(circle at 50% 50%, rgba(255,255,248,1) 0 7%, rgba(255,238,196,.8) 13%, rgba(255,214,140,.3) 24%, transparent 40%),
+    radial-gradient(ellipse 50% 5% at 50% 50%, rgba(255,250,232,1), rgba(255,225,165,.4) 55%, transparent),
+    radial-gradient(ellipse 5% 50% at 50% 50%, rgba(255,250,232,1), rgba(255,225,165,.4) 55%, transparent);
+  mix-blend-mode: screen;
+  opacity: calc(.12 + var(--near) * .88);
+  scale: calc(.55 + var(--near) * .65);
+  animation: glint-breathe 4s ease-in-out var(--gd) infinite;
+}
+@keyframes glint-breathe { 0%, 100% { rotate: 0deg; filter: brightness(.85); } 50% { rotate: 22deg; filter: brightness(1.25); } }
+/* 只在翻开的牌和大图上出现 */
+.card:not(.revealed) .foil, .card:not(.revealed) .glint { display: none; }
+
 .glare {
   position: absolute; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: soft-light;
   background: radial-gradient(circle at calc(50% + var(--px, 0) * 45%) calc(40% + var(--py, 0) * 45%), rgba(255,244,220,.8), transparent 46%);
@@ -808,6 +851,8 @@ html[data-q="mid"] #codex, html[data-q="low"] #codex { backdrop-filter: none; }
 html[data-q="low"] .lt, html[data-q="low"] .lt::before, html[data-q="low"] .lt::after { animation: none !important; will-change: auto; }
 html[data-q="low"] .lt { opacity: .7; }
 html[data-q="low"] .card.revealed .frame-wrap { filter: none; }
+html[data-q="low"] .foil, html[data-q="low"] .glint, html[data-q="mid"] .foil-iri { display: none; }
+html[data-q="mid"] .glint { animation: none; }
 html[data-q="low"] .daily-btn .daily-emblem { animation: none; }
 
 /* 横屏手机 / 很矮的窗口：顶栏收成一行，品牌只留图标，提示文字放不下就省略 */
