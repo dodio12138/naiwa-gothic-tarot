@@ -3,7 +3,7 @@
 // 只有一个画布，盖在弹窗的画面层上；弹窗关闭就停。其余情况保持原来的 CSS 视差。
 import gsap from 'gsap';
 
-const DEPTH_IDS = new Set(['major_00', 'major_08', 'major_17']);   // 先做 3 张试效果
+const DEPTH_IDS = new Set(Array.from({ length: 22 }, (_, i) => `major_${String(i).padStart(2, '0')}`));   // 22 张大牌都有深度图（小牌没有，保持 CSS 视差）
 const VS = `#version 300 es
 in vec2 p; out vec2 uv;
 void main() { uv = vec2(p.x * .5 + .5, .5 - p.y * .5); gl_Position = vec4(p, 0., 1.); }`;

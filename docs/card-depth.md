@@ -6,7 +6,7 @@
 2. **大图深度视差**（`src/depth.js`）：WebGL2，一个画布盖在弹窗画面层上，沿视线方向按深度图做 10 步步进 + 2 步二分。只在高画质、支持 WebGL2、这张牌在 `DEPTH_IDS` 里时启用，否则保持原来的 CSS 视差。
 
 ## 深度图
-- `public/cards/depth/major_XX.webp`：22 张大牌（512×768 灰度，近白远黑，每张约 12 KB），由 Kaggle 笔记本 `ai/train/kaggle_depth_maps.ipynb` 用 Depth Anything V2 Small（Apache-2.0）生成。目前只启用愚者、力量、星星三张（`src/depth.js` 的 `DEPTH_IDS`）。
+- `public/cards/depth/major_XX.webp`：22 张大牌（512×768 灰度，近白远黑，每张约 12 KB），由 Kaggle 笔记本 `ai/train/kaggle_depth_maps.ipynb` 用 Depth Anything V2 Small（Apache-2.0）生成。2026-11-28 起 22 张全部启用（`src/depth.js` 的 `DEPTH_IDS`）；小牌没有深度图，保持原来的 CSS 视差。
 - 和 holo-card-3d 自带的 `--auto-depth`（不用模型：到画面边缘的距离 + 中心高斯 + 0.15 × 亮度）对比，见 `docs/img/compare_major_00/08/17.jpg`（左：原画，中：Depth Anything，右：holo-card-3d 自动深度）：
   - Depth Anything 能分出人物、动物、前景花丛和远景天空的前后，边缘干净；
   - holo-card-3d 的自动深度在满画幅插画上基本是「中间鼓起的枕头」，把月亮、星星这类亮处当成近处。它原本是给抠好的透明人物用的，不适合我们的牌面。
