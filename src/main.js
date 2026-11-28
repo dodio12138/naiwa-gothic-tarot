@@ -4,6 +4,7 @@ import { CARDS, CARDS_EN, SPREADS, SPREADS_EN, GRID, artSrc, cardById, loreOf } 
 import { createParticles } from './particles.js';
 import { createAudio } from './audio.js';
 import { lightsHTML } from './lights.js';
+import { startDepth, stopDepth } from './depth.js';
 import { BILI, INSET, onInsetChange, toyQr, textIsSafe, saveToAlbum, sharePic, canAppShare, canAppSave } from './bili.js';
 import { Q, onQuality, setQualityPick, tickFps } from './perf.js';
 import { renderShare } from './share.js';
@@ -1172,6 +1173,9 @@ function openModal(c) {
   Promise.all(hi.map((i) => i.decode())).then(() => {
     if (S.modalCard !== c) return;
     ['.art', '.frame'].forEach((sel, k) => { modalFace.querySelector(sel).src = hi[k].src; });
+    // 有深度图的牌：高画质下换成 WebGL 深度视差（没有就保持原样）
+    startDepth({ id: d.id, artSrc: hi[0].src, depthSrc: `${import.meta.env.BASE_URL}cards/depth/${d.id}.webp`,
+      artWrap: modalFace.querySelector('.art-wrap'), tiltEl: modalTilt, reversed: c.reversed });
   }).catch(() => {});
   modalCard.classList.toggle('reversed', c.reversed);
   modalText.innerHTML = modalHTML(c);
@@ -1196,6 +1200,7 @@ function closeModal() {
   const c = S.modalCard;
   if (!c) return;
   audio.close();
+  stopDepth();
   const from = c.el.getBoundingClientRect();
   const to = modalCard.getBoundingClientRect();
   gsap.timeline({
