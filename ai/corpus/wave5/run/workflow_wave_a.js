@@ -1,8 +1,8 @@
 export const meta = {
   name: 'naiwa-corpus-wave-a-v2',
-  description: '奶蛙语料第一波：159 批（普通 134 + 大牌阵 25），每批写作后独立审查',
+  description: '奶蛙语料第一波：159 批（普通 134 + 大牌阵 25），每批写作后独立审查；写手与审查都用 Opus 5.5 低推理强度',
   phases: [
-    { title: '写作', detail: '每批一个写手，按写作说明写回答与反面，自检' },
+    { title: '写作', detail: '每批一个写手（Opus 5.5 低推理强度），按写作说明写回答与反面，自检', model: 'opus' },
     { title: '审查', detail: '每批一个审查（Opus 低推理强度）：高风险任务全审，其余抽 20%，不合格率高则全审', model: 'opus' },
   ],
 }
@@ -65,7 +65,7 @@ const results = await pipeline(
   batches,
   (b) => DONE.has(b.name)
     ? { count: 0, rejected: 0, self_check_issues: 0, notes: '之前已写完' }
-    : agent(writerPrompt(b), { label: `写 ${b.name}`, phase: '写作', schema: WRITE_SCHEMA }),
+    : agent(writerPrompt(b), { label: `写 ${b.name}`, phase: '写作', schema: WRITE_SCHEMA, model: 'opus', effort: 'low' }),
   (w, b) => w === null ? null : agent(reviewerPrompt(b), { label: `审 ${b.name}`, phase: '审查', schema: REVIEW_SCHEMA, model: 'opus', effort: 'low' })
     .then((r) => ({ batch: b.name, write: w, review: r })),
 )
