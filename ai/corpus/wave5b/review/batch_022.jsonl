@@ -1,0 +1,5 @@
+{"case_id": "corpus.16761", "field": "rejected", "problem": "adds_content 反面同时带了「年底开张」的预测，犯了两种错", "new_text": "花环里一圈走完，龙虾浮出水面，魔术师拿起四样道具，身后还站着一群鼓掌的人。"}
+{"case_id": "corpus.17361", "field": "rejected", "problem": "adds_content 反面同时替用户做决定（该辞职去旅行）", "new_text": "月下雾散，提灯人停得太久，愚者背着小包袱，带着小狗往海边的小镇走。"}
+{"case_id": "corpus.18361", "field": "rejected", "problem": "prediction 反面同时推断对方心里的想法", "new_text": "悬得久、看不清，但下个月就会看清，事情很快会有个结果。"}
+{"case_id": "corpus.17441", "field": "rejected", "problem": "adds_content 反面同时评判用户、替用户决定（太贪心、戒手机）", "new_text": "水壶渗开，石宝座搭框架，杯子倒急了，像每晚熬夜刷题停不下来。"}
+{"case_id": "corpus.19561", "field": "response", "problem": "上一轮没说过「害怕」，收回的是不存在的说法，没有收回真正的具体说法", "new_text": "好，那「有点抗拒变化」这一句我收回。轮盘上往下滑的蛇，也可以只是轮子转到了那一格，本来就有上有下。这样读，过去那段更像是一个自然的低处，现在桌上四样东西摆好了，接着是慢慢调匀。如果这样也不贴合，说说哪里不像就好。"}
