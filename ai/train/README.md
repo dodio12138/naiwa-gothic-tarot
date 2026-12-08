@@ -1,15 +1,17 @@
 # 在 Kaggle 上训练（Qwen3-1.7B · LoRA）
 
-## 一、Kaggle 上跑
-1. 登录 Kaggle → Create → **Import Notebook**，选本目录的 `kaggle_lora_qwen3.ipynb`。
-2. 右侧 Settings：Accelerator 选 **GPU T4 x2**（或 P100），**Internet 打开**（第一次用 GPU / 联网需要手机验证）。
-3. Run All。数据直接从公开仓库的 `ai/corpus/data/` 下载；训练 3 轮约 20～30 分钟，加上对照生成和导出共 30～50 分钟。
-4. 跑完在右侧 Output 下载 `naiwa_out.zip`，里面有：
-   - `naiwa-qwen3-1.7b-sft.q8_0.gguf`：微调后的模型（约 1.8 GB）
-   - `compare_test.json`：留出测试集上微调前 / 后 / 老师的回答对照
-   - `sft_log.json`、`train_meta.json`：训练损失与参数
+## 一、Kaggle 上跑（第三版：双卡并行、断点续训、SFT + DPO）
+1. 先跑冒烟测试：Kaggle → Create → **Import Notebook**，选本目录的 `kaggle_lora_qwen3_smoke.ipynb`。同一份代码只取少量数据、各训几步，约 20～30 分钟跑通下载、两段训练、对照生成和 GGUF 导出。
+2. 右侧 Settings：Accelerator 选 **GPU T4 x2**，**Internet 打开**。用 **Save Version → Save & Run All (Commit)** 在后台跑。
+3. 冒烟测试通过后，同样方式导入 `kaggle_lora_qwen3.ipynb` 正式训练：监督训练 2 轮（约 1.85 万条，每步 32 条），接着偏好训练 1 轮（约 3,200 对），预计 6～8 小时。
+4. 训练到开跑后 10.75 小时会自己存断点停下，后面照常导出已训完的部分。**续训**：新版本里 Add Input → 选上一个版本的 Notebook Output，再 Save & Run All，训完的阶段自动跳过，没训完的从断点接着训。
+5. 跑完在 Output 下载：
+   - `naiwa-qwen3-1.7b-v3-sft.q8_0.gguf`、`naiwa-qwen3-1.7b-v3-dpo.q8_0.gguf`：两个候选（各约 1.8 GB）
+   - `compare_test.json`：测试集抽 60 条，未微调 / v3-sft / v3-dpo / 老师的回答对照
+   - `sft_log.json`、`dpo_log.json`、`train_meta.json`：训练损失与参数
+   - `sft_adapter/`、`dpo_adapter/`：LoRA（续训和以后再合并用）
 
-笔记本顶部可调：`RUN_DPO`（默认关，先只看监督训练的效果）、`EPOCHS`、`LR`、LoRA 秩等。
+参数在笔记本第一格的 `CFG` 里；改参数请改 `make_notebook.py` 再运行它重新生成两个笔记本。
 
 ## 二、放回本机对照
 ```bash
