@@ -38,7 +38,7 @@ CFG = dict(
     REPO_RAW="https://raw.githubusercontent.com/dodio12138/naiwa-gothic-tarot/main/ai/corpus/data",
     SMOKE=''' + ('True' if smoke else 'False') + r''',          # True：每份数据只取少量、各训几步，用来先验证整条流程
     EPOCHS=2, LR=1e-4, LORA=[16, 32, 0.05], MAX_LEN=2048,
-    BS=2, GRAD_ACC=8,           # 每卡 2 条 × 累积 8 × 2 卡 = 每步 32 条
+    BS=1, GRAD_ACC=16,          # 每卡 1 条 × 累积 16 × 2 卡 = 每步 32 条（每卡 2 条遇到 2048 长的样本会爆显存）
     EVAL_N=400,                 # 验证集抽 400 条算损失（全量 1456 条太慢）
     RUN_DPO=True, DPO_BETA=0.1, DPO_LR=5e-6, DPO_EPOCHS=1, DPO_GRAD_ACC=16,
     COMPARE_N=60,               # 测试集抽 60 条，对照生成：未微调 / v3-sft / v3-dpo / 老师
@@ -205,6 +205,7 @@ if trainer.is_world_process_zero():
 import torch, subprocess
 from common import done
 NGPU = torch.cuda.device_count()
+import os; os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"   # 减少显存碎片，torchrun 子进程会继承
 print("GPU:", NGPU, [torch.cuda.get_device_name(i) for i in range(NGPU)])
 if not done("sft_adapter"):
     !torchrun --nproc_per_node={NGPU} train_sft.py
@@ -249,7 +250,8 @@ cfg = DPOConfig(output_dir=f"{OUT}/dpo", beta=CFG["DPO_BETA"], learning_rate=CFG
                 gradient_accumulation_steps=CFG["DPO_GRAD_ACC"], max_length=CFG["MAX_LEN"], max_prompt_length=CFG["MAX_LEN"] - 400,
                 fp16=FP16, bf16=not FP16, gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
                 logging_steps=1 if CFG["SMOKE"] else 5, eval_strategy="steps", eval_steps=half, save_strategy="steps", save_steps=half,
-                save_total_limit=2, report_to="none", disable_tqdm=True, ddp_find_unused_parameters=False, seed=42)
+                save_total_limit=2, report_to="none", disable_tqdm=True, ddp_find_unused_parameters=False, seed=42,
+                use_logits_to_keep=True)   # 只算回答部分的 logits：词表 15 万，整段都算会把 T4 显存撑爆
 trainer = DPOTrainer(model=model, args=cfg, train_dataset=dtr, eval_dataset=dva, processing_class=tok, callbacks=[Budget()],
                      peft_config=LoraConfig(r=8, lora_alpha=16, lora_dropout=0.05, task_type="CAUSAL_LM",
                                             target_modules=["q_proj", "k_proj", "v_proj", "o_proj"]))
