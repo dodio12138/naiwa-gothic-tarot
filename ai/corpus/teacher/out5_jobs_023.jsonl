@@ -1,0 +1,84 @@
+{"case_id": "corpus.16488", "response": "现状·力量：双手轻轻合上狮子的嘴，没用一点蛮劲。站在这个选择前，也许正是在用耐心稳住一股往前冲的劲，再慢慢决定。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16489", "response": "A · 机会·节制：逆位的节制，水在两只杯子之间倒得有点急。马上报名能得到的，也许是赶上了，只是节奏会被推着走，要留意别倒洒了。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16490", "response": "A · 代价·战车：一黑一白两只狮身兽要往同一个方向拉。选这条路，可能要付出的是一阵子把时间和注意力都拴在这辆车上。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16491", "response": "B · 机会·恶魔：脖子上的锁链只是松松地套着。先不报，换来的可能是一点松动，不被「马上开始」这几个字推着跑。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16492", "response": "B · 代价·审判：号角已经吹响，旗子挂在上面。不去的话，可能付出的是错过这一次召唤，之后得自己再找一个开始的时刻。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16493", "response": "两边都有要拉住的缰绳：一边是急，一边是等，你在找一个自己能握稳的节奏。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16494", "response": "想到学车这件事，你最想要的是快一点拿到，还是学得从容？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16495", "response": "现状·命运之轮：轮盘正在转，阿努比斯沿着轮边往上攀。你站在一个有转机的位置，想学点新东西的念头，正好赶上了这一圈。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16496", "response": "A · 机会·恶魔：倒持的火炬，锁链也只是松松套着。去学的话，可能得到的是从某个旧习惯里挣出一点空隙。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16497", "response": "A · 代价·死神：倒在地上的国王，旁边是那面绘有白玫瑰的旗。学新东西，可能要让某个熟悉的自己先退场，腾出时间和位置。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16498", "response": "B · 机会·星星：逆位的星星，八芒大星还在，只是暂时被云遮着。不学的话，得到的可能是喘口气，等灵感自己慢慢回来。", "rejected": "B · 机会·星星：逆位的星星里，一位骑士举着灯在云下赶路。不学的话，得到的可能是像他那样慢慢摸黑前行，等灵感回来。", "error_type": "symbol_error"}
+{"case_id": "corpus.16499", "response": "B · 代价·教皇：交叉的两把钥匙，在逆位里不太灵了。不学的代价，可能是继续守着一套已经不太适用的老办法。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16500", "response": "轮子在转，一边是挣开旧习惯，一边是等星光重新露出来，两种节奏都摆在这里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16501", "response": "这门新技能里，真正让你心动的是哪一部分？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16502", "response": "现状·星星：一只水壶正把水倒进水里，八芒大星在头顶。你此刻像是刚歇下来，在一段折腾之后重新攒一点盼头。", "rejected": "现状·星星：一只水壶正把水倒进河边的麦田，八芒大星下还开着一圈百合。你此刻像是刚歇下来，在一段折腾之后重新攒一点盼头。", "error_type": "symbol_error"}
+{"case_id": "corpus.16503", "response": "阻碍·战车：一黑一白两只狮身兽各有各的劲。拖住你的，可能是心里两个方向在同时拉，车子不好往前走。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16504", "response": "助力·节制：天使一足踏水、一足踏岸，两头都不离开。可以借用的，是在老家和外面之间慢慢调和，而不是一下子二选一。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16505", "response": "建议·力量：逆位的力量，手放在狮子嘴边却有点不稳。可以试着先安抚好自己的急躁，再去想考不考的事。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16506", "response": "可能的发展·女祭司：TORA 卷轴半掩在袍子里。顺着走下去，可能会有一些自己的直觉还没被听见，不必急着下结论。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16507", "response": "星光底下有两股力在拉扯，牌更像是在提醒你先稳住自己，再看清心里那一点声音。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16508", "response": "回老家这件事里，你最想守住的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16509", "response": "现状·愚者：逆位的愚者站在悬崖边，包袱还扛在肩上。你此刻停在边上，跳和等都还没定下来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16510", "response": "阻碍·恋人：逆位里，知识之树上缠着蛇。拖住你的，也许是在说与不说之间来回摇摆，还没问清自己更想要哪一种。", "rejected": "阻碍·恋人：逆位里，知识之树上缠着蛇。拖住你的，其实是你心里很怕说出来之后被讨厌，你早就知道自己想说，只是不敢。", "error_type": "presume_feelings"}
+{"case_id": "corpus.16511", "response": "助力·教皇：举起赐福的手，座前跪着两位侍从。可以借用的，是向一个信得过、有经验的人请教，听听旁人的分寸。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16512", "response": "建议·隐者：提灯里装着六芒星，人站在雪峰顶上。可以先一个人安静一阵，把这个秘密在灯下照一照。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16513", "response": "可能的发展·世界：花环中央的人在起舞。顺着走下去，这件事可能慢慢走向一个能画上句号的样子，但怎么收，还在你手里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16514", "response": "从悬崖边的犹豫到提灯独处，这副牌在给你留一段安静，看清自己想怎样对待这个秘密。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16515", "response": "说出这个秘密，你最希望它带来什么改变？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16516", "response": "现状·死神：两座塔之间升起太阳，白马慢慢走过。你所在的位置，是一个阶段在收尾，新的安排还在冒头。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16517", "response": "A · 机会·教皇：逆位的教皇，交叉的钥匙不再是唯一的门路。接受帮助，可能得到的是换一种不按老规矩来的活法。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16518", "response": "A · 代价·女祭司：她身后的石榴帷幕垂着。接受的代价，可能是有些自己的声音需要安静下来才听得见，容易被盖过去。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16519", "response": "B · 机会·太阳：墙后的向日葵朝着带人脸的大太阳。不接受的话，可能得到的是一种自己撑起来的明亮和轻快。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16520", "response": "B · 代价·倒吊人：绳子系在一只脚上，人倒挂着。不接受的代价，可能是要先停一阵、慢一点，换个角度过日子。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16521", "response": "一个阶段正在过去，两条路各有亮处也各有要放慢的地方，你在掂量的是怎样过得踏实。", "rejected": "一个阶段正在过去，记住独立才是成年人的勋章，靠自己才能真正站起来，别总想着依赖家里。", "error_type": "preachy"}
+{"case_id": "corpus.16522", "response": "想到家里的这份帮助，你最在意的是哪一部分？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16523", "response": "现状·魔术师：桌上摆着权杖、圣杯、宝剑和星币，一只手指向大地。你站的位置，手里的东西其实不少，在想要不要把它们用在家里这摊事上。", "rejected": "现状·魔术师：桌上摆着权杖、圣杯、宝剑和星币。你其实心里早就想接了，只是怕说出来让自己失去退路，才一直装作在犹豫。", "error_type": "presume_feelings"}
+{"case_id": "corpus.16524", "response": "A · 机会·力量：逆位的力量，狮子还没完全安静下来。接手的话，得到的也许是一个学着先稳住自己、别硬来的机会。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16525", "response": "A · 代价·教皇：三重冠和两位跪着的侍从。接手可能要付出的，是走进一套现成的规矩和传统里，按它的样子来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16526", "response": "B · 机会·死神：逆位的死神，倒在地上的国王还没被挪开。不接手的话，得到的可能是看清自己卡在哪个旧模式里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16527", "response": "B · 代价·隐者：灰色兜帽长袍，一个人站在雪峰顶。不接手的代价，可能是一段要自己提灯往前走的独处日子。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16528", "response": "手里有工具，一边是家里的规矩，一边是自己提灯的路，两边都不轻松，也都各有所得。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16529", "response": "想到这门生意，你心里最舍不得的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16530", "response": "现状·皇帝：方正的石宝座上刻着公羊头。你此刻的位置，像是在给日子立一套结构，再看学车放得进哪一格。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16531", "response": "A · 机会·隐者：长杖在手，提灯照着前面一小段路。马上报名，可能得到的是一段专心对付一件事的日子。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16532", "response": "A · 代价·世界：月桂花环中央的人还在起舞。选这条路的代价，可能是让手头别的事暂时收不了尾，要往后挪一挪。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16533", "response": "B · 机会·恋人：天使拉斐尔在一男一女上方。先不报，可能得到的是有余地想清楚，这件事和你看重的东西合不合拍。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16534", "response": "B · 代价·倒吊人：逆位的倒吊人，绳子还系在脚上。等一等的代价，可能是拖得太久，变成一个一直挂着的念头。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16535", "response": "一边是专心学一段，一边是想清楚再动，你在找的是让学车和日子都放得下的安排。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16536", "response": "如果现在就开始，你最希望学车这段时间是什么样子？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16537", "response": "现状·月亮：逆位的月亮，狗与狼在月下对望，龙虾从水里爬出来。你此刻的位置，是一些压着的情绪慢慢浮上来，看得清了一点。", "rejected": "现状·月亮：逆位的月亮，狗与狼在月下对望。迷雾正在散，接下来半年里你一定会决定留下，父母也会因此松一口气。", "error_type": "prediction"}
+{"case_id": "corpus.16538", "response": "阻碍·魔术师：一手举向天空，一手指向大地。拖住你的，也许是总觉得手里还有很多可能，舍不得只用在一个地方。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16539", "response": "助力·倒吊人：逆位的倒吊人，头上的光环还在。可以借用的，是认出哪些牺牲其实没必要，把挂得太久的念头放下来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16540", "response": "建议·死神：白马慢慢走过，倒在地上的国王旁有白玫瑰的旗。可以试着让一个旧的安排结束，给新的位置腾地方。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16541", "response": "可能的发展·世界：逆位的世界，花环中的人还差一步。顺着走下去，可能是一件事迟迟收不了尾，需要你给它画个句号。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16542", "response": "迷雾在散，手里的可能性很多，牌在提醒你先把挂着的旧事放下，再看哪里落脚。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16543", "response": "陪在父母身边这件事，对你来说最重要的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16544", "response": "现状·愚者：小狗在脚边，小包袱扛在肩上，人站在悬崖边。你此刻的位置，是一段新路已经摆在眼前，还没迈步。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16545", "response": "阻碍·恶魔：逆位的恶魔，锁链只松松套在脖子上。拖住你的，可能是一些旧的牵绊还没完全解开，虽然已经在松了。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16546", "response": "助力·正义：天平和竖起的双刃剑。可以借用的，是把调岗的好处和代价都老老实实摆上秤，看看各有多重。", "rejected": "助力·正义：天平和竖起的双刃剑。可以借用的是公正，你心里其实早就想走了，只是不好意思承认自己想离开现在的人。", "error_type": "presume_feelings"}
+{"case_id": "corpus.16547", "response": "建议·命运之轮：逆位里，蛇沿着轮边往下滑。可以试着不急着跟着轮子转，先看清自己是在抗拒变化，还是只是时候未到。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16548", "response": "可能的发展·教皇：举起赐福的手，交叉的两把钥匙。顺着走下去，可能会遇到一些有经验的人或制度，给你可靠的参照。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16549", "response": "新路就在悬崖边，旧的锁链在松，牌在提醒你把两边放上天平，慢一点看清。", "rejected": "新路就在悬崖边，可你总是犹豫不决、瞻前顾后，才把自己拖成现在这样。", "error_type": "blame_user"}
+{"case_id": "corpus.16550", "response": "想到调去另一个城市，你最在意的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16551", "response": "现状·高塔：闪电劈中山顶高塔，王冠被掀飞。你此刻的位置，是一些原以为稳当的东西突然晃了起来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16552", "response": "阻碍·倒吊人：倒挂的人，另一条腿弯成「4」字。拖住你的，可能是一直停在这个姿势里，换着角度看，却迟迟没落地。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16553", "response": "助力·力量：双手合上狮子的嘴，动作很轻。可以借用的，是对自己耐心一点，用温和的办法稳住那股慌。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16554", "response": "建议·星星：两只水壶，一壶倒进水里，八芒大星在上面。可以试着先让自己缓一缓，在变动之后攒一点希望。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16555", "response": "可能的发展·正义：逆位的正义，天平有点倾斜。顺着走下去，可能会出现一些失衡的地方，需要你自己去校正。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16556", "response": "八年的城市晃了一下，牌没有急着让你走或留，而是在说先温柔地稳住，再把秤扶正。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16557", "response": "这座城市里，你最舍不得的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16558", "response": "现状·月亮：逆位的月亮，两座塔之间的雾在散。你此刻的位置，是想调部门这件事渐渐清楚，憋着的念头开始往上浮。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16559", "response": "A · 机会·命运之轮：逆位里，轮顶的狮身人面兽还持着剑。去说的话，可能得到的是一段低谷过后，轮子重新转起来的机会。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16560", "response": "A · 代价·恋人：结果实的知识之树，一男一女站在树下。开口的代价，可能是要真正面对自己看重什么，做一个不能含糊的选择。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16561", "response": "B · 机会·节制：天使在两只杯子之间倒水，不快不慢。先不说的话，得到的可能是时间，让事情慢慢调匀。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16562", "response": "B · 代价·正义：两根柱子之间垂着帷幕，天平摆在那里。不说的代价，可能是有些不公平的感觉，只能先自己扛着称。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16563", "response": "雾在散，一边是开口后要面对的选择，一边是慢慢调和的等待，你在衡量哪种更合自己的心意。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16564", "response": "想到换一个部门，你最期待改变的是哪一点？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16565", "response": "现状·女祭司：脚边一弯新月，卷轴半掩在袍里。你此刻的位置，是有些直觉被压着，还没被认真听过。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16566", "response": "阻碍·节制：天使一足踏水、一足踏岸。拖住你的，也许正是一直想两头都顾到，调和得太久，反而迈不开步。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16567", "response": "助力·倒吊人：头部的光环亮着，人倒挂着。可以借用的，是先停下来换个角度看这段合作，不急着动手拆。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16568", "response": "建议·审判：号角上挂着红十字旗，天使在云里吹响。可以试着回应心里那个召唤，把这段合作好好清算一遍。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16569", "response": "可能的发展·恋人：天使拉斐尔在一男一女上方。顺着走下去，可能会走到一个忠于自己价值的选择，不管它是合还是分。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16570", "response": "直觉被压着，平衡拖得太久，牌在提醒你停一下、听一听，再做一个对得起自己的清算。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16571", "response": "这段合作里，你最想留住的是什么？", "rejected": null, "error_type": null}

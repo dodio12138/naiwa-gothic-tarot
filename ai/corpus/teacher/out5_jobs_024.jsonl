@@ -1,0 +1,84 @@
+{"case_id": "corpus.16572", "response": "现状·审判：天使吹响的号角挂着红十字旗，学新东西这件事，也许正像一声你想认真回应的召唤。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16573", "response": "A · 机会·恋人：知识之树结着果实，这条路的好处在于学的东西若和你在意的方向一致，会长成真正属于你的选择。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16574", "response": "A · 代价·月亮：月下的狗与狼、从水里爬出的龙虾，代价可能是一段看不清的过渡期，不安会时不时冒出来。", "rejected": "A · 代价·月亮：月下的狗与狼、从水里爬出的龙虾，代价可能是一段看不清的过渡期，看不清的过渡期，看不清的过渡期，不安会时不时冒出来。", "error_type": "repetition"}
+{"case_id": "corpus.16575", "response": "B · 机会·死神：两座塔之间升起的太阳，说明不学也可以是一种收束，给手头已有的东西腾出空间。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16576", "response": "B · 代价·正义：天平摆在那里，这条路的代价是要诚实面对：放下这门技能，也就要承担放下带来的那部分结果。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16577", "response": "两条路都有各自的光和阴影，号角已经响过，剩下的是你想把时间放在哪一边。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16578", "response": "学这门技能，你最想换来的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16579", "response": "现状·女祭司：她坐在黑白双柱之间，卷轴半掩在袍中，调岗的事你手里已有不少信息，只是还没全部摊开。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16580", "response": "A · 机会·倒吊人：系在一只脚上的绳、头部的光环，换个城市可能让你倒过来看看现在的工作和生活。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16581", "response": "A · 代价·皇帝：方正的石宝座稳稳立着，去异地的代价也许是要离开一套你已经搭好的秩序和边界。", "rejected": "A · 代价·皇帝：血月下的石宝座泛着冷光，蝙蝠绕着哥特尖塔盘旋，去异地的代价也许是离开一套你搭好的秩序。", "error_type": "gothic_style"}
+{"case_id": "corpus.16582", "response": "B · 机会·皇后：脚下成片的麦田，留下来的好处是让已经种下的东西继续生长，身边的人也照顾得到。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16583", "response": "B · 代价·恋人：逆位的恋人里，知识之树上缠着蛇，留下的代价可能是那份心里的摇摆还没被问清。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16584", "response": "走与留各有一片地要照看，女祭司的帷幕后面，是你还没说出口的那部分在意。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16585", "response": "在新城市和现在的生活之间，你最舍不得放下的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16586", "response": "现状·隐者：逆位的隐者提灯还亮着，开店这事你可能想了很久却没怎么和人说，灯是提醒你回到人群里谈一谈。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16587", "response": "A · 机会·高塔：闪电劈开山顶高塔，合伙的机会也许在于把一些想当然的设想早早打破，让真实的账目露出来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16588", "response": "A · 代价·魔术师：桌上摆着权杖、圣杯、宝剑和星币，代价是这些都要你亲手去调动，精力会被摊得很开。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16589", "response": "B · 机会·愚者：逆位的愚者扛着小包袱，不合伙的好处是先看清脚下，再决定跳还是等。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16590", "response": "B · 代价·教皇：跪在座前的两位侍从，不走这条路的代价，可能是错过一个可以一起学、一起被带着走的机会。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16591", "response": "合伙这件事里有冲劲也有要算清的账，两边摆在一起，看的是你和朋友各自想要什么样的店。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16592", "response": "在这次合伙里，你最想守住的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16593", "response": "现状·正义：天平倾斜着，外派这件事在你眼前可能有些地方还不太对等，需要先把事实摆正。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16594", "response": "阻碍·隐者：雪峰顶上一盏提灯，独自上路的那份清冷，可能正是让你迟迟拿不定主意的地方。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16595", "response": "助力·倒吊人：系在脚上的绳是可以解开的，放下一些不必要的坚持，能帮你看得更松一点。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16596", "response": "建议·力量：双手轻轻合上狮子的嘴，不用硬撑也不用硬推，温和地对待自己的犹豫就好。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16597", "response": "可能的发展·世界：月桂花环中的舞者还差最后一步，事情可能会朝着慢慢收尾的方向走，但需要时间。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16598", "response": "外派的天平还在摆动，温和地看清自己的顾虑，比急着给出答案更要紧。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16599", "response": "如果去外派，你最希望自己带回来的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16600", "response": "现状·皇帝：宝座上的公羊头很显眼，面对房东，你想要的也许是一份有规矩、有边界的租约。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16601", "response": "A · 机会·愚者：逆位的愚者站在悬崖边，开口讲价的好处是不再犹豫着把话憋在心里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16602", "response": "A · 代价·正义：竖起的双刃剑两边都利，讲价的代价是你也要准备好面对对方摆出的理由。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16603", "response": "B · 机会·战车：头顶的星篷还在，不讲价的好处是不用在两只拉扯的狮身兽之间消耗自己。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16604", "response": "B · 代价·女祭司：石榴帷幕后面藏着东西，不开口的代价，可能是你心里那点不服气一直没处安放。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16605", "response": "讲与不讲都有要付的代价，皇帝的宝座提醒你，规则可以先在你自己心里定好。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16606", "response": "这笔房租里，你最在意的是钱，还是别的什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16607", "response": "现状·节制：天使一足踏水、一足踏岸，一个人出门这件事，也许正处在两种心情之间慢慢调和的时候。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16608", "response": "A · 机会·世界：花环里的舞者两手各持一杖，独自旅行可能帮你把一件迟迟没收尾的心事画上句号。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16609", "response": "A · 代价·教皇：交叉的两把钥匙，一个人走的代价是少了熟悉的规矩和可以随时请教的人。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16610", "response": "B · 机会·审判：号角上挂着红十字旗，不去的好处是给自己留些时间，先别急着回应每一声召唤。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16611", "response": "B · 代价·隐者：逆位的隐者灯还亮着，不出发的代价，也许是继续待在一个有点闷的角落里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16612", "response": "出发与留下像节制两只杯子里的水，你可以按自己的节奏在两边来回慢慢地倒。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16613", "response": "一个人上路这件事，最吸引你的是哪一部分？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16614", "response": "现状·教皇：逆位的教皇，三重冠下的旧规矩有些松动，家里的帮助怎么接，你在重新想自己的路。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16615", "response": "A · 机会·命运之轮：阿努比斯沿着轮盘向上攀升，接受帮助可能让你在一个关口顺势转过身来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16616", "response": "A · 代价·恶魔：锁链松松套在脖子上，代价是这份帮助可能带着一点牵绊，但它其实是松的。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16617", "response": "B · 机会·世界：四角的天使、鹰、狮、牛守着花环，不接受的好处是靠自己把这一段慢慢走完整。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16618", "response": "B · 代价·战车：一黑一白两只狮身兽，自己扛的代价是要一直握紧缰绳，力气会花得多一些。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16619", "response": "接与不接都牵着一根绳子，松紧怎么拿，取决于你想和家里保持怎样的距离。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16620", "response": "接受这笔帮助时，你最想守住的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16621", "response": "现状·倒吊人：逆位的倒吊人还挂在绳上，那些旧东西可能已经放了很久，你在拖着没处理。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16622", "response": "阻碍·战车：两只狮身兽朝着不同方向，想清又想留，两股力气互相拉扯，可能就是一直卡住你、让你动不了手的地方。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16623", "response": "助力·魔术师：桌上四种工具齐全，整理需要的工具和办法你手边其实都有，一样一样慢慢来就行。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16624", "response": "建议·高塔：被掀飞的王冠落下，有时候不用挑挑拣拣太久，痛快地拆掉一部分也是一种清理。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16625", "response": "可能的发展·月亮：月光下两座塔之间的小径还朦胧，清理之后可能会有一阵空落落，需要慢慢适应。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16626", "response": "留下的和清走的其实都在讲同一件事：你想让接下来的空间装些什么。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16627", "response": "在这些旧东西里，哪一类是你真正舍不得的？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16628", "response": "现状·命运之轮：轮盘正在转动，转学这件事出现在一个变化的节点上，很多事都在跟着动。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16629", "response": "阻碍·节制：逆位的节制里水倒得太急，想一下子把所有安排做完，反而容易让人乱了节奏。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16630", "response": "助力·战车：逆位的战车提醒，先让两只狮身兽朝同一个方向，大人之间意见一致会帮上忙。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16631", "response": "建议·世界：花环中央的舞者很完整，可以先把孩子在现在这段经历里的收获好好看一遍。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16632", "response": "可能的发展·恋人：天使拉斐尔在上方看着一男一女，事情可能会走向一个大家都能认同的选择。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16633", "response": "转与不转都在一个转动的轮盘上，放慢倒水的速度，孩子的感受也会被看见。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16634", "response": "关于这次转学，你最希望为孩子守住的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16635", "response": "现状·女祭司：逆位的女祭司，卷轴还半掩在袍中，对于要不要再撑一年，你心里也许有些声音还没听清。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16636", "response": "阻碍·审判：天使的号角响得太急，过重的自我检讨，可能让你很难平静地看待已经走过的这一段。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16637", "response": "助力·恋人：知识之树结着果实，你真正看重的那些人和事，可以成为再坚持一年时手边的支撑。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16638", "response": "建议·战车：两只狮身兽一黑一白，先别让它们各拉各的，把你想要的方向慢慢理成同一个。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16639", "response": "可能的发展·正义：天平还歪着，接下来可能需要一段时间，把这些年的付出和回报重新称一称。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16640", "response": "再撑一年还是停下来，牌面更像是在请你先把天平校正，再听听自己的声音。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16641", "response": "如果再坚持一年，你希望它能给你带来什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16642", "response": "现状·战车：星篷下的人握着权杖，面对这次调岗，你此刻像是攒着一股劲、想往前推的状态。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16643", "response": "A · 机会·审判：天使所在的云里吹起号角，答应调岗可能像是回应一次你早就听见的召唤。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16644", "response": "A · 代价·恋人：伊甸园里的一男一女，答应的代价也许和身边重要的联结有关，需要重新商量。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16645", "response": "B · 机会·月亮：逆位的月亮，迷雾渐散，留下来的好处是有时间让真实的想法浮上来。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16646", "response": "B · 代价·世界：逆位的世界花环还差一步，不去的代价，可能是一件事一直悬在那里没有收尾。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16647", "response": "去与留都有要放下的东西，战车的缰绳在你手上，方向可以慢慢定。", "rejected": "去与留都摆在眼前，但审判的号角已经响起，你一定会答应调岗，半年内就会在新城市站稳脚跟。", "error_type": "prediction"}
+{"case_id": "corpus.16648", "response": "关于这次调岗，你最不想失去的是什么？", "rejected": null, "error_type": null}
+{"case_id": "corpus.16649", "response": "现状·皇后：脚下成片的麦田，你现在的生活大概有自己的一份丰盛，聚会去不去都不缺这一点。", "rejected": "现状·皇后：脚下成片的麦田，你现在的生活大概有自己的一份丰盛，一份丰盛，一份丰盛，聚会去不去都不缺这一点。", "error_type": "repetition"}
+{"case_id": "corpus.16650", "response": "A · 机会·节制：逆位的节制，去聚会也许能让你慢慢调整和老同学之间的分寸，不必一次喝太满。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16651", "response": "A · 代价·死神：逆位的死神里倒在地上的国王，去的代价是可能又被拉回旧模式和旧角色里。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16652", "response": "B · 机会·力量：逆位的力量，双手合上狮子的嘴，不去的好处是先安抚自己，不用勉强。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16653", "response": "B · 代价·审判：号角在云里响着，不去的代价，也许是错过一次和过去重新打个招呼的机会。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16654", "response": "去或不去都只是一个晚上，皇后的麦田提醒你，自己舒服的分寸也值得被照顾。", "rejected": null, "error_type": null}
+{"case_id": "corpus.16655", "response": "想到这次聚会，你最期待或最在意的是谁、哪一刻？", "rejected": null, "error_type": null}
