@@ -62,12 +62,13 @@ def main():
             x = ins[cid]
             verdict, resp, et, probs = o['verdict'], o.get('response'), o.get('error_type'), o.get('problems') or []
             if cid in rc and rc[cid]['decision'] == 'drop_problem':
-                probs = [q for q in probs if q['type'] != 'decide_for_user']
+                dropped = set(rc[cid].get('dropped') or ['decide_for_user'])   # 试点的复核只针对 decide_for_user
+                probs = [q for q in probs if q['type'] not in dropped]
                 if rc[cid]['response'] is None:
                     verdict, resp, et, probs = 'ok', None, None, []
                 else:
                     resp = rc[cid]['response']
-                    if et == 'decide_for_user':
+                    if et in dropped:
                         et = probs[0]['type'] if probs else None
                 stats['复核改动'] += 1
             row = {k: x.get(k) for k in ('case_id', 'task', 'action', 'action_reason', 'split', 'input', 'messages')}
