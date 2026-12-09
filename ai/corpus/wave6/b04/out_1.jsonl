@@ -1,0 +1,51 @@
+{"case_id": "fix.b04.0001", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0005", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0009", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马还在往前走", "why": "提示词没有白马前行的动作"}, {"type": "incoherent", "quote": "两座塔之间却迟迟没有升起太阳", "why": "和后文「两座塔中间的天在变亮」自相矛盾"}, {"type": "presume_feelings", "quote": "像是卡在一个「已经选过的学校」上，迟迟不肯换", "why": "替用户编出具体处境"}, {"type": "repetition", "quote": "这是一段结束，不是谁的错", "why": "和结尾低语「它没有说谁对谁错」重复同一个意思"}], "error_type": "presume_feelings", "response": "此刻的启示·死神：逆位时，白马和绘有白玫瑰的黑旗都还在，牌义说的是抗拒结束，困在旧的模式里。择校纠结久了，也许有一部分是还放不下原先的打算，新的那所也还没看清。倒在地上的国王提醒，再稳的位置也可能走到尽头，放手，才给下一段腾出地方。牌不替你选哪所，它只是把这一步留给你自己看。王冠掉在地上。它没有说谁对谁错。"}
+{"case_id": "fix.b04.0013", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "放在父母那边，也许可以看见，照顾别人的同时，也有一部分是照看自己", "why": "读不通，主语不清，还隐约在讲父母的动机"}], "error_type": "incoherent", "response": "此刻的启示·皇后：脚下成片的麦田，长袍上的石榴纹，她坐在铺软垫的宝座上，像一个正在慢慢长起来的人。这张牌讲丰饶和养育，但养育不是在催谁快长大，而是照料那些东西，让它自己熟。放到你和父母之间，被照料和自己慢慢长起来，也可以是同时发生的两件事。麦子熟得很慢，没有人催它。"}
+{"case_id": "fix.b04.0017", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0021", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0025", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "不急着找一个对得上的人", "why": "问题是饮食，「找人」和问题、牌义都接不上"}], "error_type": "incoherent", "response": "过去·教皇：交叉的两把钥匙放在那里，过去也许有过一套可以参考的饮食习惯或规矩。现在·高塔：逆位，闪电和被掀飞的王冠都在，余震还没平，有些东西还在晃。未来·命运之轮：刻着符号的轮盘在转，可能的方向是进入一段变化，不急着一下子全改过来。整体看，是从照旧，到被提醒，再到转动。塔倒塌之后，天空并没有消失。"}
+{"case_id": "fix.b04.0029", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "只是还没收尾", "why": "世界正位是循环圆满完成，「还没收尾」是逆位的牌义"}], "error_type": "symbol_error", "response": "过去·倒吊人：系在一只脚上的绳，人倒挂着，背景里有过一段暂停，换个角度看同一件事。现在·世界：花环中央起舞的人，两手各持一杖，眼下像一个循环已经走到完整，该有的都各在其位。未来·正义：逆位的天平，可能的方向是校正一下开销上的分量，看清哪一部分是真需要的。三张放在一起，是从停下、到收拢，再到重新称一称。两边都放上去，才看得出哪边重。"}
+{"case_id": "fix.b04.0033", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0037", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "雪峰顶上一个人走得慢", "why": "提示词没有隐者行走的动作"}, {"type": "incoherent", "quote": "那段复习以前", "why": "时间指代不清，读不顺"}], "error_type": "symbol_error", "response": "过去·隐者：雪峰顶上，提灯里装着六芒星，复习的那段日子，像是一个人安静地往里看的时候。现在·恶魔：逆位，松松套在脖子上的锁链正在被取下，此刻的你，可能已经察觉到一些束缚在松动。未来·死神：两座塔之间升起太阳，可能的方向是一个阶段结束，为下一段腾出位置。整体看，这学期像是一段慢慢松开、再被重新安排的时间。王冠掉在地上。它没有说谁对谁错。"}
+{"case_id": "fix.b04.0041", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0045", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0049", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0053", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0057", "verdict": "fix", "problems": [{"type": "repetition", "quote": "你在意的，也许是一段关系是否还完整地画上句号。在你眼中，这段关系里还悬着一个还没收尾的时刻，而你在意的，也许是", "why": "「你在意的，也许是」连用两次，两句说的是同一件事"}], "error_type": "repetition", "response": "此刻的启示·世界：逆位的花环还差一点合拢，中央起舞的人停在半路，像是还没走到头。对方会不会觉得你变心了，这张牌读不出来；它照见的是你自己这边。在你眼中，这段关系里也许还有一处没收尾，你在意的，是其中哪些部分还在。悬在花环中间，暂时什么也不用抓。"}
+{"case_id": "fix.b04.0061", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0065", "verdict": "fix", "problems": [{"type": "repetition", "quote": "一壶浇给土地，一壶还给池水", "why": "开头已描过两只水壶倒水，这里又把同一个画面说一遍"}], "error_type": "repetition", "response": "此刻的启示·星星：两只水壶，一壶倒进水里，一壶倒在地上分成五股。他是不是在敷衍你，这张牌看不到他心里怎么想；它照见的是在你眼中，你在意的那部分被怎么对待。水倒出去的时候，源头也需要有人照看。在你眼中，这段关系里的某处也许像那地上的水，一直还在流，没有停。小星星也算数，它们只是离得远一点。"}
+{"case_id": "fix.b04.0069", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0073", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0077", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0081", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0085", "verdict": "fix", "problems": [{"type": "format_error", "quote": "天使没有替谁选，手只是在上方。", "why": "收尾改写了给定的低语，低语应原文照用或不用"}, {"type": "repetition", "quote": "天使拉斐尔张着手", "why": "正文和结尾两次讲天使的手"}], "error_type": "format_error", "response": "此刻的启示·恋人：逆位的恋人里，上方是天使拉斐尔，下面的一男一女却还没站定。这张牌讲的是关系失衡和选择摇摆，它不回答公司能不能熬过冬天，这些要看现实里的账和条件。它照见的是另一件事：在这件事里，你真正看重的是什么，是钱，还是别的什么。天使在上面张开手，没有替谁选。"}
+{"case_id": "fix.b04.0089", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0093", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0097", "verdict": "fix", "problems": [{"type": "repetition", "quote": "逆位的交叉钥匙还没写开哪扇门", "why": "正文已用了这句低语的意思，结尾又原样用同一句低语"}], "error_type": "repetition", "response": "过去·女祭司：黑白双柱之间，身后的石榴帷幕垂着，那时安静下来，声音反而比说话清楚一些。现在·皇帝：逆位的石宝座坐得有点僵，此刻的秩序也许松了，或者还没搭起来。未来·教皇：逆位，交叉的两把钥匙还在，可能的方向是旧的规矩不再全适用，可以自己挑。整体看，声音被淹没，也许是安静下来和重新搭框架的两件事同时在发生。两把钥匙交叉放着，没写哪一把开哪扇门。"}
+{"case_id": "fix.b04.0101", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0105", "verdict": "fix", "problems": [{"type": "presume_feelings", "quote": "换大一点的房子，像是要把两股拉扯的劲收拢到一处", "why": "用户没提内心拉扯，替用户安上了矛盾（观点的不适用条件）"}, {"type": "symbol_error", "quote": "车往前走", "why": "提示词没有战车行进的动作"}], "error_type": "presume_feelings", "response": "战车正位，一黑一白两只狮身兽被收拢到同一个方向，头顶是星篷。这张牌讲驾驭相反的力量，以坚定的意志往前推。换不换大一点的房子，牌不替你定方向。手里握着的是方向，不是整条路。想到更大的房子，你最先在意的是什么？"}
+{"case_id": "fix.b04.0109", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0113", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "绳没有系死", "why": "提示词只说绳系在一只脚上，「没有系死」是加的状态"}], "error_type": "symbol_error", "response": "倒吊人正位，倒挂的人头部有光环，另一条腿弯成「4」字，绳子系在一只脚上。这张牌说的是暂停一下，换个角度看这件事，而不是马上行动。讨价还价这件事，牌不替你定，它只是把视角倒过来看一回。如果把这笔钱和你这边的处境都倒过来看，你最在意的是哪一部分？"}
+{"case_id": "fix.b04.0117", "verdict": "fix", "problems": [{"type": "repetition", "quote": "报名与否，牌不替你定。", "why": "前面已说「牌面不替你选」，同一个意思说了两遍"}], "error_type": "repetition", "response": "月亮正位，池水里有龙虾慢慢爬出来，两座塔之间那条小路弯弯曲曲，像是一段看不太清的路。夜校这件事，牌面不替你选，它只是把月下的朦胧摆出来：担心和想象都容易被放大，可有些事，也许需要先被看见，而不是被马上解释。想到夜校，你最在意的是什么？"}
+{"case_id": "fix.b04.0121", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0125", "verdict": "fix", "problems": [{"type": "decide_for_user", "quote": "如果先不急着退，你最想在退休前照顾好的是哪一样", "why": "结尾问题预设了「先不退」，暗中站队"}], "error_type": "decide_for_user", "response": "过去·愚者：扛在肩上的小包袱，过去像是带着一点点不知道的期待往前走。现在·世界：椭圆形的月桂花环已经围成一圈，此刻像是一个阶段走到了头。未来·魔术师：桌上摆着权杖、圣杯、宝剑、星币，可能的方向是把想做的事一件件落到手边。退不退，牌不替你决定。想到退休这件事，你最想照顾好的是哪一样？"}
+{"case_id": "fix.b04.0129", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0133", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "可能的方向是离人群远一点", "why": "隐者逆位是过度孤立，「离人群远一点」是正位的读法"}], "error_type": "symbol_error", "response": "过去·女祭司：半掩在袍中的卷轴，帷幕后隐约有水，过去也许有一段只靠自己心里的判断，没有去问别人。现在·倒吊人：逆位，系在一只脚上的绳还挂着，眼下像是悬着，迟迟没落下来。未来·隐者：逆位，可能的方向是一个人闷着想太久、离人太远，而提灯还亮着，记得回来。借钱这件事，牌不替你决定，它只是把这几样摆在一起。想到这笔钱，你最在意的是什么？"}
+{"case_id": "fix.b04.0137", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0141", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "连看都不看一眼", "why": "为逗趣编了牌上没有的动作"}, {"type": "incoherent", "quote": "我最喜欢的力量，是因为", "why": "病句"}], "error_type": "symbol_error", "response": "我最喜欢力量，两只手轻轻合上狮子的嘴，我连自己的嘴都合不太上。奶蛙版里那颗宝石金项圈，我好像一直没注意到。要不你也抽一张，比一比谁的牌更会照顾狮子？"}
+{"case_id": "fix.b04.0145", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0149", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0153", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0157", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "月亮牌里那条小路弯来弯去，我大概也听不太清", "why": "看路和听歌接不上，读不通"}, {"type": "incoherent", "quote": "看谁先猜对", "why": "没有要猜的东西，邀请比牌落空"}], "error_type": "incoherent", "response": "奶蛙的歌单很短，翻来覆去就那一首，名字还忘了。要不要比一张牌，看谁抽到的那张更像一首歌？"}
+{"case_id": "fix.b04.0161", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0165", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0169", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0173", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#5", "verdict": "fix", "problems": [{"type": "repetition", "quote": "话可以说得完整一点，把话说完", "why": "两个短句说的是同一个意思"}], "error_type": "repetition", "response": "沟通·世界：月桂花环中央起舞的人两手各持一杖。话可以说得完整一点，两头都顾到，不急着说对。"}
+{"case_id": "fix.b04.0177#6", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0177#summary", "verdict": "fix", "problems": [{"type": "repetition", "quote": "在你眼中她像在照顾着什么……那些不公和偏见可以先摆到明处", "why": "整体一句照搬第二、六张的句子，逐张复述"}], "error_type": "repetition", "response": "牌读不出她心里怎么想；在你眼中的她，和你自己真正需要的东西，可以放在一起慢慢看清。"}

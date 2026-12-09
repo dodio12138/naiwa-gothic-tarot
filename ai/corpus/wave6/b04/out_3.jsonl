@@ -1,0 +1,54 @@
+{"case_id": "fix.b04.0003", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0007", "verdict": "fix", "problems": [{"type": "format_error", "quote": "两座塔之间只有一条路，害怕和好奇都得从这里走", "why": "正文里整句用了一句低语，结尾又用了另一句，低语出现了两次"}, {"type": "incoherent", "quote": "牌面里那条路说的是，有些东西从水里爬上来", "why": "把龙虾从水里爬出的意思安到了小路上，指代错乱"}], "error_type": "incoherent", "response": "此刻的启示·月亮：月光下的小路弯弯曲曲，蜿蜒得很远，看得清的只有前面几步。买了很多用不上的东西，池水里爬出的龙虾说的是，有些东西从深处浮上来，先被看见，再决定要不要带它走。整体看，它不催你马上扔掉，只是把月光下朦胧的那部分亮出来。月光下的路都是弯的，走着走着才看得清。"}
+{"case_id": "fix.b04.0011", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "白马和红旗也都在，不必全数举起", "why": "「白马和红旗全数举起」读不通，是清单式补位的一句"}], "error_type": "incoherent", "response": "此刻的启示·太阳：带人脸的大太阳挂在明亮的白天里，墙后的向日葵朝着它，这张牌讲的是清明、活力和单纯的快乐。第五年，倦怠的时候，牌没有说要硬撑着笑，它只是把光放出来：事情可以被照清楚一点，不急着找什么新的东西，先看看自己手边那些亮着的部分。向日葵朝着光，不用谁教。"}
+{"case_id": "fix.b04.0015", "verdict": "fix", "problems": [{"type": "repetition", "quote": "桌上的四样东西都摆在桌上", "why": "重复第一句已经说过的桌上道具，句子本身也「桌上……摆在桌上」叠了一遍"}], "error_type": "repetition", "response": "此刻的启示·魔术师：逆位时，桌上的权杖、圣杯、宝剑、星币都摆着，只是手不太够稳，东西看得见，拿起却不一定用得上。想减少不必要的开销，这张牌没有给出省钱的办法，它照见的是：开销里哪些是「真的需要」，哪些只是被分了心。整体看，东西不缺，缺的可能是一个方向，一样一样看，先挑出真正需要的那几样。无限符号一直在转，手里一次只拿得住一样。"}
+{"case_id": "fix.b04.0019", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0023", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0027", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "在这张牌里", "why": "三张牌的牌阵，整体句说成了「这张牌」"}], "error_type": "incoherent", "response": "过去·倒吊人：系在一只脚上的绳，倒挂的人没有用力，那是一段暂停、换个角度看的时间。现在·审判：号角上挂着红十字旗，从棺中站起的人，像是某种召唤已经响了，低落也许正是被叫醒的那一下。未来·女祭司：逆位时，身后的石榴帷幕还垂着，可能的方向是有些东西还没浮出水面，不必急着下结论。整体看，低落和召唤在这三张牌里挨得很近，像是先听见，再慢慢看清。号角响了。听见了，也可以先坐一会儿再起来。"}
+{"case_id": "fix.b04.0031", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "脚边的小狗在叫", "why": "提示词只有「脚边的小狗」，「在叫」是加出来的动作"}, {"type": "decide_for_user", "quote": "再决定停在哪里", "why": "对「想放弃」只留下「停」这一种走向，暗中预设了要停下；牌义是「是跳还是等」"}], "error_type": "decide_for_user", "response": "过去·皇帝：方正的石宝座稳稳立着，过去学的时候，也许有一套自己定下的规则和边界。现在·愚者：逆位时，人站在悬崖边，脚边跟着小狗，冲动和犹豫一起拖着脚步，想放弃的时候，也许先看清脚下，再决定是跳还是等。未来·女祭司：她坐在黑白双柱之间，身后的石榴帷幕垂着，可能的方向是安静下来，听听自己真正想学什么，而不是急着把所有路都走一遍。整体看，是从稳，到停顿，再到重新找方向。帷幕不是墙，只是还没被掀开。"}
+{"case_id": "fix.b04.0035", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0039", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0043", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0047", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0051", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "你在意的，也许是自己在意的那部分", "why": "同义反复，说了等于没说"}], "error_type": "incoherent", "response": "此刻的启示·月亮：逆位的月亮下，池水里的龙虾正慢慢爬上来，从水里爬出，路也看得清了一些。她是不是误解了，这张牌照不进去，也不替她解释。它照见的是你这一边：在你眼中，有些话可能被说开了，有些还在雾里。你在意的，也许是自己原本想说的那部分，而不是去猜别人怎么想。月光下的路都是弯的，走着走着才看得清。"}
+{"case_id": "fix.b04.0055", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0059", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0063", "verdict": "fix", "problems": [{"type": "presume_feelings", "quote": "你在意的那份安静和确定", "why": "笃定替用户说出了在意的东西"}, {"type": "repetition", "quote": "树是撑着他，不是绑着他", "why": "和结尾的低语「是树在撑着他」说同一件事"}], "error_type": "presume_feelings", "response": "此刻的启示·倒吊人：倒挂的人另一条腿弯成「4」字，头部有光环，这张牌讲的是暂停和换个角度看。他会留下还是离开，牌看不到他的选择；它照见的，是「在你眼中」这一段关系的处境，以及你自己在意的那部分。整体看，这张牌把目光从对方身上移开，落在你自己的位置上。倒挂的人没有用力，是树在撑着他。"}
+{"case_id": "fix.b04.0067", "verdict": "fix", "problems": [{"type": "format_error", "quote": "无限符号绕了一圈又一圈，手里一次只拿得住一样", "why": "把力量和魔术师的两句低语拼成一句，没有原文照用"}], "error_type": "format_error", "response": "过去·倒吊人：系在一只脚上的绳，人倒挂在 T 字形的活树上，过去有些事像是停在了一处，换了一个角度看。现在·力量：双手合上狮子的嘴，动作很轻，眼下是用耐心对待这件事的时候。未来·魔术师：桌上的权杖、圣杯、宝剑、星币都摆着，可能的方向是把想法落到具体的事上。会怎样，牌说不了；在你眼中，这件事里你在意的，也许是自己手里能拿的东西。无限符号一直在转，手里一次只拿得住一样。"}
+{"case_id": "fix.b04.0071", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "它把「直觉」放在了一个需要先看清的位置旁边", "why": "整体句不知所云"}, {"type": "incoherent", "quote": "现实里的合同、绩效、谈薪的细节，还是要看现实里的情况", "why": "一句里「现实里」说了两遍，等于没说"}], "error_type": "incoherent", "response": "此刻的启示·女祭司：她坐在黑白双柱之间，脚边一弯新月，卷轴半掩在袍中，帷幕后面隐约有水。这张牌讲的是安静下来、听一听自己心里的声音。跳槽能不能拿到涨薪，这张牌给不了答案，合同、绩效、谈薪的细节，还是要看实际谈下来的情况。它照见的是另一件事：在跳槽这件事里，你更在意的是哪一部分。整体上，直觉可以先听一听，数字和条款还是要一条条核实。帷幕不是墙，只是还没被掀开。"}
+{"case_id": "fix.b04.0075", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0079", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "三重冠和三重十字杖，都是落在讲授上面的东西", "why": "读不通"}, {"type": "incoherent", "quote": "牌只能照见那一头的那部分", "why": "指代不清，不知所云"}, {"type": "repetition", "quote": "能不能卖得好，还要看书本身和市场", "why": "和前面「牌上给不了答案」重复说同一件事"}], "error_type": "incoherent", "response": "此刻的启示·教皇：他举起赐福的手，座前跪着两位侍从，正位时这张牌讲的是经验、传统和可靠的指引。新书能不能卖得好，牌上给不了答案，那还要看书本身和市场；它照见的是经验可以被传下来，向走在前面的人请教，可能少走一些弯路。整体看，它把目光从销量挪到了身边可以求教的经验上。手举起来是祝福，不是命令。"}
+{"case_id": "fix.b04.0083", "verdict": "fix", "problems": [{"type": "prediction", "quote": "可能会在某个时刻被打破，露出底下不那么稳的地方", "why": "对「新书能不能卖好」给出了偏坏的倾向"}, {"type": "symbol_error", "quote": "被掀飞的王冠，本来就是从高处掉下来的", "why": "给王冠编了来历，提示词里没有，句子也读不通"}], "error_type": "prediction", "response": "此刻的启示·高塔：闪电劈中山顶高塔，王冠被掀飞，两个坠落的人在下面。能不能卖得好，这张牌给不了答案，那要看市场和出版的安排；它照见的是另一件事：原本以为稳当的设想，也值得先拿出来看一看，哪里站得住，哪里只是看着确定。塔倒塌之后，天空并没有消失。"}
+{"case_id": "fix.b04.0087", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0091", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0095", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0099", "verdict": "fix", "problems": [{"type": "repetition", "quote": "轮子一直在转，只是现在这一格，可以先只是停在那儿", "why": "紧接着结尾的低语又把「轮子一直在转」「现在这一格」原样说了一遍，前后也有点打架"}], "error_type": "repetition", "response": "此刻的启示·命运之轮：刻着符号的轮盘转到低的那一格，沿轮下滑的蛇在往下走，轮顶持剑的狮身人面兽稳稳坐着，没有跟着跑。这张牌逆位，牌义是暂时的低谷，或者对变化的抗拒。对自我的评价太低，也许和这轮子的卡住有关；低的那一格，可以先只是被看见。轮子一直在转。现在这一格，只是其中一格。"}
+{"case_id": "fix.b04.0103", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0107", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0111", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0115", "verdict": "fix", "problems": [{"type": "decide_for_user", "quote": "路还在外面", "why": "对「要不要出国」暗示路在外面，悄悄站了队；这句本身也是空的补位"}], "error_type": "decide_for_user", "response": "战车正位，一黑一白两只狮身兽望着不同的方向，车却还在往前。这张牌讲的是把相反的力量收拢到同一个方向，意志可以推动人往前走，但不保证结果。出国读研，像是一黑一白两只兽，各朝各的方向，车要怎么走，要看手里的权杖指哪里。去不去，牌不替你定。想到要出国的时候，你最希望它带给你的是什么？"}
+{"case_id": "fix.b04.0119", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0123", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0127", "verdict": "fix", "problems": [{"type": "decide_for_user", "quote": "在这本书里，你最想让它长出什么", "why": "结尾问题默认会继续写下去，预设了答案"}], "error_type": "decide_for_user", "response": "过去·节制：逆位时，两只杯子之间的水倒得有点急，背景里也许有过一段失衡的节奏。现在·皇帝：方正的石宝座稳稳立着，眼下像是在给这本小说搭一个结构，规矩和边界都摆上了桌。未来·皇后：逆位时，脚下成片的麦田有些卡住，可能的方向是先给自己留一点养分。写不写，牌不替你选。想到继续写和停下来，你最在意的是什么？"}
+{"case_id": "fix.b04.0131", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0135", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "此刻的召唤被放得有点重", "why": "审判逆位是「自我批判过重」，说成召唤放得重，意思错位"}, {"type": "repetition", "quote": "但方向不替你定", "why": "和下一句「牌不替你决定」重复"}], "error_type": "incoherent", "response": "过去·月亮：从水里爬出的龙虾在池边，那段时间有些路是看不太清的，担心和想象被放在一起。现在·审判：逆位时，号角响了，从棺中站起的人还没完全站起来，此刻对自己的要求被放得有点重。未来·命运之轮：刻着符号的轮盘在转，可能的方向是事情处在变化里。回不回学校，牌不替你决定。想到老师这个位置时，你最想守住的是哪一样？"}
+{"case_id": "fix.b04.0139", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0143", "verdict": "fix", "problems": [{"type": "playful_miss", "quote": "倒是能先看看你有没有头", "why": "玩笑生硬，读起来像在损用户"}], "error_type": "playful_miss", "response": "奶蛙是梨形的，头小，摸不着，摸到哪儿都算摸过了。要不要比一张牌，看谁先抽到高塔？"}
+{"case_id": "fix.b04.0147", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0151", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0155", "verdict": "fix", "problems": [{"type": "playful_miss", "quote": "就当皇后今天有点累，麦田长得慢了，没去修剪", "why": "编了牌上没有的情节来逗趣，还像在暗讽用户的发型"}], "error_type": "playful_miss", "response": "奶蛙也看不出来，自己没有头发，没什么参照。皇后头上顶着十二星冠，你今天至少比她轻松。要不比一张牌，看谁抽到的更顺眼？"}
+{"case_id": "fix.b04.0159", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0163", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0167", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0171", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#1", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马走过倒在地上的国王", "why": "「走过」是提示词没有的动作"}], "error_type": "symbol_error", "response": "现状·死神：国王倒在地上，两座塔之间升起太阳。当下的处境里，有一个阶段正在收尾，旧的和新的在腾地方。"}
+{"case_id": "fix.b04.0175#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#6", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#7", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#8", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#9", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#10", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.b04.0175#summary", "verdict": "fix", "problems": [{"type": "blame_user", "quote": "不是怎么被看见，而是怎么对待那份被看见的期待", "why": "把「在家里不被看见」转成用户怎么处理期待的问题，替用户下了结论"}], "error_type": "blame_user", "response": "从被遮住的光，到慢慢学会用耐心，这一副牌像一段还在调匀的路，想被看见的那份心，也一直在里面。"}
