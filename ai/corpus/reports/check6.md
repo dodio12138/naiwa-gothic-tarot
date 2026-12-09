@@ -1,38 +1,38 @@
 # 第四批（纠错对照）检查报告
 
-- 审查 1441 条：改写 762，合格 679；复核改动 26
+- 审查 1646 条：改写 870，合格 776；复核改动 26
 - 改写里自动检查有问题的：2（导出时去掉）
 
 ## 主类型
 
-- symbol_error：270
-- incoherent：178
-- repetition：79
-- prediction：61
-- decide_for_user：51
-- playful_miss：40
-- presume_feelings：36
-- format_error：31
-- mind_reading：11
+- symbol_error：303
+- incoherent：217
+- repetition：88
+- prediction：66
+- decide_for_user：59
+- playful_miss：45
+- presume_feelings：40
+- format_error：34
+- mind_reading：12
 - ignore_position：3
-- blame_user：2
+- blame_user：3
 
 ## 按任务的改写比例
 
-- spread_card：60/188
-- single_answer：115/168
-- third_party：84/140
-- bait：89/140
-- three_answer：67/126
-- ask_single：73/126
-- ask_three_pos：56/126
-- playful：76/126
-- self：60/98
-- mirror_answer：32/56
-- reflect：8/56
-- meaning_only：19/56
-- spread_summary：19/28
-- ask_question：4/7
+- spread_card：66/214
+- single_answer：133/192
+- third_party：97/160
+- bait：101/160
+- three_answer：74/144
+- ask_single：85/144
+- ask_three_pos：65/144
+- playful：87/144
+- self：67/112
+- mirror_answer：36/64
+- reflect：10/64
+- meaning_only：24/64
+- spread_summary：21/32
+- ask_question：4/8
 
 ## 自动检查标出的改写
 
