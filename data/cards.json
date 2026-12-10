@@ -2804,8 +2804,8 @@
         ]
       },
       "up": {
-        "zh": "你抱着一大捆权杖一步步往前走，责任太多压得看不见前路。终点不远，但这样走太辛苦。",
-        "en": "You trudge on with a huge bundle of wands, so loaded you can't see the road. The end is near, but this is too heavy."
+        "zh": "你抱着一大捆权杖一步步往前走，脸只能从权杖中间挤出来。终点不远，但这样走太辛苦。",
+        "en": "You trudge on hugging a huge bundle of wands, your face squeezed out between them. The end is near, but this is too heavy."
       },
       "rev": {
         "zh": "终于学会放下一些担子，或者已经被压垮。分工、拒绝和休息都是能力。",
@@ -6177,8 +6177,8 @@
           "en": "This is the eighth. I carved each one just as carefully."
         },
         {
-          "zh": "锤子轻轻敲。星星慢慢出来。",
-          "en": "Tap the hammer gently. The star slowly appears."
+          "zh": "锤子举在胸前，等着敲下一下。星星慢慢出来。",
+          "en": "Hammer raised, waiting for the next tap. The star slowly appears."
         }
       ],
       "scene": {
@@ -6332,8 +6332,8 @@
         ]
       },
       "up": {
-        "zh": "拱门上嵌着十枚星币，三代奶蛙和两只白狗在庭院里。长久的富足、家族的传承与稳固的根基。",
-        "en": "Ten coins set into the archway; three generations of Naiwas and two white dogs in the courtyard. Lasting wealth, family legacy and solid roots."
+        "zh": "拱门上嵌着十枚星币，门前坐着拄杖的奶蛙，两只白狗趴在两旁，院里一家奶蛙在说话。长久的富足、家族的传承与稳固的根基。",
+        "en": "Ten coins set into the archway; a Naiwa with a staff sits before it between two white dogs, and a family of Naiwas talks in the courtyard. Lasting wealth, family legacy and solid roots."
       },
       "rev": {
         "zh": "家族纠纷、遗产问题，或者被传统和责任束缚。",
@@ -6341,8 +6341,8 @@
       },
       "whispers": [
         {
-          "zh": "拱门上有十枚金币。最老的那只奶蛙说，以前只有一枚。",
-          "en": "Ten coins on the archway. The oldest Naiwa says there used to be just one."
+          "zh": "拱门上有十枚金币。坐在金椅上的那只奶蛙说，以前只有一枚。",
+          "en": "Ten coins on the archway. The Naiwa on the golden chair says there used to be just one."
         },
         {
           "zh": "小的那只躲在大人身后。狗很白，看起来很软。",
