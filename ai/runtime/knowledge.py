@@ -3,7 +3,7 @@
 数据来源
 - data/cards.json        78 张牌的站内牌义（所有牌都有）
 - data/spreads.json      牌阵与位置含义
-- ai/knowledge_base/     试点 7 张：与传统意象的对照、可见符号
+- ai/knowledge_base/     大牌：与传统意象的对照、可见符号；小牌：画面对照 imagery_compare_minor.json（56 张，2026-12-10 看图标注）
 - ai/semantic_framework/ 试点 7 张：命题、种子（低语）、追问树
 """
 import json
@@ -39,6 +39,8 @@ class Knowledge:
         vs = {a['card_id']: a for a in _read('data/visual_symbols.json')['artworks']}
         self.symbols = {cid: {s['id']: s for s in vs[cid]['visual_symbols']} for cid in vs}
         self.naiwa_kept = {cid: c['naiwa_kept'] for cid, c in _read('ai/knowledge_base/imagery_compare_pilot.json')['cards'].items()}
+        mc = os.path.join(ROOT, 'ai/knowledge_base/imagery_compare_minor.json')   # 小牌：只有画面对照，没有命题 / 低语等语义层
+        self.minor_compare = _read('ai/knowledge_base/imagery_compare_minor.json')['cards'] if os.path.exists(mc) else {}
         sf = 'ai/semantic_framework/'
         self.props = [p for p in _read(sf + 'propositions_pilot.json')['propositions'] if p['review_status'] == 'reviewed']
         self.seeds = [s for s in _read(sf + 'seeds_pilot.json')['seeds'] if s['review_status'] == 'reviewed']
@@ -68,6 +70,11 @@ class Knowledge:
             'facets': {k: v[lang] for k, v in c['facets'][o].items()},
             'enhanced': card_id in self.kb,   # 是否属于语义增强的试点牌
         }
+        mc = self.minor_compare.get(card_id)
+        if mc:
+            ctx['visible_traditional'] = [t['zh'] for t in mc['traditional'] if t['status'] != 'absent']
+            ctx['naiwa_specific'] = [x['zh'] for x in mc['naiwa_kept']]
+            ctx['traditional_not_in_picture'] = [t['zh'] for t in mc['traditional'] if t['status'] == 'absent']
         kb = self.kb.get(card_id)
         if kb:
             # 画面用传统意象的名称（来自对照表），不用牌面标注里带哥特修饰的描述
