@@ -1,6 +1,6 @@
 """最小闭环：抽牌结果 → 检索与规则 → 结构化状态 → 选动作 → 受状态约束的生成 → 输出检查。
 
-对应 v0.6 第 9.7 节的运行顺序。模型用本地 Ollama（默认 naiwa-v3-dpo:1.7b，2026-12-09 验收后采用；未微调的基线是 qwen3:1.7b），只负责写一段话；
+对应 v0.6 第 9.7 节的运行顺序。模型用本地 Ollama（默认 naiwa-v3-dpo2b:1.7b，2026-12-10 验收后采用；未微调的基线是 qwen3:1.7b），只负责写一段话；
 危机转向与结束是程序直接给出的固定话术，不经过模型。
 """
 import json
@@ -13,7 +13,7 @@ from knowledge import Knowledge
 from policy import about_other, decide, violations
 
 OLLAMA = 'http://localhost:11434/api/chat'
-DEFAULT_MODEL = 'naiwa-v3-dpo:1.7b'   # 当前采用的版本，验收见 ai/eval/README.md「第三版验收」
+DEFAULT_MODEL = 'naiwa-v3-dpo2b:1.7b'   # 当前采用的版本，验收见 ai/eval/README.md「v3-dpo2b 验收」
 # 生成参数：默认值；做实验时可用环境变量 NAIWA_GEN='{"repeat_penalty": 1.1}' 覆盖
 GEN = {'temperature': 0.6, 'top_p': 0.9}
 GEN.update(json.loads(os.environ.get('NAIWA_GEN', '{}')))

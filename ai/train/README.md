@@ -51,7 +51,7 @@ python3 ai/train/eval_corpus.py qwen3:1.7b naiwa-sft:1.7b
 - 笔记本第三版（双卡 T4、半轮存断点）：监督 2 轮 1160 步，验证损失 1.675 → 1.551 → 1.504；接偏好训练 100 步，验证损失 0.558 → 0.517。共 7.3 小时。
 - 两个候选：`naiwa-v3-sft:1.7b`、`naiwa-v3-dpo:1.7b`（q8_0，各 1.83 GB）。验收见 `ai/eval/README.md`「第三版验收」，采用 v3-dpo。
 
-## 第四次训练（已训完，待定是否采用）：在 v3-dpo 上补一轮偏好训练（v3-dpo2 → v3-dpo2b）
+## 第四次训练（2026-12-10，采用 v3-dpo2b）：在 v3-dpo 上补一轮偏好训练（v3-dpo2 → v3-dpo2b）
 数据是第四批纠错对照（`ai/corpus/README.md`「第四批」）：v3-dpo 自己在新输入上的回答 vs 审查后的最小改写，1,177 对。只在 v3-dpo 上补 DPO，不全量重训——被否掉的回答正是 v3-dpo 的输出，直接在它上面训最对症，也只要约 2 小时。
 
 1. 先跑冒烟测试 `kaggle_dpo2_qwen3_smoke.ipynb`（约 15～20 分钟），再跑正式的 `kaggle_dpo2_qwen3.ipynb`。都要在右侧 **Add Input → Notebook Output** 挂上第三版训练笔记本跑完的那个版本（要用里面的 `sft_adapter/`、`dpo_adapter/`），GPU T4 x2，Internet 打开，Save & Run All。
