@@ -2061,13 +2061,13 @@
           "en": "This stick is sprouting. I'd like to sprout too, but I only know how to stare."
         },
         {
-          "zh": "光里伸出一只手，递给我一根木棍。我收下了。",
-          "en": "A hand reached out of the light and gave me a stick. I took it."
+          "zh": "光里伸出一只手，递给我一根木棍。我伸手去接。",
+          "en": "A hand came out of the light, holding out a stick to me. I reached for it."
         }
       ],
       "scene": {
-        "zh": "清晨的光从云里伸出一只金色的手，握着一根正在发芽的权杖；奶蛙站在山坡上仰头看着，远处的城堡还在晨雾里。",
-        "en": "A golden hand of morning light reaches from the clouds, holding a wand that is sprouting fresh leaves; Naiwa looks up from a hillside, a castle still in the mist beyond."
+        "zh": "清晨的光从云里伸出一只金色的手，握着一根正在发芽的权杖；奶蛙站在山坡上伸手去够，远处的城堡还在晨雾里。",
+        "en": "A golden hand of morning light reaches from the clouds, holding a wand that is sprouting fresh leaves; Naiwa reaches up for it from a hillside, a castle still in the mist beyond."
       },
       "origin": {
         "zh": "韦特牌中，一只手从云中伸出，握着长出新叶的木杖，下方是河流、山丘与城堡。王牌代表一个花色力量最纯粹的源头——权杖的源头是火：意志、创造与生命力。",
@@ -2132,8 +2132,8 @@
         ]
       },
       "up": {
-        "zh": "你站在城墙上看着更大的世界。机会在远方，现在是规划路线、决定要不要出发的时候。",
-        "en": "You stand on the battlements looking at a wider world. Opportunity lies far off; now is the time to plan the route and decide whether to go."
+        "zh": "你站在城墙上，手里捧着整个世界，远处还有更大的天地。机会在远方，现在是规划路线、决定要不要出发的时候。",
+        "en": "You stand on the battlements with the world in your hands and a wider one stretching beyond. Opportunity lies far off; now is the time to plan the route and decide whether to go."
       },
       "rev": {
         "zh": "害怕离开熟悉的地方，或计划做了一半就停住。舒适区很安全，但也很小。",
@@ -2145,13 +2145,13 @@
           "en": "I'm holding a globe. I don't know where home is on it."
         },
         {
-          "zh": "一根权杖钉在墙上，一根在我手里。我在想要不要再拿一根。",
+          "zh": "一根权杖扣在墙上，一根在我手里。我在想要不要再拿一根。",
           "en": "One wand is fixed to the wall, one is in my hand. I'm wondering whether to take another."
         }
       ],
       "scene": {
-        "zh": "阳光明亮的城墙上，奶蛙一手捧着小地球仪、一手扶着权杖，眺望海湾与远方的海岸线；另一根权杖固定在墙边。",
-        "en": "On a sunny battlement Naiwa holds a small globe in one hand and a wand in the other, gazing over a bay toward a distant coast; a second wand is fixed to the wall."
+        "zh": "阳光明亮的城墙上，奶蛙一手捧着小地球仪、一手扶着权杖，面朝前方，身后右侧是海湾与远方的海岸线；另一根权杖固定在墙边。",
+        "en": "On a sunny battlement Naiwa holds a small globe in one hand and a wand in the other, facing forward, a bay and distant coast behind it; a second wand is fixed to the wall."
       },
       "origin": {
         "zh": "传统画面中，一位领主站在城垛上，手持地球仪远眺大海，一根权杖固定在墙上，墙上还刻有玫瑰与百合交叉的纹章。它讲的是已经拥有一些成果之后，对更大世界的渴望与筹划。",
@@ -2234,8 +2234,8 @@
         }
       ],
       "scene": {
-        "zh": "金色午后，奶蛙站在悬崖边三根发芽的权杖之间，背对我们望着海上远去的小帆船。",
-        "en": "In the golden afternoon Naiwa stands among three sprouting wands at a cliff edge, watching small sailboats head out across the sea."
+        "zh": "金色的傍晚，奶蛙站在悬崖边三根发芽的权杖之间，背对我们望着海上远去的小帆船。",
+        "en": "In the golden evening Naiwa stands among three sprouting wands at a cliff edge, watching small sailboats head out across the sea."
       },
       "origin": {
         "zh": "韦特牌中，一个人背对观者站在山崖上，身边三根权杖插地，望着海上航行的船只。这是第一次收获之后的展望：贸易、远行与更大的格局。",
@@ -2477,8 +2477,8 @@
       },
       "whispers": [
         {
-          "zh": "他们在为我欢呼。我挥了挥手。手很短，他们可能没看到。",
-          "en": "They're cheering for me. I waved. My arm is short; they might not have seen."
+          "zh": "他们在为我欢呼。我把权杖举高了。手很短，他们可能没看到。",
+          "en": "They're cheering for me. I raised my wand. My arm is short; they might not have seen."
         },
         {
           "zh": "桂冠有点扎。但胜利就是这样的。",
@@ -2486,8 +2486,8 @@
         }
       ],
       "scene": {
-        "zh": "夕阳洒满哥特小镇的街道，奶蛙戴着桂冠骑着小白马走过，手里的权杖顶端挂着花环，人群里另有五根发芽的权杖高高举起，四周是欢呼声和飘落的花瓣。",
-        "en": "Sunset fills a gothic town street as Naiwa rides a white pony wearing a laurel wreath, a garland atop its wand, while the cheering crowd raises five more sprouting wands amid falling petals."
+        "zh": "夕阳洒满哥特小镇的街道，奶蛙戴着桂冠骑着小白马走过，手里的权杖顶端弯成一圈月桂环，人群里另有五根发芽的权杖高高举起，四周是欢呼声和飘落的花瓣。",
+        "en": "Sunset fills a gothic town street as Naiwa, wearing a laurel wreath, rides a white pony and holds up a wand whose tip curls into a laurel ring, while the cheering crowd raises five more sprouting wands amid falling petals."
       },
       "origin": {
         "zh": "传统画面中，一位骑士头戴桂冠骑马穿过人群，手中权杖也挂着桂冠，周围的人举杖欢呼。它是公开的胜利与荣誉，也提醒人们：掌声来自他人。",
@@ -2729,8 +2729,8 @@
       },
       "whispers": [
         {
-          "zh": "我头上贴了一块创可贴。不是很疼，只是想让你看见。",
-          "en": "There's a plaster on my head. It doesn't hurt much — I just wanted you to see it."
+          "zh": "我额头上贴了一块纱布。不是很疼，只是想让你看见。",
+          "en": "There's a patch of gauze on my forehead. It doesn't hurt much — I just wanted you to see it."
         },
         {
           "zh": "身后有八根权杖。它们是栅栏，也是我的朋友。",
@@ -2897,8 +2897,8 @@
       },
       "whispers": [
         {
-          "zh": "我在看这根棍子发芽。它长了一片新叶子。我记下来了。",
-          "en": "I'm watching this stick sprout. It grew a new leaf. I wrote it down."
+          "zh": "我拄着的这根棍子在发芽。它长了一片新叶子。我记下来了。",
+          "en": "This stick I'm holding is sprouting. It grew a new leaf. I wrote it down."
         },
         {
           "zh": "帽子上的羽毛是我捡的。它让我看起来很有学问。",
@@ -2906,8 +2906,8 @@
         }
       ],
       "scene": {
-        "zh": "炎热的沙漠废墟中，奶蛙戴着插羽毛的小帽、披着红色短斗篷，双手捧着一根发芽的权杖，认真研究它的新叶。",
-        "en": "In sun-baked desert ruins Naiwa wears a feathered cap and a short red cape, holding a sprouting wand and studying its new leaves intently."
+        "zh": "炎热的沙漠废墟中，奶蛙戴着插羽毛的小帽、披着红色短斗篷，双手握着一根拄在地上的发芽权杖，目光望向前方。",
+        "en": "In sun-baked desert ruins Naiwa wears a feathered cap and a short red cape, gripping a sprouting wand that rests on the step, gazing ahead."
       },
       "origin": {
         "zh": "韦特牌中，一位年轻人站在沙漠里凝视手中的权杖，衣服上绣着火蜥蜴。侍从是花色的「学徒」，带来消息与新的开端，权杖侍从热情、冲动、充满好奇。",
@@ -3149,8 +3149,8 @@
       },
       "whispers": [
         {
-          "zh": "我在看远方。远方也在看我。我们互相都没说话。",
-          "en": "I'm looking into the distance. The distance looks back. Neither of us speaks."
+          "zh": "我看着前面。前面也看着我。我们互相都没说话。",
+          "en": "I'm looking straight ahead. Whatever's ahead looks back at me. Neither of us speaks."
         },
         {
           "zh": "王座上刻着火蜥蜴。它们比我还严肃。",
@@ -3158,8 +3158,8 @@
         }
       ],
       "scene": {
-        "zh": "夕阳从敞开的拱门灌进来，奶蛙戴着火焰形小金冠、披着深红斗篷，坐在刻着狮子与火蜥蜴的高座上，手握开花的权杖眺望远方。",
-        "en": "Sunset pours through an open arch as Naiwa, in a flame-shaped crown and deep crimson cape, sits on a high throne carved with lions and salamanders, holding a flowering wand and gazing afar."
+        "zh": "夕阳从敞开的拱门灌进来，奶蛙戴着火焰形小金冠、披着深红斗篷，坐在刻着狮子与火蜥蜴的高座上，手握开花的权杖平视前方。",
+        "en": "Sunset pours through an open arch as Naiwa, in a flame-shaped crown and deep crimson cape, sits on a high throne carved with lions and salamanders, holding a flowering wand, looking straight ahead."
       },
       "origin": {
         "zh": "韦特牌中，国王坐在饰有狮子与火蜥蜴的王座上，手持发芽的权杖，脚边还有一只小火蜥蜴。国王代表花色力量的外在掌控；权杖国王是有远见的开创者与领导者。",
@@ -3237,13 +3237,13 @@
           "en": "Water keeps pouring out of the cup. I didn't turn off the tap — there isn't one."
         },
         {
-          "zh": "我坐在池边。荷花开了。我的心也开了一点点。",
-          "en": "I'm sitting by the pond. The lotus opened. So did my heart, a little."
+          "zh": "我坐在池边。睡莲开了。我的心也开了一点点。",
+          "en": "I'm sitting by the pond. The water lilies opened. So did my heart, a little."
         }
       ],
       "scene": {
-        "zh": "粉金色的晨光里，一只光做的手从云中递出圣杯，五道水流落入开满睡莲的池塘，奶蛙坐在池边仰头看着。",
-        "en": "In pink-gold dawn light a hand of light offers a chalice from the clouds; five streams fall into a pond of water lilies as Naiwa watches from the edge."
+        "zh": "粉金色的晨光里，一只光做的手从云中递出圣杯，五道水流落入开满睡莲的池塘，奶蛙坐在池边望着。",
+        "en": "In pink-gold dawn light a hand of light offers a chalice from the clouds; five streams fall into a pond of water lilies as Naiwa sits watching at the edge."
       },
       "origin": {
         "zh": "韦特牌中，一只手从云中托出圣杯，一只白鸽衔着圣饼降入杯中，五道水流落入开满睡莲的池塘。它是水元素之根：爱、情感、直觉与灵性的满溢。",
@@ -3317,8 +3317,8 @@
       },
       "whispers": [
         {
-          "zh": "我们交换了杯子。里面的水一样多。这很公平。",
-          "en": "We swapped cups. Same amount of water in each. Very fair."
+          "zh": "我们把杯子凑到一起。两只杯子一样亮。这很公平。",
+          "en": "We brought our cups together. Both glow the same. Very fair."
         },
         {
           "zh": "头上有一只会发光的狮子。它在祝福我们，或者在看热闹。",
@@ -3326,8 +3326,8 @@
         }
       ],
       "scene": {
-        "zh": "薄雾的清晨湖畔花园里，两只奶蛙面对面交换圣杯，头顶浮着一颗光做的带翼狮首和两条交缠的丝带。",
-        "en": "In a misty morning lakeside garden two Naiwas exchange chalices, a winged lion's head of light and two entwined ribbons floating above."
+        "zh": "薄雾的清晨湖畔花园里，两只奶蛙面对面举杯相对，头顶浮着一颗光做的带翼狮首和两条交缠的丝带。",
+        "en": "In a misty morning lakeside garden two Naiwas hold their chalices out to each other, a winged lion's head of light and two entwined ribbons floating above."
       },
       "origin": {
         "zh": "传统画面中，一男一女交换圣杯，上方是赫尔墨斯双蛇杖与带翼狮首。它是圣杯花色里的「恋人」：两颗心的相遇、和解与盟约。",
@@ -3401,8 +3401,8 @@
       },
       "whispers": [
         {
-          "zh": "我们三个碰杯了。叮。这是我听过最好听的声音。",
-          "en": "The three of us clinked cups. Ding. Best sound I've ever heard."
+          "zh": "我们碰杯了。叮。这是我听过最好听的声音。",
+          "en": "We clinked cups. Ding. Best sound I've ever heard."
         },
         {
           "zh": "南瓜和葡萄是我们带来的。不是偷的。",
@@ -3410,8 +3410,8 @@
         }
       ],
       "scene": {
-        "zh": "温暖的丰收午后，三只奶蛙站在喷泉边的花园里举杯相碰，脚边堆着葡萄、南瓜和百合。",
-        "en": "On a warm harvest afternoon three Naiwas clink chalices in a garden by a fountain, grapes, pumpkins and lilies at their feet."
+        "zh": "温暖的丰收傍晚，三只奶蛙站在喷泉边的花园里举杯相碰，脚边堆着葡萄、南瓜和百合。",
+        "en": "On a warm harvest evening three Naiwas clink chalices in a garden by a fountain, grapes, pumpkins and lilies at their feet."
       },
       "origin": {
         "zh": "韦特牌中，三位女子在丰收的田野上举杯起舞，脚下是南瓜与葡萄。它是情谊、团聚与共同庆祝的牌，常被看作「三女神」或姐妹情谊的象征。",
@@ -3560,8 +3560,8 @@
         ]
       },
       "up": {
-        "zh": "三只杯子倒了，你只顾看着洒掉的部分。悲伤是真实的，但身后还有两只杯子立着。",
-        "en": "Three cups have spilled and you only see the loss. The grief is real — but two cups still stand behind you."
+        "zh": "三只杯子倒了，你只顾看着洒掉的部分。悲伤是真实的，但旁边还有两只杯子立着。",
+        "en": "Three cups have spilled and you only see the loss. The grief is real — but two cups still stand beside you."
       },
       "rev": {
         "zh": "慢慢从失落中走出来，开始接受、原谅，转身看向还剩下的。",
@@ -3573,13 +3573,13 @@
           "en": "Three cups fell over. The water ran into the river. The river didn't say thank you."
         },
         {
-          "zh": "我披着斗篷站了很久。后面还有两个杯子，我等一下再回头。",
-          "en": "I've stood here in my cloak a long time. There are two cups behind me; I'll turn around later."
+          "zh": "我披着斗篷站了很久。旁边还有两个杯子，我等一下再去看。",
+          "en": "I've stood here in my cloak a long time. There are two cups beside me; I'll look at them later."
         }
       ],
       "scene": {
-        "zh": "阴凉的灰绿色清晨，披着深灰斗篷的奶蛙站在雾气弥漫的河边，低头看着三只倒下流水的圣杯，身后还立着两只，石桥通向对岸的小城堡。",
-        "en": "On a cool grey-green morning Naiwa in a dark hooded cloak stands by a misty river, looking down at three spilled cups; two still stand behind it, and a stone bridge leads to a castle."
+        "zh": "阴凉的灰绿色清晨，披着深灰斗篷的奶蛙站在雾气弥漫的河边，垂眼看着三只倒下流水的圣杯，身旁河边石上还立着两只，石桥横跨河面，远山上是一座城堡。",
+        "en": "On a cool grey-green morning Naiwa in a dark hooded cloak stands by a misty river, eyes lowered to three spilled cups; two still stand beside it on a riverside rock, and a stone bridge spans the river below a hilltop castle."
       },
       "origin": {
         "zh": "韦特牌中，一个披黑斗篷的人低头哀悼三只倒下的杯子，身后两只杯子完好，远处一座桥通向城堡。它是失落与悔恨，也暗示着转身后的出路。",
@@ -3662,8 +3662,8 @@
         }
       ],
       "scene": {
-        "zh": "阳光温暖的古堡庭院开满鲜花，一只小奶蛙把装满白色小星花的圣杯递给另一只奶蛙，台阶上还摆着四只插着花的杯子。",
-        "en": "In a sunny old castle courtyard full of flowers, a small Naiwa hands a chalice of white star-flowers to another Naiwa; four more cups of flowers sit on the steps."
+        "zh": "阳光温暖的古堡庭院开满鲜花，一只小奶蛙把插满白百合的圣杯递给另一只奶蛙，台阶和喷泉旁还摆着五只插着花的杯子。",
+        "en": "In a sunny old castle courtyard full of flowers, a small Naiwa hands a chalice of white lilies to another Naiwa; five more cups of flowers sit on the steps and by the fountain."
       },
       "origin": {
         "zh": "传统画面中，一个孩子把插着白花的杯子递给另一个更小的孩子，背景是古老的庭院。它关于童年、怀旧、单纯的给予，也常指故人重逢。",
@@ -3825,13 +3825,13 @@
           "en": "I stacked the cups neatly before leaving. Even leaving should be tidy."
         },
         {
-          "zh": "我回头看了一眼。只看一眼。然后继续走。",
-          "en": "I glanced back once. Just once. Then kept walking."
+          "zh": "我没有回头。只侧了一下头。然后继续走。",
+          "en": "I didn't look back. Just tilted my head. Then kept walking."
         }
       ],
       "scene": {
-        "zh": "深蓝的夜里，残缺的弦月被日食的阴影遮住一角，奶蛙披着短斗篷拄着手杖沿岩石海岸走向雾中的群山，身后岩石上整齐码着八只圣杯。",
-        "en": "In deep blue night beneath a crescent moon half-shadowed by an eclipse, Naiwa in a short cloak walks with a staff along a rocky shore toward misty mountains, eight cups stacked neatly behind it."
+        "zh": "深蓝的夜里，日食般的月亮被黑影遮去大半，只剩一弯亮边，奶蛙披着短斗篷拄着手杖沿湖边岩石小路走向雾中的群山，身后岩石上整齐码着八只圣杯。",
+        "en": "In deep blue night beneath an eclipsed moon with only a thin bright rim left, Naiwa in a short cloak walks with a staff along a rocky lakeside path toward misty mountains, eight cups stacked neatly behind it."
       },
       "origin": {
         "zh": "传统画面中，一个披红斗篷的人在月夜背对八只叠放的杯子，拄杖走向荒凉的山中，天上是月蚀般的月亮。它是主动的离开：放下已经不再滋养你的东西，去追寻意义。",
@@ -3909,13 +3909,13 @@
           "en": "All nine cups are mine. I don't plan to share any."
         },
         {
-          "zh": "我抱着手坐着。这是一种很满足的姿势。",
-          "en": "I'm sitting with my arms folded. It's a very satisfied pose."
+          "zh": "我把手叠在肚子上坐着。这是一种很满足的姿势。",
+          "en": "I'm sitting with my hands stacked on my belly. It's a very satisfied pose."
         }
       ],
       "scene": {
         "zh": "温暖的傍晚金光下，奶蛙心满意足地坐在长椅上，短手交叠在肚子上，面前铺着深蓝桌布的弧形长桌上排着九只圣杯，后面是花园喷泉。",
-        "en": "In warm golden evening light Naiwa sits contentedly on a bench, arms folded over its belly, nine chalices arranged on a curved blue-draped table, a garden fountain behind."
+        "en": "In warm golden evening light Naiwa sits contentedly on a bench, hands folded on its belly, nine chalices arranged on a curved blue-draped table, a garden fountain behind."
       },
       "origin": {
         "zh": "韦特牌中，一个体态丰满的人双臂抱胸坐着，身后弧形桌上排列着九只杯子，神情满足。它常被称为「愿望牌」，代表物质与情感上的满足和惬意。",
@@ -3980,8 +3980,8 @@
         ]
       },
       "up": {
-        "zh": "彩虹上挂着十只杯子，一家人在河边欢欣起舞。情感上的圆满与长久的幸福。",
-        "en": "Ten cups arc across a rainbow while a family dances by the river. Emotional fulfilment and lasting happiness."
+        "zh": "彩虹上挂着十只杯子，一家人在河边举手欢庆，两个小的在跳舞。情感上的圆满与长久的幸福。",
+        "en": "Ten cups arc across a rainbow while a family celebrates by the river, the little ones dancing. Emotional fulfilment and lasting happiness."
       },
       "rev": {
         "zh": "家庭不和、价值观冲突，或对「完美家庭」的期待太高。",
@@ -4073,8 +4073,8 @@
       },
       "whispers": [
         {
-          "zh": "杯子里有一条鱼。它看着我，我看着它。我们都没有表情。",
-          "en": "There's a fish in my cup. It looks at me, I look at it. Neither of us has an expression."
+          "zh": "杯子里有一条鱼。它看着我，我看着前面。我们都没有表情。",
+          "en": "There's a fish in my cup. It looks at me; I look straight ahead. Neither of us has an expression."
         },
         {
           "zh": "帽子上的百合是我自己插的。海风把它吹歪了。",
@@ -4148,8 +4148,8 @@
         ]
       },
       "up": {
-        "zh": "骑士捧着杯子缓缓渡河而来，带来浪漫的邀请或一个由心出发的提议。跟着感觉走。",
-        "en": "The knight crosses the river slowly, cup held forward — a romantic invitation or a heartfelt proposal. Follow your feelings."
+        "zh": "骑士把杯子捧在胸前，缓缓渡河而来，带来浪漫的邀请或一个由心出发的提议。跟着感觉走。",
+        "en": "The knight crosses the river slowly, cup held to his chest — a romantic invitation or a heartfelt proposal. Follow your feelings."
       },
       "rev": {
         "zh": "甜言蜜语不可靠，或情绪化、不切实际的追求。",
@@ -4166,8 +4166,8 @@
         }
       ],
       "scene": {
-        "zh": "朦胧的上午金银色光里，奶蛙穿着银甲、头盔上有小翅膀，骑着白马缓缓渡过浅河，双手向前捧着一只圣杯，两岸垂柳和百合。",
-        "en": "In hazy gold-silver morning light Naiwa in silver armour and a winged helmet rides a white horse across a shallow river, holding a chalice forward, willows and lilies on the banks."
+        "zh": "朦胧的上午金银色光里，奶蛙穿着银甲、头盔上有小翅膀，骑着白马缓缓渡过浅河，双手把一只圣杯捧在胸前，两岸垂柳和百合。",
+        "en": "In hazy gold-silver morning light Naiwa in silver armour and a winged helmet rides a white horse across a shallow river, holding a chalice to its chest, willows and lilies on the banks."
       },
       "origin": {
         "zh": "韦特牌中，骑士戴着有翼头盔，骑着白马缓步前进，手中捧杯如同献礼。与其他骑士的冲锋不同，他代表温柔的追求、浪漫的邀请与理想主义。",
@@ -4232,8 +4232,8 @@
         ]
       },
       "up": {
-        "zh": "她坐在海边凝视着一只带盖的圣杯，读得懂别人没说出口的情绪。用共情和直觉去照顾人，也照顾自己。",
-        "en": "She sits by the sea gazing into a lidded cup, reading emotions no one has voiced. Care for others with empathy and intuition — and care for yourself."
+        "zh": "她坐在海边，手捧一只掀开盖的圣杯，读得懂别人没说出口的情绪。用共情和直觉去照顾人，也照顾自己。",
+        "en": "She sits by the sea holding a cup with its lid lifted, reading emotions no one has voiced. Care for others with empathy and intuition — and care for yourself."
       },
       "rev": {
         "zh": "情绪被别人带着走，过度付出，或者把感受藏得太深。",
@@ -4241,8 +4241,8 @@
       },
       "whispers": [
         {
-          "zh": "这个杯子有盖子。我不打开，我只是看着它。这就是直觉。",
-          "en": "This cup has a lid. I don't open it, I just look at it. That's intuition."
+          "zh": "这个杯子有盖子。我掀开了，但没往里看。这就是直觉。",
+          "en": "This cup has a lid. I lifted it, but I didn't look inside. That's intuition."
         },
         {
           "zh": "浪花碰到我的脚。凉的。我没有动。",
@@ -4250,8 +4250,8 @@
         }
       ],
       "scene": {
-        "zh": "柔和的银色阴天下，奶蛙戴着珍珠小冠、披着海蓝斗篷，坐在刻着贝壳与小海兽的石座上，双手捧着一只精致的带盖圣杯静静凝视，浪花拍着脚边的鹅卵石。",
-        "en": "Under soft silver overcast light Naiwa, in a pearl crown and sea-blue cape, sits on a stone throne carved with shells and sea creatures, gazing into an ornate lidded cup while waves wash the pebbles at its feet."
+        "zh": "柔和的银色阴天下，奶蛙戴着珍珠小冠、披着海蓝斗篷，坐在刻着贝壳与小海兽的石座上，一手捧着精致的圣杯、一手掀开杯盖，静静望着前方，海水漫过脚边的礁石和贝壳。",
+        "en": "Under soft silver overcast light Naiwa, in a pearl crown and sea-blue cape, sits on a stone throne carved with shells and sea creatures, holding an ornate cup with its lid raised, looking ahead while the sea washes over the rocks and shells at its feet."
       },
       "origin": {
         "zh": "传统画面中，王后坐在海边贝壳装饰的王座上，凝视一只饰有天使的带盖圣杯——那是全套牌里唯一有盖的杯子。她是情感与直觉的掌握者，深情、包容又神秘。",
@@ -4316,8 +4316,8 @@
         ]
       },
       "up": {
-        "zh": "王座漂在汹涌的海上，他却平静地坐着。情绪成熟的人能感受一切，又不被淹没。",
-        "en": "The throne floats on a rough sea, yet he sits calmly. Emotional maturity means feeling everything without being drowned."
+        "zh": "王座立在汹涌的海里，他却平静地坐着。情绪成熟的人能感受一切，又不被淹没。",
+        "en": "The throne stands in a rough sea, yet he sits calmly. Emotional maturity means feeling everything without being drowned."
       },
       "rev": {
         "zh": "压抑情绪、冷漠疏离，或者表面平静内心翻涌。",
@@ -4325,8 +4325,8 @@
       },
       "whispers": [
         {
-          "zh": "我的王座漂在海上。船晃，我不晃。",
-          "en": "My throne floats on the sea. The ship rocks; I don't."
+          "zh": "我的王座立在海里。船晃，我不晃。",
+          "en": "My throne stands in the sea. The ship rocks; I don't."
         },
         {
           "zh": "旁边跳起一条鱼。它在问我还好吗。我说还好。",
@@ -4334,8 +4334,8 @@
         }
       ],
       "scene": {
-        "zh": "暴风雨中透出几缕阳光，奶蛙戴着小金冠、穿深蓝长袍，平静地坐在漂浮于翻滚海面的石座上，一手圣杯一手短杖，一侧银鱼跃出水面，另一侧帆船在浪里起伏。",
-        "en": "Under stormy skies with breaks of sun, Naiwa in a small crown and deep blue robe sits calmly on a stone throne floating on rolling waves, holding a cup and a short sceptre; a silver fish leaps on one side, a ship rides the swell on the other."
+        "zh": "暴风雨中透出几缕阳光，奶蛙戴着小金冠、披深蓝斗篷，平静地坐在立于翻滚海浪中的石座上，一手圣杯一手短杖，一侧银鱼跃出水面，另一侧帆船在浪里起伏。",
+        "en": "Under stormy skies with breaks of sun, Naiwa in a small crown and deep blue cape sits calmly on a stone throne standing in rolling waves, holding a cup and a short sceptre; a silver fish leaps on one side, a ship rides the swell on the other."
       },
       "origin": {
         "zh": "韦特牌中，国王的王座漂浮在波涛汹涌的海面上，他一手持杯一手持杖，身旁跃出一条鱼，远处有船。他代表在情感风浪中保持平衡的成熟与慈悲。",
@@ -4400,8 +4400,8 @@
         ]
       },
       "up": {
-        "zh": "一把剑劈开云层，思路突然清晰。真相、决断和新的想法像一道光，帮你斩断混乱。",
-        "en": "A sword cuts through the clouds and your mind clears. Truth, decisiveness and a new idea slice through confusion like light."
+        "zh": "一把剑从云里伸下来，思路突然清晰。真相、决断和新的想法像一道光，帮你斩断混乱。",
+        "en": "A sword reaches down from the clouds and your mind clears. Truth, decisiveness and a new idea slice through confusion like light."
       },
       "rev": {
         "zh": "想法混乱、判断失准，或者用尖锐的言语伤了人。",
@@ -4413,13 +4413,13 @@
           "en": "There's a laurel on the sword's tip. When it falls, I'll catch it."
         },
         {
-          "zh": "风很大。羽毛都飞走了，我的想法也清楚了。",
-          "en": "The wind is strong. The feathers blew away, and my thoughts cleared."
+          "zh": "风很大。羽毛在身边乱飞，我的想法反而清楚了。",
+          "en": "The wind is strong. Feathers fly all around me, and still my thoughts are clear."
         }
       ],
       "scene": {
-        "zh": "冷灰色的天光与疾风中，一只光做的手从明亮的云里伸出，握着一把剑尖挂着金色桂冠的银剑；奶蛙站在嶙峋的山岩上仰头看着，白羽在风里飞。",
-        "en": "In cold grey light and racing wind a hand of light from a bright cloud holds a silver sword crowned with a golden laurel; Naiwa looks up from jagged crags as white feathers blow past."
+        "zh": "冷灰色的天光与疾风中，一只光做的手从明亮的云里伸出，握着一把剑尖挂着金色桂冠的银剑；奶蛙站在嶙峋的山岩上抬眼望着，白羽在风里飞。",
+        "en": "In cold grey light and racing wind a hand of light from a bright cloud holds a silver sword crowned with a golden laurel; Naiwa gazes toward it from jagged crags as white feathers swirl."
       },
       "origin": {
         "zh": "韦特牌中，一只手从云中握着直立的剑，剑尖戴着王冠，王冠上垂下橄榄枝与棕榈叶，下方是荒凉的山峰。它是风元素之根：理性、真相与决断的力量。",
@@ -4502,8 +4502,8 @@
         }
       ],
       "scene": {
-        "zh": "平静的蓝色月夜，奶蛙坐在海边石凳上，闭着眼睛，双手交叉握着两把长剑护在胸前，身后平静的海面上立着几块礁石。",
-        "en": "On a calm blue moonlit night Naiwa sits on a stone bench by the sea, eyes closed, two long swords crossed over its chest, rocks rising from the still water behind."
+        "zh": "平静的蓝色月夜，奶蛙坐在海边石凳上，闭着眼睛，双手各握一把长剑，剑身在胸前交叉成X，身后平静的海面上立着几块礁石。",
+        "en": "On a calm blue moonlit night Naiwa sits on a stone bench by the sea, eyes closed, a long sword in each hand, the blades crossed over its chest, rocks rising from the still water behind."
       },
       "origin": {
         "zh": "传统画面中，一位蒙眼女子坐在海边，双手交叉持剑于胸前，背后是礁石与新月。它代表僵持与回避：用不看来保持平衡，却也因此无法前进。",
@@ -4586,8 +4586,8 @@
         }
       ],
       "scene": {
-        "zh": "冷灰色的雨天，一颗石雕般的深红色心悬在乌云前，被三把银剑干净地穿过；奶蛙撑着一把小黑伞站在雨里，平静地抬头看着。",
-        "en": "On a cold grey rainy day a carved crimson stone heart hangs before dark clouds, cleanly pierced by three silver swords; Naiwa stands in the rain under a small black umbrella, looking up calmly."
+        "zh": "冷灰色的雨天，一颗石雕般的深红色心悬在乌云前，被三把银剑刺入；奶蛙撑着一把小黑伞站在雨里，平静地抬眼望着。",
+        "en": "On a cold grey rainy day a carved crimson stone heart hangs before dark clouds, pierced by three silver swords; Naiwa stands in the rain under a small black umbrella, gazing up at it calmly."
       },
       "origin": {
         "zh": "韦特牌中，一颗红心被三把剑刺穿，背景是灰色的暴雨云。它是塔罗中最直白的悲伤：心碎、背叛、失去，也代表痛过之后的清醒。",
@@ -4736,8 +4736,8 @@
         ]
       },
       "up": {
-        "zh": "你赢了，收起了别人的剑，但对方垂头离开。这样的胜利值得吗？有时候赢了争吵，却输了关系。",
-        "en": "You won and gathered the swords, but the others walk off dejected. Was it worth it? Sometimes you win the argument and lose the relationship."
+        "zh": "你赢了，收起了别人的剑，但对方转身离开。这样的胜利值得吗？有时候赢了争吵，却输了关系。",
+        "en": "You won and gathered the swords, but the others walk away. Was it worth it? Sometimes you win the argument and lose the relationship."
       },
       "rev": {
         "zh": "争执平息，愿意和解；或者终于承认自己也有错。",
@@ -4749,13 +4749,13 @@
           "en": "I took three swords. They left. The sea wind is cold."
         },
         {
-          "zh": "我回头看了看他们。我也不知道我赢了什么。",
-          "en": "I looked back at them. I'm not sure what I won."
+          "zh": "我看了看他们。我也不知道我赢了什么。",
+          "en": "I looked over at them. I'm not sure what I won."
         }
       ],
       "scene": {
-        "zh": "冷灰色的午后，奶蛙在大风的海滩上抱起三把银剑，回头看着两个低头走向海边的小小身影，沙滩上还躺着两把剑。",
-        "en": "On a cold grey afternoon Naiwa gathers three silver swords on a windswept beach, glancing back at two small figures walking away toward the sea, two more swords on the sand."
+        "zh": "冷灰色的午后，奶蛙在大风的海滩上抱起三把银剑，望着两个披兜帽斗篷、沿着浪边走远的小小身影，沙滩上还躺着两把剑。",
+        "en": "On a cold grey afternoon Naiwa gathers three silver swords on a windswept beach, watching two small hooded figures walk away along the surf, two more swords on the sand."
       },
       "origin": {
         "zh": "韦特牌中，一个人得意地拾起剑，身后两人沮丧地走向海边，天空云层破碎。它代表不择手段的胜利、冲突的代价与人际上的损伤。",
@@ -4904,8 +4904,8 @@
         ]
       },
       "up": {
-        "zh": "奶蛙抱着五把剑悄悄溜走，还回头看了一眼。也许是聪明的策略，也许是不太光彩的小动作——要看你是谁。",
-        "en": "Naiwa tiptoes off with five swords, glancing back. Clever strategy or a not-so-honest move — it depends on who you are."
+        "zh": "奶蛙抱着五把剑迈着大步溜走。也许是聪明的策略，也许是不太光彩的小动作——要看你是谁。",
+        "en": "Naiwa strides off with five swords. Clever strategy or a not-so-honest move — it depends on who you are."
       },
       "rev": {
         "zh": "秘密被揭穿、良心不安，或者决定坦白和归还。",
@@ -4917,13 +4917,13 @@
           "en": "I took five swords. The other two were too heavy. Not because I have a conscience."
         },
         {
-          "zh": "我回头看了一眼。没有人发现。我继续踮脚。",
-          "en": "I looked back. Nobody noticed. I kept tiptoeing."
+          "zh": "没有人发现。我走得更快了。",
+          "en": "Nobody noticed. I walked faster."
         }
       ],
       "scene": {
-        "zh": "雾蒙蒙的灰色清晨，奶蛙抱着五把银剑踮着脚从一片彩色帐篷边溜走，回头瞥了一眼，身后地上还插着两把剑。",
-        "en": "On a misty grey morning Naiwa tiptoes away from a cluster of colourful tents hugging five silver swords, glancing back, two swords left planted in the ground."
+        "zh": "雾蒙蒙的灰色清晨，奶蛙抱着五把银剑迈着大步从一片彩色帐篷边溜走，身后地上还插着两把剑。",
+        "en": "On a misty grey morning Naiwa strides away from a cluster of colourful tents hugging five silver swords, two swords left planted in the ground."
       },
       "origin": {
         "zh": "韦特牌中，一个人抱着五把剑踮脚离开营地，回头偷看，身后留下两把。它代表计谋、隐瞒、独自行事，也可能是机智的脱身。",
@@ -5174,8 +5174,8 @@
         }
       ],
       "scene": {
-        "zh": "黑色夜空的尽头透出第一缕金色晨光，奶蛙毫发无伤地趴在深色鹅卵石岸边休息，眼睛睁着，十把银剑在它身旁插成一排，平静的暗色海水映着微光。",
-        "en": "At the edge of a black night sky the first golden dawn breaks; Naiwa lies unharmed and resting face-down on a dark pebble shore, eyes open, ten silver swords planted in a row beside it, calm dark water catching the light."
+        "zh": "乌云压顶，天边一轮金橙色的太阳正贴着海面，奶蛙毫发无伤地趴在深色鹅卵石岸边休息，眼睛睁着，十把银剑在它身旁插成一排，平静的暗色海水映着微光。",
+        "en": "Beneath heavy storm clouds a golden sun sits on the sea; Naiwa lies unharmed and resting face-down on a dark pebble shore, eyes open, ten silver swords planted in a row beside it, calm dark water catching the light."
       },
       "origin": {
         "zh": "传统画面中，一个人趴在地上，背上插着十把剑，天空漆黑，但地平线上已经泛起金光。它是彻底的终结与触底，也是「最黑暗的时刻过去后，黎明就会到来」。",
@@ -5240,8 +5240,8 @@
         ]
       },
       "up": {
-        "zh": "站在风大的山丘上，握剑警觉地看着天空。思维敏锐、求知欲强，适合学习、调查和提问。",
-        "en": "On a windy hill, sword in hand, watching the sky alertly. A sharp, curious mind — good for learning, investigating and asking questions."
+        "zh": "站在风大的山丘上，握剑警觉地望着前方。思维敏锐、求知欲强，适合学习、调查和提问。",
+        "en": "On a windy hill, sword in hand, watching ahead alertly. A sharp, curious mind — good for learning, investigating and asking questions."
       },
       "rev": {
         "zh": "说话尖刻、爱八卦，或者只有想法没有行动。",
@@ -5249,8 +5249,8 @@
       },
       "whispers": [
         {
-          "zh": "我在看鸟。它们飞过去了。我记住了它们的方向。",
-          "en": "I'm watching the birds. They flew past. I memorized their direction."
+          "zh": "身后有鸟飞过。我没回头，但记住了它们的方向。",
+          "en": "Birds flew past behind me. I didn't turn around, but I memorized their direction."
         },
         {
           "zh": "风把披风吹起来了。我握紧剑，假装很警觉。其实是很警觉。",
@@ -5258,8 +5258,8 @@
         }
       ],
       "scene": {
-        "zh": "清爽的白天，风把云吹得飞快，奶蛙披着石板蓝的短斗篷站在草坡上，双手握着直立的银剑，警觉地看着一群飞过的鸟。",
-        "en": "In crisp daylight with clouds racing, Naiwa in a short slate-blue cape stands on a grassy hilltop holding a silver sword upright, alertly watching a flock of birds fly past."
+        "zh": "清爽的白天，风把云吹得飞快，奶蛙披着石板蓝的短斗篷站在草坡上，双手握着直立的银剑，警觉地望着前方，身后一群鸟从天上飞过。",
+        "en": "In crisp daylight with clouds racing, Naiwa in a short slate-blue cape stands on a grassy hilltop holding a silver sword upright, watching ahead alertly as a flock of birds flies across the sky behind it."
       },
       "origin": {
         "zh": "韦特牌中，年轻人站在风吹的高地上，双手持剑，回头警惕地望着，天上有鸟群。宝剑侍从代表好奇、敏锐与求知，也有爱打探消息的一面。",
@@ -5594,8 +5594,8 @@
         }
       ],
       "scene": {
-        "zh": "明亮的清晨阳光穿过花园，一只金光做的手从白云里托出一枚巨大的星币；下方玫瑰拱门通往远处的青山，奶蛙站在花园小路上仰头看着。",
-        "en": "Bright morning sun fills a garden as a hand of golden light offers a great star-coin from a white cloud; below, a rose arch opens onto blue hills and Naiwa looks up from the path."
+        "zh": "明亮的清晨阳光穿过花园，一只金光做的手从白云里托出一枚巨大的星币；下方玫瑰拱门通往远处的青山，奶蛙站在花园小路上抬眼望着。",
+        "en": "Bright morning sun fills a garden as a hand of golden light offers a great star-coin from a white cloud; below, a rose arch opens onto blue hills and Naiwa gazes up from the path."
       },
       "origin": {
         "zh": "韦特牌中，一只手从云中托着刻有五芒星的金币，下方是百合盛开的花园，一道树篱拱门通向远山。它是土元素之根：物质、身体、财富与把想法变成现实的能力。",
@@ -5678,8 +5678,8 @@
         }
       ],
       "scene": {
-        "zh": "阳光和白云的正午，奶蛙在花园露台上踮脚跳着小舞步，抛接两枚由绿色丝带连成无限符号的星币，矮墙后的海面上两艘船在大浪里起伏。",
-        "en": "Under a breezy noon sun Naiwa does a little dance on a garden terrace, juggling two coins linked by a green infinity ribbon, two ships riding high waves beyond the wall."
+        "zh": "阳光和白云的正午，奶蛙在花园露台上单脚站着、踢起一条腿跳着小舞步，抛接两枚由绿色丝带连成无限符号的星币，矮墙后的海面上两艘船在大浪里起伏。",
+        "en": "Under a breezy noon sun Naiwa does a little one-legged dance on a garden terrace, juggling two coins linked by a green infinity ribbon, two ships riding high waves beyond the wall."
       },
       "origin": {
         "zh": "传统画面中，一个戴高帽的年轻人边跳舞边抛接两枚星币，两枚币被无限符号形的带子相连，背景是在巨浪中起伏的船。它代表在变化中保持平衡与灵活应变。",
@@ -5757,8 +5757,8 @@
           "en": "I'm carving the arch. The two below are reading the plans. None of us knows who drew them."
         },
         {
-          "zh": "锤子敲下去，石头掉一点。慢慢地，它就变好看了。",
-          "en": "Tap the hammer, a bit of stone falls. Slowly it becomes beautiful."
+          "zh": "凿子贴着石头，碎屑掉一点。慢慢地，它就变好看了。",
+          "en": "The chisel meets the stone; a bit of it falls. Slowly it becomes beautiful."
         }
       ],
       "scene": {
@@ -5912,8 +5912,8 @@
         ]
       },
       "up": {
-        "zh": "两只奶蛙在雪夜里艰难前行，经过一扇透着暖光的窗。困难是真的，但帮助可能就在旁边，只是你还没敲门。",
-        "en": "Two Naiwas trudge through a snowy night past a warmly lit window. The hardship is real — but help may be right beside you, if you knock."
+        "zh": "两只奶蛙在雪夜里相依站在一扇透着暖光的窗下。困难是真的，但帮助可能就在旁边，只是你还没敲门。",
+        "en": "Two Naiwas huddle in the snowy night beside a warmly lit window. The hardship is real — but help may be right beside you, if you knock."
       },
       "rev": {
         "zh": "最难的时候过去了，开始接受帮助、慢慢恢复。",
@@ -5921,17 +5921,17 @@
       },
       "whispers": [
         {
-          "zh": "雪很深。我们走得很慢。窗户里很暖，但我们没有敲门。",
-          "en": "The snow is deep. We walk slowly. It's warm behind the window, but we didn't knock."
+          "zh": "雪很深。我们站着没动。窗户里很暖，但我们没有敲门。",
+          "en": "The snow is deep. We stand still. It's warm behind the window, but we didn't knock."
         },
         {
-          "zh": "我们两个靠在一起走。这样冷一半。",
-          "en": "We walk leaning on each other. That way it's half as cold."
+          "zh": "我们两个靠在一起站着。这样冷一半。",
+          "en": "We stand leaning on each other. That way it's half as cold."
         }
       ],
       "scene": {
-        "zh": "寒冷的雪夜，两只裹着破旧补丁斗篷的奶蛙在窄窄的哥特小巷里艰难地踩着深雪前行，其中一只拄着小拐杖，头顶一扇彩色花窗透出温暖的金光，窗上有花纹和五枚星币。",
-        "en": "On a cold snowy night two Naiwas in worn, patched cloaks trudge through deep snow down a narrow gothic street, one on a small crutch, beneath a glowing leaded window patterned with flowers and five coins."
+        "zh": "寒冷的雪夜，两只裹着破旧补丁斗篷的奶蛙并排站在哥特石墙边的深雪里，小的那只靠在大的身上，其中一只拄着小拐杖，头顶一扇彩色花窗透出温暖的金光，窗上有花纹和五枚星币。",
+        "en": "On a cold snowy night two Naiwas in worn, patched cloaks stand side by side in deep snow beside a gothic wall, the smaller leaning on the larger, one on a small crutch, beneath a glowing leaded window patterned with flowers and five coins."
       },
       "origin": {
         "zh": "韦特牌中，两个衣衫褴褛的人在雪中蹒跚走过教堂的彩窗，其中一人拄着拐杖，窗上透出五枚星币的光。它代表贫困、病痛与被排斥，也暗示庇护其实近在咫尺。",
@@ -6518,8 +6518,8 @@
         }
       ],
       "scene": {
-        "zh": "温暖稳定的午后阳光里，奶蛙穿着深绿铠甲，耐心地坐在一匹纹丝不动的结实黑色挽马上，双手向前捧着一枚星币，站在犁得整整齐齐的田边，远处有橡树和农舍。",
-        "en": "In steady warm afternoon sun Naiwa in dark green armour sits patiently on a sturdy black draft horse standing perfectly still at the edge of neatly ploughed fields, holding a coin forward, oaks and a farmhouse beyond."
+        "zh": "温暖稳定的午后阳光里，奶蛙穿着深绿铠甲，耐心地坐在一匹纹丝不动的结实黑色挽马上，双手把一枚星币竖举在脸旁，站在犁得整整齐齐的田边，头顶是老橡树的枝叶，远处有农舍。",
+        "en": "In steady warm afternoon sun Naiwa in dark green armour sits patiently on a sturdy black draft horse standing perfectly still at the edge of neatly ploughed fields, holding a coin up beside its face, an old oak overhead and a farmhouse beyond."
       },
       "origin": {
         "zh": "传统画面中，骑士坐在静止不动的黑马上，手托星币望着犁过的田地。他是唯一停下脚步的骑士：勤勉、可靠、按部就班，也可能过于保守。",
@@ -6602,8 +6602,8 @@
         }
       ],
       "scene": {
-        "zh": "明亮温暖的正午阳光穿过玫瑰拱门，奶蛙戴着精致的小金冠、披着苔绿天鹅绒斗篷，坐在刻着果实与山羊头的石座上，膝上温柔地捧着一枚大星币，草地上坐着一只小白兔。",
-        "en": "Bright warm noon light falls through a rose arch onto Naiwa, in a delicate crown and moss-green velvet cape, seated on a stone throne carved with fruit and goat heads, cradling a large coin on its lap, a small white rabbit in the grass."
+        "zh": "明亮温暖的正午阳光穿过玫瑰拱门，奶蛙戴着精致的小金冠、披着苔绿天鹅绒斗篷，坐在刻着果实与山羊头的石座上，双手温柔地把一枚大星币竖抱在胸前，草地上坐着一只小白兔。",
+        "en": "Bright warm noon light falls through a rose arch onto Naiwa, in a delicate crown and moss-green velvet cape, seated on a stone throne carved with fruit and goat heads, hugging a large coin upright against its chest, a small white rabbit in the grass."
       },
       "origin": {
         "zh": "韦特牌中，王后坐在饰有果实与山羊头的王座上，膝上捧着星币，周围是花园与玫瑰拱门，脚边有一只兔子。她是大地之母般的存在：务实、慷慨、懂得经营生活。",

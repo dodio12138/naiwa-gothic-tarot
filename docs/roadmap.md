@@ -77,7 +77,7 @@
 - [x] 56 张小牌画面标注：子代理看图标注 + 独立审查，写入 `data/visual_symbols.json` 与 `ai/knowledge_base/imagery_compare_minor.json`，运行时已接入（2026-12-10，见 `ai/knowledge_base/minor_annot/README.md`）；其中 12 张花色物件数和牌号对不上，已从头重画并重标（2026-12-10）
 - [x] 小牌运行时资料：对应（含黄金黎明称号统一译名）、传统画面、韦特占卜义、168 条第三人称低语种子（2026-12-10）
 - [x] 小牌语料试写 301 条：4 写手 + 4 审查全审，改 22 处，自动检查全过；写法补进 `ai/corpus/WRITER_BRIEF_MINOR.md`（2026-12-10）
-- 待定：网站小牌文案和画面对不上的 121 处（`ai/knowledge_base/minor_annot/text_vs_picture_audit.jsonl`），牌义会进提示词，批量写之前要决定改不改
+- [x] 网站小牌文案按画面改：核对出 121 处（`ai/knowledge_base/minor_annot/text_vs_picture_audit.jsonl`），连同英文里同样的问题一起改，独立审查后再修 10 处；32 张牌的牌义、画面描述、低语（2026-12-10）
 - 下一步：定批量规模，写小牌语料全量批次，补三张解读、压缩两类，全量重训 v4
 
 ### 之后
