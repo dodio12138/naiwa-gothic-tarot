@@ -43,11 +43,11 @@ CFG = dict(
     BASE_MODEL="Qwen/Qwen3-1.7B",
     REPO_RAW="https://raw.githubusercontent.com/dodio12138/naiwa-gothic-tarot/main/ai/corpus/data",
     SMOKE=''' + ('True' if smoke else 'False') + r''',
-    NAME="v3-dpo2",
-    NEW_REPEAT=2,               # 第四批（dpo6_train，1,042 对）重复 2 次
+    NAME="v3-dpo2b",            # 第一次 v3-dpo2（学习率 5e-6、×2）几乎没学动，这是加大力度的第二次
+    NEW_REPEAT=3,               # 第四批（dpo6_train，1,042 对）重复 3 次
     OLD_N=1000,                 # 旧偏好对照（dpo_train，3,169 对）抽 1,000 对，只过一次
     MAX_LEN=2048,
-    DPO_BETA=0.1, DPO_LR=5e-6, DPO_EPOCHS=1, DPO_GRAD_ACC=16,   # 每卡 1 对 × 累积 16 × 2 卡 = 每步 32 对，约 97 步
+    DPO_BETA=0.1, DPO_LR=2e-5, DPO_EPOCHS=1, DPO_GRAD_ACC=16,   # 每卡 1 对 × 累积 16 × 2 卡 = 每步 32 对，约 129 步
     RPO_ALPHA=0.5,              # 在改写（chosen）上加一项监督损失，防止整体风格漂移；设 None 关掉
     LORA=[8, 16, 0.05],
     COMPARE_SFT_N=32,           # 对照生成：第四批测试集全部 28 条 + 旧测试集抽 32 条，v3-dpo vs v3-dpo2

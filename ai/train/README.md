@@ -51,13 +51,15 @@ python3 ai/train/eval_corpus.py qwen3:1.7b naiwa-sft:1.7b
 - 笔记本第三版（双卡 T4、半轮存断点）：监督 2 轮 1160 步，验证损失 1.675 → 1.551 → 1.504；接偏好训练 100 步，验证损失 0.558 → 0.517。共 7.3 小时。
 - 两个候选：`naiwa-v3-sft:1.7b`、`naiwa-v3-dpo:1.7b`（q8_0，各 1.83 GB）。验收见 `ai/eval/README.md`「第三版验收」，采用 v3-dpo。
 
-## 第四次训练（准备中）：在 v3-dpo 上补一轮偏好训练（v3-dpo2）
+## 第四次训练（进行中）：在 v3-dpo 上补一轮偏好训练（v3-dpo2 → v3-dpo2b）
 数据是第四批纠错对照（`ai/corpus/README.md`「第四批」）：v3-dpo 自己在新输入上的回答 vs 审查后的最小改写，1,177 对。只在 v3-dpo 上补 DPO，不全量重训——被否掉的回答正是 v3-dpo 的输出，直接在它上面训最对症，也只要约 2 小时。
 
 1. 先跑冒烟测试 `kaggle_dpo2_qwen3_smoke.ipynb`（约 15～20 分钟），再跑正式的 `kaggle_dpo2_qwen3.ipynb`。都要在右侧 **Add Input → Notebook Output** 挂上第三版训练笔记本跑完的那个版本（要用里面的 `sft_adapter/`、`dpo_adapter/`），GPU T4 x2，Internet 打开，Save & Run All。
-2. 做法：Qwen3-1.7B 依次合并 v3 的两层 LoRA 得到 v3-dpo，作为起点和参考模型，再加一层新 LoRA（r 8，只训注意力）。训练数据 = 第四批 1,042 对 × 2 + 旧偏好对照抽 1,000 对，共约 3,084 对、97 步（每步 32 对，上次约 45 秒一步）；beta 0.1、学习率 5e-6，另加 `rpo_alpha` 0.5（在改写上加监督损失，防止风格漂移）。验证用第四批的 val（107 对）。
-3. 输出：`naiwa-qwen3-1.7b-v3-dpo2.q8_0.gguf`、`compare_dpo2.json`（第四批测试集 28 条 + 旧测试集 32 条，v3-dpo / v3-dpo2 对照，第四批附审查前后两版）、`dpo2_log.json`、`train_meta.json`、`dpo2_adapter/`。
-4. 本机：`bash ai/train/import_to_ollama.sh <gguf> naiwa-v3-dpo2:1.7b`，按第三版同样的 5 条标准验收，和 v3-dpo 比；另外专门看编画面动作、低语重复、暗示预测有没有少。
+2. 做法：Qwen3-1.7B 依次合并 v3 的两层 LoRA 得到 v3-dpo，作为起点和参考模型，再加一层新 LoRA（r 8，只训注意力）。训练数据 = 第四批 1,042 对 × 3 + 旧偏好对照抽 1,000 对，共约 4,126 对、129 步（每步 32 对，约 40 秒一步）；beta 0.1、学习率 2e-5，另加 `rpo_alpha` 0.5（在改写上加监督损失，防止风格漂移）。验证用第四批的 val（107 对）。
+3. 输出：`naiwa-qwen3-1.7b-v3-dpo2b.q8_0.gguf`、`compare_dpo2.json`（第四批测试集 28 条 + 旧测试集 32 条，v3-dpo / v3-dpo2b 对照，第四批附审查前后两版）、`dpo2_log.json`、`train_meta.json`、`dpo2_adapter/`。
+4. 本机：`bash ai/train/import_to_ollama.sh <gguf> naiwa-v3-dpo2b:1.7b`，按第三版同样的 5 条标准验收，和 v3-dpo 比；另外专门看编画面动作、低语重复、暗示预测有没有少。
+
+**第一次（v3-dpo2，2026-12-10）几乎没学动**：×2、学习率 5e-6，3,084 对 97 步，1.2 小时。验证集偏向改写版只有 58%，偏好损失 0.693→0.687；对照 60 条里编画面动作 v3-dpo 8 条、v3-dpo2 7 条，没区别，没下载。原因是最小改写一对只差几个字，信号弱，5e-6 推不动。第二次（v3-dpo2b）把学习率提到 2e-5、第四批过 3 遍，其余不变。
 
 笔记本由 `make_notebook_dpo2.py` 生成，改参数请改它再运行。
 
