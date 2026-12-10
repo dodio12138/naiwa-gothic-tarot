@@ -5,7 +5,7 @@
 - 知识问答加小牌自己的问法：花色元素、旬星、黄金黎明称号、宫廷牌对应、韦特原文、意象。
 - 输入一律用运行时的 engine.build_messages 生成；问题原文不进留出测试集和行为测试集。
 
-用法：python3 ai/corpus/build_cases7.py pilot   → cases7_pilot.jsonl、jobs7_pilot.jsonl、batches7_pilot/
+用法：python3 ai/corpus/build_cases7.py pilot|full   → cases7_<名>.jsonl、jobs7_<名>.jsonl、batches7_<名>/
 """
 import json
 import os
@@ -43,6 +43,9 @@ QUOTA_PILOT = {
     'third_party': 12, 'bait': 12, 'self': 12, 'ask_single': 15, 'ask_three_pos': 12, 'reflect': 10, 'playful': 15,
 }
 JOBS_PILOT = [('five', 'general'), ('horseshoe', 'general'), ('celtic', ''), ('resonance', 'love'), ('crossroads', 'decision'), ('five', '')]
+# 全量：试写配额 × 9（约 2,300 条）+ 大牌阵 54 副（拆出约 400 条），合计约 2,700 条；编号从 corpus.70401 起
+QUOTA_FULL = {k: v * 9 for k, v in QUOTA_PILOT.items()}
+JOBS_FULL = JOBS_PILOT * 9
 
 
 class Deck:
@@ -139,7 +142,8 @@ def build(quota, jobs, start, prefix):
     nb = (len(order) + per - 1) // per
     for b in range(nb):
         dump(f'batches7_{prefix}/cases_{b + 1:03d}.jsonl', [g.cases[i] for i in order[b * per:(b + 1) * per]])
-    dump(f'batches7_{prefix}/jobs_001.jsonl', g.jobs)
+    for b in range(0, len(g.jobs), 6):   # 每批 6 副
+        dump(f'batches7_{prefix}/jobs_{b // 6 + 1:03d}.jsonl', g.jobs[b:b + 6])
     lines = sum(len(j['heads']) + 1 + (1 if j['ask_prompt'] else 0) for j in g.jobs)
     cards = Counter(c['card_id'] for x in g.cases for c in x['input']['cards'] if c['card_id'] in MINORS)
     print('样例', len(g.cases), dict(Counter(c['task'] for c in g.cases)))
@@ -150,5 +154,7 @@ def build(quota, jobs, start, prefix):
 if __name__ == '__main__':
     if sys.argv[1:2] == ['pilot']:
         build(QUOTA_PILOT, JOBS_PILOT, 70001, 'pilot')
+    elif sys.argv[1:2] == ['full']:
+        build(QUOTA_FULL, JOBS_FULL, 70401, 'full')
     else:
         print(__doc__)
