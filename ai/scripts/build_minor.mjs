@@ -27,6 +27,7 @@ const out = cards.filter((c) => c.arcana === 'minor').map((c) => {
         : c.rank === 1 ? 'golden_dawn：元素力量之根（《777》已核对）' : 'golden_dawn：旬星（按黄金黎明规则逐张验证，并见《777》）',
     },
     golden_dawn_title: gd.titles[c.id] || null,
+    golden_dawn_title_zh: (gd.titles_zh || {})[c.id] || null,   // 本站统一译名，不是原典
     waite_1911: { upright: w.divinatory.upright, reversed: w.divinatory.reversed || null, picture: w.symbolism.text },
     source_refs: [
       `${w.divinatory.ref.source}#${w.divinatory.ref.section} · ${w.divinatory.ref.locator}`,

@@ -1,0 +1,1506 @@
+[
+ {
+  "card_id": "swords_01",
+  "name": "宝剑王牌",
+  "keywords": [
+   "清晰",
+   "真相",
+   "突破"
+  ],
+  "upright": "一把剑劈开云层，思路突然清晰。真相、决断和新的想法像一道光，帮你斩断混乱。",
+  "reversed": "想法混乱、判断失准，或者用尖锐的言语伤了人。",
+  "scene": "冷灰色的天光与疾风中，一只光做的手从明亮的云里伸出，握着一把剑尖挂着金色桂冠的银剑；奶蛙站在嶙峋的山岩上仰头看着，白羽在风里飞。",
+  "origin": "韦特牌中，一只手从云中握着直立的剑，剑尖戴着王冠，王冠上垂下橄榄枝与棕榈叶，下方是荒凉的山峰。它是风元素之根：理性、真相与决断的力量。",
+  "correspondence": "风元素之根",
+  "golden_dawn_title": "The Root of the Powers of Air",
+  "waite_1911": {
+   "upright": "Triumph, the excessive degree in everything, conquest, triumph of force. It is a card of great force, in love as well as in hatred. The crown may carry a much higher significance than comes usually within the sphere of fortune-telling.",
+   "reversed": "The same, but the results are disastrous; another account says—conception, childbirth, augmentation, multiplicity.",
+   "picture": "A hand issues from a cloud, grasping a sword, the point of which is encircled by a crown."
+  },
+  "visual_symbols": [
+   {
+    "id": "hand_from_cloud",
+    "zh": "一只巨大、白色发光的手从右上方明亮翻涌的云里伸出，周围放射光束"
+   },
+   {
+    "id": "silver_sword",
+    "zh": "手握一把银色长剑，金色十字护手中间嵌蓝色菱形宝石；护手在拳头下方，长剑身朝下，剑尖指向下方山谷；拳头上方还露出一截尖刃"
+   },
+   {
+    "id": "laurel_wreath",
+    "zh": "拳头上方那截尖刃穿过一圈张开的金色桂叶环"
+   },
+   {
+    "id": "naiwa_standing",
+    "zh": "奶蛙站在山岩顶上，身体大致正对画面、头略朝右，双手垂在身侧，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙眼珠明显偏向右上，视线朝右上方剑和手的方向，头略向右转，但没有明显仰起"
+   },
+   {
+    "id": "white_feathers",
+    "zh": "许多白色羽毛在风里飘飞"
+   },
+   {
+    "id": "storm_clouds",
+    "zh": "深灰色暴风云翻涌，只在右上手的周围透出亮光"
+   },
+   {
+    "id": "snowy_mountains",
+    "zh": "远处是覆雪的嶙峋山峰和云雾弥漫的山谷"
+   },
+   {
+    "id": "gothic_castles",
+    "zh": "左侧悬崖上一座尖塔林立的哥特城堡连着拱桥，右侧远处也有哥特建筑和拱桥"
+   },
+   {
+    "id": "waterfalls",
+    "zh": "两侧悬崖上有几道瀑布落入雾中"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左下和前景岩石上爬着金色荆棘藤，开着几朵黑玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "云中伸出的手",
+    "status": "present"
+   },
+   {
+    "zh": "握在手中、长剑身朝下的剑",
+    "status": "altered"
+   },
+   {
+    "zh": "套在拳头上方尖刃上的桂叶环",
+    "status": "altered"
+   },
+   {
+    "zh": "王冠上垂下的橄榄枝与棕榈叶",
+    "status": "absent"
+   },
+   {
+    "zh": "空中飘落的金色 Yod",
+    "status": "absent"
+   },
+   {
+    "zh": "下方的荒山",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "剑尖上挂着桂冠。它掉下来的时候，我会接住。",
+   "风很大。羽毛都飞走了，我的想法也清楚了。"
+  ],
+  "style_do_not_use": [
+   "两侧悬崖上的哥特城堡与拱桥",
+   "左下和前景的黑玫瑰",
+   "与黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "风中飘飞的白羽毛",
+   "悬崖上的瀑布",
+   "深灰色暴风云",
+   "奶蛙站在山岩上望着剑的方向"
+  ]
+ },
+ {
+  "card_id": "swords_02",
+  "name": "宝剑二",
+  "keywords": [
+   "僵持",
+   "回避",
+   "两难"
+  ],
+  "upright": "你闭着眼睛、双剑交叉护在胸前，试图不去面对选择。平静只是暂时的，迟早需要睁眼。",
+  "reversed": "终于睁开眼面对真相，或者被信息淹没、更加混乱。",
+  "scene": "平静的蓝色月夜，奶蛙坐在海边石凳上，闭着眼睛，双手交叉握着两把长剑护在胸前，身后平静的海面上立着几块礁石。",
+  "origin": "传统画面中，一位蒙眼女子坐在海边，双手交叉持剑于胸前，背后是礁石与新月。它代表僵持与回避：用不看来保持平衡，却也因此无法前进。",
+  "correspondence": "天秤座第一旬 · 月亮（0–10°）",
+  "golden_dawn_title": "The Lord of Peace Restored",
+  "waite_1911": {
+   "upright": "Conformity and the equipoise which it suggests, courage, friendship, concord in a state of arms; another reading gives tenderness, affection, intimacy. The suggestion of harmony and other favourable readings must be considered in a qualified manner, as Swords generally are not symbolical of beneficent forces in human affairs.",
+   "reversed": "Imposture, falsehood, duplicity, disloyalty.",
+   "picture": "A hoodwinked female figure balances two swords upon her shoulders."
+  },
+  "visual_symbols": [
+   {
+    "id": "crossed_swords",
+    "zh": "两把银剑在奶蛙胸前交叉成 X 形，剑尖指向左上和右上，剑身反着月光"
+   },
+   {
+    "id": "hands_on_hilts",
+    "zh": "奶蛙两只手各自握住一把剑的剑柄放在胸腹前，手臂没有交叉"
+   },
+   {
+    "id": "closed_eyes",
+    "zh": "奶蛙双眼闭着，没有蒙眼布，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "stone_bench",
+    "zh": "奶蛙坐在一张灰色石凳上，凳侧刻着尖拱和金色卷纹，下面是几级石阶"
+   },
+   {
+    "id": "calm_sea",
+    "zh": "身后是平静的夜海，月光在水面铺出一条亮带"
+   },
+   {
+    "id": "sea_rocks",
+    "zh": "海面上立着几块黑色礁石"
+   },
+   {
+    "id": "crescent_moon",
+    "zh": "右上方云间挂着一弯新月"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧悬崖上立着残破的哥特拱门废墟"
+   },
+   {
+    "id": "white_feathers",
+    "zh": "几片白色羽毛在空中飘"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左右下角和前景爬着金色荆棘藤，开着黑玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "闭着双眼的人",
+    "status": "altered"
+   },
+   {
+    "zh": "坐在石凳上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "在胸前交叉成X形的两把剑",
+    "status": "altered"
+   },
+   {
+    "zh": "两手各握剑柄放在胸前",
+    "status": "altered"
+   },
+   {
+    "zh": "石凳",
+    "status": "present"
+   },
+   {
+    "zh": "身后的海",
+    "status": "present"
+   },
+   {
+    "zh": "海中的礁石小岛",
+    "status": "present"
+   },
+   {
+    "zh": "右上方的新月",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我闭着眼睛。不是在睡觉，是在不做决定。",
+   "两把剑交叉在胸前。很重，但很安全。"
+  ],
+  "style_do_not_use": [
+   "左侧悬崖上的哥特拱门废墟",
+   "石凳上的哥特尖拱与金色雕纹",
+   "黑玫瑰",
+   "与黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "空中飘的白羽毛"
+  ]
+ },
+ {
+  "card_id": "swords_03",
+  "name": "宝剑三",
+  "keywords": [
+   "心碎",
+   "悲伤",
+   "释放"
+  ],
+  "upright": "三把剑穿过一颗心，大雨落下。心碎是真实的痛，但哭出来也是疗愈的开始。",
+  "reversed": "伤口在慢慢愈合，开始原谅和放下；也可能是一直压着不肯哭。",
+  "scene": "冷灰色的雨天，一颗石雕般的深红色心悬在乌云前，被三把银剑干净地穿过；奶蛙撑着一把小黑伞站在雨里，平静地抬头看着。",
+  "origin": "韦特牌中，一颗红心被三把剑刺穿，背景是灰色的暴雨云。它是塔罗中最直白的悲伤：心碎、背叛、失去，也代表痛过之后的清醒。",
+  "correspondence": "天秤座第二旬 · 土星（10–20°）",
+  "golden_dawn_title": "The Lord of Sorrow",
+  "waite_1911": {
+   "upright": "Removal, absence, delay, division, rupture, dispersion, and all that the design signifies naturally, being too simple and obvious to call for specific enumeration.",
+   "reversed": "Mental alienation, error, loss, distraction, disorder, confusion.",
+   "picture": "Three swords piercing a heart; cloud and rain behind."
+  },
+  "visual_symbols": [
+   {
+    "id": "pierced_heart",
+    "zh": "一颗暗红色的大心悬在空中，表面有鳞片状纹理和几道深裂纹，像石雕，带着雨水"
+   },
+   {
+    "id": "three_swords",
+    "zh": "三把银剑刺入心：中间竖直穿透，剑尖从心底露出；左右两把斜着刺进心的上部"
+   },
+   {
+    "id": "rain",
+    "zh": "大雨从上往下斜落，地面积水反光"
+   },
+   {
+    "id": "storm_clouds",
+    "zh": "深灰色乌云翻滚，右上方有一束光从云缝透下"
+   },
+   {
+    "id": "naiwa_umbrella",
+    "zh": "奶蛙站在湿岩上，右手（画面左侧那只）撑着一把黑伞，伞面边缘有金色卷纹边饰，挂满雨珠和水滴；细长金属伞杆，弯钩把手呈银灰色；另一只手垂在身侧"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙眼珠偏向右上，视线朝右上方悬着的心，头略向右转、没有明显仰起；嘴是一条平线，表情平静"
+   },
+   {
+    "id": "cliffs_waterfalls",
+    "zh": "右侧是陡峭的黑色悬崖和几道瀑布"
+   },
+   {
+    "id": "gothic_bridge",
+    "zh": "悬崖上方一座哥特式多孔拱桥"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左下和右下角有金色荆棘藤和黑玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "被刺穿、布满裂纹的暗红石心",
+    "status": "altered"
+   },
+   {
+    "zh": "刺穿心的三把剑",
+    "status": "present"
+   },
+   {
+    "zh": "背后的乌云",
+    "status": "present"
+   },
+   {
+    "zh": "背后的雨",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "那颗心是石头做的。所以我没有哭。我只是打了伞。",
+   "雨会停的。伞也会收起来的。"
+  ],
+  "style_do_not_use": [
+   "左下与右下的黑玫瑰",
+   "与黑玫瑰成套的金色荆棘藤",
+   "悬崖上的哥特拱桥",
+   "伞面的金色哥特卷纹边饰"
+  ],
+  "naiwa_specific": [
+   "奶蛙撑伞站在雨里",
+   "右侧的悬崖与瀑布"
+  ]
+ },
+ {
+  "card_id": "swords_04",
+  "name": "宝剑四",
+  "keywords": [
+   "休息",
+   "恢复",
+   "静养"
+  ],
+  "upright": "奶蛙安静地躺在石凳上休息，剑挂在墙上。战斗之后需要停下来，好好恢复。",
+  "reversed": "该休息却停不下来，或者休息够了、准备重新出发。",
+  "scene": "清晨淡淡的天光从花窗照进安静的拱顶大厅，奶蛙仰躺在雕花石凳上，短手放在肚子上闭眼休息，墙上挂着三把剑，石凳下还横着一把。",
+  "origin": "传统画面中，一位骑士的石像双手合十躺在墓上，墙上挂着三把剑，身下还有一把，旁边是彩绘玻璃窗。它不是死亡，而是休战、静养与沉思。",
+  "correspondence": "天秤座第三旬 · 木星（20–30°）",
+  "golden_dawn_title": "The Lord of Rest from Strife",
+  "waite_1911": {
+   "upright": "Vigilance, retreat, solitude, hermit's repose, exile, tomb and coffin. It is these last that have suggested the design.",
+   "reversed": "Wise administration, circumspection, economy, avarice, precaution, testament.",
+   "picture": "The effigy of a knight in the attitude of prayer, at full length upon his tomb."
+  },
+  "visual_symbols": [
+   {
+    "id": "hanging_swords",
+    "zh": "三把银剑竖挂在石墙上，剑尖朝下，并排等距"
+   },
+   {
+    "id": "lower_sword",
+    "zh": "第四把剑横放在石凳前的台阶上，剑尖朝左"
+   },
+   {
+    "id": "naiwa_resting",
+    "zh": "奶蛙侧仰着躺在石凳上，头在左、脚在右并微微翘起，双眼闭着，表情安详"
+   },
+   {
+    "id": "hands_on_belly",
+    "zh": "奶蛙一只手搭在肚子上，另一只手放在胸前，没有合掌"
+   },
+   {
+    "id": "stone_bench",
+    "zh": "长石凳侧面刻着一排哥特尖拱和金色四叶纹"
+   },
+   {
+    "id": "cushion_blanket",
+    "zh": "深蓝色靠垫和毯子，绣金色桂叶纹，带金色流苏和穗子"
+   },
+   {
+    "id": "tracery_window",
+    "zh": "左侧一扇高大的哥特尖拱窗，顶部有花瓣形窗花，玻璃是透明的菱形格，没有彩色图案"
+   },
+   {
+    "id": "light_rays",
+    "zh": "天光从窗户斜射进来，形成明显光束"
+   },
+   {
+    "id": "vaulted_room",
+    "zh": "石砖墙、尖拱和雕花石柱构成的拱顶室"
+   },
+   {
+    "id": "black_roses_vines",
+    "zh": "左下角和窗边有黑玫瑰，墙角爬着金叶藤蔓"
+   },
+   {
+    "id": "fallen_petals",
+    "zh": "光亮的石地上散落几片白色花瓣"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "闭眼躺在石凳上安睡的人",
+    "status": "altered"
+   },
+   {
+    "zh": "一手搭腹、一手放胸前的姿势",
+    "status": "altered"
+   },
+   {
+    "zh": "侧面带雕花的长石凳",
+    "status": "altered"
+   },
+   {
+    "zh": "墙上剑尖朝下的三把剑",
+    "status": "present"
+   },
+   {
+    "zh": "墓侧横放的第四把剑",
+    "status": "present"
+   },
+   {
+    "zh": "透明菱格玻璃的高大尖窗",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在休息。剑也在休息。",
+   "窗外的光照在我肚子上。暖暖的，我不想起来。"
+  ],
+  "style_do_not_use": [
+   "窗户的哥特尖拱与窗花样式",
+   "尖拱、雕花石柱与石凳上的哥特雕纹",
+   "黑玫瑰",
+   "墙角的金叶藤蔓"
+  ],
+  "naiwa_specific": [
+   "深蓝金色桂叶纹靠垫和毯子",
+   "从窗户斜射进来的光束",
+   "地上的白色花瓣"
+  ]
+ },
+ {
+  "card_id": "swords_05",
+  "name": "宝剑五",
+  "keywords": [
+   "争胜",
+   "代价",
+   "不光彩的胜利"
+  ],
+  "upright": "你赢了，收起了别人的剑，但对方垂头离开。这样的胜利值得吗？有时候赢了争吵，却输了关系。",
+  "reversed": "争执平息，愿意和解；或者终于承认自己也有错。",
+  "scene": "冷灰色的午后，奶蛙在大风的海滩上抱起三把银剑，回头看着两个低头走向海边的小小身影，沙滩上还躺着两把剑。",
+  "origin": "韦特牌中，一个人得意地拾起剑，身后两人沮丧地走向海边，天空云层破碎。它代表不择手段的胜利、冲突的代价与人际上的损伤。",
+  "correspondence": "水瓶座第一旬 · 金星（0–10°）",
+  "golden_dawn_title": "The Lord of Defeat",
+  "waite_1911": {
+   "upright": "Degradation, destruction, revocation, infamy, dishonour, loss, with the variants and analogues of these.",
+   "reversed": "The same; burial and obsequies.",
+   "picture": "A disdainful man looks after two retreating and dejected figures. Their swords lie upon the ground. He carries two others on his left shoulder, and a third sword is in his right hand, point to earth. He is the master in possession of the field."
+  },
+  "visual_symbols": [
+   {
+    "id": "held_swords",
+    "zh": "奶蛙两只手把三把银剑斜抱在身体右侧胸前，剑柄朝右上，剑尖朝左下"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "奶蛙身体和脸朝画面左方（两个人影那边），嘴是一条平线，表情平淡，看不出轻蔑或得意"
+   },
+   {
+    "id": "retreating_figures",
+    "zh": "两个披破旧深灰兜帽斗篷的身影背对画面，赤脚沿浪边往远处走，斗篷下摆被风吹起"
+   },
+   {
+    "id": "swords_on_sand",
+    "zh": "湿沙上并排躺着两把剑，剑尖朝右下"
+   },
+   {
+    "id": "rough_sea",
+    "zh": "灰色海面浪很大，白浪冲上沙滩"
+   },
+   {
+    "id": "storm_sky",
+    "zh": "乌云密布，左上云缝里透出一束阳光"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "远处悬崖上一座尖塔哥特城堡连着拱桥，右上方还有一处哥特建筑"
+   },
+   {
+    "id": "footprints",
+    "zh": "湿沙上留着一串脚印"
+   },
+   {
+    "id": "black_feathers",
+    "zh": "几片黑色羽毛在风里飘、落在沙上"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "右侧和左下角有黑玫瑰和金色荆棘藤"
+   },
+   {
+    "id": "rocks",
+    "zh": "右侧是黑色礁岩"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "神情平淡、望向那两人的得胜者",
+    "status": "altered"
+   },
+   {
+    "zh": "两个垂头丧气离开的人",
+    "status": "present"
+   },
+   {
+    "zh": "地上的两把剑",
+    "status": "present"
+   },
+   {
+    "zh": "双手斜抱在胸前的三把剑",
+    "status": "altered"
+   },
+   {
+    "zh": "背景的水面",
+    "status": "present"
+   },
+   {
+    "zh": "破碎的乌云",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我拿了三把剑。他们走了。海风很冷。",
+   "我回头看了看他们。我也不知道我赢了什么。"
+  ],
+  "style_do_not_use": [
+   "远处悬崖上的哥特城堡与拱桥",
+   "黑玫瑰",
+   "与黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "风中的黑羽毛",
+   "湿沙上的脚印",
+   "右侧的礁岩"
+  ]
+ },
+ {
+  "card_id": "swords_06",
+  "name": "宝剑六",
+  "keywords": [
+   "过渡",
+   "离开困境",
+   "前往平静"
+  ],
+  "upright": "小船载着六把剑，在平静的水面上驶向远方的彼岸。离开困境的路虽然安静，却在一点点变好。",
+  "reversed": "想离开却走不了，或者带着旧包袱上路。",
+  "scene": "乌云密布的灰色天空下，奶蛙站在旧木船的船尾撑篙，船中背对着坐着一大一小两个披兜帽斗篷的身影，两边各立着三把银剑；四周水面平静，远处雾中的山崖上有座哥特城堡。",
+  "origin": "传统画面中，船夫撑着载有母子的小船驶向对岸，船上插着六把剑；船一侧水流湍急，另一侧平静。它是带着伤痛的过渡与迁移：离开风暴，驶向更安稳的地方。",
+  "correspondence": "水瓶座第二旬 · 水星（10–20°）",
+  "golden_dawn_title": "The Lord of Earned Success",
+  "waite_1911": {
+   "upright": "Journey by water, route, way, envoy, commissionary, expedient.",
+   "reversed": "Declaration, confession, publicity; one account says that it is a proposal of love.",
+   "picture": "A ferryman carrying passengers in his punt to the further shore. The course is smooth, and seeing that the freight is light, it may be noted that the work is not beyond his strength."
+  },
+  "visual_symbols": [
+   {
+    "id": "upright_swords",
+    "zh": "六把银剑剑柄朝上竖立在船中，左三把、右三把，夹着两个乘客"
+   },
+   {
+    "id": "naiwa_punting",
+    "zh": "奶蛙站在船尾，画面右侧那只手（它的左手）在上、画面左侧那只手在下握着一根长木篙，篙斜插进船后左侧的水里；眼睛直视观者，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "naiwa_cape",
+    "zh": "灰蓝色斗篷边缘破烂，绣着金色藤叶纹，胸前一枚铜色圆扣，下摆往左后飘"
+   },
+   {
+    "id": "cloaked_passenger",
+    "zh": "船中坐着一个披深褐近黑兜帽斗篷的大身影，斗篷有金色纹饰，背对画面，兜帽边飘出几缕头发"
+   },
+   {
+    "id": "small_passenger",
+    "zh": "大身影右边坐着一个披灰褐兜帽斗篷的小身影，也背对画面"
+   },
+   {
+    "id": "wooden_boat",
+    "zh": "一条旧木船，船头往画面右前方翘起，镶金色卷纹；船舷上雕着金色荆棘藤和一朵黑玫瑰"
+   },
+   {
+    "id": "calm_water",
+    "zh": "船四周水面平静，只有细细的波纹和篙入水处的涟漪，倒映着天光"
+   },
+   {
+    "id": "far_shore_castle",
+    "zh": "远处雾中的崖上是哥特尖塔城堡，连着几座拱桥"
+   },
+   {
+    "id": "waterfalls",
+    "zh": "对岸山崖上挂着好几道瀑布"
+   },
+   {
+    "id": "light_rays",
+    "zh": "乌云裂开，几道天光斜照向城堡"
+   },
+   {
+    "id": "feathers",
+    "zh": "左侧空中飘着几片黑羽毛，水面上漂着白羽毛"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左上和左下角是挂水珠的黑玫瑰和带刺的金色荆棘藤"
+   },
+   {
+    "id": "mist",
+    "zh": "远处水面和山崖笼着灰白雾气"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "站在船尾撑长篙的人",
+    "status": "altered"
+   },
+   {
+    "zh": "船头翘起的旧木船",
+    "status": "altered"
+   },
+   {
+    "zh": "船上披斗篷的乘客",
+    "status": "present"
+   },
+   {
+    "zh": "乘客身旁的小孩",
+    "status": "present"
+   },
+   {
+    "zh": "竖在船上的六把剑",
+    "status": "present"
+   },
+   {
+    "zh": "雾中对岸崖上的城堡与拱桥",
+    "status": "altered"
+   },
+   {
+    "zh": "平稳的航程",
+    "status": "present"
+   },
+   {
+    "zh": "一边湍急、一边平静的水面",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在撑船。船上的两位一直没说话。我也没说。",
+   "水面很平，对岸还很远。我们慢慢过去。"
+  ],
+  "style_do_not_use": [
+   "对岸城堡的哥特尖塔样式",
+   "对岸的哥特拱桥",
+   "左侧的黑玫瑰与金色荆棘藤，以及船舷上同款的金色荆棘藤与黑玫瑰雕纹"
+  ],
+  "naiwa_specific": [
+   "对岸山崖上的瀑布",
+   "空中的黑羽毛和水面的白羽毛",
+   "乌云缝里照下的天光",
+   "远处的灰白雾气"
+  ]
+ },
+ {
+  "card_id": "swords_07",
+  "name": "宝剑七",
+  "keywords": [
+   "策略",
+   "隐瞒",
+   "独自行动"
+  ],
+  "upright": "奶蛙抱着五把剑悄悄溜走，还回头看了一眼。也许是聪明的策略，也许是不太光彩的小动作——要看你是谁。",
+  "reversed": "秘密被揭穿、良心不安，或者决定坦白和归还。",
+  "scene": "雾蒙蒙的灰色清晨，奶蛙抱着五把银剑踮着脚从一片彩色帐篷边溜走，回头瞥了一眼，身后地上还插着两把剑。",
+  "origin": "韦特牌中，一个人抱着五把剑踮脚离开营地，回头偷看，身后留下两把。它代表计谋、隐瞒、独自行事，也可能是机智的脱身。",
+  "correspondence": "水瓶座第三旬 · 月亮（20–30°）",
+  "golden_dawn_title": "The Lord of Unstable Effort",
+  "waite_1911": {
+   "upright": "Design, attempt, wish, hope, confidence; also quarrelling, a plan that may fail, annoyance. The design is uncertain in its import, because the significations are widely at variance with each other.",
+   "reversed": "Good advice, counsel, instruction, slander, babbling.",
+   "picture": "A man in the act of carrying away five swords rapidly; the two others of the card remain stuck in the ground. A camp is close at hand."
+  },
+  "visual_symbols": [
+   {
+    "id": "carried_swords",
+    "zh": "奶蛙双手把一捆五把银剑斜抱在胸前，剑柄朝右上，剑尖朝左下；五个圆头剑首和护手交叠在一起，剑尖只露出四个"
+   },
+   {
+    "id": "naiwa_striding",
+    "zh": "奶蛙迈大步往右走，后脚抬起离地，像在快走；不是踮脚"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙身体往右走，脸却朝画面左前方（营地那一侧），眼睛睁大，眼珠大致居中，嘴是一条平线；没有明显扭头往身后看"
+   },
+   {
+    "id": "swords_in_ground",
+    "zh": "两把银剑剑柄朝上，竖直插在老树下的地里"
+   },
+   {
+    "id": "camp_tents",
+    "zh": "左侧一顶红白条纹大帐篷，帐帘上绣着金色龙纹，后面还有几顶帐篷，挂着三角彩旗、红色旗帜和亮着的灯笼"
+   },
+   {
+    "id": "camp_people",
+    "zh": "帐篷边有一群人围在桌子和火光旁，背景里看不清面目"
+   },
+   {
+    "id": "old_tree",
+    "zh": "左侧一棵枝干扭曲的老树，挂着枯黄的叶子"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "远处雾气笼罩的山上有一座哥特城堡连着拱桥"
+   },
+   {
+    "id": "black_feathers",
+    "zh": "几片黑色羽毛在空中飘"
+   },
+   {
+    "id": "black_roses",
+    "zh": "左下前景有黑玫瑰和带金边的叶子"
+   },
+   {
+    "id": "muddy_ground",
+    "zh": "泥泞的地面有积水，倒映着奶蛙的黄色"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "抱着五把剑大步走开的人",
+    "status": "altered"
+   },
+   {
+    "zh": "抱走的五把剑",
+    "status": "present"
+   },
+   {
+    "zh": "插在地上的两把剑",
+    "status": "present"
+   },
+   {
+    "zh": "近旁的营帐",
+    "status": "present"
+   },
+   {
+    "zh": "边走边望向营地一侧的脸",
+    "status": "altered"
+   },
+   {
+    "zh": "营地远处的人群",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我拿了五把剑。剩下两把太重了。不是因为我有良心。",
+   "我回头看了一眼。没有人发现。我继续踮脚。"
+  ],
+  "style_do_not_use": [
+   "远处山上的哥特城堡与拱桥",
+   "左下的黑玫瑰与金边叶子"
+  ],
+  "naiwa_specific": [
+   "左侧挂着枯叶的老树",
+   "空中的黑羽毛",
+   "帐篷上的金龙纹",
+   "帐篷边的灯笼",
+   "泥泞积水的地面"
+  ]
+ },
+ {
+  "card_id": "swords_08",
+  "name": "宝剑八",
+  "keywords": [
+   "受困",
+   "自我限制",
+   "无力感"
+  ],
+  "upright": "奶蛙被丝带松松地缠着，两边插着八把剑。看起来被困住了，其实丝带一挣就开——困住你的更多是想法。",
+  "reversed": "意识到自己其实可以离开，开始一点点挣脱束缚。",
+  "scene": "乌云翻滚的阴天湿地上，奶蛙蒙着眼睛，身上松松地绕着几圈银灰色丝带，左右两边各插着四把银剑，远处雾中的山崖上有座城堡。",
+  "origin": "传统画面中，一位被蒙眼、松绑的女子站在泥地里，周围立着八把剑，远处是城堡。绳索并不牢固，剑也没有完全围住她——它讲的是自我设限与无力感。",
+  "correspondence": "双子座第一旬 · 木星（0–10°）",
+  "golden_dawn_title": "The Lord of Shortened Force",
+  "waite_1911": {
+   "upright": "Bad news, violent chagrin, crisis, censure, power in trammels, conflict, calumny; also sickness.",
+   "reversed": "Disquiet, difficulty, opposition, accident, treachery; what is unforeseen; fatality.",
+   "picture": "A woman, bound and hoodwinked, with the swords of the card about her. Yet it is rather a card of temporary durance than of irretrievable bondage."
+  },
+  "visual_symbols": [
+   {
+    "id": "blindfold",
+    "zh": "一条银灰色半透明布带横着蒙住奶蛙双眼，带尾在画面右侧随风飘起；只露出一条平线的嘴"
+   },
+   {
+    "id": "loose_ribbons",
+    "zh": "同样的银灰布带松松地绕着奶蛙肩膀、肚子和腿绕了几圈，双手垂在身侧，没有被绑住"
+   },
+   {
+    "id": "naiwa_standing",
+    "zh": "奶蛙身体正对观者，两脚分开站在积水里，站得笔直"
+   },
+   {
+    "id": "planted_swords",
+    "zh": "八把银剑剑尖朝下插在泥地里，左边四把、右边四把各排成一列，前方空着"
+   },
+   {
+    "id": "marsh_puddles",
+    "zh": "泥泞湿地上到处是积水，倒映着奶蛙的黄色身影和剑，杂草和石头挂着水"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "雾中崖顶一座尖塔哥特城堡，窗里亮着暖光，连着拱形引水桥，下方山崖挂着几道瀑布"
+   },
+   {
+    "id": "gnarled_tree",
+    "zh": "一棵枝干扭曲的树从左上伸进画面，挂着金褐色的叶子"
+   },
+   {
+    "id": "white_feathers",
+    "zh": "几片白羽毛在空中飘，也有落在积水上的"
+   },
+   {
+    "id": "storm_clouds",
+    "zh": "灰黑色乌云翻滚，远处山谷笼着浓雾"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左下和右下开着挂水珠的黑玫瑰，缠着带刺的金色荆棘藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "身上松松绕着几圈布带、双手自由的人",
+    "status": "altered"
+   },
+   {
+    "zh": "蒙住双眼",
+    "status": "present"
+   },
+   {
+    "zh": "身边的八把剑",
+    "status": "present"
+   },
+   {
+    "zh": "雾中崖顶带拱桥和瀑布的城堡",
+    "status": "altered"
+   },
+   {
+    "zh": "脚下的积水泥地",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我被丝带绑着。其实很松。我只是还没想好往哪走。",
+   "地上湿湿的。剑一直站着。我也一直站着。"
+  ],
+  "style_do_not_use": [
+   "城堡的哥特尖塔样式与拱形引水桥",
+   "前景挂水珠的黑玫瑰与金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "左上挂金褐叶子的老树",
+   "山崖上的瀑布",
+   "空中和积水上的白羽毛",
+   "翻滚的乌云和浓雾"
+  ]
+ },
+ {
+  "card_id": "swords_09",
+  "name": "宝剑九",
+  "keywords": [
+   "焦虑",
+   "失眠",
+   "过度担忧"
+  ],
+  "upright": "深夜在床上坐起，双手捂脸，墙上挂着九把剑。很多恐惧在夜里会被放大，天亮后可能没那么可怕。",
+  "reversed": "焦虑开始减轻，或者终于愿意说出心里的担忧、寻求帮助。",
+  "scene": "夜里的哥特石室中，奶蛙盖着深蓝被子在雕花床上坐起，双手捂住眼睛，身后深色石墙上分三组横挂着九把银剑，尖拱窗外是一轮满月。",
+  "origin": "韦特牌中，一个人深夜从床上坐起掩面哭泣，墙上横挂九把剑，被子上绣着玫瑰与星座符号。它是焦虑、噩梦与自责，很多痛苦来自脑中而非现实。",
+  "correspondence": "双子座第二旬 · 火星（10–20°）",
+  "golden_dawn_title": "The Lord of Despair and Cruelty",
+  "waite_1911": {
+   "upright": "Death, failure, miscarriage, delay, deception, disappointment, despair.",
+   "reversed": "Imprisonment, suspicion, doubt, reasonable fear, shame.",
+   "picture": "One seated on her couch in lamentation, with the swords over her. She is as one who knows no sorrow which is like unto hers. It is a card of utter desolation."
+  },
+  "visual_symbols": [
+   {
+    "id": "wall_swords",
+    "zh": "深色石墙上九把银色长剑水平横挂，分三组、每组三把，银色十字护手、黑色缠柄，剑柄在左、剑尖朝右"
+   },
+   {
+    "id": "naiwa_in_bed",
+    "zh": "奶蛙在床上坐起，下半身盖在被子里，背靠灰蓝色枕头"
+   },
+   {
+    "id": "hands_over_eyes",
+    "zh": "双手捂住两只眼睛（指缝边只露出一点眼眶），嘴没被遮住，是一条平直的线"
+   },
+   {
+    "id": "ornate_bed",
+    "zh": "深色金属床架，床头有金色卷叶雕饰，两根床柱顶上是金色尖顶球饰"
+   },
+   {
+    "id": "damask_quilt",
+    "zh": "深蓝色暗花被子，边缘绣着金色卷藤花纹，上面落着一两片黑色花瓣"
+   },
+   {
+    "id": "stone_chamber",
+    "zh": "有裂纹的深色石墙、哥特石柱和尖拱"
+   },
+   {
+    "id": "moon_window",
+    "zh": "右侧高大的哥特尖拱花窗，窗外云中一轮满月，月光斜射进屋"
+   },
+   {
+    "id": "ruins_outside",
+    "zh": "窗外远处是夜色中的哥特废墟"
+   },
+   {
+    "id": "falling_feathers",
+    "zh": "几根白色羽毛在空中飘落，被子上也落着一根"
+   },
+   {
+    "id": "canopy_drape",
+    "zh": "左上角垂着深蓝色绣金纹的床帐"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左下角一丛黑玫瑰缠着金色荆棘藤，右侧床边也有金色荆棘藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "在床上坐起的人",
+    "status": "altered"
+   },
+   {
+    "zh": "坐在床上、双手捂住眼睛的人",
+    "status": "altered"
+   },
+   {
+    "zh": "墙上分三组横挂的九把剑",
+    "status": "altered"
+   },
+   {
+    "zh": "夜里有裂纹的深色石墙",
+    "status": "altered"
+   },
+   {
+    "zh": "床",
+    "status": "present"
+   },
+   {
+    "zh": "深蓝暗花、镶卷藤花边的被子",
+    "status": "altered"
+   },
+   {
+    "zh": "床侧雕刻的打斗图",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我睡不着。墙上的剑一直在。我数到第九把就开始从头数。",
+   "月亮还亮着。只要它亮着，我就不是一个人。"
+  ],
+  "style_do_not_use": [
+   "窗外满月",
+   "哥特尖拱花窗与石柱尖拱",
+   "窗外的哥特废墟",
+   "左下的黑玫瑰和被子上的黑色花瓣",
+   "和黑玫瑰成套的金色荆棘藤",
+   "床头的金色卷叶雕饰与尖顶床柱",
+   "深蓝绣金纹床帐"
+  ],
+  "naiwa_specific": [
+   "空中飘落的白羽毛"
+  ]
+ },
+ {
+  "card_id": "swords_10",
+  "name": "宝剑十",
+  "keywords": [
+   "终结",
+   "触底",
+   "黎明前"
+  ],
+  "upright": "奶蛙趴在岸边，十把剑插在身旁，天边已经透出金色的光。最糟的已经发生了——接下来只会往上走。",
+  "reversed": "从低谷慢慢爬起来，或者拒绝承认一件事已经结束。",
+  "scene": "黑色夜空的尽头透出第一缕金色晨光，奶蛙毫发无伤地趴在深色鹅卵石岸边休息，眼睛睁着，十把银剑在它身旁插成一排，平静的暗色海水映着微光。",
+  "origin": "传统画面中，一个人趴在地上，背上插着十把剑，天空漆黑，但地平线上已经泛起金光。它是彻底的终结与触底，也是「最黑暗的时刻过去后，黎明就会到来」。",
+  "correspondence": "双子座第三旬 · 太阳（20–30°）",
+  "golden_dawn_title": "The Lord of Ruin",
+  "waite_1911": {
+   "upright": "Whatsoever is intimated by the design; also pain, affliction, tears, sadness, desolation. It is not especially a card of violent death.",
+   "reversed": "Advantage, profit, success, favour, but none of these are permanent; also power and authority.",
+   "picture": "A prostrate figure, pierced by all the swords belonging to the card."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_lying",
+    "zh": "奶蛙趴在鹅卵石上，头侧着、脸颊贴地，两只前手都摊在身前（一只在头旁、一只在下巴前），后腿向右伸向海水；身上没有伤"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "眼睛睁着，嘴是一条斜斜的平线，看不出痛苦，像在疲惫地歇着"
+   },
+   {
+    "id": "row_of_swords",
+    "zh": "十把银剑排成一排竖插在石滩上，在奶蛙身后，不碰到奶蛙"
+   },
+   {
+    "id": "horizon_sun",
+    "zh": "地平线上一轮金橙色太阳贴着海面，把海面照出一条金光"
+   },
+   {
+    "id": "dark_clouds",
+    "zh": "天空大半是翻涌的深灰黑色乌云，只有地平线附近透出橙色"
+   },
+   {
+    "id": "calm_sea",
+    "zh": "较平静的暗色海水，近处有小浪花拍上石滩"
+   },
+   {
+    "id": "pebble_shore",
+    "zh": "湿亮的黑色鹅卵石岸"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "崖顶一排残破的哥特尖拱门废墟，远处海岬上还有一座残塔"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "前景左下有几朵黑玫瑰和带刺荆棘藤，左上崖边也有暗红玫瑰和荆棘"
+   },
+   {
+    "id": "distant_mountains",
+    "zh": "地平线上有淡淡的远山轮廓"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "侧脸贴地趴在石滩上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "身后竖插成一排的十把剑",
+    "status": "altered"
+   },
+   {
+    "zh": "翻涌的乌云天空",
+    "status": "altered"
+   },
+   {
+    "zh": "地平线上透出的黄光",
+    "status": "present"
+   },
+   {
+    "zh": "平静的水面",
+    "status": "present"
+   },
+   {
+    "zh": "远处的山",
+    "status": "present"
+   },
+   {
+    "zh": "盖在人身上的红布",
+    "status": "absent"
+   },
+   {
+    "zh": "手作祝福手势",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我趴着。不是倒下了，是在休息。剑都没碰到我。",
+   "天快亮了。我再趴一会儿就起来。"
+  ],
+  "style_do_not_use": [
+   "崖顶的哥特拱门废墟与残塔",
+   "前景与崖边的黑玫瑰、暗红玫瑰",
+   "与黑玫瑰成套的荆棘藤"
+  ],
+  "naiwa_specific": [
+   "湿亮的黑色鹅卵石海岸",
+   "奶蛙毫发无伤地趴着歇息、睁着眼"
+  ]
+ },
+ {
+  "card_id": "swords_11",
+  "name": "宝剑侍从",
+  "keywords": [
+   "好奇",
+   "警觉",
+   "求知"
+  ],
+  "upright": "站在风大的山丘上，握剑警觉地看着天空。思维敏锐、求知欲强，适合学习、调查和提问。",
+  "reversed": "说话尖刻、爱八卦，或者只有想法没有行动。",
+  "scene": "清爽的白天，风把云吹得飞快，奶蛙披着石板蓝的短斗篷站在草坡上，双手握着直立的银剑，警觉地看着一群飞过的鸟。",
+  "origin": "韦特牌中，年轻人站在风吹的高地上，双手持剑，回头警惕地望着，天上有鸟群。宝剑侍从代表好奇、敏锐与求知，也有爱打探消息的一面。",
+  "correspondence": "风中之土（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Authority, overseeing, secret service, vigilance, spying, examination, and the qualities thereto belonging.",
+   "reversed": "More evil side of these qualities; what is unforeseen, unprepared state; sickness is also intimated.",
+   "picture": "A lithe, active figure holds a sword upright in both hands, while in the act of swift walking. He is passing over rugged land, and about his way the clouds are collocated wildly. He is alert and lithe, looking this way and that, as if an expected enemy might appear at any moment."
+  },
+  "visual_symbols": [
+   {
+    "id": "held_sword",
+    "zh": "奶蛙双手在胸前握住一把银剑，剑身斜指右上方，护手中央一颗蓝宝石"
+   },
+   {
+    "id": "standing_on_rock",
+    "zh": "奶蛙稳稳站在草坡上一块灰色岩石上，没有走动"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛睁圆望向前方（略朝观者），嘴是一条平线，没有回头去看飞鸟"
+   },
+   {
+    "id": "slate_blue_cape",
+    "zh": "深石板蓝短斗篷，镶金色月桂叶纹边，用一枚金色星形圆扣扣在肩头，被风吹向左侧扬起"
+   },
+   {
+    "id": "bird_flock",
+    "zh": "约 7 只灰色的鸟从右上方飞过（5 只较清楚，2 只很小很远）"
+   },
+   {
+    "id": "wild_clouds",
+    "zh": "深灰和白色的云被风扯成一缕缕，露出几块蓝天"
+   },
+   {
+    "id": "windblown_grass",
+    "zh": "山坡上的长草被风吹得朝一个方向倒伏"
+   },
+   {
+    "id": "floating_feathers",
+    "zh": "几根白羽毛在风中飘着"
+   },
+   {
+    "id": "cliff_ruins",
+    "zh": "两侧云海中高耸的峭壁，顶上是哥特尖拱门废墟"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "前景岩石旁有好几朵黑玫瑰和金色荆棘藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "站定在岩石上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "双手握在胸前、斜指上方的剑",
+    "status": "altered"
+   },
+   {
+    "zh": "长草被风吹倒的山坡与岩石",
+    "status": "altered"
+   },
+   {
+    "zh": "狂乱翻涌的云",
+    "status": "present"
+   },
+   {
+    "zh": "平静直视前方的目光",
+    "status": "altered"
+   },
+   {
+    "zh": "天上的一群鸟",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在看鸟。它们飞过去了。我记住了它们的方向。",
+   "风把披风吹起来了。我握紧剑，假装很警觉。其实是很警觉。"
+  ],
+  "style_do_not_use": [
+   "峭壁顶上的哥特拱门废墟",
+   "前景的黑玫瑰",
+   "与黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "风中飘的白羽毛",
+   "云海中的高耸峭壁"
+  ]
+ },
+ {
+  "card_id": "swords_12",
+  "name": "宝剑骑士",
+  "keywords": [
+   "果断",
+   "冲锋",
+   "直言"
+  ],
+  "upright": "骑着白马全速冲锋，剑高高举起。目标清楚、行动迅速，适合直面问题、一鼓作气。",
+  "reversed": "太过急躁、不顾后果，或言辞锋利伤了人。",
+  "scene": "阳光从被风撕开的云层里打下来，奶蛙穿着轻银甲、披着风暴蓝短斗篷，骑着白马全速冲过荒原，高举银剑，羽毛在身边打转。",
+  "origin": "传统画面中，骑士骑着白马全速冲锋，高举长剑，云层与树木被狂风吹向一边。他是行动最快的骑士：果断、勇敢，也可能鲁莽冲动。",
+  "correspondence": "风中之风（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Skill, bravery, capacity, defence, address, enmity, wrath, war, destruction, opposition, resistance, ruin. There is therefore a sense in which the card signifies death, but it carries this meaning only in its proximity to other cards of fatality.",
+   "reversed": "Imprudence, incapacity, extravagance.",
+   "picture": "He is riding in full course, as if scattering his enemies. In the design he is really a prototypical hero of romantic chivalry. He might almost be Galahad, whose sword is swift and sure because he is clean of heart."
+  },
+  "visual_symbols": [
+   {
+    "id": "charging_rider",
+    "zh": "奶蛙挺直身子坐在马鞍上，一只手握着缰绳，随马冲向画面右侧"
+   },
+   {
+    "id": "raised_sword",
+    "zh": "奶蛙另一只手高高举起银剑，剑尖斜指右上，护手镶蓝宝石，剑身反光"
+   },
+   {
+    "id": "galloping_white_horse",
+    "zh": "一匹白马全速奔跑，前腿高抬，鬃毛和尾巴向后飞扬；马具是棕色皮带，额头和胸前有金色星形徽饰"
+   },
+   {
+    "id": "silver_armour",
+    "zh": "奶蛙穿着刻金色叶纹的银色胸甲、护肩和护腕"
+   },
+   {
+    "id": "blue_cape",
+    "zh": "深蓝斗篷镶金色月桂叶纹，被风向后吹得高高扬起，肩上扣着金色星形圆扣"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "眼睛睁圆，目光大致朝向观者，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "storm_clouds_sunbeams",
+    "zh": "深灰乌云被风撕开，右上方几道阳光从云缝里射下"
+   },
+   {
+    "id": "flying_feathers",
+    "zh": "很多白羽毛在空中飞舞"
+   },
+   {
+    "id": "kicked_up_earth",
+    "zh": "马蹄下扬起尘土和碎石"
+   },
+   {
+    "id": "hill_ruins",
+    "zh": "远处山坡上有哥特尖拱门废墟"
+   },
+   {
+    "id": "black_roses",
+    "zh": "左下草丛里有几朵黑玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "挺身骑马向前冲的人",
+    "status": "altered"
+   },
+   {
+    "zh": "高举的剑",
+    "status": "present"
+   },
+   {
+    "zh": "白马",
+    "status": "present"
+   },
+   {
+    "zh": "骑士的盔甲",
+    "status": "present"
+   },
+   {
+    "zh": "被风吹乱的云",
+    "status": "present"
+   },
+   {
+    "zh": "被风吹弯的树",
+    "status": "absent"
+   },
+   {
+    "zh": "天上的鸟",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "马跑得太快了。我的肚子被风吹得往后飘。",
+   "我在冲锋。前面是云。我不怕云。"
+  ],
+  "style_do_not_use": [
+   "远处山上的哥特拱门废墟",
+   "左下的黑玫瑰"
+  ],
+  "naiwa_specific": [
+   "四处飞舞的白羽毛",
+   "云缝里射下的阳光"
+  ]
+ },
+ {
+  "card_id": "swords_13",
+  "name": "宝剑王后",
+  "keywords": [
+   "清醒",
+   "独立",
+   "坦率"
+  ],
+  "upright": "她坐在高处的石座上，一手握剑、一手抬起。清醒、独立、说话直接，用理性保护自己也帮助别人。",
+  "reversed": "过于冷淡、尖刻，或者被过去的伤痛困住，变得刻薄。",
+  "scene": "清澈明亮的高空白天，奶蛙戴着银色小冠、披着灰蓝斗篷，端坐在刻着蝴蝶的高大石座上，一手竖握银剑、一手平静地抬起，云在脚下飘。",
+  "origin": "韦特牌中，王后侧身坐在饰有蝴蝶与天使头像的王座上，一手竖剑、一手伸出，天上飞着一只鸟。她是经历过痛苦后的清醒与智慧：坦率、公正、独立。",
+  "correspondence": "风中之水（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Widowhood, female sadness and embarrassment, absence, sterility, mourning, privation, separation.",
+   "reversed": "Malice, bigotry, artifice, prudery, bale, deceit.",
+   "picture": "Her right hand raises the weapon vertically and the hilt rests on an arm of her royal chair; the left hand is extended, the arm raised; her countenance is severe but chastened; it suggests familiarity with sorrow. It does not represent mercy, and, her sword notwithstanding, she is scarcely a symbol of power."
+  },
+  "visual_symbols": [
+   {
+    "id": "upright_sword",
+    "zh": "奶蛙一只手竖握银剑，剑尖朝天，剑柄末端停在扶手上方"
+   },
+   {
+    "id": "raised_open_hand",
+    "zh": "另一只手抬到肩旁，手掌张开朝上"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "正面端坐，眼睛睁圆直视前方，嘴是一条平线，表情平静、没有严厉或哀伤"
+   },
+   {
+    "id": "silver_crown",
+    "zh": "一顶尖齿银冠，镶几颗蓝宝石"
+   },
+   {
+    "id": "grey_blue_cape",
+    "zh": "灰蓝色斗篷绣满金色藤叶，胸前一枚蝴蝶圆扣，长长垂到王座台阶上"
+   },
+   {
+    "id": "butterfly_throne",
+    "zh": "高大的灰色石王座，椅背顶部雕一只大蝴蝶，两边扶手正面也各雕一只蝴蝶和叶纹，椅背是哥特尖拱镂空"
+   },
+   {
+    "id": "clouds_below",
+    "zh": "王座周围和脚下是翻涌的白色云海，在高处"
+   },
+   {
+    "id": "white_roses",
+    "zh": "王座顶上和前景台阶旁开着奶白色玫瑰"
+   },
+   {
+    "id": "gold_thorns",
+    "zh": "金色荆棘藤缠在王座、台阶和前景"
+   },
+   {
+    "id": "falling_feathers",
+    "zh": "几根白羽毛在空中飘落"
+   },
+   {
+    "id": "cliff_ruins",
+    "zh": "两侧云海中的峭壁顶上有哥特拱门废墟"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "正面端坐王座的人",
+    "status": "altered"
+   },
+   {
+    "zh": "竖握在扶手上方、剑尖朝天的剑",
+    "status": "altered"
+   },
+   {
+    "zh": "抬到肩旁、掌心朝上的手",
+    "status": "altered"
+   },
+   {
+    "zh": "平静直视前方的面容",
+    "status": "altered"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "刻蝴蝶的王座",
+    "status": "present"
+   },
+   {
+    "zh": "低处的云",
+    "status": "present"
+   },
+   {
+    "zh": "天上的一只鸟",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我举起一只手。不是打招呼，是表示我在听。",
+   "王座上刻着蝴蝶。它们很轻，我的剑很重。我们很平衡。"
+  ],
+  "style_do_not_use": [
+   "峭壁顶上的哥特拱门废墟",
+   "王座椅背的哥特尖拱镂空",
+   "金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "王座与前景的白玫瑰",
+   "飘落的白羽毛",
+   "奶蛙掌心朝上抬起的手"
+  ]
+ },
+ {
+  "card_id": "swords_14",
+  "name": "宝剑国王",
+  "keywords": [
+   "理性",
+   "权威",
+   "公正"
+  ],
+  "upright": "他正面端坐，剑竖得笔直。理性、公正、有原则，用清晰的判断做出决定。",
+  "reversed": "冷酷、专断，或用权力和道理压人。",
+  "scene": "蓝天白云的清爽白天，奶蛙戴着银色小冠、穿深蓝长袍，正面端坐在刻着蝴蝶与新月的高大石座上，一手竖握银剑，身后是高高的柏树和被风吹散的云。",
+  "origin": "传统画面中，国王正面坐在饰有蝴蝶与新月的王座上，手持微微倾斜的剑，背后是高高的树和飞鸟。他是理性与法则的掌控者：公正、权威、以思想统御。",
+  "correspondence": "风中之火（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Whatsoever arises out of the idea of judgment and all its connexions—power, command, authority, militant intelligence, law, offices of the crown, and so forth.",
+   "reversed": "Cruelty, perversity, barbarity, perfidy, evil intention.",
+   "picture": "He sits in judgment, holding the un­sheathed sign of his suit. He recalls, of course, the conventional Symbol of Justice in the Trumps Major, and he may represent this virtue, but he is rather the power of life and death, in virtue of his office."
+  },
+  "visual_symbols": [
+   {
+    "id": "upright_sword",
+    "zh": "奶蛙一只手竖握出鞘的银剑，剑尖朝天"
+   },
+   {
+    "id": "hand_on_armrest",
+    "zh": "另一只手搭在右侧扶手上"
+   },
+   {
+    "id": "naiwa_frontal",
+    "zh": "正面端坐，眼睛睁圆直视前方，嘴是一条平线，神情平静端正"
+   },
+   {
+    "id": "silver_crown",
+    "zh": "一顶尖齿银冠，正中镶蓝宝石"
+   },
+   {
+    "id": "deep_blue_robe",
+    "zh": "深蓝天鹅绒长袍绣满金色月桂叶纹，胸前一枚蝴蝶圆扣，铺满王座和台阶"
+   },
+   {
+    "id": "butterfly_crescent_throne",
+    "zh": "高大的石王座，椅背顶上雕一只大蝴蝶，两侧各一弯新月，扶手上雕蝴蝶和叶纹，台阶正面雕一弯新月和月桂枝，椅背是哥特尖拱镂空"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "王座两边各有两棵细高的柏树"
+   },
+   {
+    "id": "white_roses",
+    "zh": "王座顶上缠着一圈白玫瑰，两侧下方也开着白玫瑰"
+   },
+   {
+    "id": "windswept_clouds",
+    "zh": "蓝天上被风吹散的白云，远处云海"
+   },
+   {
+    "id": "cliff_ruins",
+    "zh": "远处云中峭壁顶上有哥特拱门废墟"
+   },
+   {
+    "id": "falling_feathers",
+    "zh": "几根白羽毛飘在空中"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "正面端坐王座、神情端正的人",
+    "status": "altered"
+   },
+   {
+    "zh": "手握出鞘的剑",
+    "status": "present"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "刻有蝴蝶与新月的王座",
+    "status": "present"
+   },
+   {
+    "zh": "蓝色长袍",
+    "status": "present"
+   },
+   {
+    "zh": "王座两侧细高的柏树",
+    "status": "altered"
+   },
+   {
+    "zh": "低处的云",
+    "status": "present"
+   },
+   {
+    "zh": "天上的两只鸟",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "剑要竖得很直。我已经保持这个姿势一个小时了。",
+   "我在思考。表情和不思考的时候一样。"
+  ],
+  "style_do_not_use": [
+   "远处峭壁顶上的哥特拱门废墟",
+   "王座椅背的哥特尖拱镂空"
+  ],
+  "naiwa_specific": [
+   "王座顶上和两侧的白玫瑰",
+   "飘落的白羽毛",
+   "奶蛙另一只手搭在扶手上"
+  ]
+ }
+]

@@ -1,0 +1,4266 @@
+{
+ "$comment": "小牌低语种子（2026-12-10）：每张 3 条，子代理按 minor_seeds/BRIEF.md 写、独立审查。小牌没有命题层，proposition_ref 为 none。运行时作为「可选的低语」。",
+ "seeds": [
+  {
+   "seed_id": "seed.cups_01.01",
+   "card_refs": [
+    "cups_01"
+   ],
+   "symbol_refs": [
+    "hand_from_cloud",
+    "silver_gold_cup"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "那只手只托着杯沿，满出来的就让它满出来。",
+    "en": "The hand only holds the rim; what overflows is left to overflow."
+   },
+   "expansion_topics": [
+    "满溢",
+    "不控制"
+   ],
+   "counterexamples": [
+    "用户正为付出太多、被消耗而困扰时，不用来鼓励继续付出"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_01.02",
+   "card_refs": [
+    "cups_01"
+   ],
+   "symbol_refs": [
+    "five_streams",
+    "water_lily_pond"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "水落进池塘，一圈一圈的涟漪，是接住的样子。",
+    "en": "Water falls into the pond; the widening rings are what catching looks like."
+   },
+   "expansion_topics": [
+    "接纳",
+    "被接住"
+   ],
+   "counterexamples": [
+    "用户的心意被拒绝或没有回应时，不暗示是对方不会接、或是自己给错了",
+    "不用来要求用户必须敞开心门"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_01.03",
+   "card_refs": [
+    "cups_01"
+   ],
+   "symbol_refs": [
+    "naiwa_seated"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "奶蛙坐在池边石头上，脚伸到水边，没起身去捧。",
+    "en": "Naiwa sits on the stone by the pond, feet near the water, not getting up to catch any."
+   },
+   "expansion_topics": [
+    "接收",
+    "不强求"
+   ],
+   "counterexamples": [
+    "用户需要主动争取一段关系或机会时，不用来劝其等待",
+    "不把用户的被动或疲惫说成从容"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_02.01",
+   "card_refs": [
+    "cups_02"
+   ],
+   "symbol_refs": [
+    "two_naiwa_pledging"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": "",
+   "aphorism": {
+    "zh": "一样大小的两只，面对面站着，谁也不用仰头。",
+    "en": "Two of the same size, face to face; neither has to look up."
+   },
+   "expansion_topics": [
+    "平等",
+    "连结"
+   ],
+   "counterexamples": [
+    "用户处在明显失衡或被控制的关系里时，不用来美化这段关系",
+    "用户刚失去伴侣或朋友时不使用"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_02.02",
+   "card_refs": [
+    "cups_02"
+   ],
+   "symbol_refs": [
+    "twisted_ribbons"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "两条丝带缠在一起，也还是两条。",
+    "en": "Two ribbons twist together, and are still two."
+   },
+   "expansion_topics": [
+    "界限",
+    "亲密"
+   ],
+   "counterexamples": [
+    "用户想要更深的承诺、渴望靠近时，不用来劝其保持距离",
+    "不用来暗示对方在退缩"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_02.03",
+   "card_refs": [
+    "cups_02"
+   ],
+   "symbol_refs": [
+    "winged_lion_head"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "头顶的狮子亮着光，那两只眼里只有对方。",
+    "en": "The lion glows overhead; the two have eyes only for each other."
+   },
+   "expansion_topics": [
+    "专注",
+    "关系本身"
+   ],
+   "counterexamples": [
+    "用户在关系中被忽视、看不到对方回应时不使用",
+    "用户在问合作中的规则或外部条件时，不用来淡化这些"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_03.01",
+   "card_refs": [
+    "cups_03"
+   ],
+   "symbol_refs": [
+    "raised_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "杯子在中间一碰，溅起的水花没人去擦。",
+    "en": "The cups clink in the middle; nobody wipes up the splash."
+   },
+   "expansion_topics": [
+    "庆祝",
+    "放松"
+   ],
+   "counterexamples": [
+    "用户在谈饮酒、过度消费或聚会失控时，不用这句",
+    "用户正因孤单或被排挤而难过时不使用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_03.02",
+   "card_refs": [
+    "cups_03"
+   ],
+   "symbol_refs": [
+    "three_naiwa"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "左右两只对望，中间那只望着前方。",
+    "en": "The two at the sides look at each other; the one in the middle looks ahead."
+   },
+   "expansion_topics": [
+    "人群中的孤单",
+    "各自的位置"
+   ],
+   "counterexamples": [
+    "用户正开心地分享聚会或友谊时，不用这句暗示有人被冷落",
+    "不据此推断用户的朋友之间有矛盾或八卦"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_03.03",
+   "card_refs": [
+    "cups_03"
+   ],
+   "symbol_refs": [
+    "harvest_basket",
+    "pumpkins"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "The conclusion of any matter in plenty, perfection and merriment",
+   "aphorism": {
+    "zh": "葡萄装满了篮子，这一季算是收了尾。",
+    "en": "The basket is full of grapes; this season has come to its close."
+   },
+   "expansion_topics": [
+    "收获",
+    "告一段落"
+   ],
+   "counterexamples": [
+    "用户的事情还在进行、尚未有结果时，不用来暗示已经结束",
+    "不用来预测会有好结果"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_04.01",
+   "card_refs": [
+    "cups_04"
+   ],
+   "symbol_refs": [
+    "three_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "三只杯在草地上排好，都亮着，没有一只被拿起。",
+    "en": "Three cups sit in a row on the grass, all glowing; none has been picked up."
+   },
+   "expansion_topics": [
+    "倦怠",
+    "提不起兴趣"
+   ],
+   "counterexamples": [
+    "用户处在抑郁或长期低落中时，不把提不起兴趣说成挑剔或不知足",
+    "不用来暗示用户辜负了身边的好东西"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_04.02",
+   "card_refs": [
+    "cups_04"
+   ],
+   "symbol_refs": [
+    "hand_from_cloud"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "another wine, as if a fairy gift, is now offered",
+   "aphorism": {
+    "zh": "云里的手一直托着第四只杯，不催。",
+    "en": "The hand in the cloud keeps holding out the fourth cup, without hurrying anyone."
+   },
+   "expansion_topics": [
+    "新的可能",
+    "不着急"
+   ],
+   "counterexamples": [
+    "用户正因错过机会而自责时，不用这句加重懊悔",
+    "不用来保证机会一定还在"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_04.03",
+   "card_refs": [
+    "cups_04"
+   ],
+   "symbol_refs": [
+    "naiwa_arms_folded"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "它没看云里的手，倒是正看着看牌的人。",
+    "en": "It isn't looking at the hand in the cloud; it's looking at whoever reads the card."
+   },
+   "expansion_topics": [
+    "注意力",
+    "自我觉察"
+   ],
+   "counterexamples": [
+    "用户需要认真分析具体选择时，不以玩笑代替",
+    "用户感到被审视、被责备时不使用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_05.01",
+   "card_refs": [
+    "cups_05"
+   ],
+   "symbol_refs": [
+    "fallen_cups",
+    "standing_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "three have been taken, but two are left",
+   "aphorism": {
+    "zh": "倒了三只，还立着两只；两边都是真的。",
+    "en": "Three have fallen, two still stand; both are true."
+   },
+   "expansion_topics": [
+    "失去",
+    "还剩下的"
+   ],
+   "counterexamples": [
+    "用户正在哀悼亲友离世时，不用「还剩下的」淡化失去",
+    "不用来催促用户转身看好的一面"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_05.02",
+   "card_refs": [
+    "cups_05"
+   ],
+   "symbol_refs": [
+    "stone_bridge"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "石桥架在河上，不催谁过去。",
+    "en": "The stone bridge spans the river and hurries no one across."
+   },
+   "expansion_topics": [
+    "走出来",
+    "时间"
+   ],
+   "counterexamples": [
+    "用户还处在悲伤最重的时候，不用来暗示该往前走了",
+    "用户想尽快行动、处理现实问题时，不用来劝慢"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_05.03",
+   "card_refs": [
+    "cups_05"
+   ],
+   "symbol_refs": [
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "existential_extension",
+   "aphorism": {
+    "zh": "带一丝淡笑，也不耽误难过。",
+    "en": "A faint smile doesn't get in the way of grief."
+   },
+   "expansion_topics": [
+    "复杂情绪",
+    "哀伤"
+   ],
+   "counterexamples": [
+    "用户明确表示只是难过、笑不出来时，不用这句",
+    "不用来暗示用户其实没那么伤心"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_06.01",
+   "card_refs": [
+    "cups_06"
+   ],
+   "symbol_refs": [
+    "small_naiwa_giving",
+    "big_naiwa_receiving"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "小的那只把花递过去，大的那只摊开了手。",
+    "en": "The small one holds out the flowers; the big one opens a hand."
+   },
+   "expansion_topics": [
+    "单纯的善意",
+    "给与接"
+   ],
+   "counterexamples": [
+    "用户谈到童年创伤或不愉快的过去时，不用这句美化童年",
+    "不用来劝用户接受伤害过自己的人的示好"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_06.02",
+   "card_refs": [
+    "cups_06"
+   ],
+   "symbol_refs": [
+    "stone_steps",
+    "stone_arch"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "The future, renewal",
+   "aphorism": {
+    "zh": "旧台阶长了苔，拱门上的藤还在开新花。",
+    "en": "The old steps have grown moss; the vine on the arch still puts out new flowers."
+   },
+   "expansion_topics": [
+    "旧地方",
+    "更新"
+   ],
+   "counterexamples": [
+    "用户正困在过去、为此痛苦时，不用来暗示回去就会好",
+    "不用来预测旧关系会重新开始"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_06.03",
+   "card_refs": [
+    "cups_06"
+   ],
+   "symbol_refs": [
+    "flower_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "这里的杯子都插着花，没有一只是用来喝水的。",
+    "en": "Every cup here holds flowers; not one is for drinking."
+   },
+   "expansion_topics": [
+    "无用之用",
+    "心意"
+   ],
+   "counterexamples": [
+    "用户在谈实际的生计、需要现实回报时，不用来淡化需求",
+    "不把用户对回报的期待说成不纯粹"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_07.01",
+   "card_refs": [
+    "cups_07"
+   ],
+   "symbol_refs": [
+    "cup_veiled_figure"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "纱里透着金光，里面是什么却看不清。",
+    "en": "Gold light shows through the veil; what's inside can't be made out."
+   },
+   "expansion_topics": [
+    "幻象",
+    "投射"
+   ],
+   "counterexamples": [
+    "用户担心被他人欺骗时，不用来暗示某个具体的人在隐瞒",
+    "用户已经掌握清楚的事实时不使用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_07.02",
+   "card_refs": [
+    "cups_07"
+   ],
+   "symbol_refs": [
+    "cup_jewels",
+    "cup_snake"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "宝石和蛇盛在一样的杯里，远远看去差不多。",
+    "en": "Jewels and a snake sit in the same kind of cup; from afar they look alike."
+   },
+   "expansion_topics": [
+    "分辨",
+    "诱惑"
+   ],
+   "counterexamples": [
+    "不用来把用户的某个具体愿望评判为陷阱",
+    "用户已经因犹豫太久而焦虑时，不用来加深怀疑"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_07.03",
+   "card_refs": [
+    "cups_07"
+   ],
+   "symbol_refs": [
+    "naiwa_from_behind"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "站在岸边往上望，脚下的石头倒是实的。",
+    "en": "Standing on the shore, gazing up; the rock underfoot, at least, is solid."
+   },
+   "expansion_topics": [
+    "落地",
+    "现实"
+   ],
+   "counterexamples": [
+    "用户在谈梦想、想被鼓励时，不用这句泼冷水",
+    "不把想象力说成不切实际"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_08.01",
+   "card_refs": [
+    "cups_08"
+   ],
+   "symbol_refs": [
+    "eight_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "a matter which has been thought to be important is really of slight consequence",
+   "aphorism": {
+    "zh": "杯子一只没少，只是不再是要找的东西。",
+    "en": "Not a single cup is missing; they're just no longer what is being sought."
+   },
+   "expansion_topics": [
+    "离开",
+    "意义"
+   ],
+   "counterexamples": [
+    "用户被迫离开工作、关系或住处时，不说成是自己不再需要",
+    "不用来暗示用户应该放弃现有的一切"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_08.02",
+   "card_refs": [
+    "cups_08"
+   ],
+   "symbol_refs": [
+    "misty_mountains",
+    "walking_staff"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "远处的山峰还看不清，拄着杖，一步是一步。",
+    "en": "The far peaks are still unclear; leaning on the staff, one step at a time."
+   },
+   "expansion_topics": [
+    "寻找",
+    "未知"
+   ],
+   "counterexamples": [
+    "用户需要清楚的计划或具体信息时，不只给比喻",
+    "用户想走却被现实条件困住时，不暗示只是不够勇敢"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_08.03",
+   "card_refs": [
+    "cups_08"
+   ],
+   "symbol_refs": [
+    "naiwa_walking_away"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "背过身走开，脸上看不出难过，也看不出轻松。",
+    "en": "Walking away with its back turned, the face shows neither sorrow nor relief."
+   },
+   "expansion_topics": [
+    "复杂心情",
+    "告别"
+   ],
+   "counterexamples": [
+    "用户明确说离开后很痛苦时，不用来淡化感受",
+    "不用来猜测用户的真实心情"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_09.01",
+   "card_refs": [
+    "cups_09"
+   ],
+   "symbol_refs": [
+    "nine_cups",
+    "curved_table"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Concord, contentment, physical bien-être",
+   "aphorism": {
+    "zh": "九只杯沿着桌边排开，数得清，也就够了。",
+    "en": "Nine cups along the table's edge; countable, and that is enough."
+   },
+   "expansion_topics": [
+    "满足",
+    "知足"
+   ],
+   "counterexamples": [
+    "用户的基本需要还没被满足时，不用「够了」劝其知足",
+    "不用来否定用户还想要更多的正当愿望"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_09.02",
+   "card_refs": [
+    "cups_09"
+   ],
+   "symbol_refs": [
+    "naiwa_face"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "嘴是一条平线；满足不一定要笑出来。",
+    "en": "The mouth is a flat line; contentment doesn't have to show as a smile."
+   },
+   "expansion_topics": [
+    "安静的满足",
+    "表达"
+   ],
+   "counterexamples": [
+    "用户情绪低落、并不满足时，不用来暗示其应该满足",
+    "不用来评价用户的表情或情绪表达"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_09.03",
+   "card_refs": [
+    "cups_09"
+   ],
+   "symbol_refs": [
+    "carved_settee",
+    "naiwa_seated"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "长椅软软的，靠上去就不太想起身了。",
+    "en": "The settee is soft; once leaned back, getting up loses its appeal."
+   },
+   "expansion_topics": [
+    "享受",
+    "沉溺"
+   ],
+   "counterexamples": [
+    "用户在谈成瘾、暴食或过度消费时，不用这句开玩笑",
+    "用户需要休息时，不用来暗示其贪图安逸"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_10.01",
+   "card_refs": [
+    "cups_10"
+   ],
+   "symbol_refs": [
+    "cottage"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "the town, village or country inhabited by the Querent",
+   "aphorism": {
+    "zh": "窗里透着暖光，烟囱冒着烟，日子在过。",
+    "en": "Warm light in the window, smoke from the chimney; days are being lived."
+   },
+   "expansion_topics": [
+    "家",
+    "日常"
+   ],
+   "counterexamples": [
+    "用户没有家、或家庭关系带来伤害时，不用这句",
+    "用户正在为家庭冲突痛苦时，不用来描绘理想家庭"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_10.02",
+   "card_refs": [
+    "cups_10"
+   ],
+   "symbol_refs": [
+    "big_naiwa_pair"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "各站一边，没有挨着，手还是一起举起来了。",
+    "en": "Each on its own side, not touching, yet the hands go up together."
+   },
+   "expansion_topics": [
+    "和而不同",
+    "家人"
+   ],
+   "counterexamples": [
+    "用户处在冷暴力或被忽视的家庭里时，不用来美化距离",
+    "不用来劝分开的家人和好"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_10.03",
+   "card_refs": [
+    "cups_10"
+   ],
+   "symbol_refs": [
+    "faces_forward",
+    "rainbow_cups"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "彩虹就在头顶，几只奶蛙谁也没抬头。",
+    "en": "The rainbow is right overhead, and not one of them looks up."
+   },
+   "expansion_topics": [
+    "身在其中",
+    "平常的幸福"
+   ],
+   "counterexamples": [
+    "用户正渴望圆满、为此难过时，不用来暗示幸福就在身边没发现",
+    "不用来评判用户不懂珍惜"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_11.01",
+   "card_refs": [
+    "cups_11"
+   ],
+   "symbol_refs": [
+    "leaping_fish"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "news, message",
+   "aphorism": {
+    "zh": "杯里探出一条小鱼，张着嘴，像有话要说。",
+    "en": "A little fish leaps out of the cup, mouth open, as if it had something to say."
+   },
+   "expansion_topics": [
+    "消息",
+    "惊喜"
+   ],
+   "counterexamples": [
+    "用户在等待具体的回复或结果时，不用来预测会有好消息",
+    "不用来暗示某人对用户有意"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_11.02",
+   "card_refs": [
+    "cups_11"
+   ],
+   "symbol_refs": [
+    "lily_cap"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "帽上插着一朵百合，旁边还有个花苞没开。",
+    "en": "A lily is tucked in the cap, with a bud beside it not yet open."
+   },
+   "expansion_topics": [
+    "萌芽",
+    "慢慢来"
+   ],
+   "counterexamples": [
+    "用户面临截止日期、需要马上产出时，不用来劝其慢慢等",
+    "不用来暗示用户的想法还不成熟"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_11.03",
+   "card_refs": [
+    "cups_11"
+   ],
+   "symbol_refs": [
+    "naiwa_gaze",
+    "raised_cup"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "杯子举在肩旁，眼睛却望着前面，没看杯里。",
+    "en": "The cup is raised by the shoulder, but the eyes look ahead, not into it."
+   },
+   "expansion_topics": [
+    "没说出口的心意",
+    "回避"
+   ],
+   "counterexamples": [
+    "用户已经表达了心意却没被回应时，不用来暗示其在回避",
+    "不推断用户在压抑情绪"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_12.01",
+   "card_refs": [
+    "cups_12"
+   ],
+   "symbol_refs": [
+    "white_horse"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Arrival, approach—sometimes that of a messenger",
+   "aphorism": {
+    "zh": "白马在浅水里慢慢走，抬脚时才溅起一点水。",
+    "en": "The white horse walks slowly through the shallows, splashing only when a hoof lifts."
+   },
+   "expansion_topics": [
+    "靠近",
+    "邀请"
+   ],
+   "counterexamples": [
+    "用户在等对方表态、为此焦虑时，不用来预测对方正在靠近",
+    "不用来劝用户接受某个具体的追求者"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_12.02",
+   "card_refs": [
+    "cups_12"
+   ],
+   "symbol_refs": [
+    "held_cup"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "杯子一直捧在胸前，还没有递出去。",
+    "en": "The cup stays held at the chest; it hasn't been offered yet."
+   },
+   "expansion_topics": [
+    "心意",
+    "未出口"
+   ],
+   "counterexamples": [
+    "不用来暗示对方的邀请或承诺不真诚",
+    "用户已经主动表达过时，不用来说其还没有付出"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_12.03",
+   "card_refs": [
+    "cups_12"
+   ],
+   "symbol_refs": [
+    "armored_naiwa"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "Graceful, but not warlike; riding quietly",
+   "aphorism": {
+    "zh": "穿着铠甲，甲上刻的却是百合。",
+    "en": "Clad in armour, yet the armour is engraved with lilies."
+   },
+   "expansion_topics": [
+    "温和",
+    "姿态"
+   ],
+   "counterexamples": [
+    "用户在关系里需要保护自己、提防对方时，不用来劝其放下防备",
+    "不用来判断某个具体追求者是否真诚"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_13.01",
+   "card_refs": [
+    "cups_13"
+   ],
+   "symbol_refs": [
+    "lidded_cup"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "she sees, but she also acts, and her activity feeds her dream",
+   "aphorism": {
+    "zh": "一只手捧着杯，另一只手掀开了杯盖。",
+    "en": "One hand holds the cup; the other has lifted the lid."
+   },
+   "expansion_topics": [
+    "直觉与行动",
+    "主动"
+   ],
+   "counterexamples": [
+    "用户已在照顾别人中被耗尽时，不用来鼓励其再多做一些",
+    "不用来暗示用户凭直觉就该马上行动"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_13.02",
+   "card_refs": [
+    "cups_13"
+   ],
+   "symbol_refs": [
+    "throne_at_sea"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "离海这么近，台阶总是湿的。",
+    "en": "So close to the sea, the steps are always wet."
+   },
+   "expansion_topics": [
+    "共情的代价",
+    "界限"
+   ],
+   "counterexamples": [
+    "用户正因照顾他人而被耗尽时，不用来说这是理所当然的",
+    "不暗示用户太敏感"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_13.03",
+   "card_refs": [
+    "cups_13"
+   ],
+   "symbol_refs": [
+    "crab"
+   ],
+   "proposition_ref": "none",
+   "framework": "daoist_extension",
+   "aphorism": {
+    "zh": "台阶上有一只小螃蟹，王座边也容得下它。",
+    "en": "A small crab sits on the steps; there's room for it beside the throne."
+   },
+   "expansion_topics": [
+    "包容",
+    "小事"
+   ],
+   "counterexamples": [
+    "用户需要设立界限、拒绝某人时，不用来劝其包容",
+    "用户在谈被他人侵犯时不使用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_14.01",
+   "card_refs": [
+    "cups_14"
+   ],
+   "symbol_refs": [
+    "throne_in_sea"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "王座就立在浪里；平静不是离开海，是坐在海中间。",
+    "en": "The throne stands right in the waves; calm isn't leaving the sea, it's sitting in it."
+   },
+   "expansion_topics": [
+    "情绪成熟",
+    "在动荡中"
+   ],
+   "counterexamples": [
+    "用户处在不安全的环境、需要离开时，不用来劝其留下保持平静",
+    "不要求正在崩溃的用户保持镇定"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_14.02",
+   "card_refs": [
+    "cups_14"
+   ],
+   "symbol_refs": [
+    "leaping_fish",
+    "stormy_sea"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "浪里跃起一条银鱼，翻涌的海也养着活物。",
+    "en": "A silver fish leaps from the waves; a churning sea still keeps living things."
+   },
+   "expansion_topics": [
+    "情绪",
+    "生机"
+   ],
+   "counterexamples": [
+    "用户正被情绪淹没、需要先稳住时，不用来美化翻涌",
+    "不用来劝用户把痛苦当成养分"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.cups_14.03",
+   "card_refs": [
+    "cups_14"
+   ],
+   "symbol_refs": [
+    "raised_cup",
+    "sceptre"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "一手杯，一手杖：感受和分寸，各占一只手。",
+    "en": "Cup in one hand, sceptre in the other: feeling and measure, one hand each."
+   },
+   "expansion_topics": [
+    "感受与分寸",
+    "平衡"
+   ],
+   "counterexamples": [
+    "用户情绪需要被充分表达时，不用来要求其克制",
+    "不用来评价用户处理情绪的方式不够成熟"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_01.01",
+   "card_refs": [
+    "pentacles_01"
+   ],
+   "symbol_refs": [
+    "hand_from_cloud"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "掌心朝上的手，是托着，不是攥着。",
+    "en": "The upturned hand is holding it out, not holding on."
+   },
+   "expansion_topics": [
+    "机会",
+    "给予"
+   ],
+   "counterexamples": [
+    "用户刚错过机会、正懊恼时，不用来暗示「机会一直摆在那里是你没接」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_01.02",
+   "card_refs": [
+    "pentacles_01"
+   ],
+   "symbol_refs": [
+    "stone_path"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "石径铺到了脚边，走不走，石头不催。",
+    "en": "The stone path reaches the feet. Whether to walk it, the stones don't say."
+   },
+   "expansion_topics": [
+    "落地",
+    "起步"
+   ],
+   "counterexamples": [
+    "用户面临明确期限、必须尽快行动时不使用",
+    "不用来暗示用户迟迟不动是拖延"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_01.03",
+   "card_refs": [
+    "pentacles_01"
+   ],
+   "symbol_refs": [
+    "naiwa_standing",
+    "golden_pentacle"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "星币在右上方发光，奶蛙的眼睛只往那边偏了一点。",
+    "en": "The pentacle glows up to the right; Naiwa's eyes drift only slightly that way."
+   },
+   "expansion_topics": [
+    "好奇",
+    "不动声色"
+   ],
+   "counterexamples": [
+    "用户正为一个机会兴奋时，不用来泼冷水",
+    "不把用户的谨慎或冷淡说成错过"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_02.01",
+   "card_refs": [
+    "pentacles_02"
+   ],
+   "symbol_refs": [
+    "floating_pentacles"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两枚星币都悬在半空，没有一枚握在手里。",
+    "en": "Both pentacles hang in the air; neither is in hand."
+   },
+   "expansion_topics": [
+    "多线并行",
+    "悬而未决"
+   ],
+   "counterexamples": [
+    "用户已经因事情太多而焦虑失眠时，不用来强调「什么都没抓住」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_02.02",
+   "card_refs": [
+    "pentacles_02"
+   ],
+   "symbol_refs": [
+    "infinity_ribbon"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "两枚星币连在一条丝带上，丝带的一头落在一只手里。",
+    "en": "Both pentacles hang on one ribbon, and one end of it rests in a single hand."
+   },
+   "expansion_topics": [
+    "平衡",
+    "负荷"
+   ],
+   "counterexamples": [
+    "不用来暗示用户应该独自扛下所有事",
+    "用户在讲家庭或经济上的真实重担时，不把它说成技巧问题"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_02.03",
+   "card_refs": [
+    "pentacles_02"
+   ],
+   "symbol_refs": [
+    "dancing_naiwa"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "腿踢得再高，总有一只脚平踩在石地上。",
+    "en": "However high one leg kicks, one foot stays flat on the stone."
+   },
+   "expansion_topics": [
+    "节奏",
+    "站稳"
+   ],
+   "counterexamples": [
+    "用户已经失去平衡、明显撑不住时不使用，不暗示「你其实还站得稳」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_03.01",
+   "card_refs": [
+    "pentacles_03"
+   ],
+   "symbol_refs": [
+    "three_pentacles_arch"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "三枚星币排成三角，少了哪一枚都立不稳。",
+    "en": "Three pentacles in a triangle; take any one away and it won't stand."
+   },
+   "expansion_topics": [
+    "合作",
+    "分工"
+   ],
+   "counterexamples": [
+    "用户在合作里被压榨、想退出时，不用来劝其留下",
+    "不暗示用户是团队里可有可无或缺一不可的那个"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": ""
+  },
+  {
+   "seed_id": "seed.pentacles_03.02",
+   "card_refs": [
+    "pentacles_03"
+   ],
+   "symbol_refs": [
+    "blueprint",
+    "wooden_scaffold"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "图纸在下面，凿子在上面，中间隔着脚手架。",
+    "en": "The plan is down below, the chisel up above, a scaffold in between."
+   },
+   "expansion_topics": [
+    "沟通",
+    "各说各话"
+   ],
+   "counterexamples": [
+    "用户只是在问手艺或技能本身时不使用",
+    "不据此判断合作中是谁的责任"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_03.03",
+   "card_refs": [
+    "pentacles_03"
+   ],
+   "symbol_refs": [
+    "tool_box",
+    "naiwa_sculptor"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "工具箱里插满了锤子和凿子，每只手只拿得了一把。",
+    "en": "The toolbox is full of hammers and chisels; each hand holds only one."
+   },
+   "expansion_topics": [
+    "专注",
+    "手艺"
+   ],
+   "counterexamples": [
+    "用户需要学很多技能、资源不足时，不用来劝其「只专注一样」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_04.01",
+   "card_refs": [
+    "pentacles_04"
+   ],
+   "symbol_refs": [
+    "clasped_pentacle"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "守住的东西是真的，抓紧的手也是真的。",
+    "en": "What is kept is real, and so is the hand that grips it."
+   },
+   "expansion_topics": [
+    "守护",
+    "安全感"
+   ],
+   "counterexamples": [
+    "不用来评判用户吝啬或放不下",
+    "用户刚经历财务损失、正在保住仅有的东西时，不暗示其抓得太紧"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "The surety of possessions, cleaving to that which one has"
+  },
+  {
+   "seed_id": "seed.pentacles_04.02",
+   "card_refs": [
+    "pentacles_04"
+   ],
+   "symbol_refs": [
+    "market_crowd"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "身后的集市人来人往，钱在那边是流动的。",
+    "en": "Behind, the market bustles; over there, money moves."
+   },
+   "expansion_topics": [
+    "流动",
+    "封闭"
+   ],
+   "counterexamples": [
+    "用户经济拮据、必须节省时不使用，不劝其花钱或投资",
+    "不用来暗示用户该借钱给别人"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_04.03",
+   "card_refs": [
+    "pentacles_04"
+   ],
+   "symbol_refs": [
+    "head_pentacle",
+    "naiwa_seated"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "头上竖着顶一枚星币，眼睛就只好直视前方。",
+    "en": "With a pentacle balanced on its head, the eyes can only look straight ahead."
+   },
+   "expansion_topics": [
+    "谨慎",
+    "视野"
+   ],
+   "counterexamples": [
+    "用户需要专注、不想分心时，不把专注说成狭隘"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_05.01",
+   "card_refs": [
+    "pentacles_05"
+   ],
+   "symbol_refs": [
+    "snowfall"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "雪下得很大，积得很深，脚印还留在上面。",
+    "en": "The snow falls heavy and lies deep; the footprints are still in it."
+   },
+   "expansion_topics": [
+    "困顿",
+    "匮乏"
+   ],
+   "counterexamples": [
+    "不用来美化贫穷或苦难",
+    "用户需要现实的经济、住房或医疗帮助时，不以意象代替，转为现实支持"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_05.02",
+   "card_refs": [
+    "pentacles_05"
+   ],
+   "symbol_refs": [
+    "window_glow_ground",
+    "stained_glass_window"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "窗里的光不只照着屋里，也落在外面的雪上。",
+    "en": "The window's light isn't only for inside; it falls on the snow out here too."
+   },
+   "expansion_topics": [
+    "帮助",
+    "温暖"
+   ],
+   "counterexamples": [
+    "不用来暗示用户「是你没去求助」",
+    "用户已经求助被拒时不使用",
+    "不承诺困难会很快过去"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_05.03",
+   "card_refs": [
+    "pentacles_05"
+   ],
+   "symbol_refs": [
+    "ragged_cloaks"
+   ],
+   "proposition_ref": "none",
+   "framework": "existential_extension",
+   "aphorism": {
+    "zh": "破斗篷上还别着一枚五芒星金扣。",
+    "en": "Even on the torn cloak, a gold star clasp is still pinned."
+   },
+   "expansion_topics": [
+    "自我价值",
+    "尊严"
+   ],
+   "counterexamples": [
+    "不用来暗示用户「其实没那么穷」或「还有资源没用上」",
+    "用户正为生计发愁时，不用价值、尊严之类的话代替实际讨论"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_06.01",
+   "card_refs": [
+    "pentacles_06"
+   ],
+   "symbol_refs": [
+    "golden_sparkles",
+    "kneeling_naiwas"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "光点从手底下落下去，接的人举着双手。",
+    "en": "Sparks of light fall from the hand; those below hold up both hands."
+   },
+   "expansion_topics": [
+    "给予",
+    "接受"
+   ],
+   "counterexamples": [
+    "用户在关系中长期单方面付出时，不用来强化「给」的一方的角色",
+    "不暗示用户接受帮助就低人一等"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Presents, gifts, gratification"
+  },
+  {
+   "seed_id": "seed.pentacles_06.02",
+   "card_refs": [
+    "pentacles_06"
+   ],
+   "symbol_refs": [
+    "stone_steps"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "给的人站在石阶上，接的人跪在石阶下。",
+    "en": "The giver stands on the steps; the receivers kneel below them."
+   },
+   "expansion_topics": [
+    "不对等",
+    "条件"
+   ],
+   "counterexamples": [
+    "用户是接受资助、正感到羞愧的一方时不使用",
+    "不据此判断用户身边的施助者动机不纯"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_06.03",
+   "card_refs": [
+    "pentacles_06"
+   ],
+   "symbol_refs": [
+    "balance_scale"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两只秤盘都空着，天平照样提得平平的。",
+    "en": "Both pans are empty, and the scale still hangs perfectly level."
+   },
+   "expansion_topics": [
+    "不计较",
+    "分寸"
+   ],
+   "counterexamples": [
+    "用户正为付出与回报失衡而委屈时，不暗示不该计较",
+    "不用来评判施助者在作秀"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_07.01",
+   "card_refs": [
+    "pentacles_07"
+   ],
+   "symbol_refs": [
+    "long_hoe",
+    "naiwa_leaning"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "锄刃还在土里，手已经搭在柄顶上了。",
+    "en": "The blade is still in the soil; the hands already rest on top of the handle."
+   },
+   "expansion_topics": [
+    "停顿",
+    "评估"
+   ],
+   "counterexamples": [
+    "用户因病、因累而被迫停下时，不把停顿说成主动的评估",
+    "用户需要马上作出决定时不使用"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "A young man, leaning on his staff, looks intently at seven pentacles"
+  },
+  {
+   "seed_id": "seed.pentacles_07.02",
+   "card_refs": [
+    "pentacles_07"
+   ],
+   "symbol_refs": [
+    "pentacle_bush"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "星币挂着，花也还开着；这丛灌木还没长完。",
+    "en": "The pentacles hang there, and the flowers still bloom; the bush isn't done growing."
+   },
+   "expansion_topics": [
+    "耐心",
+    "过程"
+   ],
+   "counterexamples": [
+    "不用来预测回报一定会来或何时会来",
+    "用户投入已经确定失败时，不用来劝其继续等"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_07.03",
+   "card_refs": [
+    "pentacles_07"
+   ],
+   "symbol_refs": [
+    "vegetables",
+    "gaze_at_bush"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "番茄、卷心菜、胡萝卜也在长，只是没人盯着。",
+    "en": "Tomatoes, cabbages, carrots are growing too; no one is watching them."
+   },
+   "expansion_topics": [
+    "注意力",
+    "其他收获"
+   ],
+   "counterexamples": [
+    "用户正为某一项投资焦虑时，不用来暗示其「看错了地方」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_08.01",
+   "card_refs": [
+    "pentacles_08"
+   ],
+   "symbol_refs": [
+    "post_pentacles"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "做好的五枚串在柱子上，一枚挨着一枚。",
+    "en": "Five finished pentacles hang on the post, one after another."
+   },
+   "expansion_topics": [
+    "练习",
+    "积累"
+   ],
+   "counterexamples": [
+    "用户觉得工作重复、毫无意义时，不用来美化重复",
+    "不用来要求用户更勤奋"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Work, employment, commission, craftsmanship, skill in craft and business"
+  },
+  {
+   "seed_id": "seed.pentacles_08.02",
+   "card_refs": [
+    "pentacles_08"
+   ],
+   "symbol_refs": [
+    "table_pentacles",
+    "carving_pentacle"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "刻好的两枚平放在桌上，凿尖已经抵着下一枚。",
+    "en": "The two finished ones lie flat on the table; the chisel already rests on the next."
+   },
+   "expansion_topics": [
+    "练习",
+    "不停留"
+   ],
+   "counterexamples": [
+    "用户需要肯定已有成果、或正疲于重复时，不用来催下一件"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_08.03",
+   "card_refs": [
+    "pentacles_08"
+   ],
+   "symbol_refs": [
+    "workbench"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "桌上散着金色卷屑，星币是一点一点变轻的。",
+    "en": "Gold shavings litter the table; the pentacle grows lighter bit by bit."
+   },
+   "expansion_topics": [
+    "取舍",
+    "打磨"
+   ],
+   "counterexamples": [
+    "用户正在经历实际的损耗或失去时，不用「打磨」来美化"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_09.01",
+   "card_refs": [
+    "pentacles_09"
+   ],
+   "symbol_refs": [
+    "hooded_falcon",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "鹰停在没戴护手的手上，奶蛙也没有看它。",
+    "en": "The falcon perches on a bare hand, and Naiwa doesn't even look at it."
+   },
+   "expansion_topics": [
+    "自在",
+    "独立"
+   ],
+   "counterexamples": [
+    "用户在讲依赖或孤独的困扰时，不用来夸「独立」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_09.02",
+   "card_refs": [
+    "pentacles_09"
+   ],
+   "symbol_refs": [
+    "laurel_wreath"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "月桂冠戴在头上，戴的那只自己看不见。",
+    "en": "The laurel wreath sits on its head, the one place its wearer can't see."
+   },
+   "expansion_topics": [
+    "成就",
+    "自我价值"
+   ],
+   "counterexamples": [
+    "用户正为成就没被别人认可而难过时，不用来暗示「别人看得见就够了」",
+    "不用来暗示用户看不到自己的好是一种缺点"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_09.03",
+   "card_refs": [
+    "pentacles_09"
+   ],
+   "symbol_refs": [
+    "vine_pentacles",
+    "grapevines"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "星币和葡萄挂在同一根藤上，看不出哪个更值钱。",
+    "en": "Pentacles and grapes hang on the same vine; hard to say which is worth more."
+   },
+   "expansion_topics": [
+    "价值",
+    "享受"
+   ],
+   "counterexamples": [
+    "用户正为钱发愁时，不用来淡化钱的重要"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_10.01",
+   "card_refs": [
+    "pentacles_10"
+   ],
+   "symbol_refs": [
+    "pillar_pentacles"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "十枚星币嵌在门柱里，是要立很久的样子。",
+    "en": "Ten pentacles set into the pillars, built to stand a long time."
+   },
+   "expansion_topics": [
+    "传承",
+    "根基"
+   ],
+   "counterexamples": [
+    "用户与原生家庭关系紧张或断绝时，不用来劝其看重家族",
+    "不暗示用户应该继承或守住家业"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Gain, riches; family matters, archives, extraction, the abode of a family"
+  },
+  {
+   "seed_id": "seed.pentacles_10.02",
+   "card_refs": [
+    "pentacles_10"
+   ],
+   "symbol_refs": [
+    "talking_pair"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两只在说话，一只抬手比划，一只双手交握。",
+    "en": "Two are talking: one gestures with a raised hand, the other keeps hands clasped."
+   },
+   "expansion_topics": [
+    "家人",
+    "分歧"
+   ],
+   "counterexamples": [
+    "不据此判断家庭纠纷中谁对谁错",
+    "用户在讲家暴或控制时不使用，转为现实支持"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_10.03",
+   "card_refs": [
+    "pentacles_10"
+   ],
+   "symbol_refs": [
+    "white_dogs"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两只白狗趴在椅子两边，头朝着同一个方向。",
+    "en": "Two white dogs lie on either side of the chair, heads turned the same way."
+   },
+   "expansion_topics": [
+    "陪伴",
+    "安稳"
+   ],
+   "counterexamples": [
+    "用户在讲家庭成员意见不合时，不用来暗示「要像狗一样一致」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_11.01",
+   "card_refs": [
+    "pentacles_11"
+   ],
+   "symbol_refs": [
+    "raised_pentacle",
+    "standing_still"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "一枚星币竖着举在脸旁，双脚站定，还没迈步。",
+    "en": "A pentacle held upright beside the face; feet planted, no step taken yet."
+   },
+   "expansion_topics": [
+    "学习",
+    "开始"
+   ],
+   "counterexamples": [
+    "不用来批评用户只想不做",
+    "用户已经在行动、需要具体建议时不使用"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Application, study, scholarship, reflection"
+  },
+  {
+   "seed_id": "seed.pentacles_11.02",
+   "card_refs": [
+    "pentacles_11"
+   ],
+   "symbol_refs": [
+    "wooden_plough",
+    "ploughed_field"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "木犁停在田边，田已经犁过一遍了。",
+    "en": "The wooden plough rests at the field's edge; the field has been ploughed once."
+   },
+   "expansion_topics": [
+    "准备",
+    "基础"
+   ],
+   "counterexamples": [
+    "不用来暗示用户准备工作已经足够、可以开始了"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_11.03",
+   "card_refs": [
+    "pentacles_11"
+   ],
+   "symbol_refs": [
+    "grain_sack"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "麻袋敞着口，金色颗粒洒出来一小堆，没人去捡。",
+    "en": "The sack lies open; a small heap of golden grain has spilled, and no one picks it up."
+   },
+   "expansion_topics": [
+    "浪费",
+    "小事"
+   ],
+   "counterexamples": [
+    "用户在为一次真实的损失难过时不使用",
+    "不用来指责用户粗心或浪费"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_12.01",
+   "card_refs": [
+    "pentacles_12"
+   ],
+   "symbol_refs": [
+    "ploughed_field"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "田垄整整齐齐，嫩苗一排一排冒出来了。",
+    "en": "The furrows are neat, and seedlings come up row by row."
+   },
+   "expansion_topics": [
+    "踏实",
+    "积累"
+   ],
+   "counterexamples": [
+    "不用来承诺坚持就一定有回报"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_12.02",
+   "card_refs": [
+    "pentacles_12"
+   ],
+   "symbol_refs": [
+    "black_draft_horse"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "黑马四蹄站稳，一步也没迈；稳和慢，是同一件事。",
+    "en": "The black horse stands on all four hooves, not a step taken; steady and slow are the same thing."
+   },
+   "expansion_topics": [
+    "稳重",
+    "迟缓"
+   ],
+   "counterexamples": [
+    "用户已经因为太慢而错过机会、正自责时不使用",
+    "用户需要尽快行动时，不用来为拖延开脱"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_12.03",
+   "card_refs": [
+    "pentacles_12"
+   ],
+   "symbol_refs": [
+    "oak_tree"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "橡叶铺满头顶，荫凉很厚，也遮掉了一片天。",
+    "en": "Oak leaves cover the sky overhead; the shade is deep, and it hides a stretch of sky."
+   },
+   "expansion_topics": [
+    "安稳",
+    "保守"
+   ],
+   "counterexamples": [
+    "用户正需要休整和安全感时，不暗示其过于保守",
+    "不用来催促用户冒险"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_13.01",
+   "card_refs": [
+    "pentacles_13"
+   ],
+   "symbol_refs": [
+    "fruit_basket"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "篮子里有苹果、葡萄、无花果，石榴已经切开了。",
+    "en": "The basket holds apples, grapes, figs, and a pomegranate already cut open."
+   },
+   "expansion_topics": [
+    "滋养",
+    "分享"
+   ],
+   "counterexamples": [
+    "用户正过度照顾他人、已经很累时，不用来鼓励继续付出",
+    "涉及饮食、身体问题时不用这句给建议"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Opulence, generosity, magnificence, security, liberty"
+  },
+  {
+   "seed_id": "seed.pentacles_13.02",
+   "card_refs": [
+    "pentacles_13"
+   ],
+   "symbol_refs": [
+    "white_rabbit",
+    "gaze_forward"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "小兔抬头望着王座，坐在上面的那只望着前方。",
+    "en": "The rabbit looks up at the throne; the one seated there looks straight ahead."
+   },
+   "expansion_topics": [
+    "照顾",
+    "被依赖"
+   ],
+   "counterexamples": [
+    "不用来指责用户忽视了身边的人",
+    "用户在讲育儿或照护压力时，不暗示其不够关注"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_13.03",
+   "card_refs": [
+    "pentacles_13"
+   ],
+   "symbol_refs": [
+    "held_pentacle",
+    "gold_crown"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "抱在胸前的星币很大，王冠倒是小小的。",
+    "en": "The pentacle held to the chest is large; the crown, rather small."
+   },
+   "expansion_topics": [
+    "务实",
+    "分寸"
+   ],
+   "counterexamples": [
+    "用户在讲职位、名分被忽视的委屈时，不用来暗示「名分不重要」"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_14.01",
+   "card_refs": [
+    "pentacles_14"
+   ],
+   "symbol_refs": [
+    "throne_steps"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "青苔爬上了石阶，这份稳当是一年年攒下的。",
+    "en": "Moss has crept onto the steps; this steadiness was saved up year by year."
+   },
+   "expansion_topics": [
+    "稳固",
+    "积累"
+   ],
+   "counterexamples": [
+    "用户刚起步、正为积累不够焦虑时不使用",
+    "不用来暗示财富只来自个人努力"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_14.02",
+   "card_refs": [
+    "pentacles_14"
+   ],
+   "symbol_refs": [
+    "main_pentacle",
+    "gem_sceptre"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "一手按着星币，一手握着权杖，两只手都没空。",
+    "en": "One hand on the pentacle, one on the sceptre; neither hand is free."
+   },
+   "expansion_topics": [
+    "掌控",
+    "代价"
+   ],
+   "counterexamples": [
+    "不用来评判用户贪婪或只看重钱",
+    "用户在讲必须同时养家和工作的压力时，不用来暗示其放不下"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.pentacles_14.03",
+   "card_refs": [
+    "pentacles_14"
+   ],
+   "symbol_refs": [
+    "bull_throne"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "公牛头刻在石头里，牛不会走，王座也不会。",
+    "en": "The bull heads are carved in stone; the bulls won't move, and neither will the throne."
+   },
+   "expansion_topics": [
+    "稳定",
+    "固执"
+   ],
+   "counterexamples": [
+    "用户需要改变处境时，不用来暗示「不动也挺好」",
+    "不用来评判用户固执"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_01.01",
+   "card_refs": [
+    "swords_01"
+   ],
+   "symbol_refs": [
+    "storm_clouds",
+    "hand_from_cloud"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "乌云很厚，只有握剑的那只手周围是亮的。",
+    "en": "The clouds are thick; only the hand holding the sword is lit."
+   },
+   "expansion_topics": [
+    "清晰",
+    "突破"
+   ],
+   "counterexamples": [
+    "用户仍在混乱中、尚未出现任何头绪时，不把这句当作已经想清楚的印证"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_01.02",
+   "card_refs": [
+    "swords_01"
+   ],
+   "symbol_refs": [
+    "silver_sword",
+    "laurel_wreath"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "桂叶环穿在一截尖刃上，赢来的东西也挨着刃。",
+    "en": "The laurel ring hangs on a bare point; what is won still rests against an edge."
+   },
+   "expansion_topics": [
+    "胜利的代价",
+    "锋利"
+   ],
+   "counterexamples": [
+    "用户刚取得一次单纯、无争议的成功时，不用这句泼冷水"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_01.03",
+   "card_refs": [
+    "swords_01"
+   ],
+   "symbol_refs": [
+    "naiwa_standing",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "奶蛙站在山岩上看着那只手，没有伸手去够。",
+    "en": "Naiwa stands on the rock watching the hand, not reaching for it."
+   },
+   "expansion_topics": [
+    "观察",
+    "不强求"
+   ],
+   "counterexamples": [
+    "用户需要立刻做出决断时，不用这句暗示只看不动"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_02.01",
+   "card_refs": [
+    "swords_02"
+   ],
+   "symbol_refs": [
+    "hands_on_hilts"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "两只手各握一把剑，哪一把都没放下。",
+    "en": "Each hand holds a sword; neither has been set down."
+   },
+   "expansion_topics": [
+    "僵持",
+    "两难"
+   ],
+   "counterexamples": [
+    "用户已经做出选择、只是在消化后果时，不用这句"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": ""
+  },
+  {
+   "seed_id": "seed.swords_02.02",
+   "card_refs": [
+    "swords_02"
+   ],
+   "symbol_refs": [
+    "stone_bench",
+    "closed_eyes"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "石凳坐得很稳，平静也可以是一种坐姿。",
+    "en": "The stone bench holds steady; calm can be just a way of sitting."
+   },
+   "expansion_topics": [
+    "暂时的平静",
+    "防备"
+   ],
+   "counterexamples": [
+    "用户的平静是真实安稳的、并非勉强维持时，不暗示那只是姿态"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_02.03",
+   "card_refs": [
+    "swords_02"
+   ],
+   "symbol_refs": [
+    "sea_rocks",
+    "closed_eyes"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "礁石一直在身后，闭着眼也还在。",
+    "en": "The rocks stay where they are behind, eyes closed or not."
+   },
+   "expansion_topics": [
+    "回避",
+    "未面对的事"
+   ],
+   "counterexamples": [
+    "用户只是在必要地休息、并非回避时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_03.01",
+   "card_refs": [
+    "swords_03"
+   ],
+   "symbol_refs": [
+    "three_swords",
+    "pierced_heart"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "三把剑穿过同一颗心，疼是实实在在的。",
+    "en": "Three swords through one heart; the pain is real."
+   },
+   "expansion_topics": [
+    "心碎",
+    "承认痛苦"
+   ],
+   "counterexamples": [
+    "用户想把话题转向修复与行动时，不反复停留在痛上"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "all that the design signifies naturally"
+  },
+  {
+   "seed_id": "seed.swords_03.02",
+   "card_refs": [
+    "swords_03"
+   ],
+   "symbol_refs": [
+    "rain"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "雨落下来，替不肯哭的那一位先下了。",
+    "en": "The rain comes down first, for the one who won't cry."
+   },
+   "expansion_topics": [
+    "压抑",
+    "释放"
+   ],
+   "counterexamples": [
+    "用户已经在大哭、情绪正在宣泄时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_03.03",
+   "card_refs": [
+    "swords_03"
+   ],
+   "symbol_refs": [
+    "naiwa_umbrella",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "existential_extension",
+   "aphorism": {
+    "zh": "伞挡得住雨，挡不住朝那颗心看过去的眼睛。",
+    "en": "An umbrella keeps off the rain, not the eyes turned toward the heart."
+   },
+   "expansion_topics": [
+    "直面",
+    "陪伴悲伤"
+   ],
+   "counterexamples": [
+    "用户明确表示现在还不想看那件事时，不催着去看"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_04.01",
+   "card_refs": [
+    "swords_04"
+   ],
+   "symbol_refs": [
+    "hanging_swords"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "墙上的剑都剑尖朝下，这会儿没有谁要拔。",
+    "en": "The swords on the wall all point down; no one needs to draw one now."
+   },
+   "expansion_topics": [
+    "休息",
+    "停战"
+   ],
+   "counterexamples": [
+    "用户正面临必须马上处理的紧急情况时，不用这句"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Vigilance, retreat, solitude, hermit's repose"
+  },
+  {
+   "seed_id": "seed.swords_04.02",
+   "card_refs": [
+    "swords_04"
+   ],
+   "symbol_refs": [
+    "lower_sword"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "第四把剑就横在台阶上，伸手就够得着。",
+    "en": "The fourth sword lies across the step, within easy reach."
+   },
+   "expansion_topics": [
+    "停不下来",
+    "重新出发"
+   ],
+   "counterexamples": [
+    "用户好不容易才停下来、正需要安心休养时，不用这句提醒剑还在手边"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_04.03",
+   "card_refs": [
+    "swords_04"
+   ],
+   "symbol_refs": [
+    "cushion_blanket"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "靠垫和毯子都铺好了，休息也算一件正经事。",
+    "en": "Cushion and blanket laid out: rest counts as serious business too."
+   },
+   "expansion_topics": [
+    "静养",
+    "允许休息"
+   ],
+   "counterexamples": [
+    "用户的问题是长期逃避、而非过度劳累时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_05.01",
+   "card_refs": [
+    "swords_05"
+   ],
+   "symbol_refs": [
+    "held_swords",
+    "retreating_figures"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "剑抱回来三把，人走掉两个。",
+    "en": "Three swords gathered up; two people walked away."
+   },
+   "expansion_topics": [
+    "赢的代价",
+    "关系"
+   ],
+   "counterexamples": [
+    "用户是被欺负、被夺走东西的一方时，不用这句让其自省"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": ""
+  },
+  {
+   "seed_id": "seed.swords_05.02",
+   "card_refs": [
+    "swords_05"
+   ],
+   "symbol_refs": [
+    "swords_on_sand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "沙上留了两把剑，赢的一方没有全拿走。",
+    "en": "Two swords left on the sand; the winner did not take them all."
+   },
+   "expansion_topics": [
+    "和解",
+    "留余地"
+   ],
+   "counterexamples": [
+    "对方仍在持续伤害用户时，不暗示该给对方留余地"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_05.03",
+   "card_refs": [
+    "swords_05"
+   ],
+   "symbol_refs": [
+    "rough_sea"
+   ],
+   "proposition_ref": "none",
+   "framework": "existential_extension",
+   "aphorism": {
+    "zh": "白浪一阵阵冲上沙滩，不认得谁是赢家。",
+    "en": "The white surf keeps running up the beach; it does not know who won."
+   },
+   "expansion_topics": [
+    "胜负",
+    "虚空"
+   ],
+   "counterexamples": [
+    "用户的胜负关系到实际权益时，不用来说输赢不重要",
+    "用户刚失败时不用，以免像在安慰赢家"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_06.01",
+   "card_refs": [
+    "swords_06"
+   ],
+   "symbol_refs": [
+    "naiwa_punting"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "长篙一下一下插进水里，路就是这样撑出来的。",
+    "en": "The pole goes into the water stroke by stroke; that is how the way is made."
+   },
+   "expansion_topics": [
+    "过渡",
+    "缓慢前行"
+   ],
+   "counterexamples": [
+    "用户已经被困在原地、根本动不了时，不用这句暗示是用力不够"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Journey by water, route, way"
+  },
+  {
+   "seed_id": "seed.swords_06.02",
+   "card_refs": [
+    "swords_06"
+   ],
+   "symbol_refs": [
+    "upright_swords"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "六把剑也一起上了船，离开不等于两手空空。",
+    "en": "Six swords came aboard too; leaving is not the same as leaving empty-handed."
+   },
+   "expansion_topics": [
+    "旧包袱",
+    "带着过去上路"
+   ],
+   "counterexamples": [
+    "用户正在为终于放下而高兴时，不用这句提醒包袱还在"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_06.03",
+   "card_refs": [
+    "swords_06"
+   ],
+   "symbol_refs": [
+    "feathers",
+    "calm_water"
+   ],
+   "proposition_ref": "none",
+   "framework": "daoist_extension",
+   "aphorism": {
+    "zh": "白羽毛漂在水面上，和船一样不着急。",
+    "en": "White feathers float on the water, in no more hurry than the boat."
+   },
+   "expansion_topics": [
+    "慢",
+    "平静"
+   ],
+   "counterexamples": [
+    "用户有必须赶上的期限时，不用这句劝其放慢"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_07.01",
+   "card_refs": [
+    "swords_07"
+   ],
+   "symbol_refs": [
+    "carried_swords",
+    "swords_in_ground"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "抱得走五把，带不走插在地里的那两把。",
+    "en": "Five can be carried off; the two planted in the ground stay."
+   },
+   "expansion_topics": [
+    "策略",
+    "计划的缺口"
+   ],
+   "counterexamples": [
+    "用户的计划正当且并无隐瞒时，不用这句暗示有漏洞"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "a plan that may fail"
+  },
+  {
+   "seed_id": "seed.swords_07.02",
+   "card_refs": [
+    "swords_07"
+   ],
+   "symbol_refs": [
+    "muddy_ground"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "积水把那一抹黄映得清清楚楚，连水都看见了。",
+    "en": "The puddle shows that patch of yellow plainly; even the water saw."
+   },
+   "expansion_topics": [
+    "秘密",
+    "被看见"
+   ],
+   "counterexamples": [
+    "用户是因为安全原因而不得不隐瞒时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_07.03",
+   "card_refs": [
+    "swords_07"
+   ],
+   "symbol_refs": [
+    "naiwa_striding",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "步子迈得很大，脸却还朝着营地那一边。",
+    "en": "Big strides away, but the face still turned toward the camp."
+   },
+   "expansion_topics": [
+    "犹豫",
+    "放不下"
+   ],
+   "counterexamples": [
+    "用户已经坦然离开、毫无牵挂时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_08.01",
+   "card_refs": [
+    "swords_08"
+   ],
+   "symbol_refs": [
+    "loose_ribbons"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两只手垂在身侧，布带一圈也没绕住它们。",
+    "en": "Both hands hang free; not one loop of the ribbon holds them."
+   },
+   "expansion_topics": [
+    "自我限制",
+    "可以挣脱"
+   ],
+   "counterexamples": [
+    "用户处在真实的、外力造成的困境时，不暗示只要想通就能走"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_08.02",
+   "card_refs": [
+    "swords_08"
+   ],
+   "symbol_refs": [
+    "naiwa_standing",
+    "marsh_puddles"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "两脚踩在积水里，身子倒站得笔直。",
+    "en": "Both feet are in the standing water, yet the body stays upright."
+   },
+   "expansion_topics": [
+    "处境",
+    "姿态"
+   ],
+   "counterexamples": [
+    "用户已经撑不住时，不用来要求其保持体面"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_08.03",
+   "card_refs": [
+    "swords_08"
+   ],
+   "symbol_refs": [
+    "planted_swords"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "八把剑排得整整齐齐，前面那一块偏偏空着。",
+    "en": "Eight swords in neat rows, and the space in front happens to be empty."
+   },
+   "expansion_topics": [
+    "出口",
+    "被忽略的路"
+   ],
+   "counterexamples": [
+    "用户刚刚表达被困的痛苦、还需要被听见时，不马上指出路"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_09.01",
+   "card_refs": [
+    "swords_09"
+   ],
+   "symbol_refs": [
+    "wall_swords"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "九把剑都横挂在墙上，夜里看起来比白天多。",
+    "en": "Nine swords hang on the wall; at night they look like more than by day."
+   },
+   "expansion_topics": [
+    "焦虑",
+    "夜里的放大"
+   ],
+   "counterexamples": [
+    "用户的担忧有实际依据、需要被认真对待时，不用这句淡化"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": ""
+  },
+  {
+   "seed_id": "seed.swords_09.02",
+   "card_refs": [
+    "swords_09"
+   ],
+   "symbol_refs": [
+    "hands_over_eyes"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "手捂住的是眼睛，嘴没有被捂住。",
+    "en": "The hands cover the eyes; the mouth is left uncovered."
+   },
+   "expansion_topics": [
+    "说出来",
+    "求助"
+   ],
+   "counterexamples": [
+    "用户明确表示暂时不想和任何人谈时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_09.03",
+   "card_refs": [
+    "swords_09"
+   ],
+   "symbol_refs": [
+    "damask_quilt",
+    "naiwa_in_bed"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "睡不着的时候，被子也还暖着半个身子。",
+    "en": "Even when sleep won't come, the quilt still warms half the body."
+   },
+   "expansion_topics": [
+    "失眠",
+    "小小的安慰"
+   ],
+   "counterexamples": [
+    "用户的焦虑已经严重影响生活、需要专业帮助时，不用这句代替建议"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_10.01",
+   "card_refs": [
+    "swords_10"
+   ],
+   "symbol_refs": [
+    "naiwa_lying",
+    "pebble_shore"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "脸贴着鹅卵石，最低处的地面也是实的。",
+    "en": "Cheek against the pebbles; even the lowest ground is solid."
+   },
+   "expansion_topics": [
+    "触底",
+    "踏实"
+   ],
+   "counterexamples": [
+    "用户仍在持续下坠、并未到底时，不暗示已经到了最低点"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_10.02",
+   "card_refs": [
+    "swords_10"
+   ],
+   "symbol_refs": [
+    "row_of_swords"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "剑插到第十把为止，再往后没有了。",
+    "en": "The swords stop at the tenth; there are no more after that."
+   },
+   "expansion_topics": [
+    "终结",
+    "结束"
+   ],
+   "counterexamples": [
+    "事情仍在进行、尚未结束时，不用这句宣布终点"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "modern_convention",
+   "tradition_evidence": ""
+  },
+  {
+   "seed_id": "seed.swords_10.03",
+   "card_refs": [
+    "swords_10"
+   ],
+   "symbol_refs": [
+    "horizon_sun",
+    "dark_clouds"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "太阳贴着海面，乌云还占着大半个天。",
+    "en": "The sun sits on the sea; the clouds still hold most of the sky."
+   },
+   "expansion_topics": [
+    "黎明前",
+    "明暗并存"
+   ],
+   "counterexamples": [
+    "用户需要明确的安慰、而不是并置的画面时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_11.01",
+   "card_refs": [
+    "swords_11"
+   ],
+   "symbol_refs": [
+    "bird_flock",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "一群鸟飞过去了，奶蛙的眼睛没跟着走。",
+    "en": "A flock goes by; Naiwa's eyes don't follow it."
+   },
+   "expansion_topics": [
+    "警觉",
+    "专注"
+   ],
+   "counterexamples": [
+    "用户正需要放开视野、多方探索时，不用这句强调盯住一处"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "vigilance, spying, examination"
+  },
+  {
+   "seed_id": "seed.swords_11.02",
+   "card_refs": [
+    "swords_11"
+   ],
+   "symbol_refs": [
+    "held_sword"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "剑斜斜指着天，还没落到任何一处。",
+    "en": "The sword points slantwise at the sky, not yet aimed at anything."
+   },
+   "expansion_topics": [
+    "想法与行动",
+    "尚未落地"
+   ],
+   "counterexamples": [
+    "用户刚开始学习、本就处在构想阶段时，不暗示其光说不做"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_11.03",
+   "card_refs": [
+    "swords_11"
+   ],
+   "symbol_refs": [
+    "windblown_grass",
+    "standing_on_rock"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "草都朝一边倒，站在石头上的那一个没有。",
+    "en": "The grass all bends one way; the one standing on the rock does not."
+   },
+   "expansion_topics": [
+    "独立判断",
+    "站稳"
+   ],
+   "counterexamples": [
+    "用户需要融入团体、听取多数意见时，不用这句鼓励唱反调"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_12.01",
+   "card_refs": [
+    "swords_12"
+   ],
+   "symbol_refs": [
+    "galloping_white_horse"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "白马前腿抬得很高，要去的地方已经选好了。",
+    "en": "The white horse lifts its forelegs high; the destination is already chosen."
+   },
+   "expansion_topics": [
+    "果断",
+    "冲锋"
+   ],
+   "counterexamples": [
+    "用户还在犹豫、方向未定时，不用这句推着出发"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_12.02",
+   "card_refs": [
+    "swords_12"
+   ],
+   "symbol_refs": [
+    "kicked_up_earth"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "冲得越快，马蹄下扬起的土就越多。",
+    "en": "The faster the charge, the more dust the hooves throw up."
+   },
+   "expansion_topics": [
+    "急躁",
+    "后果"
+   ],
+   "counterexamples": [
+    "用户本就行动迟缓、需要被鼓励时，不用这句"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Imprudence, incapacity, extravagance"
+  },
+  {
+   "seed_id": "seed.swords_12.03",
+   "card_refs": [
+    "swords_12"
+   ],
+   "symbol_refs": [
+    "blue_cape",
+    "charging_rider"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "斗篷向后扬得老高，风是从正面来的。",
+    "en": "The cape streams high behind; the wind is coming head-on."
+   },
+   "expansion_topics": [
+    "阻力",
+    "迎面"
+   ],
+   "counterexamples": [
+    "用户已经因莽撞受挫、需要停下时，不用来鼓励继续顶风冲"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_13.01",
+   "card_refs": [
+    "swords_13"
+   ],
+   "symbol_refs": [
+    "upright_sword",
+    "raised_open_hand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "剑竖着，另一只手是摊开的。",
+    "en": "The sword stands upright; the other hand is open."
+   },
+   "expansion_topics": [
+    "清醒",
+    "坦率"
+   ],
+   "counterexamples": [
+    "用户正被他人尖刻对待时，不用这句要求其保持开放"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_13.02",
+   "card_refs": [
+    "swords_13"
+   ],
+   "symbol_refs": [
+    "clouds_below"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "云都铺在脚下，看得清也离得远。",
+    "en": "The clouds lie below: everything clear, everything far."
+   },
+   "expansion_topics": [
+    "孤独",
+    "过于冷淡"
+   ],
+   "counterexamples": [
+    "用户享受独处、并不感到孤单时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_13.03",
+   "card_refs": [
+    "swords_13"
+   ],
+   "symbol_refs": [
+    "butterfly_throne"
+   ],
+   "proposition_ref": "none",
+   "framework": "jungian_extension",
+   "aphorism": {
+    "zh": "石头王座上刻着蝴蝶，硬的东西也能记住轻的。",
+    "en": "Butterflies carved on a stone throne: hard things can remember light ones."
+   },
+   "expansion_topics": [
+    "伤痛与温柔",
+    "记忆"
+   ],
+   "counterexamples": [
+    "用户刚经历丧失、还不想谈任何正面意义时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_14.01",
+   "card_refs": [
+    "swords_14"
+   ],
+   "symbol_refs": [
+    "upright_sword"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "剑尖朝天竖得笔直，不往哪一边偏。",
+    "en": "The sword points straight up, leaning to no side."
+   },
+   "expansion_topics": [
+    "公正",
+    "判断"
+   ],
+   "counterexamples": [
+    "用户本身就是受偏袒伤害的一方、需要被站在身边时，不用这句强调中立"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "the idea of judgment and all its connexions"
+  },
+  {
+   "seed_id": "seed.swords_14.02",
+   "card_refs": [
+    "swords_14"
+   ],
+   "symbol_refs": [
+    "deep_blue_robe"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "长袍铺满了王座和台阶，威严占的地方不小。",
+    "en": "The robe covers the throne and the steps; authority takes up a lot of room."
+   },
+   "expansion_topics": [
+    "权威",
+    "压人"
+   ],
+   "counterexamples": [
+    "用户正需要建立自己的权威与边界时，不用这句"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.swords_14.03",
+   "card_refs": [
+    "swords_14"
+   ],
+   "symbol_refs": [
+    "hand_on_armrest"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "另一只手歇在扶手上，不是每件事都用得上剑。",
+    "en": "The other hand rests on the armrest; not everything calls for the sword."
+   },
+   "expansion_topics": [
+    "克制",
+    "分寸"
+   ],
+   "counterexamples": [
+    "用户面对必须坚决处理的问题时，不用这句劝其收手"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_01.01",
+   "card_refs": [
+    "wands_01"
+   ],
+   "symbol_refs": [
+    "sprouting_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "杖上刚冒出的嫩叶：源头往往就这么一点绿。",
+    "en": "Fresh leaves on the wand: a source is often just this much green."
+   },
+   "expansion_topics": [
+    "开始",
+    "源头"
+   ],
+   "counterexamples": [
+    "用户的计划已经推进很久、需要的是收尾建议时不用"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "principle, beginning, source"
+  },
+  {
+   "seed_id": "seed.wands_01.02",
+   "card_refs": [
+    "wands_01"
+   ],
+   "symbol_refs": [
+    "naiwa_reaching",
+    "radiant_light"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "杖底已经亮了，伸过去的手还差一点。",
+    "en": "The foot of the wand is already lit; the reaching hand is not quite there."
+   },
+   "expansion_topics": [
+    "起步",
+    "拖延"
+   ],
+   "counterexamples": [
+    "用户已经在全力行动、只是结果未到时不用，不暗示是他没伸手"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_01.03",
+   "card_refs": [
+    "wands_01"
+   ],
+   "symbol_refs": [
+    "daisies"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "雏菊开在脚边，不知道头顶正发生大事。",
+    "en": "The daisies by its feet have no idea something big is happening overhead."
+   },
+   "expansion_topics": [
+    "日常",
+    "灵感"
+   ],
+   "counterexamples": [
+    "用户因灵感被身边人忽视而受伤时不用，免得像在说他人无知无所谓"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_02.01",
+   "card_refs": [
+    "wands_02"
+   ],
+   "symbol_refs": [
+    "naiwa_with_globe",
+    "battlements",
+    "bay_and_coast"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "胸前的世界很小，垛口外面那个大得多。",
+    "en": "The world held to the chest is small; the one past the battlements is far bigger."
+   },
+   "expansion_topics": [
+    "规划",
+    "远方"
+   ],
+   "counterexamples": [
+    "用户正因无法离开现状而自责时不用，不以“外面更大”施压"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "a lord overlooking his dominion and alternately contemplating a globe"
+  },
+  {
+   "seed_id": "seed.wands_02.02",
+   "card_refs": [
+    "wands_02"
+   ],
+   "symbol_refs": [
+    "sailing_ships",
+    "battlements"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "海上两艘帆已经张开，城垛上的还在想。",
+    "en": "Two sails are already open at sea; the one on the battlements is still thinking."
+   },
+   "expansion_topics": [
+    "抉择",
+    "犹豫"
+   ],
+   "counterexamples": [
+    "用户因客观条件走不了、并非犹豫时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_02.03",
+   "card_refs": [
+    "wands_02"
+   ],
+   "symbol_refs": [
+    "fixed_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "托架扣住的那根不会走，所以总有一根留在家里。",
+    "en": "The wand clasped to the wall stays put, so one is always left at home."
+   },
+   "expansion_topics": [
+    "根基",
+    "出发"
+   ],
+   "counterexamples": [
+    "用户正在讨论彻底告别过去、不想被牵挂时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_03.01",
+   "card_refs": [
+    "wands_03"
+   ],
+   "symbol_refs": [
+    "ships",
+    "sunset_sea"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "船开远了，送出去的，正在路上。",
+    "en": "The ships are far out; what was sent is on its way."
+   },
+   "expansion_topics": [
+    "等待",
+    "扩展"
+   ],
+   "counterexamples": [
+    "用户问的事其实还没开始做时不用，不把没发出的当成已发出"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "those are his ships, bearing his merchandise, which are sailing over the sea"
+  },
+  {
+   "seed_id": "seed.wands_03.02",
+   "card_refs": [
+    "wands_03"
+   ],
+   "symbol_refs": [
+    "ships"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "近的那艘大，远的两艘小，回音不一定同时到。",
+    "en": "The near ship is big, the far two small; replies may not arrive together."
+   },
+   "expansion_topics": [
+    "回报",
+    "延迟"
+   ],
+   "counterexamples": [
+    "用户已经确定计划失败、需要止损判断时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_03.03",
+   "card_refs": [
+    "wands_03"
+   ],
+   "symbol_refs": [
+    "naiwa_back_view",
+    "planted_wands"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "背过身去看海的，身边的三根杖照样在长叶。",
+    "en": "While it turns to watch the sea, the three wands beside it keep putting out leaves."
+   },
+   "expansion_topics": [
+    "耐心",
+    "根基"
+   ],
+   "counterexamples": [
+    "用户身边的事确实在荒废、需要面对时不用，不以此安慰"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_04.01",
+   "card_refs": [
+    "wands_04"
+   ],
+   "symbol_refs": [
+    "four_wands_gate",
+    "garland"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "四根杖撑起一道门，花环挂上去，就有了个落脚处。",
+    "en": "Four wands hold up a gate; hang a garland on it and there is somewhere to land."
+   },
+   "expansion_topics": [
+    "安定",
+    "归属"
+   ],
+   "counterexamples": [
+    "用户正经历失去住处或家庭破裂时不用"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "haven of refuge, a species of domestic harvest-home, repose, concord"
+  },
+  {
+   "seed_id": "seed.wands_04.02",
+   "card_refs": [
+    "wands_04"
+   ],
+   "symbol_refs": [
+    "petals_on_path"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "石板路上落了些花瓣，热闹过的地方都这样。",
+    "en": "Petals lie on the stone path; every place that has celebrated looks like this."
+   },
+   "expansion_topics": [
+    "摩擦",
+    "包容"
+   ],
+   "counterexamples": [
+    "家里的冲突已涉及伤害或暴力时不用，不把它说成热闹后的小事"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_04.03",
+   "card_refs": [
+    "wands_04"
+   ],
+   "symbol_refs": [
+    "naiwa_bouquets"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两束花各举向一边，哪一边都没落下。",
+    "en": "A bouquet raised to each side; neither side is left out."
+   },
+   "expansion_topics": [
+    "团聚",
+    "包容"
+   ],
+   "counterexamples": [
+    "用户正因被家人或某个圈子排除在外而难过时不用，不暗示人人都被顾及"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_05.01",
+   "card_refs": [
+    "wands_05"
+   ],
+   "symbol_refs": [
+    "five_naiwas",
+    "playful_tussle"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "弓步都摆好了，打的却是一场比划。",
+    "en": "Every lunge is set, yet the fight is only a mock one."
+   },
+   "expansion_topics": [
+    "切磋",
+    "竞争"
+   ],
+   "counterexamples": [
+    "冲突已经伤人或涉及欺凌时不用，不把它说成比划"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Imitation, as, for example, sham fight"
+  },
+  {
+   "seed_id": "seed.wands_05.02",
+   "card_refs": [
+    "wands_05"
+   ],
+   "symbol_refs": [
+    "crossed_wands"
+   ],
+   "proposition_ref": "none",
+   "framework": "dialectical_extension",
+   "aphorism": {
+    "zh": "交碰的地方冒出细小的光，摩擦也不全是损耗。",
+    "en": "Small sparks rise where the wands meet; friction is not all loss."
+   },
+   "expansion_topics": [
+    "摩擦",
+    "成长"
+   ],
+   "counterexamples": [
+    "用户已被长期内耗拖垮、想要退出时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_05.03",
+   "card_refs": [
+    "wands_05"
+   ],
+   "symbol_refs": [
+    "courtyard_paving",
+    "crossed_wands"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "石板地裂着几道缝，五根杖还在半空里交错。",
+    "en": "The paving is cracked in places; five wands still cross in mid-air."
+   },
+   "expansion_topics": [
+    "旧账",
+    "摩擦"
+   ],
+   "counterexamples": [
+    "冲突确实造成了伤害时，不用来替任何一方开脱"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_06.01",
+   "card_refs": [
+    "wands_06"
+   ],
+   "symbol_refs": [
+    "cheering_naiwas"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两边的手都举起来了，这一回，被看见的是它。",
+    "en": "Hands go up on both sides; this time, it is the one being seen."
+   },
+   "expansion_topics": [
+    "认可",
+    "被看见"
+   ],
+   "counterexamples": [
+    "用户的成果正被忽视或抢功时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_06.02",
+   "card_refs": [
+    "wands_06"
+   ],
+   "symbol_refs": [
+    "laurel_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "杖顶分出两枝，弯成一圈月桂环，盼头有了形状。",
+    "en": "The wand's tip splits and curls into a laurel ring; hope takes a shape."
+   },
+   "expansion_topics": [
+    "胜利",
+    "期待"
+   ],
+   "counterexamples": [
+    "结果尚未揭晓、用户焦虑等待时不用，不提前许诺"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "expectation crowned with its own desire, the crown of hope"
+  },
+  {
+   "seed_id": "seed.wands_06.03",
+   "card_refs": [
+    "wands_06"
+   ],
+   "symbol_refs": [
+    "falling_petals"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "花瓣铺满了石板路，掌声也是会落地的。",
+    "en": "Petals cover the stone road; applause comes down to earth too."
+   },
+   "expansion_topics": [
+    "名声",
+    "无常"
+   ],
+   "counterexamples": [
+    "用户刚取得成功、需要的是好好享受时不用，不泼冷水"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_07.01",
+   "card_refs": [
+    "wands_07"
+   ],
+   "symbol_refs": [
+    "rocky_summit",
+    "naiwa_on_summit",
+    "wands_from_below"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "岩顶站得稳，也只站得下一个。",
+    "en": "The summit holds firm, and holds only one."
+   },
+   "expansion_topics": [
+    "坚守",
+    "立场"
+   ],
+   "counterexamples": [
+    "用户处境孤立且需要求助时不用，不美化独自硬撑"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "six are attacking one, who has, however, the vantage position"
+  },
+  {
+   "seed_id": "seed.wands_07.02",
+   "card_refs": [
+    "wands_07"
+   ],
+   "symbol_refs": [
+    "tattered_banners"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "两面旗都撕破了，还挂在杆上飘。",
+    "en": "Both banners are torn and still flying from their poles."
+   },
+   "expansion_topics": [
+    "疲惫",
+    "坚持"
+   ],
+   "counterexamples": [
+    "用户已经决定放手、想听到放下也可以时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_07.03",
+   "card_refs": [
+    "wands_07"
+   ],
+   "symbol_refs": [
+    "held_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "一根杖斜着横在身前，够挡住正面就行。",
+    "en": "One wand held slant across the body; enough to cover the front."
+   },
+   "expansion_topics": [
+    "防守",
+    "边界"
+   ],
+   "counterexamples": [
+    "用户正遭受多方实际攻击、需要具体应对时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_08.01",
+   "card_refs": [
+    "wands_08"
+   ],
+   "symbol_refs": [
+    "flying_wands"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "八根杖拖着光斜飞下来，消息有时是成群到的。",
+    "en": "Eight wands trail light as they slant down; news sometimes comes in flocks."
+   },
+   "expansion_topics": [
+    "消息",
+    "进展"
+   ],
+   "counterexamples": [
+    "用户在等一个具体的单一结果时不用，不暗示会接连有消息"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "swiftness, as that of an express messenger"
+  },
+  {
+   "seed_id": "seed.wands_08.02",
+   "card_refs": [
+    "wands_08"
+   ],
+   "symbol_refs": [
+    "naiwa_on_balcony"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "天上忙成那样，奶蛙的两只手还垂在身侧。",
+    "en": "The sky is that busy, and Naiwa's hands still hang at its sides."
+   },
+   "expansion_topics": [
+    "从容",
+    "节奏"
+   ],
+   "counterexamples": [
+    "用户因迟钝错过机会而自责时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_08.03",
+   "card_refs": [
+    "wands_08"
+   ],
+   "symbol_refs": [
+    "river",
+    "open_country"
+   ],
+   "proposition_ref": "none",
+   "framework": "daoist_extension",
+   "aphorism": {
+    "zh": "河在谷底绕了好几个弯，也没耽误它流到远处。",
+    "en": "The river bends again and again in the valley, and still reaches the distance."
+   },
+   "expansion_topics": [
+    "延误",
+    "迂回"
+   ],
+   "counterexamples": [
+    "用户面临紧急截止时间、绕路代价很大时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_09.01",
+   "card_refs": [
+    "wands_09"
+   ],
+   "symbol_refs": [
+    "naiwa_leaning",
+    "held_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "身子的分量都靠在杖上，杖一声也没吭。",
+    "en": "All of its weight rests on the wand, and the wand has not said a word."
+   },
+   "expansion_topics": [
+    "依靠",
+    "支撑"
+   ],
+   "counterexamples": [
+    "用户身边确实没有可依靠的人或资源时不用，不暗示总有东西撑着他",
+    "用户正为依赖别人而内疚时不用，免得像在说被依靠的一方在默默吃亏"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_09.02",
+   "card_refs": [
+    "wands_09"
+   ],
+   "symbol_refs": [
+    "head_bandage"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "纱布贴在额头上，伤是真的，站着也是真的。",
+    "en": "Gauze on the forehead: the wound is real, and so is the standing."
+   },
+   "expansion_topics": [
+    "受伤",
+    "坚持"
+   ],
+   "counterexamples": [
+    "用户的伤害仍在持续、需要离开时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_09.03",
+   "card_refs": [
+    "wands_09"
+   ],
+   "symbol_refs": [
+    "fence_wands"
+   ],
+   "proposition_ref": "none",
+   "framework": "stoic_extension",
+   "aphorism": {
+    "zh": "栅栏已经够齐了，再多一根，也只是多一根。",
+    "en": "The fence is orderly enough; one more wand is just one more wand."
+   },
+   "expansion_topics": [
+    "戒备",
+    "防御"
+   ],
+   "counterexamples": [
+    "用户正处在真实危险中、需要防备时不用，不劝其撤防"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_10.01",
+   "card_refs": [
+    "wands_10"
+   ],
+   "symbol_refs": [
+    "naiwa_walking",
+    "naiwa_face"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "身子还挺直着，脸夹在两把杖中间往前走。",
+    "en": "Still upright, it walks on with its face wedged between two bundles of wands."
+   },
+   "expansion_topics": [
+    "责任",
+    "硬撑"
+   ],
+   "counterexamples": [
+    "用户已经被压垮、站不起来时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_10.02",
+   "card_refs": [
+    "wands_10"
+   ],
+   "symbol_refs": [
+    "wand_bundle"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "杖顶都长满了新叶，好东西捆多了也沉。",
+    "en": "Every wand is full of new leaves; good things grow heavy when bundled too many."
+   },
+   "expansion_topics": [
+    "重担",
+    "过度承担"
+   ],
+   "counterexamples": [
+    "用户的负担来自无法拒绝的处境时不用，不暗示是他贪多"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "fortune, gain, any kind of success, and then it is the oppression of these things"
+  },
+  {
+   "seed_id": "seed.wands_10.03",
+   "card_refs": [
+    "wands_10"
+   ],
+   "symbol_refs": [
+    "wand_bundle"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "捆着它们的，只有两道麻绳。",
+    "en": "All that holds them together is two lengths of rope."
+   },
+   "expansion_topics": [
+    "放下",
+    "分担"
+   ],
+   "counterexamples": [
+    "用户处在无法离开的困境时不用，不暗示解开很容易"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_11.01",
+   "card_refs": [
+    "wands_11"
+   ],
+   "symbol_refs": [
+    "sprouting_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "杖顶有个小芽苞，还没决定要长成什么。",
+    "en": "There is a small bud at the wand's tip, not yet decided what to become."
+   },
+   "expansion_topics": [
+    "好奇",
+    "开始"
+   ],
+   "counterexamples": [
+    "用户需要尽快定方向、已被拖延困扰时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_11.02",
+   "card_refs": [
+    "wands_11"
+   ],
+   "symbol_refs": [
+    "dry_shrubs",
+    "sprouting_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "墙边的灌木干了，手里这根倒是绿的。",
+    "en": "The shrubs by the wall have dried; the one in hand is green."
+   },
+   "expansion_topics": [
+    "热情",
+    "探索"
+   ],
+   "counterexamples": [
+    "用户的兴趣已经冷却、并不想重燃时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_11.03",
+   "card_refs": [
+    "wands_11"
+   ],
+   "symbol_refs": [
+    "desert",
+    "stone_steps"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "金沙和红山一直铺到远处，奶蛙还站在石阶上。",
+    "en": "Golden sand and red hills stretch far off; Naiwa is still standing on the steps."
+   },
+   "expansion_topics": [
+    "起点",
+    "未出发"
+   ],
+   "counterexamples": [
+    "用户已经在路上时不用",
+    "不用来指责用户迟迟不动"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_12.01",
+   "card_refs": [
+    "wands_12"
+   ],
+   "symbol_refs": [
+    "rearing_horse"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "前蹄腾空的那一下，出发就已经开始了。",
+    "en": "The moment the forelegs leave the ground, the departure has begun."
+   },
+   "expansion_topics": [
+    "出发",
+    "迁移"
+   ],
+   "counterexamples": [
+    "用户还在犹豫是否离开、没有做决定时不用，不替他宣布出发"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Departure, absence, flight, emigration"
+  },
+  {
+   "seed_id": "seed.wands_12.02",
+   "card_refs": [
+    "wands_12"
+   ],
+   "symbol_refs": [
+    "dust"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "跑得越猛，身后的尘土扬得越高。",
+    "en": "The harder the gallop, the higher the dust behind."
+   },
+   "expansion_topics": [
+    "冲动",
+    "后果"
+   ],
+   "counterexamples": [
+    "用户刚鼓起勇气行动、正需要支持时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_12.03",
+   "card_refs": [
+    "wands_12"
+   ],
+   "symbol_refs": [
+    "bronze_armor",
+    "raised_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "穿着胸甲，举的却是一根长着叶子的杖。",
+    "en": "Armoured, yet what it holds up is a wand in leaf."
+   },
+   "expansion_topics": [
+    "冲劲",
+    "非敌意"
+   ],
+   "counterexamples": [
+    "用户的冲动已经实际伤到别人时不用，不替其开脱说本无恶意"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_symbolism",
+   "tradition_evidence": "although mailed is not on a warlike errand"
+  },
+  {
+   "seed_id": "seed.wands_13.01",
+   "card_refs": [
+    "wands_13"
+   ],
+   "symbol_refs": [
+    "sprouting_wand",
+    "sunflower_in_hand"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "一手是权杖，一手是向日葵，两样都拿得稳。",
+    "en": "A wand in one hand, a sunflower in the other; both held steady."
+   },
+   "expansion_topics": [
+    "自信",
+    "温暖"
+   ],
+   "counterexamples": [
+    "用户正因自信受挫而怀疑自己时不用，不以此对比"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_13.02",
+   "card_refs": [
+    "wands_13"
+   ],
+   "symbol_refs": [
+    "black_cat"
+   ],
+   "proposition_ref": "none",
+   "framework": "jungian_extension",
+   "aphorism": {
+    "zh": "黑猫坐在台阶上，光再足，脚边也留着一块暗色。",
+    "en": "A black cat sits on the step; however bright the light, a patch of dark stays at the feet."
+   },
+   "expansion_topics": [
+    "阴影",
+    "不安"
+   ],
+   "counterexamples": [
+    "用户已因嫉妒或不安被指责时不用，不再贴标签"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_13.03",
+   "card_refs": [
+    "wands_13"
+   ],
+   "symbol_refs": [
+    "lion_throne",
+    "naiwa_queen"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "扶手上的石狮在咆哮，坐着的那只一声不出。",
+    "en": "The stone lions on the armrests roar; the one seated says nothing."
+   },
+   "expansion_topics": [
+    "气场",
+    "沉着"
+   ],
+   "counterexamples": [
+    "用户需要为自己发声、正被压制时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_14.01",
+   "card_refs": [
+    "wands_14"
+   ],
+   "symbol_refs": [
+    "naiwa_king",
+    "lion_armrests"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "一只手搭在石狮头上，力气放在那里，不用举起来。",
+    "en": "One hand rests on the stone lion's head; the strength stays there, not raised."
+   },
+   "expansion_topics": [
+    "领导",
+    "克制"
+   ],
+   "counterexamples": [
+    "用户需要果断出手、处在必须表态的时刻时不用"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  },
+  {
+   "seed_id": "seed.wands_14.02",
+   "card_refs": [
+    "wands_14"
+   ],
+   "symbol_refs": [
+    "flowering_wand"
+   ],
+   "proposition_ref": "none",
+   "framework": "traditional_rws",
+   "aphorism": {
+    "zh": "杖是几股木藤拧成的，顶上照样开着白花。",
+    "en": "The wand is several vines twisted together, and white flowers still open at its top."
+   },
+   "expansion_topics": [
+    "严厉",
+    "宽容"
+   ],
+   "counterexamples": [
+    "用户正遭受专断的上级或长辈压迫时不用，不替对方开脱"
+   ],
+   "source_kind": "traditional",
+   "review_status": "reviewed",
+   "tradition_basis": "waite_divinatory",
+   "tradition_evidence": "Good, but severe; austere, yet tolerant"
+  },
+  {
+   "seed_id": "seed.wands_14.03",
+   "card_refs": [
+    "wands_14"
+   ],
+   "symbol_refs": [
+    "flame_crown",
+    "naiwa_gaze"
+   ],
+   "proposition_ref": "none",
+   "framework": "naiwa_original",
+   "aphorism": {
+    "zh": "冠做成了火焰的样子，冠下那张脸一点也不烫。",
+    "en": "The crown is shaped like flames; the face beneath it is not hot at all."
+   },
+   "expansion_topics": [
+    "脾气",
+    "沉着"
+   ],
+   "counterexamples": [
+    "用户正因压抑怒气而痛苦时不用，不暗示应当更冷静"
+   ],
+   "source_kind": "original_interpretation",
+   "review_status": "reviewed"
+  }
+ ]
+}

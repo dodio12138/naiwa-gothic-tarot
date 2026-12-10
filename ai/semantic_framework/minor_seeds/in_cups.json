@@ -1,0 +1,1571 @@
+[
+ {
+  "card_id": "cups_01",
+  "name": "圣杯王牌",
+  "keywords": [
+   "新的感情",
+   "满溢",
+   "接纳"
+  ],
+  "upright": "一只圣杯满溢而出，情感的源头被打开了。新的爱、新的友谊或一次深深的感动正在到来。",
+  "reversed": "情感被压抑、心门紧闭，或者付出的爱没有被接住。",
+  "scene": "粉金色的晨光里，一只光做的手从云中递出圣杯，五道水流落入开满睡莲的池塘，奶蛙坐在池边仰头看着。",
+  "origin": "韦特牌中，一只手从云中托出圣杯，一只白鸽衔着圣饼降入杯中，五道水流落入开满睡莲的池塘。它是水元素之根：爱、情感、直觉与灵性的满溢。",
+  "correspondence": "水元素之根",
+  "golden_dawn_title": "The Root of the Powers of Water",
+  "waite_1911": {
+   "upright": "House of the true heart, joy, content, abode, nourishment, abun­dance, fertility; Holy Table, felicity hereof.",
+   "reversed": "House of the false heart, mutation, instability, revolution.",
+   "picture": "The waters are beneath, and thereon are water-lilies; the hand issues from the cloud, holding in its palm the cup, from which four streams are pouring; a dove, bearing in its bill a cross-marked Host, descends to place the Wafer in the Cup; the dew of water is falling on all sides. It is an intimation of that which may lie behind the Lesser Arcana"
+  },
+  "visual_symbols": [
+   {
+    "id": "hand_from_cloud",
+    "zh": "一只白皙发光的手从右上方白金色刺绣的半透明衣袖里伸出，衣袖隐在亮云和阳光中，手指托着圣杯的杯沿"
+   },
+   {
+    "id": "silver_gold_cup",
+    "zh": "银色高脚圣杯，杯身有金色鸢尾纹与卷叶浮雕，杯口满溢发光的水"
+   },
+   {
+    "id": "five_streams",
+    "zh": "杯中流出五道弧形水流（左右各两道、中间杯脚下一道），落进池塘激起圈圈涟漪"
+   },
+   {
+    "id": "water_lily_pond",
+    "zh": "池塘水面上开着七八朵白色睡莲，有圆形浮叶"
+   },
+   {
+    "id": "naiwa_seated",
+    "zh": "奶蛙坐在池边长苔的大石上，双手搭在肚子和膝上，脚伸到水边；眼睛望向右侧略偏上（大致朝水流和杯的方向），嘴是一条平线，头没有明显仰起"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是爬满藤蔓的哥特尖拱石柱，右侧远处崖上有残拱废墟"
+   },
+   {
+    "id": "waterfalls",
+    "zh": "远处崖壁上有几道瀑布流进湖面"
+   },
+   {
+    "id": "mountains",
+    "zh": "远处淡紫色的群山"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左侧和右下角开着多朵黑玫瑰，缠着金色荆棘藤"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左侧和左下角开着白百合"
+   },
+   {
+    "id": "radiant_light",
+    "zh": "手背后的太阳放出光芒，天空是粉紫色的云"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "从云中衣袖里伸出、托着杯沿的手",
+    "status": "altered"
+   },
+   {
+    "zh": "手中的圣杯",
+    "status": "present"
+   },
+   {
+    "zh": "杯中流出的五道水流",
+    "status": "altered"
+   },
+   {
+    "zh": "下方水面的睡莲",
+    "status": "present"
+   },
+   {
+    "zh": "衔着十字圣饼降向杯口的白鸽",
+    "status": "absent"
+   },
+   {
+    "zh": "四面飘落的水滴（露）",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "杯子里的水一直在往外流。我没有关水龙头，因为没有水龙头。",
+   "我坐在池边。荷花开了。我的心也开了一点点。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱石柱与残拱废墟",
+   "黑玫瑰",
+   "和黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "左侧的白百合",
+   "远处的瀑布",
+   "远处的群山",
+   "奶蛙坐在池边石上望着水流"
+  ]
+ },
+ {
+  "card_id": "cups_02",
+  "name": "圣杯二",
+  "keywords": [
+   "结合",
+   "互相吸引",
+   "伙伴"
+  ],
+  "upright": "两个人举杯相对，心意互通。爱情、友情或合作中出现了平等而真诚的连结。",
+  "reversed": "关系失衡、沟通不顺，或者一方开始退缩。",
+  "scene": "薄雾的清晨湖畔花园里，两只奶蛙面对面交换圣杯，头顶浮着一颗光做的带翼狮首和两条交缠的丝带。",
+  "origin": "传统画面中，一男一女交换圣杯，上方是赫尔墨斯双蛇杖与带翼狮首。它是圣杯花色里的「恋人」：两颗心的相遇、和解与盟约。",
+  "correspondence": "巨蟹座第一旬 · 金星（0–10°）",
+  "golden_dawn_title": "The Lord of Love",
+  "waite_1911": {
+   "upright": "Love, passion, friendship, affinity, union, concord, sympathy, the interrelation of the sexes, and—as a suggestion apart from all offices of divination—that desire which is not in Nature, but by which Nature is sanctified.",
+   "reversed": null,
+   "picture": "A youth and maiden are pledging one another, and above their cups rises the Caduceus of Hermes, between the great wings of which there appears a lion's head. It is a variant of a sign which is found in a few old examples of this card. Some curious emblematical meanings are attached to it, but they do not concern us in this place."
+  },
+  "visual_symbols": [
+   {
+    "id": "two_naiwa_pledging",
+    "zh": "两只一样大小的奶蛙面对面站在水边两块石头上，左边的望向右、右边的望向左，嘴都是一条平线"
+   },
+   {
+    "id": "two_cups",
+    "zh": "两只银金浮雕圣杯，各被一只奶蛙伸手握住杯脚，在两者之间几乎相碰，杯口冒出光点"
+   },
+   {
+    "id": "winged_lion_head",
+    "zh": "一颗发着白金色光的狮子头，两侧张开一对大白翅膀"
+   },
+   {
+    "id": "twisted_ribbons",
+    "zh": "两条半透明发光、带金色纹饰的丝带从狮首下方交缠成螺旋，垂到两只杯上方"
+   },
+   {
+    "id": "pond",
+    "zh": "两只奶蛙之间和前方是一片水面，漂着白睡莲，远处接湖和瀑布"
+   },
+   {
+    "id": "waterfalls",
+    "zh": "远处山崖上有几道瀑布"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是哥特尖拱门，右侧是石柱，右上远处崖上有残拱废墟，都爬着藤叶"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "画面两侧和下方开着许多白百合"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "水边石上面对面站着的两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "两人举杯互相立誓",
+    "status": "present"
+   },
+   {
+    "zh": "两杯上方交缠成螺旋的发光丝带",
+    "status": "altered"
+   },
+   {
+    "zh": "杖上双翼之间的狮子头",
+    "status": "present"
+   },
+   {
+    "zh": "两人头上的花环",
+    "status": "absent"
+   },
+   {
+    "zh": "背景山坡上的房子",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我们交换了杯子。里面的水一样多。这很公平。",
+   "头上有一只会发光的狮子。它在祝福我们，或者在看热闹。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱门、石柱与残拱废墟"
+  ],
+  "naiwa_specific": [
+   "四周的白百合",
+   "水面的白睡莲",
+   "远处的瀑布",
+   "两只奶蛙脚下的水面与湖"
+  ]
+ },
+ {
+  "card_id": "cups_03",
+  "name": "圣杯三",
+  "keywords": [
+   "友谊",
+   "庆祝",
+   "相聚"
+  ],
+  "upright": "朋友们举杯欢庆，丰收与喜悦一起分享。适合聚会、团聚和庆祝小小的成功。",
+  "reversed": "聚会过度、八卦是非，或者在人群中感到孤单。",
+  "scene": "温暖的丰收午后，三只奶蛙站在喷泉边的花园里举杯相碰，脚边堆着葡萄、南瓜和百合。",
+  "origin": "韦特牌中，三位女子在丰收的田野上举杯起舞，脚下是南瓜与葡萄。它是情谊、团聚与共同庆祝的牌，常被看作「三女神」或姐妹情谊的象征。",
+  "correspondence": "巨蟹座第二旬 · 水星（10–20°）",
+  "golden_dawn_title": "The Lord of Abundance",
+  "waite_1911": {
+   "upright": "The conclusion of any matter in plenty, perfection and merriment; happy issue, victory, fulfilment, solace, healing.",
+   "reversed": "Expedition, dispatch, achievement, end. It signifies also the side of excess in physical enjoyment, and the pleasures of the senses.",
+   "picture": "Maidens in a garden-ground with cups uplifted, as if pledging one another."
+  },
+  "visual_symbols": [
+   {
+    "id": "three_naiwa",
+    "zh": "三只奶蛙：左右两只在前，中间一只站在后面稍高处；左边的望向右、右边的望向左、中间的望向前方，嘴都是平线"
+   },
+   {
+    "id": "raised_cups",
+    "zh": "中间奶蛙把杯高举过头，左右两只的杯在中间相碰，杯间飞溅发光的水花"
+   },
+   {
+    "id": "harvest_basket",
+    "zh": "一只藤篮装满紫葡萄和青葡萄"
+   },
+   {
+    "id": "pumpkins",
+    "zh": "藤篮旁边两只橙色南瓜，旁边散落紫葡萄和秋黄葡萄叶"
+   },
+   {
+    "id": "grapevine",
+    "zh": "左上石柱上爬着葡萄藤，挂着几串紫葡萄，叶子金黄"
+   },
+   {
+    "id": "fountain",
+    "zh": "一座三层石喷泉，水从各层往下流"
+   },
+   {
+    "id": "pond_and_lake",
+    "zh": "背景是开着睡莲的湖，右下前景是一小片池水，也漂着睡莲"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "两侧和下方开着白百合"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "右上是哥特尖拱窗廊废墟，远处湖边也有残拱"
+   },
+   {
+    "id": "sunset_mountains",
+    "zh": "太阳正落在远山之间，天空粉紫，远处有柏树"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "前二后一站在一起的三个人",
+    "status": "altered"
+   },
+   {
+    "zh": "高举互敬的杯",
+    "status": "present"
+   },
+   {
+    "zh": "花园",
+    "status": "present"
+   },
+   {
+    "zh": "三个人站着围在一起",
+    "status": "altered"
+   },
+   {
+    "zh": "头上的花环",
+    "status": "absent"
+   },
+   {
+    "zh": "脚下的丰收果实（南瓜、葡萄等）",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我们三个碰杯了。叮。这是我听过最好听的声音。",
+   "南瓜和葡萄是我们带来的。不是偷的。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱窗廊与残拱废墟"
+  ],
+  "naiwa_specific": [
+   "右侧的三层喷泉",
+   "左上挂葡萄的藤",
+   "四周的白百合",
+   "湖和池里的睡莲",
+   "山间落下的夕阳",
+   "远处的柏树"
+  ]
+ },
+ {
+  "card_id": "cups_04",
+  "name": "圣杯四",
+  "keywords": [
+   "倦怠",
+   "冷淡",
+   "忽视的机会"
+  ],
+  "upright": "面前摆着三只杯子你都提不起兴趣，旁边递来的第四只也没注意到。也许不是没有好东西，而是你需要先休息。",
+  "reversed": "从低落中走出来，重新对生活产生兴趣，开始接住新的机会。",
+  "scene": "绿色森林的斑驳日光里，奶蛙抱着手坐在大树下，面前草地上摆着三只圣杯，一只光做的手从旁边的小云里递来第四只，它没有发现。",
+  "origin": "传统画面中，一个年轻人抱臂坐在树下，凝视面前三只杯子，云中伸出的手递来第四只，他却视而不见。它讲的是厌倦、内省，以及因沉浸在不满中而错过的机会。",
+  "correspondence": "巨蟹座第三旬 · 月亮（20–30°）",
+  "golden_dawn_title": "The Lord of Blended Pleasure",
+  "waite_1911": {
+   "upright": "Weariness, disgust, aversion, imaginary vexations, as if the wine of this world had caused satiety only; another wine, as if a fairy gift, is now offered the wastrel, but he sees no consolation therein. This is also a card of blended pleasure.",
+   "reversed": "Novelty, presage, new instruction, new relations.",
+   "picture": "A young man is seated under a tree and contemplates three cups set on the grass before him; an arm issuing from a cloud offers him another cup. His expression notwithstanding is one of discontent with his environment."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_arms_folded",
+    "zh": "奶蛙背靠大树坐在草地上，双腿向前伸，双臂抱在胸前；眼睛望向前方（朝观者），没有看向云中的手，嘴是一条平线"
+   },
+   {
+    "id": "three_cups",
+    "zh": "三只银金浮雕高脚杯在草地上排成一横排，杯口发着微光"
+   },
+   {
+    "id": "hand_from_cloud",
+    "zh": "左侧一团白云里伸出一只发金光的半透明手，掌心托着第四只圣杯"
+   },
+   {
+    "id": "great_tree",
+    "zh": "一棵长满青苔的粗大老树，树根盘在地上，枝叶伸满画面上方"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "树干上、右下和左下角有黑玫瑰，缠着金色荆棘藤；画面中部奶蛙左边的百合丛里也有两朵黑玫瑰"
+   },
+   {
+    "id": "brook",
+    "zh": "前景一条小溪从左侧流过石头，形成小水瀑"
+   },
+   {
+    "id": "waterfall",
+    "zh": "林中远处有一道瀑布"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "林中有几座爬满藤的哥特尖拱废墟"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左下和右下开着白百合，草地上散着几片白花瓣"
+   },
+   {
+    "id": "sunbeams",
+    "zh": "阳光从树叶间成束照下"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "背靠树干、伸腿抱臂坐着的人",
+    "status": "altered"
+   },
+   {
+    "zh": "面前草地上的三只杯",
+    "status": "present"
+   },
+   {
+    "zh": "云中伸出的手递来第四只杯",
+    "status": "present"
+   },
+   {
+    "zh": "人物背后的树",
+    "status": "present"
+   },
+   {
+    "zh": "抱臂直视前方的平静神情",
+    "status": "altered"
+   },
+   {
+    "zh": "双臂抱胸",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "三个杯子。我都不想要。第四个是从云里来的，我也假装没看见。",
+   "我在树下坐着。抱着手。这叫思考。"
+  ],
+  "style_do_not_use": [
+   "林中哥特尖拱废墟",
+   "黑玫瑰",
+   "和黑玫瑰成套的金色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "前景的小溪",
+   "林中瀑布",
+   "白百合",
+   "林间光束"
+  ]
+ },
+ {
+  "card_id": "cups_05",
+  "name": "圣杯五",
+  "keywords": [
+   "失落",
+   "遗憾",
+   "哀悼"
+  ],
+  "upright": "三只杯子倒了，你只顾看着洒掉的部分。悲伤是真实的，但身后还有两只杯子立着。",
+  "reversed": "慢慢从失落中走出来，开始接受、原谅，转身看向还剩下的。",
+  "scene": "阴凉的灰绿色清晨，披着深灰斗篷的奶蛙站在雾气弥漫的河边，低头看着三只倒下流水的圣杯，身后还立着两只，石桥通向对岸的小城堡。",
+  "origin": "韦特牌中，一个披黑斗篷的人低头哀悼三只倒下的杯子，身后两只杯子完好，远处一座桥通向城堡。它是失落与悔恨，也暗示着转身后的出路。",
+  "correspondence": "天蝎座第一旬 · 火星（0–10°）",
+  "golden_dawn_title": "The Lord of Loss in Pleasure",
+  "waite_1911": {
+   "upright": "It is a card of loss, but something remains over; three have been taken, but two are left; it is a card of inheritance, patrimony, transmission, but not corresponding to expectations; with some interpreters it is a card of marriage, but not without bitterness or frustration.",
+   "reversed": "News, alliances, affinity, consanguinity, ancestry, return, false projects.",
+   "picture": "A dark, cloaked figure, looking sideways at three prone cups; two others stand upright behind him; a bridge is in the background, leading to a small keep or holding."
+  },
+  "visual_symbols": [
+   {
+    "id": "hooded_cloak",
+    "zh": "奶蛙披着深灰近黑的兜帽斗篷，斗篷上有金色藤叶刺绣，胸前别着一朵黑玫瑰和一枚金色圆扣，双手垂在身侧"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙头微微偏向右，瞳孔落在眼睛偏下方，视线朝右下（前景倒杯和河边立杯那一侧），嘴角微微上扬像一丝淡笑；头没有明显低下"
+   },
+   {
+    "id": "fallen_cups",
+    "zh": "三只银金圣杯横倒在草地上，杯口里的水流进前方的小河"
+   },
+   {
+    "id": "standing_cups",
+    "zh": "两只圣杯直立在河边长满青苔的大石上"
+   },
+   {
+    "id": "river",
+    "zh": "一条雾气弥漫的河从背景流到前景，倒杯的水流入其中"
+   },
+   {
+    "id": "stone_bridge",
+    "zh": "一座多孔石拱桥横跨河面"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "远处山上一座尖塔林立的哥特城堡，旁边有残破拱廊废墟"
+   },
+   {
+    "id": "old_tree",
+    "zh": "奶蛙身后一棵枝叶繁茂的老树，树枝伸到画面上方"
+   },
+   {
+    "id": "black_roses",
+    "zh": "树干上和左下角开着几朵黑玫瑰"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "画面左右两边和前景河岸开着白百合"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "城堡山坡上有几棵细高的柏树"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披深灰兜帽斗篷、双手垂下的人",
+    "status": "altered"
+   },
+   {
+    "zh": "倒在地上的三只杯",
+    "status": "present"
+   },
+   {
+    "zh": "立在河边青苔大石上的两只杯",
+    "status": "altered"
+   },
+   {
+    "zh": "视线朝向倒杯一侧、带淡笑的人",
+    "status": "altered"
+   },
+   {
+    "zh": "背景通往对岸的桥",
+    "status": "present"
+   },
+   {
+    "zh": "远处山上的城堡与残破拱廊",
+    "status": "altered"
+   },
+   {
+    "zh": "人物与城楼之间的河",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "三个杯子倒了。水流进了河里。河没有说谢谢。",
+   "我披着斗篷站了很久。后面还有两个杯子，我等一下再回头。"
+  ],
+  "style_do_not_use": [
+   "黑玫瑰（树上、斗篷别饰、左下角）",
+   "城堡的哥特尖塔与废墟拱廊样式"
+  ],
+  "naiwa_specific": [
+   "四周的白百合",
+   "奶蛙身后的老树",
+   "山坡上的柏树"
+  ]
+ },
+ {
+  "card_id": "cups_06",
+  "name": "圣杯六",
+  "keywords": [
+   "回忆",
+   "纯真",
+   "善意"
+  ],
+  "upright": "小时候的花园、旧日的朋友、单纯的善意。回忆带来温暖，也提醒你保留那份纯真。",
+  "reversed": "困在过去不肯往前，或者把回忆美化得太过。",
+  "scene": "阳光温暖的古堡庭院开满鲜花，一只小奶蛙把装满白色小星花的圣杯递给另一只奶蛙，台阶上还摆着四只插着花的杯子。",
+  "origin": "传统画面中，一个孩子把插着白花的杯子递给另一个更小的孩子，背景是古老的庭院。它关于童年、怀旧、单纯的给予，也常指故人重逢。",
+  "correspondence": "天蝎座第二旬 · 太阳（10–20°）",
+  "golden_dawn_title": "The Lord of Pleasure",
+  "waite_1911": {
+   "upright": "A card of the past and of memories, looking back, as—for example—on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished. Another reading reverses this, giving new relations, new knowledge, new environment, and then the children are disporting in an unfamiliar precinct.",
+   "reversed": "The future, renewal, that which will come to pass presently.",
+   "picture": "Children in an old garden, their cups filled with flowers."
+  },
+  "visual_symbols": [
+   {
+    "id": "small_naiwa_giving",
+    "zh": "小奶蛙（体型约大奶蛙的一半）伸出一只手，把一只插满白百合的圣杯递向大奶蛙，眼睛望向右边的大奶蛙"
+   },
+   {
+    "id": "big_naiwa_receiving",
+    "zh": "大奶蛙站在旁边，靠近小奶蛙的一只手摊开伸向杯子、像要接过，另一只手放在肚子前；头朝左转，视线朝左边的小奶蛙和杯，嘴是平线"
+   },
+   {
+    "id": "flower_cups",
+    "zh": "另外五只银金杯摆在台阶各处和喷泉旁石台上，每只都插满白百合"
+   },
+   {
+    "id": "stone_steps",
+    "zh": "几级长苔的旧石台阶"
+   },
+   {
+    "id": "stone_arch",
+    "zh": "左侧是爬满绿藤、开满白色小星花的石拱门"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "背景是一座尖塔林立、尖拱窗的哥特城堡，墙上挂着开花藤蔓"
+   },
+   {
+    "id": "fountain",
+    "zh": "右侧一座多层石喷泉，水往下流"
+   },
+   {
+    "id": "cascade_pool",
+    "zh": "台阶右侧有小水瀑流进前景水池，水面漂着白花瓣"
+   },
+   {
+    "id": "garden_flowers",
+    "zh": "前景开着白百合、淡蓝色的绣球状小花，中景花丛里有白、粉、紫的花"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "一小一大的两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "古老的花园",
+    "status": "present"
+   },
+   {
+    "zh": "装满花的杯",
+    "status": "present"
+   },
+   {
+    "zh": "一个孩子把花杯递给另一个",
+    "status": "present"
+   },
+   {
+    "zh": "伸手要接花杯、个子较大的人",
+    "status": "altered"
+   },
+   {
+    "zh": "背后尖塔林立的城堡",
+    "status": "altered"
+   },
+   {
+    "zh": "背景里走开的守卫",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我送了一杯花给另一只我。它说谢谢。我们都没有笑。",
+   "这个院子我小时候来过。也可能没来过。但感觉很熟悉。"
+  ],
+  "style_do_not_use": [
+   "城堡的哥特尖塔与尖拱窗样式"
+  ],
+  "naiwa_specific": [
+   "右侧的多层喷泉",
+   "小水瀑与水池",
+   "左侧爬满白花藤的石拱门",
+   "杯里和前景的白百合",
+   "淡蓝色的绣球状小花",
+   "一大一小的两只奶蛙"
+  ]
+ },
+ {
+  "card_id": "cups_07",
+  "name": "圣杯七",
+  "keywords": [
+   "幻想",
+   "选择太多",
+   "迷惑"
+  ],
+  "upright": "七只杯子漂在云里，每只都装着诱人的幻象。想象力很美，但要分清哪些是真的、哪些只是梦。",
+  "reversed": "从幻想中醒来，看清现实并做出选择。",
+  "scene": "梦幻的紫色暮光里，奶蛙站在雾气弥漫的岸边，面前七只圣杯浮在发光的云上，分别装着城堡、珠宝、桂冠、小龙、蒙面的光影、蛇和一颗发光的蛋。",
+  "origin": "韦特牌中，一个人面对云中七只杯子，里面分别是头像、蒙面人、蛇、城堡、珠宝、桂冠和龙。它代表白日梦、诱惑与选择困难：幻象越多，越难看清真正想要的。",
+  "correspondence": "天蝎座第三旬 · 金星（20–30°）",
+  "golden_dawn_title": "The Lord of Illusionary Success",
+  "waite_1911": {
+   "upright": "Fairy favours, images of reflection, sentiment, imagination, things seen in the glass of contemplation; some attainment in these degrees, but nothing permanent or substantial is suggested.",
+   "reversed": "Desire, will, determination, project.",
+   "picture": "Strange chalices of vision, but the images are more especially those of the fantastic spirit."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_from_behind",
+    "zh": "奶蛙背对观者站在湖边岩石上，只露出侧脸一只眼，眼睛向上望着空中的杯，双手垂在身侧"
+   },
+   {
+    "id": "cup_jewels",
+    "zh": "一只杯里堆满红、蓝、绿、紫等彩色宝石"
+   },
+   {
+    "id": "cup_castle",
+    "zh": "最高的一只杯里托着一座亮着灯的小城堡，坐在云上"
+   },
+   {
+    "id": "cup_laurel",
+    "zh": "一只杯上立着金色桂冠（月桂叶环）"
+   },
+   {
+    "id": "cup_dragon",
+    "zh": "一只杯里卧着一条淡紫白色、张着翅膀的小龙"
+   },
+   {
+    "id": "cup_veiled_figure",
+    "zh": "中间一只杯里是一个罩着半透明白纱、从里面发金光的人形"
+   },
+   {
+    "id": "cup_snake",
+    "zh": "一只杯里盘着一条银白色的蛇，吐着信子"
+   },
+   {
+    "id": "cup_egg",
+    "zh": "最低的一只杯里立着一颗发橙金色光的蛋"
+   },
+   {
+    "id": "cloud_bank",
+    "zh": "七只杯都浮在紫粉色的云层上"
+   },
+   {
+    "id": "moon",
+    "zh": "左上方一轮很大的月亮，一部分被云遮住"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是尖塔林立、亮着灯窗的哥特教堂式建筑，湖对岸两侧是哥特废墟和多孔拱桥"
+   },
+   {
+    "id": "misty_lake",
+    "zh": "雾气弥漫的湖面倒映着光"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左侧一整列和左下、右侧开着黑玫瑰，缠着金色荆棘藤"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "右下几朵带露的白百合，左下也有一朵"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "背对观者、站在湖边仰望杯子的人",
+    "status": "altered"
+   },
+   {
+    "zh": "浮在云上的七只杯",
+    "status": "present"
+   },
+   {
+    "zh": "奇异的幻象之杯",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的城堡",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的珠宝",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的花环（桂冠）",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的龙",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的蛇",
+    "status": "present"
+   },
+   {
+    "zh": "杯中罩着布、发光的人形",
+    "status": "present"
+   },
+   {
+    "zh": "杯中的人头",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "七个杯子。一个装着城堡，一个装着龙，一个装着一颗蛋。我最想要那颗蛋。",
+   "它们都在云上。我在地上。这就是问题所在。"
+  ],
+  "style_do_not_use": [
+   "左上的大月亮",
+   "哥特尖塔建筑、废墟和哥特拱桥",
+   "黑玫瑰",
+   "和黑玫瑰成套的金色荆棘藤",
+   "紫色云雾与紫色暮光"
+  ],
+  "naiwa_specific": [
+   "杯中发光的蛋",
+   "前景的白百合",
+   "奶蛙站立的湖岸与湖"
+  ]
+ },
+ {
+  "card_id": "cups_08",
+  "name": "圣杯八",
+  "keywords": [
+   "离开",
+   "寻找意义",
+   "放下"
+  ],
+  "upright": "八只杯子码得整整齐齐，你却选择离开。不是它们不好，而是你需要去寻找更深的东西。",
+  "reversed": "想走却走不了，或走了又回头；也可能是害怕面对内心的空缺。",
+  "scene": "深蓝的夜里，残缺的弦月被日食的阴影遮住一角，奶蛙披着短斗篷拄着手杖沿岩石海岸走向雾中的群山，身后岩石上整齐码着八只圣杯。",
+  "origin": "传统画面中，一个披红斗篷的人在月夜背对八只叠放的杯子，拄杖走向荒凉的山中，天上是月蚀般的月亮。它是主动的离开：放下已经不再滋养你的东西，去追寻意义。",
+  "correspondence": "双鱼座第一旬 · 土星（0–10°）",
+  "golden_dawn_title": "The Lord of Abandoned Success",
+  "waite_1911": {
+   "upright": "The card speaks for itself on the surface, but other readings are entirely antithetical—giving joy, mildness, timidity, honour, modesty. In practice, it is usually found that the card shews the decline of a matter, or that a matter which has been thought to be important is really of slight consequence—either for good or evil.",
+   "reversed": "Great joy, happiness, feasting.",
+   "picture": "A man of dejected aspect is deserting the cups of his felicity, enterprise, under-taking or previous concern."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_walking_away",
+    "zh": "奶蛙背向杯子、朝画面右边沿岩石小路迈步走开，身体大半背对观者，头侧向右，看得到一只完整的眼睛和另一只眼的边缘，目光朝右前方，嘴是平线，看不出沮丧"
+   },
+   {
+    "id": "short_cape",
+    "zh": "深紫近黑、毛边破烂的短斗篷，边缘有金色卷纹刺绣，领口一枚金色圆扣，斗篷向后飘"
+   },
+   {
+    "id": "walking_staff",
+    "zh": "右手拄着一根扭曲的深色木杖，杖顶弯成钩形"
+   },
+   {
+    "id": "eight_cups",
+    "zh": "八只银金圣杯在岩石上排成两排、每排四只"
+   },
+   {
+    "id": "eclipse_moon",
+    "zh": "天上一轮被黑影遮住的月亮，只剩左下一弯细亮边，周围是翻卷的云"
+   },
+   {
+    "id": "misty_mountains",
+    "zh": "雾中有几座尖峭的深色山峰"
+   },
+   {
+    "id": "lake",
+    "zh": "一片夜色湖面，月光在水上反射，右下漂着几片浮叶"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左上崖上是亮着灯窗的哥特城堡和多孔拱桥，右侧山上也有亮灯的建筑"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左上树枝、左侧和下方开着黑玫瑰，缠着金色荆棘藤"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左侧和左下开着带露的白百合"
+   },
+   {
+    "id": "purple_wildflowers",
+    "zh": "小路边开着紫色小野花"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "背对杯子、沿石径走开的人",
+    "status": "altered"
+   },
+   {
+    "zh": "走开时平静的神情",
+    "status": "altered"
+   },
+   {
+    "zh": "岩石上整齐排成两排的八只杯",
+    "status": "altered"
+   },
+   {
+    "zh": "向后飘的深紫破边短斗篷",
+    "status": "altered"
+   },
+   {
+    "zh": "手杖",
+    "status": "present"
+   },
+   {
+    "zh": "被黑影遮住、只剩一弯亮边的月亮",
+    "status": "altered"
+   },
+   {
+    "zh": "远处的山",
+    "status": "present"
+   },
+   {
+    "zh": "前方的水",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我把杯子摆好才走的。走也要走得整齐。",
+   "我回头看了一眼。只看一眼。然后继续走。"
+  ],
+  "style_do_not_use": [
+   "哥特城堡、废墟与拱桥",
+   "黑玫瑰",
+   "和黑玫瑰成套的金色荆棘藤",
+   "紫色云雾与夜空"
+  ],
+  "naiwa_specific": [
+   "前景的白百合",
+   "小路边的紫色小野花",
+   "湖面的浮叶"
+  ]
+ },
+ {
+  "card_id": "cups_09",
+  "name": "圣杯九",
+  "keywords": [
+   "满足",
+   "愿望成真",
+   "享受"
+  ],
+  "upright": "俗称「愿望牌」。九只杯子摆成一排，你满意地坐着——想要的东西大多已经得到，好好享受吧。",
+  "reversed": "得到了却仍不满足，或者过度沉溺于享乐。",
+  "scene": "温暖的傍晚金光下，奶蛙心满意足地坐在长椅上，短手交叠在肚子上，面前铺着深蓝桌布的弧形长桌上排着九只圣杯，后面是花园喷泉。",
+  "origin": "韦特牌中，一个体态丰满的人双臂抱胸坐着，身后弧形桌上排列着九只杯子，神情满足。它常被称为「愿望牌」，代表物质与情感上的满足和惬意。",
+  "correspondence": "双鱼座第二旬 · 木星（10–20°）",
+  "golden_dawn_title": "The Lord of Material Happiness",
+  "waite_1911": {
+   "upright": "Concord, contentment, physical bien-être; also victory, success, advantage; satisfaction for the Querent or person for whom the consultation is made.",
+   "reversed": "Truth, loyalty, liberty; but the readings vary and include mistakes, imperfections, etc.",
+   "picture": "A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only, but there are other aspects."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_seated",
+    "zh": "奶蛙没有穿衣，坐在雕花木长椅上，双脚朝前伸在坐垫上，身体放松后靠"
+   },
+   {
+    "id": "hands_on_belly",
+    "zh": "两只短手上下交叠放在圆鼓鼓的肚子上"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "眼睛直视前方，嘴是一条平直的线，看不出明显笑意"
+   },
+   {
+    "id": "nine_cups",
+    "zh": "九只金银圣杯沿弧形桌沿排开，杯口透出金光"
+   },
+   {
+    "id": "curved_table",
+    "zh": "奶蛙面前一张弧形长桌，铺着垂到地面的深蓝丝绒桌布，桌布下摆绣着金色卷叶纹"
+   },
+   {
+    "id": "carved_settee",
+    "zh": "深色雕花木长椅，扶手卷曲，铺暗红金纹锦缎坐垫和靠枕，带金色流苏"
+   },
+   {
+    "id": "fountain",
+    "zh": "一座三层石喷泉在喷水，水落进下面的池子"
+   },
+   {
+    "id": "lily_pond",
+    "zh": "喷泉下的水池里浮着睡莲叶，开着几朵白睡莲，水面映着金光"
+   },
+   {
+    "id": "gothic_arcade",
+    "zh": "奶蛙身后是带尖拱和镂空花窗的哥特石拱廊"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "拱廊外远处山上是尖塔林立的哥特城堡"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "拱廊之间可见几棵细高的柏树"
+   },
+   {
+    "id": "dark_red_roses",
+    "zh": "左上方爬满暗红近黑的玫瑰，前景两角也有"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "前景左右两角开着白百合"
+   },
+   {
+    "id": "flowering_shrubs",
+    "zh": "喷泉周围有开粉红、红色小花的花丛"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "放松后靠、坐在长椅上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "直视前方、嘴角平直的平静神情",
+    "status": "altered"
+   },
+   {
+    "zh": "双手交叠放在肚子上",
+    "status": "altered"
+   },
+   {
+    "zh": "九只杯",
+    "status": "present"
+   },
+   {
+    "zh": "面前铺着桌布的弧形长桌",
+    "status": "altered"
+   },
+   {
+    "zh": "台上铺的蓝布",
+    "status": "present"
+   },
+   {
+    "zh": "铺着坐垫的雕花木长椅",
+    "status": "altered"
+   },
+   {
+    "zh": "人物戴的红帽",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "九个杯子都是我的。我一个都不打算分。",
+   "我抱着手坐着。这是一种很满足的姿势。"
+  ],
+  "style_do_not_use": [
+   "身后的哥特尖拱拱廊",
+   "远处山上的哥特城堡",
+   "暗红近黑的玫瑰"
+  ],
+  "naiwa_specific": [
+   "身后的三层喷泉",
+   "喷泉下的睡莲池",
+   "前景的白百合",
+   "拱廊间的柏树",
+   "喷泉周围的花丛"
+  ]
+ },
+ {
+  "card_id": "cups_10",
+  "name": "圣杯十",
+  "keywords": [
+   "圆满",
+   "家庭",
+   "和睦"
+  ],
+  "upright": "彩虹上挂着十只杯子，一家人在河边欢欣起舞。情感上的圆满与长久的幸福。",
+  "reversed": "家庭不和、价值观冲突，或对「完美家庭」的期待太高。",
+  "scene": "雨后清透的阳光下，四只奶蛙站在河岸边，两只大的向天空张开短手，彩虹上排着十只圣杯，两只小奶蛙手拉手跳舞，对岸是温馨的小屋和绿色山丘。",
+  "origin": "传统画面中，一对夫妇张开双臂迎向天上由十只杯子组成的彩虹，两个孩子在旁边嬉戏，远处是家园。它是情感层面的最高圆满：和谐的家庭与持久的幸福。",
+  "correspondence": "双鱼座第三旬 · 火星（20–30°）",
+  "golden_dawn_title": "The Lord of Perfected Success",
+  "waite_1911": {
+   "upright": "Contentment, repose of the entire heart; the perfection of that state; also perfection of human love and friendship; if with several picture-cards, a person who is taking charge of the Querent's interests; also the town, village or country inhabited by the Querent.",
+   "reversed": "Repose of the false heart, indignation, violence.",
+   "picture": "Appearance of Cups in a rainbow; it is contemplated in wonder and ecstacy by a man and woman below, evidently husband and wife. His right arm is about her; his left is raised upward; she raises her right arm. The two children dancing near them have not observed the prodigy but are happy after their own manner. There is a home-scene beyond."
+  },
+  "visual_symbols": [
+   {
+    "id": "rainbow_cups",
+    "zh": "一道彩虹横过天空，十只银金圣杯沿彩虹弧线排成一道拱，杯口发光"
+   },
+   {
+    "id": "big_naiwa_pair",
+    "zh": "两只大奶蛙分站左右两边，彼此没有靠在一起，各自高高举起双手、手掌张开"
+   },
+   {
+    "id": "faces_forward",
+    "zh": "两只大奶蛙脸朝画面前方，眼睛看向前方，嘴是平线，没有抬头望彩虹"
+   },
+   {
+    "id": "dancing_little_ones",
+    "zh": "两只小奶蛙手拉手，各抬起一条腿、另一只手举起，像在跳舞，也面朝前方"
+   },
+   {
+    "id": "cottage",
+    "zh": "右侧河岸高处一座石墙瓦顶小屋，窗户透出暖光，烟囱冒烟，墙上爬着红玫瑰，有木栅栏"
+   },
+   {
+    "id": "river",
+    "zh": "奶蛙身后是一片河面，前景也有一片水，水面泛光"
+   },
+   {
+    "id": "waterfall",
+    "zh": "河对面石滩上有一道小瀑布"
+   },
+   {
+    "id": "green_hills",
+    "zh": "远处是起伏的绿色丘陵、田地和小村庄"
+   },
+   {
+    "id": "dark_red_roses",
+    "zh": "左侧枝条和左下前景开着暗红玫瑰"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左下和右侧草地上开着白百合"
+   },
+   {
+    "id": "water_lilies",
+    "zh": "前景水面漂着睡莲叶和白睡莲"
+   },
+   {
+    "id": "stepping_stones",
+    "zh": "前景水边有几块圆石"
+   },
+   {
+    "id": "framing_trees",
+    "zh": "画面左上、右上有树枝垂下框住画面"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "彩虹上的十只杯",
+    "status": "present"
+   },
+   {
+    "zh": "分站两边的两个大人",
+    "status": "altered"
+   },
+   {
+    "zh": "丈夫一臂搂着妻子",
+    "status": "absent"
+   },
+   {
+    "zh": "两人都高举双手、手掌张开",
+    "status": "altered"
+   },
+   {
+    "zh": "面朝前方、神情平静的两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "手拉手抬腿跳舞的两个孩子",
+    "status": "altered"
+   },
+   {
+    "zh": "远处的家园",
+    "status": "present"
+   },
+   {
+    "zh": "人物身后的小河",
+    "status": "present"
+   },
+   {
+    "zh": "绿色山丘与树木",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "彩虹上有十个杯子。下雨的时候它们在接水。",
+   "小的那两只在跳舞。我也想跳，但我在负责举手。"
+  ],
+  "style_do_not_use": [
+   "左侧的暗红玫瑰"
+  ],
+  "naiwa_specific": [
+   "白百合",
+   "前景水面的白睡莲",
+   "河对面的小瀑布",
+   "岸边圆石",
+   "四角垂下的树枝"
+  ]
+ },
+ {
+  "card_id": "cups_11",
+  "name": "圣杯侍从",
+  "keywords": [
+   "感性",
+   "惊喜",
+   "创意萌芽"
+  ],
+  "upright": "杯子里探出一条小鱼——意想不到的惊喜、温柔的心意或一个创意的萌芽。保持一颗柔软好奇的心。",
+  "reversed": "情绪化、不切实际，或者把心意藏着不敢表达。",
+  "scene": "粉蓝色的海边清晨，奶蛙披着淡蓝短斗篷、戴着插百合的软帽，站在浪边举着一只圣杯，杯里探出一条银色小鱼。",
+  "origin": "韦特牌中，一位衣着华丽的年轻人站在海边，惊奇地看着从杯中探出头的鱼。圣杯侍从代表感性的信使：情书、邀请、直觉的灵光与艺术的萌芽。",
+  "correspondence": "水中之土（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Fair young man, one impelled to render service and with whom the Querent will be connected; a studious youth; news, message; application, reflection, meditation; also these things directed to business.",
+   "reversed": "Taste, inclination, attachment, seduction, deception, artifice.",
+   "picture": "A fair, pleasing, somewhat effeminate page, of studious and intent aspect, contemplates a fish rising from a cup to look at him. It is the pictures of the mind taking form."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_page",
+    "zh": "奶蛙站在礁石上，另一只手垂在身侧"
+   },
+   {
+    "id": "lily_cap",
+    "zh": "灰蓝色软帽，带金色花纹，左侧插一朵白百合和花苞，垂下几条白缎带"
+   },
+   {
+    "id": "short_cape",
+    "zh": "灰蓝色斗篷垂到膝盖附近，绣金色卷叶和白百合，胸前一枚嵌蓝宝石的金色圆扣，带流苏"
+   },
+   {
+    "id": "raised_cup",
+    "zh": "一只银金圣杯被举在肩旁，杯身有扇贝浮雕和蓝宝石"
+   },
+   {
+    "id": "leaping_fish",
+    "zh": "一条银色小鱼从杯里跃出半身，张着嘴，头朝奶蛙，水花四溅"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙脸朝前，瞳孔只是略偏右、大致看向观者，并没有看向右上方举着的杯子和鱼，嘴是平线"
+   },
+   {
+    "id": "sea_waves",
+    "zh": "右侧海面浪花翻涌拍打礁石"
+   },
+   {
+    "id": "wet_rocks",
+    "zh": "奶蛙脚下是湿礁石和映着天光的浅水洼"
+   },
+   {
+    "id": "gothic_arch_ruins",
+    "zh": "左侧是高大的哥特尖拱门和石柱废墟"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "拱门上和前景爬着黑玫瑰和金色荆棘藤"
+   },
+   {
+    "id": "headland_ruins",
+    "zh": "远处海岬上有拱门状的废墟"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "前景两角开着白百合"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披灰蓝斗篷、站在礁石上的侍从",
+    "status": "altered"
+   },
+   {
+    "zh": "手中的杯",
+    "status": "present"
+   },
+   {
+    "zh": "杯里探出的鱼",
+    "status": "present"
+   },
+   {
+    "zh": "举着杯、目光朝向观者的人",
+    "status": "altered"
+   },
+   {
+    "zh": "插着百合、垂下缎带的软帽",
+    "status": "altered"
+   },
+   {
+    "zh": "身后的海浪",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "杯子里有一条鱼。它看着我，我看着它。我们都没有表情。",
+   "帽子上的百合是我自己插的。海风把它吹歪了。"
+  ],
+  "style_do_not_use": [
+   "左侧的哥特尖拱门废墟",
+   "黑玫瑰",
+   "和黑玫瑰成套的金色荆棘藤",
+   "远处海岬上的废墟"
+  ],
+  "naiwa_specific": [
+   "前景和帽上的白百合",
+   "脚下的湿礁石"
+  ]
+ },
+ {
+  "card_id": "cups_12",
+  "name": "圣杯骑士",
+  "keywords": [
+   "浪漫",
+   "邀请",
+   "追随内心"
+  ],
+  "upright": "骑士捧着杯子缓缓渡河而来，带来浪漫的邀请或一个由心出发的提议。跟着感觉走。",
+  "reversed": "甜言蜜语不可靠，或情绪化、不切实际的追求。",
+  "scene": "朦胧的上午金银色光里，奶蛙穿着银甲、头盔上有小翅膀，骑着白马缓缓渡过浅河，双手向前捧着一只圣杯，两岸垂柳和百合。",
+  "origin": "韦特牌中，骑士戴着有翼头盔，骑着白马缓步前进，手中捧杯如同献礼。与其他骑士的冲锋不同，他代表温柔的追求、浪漫的邀请与理想主义。",
+  "correspondence": "水中之风（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Arrival, approach—sometimes that of a messenger; advances, proposition, demeanour, invitation, incitement.",
+   "reversed": "Trickery, artifice, subtlety, swindling, duplicity, fraud.",
+   "picture": "Graceful, but not warlike; riding quietly, wearing a winged helmet, referring to those higher graces of the imagination which sometimes characterize this card. He too is a dreamer, but the images of the side of sense haunt him in his vision."
+  },
+  "visual_symbols": [
+   {
+    "id": "armored_naiwa",
+    "zh": "奶蛙穿银色铠甲，甲片和护腕上刻金色百合与卷叶，披灰蓝斗篷，斗篷绣金纹和白百合、下摆带金流苏"
+   },
+   {
+    "id": "winged_helmet",
+    "zh": "银色头盔两侧各伸出一只白色羽翼"
+   },
+   {
+    "id": "held_cup",
+    "zh": "双手把圣杯捧在胸前，没有向前伸出"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛直视前方，嘴是平线，神情平静"
+   },
+   {
+    "id": "white_horse",
+    "zh": "一匹白马朝右缓步走在浅水里，抬起一条前腿溅起水花，鬃毛长而卷；戴嵌蓝宝石的金色笼头，胸带上有百合纹章和流苏"
+   },
+   {
+    "id": "river",
+    "zh": "一条清浅的河，水面闪着光"
+   },
+   {
+    "id": "willow",
+    "zh": "左上方一棵垂柳，柳枝垂下"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "两岸草丛里开着白百合"
+   },
+   {
+    "id": "arch_ruins",
+    "zh": "两侧远处山坡上有圆拱石门和引水桥样的废墟"
+   },
+   {
+    "id": "mountains",
+    "zh": "远处是起伏的山丘和雾气"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "穿银甲、披灰蓝斗篷的骑士",
+    "status": "altered"
+   },
+   {
+    "zh": "带翅膀的头盔",
+    "status": "present"
+   },
+   {
+    "zh": "安静缓行的马",
+    "status": "present"
+   },
+   {
+    "zh": "平静直视前方、不好战的骑士",
+    "status": "altered"
+   },
+   {
+    "zh": "双手捧在胸前的杯",
+    "status": "altered"
+   },
+   {
+    "zh": "外衣上的鱼纹",
+    "status": "absent"
+   },
+   {
+    "zh": "前方的河",
+    "status": "present"
+   },
+   {
+    "zh": "远处的山",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我的头盔上有一对小翅膀。它们不会飞，但会让我走得更浪漫。",
+   "马走得很慢。我捧着杯子，一滴都没洒。"
+  ],
+  "style_do_not_use": [
+   "远处山坡上的拱门废墟"
+  ],
+  "naiwa_specific": [
+   "左上的垂柳",
+   "两岸的白百合"
+  ]
+ },
+ {
+  "card_id": "cups_13",
+  "name": "圣杯王后",
+  "keywords": [
+   "共情",
+   "直觉",
+   "温柔"
+  ],
+  "upright": "她坐在海边凝视着一只带盖的圣杯，读得懂别人没说出口的情绪。用共情和直觉去照顾人，也照顾自己。",
+  "reversed": "情绪被别人带着走，过度付出，或者把感受藏得太深。",
+  "scene": "柔和的银色阴天下，奶蛙戴着珍珠小冠、披着海蓝斗篷，坐在刻着贝壳与小海兽的石座上，双手捧着一只精致的带盖圣杯静静凝视，浪花拍着脚边的鹅卵石。",
+  "origin": "传统画面中，王后坐在海边贝壳装饰的王座上，凝视一只饰有天使的带盖圣杯——那是全套牌里唯一有盖的杯子。她是情感与直觉的掌握者，深情、包容又神秘。",
+  "correspondence": "水中之水（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Good, fair woman; honest, devoted woman, who will do service to the Querent; loving intelligence, and hence the gift of vision; success, happiness, pleasure; also wisdom, virtue; a perfect spouse and a good mother.",
+   "reversed": "The accounts vary; good woman; otherwise, distinguished woman but one not to be trusted; perverse woman; vice, dishonour, depravity.",
+   "picture": "Beautiful, fair, dreamy—as one who sees visions in a cup. This is, however, only one of her aspects; she sees, but she also acts, and her activity feeds her dream."
+  },
+  "visual_symbols": [
+   {
+    "id": "queen_naiwa",
+    "zh": "奶蛙坐在王座上，海蓝斗篷绣金纹和白百合，肩头一枚珍珠胸针"
+   },
+   {
+    "id": "pearl_crown",
+    "zh": "一顶镶珍珠和一颗乳白宝石的小金冠"
+   },
+   {
+    "id": "lidded_cup",
+    "zh": "精致的带盖圣杯，杯盖被另一只手掀开，杯里盛着发光的水"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛直视前方，没有看杯里，嘴是平线"
+   },
+   {
+    "id": "shell_throne",
+    "zh": "石王座靠背是一面大扇贝，两侧石柱上刻金色海马，扶手刻海星，镶珍珠"
+   },
+   {
+    "id": "throne_at_sea",
+    "zh": "王座立在海边，海水漫过台阶往下流"
+   },
+   {
+    "id": "sea",
+    "zh": "右侧是起浪的灰蓝海面"
+   },
+   {
+    "id": "rocks_shells",
+    "zh": "脚边是深色礁石、浅水和几只扇贝壳"
+   },
+   {
+    "id": "crab",
+    "zh": "台阶上有一只小螃蟹"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左侧开着几朵白百合"
+   },
+   {
+    "id": "willow_branches",
+    "zh": "画面上方垂下柳枝样的细枝"
+   },
+   {
+    "id": "headland_ruins",
+    "zh": "远处雾中的海岬上有拱门废墟"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴小冠、披海蓝斗篷坐在王座上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "杯盖被掀开、盛着发光的水的带盖圣杯",
+    "status": "altered"
+   },
+   {
+    "zh": "捧着杯却直视前方的人",
+    "status": "altered"
+   },
+   {
+    "zh": "扇贝靠背、刻着海马和海星的王座",
+    "status": "altered"
+   },
+   {
+    "zh": "海边的王座",
+    "status": "present"
+   },
+   {
+    "zh": "身旁的海",
+    "status": "present"
+   },
+   {
+    "zh": "脚边的深色礁石、浅水和贝壳",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "这个杯子有盖子。我不打开，我只是看着它。这就是直觉。",
+   "浪花碰到我的脚。凉的。我没有动。"
+  ],
+  "style_do_not_use": [
+   "远处海岬上的拱门废墟"
+  ],
+  "naiwa_specific": [
+   "台阶上的螃蟹",
+   "脚边的扇贝壳",
+   "左侧的白百合",
+   "上方垂下的柳枝",
+   "王座上的海马和海星雕刻",
+   "掀开的杯盖与发光的水"
+  ]
+ },
+ {
+  "card_id": "cups_14",
+  "name": "圣杯国王",
+  "keywords": [
+   "情绪成熟",
+   "平静",
+   "包容"
+  ],
+  "upright": "王座漂在汹涌的海上，他却平静地坐着。情绪成熟的人能感受一切，又不被淹没。",
+  "reversed": "压抑情绪、冷漠疏离，或者表面平静内心翻涌。",
+  "scene": "暴风雨中透出几缕阳光，奶蛙戴着小金冠、穿深蓝长袍，平静地坐在漂浮于翻滚海面的石座上，一手圣杯一手短杖，一侧银鱼跃出水面，另一侧帆船在浪里起伏。",
+  "origin": "韦特牌中，国王的王座漂浮在波涛汹涌的海面上，他一手持杯一手持杖，身旁跃出一条鱼，远处有船。他代表在情感风浪中保持平衡的成熟与慈悲。",
+  "correspondence": "水中之火（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Fair man, man of business, law, or divinity; responsible, disposed to oblige the Querent; also equity, art and science, including those who profess science, law and art; creative intelligence.",
+   "reversed": "Dishonest, double-dealing man; roguery, exaction, injustice, vice, scandal, pillage, considerable loss.",
+   "picture": "He holds a short sceptre in his left hand and a great cup in his right; his throne is set upon the sea; on one side a ship is riding and on the other a dolphin is leaping. The implicit is that the Sign of the Cup naturally refers to water, which appears in all the court cards."
+  },
+  "visual_symbols": [
+   {
+    "id": "king_naiwa",
+    "zh": "奶蛙坐在王座上，深蓝斗篷带星点和金色卷纹，下摆是金色浪花纹和流苏，胸前一枚扇贝形金扣带流苏，斗篷下没有长袍"
+   },
+   {
+    "id": "gold_crown",
+    "zh": "镶蓝宝石和珍珠的金冠"
+   },
+   {
+    "id": "raised_cup",
+    "zh": "右手把一只银金圣杯举在肩旁"
+   },
+   {
+    "id": "sceptre",
+    "zh": "左手握一根金色短杖，杖顶是嵌在金托里的水晶球"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛直视前方，嘴是平线，神态平静"
+   },
+   {
+    "id": "throne_in_sea",
+    "zh": "石王座直接立在翻滚的海浪中，扇贝靠背，两侧石柱和扶手刻海马，底座刻扇贝和卷纹"
+   },
+   {
+    "id": "leaping_fish",
+    "zh": "一条银鱼从浪里跃起"
+   },
+   {
+    "id": "sailing_ship",
+    "zh": "右后方一艘挂白帆的多桅帆船在浪里起伏"
+   },
+   {
+    "id": "stormy_sea",
+    "zh": "深蓝色的海翻着白浪，拍打王座底座"
+   },
+   {
+    "id": "storm_clouds_sunrays",
+    "zh": "乌云密布，右上云缝透出几道阳光"
+   },
+   {
+    "id": "distant_mountains",
+    "zh": "远处海平线上有山影"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴金冠、披深蓝斗篷的国王",
+    "status": "altered"
+   },
+   {
+    "zh": "左手的短杖",
+    "status": "present"
+   },
+   {
+    "zh": "右手的大杯",
+    "status": "present"
+   },
+   {
+    "zh": "立在海上的王座",
+    "status": "present"
+   },
+   {
+    "zh": "一侧的船",
+    "status": "present"
+   },
+   {
+    "zh": "从浪里跃起的一条银鱼",
+    "status": "altered"
+   },
+   {
+    "zh": "在动荡中保持平静",
+    "status": "present"
+   },
+   {
+    "zh": "颈上的鱼形挂坠",
+    "status": "absent"
+   },
+   {
+    "zh": "四周的海",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我的王座漂在海上。船晃，我不晃。",
+   "旁边跳起一条鱼。它在问我还好吗。我说还好。"
+  ],
+  "style_do_not_use": [],
+  "naiwa_specific": [
+   "扇贝靠背与海马雕刻的王座",
+   "乌云中透下的阳光",
+   "远处海平线上的山"
+  ]
+ }
+]

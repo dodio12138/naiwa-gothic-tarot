@@ -1,0 +1,1587 @@
+[
+ {
+  "card_id": "pentacles_01",
+  "name": "星币王牌",
+  "keywords": [
+   "新机会",
+   "物质基础",
+   "落地"
+  ],
+  "upright": "一枚金色星币从云中递来，下方是盛开的花园。一个实实在在的机会：新工作、新收入或一个可以落地的计划。",
+  "reversed": "机会错过、计划不落地，或者把钱和精力花在了不对的地方。",
+  "scene": "明亮的清晨阳光穿过花园，一只金光做的手从白云里托出一枚巨大的星币；下方玫瑰拱门通往远处的青山，奶蛙站在花园小路上仰头看着。",
+  "origin": "韦特牌中，一只手从云中托着刻有五芒星的金币，下方是百合盛开的花园，一道树篱拱门通向远山。它是土元素之根：物质、身体、财富与把想法变成现实的能力。",
+  "correspondence": "土元素之根",
+  "golden_dawn_title": "The Root of the Powers of Earth",
+  "waite_1911": {
+   "upright": "Perfect contentment, felicity, ecstasy; also speedy intelligence; gold.",
+   "reversed": "The evil side of wealth, bad intelligence; also great riches. In any case it shews prosperity, comfortable material conditions, but whether these are of advantage to the possessor will depend on whether the card is reversed or not.",
+   "picture": "A hand—issuing, as usual, from a cloud—holds up a pentacle."
+  },
+  "visual_symbols": [
+   {
+    "id": "hand_from_cloud",
+    "zh": "一只发白金光的大手从右侧翻涌的白云里伸出，掌心朝上托着星币"
+   },
+   {
+    "id": "golden_pentacle",
+    "zh": "一枚大金星币，刻实心五角星和葡萄叶、葡萄串纹样，背后放射大片金色光芒"
+   },
+   {
+    "id": "naiwa_standing",
+    "zh": "奶蛙站在石径上，双手垂在身侧，头没有仰起、微微侧向右边，瞳孔偏在眼眶上半部，视线朝画面右侧略偏上，嘴是一条平线"
+   },
+   {
+    "id": "gothic_arch",
+    "zh": "一座带尖拱镂空花饰的哥特石拱门，石柱上爬满常春藤和暗红近黑的玫瑰，拱门洞通向远景"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左侧拱柱上和左下、右下前景开着许多暗红近黑的大玫瑰"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左下角和石径中段两侧开着白百合"
+   },
+   {
+    "id": "stone_path",
+    "zh": "一条铺石小径和几级石阶从前景通向拱门"
+   },
+   {
+    "id": "distant_mountains",
+    "zh": "拱门外远处是层叠的蓝色群山"
+   },
+   {
+    "id": "hill_castle",
+    "zh": "远处山丘上有带尖塔的城堡，右侧山脊上还有一座"
+   },
+   {
+    "id": "vineyard",
+    "zh": "右侧远处是成排的葡萄园和几棵细高柏树"
+   },
+   {
+    "id": "grapevine_apples",
+    "zh": "右侧垂下挂满紫葡萄的葡萄藤，下面一棵苹果树结着红苹果"
+   },
+   {
+    "id": "stone_balustrade",
+    "zh": "右侧一段雕着哥特四叶镂空的石栏，上面开着一丛白色小花"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "云中伸出的手",
+    "status": "present"
+   },
+   {
+    "zh": "手中举起的星币",
+    "status": "present"
+   },
+   {
+    "zh": "下方开满百合的花园",
+    "status": "present"
+   },
+   {
+    "zh": "爬满常春藤、通向远景的石拱门",
+    "status": "altered"
+   },
+   {
+    "zh": "通向拱口的小路",
+    "status": "present"
+   },
+   {
+    "zh": "拱口外远处的山",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "那枚金币很大。我想把它种在花园里，看会不会长出更多。",
+   "花园的拱门开着。我还在门口，没有进去。"
+  ],
+  "style_do_not_use": [
+   "暗红近黑的玫瑰（拱柱上、左右前景）",
+   "拱门的哥特尖拱镂空样式",
+   "右侧雕哥特四叶镂空的石栏",
+   "远处山上的尖塔城堡"
+  ],
+  "naiwa_specific": [
+   "右侧挂满紫葡萄的葡萄藤",
+   "结红苹果的苹果树",
+   "远处成排的葡萄园",
+   "远处的柏树",
+   "石栏上的白色小花",
+   "奶蛙站在花园石径上"
+  ]
+ },
+ {
+  "card_id": "pentacles_02",
+  "name": "星币二",
+  "keywords": [
+   "平衡",
+   "灵活",
+   "多线并行"
+  ],
+  "upright": "一边跳舞一边抛接两枚星币，身后船只在大浪里起伏。生活很忙，但你还应付得来，保持灵活和节奏。",
+  "reversed": "事情太多手忙脚乱，或者财务和时间失去平衡。",
+  "scene": "阳光和白云的正午，奶蛙在花园露台上踮脚跳着小舞步，抛接两枚由绿色丝带连成无限符号的星币，矮墙后的海面上两艘船在大浪里起伏。",
+  "origin": "传统画面中，一个戴高帽的年轻人边跳舞边抛接两枚星币，两枚币被无限符号形的带子相连，背景是在巨浪中起伏的船。它代表在变化中保持平衡与灵活应变。",
+  "correspondence": "摩羯座第一旬 · 木星（0–10°）",
+  "golden_dawn_title": "The Lord of Harmonious Change",
+  "waite_1911": {
+   "upright": "On the one hand it is represented as a card of gaiety, recreation and its connexions, which is the subject of the design; but it is read also as news and messages in writing, as obstacles, agitation, trouble, embroilment.",
+   "reversed": "Enforced gaiety, simulated enjoyment, literal sense, handwriting, composition, letters of exchange.",
+   "picture": "A young man, in the act of dancing, has a pentacle in either hand, and they are joined by that endless cord which is like the number 8 reversed."
+  },
+  "visual_symbols": [
+   {
+    "id": "dancing_naiwa",
+    "zh": "奶蛙画面左侧那只脚平踩在石地上，画面右侧那条腿向侧前方踢起，两臂张开上举、手掌朝上（画面左的手举得更高），像在跳舞或抛接；头转向右边，眼睛望向画面右侧略偏上，嘴是一条平线"
+   },
+   {
+    "id": "floating_pentacles",
+    "zh": "两枚金星币悬在空中，分在奶蛙左右上方，没有被握在手里"
+   },
+   {
+    "id": "infinity_ribbon",
+    "zh": "一条绣金色藤叶纹的绿丝带绕成横着的「8」字（无限符号），连着两枚星币，一端垂到奶蛙右侧手里"
+   },
+   {
+    "id": "ships_on_waves",
+    "zh": "石栏外的海面翻着大浪，两艘白帆多桅帆船在浪里起伏"
+   },
+   {
+    "id": "terrace_balustrade",
+    "zh": "奶蛙身后一道带尖拱小柱的石栏，爬着藤蔓"
+   },
+   {
+    "id": "gothic_columns",
+    "zh": "左侧是爬满藤蔓的哥特尖拱石柱"
+   },
+   {
+    "id": "black_roses",
+    "zh": "左侧石柱上和左下角开着许多黑玫瑰"
+   },
+   {
+    "id": "hanging_grapes",
+    "zh": "顶上垂下几串紫葡萄和葡萄叶"
+   },
+   {
+    "id": "apple_tree",
+    "zh": "右上角有结红苹果的枝叶"
+   },
+   {
+    "id": "citrus_urn",
+    "zh": "右侧石栏边一只石瓮里堆着橙子（或柠檬）"
+   },
+   {
+    "id": "grape_basket",
+    "zh": "左下一只藤篮里装满紫葡萄"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "右下角开着几朵白百合，左侧石柱旁石栏后也有几朵白花"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "单脚站立、踢腿举手起舞的人",
+    "status": "altered"
+   },
+   {
+    "zh": "悬在双手上方空中的两枚星币",
+    "status": "altered"
+   },
+   {
+    "zh": "连着两枚星币的无尽绳圈（横 8 字）",
+    "status": "present"
+   },
+   {
+    "zh": "背后大浪中起伏的船",
+    "status": "present"
+   },
+   {
+    "zh": "人物戴的高帽",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在抛两枚金币。它们连着一根丝带，所以不会掉。我很聪明。",
+   "后面的船在晃。我也在晃。我们在同一个节奏里。"
+  ],
+  "style_do_not_use": [
+   "左侧哥特尖拱石柱",
+   "左侧和左下的黑玫瑰",
+   "石栏的尖拱小柱样式"
+  ],
+  "naiwa_specific": [
+   "海边的石露台",
+   "顶上垂下的紫葡萄",
+   "右上结红苹果的枝叶",
+   "石瓮里的橙子（或柠檬）",
+   "左下一篮葡萄",
+   "右下的白百合"
+  ]
+ },
+ {
+  "card_id": "pentacles_03",
+  "name": "星币三",
+  "keywords": [
+   "合作",
+   "手艺",
+   "被认可"
+  ],
+  "upright": "石匠奶蛙在拱门上精雕细琢，另外两人拿着图纸讨论。专业能力被看见，团队合作带来好作品。",
+  "reversed": "合作不顺、各说各话，或者手艺没被重视。",
+  "scene": "温暖明亮的午后，奶蛙站在木脚手架上雕刻一座浅色石头的花园拱门，拱门上嵌着三枚呈三角形排列的星币；下方两个穿棕色长袍、戴兜帽的小身影展开图纸讨论。",
+  "origin": "韦特牌中，一位石匠站在长凳上雕刻教堂的拱门，一位修士和一位拿着图纸的贵人在旁边商议，拱门上刻着三枚星币。它代表专业技艺、团队协作，以及作品得到认可。",
+  "correspondence": "摩羯座第二旬 · 火星（10–20°）",
+  "golden_dawn_title": "The Lord of Material Works",
+  "waite_1911": {
+   "upright": "Métier, trade, skilled labour; usually, how-ever, regarded as a card of nobility, aristocracy, renown, glory.",
+   "reversed": "Mediocrity, in work and otherwise, puerility, pettiness, weakness.",
+   "picture": "A sculptor at his work in a monastery. Compare the design which illustrates the Eight of Pentacles. The apprentice or amateur therein has received his reward and is now at work in earnest."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_sculptor",
+    "zh": "奶蛙站在脚手架上，画面左那只手把铁锤握在胸前，画面右那只手握着凿子，凿尖对着星币下方的卷叶雕花、几乎贴到石面，下面散着碎石屑；锤子没有在敲；眼睛望向右侧略偏上（拱门方向），嘴是一条平线"
+   },
+   {
+    "id": "three_pentacles_arch",
+    "zh": "石拱门顶部的三角形饰板上嵌着三枚金星币，上一下二排成三角形"
+   },
+   {
+    "id": "carved_stone_arch",
+    "zh": "浅色石拱门，尖拱形，柱头是卷叶柱头，拱上雕满卷叶和花草"
+   },
+   {
+    "id": "wooden_scaffold",
+    "zh": "用麻绳绑扎的木脚手架，奶蛙站在上面的木板上"
+   },
+   {
+    "id": "hooded_helpers",
+    "zh": "两个穿棕色兜帽长袍的小身影侧背对画面、面朝中间的图纸；左边那只露出黄色侧脸，右边那只露出黄色的手，看起来是两只小奶蛙"
+   },
+   {
+    "id": "blueprint",
+    "zh": "两只小奶蛙一起展开一张羊皮纸图纸，上面画着带花窗格的哥特双尖拱窗，右边那只用手指指着图"
+   },
+   {
+    "id": "tool_box",
+    "zh": "脚手架左边一只木箱里插着锤子、凿子等工具"
+   },
+   {
+    "id": "green_cloth",
+    "zh": "脚手架上搭着一块绣金色花纹、带流苏的深绿布"
+   },
+   {
+    "id": "grapes",
+    "zh": "左上角垂下一串紫葡萄和葡萄叶"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "拱门顶上、右侧和左侧开着暗红近黑的玫瑰"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "左下角开着白百合"
+   },
+   {
+    "id": "background_arcade",
+    "zh": "拱门后面是一段爬满藤蔓和紫藤花的哥特拱廊"
+   },
+   {
+    "id": "hillside_villa",
+    "zh": "远处山坡上有梯田葡萄园、柏树和一座白色大宅"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "站在脚手架上执锤凿的雕刻匠",
+    "status": "altered"
+   },
+   {
+    "zh": "雕满卷叶花草的户外尖拱石门",
+    "status": "altered"
+   },
+   {
+    "zh": "拱上的三枚星币",
+    "status": "present"
+   },
+   {
+    "zh": "两个穿棕色兜帽长袍的身影",
+    "status": "altered"
+   },
+   {
+    "zh": "手里拿着的图纸",
+    "status": "present"
+   },
+   {
+    "zh": "绳绑的木脚手架",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在刻拱门。下面两位在看图纸。我们三个都不知道图纸是谁画的。",
+   "锤子敲下去，石头掉一点。慢慢地，它就变好看了。"
+  ],
+  "style_do_not_use": [
+   "拱门后的哥特拱廊",
+   "暗红近黑的玫瑰"
+  ],
+  "naiwa_specific": [
+   "装锤子凿子的木工具箱",
+   "脚手架上搭的绿色流苏布",
+   "左上的紫葡萄",
+   "左下的白百合",
+   "拱廊上的紫藤花",
+   "远处柏树",
+   "远处山坡上的白色大宅与梯田葡萄园"
+  ]
+ },
+ {
+  "card_id": "pentacles_04",
+  "name": "星币四",
+  "keywords": [
+   "守护",
+   "安全感",
+   "吝啬"
+  ],
+  "upright": "紧紧抱着星币、头上顶一枚、脚下踩两枚。守住已有的东西很重要，但抓得太紧也会失去流动。",
+  "reversed": "学会放手与分享，或者因为过度紧张反而失去。",
+  "scene": "晴朗的正午，奶蛙坐在城镇前的石凳上，紧紧抱着一枚大星币贴在肚子上，头顶稳稳地顶着一枚，两只三趾脚下各踩一枚。",
+  "origin": "传统画面中，一个戴王冠的人坐在城外，双手紧抱一枚星币，头上和脚下各有星币。它代表守财、控制与安全感，也提醒过度执着会让人封闭。",
+  "correspondence": "摩羯座第三旬 · 太阳（20–30°）",
+  "golden_dawn_title": "The Lord of Earthly Power",
+  "waite_1911": {
+   "upright": "The surety of possessions, cleaving to that which one has, gift, legacy, inheritance.",
+   "reversed": "Suspense, delay, opposition.",
+   "picture": "A crowned figure, having a pentacle over his crown, clasps another with hands and arms; two pentacles are under his feet. He holds to that which he has."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_seated",
+    "zh": "奶蛙正面坐在石凳上，眼睛直视画面前方，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "head_pentacle",
+    "zh": "一枚金星币竖着顶在头顶上，没有王冠"
+   },
+   {
+    "id": "clasped_pentacle",
+    "zh": "双手按着一枚大金星币贴在胸腹前"
+   },
+   {
+    "id": "feet_pentacles",
+    "zh": "两枚金星币平放在石板地上，奶蛙的两只脚各踩一枚"
+   },
+   {
+    "id": "stone_bench",
+    "zh": "雕花浅色石凳，奶蛙坐在上面"
+   },
+   {
+    "id": "green_cloth",
+    "zh": "石凳靠背左右两侧都搭着深绿色、绣金色葡萄叶、带金流苏的布，右侧那块一直垂到扶手和座面边"
+   },
+   {
+    "id": "walled_town",
+    "zh": "奶蛙身后是带垛口塔楼的城墙、红瓦房屋，山上一座大城堡，城墙上挂着绿底金纹的旗"
+   },
+   {
+    "id": "market_crowd",
+    "zh": "城墙前有成排的条纹帐篷集市和许多人群，冒着一股烟"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左侧石柱上和左下角开着暗红近黑的玫瑰"
+   },
+   {
+    "id": "white_lily",
+    "zh": "左侧一朵白百合"
+   },
+   {
+    "id": "vine_canopy",
+    "zh": "顶上是葡萄叶藤蔓"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "没戴冠、正面坐着的人",
+    "status": "altered"
+   },
+   {
+    "zh": "王冠",
+    "status": "absent"
+   },
+   {
+    "zh": "竖着顶在头顶上的星币",
+    "status": "altered"
+   },
+   {
+    "zh": "双手双臂抱着的星币",
+    "status": "present"
+   },
+   {
+    "zh": "脚下的两枚星币",
+    "status": "present"
+   },
+   {
+    "zh": "坐在石座上",
+    "status": "present"
+   },
+   {
+    "zh": "身后的城镇",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我抱着一枚，头上顶着一枚，脚下踩着两枚。我哪也去不了，但它们都很安全。",
+   "有人问我借一枚。我假装没听见。"
+  ],
+  "style_do_not_use": [
+   "左侧的暗红近黑玫瑰"
+  ],
+  "naiwa_specific": [
+   "石凳上的绿色绣金流苏布",
+   "城墙前的集市帐篷与人群",
+   "城墙上的绿底金纹旗",
+   "左侧的白百合",
+   "顶上的葡萄叶藤"
+  ]
+ },
+ {
+  "card_id": "pentacles_05",
+  "name": "星币五",
+  "keywords": [
+   "困顿",
+   "匮乏",
+   "被冷落"
+  ],
+  "upright": "两只奶蛙在雪夜里艰难前行，经过一扇透着暖光的窗。困难是真的，但帮助可能就在旁边，只是你还没敲门。",
+  "reversed": "最难的时候过去了，开始接受帮助、慢慢恢复。",
+  "scene": "寒冷的雪夜，两只裹着破旧补丁斗篷的奶蛙在窄窄的哥特小巷里艰难地踩着深雪前行，其中一只拄着小拐杖，头顶一扇彩色花窗透出温暖的金光，窗上有花纹和五枚星币。",
+  "origin": "韦特牌中，两个衣衫褴褛的人在雪中蹒跚走过教堂的彩窗，其中一人拄着拐杖，窗上透出五枚星币的光。它代表贫困、病痛与被排斥，也暗示庇护其实近在咫尺。",
+  "correspondence": "金牛座第一旬 · 水星（0–10°）",
+  "golden_dawn_title": "The Lord of Material Trouble",
+  "waite_1911": {
+   "upright": "The card foretells material trouble above all, whether in the form illustrated—that is, destitution—or otherwise. For some cartomancists, it is a card of love and lovers—wife, husband, friend, mistress; also concordance, affinities. These alternatives cannot be harmonized.",
+   "reversed": "Disorder, chaos, ruin, discord, profligacy.",
+   "picture": "Two mendicants in a snow-storm pass a lighted casement."
+  },
+  "visual_symbols": [
+   {
+    "id": "two_naiwas",
+    "zh": "两只奶蛙并排站在雪地里，小的那只靠在大的左侧、一只手搭在它身上；两只都面朝画面，没有明显在走路"
+   },
+   {
+    "id": "ragged_cloaks",
+    "zh": "小奶蛙头上和身上裹着暗红色破布斗篷，打着补丁；大奶蛙没戴兜帽，披着深灰褐色破斗篷，边缘撕裂、打补丁，胸前别一枚五芒星金扣；斗篷上积着雪"
+   },
+   {
+    "id": "faces",
+    "zh": "小奶蛙头歪着靠向大奶蛙，嘴是一条平线，随头一起倾斜，看不出明显难过；大奶蛙嘴是一条平线；两只都睁眼望向前方，表情平淡"
+   },
+   {
+    "id": "wooden_cane",
+    "zh": "大奶蛙一手拄着一根顶上带横柄、缠着麻绳的木拐杖"
+   },
+   {
+    "id": "stained_glass_window",
+    "zh": "哥特尖拱花窗透出温暖金光，彩色玻璃上画着五枚金色五芒星圆币和几朵白百合"
+   },
+   {
+    "id": "snowfall",
+    "zh": "大雪纷飞，地上积着很深的雪，留着脚印"
+   },
+   {
+    "id": "window_glow_ground",
+    "zh": "花窗的金光照在右下湿亮的石板路和雪上"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "左侧远处山上是层叠的哥特城堡和尖塔，窗里亮着灯，还有一座拱桥"
+   },
+   {
+    "id": "full_moon",
+    "zh": "云中一轮满月"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "右侧墙边和左下角是积雪的黑玫瑰和金色荆棘藤"
+   },
+   {
+    "id": "gothic_wall",
+    "zh": "哥特石墙和石柱，墙上积雪"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "雪地里并排站着的一大一小两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "风雪",
+    "status": "present"
+   },
+   {
+    "zh": "亮着灯的窗",
+    "status": "present"
+   },
+   {
+    "zh": "其中一人拄着的单根木拐杖",
+    "status": "altered"
+   },
+   {
+    "zh": "拄拐者头上脚上的绷带",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "雪很深。我们走得很慢。窗户里很暖，但我们没有敲门。",
+   "我们两个靠在一起走。这样冷一半。"
+  ],
+  "style_do_not_use": [
+   "左上满月",
+   "左侧远处的哥特城堡、尖塔与拱桥",
+   "积雪的黑玫瑰与金色荆棘藤",
+   "石墙与花窗的哥特尖拱样式"
+  ],
+  "naiwa_specific": [
+   "花窗上的白百合",
+   "斗篷上的补丁",
+   "小奶蛙靠在大奶蛙身上、一手搭着它"
+  ]
+ },
+ {
+  "card_id": "pentacles_06",
+  "name": "星币六",
+  "keywords": [
+   "给予",
+   "分享",
+   "互惠"
+  ],
+  "upright": "奶蛙一手拿着天平，一手把金色光点洒给需要的人。有给有收，资源在流动中变得公平。",
+  "reversed": "给予带着条件，或者付出与回报严重失衡。",
+  "scene": "阳光明亮的哥特庭园里，奶蛙戴着羽饰软帽、披墨绿绣金斗篷站在石阶上，一手提着金色天平，一手洒下一串金色光点，两只披破麻布的小奶蛙跪在阶下伸手去接，六枚星币悬在头顶。",
+  "origin": "传统画面中，一位富商一手持天平，一手向跪地的乞丐施舍金币。它讲的是慷慨与公平，也提醒人们注意施与受之间的权力关系。",
+  "correspondence": "金牛座第二旬 · 月亮（10–20°）",
+  "golden_dawn_title": "The Lord of Material Success",
+  "waite_1911": {
+   "upright": "Presents, gifts, gratification; another account says attention, vigilance; now is the accepted time, present prosperity, etc.",
+   "reversed": "Desire, cupidity, envy, jealousy, illusion.",
+   "picture": "A person in the guise of a merchant weighs money in a pair of scales and distributes it to the needy and distressed. It is a testimony to his own success in life, as well as to his goodness of heart."
+  },
+  "visual_symbols": [
+   {
+    "id": "six_floating_pentacles",
+    "zh": "六枚金星币悬在空中，排成倒三角（3-2-1），发着金光"
+   },
+   {
+    "id": "merchant_naiwa",
+    "zh": "奶蛙站在石阶上，披墨绿天鹅绒斗篷、绣金色卷叶，米白内衬围巾，胸前一枚花瓣纹金圆扣；头戴墨绿天鹅绒软帽，帽箍上有金饰和一根米白长羽毛；眼睛直视前方，没看小奶蛙，嘴是一条平线"
+   },
+   {
+    "id": "balance_scale",
+    "zh": "奶蛙左手提着一架金色天平，两只秤盘空着，左右持平"
+   },
+   {
+    "id": "golden_sparkles",
+    "zh": "奶蛙右手掌心朝下伸向前方，手下洒落一串金色光点，落向小奶蛙；手里没有拿星币"
+   },
+   {
+    "id": "kneeling_naiwas",
+    "zh": "两只小奶蛙披着打补丁的破麻布，跪在石阶下的石板地上，都仰头举起双手伸向光点和奶蛙；左边那只嘴是一条略往下撇的短线，神情有点愁"
+   },
+   {
+    "id": "stone_steps",
+    "zh": "奶蛙脚下是几级长着青苔的石阶"
+   },
+   {
+    "id": "gothic_arcade",
+    "zh": "两侧是爬满常春藤的哥特尖拱石拱廊和石柱"
+   },
+   {
+    "id": "gothic_spires",
+    "zh": "远处是哥特教堂的尖塔"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "几棵高耸的柏树"
+   },
+   {
+    "id": "white_roses",
+    "zh": "左侧一丛开白色小花的玫瑰"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "右上角、右侧、右下、左侧白玫瑰丛旁和左下角都开着黑玫瑰，缠着带刺的藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披天鹅绒斗篷、戴羽饰软帽的人",
+    "status": "altered"
+   },
+   {
+    "zh": "手里的天平",
+    "status": "present"
+   },
+   {
+    "zh": "伸手向跪着的人洒下金色光点",
+    "status": "altered"
+   },
+   {
+    "zh": "披破麻布、跪着仰头举手的两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "画面上方悬着的六枚星币",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在撒金色的光点。天平是用来确认我没有多给的。",
+   "他们跪着。我说站起来吧，地上凉。"
+  ],
+  "style_do_not_use": [
+   "两侧哥特尖拱石拱廊",
+   "远处的哥特尖塔",
+   "黑玫瑰与成套的荆棘藤"
+  ],
+  "naiwa_specific": [
+   "从手下洒落的金色光点",
+   "奶蛙站的石阶，比小奶蛙高一截",
+   "背景的柏树",
+   "左侧的白玫瑰",
+   "奶蛙的羽饰天鹅绒软帽"
+  ]
+ },
+ {
+  "card_id": "pentacles_07",
+  "name": "星币七",
+  "keywords": [
+   "耐心",
+   "评估",
+   "长期投资"
+  ],
+  "upright": "奶蛙拄着锄头看灌木上长出的星币。收获需要时间，现在是停下来评估、调整方向的时候。",
+  "reversed": "急于求成、看不到回报而灰心，或者投入方向不对。",
+  "scene": "温暖的夏末午后，奶蛙戴着草帽倚着长柄锄头，若有所思地看着一丛绿叶灌木上像果实一样长着的七枚星币，身后是菜园和旧石墙。",
+  "origin": "韦特牌中，一位农夫倚着锄头，凝视藤蔓上长出的七枚星币，神情疲惫又若有所思。它代表耕耘之后的等待、阶段性评估与长期的投入。",
+  "correspondence": "金牛座第三旬 · 土星（20–30°）",
+  "golden_dawn_title": "The Lord of Success Unfulfilled",
+  "waite_1911": {
+   "upright": "These are exceedingly contradictory; in the main, it is a card of money, business, barter; but one reading gives altercation, quarrel—and another innocence, ingenuity, purgation.",
+   "reversed": "Cause for anxiety regarding money which it may be proposed to lend.",
+   "picture": "A young man, leaning on his staff, looks intently at seven pentacles attached to a clump of greenery on his right; one would say that these were his treasures and that his heart was there."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_leaning",
+    "zh": "奶蛙站在菜地里，双手交叠搭在锄头柄顶端，身体靠着锄头；眼睛望向右边挂着星币的灌木，嘴是一条平线"
+   },
+   {
+    "id": "long_hoe",
+    "zh": "一把长木柄锄头，铁刃插在翻过的土里"
+   },
+   {
+    "id": "pentacle_bush",
+    "zh": "一丛茂密的绿叶灌木，开着小白花，上面挂着七枚金星币"
+   },
+   {
+    "id": "gaze_at_bush",
+    "zh": "奶蛙的视线朝向右边的星币灌木"
+   },
+   {
+    "id": "straw_hat",
+    "zh": "一顶宽檐草帽，边缘毛糙"
+   },
+   {
+    "id": "red_cloak",
+    "zh": "深红天鹅绒斗篷，绣着金色花叶纹"
+   },
+   {
+    "id": "tomato_trellis",
+    "zh": "左边竹木架上爬着结红番茄的番茄藤"
+   },
+   {
+    "id": "vegetables",
+    "zh": "前景有卷心菜，右下有一排胡萝卜，左下一篮红番茄"
+   },
+   {
+    "id": "stone_wall",
+    "zh": "身后一道爬满常春藤的旧石墙，墙上有一个圆拱门洞"
+   },
+   {
+    "id": "stone_tower",
+    "zh": "右上远处一座红瓦顶石塔，挂着红底金纹旗，旁边有柏树"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "双手搭在锄头柄上倚着的人",
+    "status": "altered"
+   },
+   {
+    "zh": "倚着的长柄锄",
+    "status": "present"
+   },
+   {
+    "zh": "长在一丛绿叶上的七枚星币",
+    "status": "present"
+   },
+   {
+    "zh": "专注地看着星币",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "金币长在树上。我在等它们熟。已经等了三天。",
+   "我戴了草帽。这样看起来更像在思考。"
+  ],
+  "style_do_not_use": [],
+  "naiwa_specific": [
+   "奶蛙的草帽",
+   "深红绣金斗篷",
+   "番茄架、卷心菜、胡萝卜组成的菜园",
+   "左下一篮番茄",
+   "爬满常春藤的旧石墙与拱门洞",
+   "远处挂红旗的石塔",
+   "远处柏树",
+   "灌木上的小白花"
+  ]
+ },
+ {
+  "card_id": "pentacles_08",
+  "name": "星币八",
+  "keywords": [
+   "专注",
+   "练习",
+   "精进"
+  ],
+  "upright": "系着皮围裙在工作台前一枚一枚地雕刻星币。专注、重复、精益求精——手艺就是这样练成的。",
+  "reversed": "敷衍了事、追求速度忽视质量，或者陷入重复失去意义。",
+  "scene": "阳光明亮的哥特庭园里，奶蛙系着皮围裙坐在木桌前，用凿子和锤子在一枚金币上刻五芒星，桌上还放着两枚刻好的，旁边木柱上串挂着五枚，一共八枚。",
+  "origin": "传统画面中，一位工匠坐在长凳上专心地雕刻星币，已完成的作品挂在一旁的柱子上，远处是城镇。它是学徒精神：专注练习、精进技艺、脚踏实地地积累。",
+  "correspondence": "处女座第一旬 · 太阳（0–10°）",
+  "golden_dawn_title": "The Lord of Prudence",
+  "waite_1911": {
+   "upright": "Work, employment, commission, craftsmanship, skill in craft and business, perhaps in the preparatory stage.",
+   "reversed": "Voided ambition, vanity, cupidity, exaction, usury. It may also signify the possession of skill, in the sense of the ingenious mind turned to cunning and intrigue.",
+   "picture": "An artist in stone at his work, which he exhibits in the form of trophies."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_craftsman",
+    "zh": "奶蛙坐在木椅上，穿深棕皮背带围裙，围裙口袋里插着三把凿子类工具；右手握铁锤停在胸前，左手握凿子，凿尖抵在星币上"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙眼睛望向画面前方，没有低头看手里的活，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "carving_pentacle",
+    "zh": "木桌左端一枚金星币正被凿刻，凿尖抵在五角星上，周围散着金色卷屑"
+   },
+   {
+    "id": "post_pentacles",
+    "zh": "右侧粗木柱上用金链上下串挂着五枚金星币"
+   },
+   {
+    "id": "table_pentacles",
+    "zh": "木桌上另平放着两枚刻好的金星币"
+   },
+   {
+    "id": "workbench",
+    "zh": "粗糙的旧木桌，上面散着金色卷屑"
+   },
+   {
+    "id": "gothic_cathedral",
+    "zh": "远处蓝天下一座有尖塔和高大尖拱花窗的哥特大教堂"
+   },
+   {
+    "id": "gothic_arcade",
+    "zh": "爬满常春藤的哥特尖拱拱廊"
+   },
+   {
+    "id": "stone_arch",
+    "zh": "左上角一道石拱，上面缠着带刺藤和黑玫瑰"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "一排高耸的柏树"
+   },
+   {
+    "id": "white_rose_bushes",
+    "zh": "拱廊前几丛开白花的玫瑰灌木"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "右下前景、左上和右侧木柱旁开着黑玫瑰，缠着带金色尖刺的绿藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "系皮围裙、用锤凿刻星币的人",
+    "status": "altered"
+   },
+   {
+    "zh": "木柱上用链子串挂的五枚星币",
+    "status": "altered"
+   },
+   {
+    "zh": "正在凿刻的一枚星币",
+    "status": "present"
+   },
+   {
+    "zh": "手上干着活、眼睛望向前方的人",
+    "status": "altered"
+   },
+   {
+    "zh": "工匠的围裙",
+    "status": "present"
+   },
+   {
+    "zh": "工作台",
+    "status": "present"
+   },
+   {
+    "zh": "搁在脚边地上的一枚星币",
+    "status": "absent"
+   },
+   {
+    "zh": "远处有尖塔和花窗的大教堂",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "这是第八枚。每一枚我都刻得一样认真。",
+   "锤子举在胸前，等着敲下一下。星星慢慢出来。"
+  ],
+  "style_do_not_use": [
+   "背景大教堂的哥特尖塔与花窗样式",
+   "常春藤哥特尖拱拱廊与左上石拱",
+   "黑玫瑰",
+   "和黑玫瑰成套的金刺荆棘藤"
+  ],
+  "naiwa_specific": [
+   "围裙口袋里的三把工具",
+   "桌上的金色卷屑",
+   "桌上两枚刻好的星币",
+   "背景的柏树",
+   "背景的白玫瑰丛"
+  ]
+ },
+ {
+  "card_id": "pentacles_09",
+  "name": "星币九",
+  "keywords": [
+   "独立",
+   "富足",
+   "自我价值"
+  ],
+  "upright": "穿着华服站在葡萄园里，手上停着一只猎鹰。靠自己的努力获得了富足与自在，可以好好享受。",
+  "reversed": "表面风光内心空虚，或过度依赖他人、花钱失度。",
+  "scene": "金色阳光下的葡萄园平台上，奶蛙戴着金色月桂冠、披着绣金葡萄叶的墨绿斗篷，举起的小手上停着一只戴头罩的猎鹰，九枚星币挂在葡萄藤间，远处山顶是一座城堡。",
+  "origin": "韦特牌中，一位衣着华丽的女子站在丰收的葡萄园里，手上停着戴头罩的猎鹰，身旁九枚星币。她代表通过自律与努力得来的独立、优雅与富足。",
+  "correspondence": "处女座第二旬 · 金星（10–20°）",
+  "golden_dawn_title": "The Lord of Material Gain",
+  "waite_1911": {
+   "upright": "Prudence, safety, success, accomplishment, certitude, discernment.",
+   "reversed": "Roguery, deception, voided project, bad faith.",
+   "picture": "A woman, with a bird upon her wrist, stands amidst a great abundance of grapevines in the garden of a manorial house. It is a wide domain, suggesting plenty in all things. Possibly it is her own possession and testifies to material well-being."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_robed",
+    "zh": "奶蛙站在石平台上，披墨绿天鹅绒长斗篷，绣满金色葡萄叶和葡萄串，米金色内衬，胸前一枚花瓣纹金圆扣；右手垂在身侧"
+   },
+   {
+    "id": "laurel_wreath",
+    "zh": "头戴一顶金色月桂叶冠"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙眼睛直视前方，没看猎鹰，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "hooded_falcon",
+    "zh": "奶蛙左手举在肩旁、没戴护手，上面停着一只褐白斑纹的猎鹰，头戴棕红色皮头罩，顶上有一小簇饰结，系着皮绳；头罩上看得到一只眼睛；猎鹰头朝画面左边"
+   },
+   {
+    "id": "vine_pentacles",
+    "zh": "九枚金星币挂在葡萄藤上：左右两侧各 3 枚竖排，底部 3 枚横排"
+   },
+   {
+    "id": "grapevines",
+    "zh": "四周葡萄藤茂盛，挂满紫红和青绿的葡萄串"
+   },
+   {
+    "id": "hilltop_castle",
+    "zh": "远处山顶上一座有尖塔的城堡"
+   },
+   {
+    "id": "gothic_columns",
+    "zh": "左上是哥特尖拱花窗样式的石柱拱"
+   },
+   {
+    "id": "ruined_arcade",
+    "zh": "右侧中景和背景有残缺的哥特尖拱拱廊"
+   },
+   {
+    "id": "cypress_forest",
+    "zh": "山坡上的柏树和树林"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "四角和两侧开着黑玫瑰，缠着带尖刺的褐色藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披葡萄叶纹斗篷、站在藤间的人",
+    "status": "altered"
+   },
+   {
+    "zh": "手腕上的鸟",
+    "status": "present"
+   },
+   {
+    "zh": "满园葡萄藤",
+    "status": "present"
+   },
+   {
+    "zh": "远处山顶上的尖塔城堡",
+    "status": "altered"
+   },
+   {
+    "zh": "广阔的庄园",
+    "status": "absent"
+   },
+   {
+    "zh": "挂在葡萄藤上的九枚星币",
+    "status": "altered"
+   },
+   {
+    "zh": "一手搭在星币上",
+    "status": "absent"
+   },
+   {
+    "zh": "绣满葡萄叶与葡萄串的长斗篷",
+    "status": "altered"
+   },
+   {
+    "zh": "前景的蜗牛",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我手上有一只鹰。它戴着小帽子，所以不会飞走，也不会啄我。",
+   "葡萄园里挂着九枚金币。都是我自己挂上去的。"
+  ],
+  "style_do_not_use": [
+   "左上哥特尖拱花窗石柱",
+   "右侧哥特废墟拱廊",
+   "远处城堡的哥特尖塔样式",
+   "黑玫瑰",
+   "和黑玫瑰成套的荆棘藤"
+  ],
+  "naiwa_specific": [
+   "头上的金色月桂冠",
+   "背景的柏树",
+   "青绿葡萄串"
+  ]
+ },
+ {
+  "card_id": "pentacles_10",
+  "name": "星币十",
+  "keywords": [
+   "传承",
+   "家族",
+   "长久富足"
+  ],
+  "upright": "拱门上嵌着十枚星币，门前坐着拄杖的奶蛙，两只白狗趴在两旁，院里一家奶蛙在说话。长久的富足、家族的传承与稳固的根基。",
+  "reversed": "家族纠纷、遗产问题，或者被传统和责任束缚。",
+  "scene": "爬满常春藤和黑玫瑰的哥特尖拱门两根门柱上各嵌着五枚星币，门前一只披毛领长袍的奶蛙拄着长杖坐在雕花金椅上，两只白色长毛狗趴在左右；门内庭院里两只奶蛙在说话，一只小奶蛙从长裙后探出头，远处是喷泉和大教堂尖塔。",
+  "origin": "传统画面中，一位老人坐在拱门下抚摸两只白狗，一对年轻夫妇和孩子在旁，十枚星币排列成生命之树的形状。它是物质层面的最终圆满：家族、财富与世代传承。",
+  "correspondence": "处女座第三旬 · 水星（20–30°）",
+  "golden_dawn_title": "The Lord of Wealth",
+  "waite_1911": {
+   "upright": "Gain, riches; family matters, archives, extraction, the abode of a family.",
+   "reversed": "Chance, fatality, loss, robbery, games of hazard; sometimes gift, dowry, pension.",
+   "picture": "A man and woman beneath an archway which gives entrance to a house and domain. They are accompanied by a child, who looks curiously at two dogs accosting an ancient personage seated in the foreground. The child's hand is on one of them."
+  },
+  "visual_symbols": [
+   {
+    "id": "pillar_pentacles",
+    "zh": "两根拱门石柱上各竖嵌 5 枚金星币，共 10 枚"
+   },
+   {
+    "id": "gothic_archway",
+    "zh": "雕花石柱撑起的哥特尖拱门，拱顶有镂空花饰，爬满常春藤和黑玫瑰"
+   },
+   {
+    "id": "elder_naiwa",
+    "zh": "一只奶蛙坐在雕花金色扶手椅上，披墨绿天鹅绒长袍、绣金叶纹，领口一圈米色毛领，胸前一枚小金扣；右手拄一根金色雕花顶的长杖，左手搭在扶手上；眼睛望向前方，表情平静。外形看不出年长，只靠毛领长袍和长杖区分"
+   },
+   {
+    "id": "white_dogs",
+    "zh": "两只白色长毛大狗，分别趴在长者椅子左右两侧，头都朝画面右边，表情温顺"
+   },
+   {
+    "id": "talking_pair",
+    "zh": "拱门内两只奶蛙相对站着：左边的穿墨绿金纹长袍，侧身朝右，抬起一只手向对方比划；右边的穿米金色绣花长裙，双手交握在身前，脸朝左看着对方；两只嘴都是平线，表情平静"
+   },
+   {
+    "id": "child_naiwa",
+    "zh": "一只小奶蛙躲在米金长裙奶蛙身后探出头和上身，一只手搭在长裙上，眼睛望向画面左侧，嘴是一条短斜线"
+   },
+   {
+    "id": "fountain",
+    "zh": "庭院里一座多层石喷泉"
+   },
+   {
+    "id": "courtyard_arcade",
+    "zh": "庭院四周是哥特尖拱拱廊和花窗，后面是尖塔林立的大教堂"
+   },
+   {
+    "id": "cypress_trees",
+    "zh": "拱门内几棵高耸的柏树"
+   },
+   {
+    "id": "pink_roses",
+    "zh": "拱门内右侧一丛粉红玫瑰"
+   },
+   {
+    "id": "stone_path",
+    "zh": "石板路通向拱门内，中间有几级台阶"
+   },
+   {
+    "id": "black_roses",
+    "zh": "拱门上、两侧和画面四角开着黑玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披毛领长袍、拄杖坐在雕花椅上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "拱门内一袍一裙、相对交谈的两个人",
+    "status": "altered"
+   },
+   {
+    "zh": "躲在长裙者身后探头的孩子",
+    "status": "altered"
+   },
+   {
+    "zh": "孩子的手搭在狗身上",
+    "status": "absent"
+   },
+   {
+    "zh": "趴在坐椅两侧的两只白色长毛狗",
+    "status": "altered"
+   },
+   {
+    "zh": "雕花石柱撑起、爬满常春藤的尖拱门",
+    "status": "altered"
+   },
+   {
+    "zh": "拱门内带喷泉的庭院、拱廊和教堂",
+    "status": "altered"
+   },
+   {
+    "zh": "两根门柱上各竖嵌五枚的十枚星币",
+    "status": "altered"
+   },
+   {
+    "zh": "拱门上的家族纹章",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "拱门上有十枚金币。坐在金椅上的那只奶蛙说，以前只有一枚。",
+   "小的那只躲在大人身后。狗很白，看起来很软。"
+  ],
+  "style_do_not_use": [
+   "拱门的哥特尖拱与镂空样式",
+   "庭院的哥特拱廊、花窗和大教堂尖塔",
+   "拱门上和四角的黑玫瑰"
+  ],
+  "naiwa_specific": [
+   "庭院里的喷泉",
+   "拱门内的柏树",
+   "庭院里的粉红玫瑰",
+   "长者手里的金顶长杖",
+   "长者坐的雕花金扶手椅",
+   "小奶蛙躲在长裙奶蛙身后探头"
+  ]
+ },
+ {
+  "card_id": "pentacles_11",
+  "name": "星币侍从",
+  "keywords": [
+   "学习",
+   "踏实",
+   "新计划"
+  ],
+  "upright": "在春天的草地上双手举着一枚星币仔细端详。一个踏实的学生：认真学习、规划未来、从小处开始。",
+  "reversed": "只想不做、拖延，或者对学习失去兴趣。",
+  "scene": "清新明亮的春日早晨，奶蛙穿着苔绿色短斗篷、戴着小帽站在开满鲜花的草地上，双手举着一枚星币，一本正经地端详着，身后是犁过的田和一片树林。",
+  "origin": "韦特牌中，一位年轻人站在开花的田野上，双手托着星币专注地凝视，远处是犁过的土地。星币侍从是勤奋的学徒，代表学习、新的财务或事业计划，以及踏实的开端。",
+  "correspondence": "土中之土（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Application, study, scholarship, reflection; another reading says news, messages and the bringer thereof; also rule, management.",
+   "reversed": "Prodigality, dissipation, liberality. luxury; unfavourable news.",
+   "picture": "A youthful figure, looking intently at the pentacle which hovers over his raised hands. He moves slowly, insensible of that which is about him."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_page",
+    "zh": "奶蛙站在草地上，戴墨绿天鹅绒贝雷帽（插一根金羽、别一枚刻星圆徽），披墨绿天鹅绒短斗篷，金线藤叶刺绣，胸前刻星圆扣系着金色编绳和流苏"
+   },
+   {
+    "id": "raised_pentacle",
+    "zh": "双手把一枚大金星币竖着举在脸的右侧，币面刻五角星和月桂叶环"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙头朝正前方，眼珠偏向右侧星币的方向，嘴是一条平直的线，表情平静认真；看不准是否在凝视星币"
+   },
+   {
+    "id": "standing_still",
+    "zh": "奶蛙双脚并立站稳，没有迈步"
+   },
+   {
+    "id": "ploughed_field",
+    "zh": "身后一大片刚犁过的褐色田垄"
+   },
+   {
+    "id": "wooden_plough",
+    "zh": "田边停着一架旧木犁"
+   },
+   {
+    "id": "grain_sack",
+    "zh": "草地上一只敞口麻袋，洒出一堆金色颗粒"
+   },
+   {
+    "id": "blossom_tree",
+    "zh": "头顶一棵开满白花的大树，树干在左侧"
+   },
+   {
+    "id": "distant_trees",
+    "zh": "远处一片树林，夹着粉色花树和几棵柏树"
+   },
+   {
+    "id": "wildflowers",
+    "zh": "满地粉、紫、黄、白色野花"
+   },
+   {
+    "id": "white_lilies",
+    "zh": "几朵盛开的白百合"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴贝雷帽、披短斗篷的侍从",
+    "status": "altered"
+   },
+   {
+    "zh": "眼珠偏向星币的目光",
+    "status": "altered"
+   },
+   {
+    "zh": "双手竖举在脸旁的一枚星币",
+    "status": "altered"
+   },
+   {
+    "zh": "双脚并立站定",
+    "status": "altered"
+   },
+   {
+    "zh": "犁过的田",
+    "status": "present"
+   },
+   {
+    "zh": "远处的树林",
+    "status": "present"
+   },
+   {
+    "zh": "脚下的花草",
+    "status": "present"
+   },
+   {
+    "zh": "插着羽毛的墨绿贝雷帽",
+    "status": "altered"
+   },
+   {
+    "zh": "远处的山",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在看这枚金币。它很圆，和我一样。",
+   "草地上的花开了。我没有看花，因为我在学习。"
+  ],
+  "style_do_not_use": [],
+  "naiwa_specific": [
+   "田边的木犁",
+   "洒出金色颗粒的麻袋",
+   "头顶开白花的大树",
+   "远处的粉色花树",
+   "远处的柏树",
+   "前景的白百合"
+  ]
+ },
+ {
+  "card_id": "pentacles_12",
+  "name": "星币骑士",
+  "keywords": [
+   "稳重",
+   "可靠",
+   "坚持"
+  ],
+  "upright": "骑着一匹纹丝不动的黑色重挽马，手捧星币望着犁好的田。不急不躁，一步一个脚印，最可靠的骑士。",
+  "reversed": "太过保守、固执，或者因为太慢而错过时机。",
+  "scene": "温暖稳定的午后阳光里，奶蛙穿着深绿铠甲，耐心地坐在一匹纹丝不动的结实黑色挽马上，双手向前捧着一枚星币，站在犁得整整齐齐的田边，远处有橡树和农舍。",
+  "origin": "传统画面中，骑士坐在静止不动的黑马上，手托星币望着犁过的田地。他是唯一停下脚步的骑士：勤勉、可靠、按部就班，也可能过于保守。",
+  "correspondence": "土中之风（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Utility, serviceableness, interest, responsibility, rectitude—all on the normal and external plane.",
+   "reversed": "inertia, idleness, repose of that kind, stagnation; also placidity, discouragement, carelessness.",
+   "picture": "He rides a slow, enduring, heavy horse, to which his own aspect corresponds. He exhibits his symbol, but does not look therein."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_knight",
+    "zh": "奶蛙骑在马上，穿墨绿底金色橡叶纹的布面/皮面铠甲，护臂、护腿同纹样，腰系皮带和小皮包，肩披墨绿天鹅绒长斗篷，金色橡叶刺绣带流苏；没有戴头盔"
+   },
+   {
+    "id": "held_pentacle",
+    "zh": "双手把一枚大金星币竖着举在脸的右侧，约与脸齐高，币面朝外，刻五角星和月桂叶环"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙眼睛望向右前方，没有看手里的星币，嘴是一条平直的线，表情平静"
+   },
+   {
+    "id": "black_draft_horse",
+    "zh": "一匹黑色挽马，长而卷的鬃毛和尾巴，四蹄有白色长距毛，四脚站定不动，头朝右，戴镶金星徽的皮笼头和胸带"
+   },
+   {
+    "id": "saddle_cloth",
+    "zh": "马背垫着墨绿底金色橡叶纹的马衣，带金流苏"
+   },
+   {
+    "id": "ploughed_field",
+    "zh": "一垄垄整齐的褐色犁田，田里冒出成排嫩苗"
+   },
+   {
+    "id": "oak_tree",
+    "zh": "头顶一棵老橡树，树干在左侧，橡叶枝条铺满画面上方"
+   },
+   {
+    "id": "farmhouse",
+    "zh": "远处一座石砌红瓦农舍，烟囱冒着炊烟"
+   },
+   {
+    "id": "cypress_and_woods",
+    "zh": "农舍旁几棵柏树，后面是树林覆盖的山坡"
+   },
+   {
+    "id": "white_flowers",
+    "zh": "草地上开着小白花，左下一块石头"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "穿布面铠甲、骑在马上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "沉重结实的马",
+    "status": "present"
+   },
+   {
+    "zh": "慢而能耐、站定不动的马",
+    "status": "present"
+   },
+   {
+    "zh": "亮出自己的星币",
+    "status": "present"
+   },
+   {
+    "zh": "并不看星币",
+    "status": "present"
+   },
+   {
+    "zh": "犁过的田",
+    "status": "present"
+   },
+   {
+    "zh": "头顶铺满橡叶的老橡树",
+    "status": "altered"
+   },
+   {
+    "zh": "头盔",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "马一动不动。我也一动不动。我们在等田自己长出东西。",
+   "别的骑士都在冲锋。我在耐心。"
+  ],
+  "style_do_not_use": [],
+  "naiwa_specific": [
+   "头顶的老橡树",
+   "远处冒炊烟的农舍",
+   "农舍旁的柏树",
+   "前景小白花",
+   "马笼头和胸带上的星徽",
+   "墨绿橡叶纹马衣和斗篷"
+  ]
+ },
+ {
+  "card_id": "pentacles_13",
+  "name": "星币王后",
+  "keywords": [
+   "滋养",
+   "务实",
+   "温暖富足"
+  ],
+  "upright": "坐在玫瑰花园里的王座上，温柔地捧着一枚星币，脚边一只小白兔。务实又温暖，把生活照顾得井井有条。",
+  "reversed": "过度操劳、只顾照顾别人，或者被物质和琐事淹没。",
+  "scene": "明亮温暖的正午阳光穿过玫瑰拱门，奶蛙戴着精致的小金冠、披着苔绿天鹅绒斗篷，坐在刻着果实与山羊头的石座上，膝上温柔地捧着一枚大星币，草地上坐着一只小白兔。",
+  "origin": "韦特牌中，王后坐在饰有果实与山羊头的王座上，膝上捧着星币，周围是花园与玫瑰拱门，脚边有一只兔子。她是大地之母般的存在：务实、慷慨、懂得经营生活。",
+  "correspondence": "土中之水（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Opulence, generosity, magnificence, security, liberty.",
+   "reversed": "Evil, suspicion, suspense, fear, mistrust.",
+   "picture": "The face suggests that of a dark woman, whose qualities might be summed up in the idea of greatness of soul; she has also the serious cast of intelligence; she contemplates her symbol and may see worlds therein."
+  },
+  "visual_symbols": [
+   {
+    "id": "held_pentacle",
+    "zh": "奶蛙双手把一枚大金星币竖抱在胸腹前，币面刻着五角星和卷叶纹"
+   },
+   {
+    "id": "gaze_forward",
+    "zh": "奶蛙眼睛直视前方，没有低头看星币"
+   },
+   {
+    "id": "gold_crown",
+    "zh": "一顶镶红宝石的小金冠"
+   },
+   {
+    "id": "green_velvet_cape",
+    "zh": "苔绿色天鹅绒斗篷，金线藤叶刺绣，肩头两枚红宝石扣"
+   },
+   {
+    "id": "goat_head_throne",
+    "zh": "石王座椅背两角各雕一个盘角山羊头，羊头下挂着带叶的红苹果和紫葡萄（有颜色，像真果实），扶手正面雕着石葡萄和藤叶，椅背中间是尖拱镂空"
+   },
+   {
+    "id": "rose_arbor",
+    "zh": "王座上方和两侧是开满红玫瑰的花拱，夹杂几朵黑玫瑰"
+   },
+   {
+    "id": "white_rabbit",
+    "zh": "一只白色小兔坐在王座台阶旁的花草里，抬头望向奶蛙"
+   },
+   {
+    "id": "fruit_basket",
+    "zh": "一只藤篮装着苹果、青葡萄、无花果和切开的石榴"
+   },
+   {
+    "id": "flower_meadow",
+    "zh": "地上开满白色雏菊和红色小花，前景有红玫瑰和黑玫瑰"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "右侧远处是尖拱拱廊的哥特废墟和柏树，蓝天"
+   },
+   {
+    "id": "distant_hills",
+    "zh": "废墟后面是雾气里的林木山坡，坡顶有一座方形石塔"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴小金冠、披苔绿斗篷的人",
+    "status": "altered"
+   },
+   {
+    "zh": "抱着星币直视前方的人",
+    "status": "altered"
+   },
+   {
+    "zh": "双手竖抱在胸前的星币",
+    "status": "altered"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "雕有山羊头的石王座",
+    "status": "present"
+   },
+   {
+    "zh": "头顶的玫瑰花架",
+    "status": "present"
+   },
+   {
+    "zh": "角落的兔子",
+    "status": "present"
+   },
+   {
+    "zh": "前景花草",
+    "status": "present"
+   },
+   {
+    "zh": "雾中林木山坡与坡顶方塔",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我抱着一枚金币，像抱着一个枕头。",
+   "脚边有一只兔子。它不说话，但它一直在。"
+  ],
+  "style_do_not_use": [
+   "夹在花拱和前景里的黑玫瑰",
+   "远处哥特拱廊废墟",
+   "王座椅背的哥特尖拱镂空"
+  ],
+  "naiwa_specific": [
+   "右下的水果篮（苹果、葡萄、无花果、石榴）",
+   "王座羊头下挂的苹果、葡萄和扶手雕的石葡萄",
+   "远处的柏树"
+  ]
+ },
+ {
+  "card_id": "pentacles_14",
+  "name": "星币国王",
+  "keywords": [
+   "成功",
+   "稳固",
+   "财富掌控"
+  ],
+  "upright": "坐在刻着公牛头的王座上，长袍绣满葡萄，一手星币一手权杖。事业有成、财务稳固，有能力照顾好身边的人。",
+  "reversed": "贪婪、固执，或者用金钱衡量一切。",
+  "scene": "金色的夕照里，奶蛙戴着镶绿宝石的金冠、披着绣满金葡萄叶和紫葡萄的墨绿斗篷，端坐在椅背刻着公牛头的石王座上，一手按着身侧的大星币，一手握着镶绿宝石的金权杖，四周开满深红玫瑰，远处山顶是城堡。",
+  "origin": "传统画面中，国王坐在饰有公牛头的王座上，长袍上满是葡萄纹样，手持星币与权杖，身后是城堡与葡萄园。他是物质世界的成功者：富足、稳重、慷慨而有责任感。",
+  "correspondence": "土中之火（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Valour, realizing intelligence, business and normal intellectual aptitude, sometimes mathematical gifts and attainments of this kind; success in these paths.",
+   "reversed": "Vice, weakness, ugliness, perversity, corruption, peril.",
+   "picture": "The figure calls for no special description; the face is rather dark, suggesting also courage, but somewhat lethargic in tendency. The bull's head should be noted as a recurrent symbol on the throne. The sign of this suit is represented throughout as engraved or blazoned with the pentagram, typifying the correspondence of the four elements in human nature and that by which they may be governed. In many old Tarot packs this suit stood for current coin, money, deniers. I have not invented the substitution of pentacles and I have no special cause to sustain in respect of the alternative. But the consensus of divinatory meanings is on the side of some change, because the cards do not happen to deal especially with questions of money."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_king",
+    "zh": "奶蛙端坐在王座上，披墨绿天鹅绒斗篷，绣满金色葡萄叶和紫葡萄串，胸前两枚狮头金扣，中间连着一道扭绳状金链"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "奶蛙眼睛直视前方，嘴是一条平线，表情平静；脸是黄色"
+   },
+   {
+    "id": "gem_crown",
+    "zh": "一顶金冠，冠尖是百合花饰，镶着几颗绿宝石"
+   },
+   {
+    "id": "gem_sceptre",
+    "zh": "左手握着一根金权杖，杖头是百合花形金饰托着一颗椭圆形深绿宝石，顶上是金色洋葱形尖顶"
+   },
+   {
+    "id": "main_pentacle",
+    "zh": "一枚大金星币竖靠在奶蛙右腿外侧，币面刻五角星和一圈月桂叶纹，奶蛙右手按在币顶"
+   },
+   {
+    "id": "bull_throne",
+    "zh": "石王座高椅背左右两角各雕一个长角公牛头"
+   },
+   {
+    "id": "throne_tracery",
+    "zh": "王座椅背是哥特尖拱镂空花饰，长着青苔"
+   },
+   {
+    "id": "throne_steps",
+    "zh": "王座前三级长青苔的石阶"
+   },
+   {
+    "id": "wine_red_roses",
+    "zh": "画面四周开满深酒红色玫瑰，带刺枝条伸到前景"
+   },
+   {
+    "id": "hilltop_castle",
+    "zh": "远处山顶一座尖塔林立的哥特城堡，山坡上有柏树"
+   },
+   {
+    "id": "ruined_arcade",
+    "zh": "右侧爬满藤叶的石拱廊废墟"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "披葡萄纹斗篷、端坐王座的人",
+    "status": "altered"
+   },
+   {
+    "zh": "王座上的公牛头",
+    "status": "present"
+   },
+   {
+    "zh": "竖靠在腿边、手按其顶的五角星币",
+    "status": "altered"
+   },
+   {
+    "zh": "脸色偏暗、略显慵懒",
+    "status": "absent"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "手中的权杖",
+    "status": "present"
+   },
+   {
+    "zh": "葡萄纹长袍",
+    "status": "present"
+   },
+   {
+    "zh": "四周的葡萄藤",
+    "status": "absent"
+   },
+   {
+    "zh": "王座周围的花园",
+    "status": "absent"
+   },
+   {
+    "zh": "远处山顶上的尖塔城堡",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我的袍子上全是葡萄。我有点饿了。",
+   "我坐得很稳。王座很宽，刚好装下我的肚子。"
+  ],
+  "style_do_not_use": [
+   "四周的深酒红色玫瑰",
+   "王座椅背的哥特尖拱镂空",
+   "远处城堡的哥特尖塔样式",
+   "右侧拱廊废墟"
+  ],
+  "naiwa_specific": [
+   "王座前的石阶",
+   "远处山坡的柏树",
+   "胸前两枚狮头金扣"
+  ]
+ }
+]

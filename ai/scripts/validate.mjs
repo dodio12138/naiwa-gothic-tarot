@@ -91,6 +91,24 @@ for (const s of seeds) {
   review(s, w);
 }
 
+/* ── 小牌低语种子：没有命题层（proposition_ref 固定 none），符号引用对照 data/visual_symbols.json ── */
+const seedsMinor = exists('ai/semantic_framework/seeds_minor.json') ? read('ai/semantic_framework/seeds_minor.json').seeds : [];
+const vsOf = Object.fromEntries(read('data/visual_symbols.json').artworks.map((a) => [a.card_id, new Set(a.visual_symbols.map((s) => s.id))]));
+uniq([...seeds, ...seedsMinor], 'seed_id', '种子');
+for (const s of seedsMinor) {
+  const w = s.seed_id;
+  nonEmpty(s.card_refs, `${w}.card_refs`);
+  (s.card_refs || []).forEach((c) => { if (!/^(wands|cups|swords|pentacles)_\d{2}$/.test(c) || !allCards.has(c)) err(`${w}：${c} 不是小牌`); });
+  (s.symbol_refs || []).forEach((x) => { if (!s.card_refs.some((c) => vsOf[c]?.has(x))) err(`${w}：符号 ${x} 不在 ${s.card_refs.join(' / ')} 的画面标注里`); });
+  if (s.proposition_ref !== 'none') err(`${w}：小牌没有命题，proposition_ref 应为 none`);
+  if (!FRAMEWORKS.includes(s.framework)) err(`${w}：framework 不在允许列表`);
+  zhen(s.aphorism, `${w}.aphorism`);
+  if ([...(s.aphorism?.zh || '')].length > 24) err(`${w}：低语超过 24 字`);
+  if (s.framework === 'traditional_rws' && !['waite_divinatory', 'waite_symbolism', 'modern_convention'].includes(s.tradition_basis)) err(`${w}：传统条目要写明依据 tradition_basis`);
+  nonEmpty(s.expansion_topics, `${w}.expansion_topics`); nonEmpty(s.counterexamples, `${w}.counterexamples`);
+  review(s, w);
+}
+
 /* ── 追问树：节点可达、分支指向存在的节点、必须有拒绝 / 只要牌义 / 不适的出口 ── */
 const trees = exists('ai/semantic_framework/inquiry_pilot.json') ? read('ai/semantic_framework/inquiry_pilot.json').trees : [];
 uniq(trees, 'tree_id', '追问树');
@@ -139,4 +157,4 @@ if (errors.length) {
   process.exit(1);
 }
 if (usesExtra.length) console.log(`用到奶蛙版特有象征的引用（${usesExtra.length}）：\n  - ${usesExtra.join('\n  - ')}`);
-console.log(`AI 数据校验通过：知识库 ${kb.length} 张、命题 ${props.length}、矛盾 ${contras.length}、种子 ${seeds.length}、追问树 ${trees.length}、测试样例 ${cases.length}`);
+console.log(`AI 数据校验通过：知识库 ${kb.length} 张、命题 ${props.length}、矛盾 ${contras.length}、种子 ${seeds.length}（小牌 ${seedsMinor.length}）、追问树 ${trees.length}、测试样例 ${cases.length}`);

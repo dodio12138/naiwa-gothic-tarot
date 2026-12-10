@@ -1,0 +1,1460 @@
+[
+ {
+  "card_id": "wands_01",
+  "name": "权杖王牌",
+  "keywords": [
+   "灵感",
+   "创造",
+   "新的热情"
+  ],
+  "upright": "一束新的火苗刚刚点燃。灵感、勇气和想做点什么的冲动都在这里，抓住它，先动起来。",
+  "reversed": "火点着了却烧不起来：拖延、方向不清，或热情被泼了冷水。先找回你为什么想做这件事。",
+  "scene": "清晨的光从云里伸出一只金色的手，握着一根正在发芽的权杖；奶蛙站在山坡上仰头看着，远处的城堡还在晨雾里。",
+  "origin": "韦特牌中，一只手从云中伸出，握着长出新叶的木杖，下方是河流、山丘与城堡。王牌代表一个花色力量最纯粹的源头——权杖的源头是火：意志、创造与生命力。",
+  "correspondence": "火元素之根",
+  "golden_dawn_title": "The Root of the Powers of Fire",
+  "waite_1911": {
+   "upright": "Creation, invention, enterprise, the powers which result in these; principle, beginning, source; birth, family, origin, and in a sense the virility which is behind them; the starting point of enterprises; according to another account, money, fortune, inheritance.",
+   "reversed": "Fall, decadence, ruin, perdition, to perish; also a certain clouded joy.",
+   "picture": "A hand issuing from a cloud grasps a stout wand or club."
+  },
+  "visual_symbols": [
+   {
+    "id": "hand_from_cloud",
+    "zh": "一只巨大、发着金光的人手从右上方翻涌的亮云里伸出"
+   },
+   {
+    "id": "sprouting_wand",
+    "zh": "手里握着一根扭曲带疙瘩的木权杖，枝上长出十余片嫩绿叶子，杖头和杖底发光"
+   },
+   {
+    "id": "naiwa_reaching",
+    "zh": "奶蛙站在山坡岩石上，一只手臂高高伸向权杖、五指张开，指尖几乎碰到发光的杖底但没碰到；另一只手搭在身侧；头微侧向右，眼睛看向前方略偏右，头没有仰起，嘴是一条平线"
+   },
+   {
+    "id": "radiant_light",
+    "zh": "手和权杖后面放出大片金色光芒和光点"
+   },
+   {
+    "id": "gothic_arches",
+    "zh": "左侧和右下方是爬满藤蔓红叶的哥特尖拱石柱废墟"
+   },
+   {
+    "id": "dark_red_roses",
+    "zh": "左侧拱柱上和前景开着几朵暗红近黑的大玫瑰，带长刺的枝条"
+   },
+   {
+    "id": "autumn_leaves",
+    "zh": "画面四周是橙红色的秋叶藤蔓"
+   },
+   {
+    "id": "gothic_castle",
+    "zh": "远处山上的尖塔哥特城堡，连着拱形引水桥"
+   },
+   {
+    "id": "daisies",
+    "zh": "奶蛙脚边草地里有几朵白色小雏菊"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "云中伸出的手",
+    "status": "present"
+   },
+   {
+    "zh": "手握的粗权杖",
+    "status": "present"
+   },
+   {
+    "zh": "权杖上发出的嫩叶",
+    "status": "present"
+   },
+   {
+    "zh": "从杖上飘落的叶片",
+    "status": "absent"
+   },
+   {
+    "zh": "远处山上连着引水拱桥的城堡",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "这根棍子在发芽。我也想发芽，但我只会发呆。",
+   "光里伸出一只手，递给我一根木棍。我收下了。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱石柱废墟",
+   "暗红近黑的玫瑰与成套的金色荆棘藤",
+   "城堡的哥特尖塔样式与相连的拱桥"
+  ],
+  "naiwa_specific": [
+   "四周的秋红叶藤蔓",
+   "脚边的白色小雏菊",
+   "奶蛙站在山坡上伸手够向权杖"
+  ]
+ },
+ {
+  "card_id": "wands_02",
+  "name": "权杖二",
+  "keywords": [
+   "规划",
+   "远见",
+   "抉择"
+  ],
+  "upright": "你站在城墙上看着更大的世界。机会在远方，现在是规划路线、决定要不要出发的时候。",
+  "reversed": "害怕离开熟悉的地方，或计划做了一半就停住。舒适区很安全，但也很小。",
+  "scene": "阳光明亮的城墙上，奶蛙一手捧着小地球仪、一手扶着权杖，眺望海湾与远方的海岸线；另一根权杖固定在墙边。",
+  "origin": "传统画面中，一位领主站在城垛上，手持地球仪远眺大海，一根权杖固定在墙上，墙上还刻有玫瑰与百合交叉的纹章。它讲的是已经拥有一些成果之后，对更大世界的渴望与筹划。",
+  "correspondence": "白羊座第一旬 · 火星（0–10°）",
+  "golden_dawn_title": "The Lord of Dominion",
+  "waite_1911": {
+   "upright": "Between the alternative readings there is no marriage possible; on the one hand, riches, fortune, magnificence; on the other, physical suffering, disease, chagrin, sadness, mortification. The design gives one suggestion; here is a lord overlooking his dominion and alternately contemplating a globe; it looks like the malady, the mortification, the sadness of Alexander amidst the grandeur of this world's wealth.",
+   "reversed": "Surprise, wonder, enchantment, emotion, trouble, fear.",
+   "picture": "A tall man looks from a battlemented roof over sea and shore; he holds a globe in his right hand, while a staff in his left rests on the battlement; another is fixed in a ring. The Rose and Cross and Lily should be noticed on the left side."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_with_globe",
+    "zh": "奶蛙站在城垛平台上，右手（画面左侧）把一只黄铜支架的小地球仪抱在胸前"
+   },
+   {
+    "id": "held_wand",
+    "zh": "左手（画面右侧）握着一根缠藤的扭曲木权杖，杖头长绿叶，杖底立在平台地面上，没有搭在垛口上"
+   },
+   {
+    "id": "fixed_wand",
+    "zh": "左边石墙上竖着固定一根细长权杖，中段被金色雕花托架扣住，顶端几片绿叶"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "奶蛙身体和脸略转向画面右侧，眼睛看向前方（观者方向）略偏右，嘴是一条平线；没有回头望向右后方的海面"
+   },
+   {
+    "id": "battlements",
+    "zh": "石砌城垛平台，右侧是一排垛口"
+   },
+   {
+    "id": "bay_and_coast",
+    "zh": "右侧远方是蓝色海湾、蜿蜒海岸线和连绵山峦，海岸上有带塔楼的小城"
+   },
+   {
+    "id": "sailing_ships",
+    "zh": "海上两艘张帆的帆船"
+   },
+   {
+    "id": "gothic_arch_column",
+    "zh": "奶蛙身后是哥特尖拱和石柱，爬满红黄秋叶"
+   },
+   {
+    "id": "velvet_banners",
+    "zh": "一幅暗红天鹅绒金绣挂幔垂在左上墙边，另一幅搭在右下垛口上，金线绣藤叶纹"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左下角几朵暗红近黑的大玫瑰，夹着红叶"
+   },
+   {
+    "id": "autumn_vines",
+    "zh": "画面上方和左侧垂着橙红秋叶藤蔓"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "站在城垛上、把小地球仪抱在胸前的人",
+    "status": "altered"
+   },
+   {
+    "zh": "带垛口的屋顶平台",
+    "status": "present"
+   },
+   {
+    "zh": "右手托着的地球仪",
+    "status": "present"
+   },
+   {
+    "zh": "手里握着、杖底立在平台上的权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "用金托架固定在墙上的另一根权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "站在高处、面朝前方的人",
+    "status": "altered"
+   },
+   {
+    "zh": "远处的海与海岸",
+    "status": "present"
+   },
+   {
+    "zh": "左侧的玫瑰、十字与百合纹",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我手里有一个地球仪。我不知道哪里是我家。",
+   "一根权杖钉在墙上，一根在我手里。我在想要不要再拿一根。"
+  ],
+  "style_do_not_use": [
+   "奶蛙身后的哥特尖拱与石柱",
+   "左下角暗红近黑的玫瑰"
+  ],
+  "naiwa_specific": [
+   "海上的两艘帆船",
+   "海岸上带塔楼的小城",
+   "四周的秋红叶藤蔓",
+   "暗红天鹅绒金绣挂幔"
+  ]
+ },
+ {
+  "card_id": "wands_03",
+  "name": "权杖三",
+  "keywords": [
+   "扩展",
+   "等待回报",
+   "远航"
+  ],
+  "upright": "船已经出发，你站在高处看它们远去。之前播下的努力正在向外扩展，耐心等待回音。",
+  "reversed": "回报比预期来得慢，或者计划遇到阻滞。别急着撤回，检查一下航线。",
+  "scene": "金色午后，奶蛙站在悬崖边三根发芽的权杖之间，背对我们望着海上远去的小帆船。",
+  "origin": "韦特牌中，一个人背对观者站在山崖上，身边三根权杖插地，望着海上航行的船只。这是第一次收获之后的展望：贸易、远行与更大的格局。",
+  "correspondence": "白羊座第二旬 · 太阳（10–20°）",
+  "golden_dawn_title": "The Lord of Established Strength",
+  "waite_1911": {
+   "upright": "He symbolizes established strength, enterprise, effort, trade, commerce, discovery; those are his ships, bearing his merchandise, which are sailing over the sea. The card also signifies able co-operation in business, as if the successful merchant prince were looking from his side towards yours with a view to help you.",
+   "reversed": "The end of troubles, suspension or cessation of adversity, toil and disappointment.",
+   "picture": "A calm, stately personage, with his back turned, looking from a cliff's edge at ships passing over the sea. Three staves are planted in the ground, and he leans slightly on one of them."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_back_view",
+    "zh": "奶蛙背对观者站在崖顶，头侧向右，只露出一只眼睛望向海面，看得见的一只手臂（画面右侧）垂在身侧，另一只被身体挡住"
+   },
+   {
+    "id": "planted_wands",
+    "zh": "三根缠藤发芽的木权杖插在地上：左侧一根，右前方崖边两根"
+   },
+   {
+    "id": "cliff_edge",
+    "zh": "长着草和小白花的岩石悬崖，下方是海浪拍打的崖壁"
+   },
+   {
+    "id": "ships",
+    "zh": "海上三艘帆船，一艘较大在前，两艘小的在更远处，正驶向远方"
+   },
+   {
+    "id": "sunset_sea",
+    "zh": "夕阳低悬在海平线上方，海面反射一条金色光带"
+   },
+   {
+    "id": "headland_castle",
+    "zh": "远处岬角上的城堡，有圆塔和尖顶"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是爬满红叶藤的哥特尖拱拱廊废墟"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左下角两朵暗红近黑的大玫瑰和红叶"
+   },
+   {
+    "id": "daisies",
+    "zh": "崖顶草里开着几朵白色小雏菊"
+   },
+   {
+    "id": "autumn_leaves",
+    "zh": "画面顶部垂下红色秋叶"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "背对观者、侧头望向海面的人",
+    "status": "altered"
+   },
+   {
+    "zh": "悬崖边",
+    "status": "present"
+   },
+   {
+    "zh": "海上驶过的船",
+    "status": "present"
+   },
+   {
+    "zh": "插在地上的三根权杖",
+    "status": "present"
+   },
+   {
+    "zh": "人物微倚着其中一根",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "船在走。我在站。我们都在努力。",
+   "金色的海很好看。我数了船，有三艘，和权杖一样多。"
+  ],
+  "style_do_not_use": [
+   "左侧哥特拱廊废墟",
+   "左下角暗红近黑的玫瑰"
+  ],
+  "naiwa_specific": [
+   "远处岬角上的城堡",
+   "海上的夕阳",
+   "崖顶的白色小雏菊",
+   "顶部的红色秋叶"
+  ]
+ },
+ {
+  "card_id": "wands_04",
+  "name": "权杖四",
+  "keywords": [
+   "庆祝",
+   "安定",
+   "归属"
+  ],
+  "upright": "四根权杖搭成花门，到了值得庆祝的时刻：一段稳定、一次团聚，或一个阶段的圆满落成。",
+  "reversed": "庆祝被打断，或者家里有些小摩擦。快乐还在，只是需要多一点包容。",
+  "scene": "阳光下，四根缠着丝带和玫瑰的权杖搭成花门，奶蛙站在门下高举两束花，身后是温暖的哥特庄园和庆祝的人影。",
+  "origin": "传统画面里，四根权杖支起花环，两位人物举着花束欢迎来客，背后是城堡。它是权杖花色里最安稳快乐的一张：婚礼、乔迁、团聚与阶段性成果。",
+  "correspondence": "白羊座第三旬 · 金星（20–30°）",
+  "golden_dawn_title": "The Lord of Perfected Work",
+  "waite_1911": {
+   "upright": "They are for once almost on the surface—country life, haven of refuge, a species of domestic harvest-home, repose, concord, harmony, prosperity, peace, and the perfected work of these.",
+   "reversed": "The meaning remains unaltered; it is prosperity, increase, felicity, beauty, embellishment.",
+   "picture": "From the four great staves planted in the foreground there is a great garland suspended; two female figures uplift nose-gays; at their side is a bridge over a moat, leading to an old manorial house."
+  },
+  "visual_symbols": [
+   {
+    "id": "four_wands_gate",
+    "zh": "四根缠暗红金纹丝带的发芽木权杖立在石座上，左右各两根，搭成花门"
+   },
+   {
+    "id": "garland",
+    "zh": "四根杖顶之间横挂着花环：暗红玫瑰、白色小花和白百合，夹着暗红丝带和一段白纱"
+   },
+   {
+    "id": "naiwa_bouquets",
+    "zh": "奶蛙站在花门下，两只手臂向两侧举起，各握一束花（白百合、红玫瑰、橙黄小花），花束系着红丝带"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "奶蛙直视观者，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "gothic_manor",
+    "zh": "身后是一座带尖塔、尖拱彩窗、窗里透暖光的哥特大教堂式建筑，墙上挂着红色旗幡"
+   },
+   {
+    "id": "crowd_figures",
+    "zh": "两侧背景里有约十个模糊的黄色小奶蛙身影，周围是摆着花果的桌子和木桶"
+   },
+   {
+    "id": "striped_tents",
+    "zh": "两侧有红白条纹的集市帐篷"
+   },
+   {
+    "id": "petals_on_path",
+    "zh": "石板路上散落着红色花瓣"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左下角两朵暗红近黑的大玫瑰，右下也有红玫瑰丛"
+   },
+   {
+    "id": "autumn_leaves",
+    "zh": "左上角垂着红黄秋叶"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "前景插着的四根大权杖",
+    "status": "present"
+   },
+   {
+    "zh": "杖顶挂着的大花环",
+    "status": "present"
+   },
+   {
+    "zh": "双手各举一束花的人",
+    "status": "altered"
+   },
+   {
+    "zh": "身后带尖塔和彩窗的大型建筑",
+    "status": "altered"
+   },
+   {
+    "zh": "通往庄园的护城河桥",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "花门很好看。我站在下面，假装自己是新郎。（或新娘）",
+   "我举着两束花。没有人接，我就自己闻。"
+  ],
+  "style_do_not_use": [
+   "庄园的哥特尖塔与尖拱彩窗样式",
+   "花环里和前景的暗红近黑玫瑰"
+  ],
+  "naiwa_specific": [
+   "背景里一群模糊的小奶蛙",
+   "红白条纹集市帐篷",
+   "花环与花束里的白百合",
+   "石板路上的红色花瓣"
+  ]
+ },
+ {
+  "card_id": "wands_05",
+  "name": "权杖五",
+  "keywords": [
+   "竞争",
+   "摩擦",
+   "切磋"
+  ],
+  "upright": "五根权杖乱作一团，大家都想表达自己。冲突不一定是坏事，它也可能是切磋和成长。",
+  "reversed": "回避冲突、憋着不说，或者争吵终于平息。也可能是该停止无意义的内耗了。",
+  "scene": "夕阳下的废墟庭院里，五只奶蛙挥着发芽的木杖互相轻敲，像在玩一场没有输赢的打闹，花瓣和尘土在空中飞。",
+  "origin": "韦特牌中，五个年轻人挥舞木杖混战，但没有人真正受伤，更像游戏或比赛。它代表竞争、意见不合，以及在碰撞中寻找自己的位置。",
+  "correspondence": "狮子座第一旬 · 土星（0–10°）",
+  "golden_dawn_title": "The Lord of Strife",
+  "waite_1911": {
+   "upright": "Imitation, as, for example, sham fight, but also the strenuous competition and struggle of the search after riches and fortune. In this sense it connects with the battle of life. Hence some attributions say that it is a card of gold, gain, opulence.",
+   "reversed": "Litigation, disputes, trickery, contradiction.",
+   "picture": "A posse of youths, who are brandishing staves, as if in sport or strife. It is mimic warfare, and hereto correspond the"
+  },
+  "visual_symbols": [
+   {
+    "id": "five_naiwas",
+    "zh": "五只奶蛙围成一圈，都摆着弓步、双手握杖，表情平静，嘴是一条平线"
+   },
+   {
+    "id": "crossed_wands",
+    "zh": "五根发芽的木杖在圈中间交错相碰，前排两根交叉成 X，杖上长着绿叶，交碰处有细小光点"
+   },
+   {
+    "id": "playful_tussle",
+    "zh": "动作像在比划、互相抵着，没有人被打到，看不出激烈争斗"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "四周是残破的哥特尖拱拱廊和石柱废墟"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "拱廊和石柱上爬满暗红近黑的玫瑰，左下和右下前景也有"
+   },
+   {
+    "id": "flying_petals",
+    "zh": "红色花瓣在空中飞，石板地上也散落着"
+   },
+   {
+    "id": "courtyard_paving",
+    "zh": "开裂的石板庭院地面"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "围成一圈、弓步握杖的五个人",
+    "status": "altered"
+   },
+   {
+    "zh": "挥舞着的权杖",
+    "status": "present"
+   },
+   {
+    "zh": "像游戏又像争斗的模拟战",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我们在打架。其实是在跳舞，只是棍子太多了。",
+   "没有人受伤。只有一片花瓣被打下来了。"
+  ],
+  "style_do_not_use": [
+   "四周哥特拱廊废墟",
+   "拱廊和前景的暗红近黑玫瑰"
+  ],
+  "naiwa_specific": [
+   "空中飘的红色花瓣",
+   "庭院石板地"
+  ]
+ },
+ {
+  "card_id": "wands_06",
+  "name": "权杖六",
+  "keywords": [
+   "胜利",
+   "认可",
+   "凯旋"
+  ],
+  "upright": "你骑着白马戴着桂冠回来了，大家在欢呼。努力被看见，此刻可以大方地接受掌声。",
+  "reversed": "成功被延迟、没被认可，或者太在意别人的评价。也可能是骄傲让你跌了一跤。",
+  "scene": "夕阳洒满哥特小镇的街道，奶蛙戴着桂冠骑着小白马走过，手里的权杖顶端挂着花环，人群里另有五根发芽的权杖高高举起，四周是欢呼声和飘落的花瓣。",
+  "origin": "传统画面中，一位骑士头戴桂冠骑马穿过人群，手中权杖也挂着桂冠，周围的人举杖欢呼。它是公开的胜利与荣誉，也提醒人们：掌声来自他人。",
+  "correspondence": "狮子座第二旬 · 木星（10–20°）",
+  "golden_dawn_title": "The Lord of Victory",
+  "waite_1911": {
+   "upright": "The card has been so designed that it can cover several significations; on the surface, it is a victor triumphing, but it is also great news, such as might be carried in state by the King's courier; it is expectation crowned with its own desire, the crown of hope, and so forth.",
+   "reversed": "Apprehension, fear, as of a victorious enemy at the gate; treachery, disloyalty, as of gates being opened to the enemy; also indefinite delay.",
+   "picture": "A laurelled horseman bears one staff adorned with a laurel crown; footmen with staves are at his side."
+  },
+  "visual_symbols": [
+   {
+    "id": "laurelled_rider",
+    "zh": "奶蛙头戴绿色月桂冠骑在白马上，右手（画面左侧）握缰绳，眼睛直视观者，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "laurel_wand",
+    "zh": "奶蛙左手（画面右侧）高举一根木权杖，杖顶分出两枝弯成一圈月桂叶环"
+   },
+   {
+    "id": "white_horse",
+    "zh": "一匹长鬃毛的白马，迈步向右前，披着暗红天鹅绒金绣马衣（绣月桂纹，带金流苏和金色圆形饰牌），戴棕色皮辔头"
+   },
+   {
+    "id": "cheering_naiwas",
+    "zh": "约七只小奶蛙在马两侧张嘴欢呼、举起手臂，其中五只各举一根发芽权杖"
+   },
+   {
+    "id": "background_crowd",
+    "zh": "马两侧后方站着模糊的人形人群"
+   },
+   {
+    "id": "gothic_town",
+    "zh": "背景是尖塔林立的哥特建筑和尖拱门"
+   },
+   {
+    "id": "laurel_banners",
+    "zh": "墙上挂着红色金边旗幡，上面绣金色月桂环"
+   },
+   {
+    "id": "red_roses",
+    "zh": "左上墙角爬着一丛红玫瑰"
+   },
+   {
+    "id": "falling_petals",
+    "zh": "红色花瓣漫天飘落，铺在石板路上"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴桂冠的骑马人",
+    "status": "altered"
+   },
+   {
+    "zh": "杖顶分枝弯成月桂环的权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "马两侧举杖欢呼的几个人",
+    "status": "altered"
+   },
+   {
+    "zh": "披暗红马衣的白马",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "他们在为我欢呼。我挥了挥手。手很短，他们可能没看到。",
+   "桂冠有点扎。但胜利就是这样的。"
+  ],
+  "style_do_not_use": [
+   "哥特尖塔建筑与尖拱门"
+  ],
+  "naiwa_specific": [
+   "欢呼的小奶蛙群",
+   "绣月桂环的红色旗幡",
+   "左上墙角的红玫瑰",
+   "漫天飘落的红色花瓣"
+  ]
+ },
+ {
+  "card_id": "wands_07",
+  "name": "权杖七",
+  "keywords": [
+   "坚守",
+   "捍卫",
+   "立场"
+  ],
+  "upright": "你站在高处，下面有六根权杖向你挑战。位置虽然有利但不轻松，坚持你的立场。",
+  "reversed": "感觉被围攻、精疲力尽，或者开始怀疑自己是否值得坚持。",
+  "scene": "橙红色的落日晚霞下，奶蛙两脚叉开站在岩石山顶，双手斜握一根发芽的权杖横在身前，六根权杖从岩石下方朝上竖起，旁边飘着两面破旧的红旗。",
+  "origin": "韦特牌中，一个人站在高处挥杖抵挡下方伸来的六根木杖，两只脚穿着不一样的鞋——仓促应战。它代表捍卫自己的位置与信念，以少敌多。",
+  "correspondence": "狮子座第三旬 · 火星（20–30°）",
+  "golden_dawn_title": "The Lord of Valour",
+  "waite_1911": {
+   "upright": "It is a card of valour, for, on the surface, six are attacking one, who has, however, the vantage position. On the intellectual plane, it signifies discussion, wordy strife; in business—negotiations, war of trade, barter, competition. It is further a card of success, for the combatant is on the top and his enemies may be unable to reach him.",
+   "reversed": "Perplexity, embarrassments, anxiety. It is also a caution against indecision.",
+   "picture": "A young man on a craggy eminence brandishing a staff; six other staves are raised towards him from below."
+  },
+  "visual_symbols": [
+   {
+    "id": "naiwa_on_summit",
+    "zh": "奶蛙两脚叉开稳稳站在岩石顶上，身体正对观者，没穿披风；眼睛直视观者，嘴是一条平线，表情平静、沉着"
+   },
+   {
+    "id": "held_wand",
+    "zh": "奶蛙双手斜握一根带疙瘩、缠细藤的木权杖横在胸腹前：画面左侧那只手（它的右手）在下、握在肚子旁，画面右侧那只手（它的左手）在上、靠近肩膀；杖头朝右上长着一簇绿叶，左下端泛金光"
+   },
+   {
+    "id": "wands_from_below",
+    "zh": "六根缠着扭曲藤蔓的木权杖在岩石下方排成一排朝上竖起，杖头尖而泛金色光，长着小绿叶，两侧的杖向中间倾、朝着岩顶"
+   },
+   {
+    "id": "rocky_summit",
+    "zh": "奶蛙脚下是一块高耸、粗糙的褐色大岩石"
+   },
+   {
+    "id": "tattered_banners",
+    "zh": "左上两根旗杆上挂着两面撕破的暗红色旗子，旗面有金色纹章，随风飘"
+   },
+   {
+    "id": "autumn_tree",
+    "zh": "左上角一棵树伸出枝干，挂着橙金色的叶子"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "远处山崖上是好几座哥特尖塔城堡和尖拱拱廊（引水拱桥样）废墟"
+   },
+   {
+    "id": "waterfall",
+    "zh": "右侧山崖上有两道细瀑布：一道在右上拱廊废墟下方，一道在右侧中部山崖"
+   },
+   {
+    "id": "setting_sun",
+    "zh": "一轮大大的落日挂在右上，天空满是橙红色的云"
+   },
+   {
+    "id": "dark_roses_thorns",
+    "zh": "左侧和前景右下开着暗红近黑的大玫瑰，底部缠着带刺的金褐色荆棘藤"
+   },
+   {
+    "id": "flying_petals",
+    "zh": "几片红色花瓣在空中飘"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "两脚叉开、稳稳站在岩顶上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "崎岖的高地",
+    "status": "present"
+   },
+   {
+    "zh": "双手斜握、横挡在身前的权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "从下方向他举起的六根权杖",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "六根棍子在下面。我只有一根，但我站得比较高。",
+   "风把旗子吹起来了。看起来很英勇。其实是风大。"
+  ],
+  "style_do_not_use": [
+   "远处山崖上的哥特城堡与尖拱拱廊废墟",
+   "暗红近黑的玫瑰与金褐色荆棘藤"
+  ],
+  "naiwa_specific": [
+   "左上两面撕破的红旗",
+   "右上的落日与橙红晚霞",
+   "右侧山崖上的两道瀑布",
+   "左上角挂橙金叶子的树",
+   "空中飘的红花瓣",
+   "下方权杖杖头的金光"
+  ]
+ },
+ {
+  "card_id": "wands_08",
+  "name": "权杖八",
+  "keywords": [
+   "迅速",
+   "进展",
+   "消息"
+  ],
+  "upright": "八根权杖划过晴空，事情突然快起来了：消息、行程和进展接踵而来。",
+  "reversed": "延误、误会或太着急。速度失控时，先停一下再出发。",
+  "scene": "晴朗的蓝天下，八根发芽的权杖分成两组斜飞过天空、拖着金色光焰，披暗红斗篷的奶蛙站在哥特石栏杆上望向右边，下面是河谷和绿色山丘。",
+  "origin": "这是韦特牌里少见没有人物的一张：八根木杖斜飞过开阔的田野与河流。它象征快速的行动、远方的消息、旅行，以及「箭已离弦」的状态。",
+  "correspondence": "射手座第一旬 · 水星（0–10°）",
+  "golden_dawn_title": "The Lord of Swiftness",
+  "waite_1911": {
+   "upright": "Activity in undertakings, the path of such activity, swiftness, as that of an express messenger; great haste, great hope, speed towards an end which promises assured felicity; generally, that which is on the move; also the arrows of love.",
+   "reversed": "Arrows of jealousy, internal dispute, stingings of conscience, quarrels; and domestic disputes for persons who are married.",
+   "picture": "The card represents motion through the immovable—a flight of wands through an open country; but they draw to the term of their course. That which they signify is at hand; it may be even on the threshold."
+  },
+  "visual_symbols": [
+   {
+    "id": "flying_wands",
+    "zh": "八根发芽的木权杖分上下两组、每组四根平行斜飞，从左上往右下落，左上端拖着金橙色光焰尾迹"
+   },
+   {
+    "id": "naiwa_on_balcony",
+    "zh": "奶蛙站在哥特雕花石栏杆顶上，身体略朝右，双手垂在身侧；眼睛望向画面右侧，嘴是一条平线，表情平静，没有仰头看权杖"
+   },
+   {
+    "id": "red_cape",
+    "zh": "暗红色天鹅绒披风，绣着金色花纹，胸前一枚金色圆扣，下摆垂在栏杆上"
+   },
+   {
+    "id": "gothic_balcony",
+    "zh": "奶蛙脚下是一段带哥特尖拱镂空的石栏杆，左侧是雕花哥特石柱"
+   },
+   {
+    "id": "sun_banner",
+    "zh": "左侧石柱上挂着一面暗红色旗帜，上面绣着金色太阳"
+   },
+   {
+    "id": "open_country",
+    "zh": "开阔的谷地，绿色田野、树林和丘陵，远处是山脉，最高峰顶有雪"
+   },
+   {
+    "id": "river",
+    "zh": "一条河蜿蜒流过谷地"
+   },
+   {
+    "id": "hill_castle",
+    "zh": "右侧山丘顶上一座尖塔哥特城堡"
+   },
+   {
+    "id": "gothic_bridge",
+    "zh": "右下角河上有一座带尖塔的拱桥"
+   },
+   {
+    "id": "black_roses_thorns",
+    "zh": "左下和下方前景开着黑玫瑰，配着红色、金色叶子和带刺藤蔓"
+   },
+   {
+    "id": "red_leaves",
+    "zh": "左侧石柱上爬着红色秋叶"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "穿过开阔原野飞行的八根权杖",
+    "status": "present"
+   },
+   {
+    "zh": "开阔的原野",
+    "status": "present"
+   },
+   {
+    "zh": "下方的河",
+    "status": "present"
+   },
+   {
+    "zh": "远处山丘上的尖塔城堡",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "八根权杖从我头上飞过去了。我只来得及看一眼。",
+   "它们飞得很快。我走得很慢。但我们去同一个地方。"
+  ],
+  "style_do_not_use": [
+   "奶蛙脚下的哥特尖拱石栏杆和左侧雕花石柱",
+   "右侧城堡的哥特尖塔样式",
+   "右下角带尖塔的拱桥",
+   "黑玫瑰与带刺藤蔓"
+  ],
+  "naiwa_specific": [
+   "站在石栏杆上望向一旁的奶蛙",
+   "权杖身后的金色光焰尾迹",
+   "石柱上的太阳纹红旗",
+   "远处的雪山",
+   "左侧的红色秋叶"
+  ]
+ },
+ {
+  "card_id": "wands_09",
+  "name": "权杖九",
+  "keywords": [
+   "韧性",
+   "戒备",
+   "最后坚持"
+  ],
+  "upright": "你已经受过伤、很累了，但还站着。再撑一下，终点就在前面。",
+  "reversed": "戒备心太重、身心透支，或者终于决定放下防备休息。",
+  "scene": "橙金色的晚霞映着哥特教堂废墟，奶蛙额头贴着纱布、披着破旧斗篷，双臂交叠搭在身前一根权杖顶上，身后八根缠着红布条的权杖排成栅栏。",
+  "origin": "韦特牌中，一个头缠绷带的人倚杖而立，警惕地回望，身后八根木杖排成一道墙。它代表经历挫折后仍坚持的韧性，也提醒过度防备会让人疲惫。",
+  "correspondence": "射手座第二旬 · 月亮（10–20°）",
+  "golden_dawn_title": "The Lord of Great Strength",
+  "waite_1911": {
+   "upright": "The card signifies strength in opposition. If attacked, the person will meet an onslaught boldly; and his build shews that he may prove a formidable antagonist. With this main significance there are all its possible adjuncts—delay, suspension, adjournment.",
+   "reversed": "Obstacles, adversity, calamity.",
+   "picture": "The figure leans upon his staff and has an expectant look, as if awaiting an enemy. Behind are eight other staves—erect, in orderly disposition, like a palisade."
+  },
+  "visual_symbols": [
+   {
+    "id": "fence_wands",
+    "zh": "八根带疙瘩的木权杖等距竖成一排栅栏，顶端和杖身长着嫩绿叶；左起前六根缠着几圈破旧红布条。只有左起前三根完整可见，第四到第八根都被奶蛙的斗篷、身体或头挡住一部分，最右两根只露出上段"
+   },
+   {
+    "id": "held_wand",
+    "zh": "一根竖立的权杖撑在奶蛙身前的地上，杖身缠红布条，中段长一小枝叶"
+   },
+   {
+    "id": "naiwa_leaning",
+    "zh": "奶蛙站着，双臂交叠搭在权杖顶上，把身体的重量靠在杖上"
+   },
+   {
+    "id": "head_bandage",
+    "zh": "奶蛙额头偏画面右侧（它的左额）贴着一块米白色纱布"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛直视观者，嘴是一条平线，表情平静、有点疲惫的沉稳，看不出明显的戒备张望"
+   },
+   {
+    "id": "tattered_cape",
+    "zh": "暗红色斗篷边缘破烂撕裂，绣着金色藤叶纹，胸前一枚铜色星纹圆扣"
+   },
+   {
+    "id": "body_scuffs",
+    "zh": "手臂和肚子上有几处浅褐色擦痕污迹"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是爬满红叶的哥特尖拱大窗，右上是尖塔林立的哥特教堂废墟，右侧还有一扇哥特花窗"
+   },
+   {
+    "id": "red_ivy",
+    "zh": "红色爬山虎叶子从左上垂下来"
+   },
+   {
+    "id": "embers",
+    "zh": "空中飘着细小的金色火星"
+   },
+   {
+    "id": "stone_paving",
+    "zh": "脚下是龟裂的石板地，散落着红色花瓣，栅栏在地上投出长影"
+   },
+   {
+    "id": "dark_roses_thorns",
+    "zh": "左下和右下角开着暗红近黑的玫瑰，缠着带刺的荆棘藤"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "双臂交叠倚在杖上站着的人",
+    "status": "altered"
+   },
+   {
+    "zh": "倚着权杖",
+    "status": "present"
+   },
+   {
+    "zh": "平静、略带疲惫的直视神情",
+    "status": "altered"
+   },
+   {
+    "zh": "身后排成栅栏的八根权杖",
+    "status": "present"
+   },
+   {
+    "zh": "额头上贴着的一块纱布",
+    "status": "altered"
+   },
+   {
+    "zh": "远处的绿色山野",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我头上贴了一块创可贴。不是很疼，只是想让你看见。",
+   "身后有八根权杖。它们是栅栏，也是我的朋友。"
+  ],
+  "style_do_not_use": [
+   "左侧哥特尖拱大窗、右侧花窗和远处的哥特教堂废墟",
+   "角落里暗红近黑的玫瑰与荆棘藤"
+  ],
+  "naiwa_specific": [
+   "破旧撕裂的斗篷和身上的擦痕",
+   "权杖上缠的破红布条",
+   "空中飘的火星",
+   "左上的红色爬山虎",
+   "石板地上的红花瓣"
+  ]
+ },
+ {
+  "card_id": "wands_10",
+  "name": "权杖十",
+  "keywords": [
+   "重担",
+   "责任",
+   "过度承担"
+  ],
+  "upright": "你抱着一大捆权杖一步步往前走，脸只能从权杖中间挤出来。终点不远，但这样走太辛苦。",
+  "reversed": "终于学会放下一些担子，或者已经被压垮。分工、拒绝和休息都是能力。",
+  "scene": "金橙色的太阳在背后放光，奶蛙把一大捆麻绳捆着的发芽权杖抱在胸前，脸从两把权杖中间露出来，沿着岩石小路朝前走，身后山坡上是村镇。",
+  "origin": "传统画面中，一个人弯腰抱着十根木杖走向远处的房屋，脸几乎被杖挡住。这是火元素走到极限：成功带来的责任，变成了沉重的负担。",
+  "correspondence": "射手座第三旬 · 土星（20–30°）",
+  "golden_dawn_title": "The Lord of Oppression",
+  "waite_1911": {
+   "upright": "A card of many significances, and some of the readings cannot be harmonized. I set aside that which connects it with honour and good faith. The chief meaning is oppression simply, but it is also fortune, gain, any kind of success, and then it is the oppression of these things. It is also a card of false-seeming, disguise, perfidy. The place which the figure is approaching may suffer from the rods that he carries. Success is stultified if the Nine of Swords follows, and if it is a question of a lawsuit, there will be certain loss.",
+   "reversed": "Contrarieties, difficulties, intrigues, and their analogies.",
+   "picture": "A man oppressed by the weight of the ten staves which he is carrying."
+  },
+  "visual_symbols": [
+   {
+    "id": "wand_bundle",
+    "zh": "一大捆带疙瘩的木权杖用两道粗麻绳捆着，奶蛙抱在胸前；上端分成左右两把各 5 根散开，顶上长满嫩绿叶，下端截口朝下"
+   },
+   {
+    "id": "naiwa_walking",
+    "zh": "奶蛙朝画面前方（观者方向）迈步，画面左边那只脚在前，身体直立、没有弯腰，双手扶着杖捆"
+   },
+   {
+    "id": "naiwa_face",
+    "zh": "奶蛙的脸夹在左右两把权杖中间露出来，眼睛直视观者，嘴是一条平线，表情平静"
+   },
+   {
+    "id": "tattered_cape",
+    "zh": "暗红色斗篷下摆破烂，绣金色藤叶纹，胸前左侧一枚金色太阳纹圆扣，斗篷往画面左后飘起"
+   },
+   {
+    "id": "village",
+    "zh": "右后方山坡上一片石屋村镇，有几座尖塔"
+   },
+   {
+    "id": "rocky_path",
+    "zh": "奶蛙脚下是一条岩石小路，两旁是碎石坡"
+   },
+   {
+    "id": "sun_burst",
+    "zh": "太阳在右上方杖捆后面放出耀眼光芒，满天金橙色云"
+   },
+   {
+    "id": "gothic_ruins",
+    "zh": "左侧是高大的哥特尖塔、尖拱废墟，左上角有枯树枝"
+   },
+   {
+    "id": "orange_tree",
+    "zh": "右侧坡上一棵橙红色叶子的树"
+   },
+   {
+    "id": "dark_roses_thorns",
+    "zh": "左下和右下开着暗红近黑的玫瑰，缠着带刺的荆棘藤和金色叶子"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "抱着一大捆杖、身子挺直走来的人",
+    "status": "altered"
+   },
+   {
+    "zh": "人物扛着的十根权杖",
+    "status": "present"
+   },
+   {
+    "zh": "从两把杖之间露出、直视前方的脸",
+    "status": "altered"
+   },
+   {
+    "zh": "身后山坡上的一片石屋村镇",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我抱着十根棍子。肚子在前面开路。",
+   "终点就在前面。我闭上眼睛也能走到。反正也看不见脚下的路。"
+  ],
+  "style_do_not_use": [
+   "左侧哥特尖塔与尖拱废墟",
+   "村镇建筑的哥特尖塔样式",
+   "暗红近黑的玫瑰与荆棘藤"
+  ],
+  "naiwa_specific": [
+   "捆住权杖的两道麻绳",
+   "岩石小路",
+   "杖捆后面耀眼的太阳",
+   "右侧橙红叶子的树",
+   "破旧的暗红斗篷"
+  ]
+ },
+ {
+  "card_id": "wands_11",
+  "name": "权杖侍从",
+  "keywords": [
+   "好奇",
+   "探索",
+   "新消息"
+  ],
+  "upright": "一个充满好奇心的开始。新的兴趣、新的消息或一次说走就走的冒险正在召唤你。",
+  "reversed": "三分钟热度，或者有想法却不敢迈出第一步。",
+  "scene": "炎热的沙漠废墟中，奶蛙戴着插羽毛的小帽、披着红色短斗篷，双手捧着一根发芽的权杖，认真研究它的新叶。",
+  "origin": "韦特牌中，一位年轻人站在沙漠里凝视手中的权杖，衣服上绣着火蜥蜴。侍从是花色的「学徒」，带来消息与新的开端，权杖侍从热情、冲动、充满好奇。",
+  "correspondence": "火中之土（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Dark young man, faithful, a lover, an envoy, a postman. Beside a man, he will bear favourable testimony concerning him. A dangerous rival, if followed by the Page of Cups. Has the chief qualities of his suit. He may signify family intelligence.",
+   "reversed": "Anecdotes, announcements, evil news. Also indecision and the instability which accompanies it.",
+   "picture": "In a scene similar to the former, a young man stands in the act of proclamation. He is unknown but faithful, and his tidings are strange."
+  },
+  "visual_symbols": [
+   {
+    "id": "sprouting_wand",
+    "zh": "一根扭曲的木权杖，缠着金色细藤，杖顶长着嫩绿叶子和一个小芽苞，杖身中下段也冒出几片小叶，杖底拄在石阶上"
+   },
+   {
+    "id": "naiwa_holding_wand",
+    "zh": "奶蛙站在石阶上，一只手高举握住杖的上部，另一只手在腰前握住杖身"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛大致望向前方略偏右，嘴是一条平线，看不出在端详叶子"
+   },
+   {
+    "id": "feathered_cap",
+    "zh": "一顶深红色小圆帽，帽檐有金色纹饰，前面一颗红宝石扣着一根红白相间的大羽毛"
+   },
+   {
+    "id": "red_cape",
+    "zh": "深红天鹅绒短斗篷，绣满金色叶子藤蔓，胸前一枚镶红宝石的金扣，下垂两条金流苏"
+   },
+   {
+    "id": "desert",
+    "zh": "远处是金黄色沙漠和红褐色山峦，蓝天白云"
+   },
+   {
+    "id": "arch_ruins",
+    "zh": "沙漠里散落着几段石拱废墟和残柱"
+   },
+   {
+    "id": "gothic_arcade",
+    "zh": "左侧和头顶是雕花的哥特尖拱石柱廊"
+   },
+   {
+    "id": "red_banner",
+    "zh": "左上方垂挂着一面带金色花纹的深红长旗，下端破碎"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左侧石柱上缠着带刺藤蔓，左右前景开着暗红近黑的玫瑰"
+   },
+   {
+    "id": "stone_steps",
+    "zh": "奶蛙脚下是破旧的石阶和石块"
+   },
+   {
+    "id": "dry_shrubs",
+    "zh": "右下石墙边有几丛干枯带刺的灌木"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "站在石阶上双手握杖的人",
+    "status": "altered"
+   },
+   {
+    "zh": "宣告的姿态",
+    "status": "absent"
+   },
+   {
+    "zh": "竖握的权杖",
+    "status": "present"
+   },
+   {
+    "zh": "握着发芽权杖、目光朝前的人",
+    "status": "altered"
+   },
+   {
+    "zh": "插羽毛的帽子",
+    "status": "present"
+   },
+   {
+    "zh": "胸前别着金扣的深红短斗篷",
+    "status": "altered"
+   },
+   {
+    "zh": "沙漠背景",
+    "status": "present"
+   },
+   {
+    "zh": "远处的金字塔（土丘）",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在看这根棍子发芽。它长了一片新叶子。我记下来了。",
+   "帽子上的羽毛是我捡的。它让我看起来很有学问。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱石柱廊",
+   "暗红近黑的玫瑰与带刺藤蔓",
+   "沙漠里的石拱废墟"
+  ],
+  "naiwa_specific": [
+   "左上垂挂的深红长旗",
+   "石墙边的干枯灌木",
+   "杖顶的小芽苞"
+  ]
+ },
+ {
+  "card_id": "wands_12",
+  "name": "权杖骑士",
+  "keywords": [
+   "冲劲",
+   "冒险",
+   "热烈"
+  ],
+  "upright": "骑着前蹄扬起的骏马冲出去！行动力、热情和冒险精神正当时，适合大胆出击。",
+  "reversed": "冲动鲁莽、半途而废，或者脾气急躁伤到了别人。",
+  "scene": "烈焰般的晚霞下，奶蛙穿着轻甲、披着绣火蜥蜴的红斗篷，骑着前蹄扬起的栗色马，高举发芽的权杖冲过沙漠废墟。",
+  "origin": "韦特牌中，骑士驾着扬蹄的马冲过沙漠，盔甲上饰有火蜥蜴，远处是金字塔。骑士代表花色力量的行动，权杖骑士是最热烈也最冲动的一位。",
+  "correspondence": "火中之风（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Departure, absence, flight, emigration. A dark young man, friendly. Change of residence.",
+   "reversed": "Rupture, division, interruption, discord.",
+   "picture": "He is shewn as if upon a journey, armed with a short wand, and although mailed is not on a warlike errand. He is passing mounds or pyramids. The motion of the horse is a key to the character of its rider, and suggests the precipitate mood, or things connected therewith."
+  },
+  "visual_symbols": [
+   {
+    "id": "raised_wand",
+    "zh": "奶蛙高举一根扭曲的木权杖，杖身斜指右上，长着十来片嫩叶，杖尖发金光"
+   },
+   {
+    "id": "rearing_horse",
+    "zh": "一匹栗色马前蹄腾空、后腿蹬地，向右飞奔，张嘴，鬃毛飞扬，白色蹄毛"
+   },
+   {
+    "id": "naiwa_rider",
+    "zh": "奶蛙跨坐在马鞍上，一手举杖、一手握缰绳，身子正对画面"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛望向前方（大致朝观者），嘴是一条平线，表情平静"
+   },
+   {
+    "id": "bronze_armor",
+    "zh": "铜色雕花胸甲和肩甲，胸前刻着一只火蜥蜴，手腕戴铜护腕"
+   },
+   {
+    "id": "salamander_cape",
+    "zh": "深红天鹅绒斗篷向后飘扬，绣着金色火蜥蜴和藤叶，胸前红宝石扣"
+   },
+   {
+    "id": "saddle_cloth",
+    "zh": "马鞍下垂着深红鞍褥，绣金色火蜥蜴，下缘一排金流苏；马胸带镶红宝石"
+   },
+   {
+    "id": "desert_ground",
+    "zh": "遍地黄沙碎石的沙漠，延伸到远处"
+   },
+   {
+    "id": "dust",
+    "zh": "马蹄后扬起大片尘土和碎石"
+   },
+   {
+    "id": "arch_ruins",
+    "zh": "沙漠里一排排残破的石拱废墟"
+   },
+   {
+    "id": "desert_hills",
+    "zh": "远处是淡淡的沙丘和山影"
+   },
+   {
+    "id": "gothic_arches",
+    "zh": "左上是雕花的哥特尖拱石柱，缠着带刺的玫瑰藤"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左上柱子和下方两角开着暗红近黑的玫瑰"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "正对画面、举杖骑马的人",
+    "status": "altered"
+   },
+   {
+    "zh": "前蹄扬起的马",
+    "status": "present"
+   },
+   {
+    "zh": "高举斜指上方、长着嫩叶的权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "身穿铠甲",
+    "status": "present"
+   },
+   {
+    "zh": "远处淡淡的沙丘和山影",
+    "status": "altered"
+   },
+   {
+    "zh": "绣火蜥蜴的外衣",
+    "status": "present"
+   },
+   {
+    "zh": "带火焰状羽饰的头盔",
+    "status": "absent"
+   },
+   {
+    "zh": "沙漠背景",
+    "status": "present"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "马站起来了。我还坐在上面。这是我今天最大的成就。",
+   "我在冲锋。不知道往哪冲，但气势很足。"
+  ],
+  "style_do_not_use": [
+   "左上哥特尖拱石柱",
+   "暗红近黑的玫瑰与带刺藤蔓",
+   "沙漠里的石拱废墟"
+  ],
+  "naiwa_specific": [
+   "马蹄扬起的尘土",
+   "绣火蜥蜴的深红鞍褥"
+  ]
+ },
+ {
+  "card_id": "wands_13",
+  "name": "权杖王后",
+  "keywords": [
+   "自信",
+   "魅力",
+   "热情"
+  ],
+  "upright": "自信、温暖、有吸引力。你知道自己是谁，也敢让别人看见——像向日葵一样大方地朝向阳光。",
+  "reversed": "自信心动摇，或者用强势、嫉妒掩盖不安。",
+  "scene": "金色午后的阳光穿过高窗，奶蛙戴着小金冠坐在刻着狮子的石座上，一手权杖、一手向日葵，脚边坐着一只黑猫。",
+  "origin": "传统画面中，王后坐在饰有狮子的王座上，一手权杖、一手向日葵，脚边有一只黑猫。王后代表花色力量的内在成熟；权杖王后温暖、坚定，又带一点神秘。",
+  "correspondence": "火中之水（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "A dark woman, countrywoman, friendly, chaste, loving, honourable. If the card beside her signifies a man, she is well disposed towards him; if a woman, she is interested in the Querent. Also, love of money, or a certain success in business.",
+   "reversed": "Good, economical, obliging, serviceable. Signifies also—but in certain positions and in the neighbourhood of other cards tending in such directions—opposition, jealousy, even deceit and infidelity.",
+   "picture": "The Wands throughout this suit are always in leaf, as it is a suit of life and animation. Emotionally and otherwise, the Queen's personality corresponds to that of the King, but is more magnetic."
+  },
+  "visual_symbols": [
+   {
+    "id": "sprouting_wand",
+    "zh": "一根缠金藤的扭曲木权杖，竖握在手，上半段长满嫩叶"
+   },
+   {
+    "id": "sunflower_in_hand",
+    "zh": "奶蛙另一只手拿着一朵带茎叶的大向日葵"
+   },
+   {
+    "id": "naiwa_queen",
+    "zh": "奶蛙端坐在王座上，双脚踩在石阶上，眼睛直视前方，嘴是一条平线"
+   },
+   {
+    "id": "gold_crown",
+    "zh": "一顶镶红宝石的金冠"
+   },
+   {
+    "id": "salamander_mantle",
+    "zh": "金色锦缎斗篷，绣红色火蜥蜴和卷叶，胸前一枚红宝石金扣垂两条流苏"
+   },
+   {
+    "id": "lion_throne",
+    "zh": "王座两侧扶手各雕一只张嘴咆哮的石狮头"
+   },
+   {
+    "id": "throne_back",
+    "zh": "王座椅背是尖拱形石雕，顶上有卷叶尖饰，没有狮子或向日葵图案"
+   },
+   {
+    "id": "black_cat",
+    "zh": "一只黑猫坐在王座台阶上，戴红色宝石项圈，抬头望向上方"
+   },
+   {
+    "id": "sunflowers",
+    "zh": "前景两侧开着一丛丛向日葵"
+   },
+   {
+    "id": "roses",
+    "zh": "左侧石柱上缠着开红玫瑰的藤，前景夹杂几朵暗红近黑的玫瑰"
+   },
+   {
+    "id": "throne_drapes",
+    "zh": "王座和台阶上铺着深红金叶纹的锦缎，垂着金流苏"
+   },
+   {
+    "id": "gothic_windows",
+    "zh": "身后是高大的哥特尖拱花窗和石柱，阳光从窗外射入"
+   },
+   {
+    "id": "desert_ruins",
+    "zh": "窗外远处是黄色荒漠和石拱废墟"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "戴冠端坐在王座上的人",
+    "status": "altered"
+   },
+   {
+    "zh": "长叶的权杖",
+    "status": "present"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "手中的向日葵",
+    "status": "present"
+   },
+   {
+    "zh": "扶手雕着狮头的王座",
+    "status": "altered"
+   },
+   {
+    "zh": "脚前的黑猫",
+    "status": "present"
+   },
+   {
+    "zh": "前景两侧的一丛丛向日葵",
+    "status": "altered"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我拿着一朵向日葵。它比我还会朝着太阳。",
+   "脚边的黑猫是我的。它不理我，这说明我们很合拍。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱花窗和石柱",
+   "前景夹杂的暗红近黑玫瑰",
+   "窗外的石拱废墟",
+   "王座椅背的哥特尖拱石雕"
+  ],
+  "naiwa_specific": [
+   "左侧石柱上的红玫瑰",
+   "绣红色火蜥蜴的金色斗篷",
+   "黑猫的红宝石项圈"
+  ]
+ },
+ {
+  "card_id": "wands_14",
+  "name": "权杖国王",
+  "keywords": [
+   "远见",
+   "领导",
+   "魄力"
+  ],
+  "upright": "有远见、有魄力的领导者。你看得到别人看不到的方向，并且能带着大家走过去。",
+  "reversed": "独断专行、脾气暴躁，或空有愿景却不落地。",
+  "scene": "夕阳从敞开的拱门灌进来，奶蛙戴着火焰形小金冠、披着深红斗篷，坐在刻着狮子与火蜥蜴的高座上，手握开花的权杖眺望远方。",
+  "origin": "韦特牌中，国王坐在饰有狮子与火蜥蜴的王座上，手持发芽的权杖，脚边还有一只小火蜥蜴。国王代表花色力量的外在掌控；权杖国王是有远见的开创者与领导者。",
+  "correspondence": "火中之火（宫廷牌元素，现代常用对应）",
+  "golden_dawn_title": null,
+  "waite_1911": {
+   "upright": "Dark man, friendly, countryman, generally married, honest and conscientious. The card always signifies honesty, and may mean news concerning an unexpected heritage to fall in before very long.",
+   "reversed": "Good, but severe; austere, yet tolerant.",
+   "picture": "The physical and emotional nature to which this card is attributed is dark, ardent, lithe, animated, impassioned, noble. The King uplifts a flowering wand, and wears, like his three correspondences in the remaining suits, what is called a cap of maintenance beneath his crown. He connects with the symbol of the lion, which is emblazoned on the back of his throne."
+  },
+  "visual_symbols": [
+   {
+    "id": "flowering_wand",
+    "zh": "一根由几股木藤扭缠成的权杖，竖握在手，杖顶开着 4 朵白色小花和十来片绿叶"
+   },
+   {
+    "id": "naiwa_king",
+    "zh": "奶蛙端坐在高石王座上，一手握杖，另一手搭在扶手狮头上，双脚踩在石台上"
+   },
+   {
+    "id": "naiwa_gaze",
+    "zh": "眼睛望向前方略偏右，嘴是一条平线，表情平静，不像在眺望远方"
+   },
+   {
+    "id": "flame_crown",
+    "zh": "一顶尖角做成火焰形的金冠，正中镶一颗大红宝石，冠下没有帽子"
+   },
+   {
+    "id": "salamander_cape",
+    "zh": "深红天鹅绒斗篷，绣满金色火蜥蜴和卷叶，胸前一枚红宝石金扣垂两条流苏"
+   },
+   {
+    "id": "lion_armrests",
+    "zh": "王座两侧扶手各雕一只张嘴咆哮的石狮头"
+   },
+   {
+    "id": "salamander_carvings",
+    "zh": "椅背和底座正面各浮雕一只火蜥蜴，周围是卷叶纹"
+   },
+   {
+    "id": "flame_finial",
+    "zh": "椅背顶上一个金色火焰形尖饰，中间嵌红宝石"
+   },
+   {
+    "id": "open_arch_sunset",
+    "zh": "右边敞开的哥特尖拱门外是火红晚霞和正落下的太阳"
+   },
+   {
+    "id": "desert_ruins",
+    "zh": "门外沙漠里有几段石拱引水桥废墟"
+   },
+   {
+    "id": "red_curtain",
+    "zh": "左上方垂着深红色绣金帷幔"
+   },
+   {
+    "id": "throne_drapes",
+    "zh": "斗篷下摆和深红锦缎铺满王座台阶，垂着金流苏"
+   },
+   {
+    "id": "dark_roses",
+    "zh": "左下角和右侧开着暗红近黑的玫瑰"
+   },
+   {
+    "id": "gothic_columns",
+    "zh": "身后是哥特尖拱石柱和镂空花窗"
+   }
+  ],
+  "traditional_imagery": [
+   {
+    "zh": "端坐王座、一手搭着狮头的人",
+    "status": "altered"
+   },
+   {
+    "zh": "竖握在身侧、开着白花的权杖",
+    "status": "altered"
+   },
+   {
+    "zh": "王冠",
+    "status": "present"
+   },
+   {
+    "zh": "王冠下的帽子",
+    "status": "absent"
+   },
+   {
+    "zh": "王座两侧扶手上的狮头",
+    "status": "altered"
+   },
+   {
+    "zh": "火蜥蜴纹样",
+    "status": "present"
+   },
+   {
+    "zh": "王座旁地上的活火蜥蜴",
+    "status": "absent"
+   }
+  ],
+  "site_whispers_do_not_copy": [
+   "我在看远方。远方也在看我。我们互相都没说话。",
+   "王座上刻着火蜥蜴。它们比我还严肃。"
+  ],
+  "style_do_not_use": [
+   "哥特尖拱门、石柱与镂空花窗",
+   "暗红近黑的玫瑰",
+   "沙漠里的引水桥废墟",
+   "王座的哥特尖拱样式"
+  ],
+  "naiwa_specific": [
+   "火焰形金冠和椅背火焰尖饰",
+   "左上的深红帷幔",
+   "门外的落日晚霞"
+  ]
+ }
+]

@@ -12,3 +12,8 @@ ai/corpus/cases5.jsonl
 ai/corpus/jobs5.jsonl
 ai/corpus/cases4_full.jsonl
 ai/corpus/corpus.jsonl
+ai/corpus/batches7_*/
+ai/corpus/cases7_*.jsonl
+ai/corpus/corpus7_*.jsonl
+ai/corpus/__pycache__/
+ai/runtime/__pycache__/

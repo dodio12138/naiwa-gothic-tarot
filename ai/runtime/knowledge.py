@@ -4,7 +4,8 @@
 - data/cards.json        78 张牌的站内牌义（所有牌都有）
 - data/spreads.json      牌阵与位置含义
 - ai/knowledge_base/     大牌：与传统意象的对照、可见符号；小牌：画面对照 imagery_compare_minor.json（56 张，2026-12-10 看图标注）
-- ai/semantic_framework/ 试点 7 张：命题、种子（低语）、追问树
+- ai/semantic_framework/ 大牌：命题、种子（低语）、追问树、矛盾；小牌：只有种子（seeds_minor.json）
+- ai/knowledge_base/cards_minor.json  小牌：韦特 1911 原文、星象 / 宫廷牌元素对应、黄金黎明称号
 """
 import json
 import os
@@ -26,6 +27,18 @@ def explain_correspondence(text):
     return text
 
 
+SUIT_ELEMENT = {'wands': ('权杖', '火'), 'cups': ('圣杯', '水'), 'swords': ('宝剑', '风'), 'pentacles': ('星币', '土')}
+
+
+def minor_correspondence(mk, lang='zh'):
+    """小牌的对应：花色元素 + 旬星（数字牌）或宫廷牌元素 + 黄金黎明称号（有的话）"""
+    suit, el = SUIT_ELEMENT[mk['suit']]
+    text = f"{suit}属{el}元素；{mk['traditional']['correspondence'][lang]}"
+    if mk.get('golden_dawn_title'):
+        text += f"；黄金黎明称号：{mk['golden_dawn_title']}" + (f"（本站统一译作「{mk['golden_dawn_title_zh']}」）" if mk.get('golden_dawn_title_zh') else '')
+    return text
+
+
 def _read(path):
     with open(os.path.join(ROOT, path), encoding='utf-8') as f:
         return json.load(f)
@@ -41,9 +54,13 @@ class Knowledge:
         self.naiwa_kept = {cid: c['naiwa_kept'] for cid, c in _read('ai/knowledge_base/imagery_compare_pilot.json')['cards'].items()}
         mc = os.path.join(ROOT, 'ai/knowledge_base/imagery_compare_minor.json')   # 小牌：只有画面对照，没有命题 / 低语等语义层
         self.minor_compare = _read('ai/knowledge_base/imagery_compare_minor.json')['cards'] if os.path.exists(mc) else {}
+        km = os.path.join(ROOT, 'ai/knowledge_base/cards_minor.json')
+        self.minor_kb = {c['card_id']: c for c in _read('ai/knowledge_base/cards_minor.json')['cards']} if os.path.exists(km) else {}
         sf = 'ai/semantic_framework/'
         self.props = [p for p in _read(sf + 'propositions_pilot.json')['propositions'] if p['review_status'] == 'reviewed']
         self.seeds = [s for s in _read(sf + 'seeds_pilot.json')['seeds'] if s['review_status'] == 'reviewed']
+        if os.path.exists(os.path.join(ROOT, sf + 'seeds_minor.json')):
+            self.seeds += [s for s in _read(sf + 'seeds_minor.json')['seeds'] if s['review_status'] == 'reviewed']
         self.trees = {t['card_refs'][0]: t for t in _read(sf + 'inquiry_pilot.json')['trees'] if t['review_status'] == 'reviewed'}
         self.contras = [c for c in _read(sf + 'contradictions_pilot.json')['contradictions'] if c['review_status'] == 'reviewed']
         self.waite = {c['card_id']: c for c in _read('ai/sources/waite_pkt_major.json')['cards']}
@@ -76,6 +93,17 @@ class Knowledge:
             ctx['visible_traditional'] = [t.get('zh_ours') or t['zh'] for t in mc['traditional'] if t['status'] != 'absent']
             ctx['naiwa_specific'] = [x['zh'] for x in mc['naiwa_kept']]
             ctx['traditional_not_in_picture'] = [t['zh'] for t in mc['traditional'] if t['status'] == 'absent']
+        mk = self.minor_kb.get(card_id)
+        if mk:
+            # 小牌没有命题 / 矛盾 / 意象解读；知识问答用韦特原文、对应和传统画面，结尾低语用 seeds_minor.json
+            ctx['correspondence'] = minor_correspondence(mk, lang)
+            ctx['correspondence_label'] = '对应'   # 宫廷牌元素是现代常用对应，不能标成黄金黎明
+            ctx['archetype'] = (c.get('origin') or {}).get(lang, '')
+            ctx['waite_divinatory'] = (mk.get('waite_1911') or {}).get('reversed' if orientation == 'reversed' else 'upright', '')
+            ctx['whispers'] = [
+                {'id': s['seed_id'], 'text': s['aphorism'][lang], 'avoid_when': s['counterexamples']}
+                for s in self.seeds if card_id in s['card_refs']
+            ]
         kb = self.kb.get(card_id)
         if kb:
             # 画面用传统意象的名称（来自对照表），不用牌面标注里带哥特修饰的描述

@@ -131,7 +131,7 @@ def _prompt(state, action, guide=None, compact=False):
             continue
         if action == 'EXPLAIN':
             if c.get('correspondence'):
-                lines.append(f"对应（黄金黎明体系）：{c['correspondence']}")
+                lines.append(f"{c.get('correspondence_label', '对应（黄金黎明体系）')}：{c['correspondence']}")
             if c.get('archetype'):
                 lines.append(f"传统画面说明：{c['archetype']}")
             lines += knowledge_lines(c)
@@ -156,7 +156,7 @@ def knowledge_lines(c):
     if c.get('imagery_readings'):
         lines.append('意象的传统读法：' + ' / '.join(f"{x['imagery']}——{x['reading']}（{BASIS.get(x['basis'], x['basis'])}）" for x in c['imagery_readings']))
     if c.get('correspondence'):
-        lines.append(f"对应（黄金黎明体系）：{c['correspondence']}")
+        lines.append(f"{c.get('correspondence_label', '对应（黄金黎明体系）')}：{c['correspondence']}")
     if c.get('archetype'):
         lines.append(f"传统画面说明：{c['archetype']}")
     if c.get('waite_divinatory'):
