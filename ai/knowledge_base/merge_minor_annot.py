@@ -26,6 +26,15 @@ def load():
             if line.strip():
                 r = json.loads(line)
                 rows[r['card_id']] = r
+    # 改动意象「我们画面的说法」（minor_annot/ours/，2026-12-10 决定：提示词里改动的意象用我们画面的说法）
+    for f in sorted(glob.glob(os.path.join(HERE, 'minor_annot', 'ours', 'out_*.jsonl'))):
+        for line in open(f, encoding='utf-8'):
+            if line.strip():
+                o = json.loads(line)
+                cid, rws = o['key'].split('#', 1)
+                for t in rows[cid]['compare']['traditional']:
+                    if t['rws'] == rws:
+                        t['zh_ours'] = o['zh_ours']
     return rows
 
 
@@ -69,6 +78,8 @@ def check(cid, r):
             errs.append(f'{t["rws"]} 的 symbol_ref {t["symbol_ref"]} 不在 visual_symbols 里')
         if t.get('status') == 'altered' and not t.get('note'):
             warns.append(f'{t["rws"]} 是 altered 但没写 note')
+        if t.get('status') == 'altered' and not t.get('zh_ours'):
+            errs.append(f'{t["rws"]} 是 altered 但没有 zh_ours（我们画面的说法）')
     for s in syms:
         if s.get('rws_ref') and s['rws_ref'] not in rws_keys:
             errs.append(f'符号 {s["id"]} 的 rws_ref {s["rws_ref"]} 不在 traditional 里')
@@ -116,7 +127,7 @@ def main():
     cmp_path = os.path.join(HERE, 'imagery_compare_minor.json')
     out = {
         '$comment': ('56 张小牌：韦特传统意象与我们实际牌面的对照（子代理看图标注、独立审查，待人工核对）。'
-                     'traditional.status：present 一致 / altered 有改动 / absent 画面没有；basis：waite_text 出自韦特 1911 原文，'
+                     'traditional.status：present 一致 / altered 有改动（zh_ours 是照我们画面写的说法，提示词里用它）/ absent 画面没有；basis：waite_text 出自韦特 1911 原文，'
                      'smith_image 为原文没写的 Smith 原画通行意象。style_removed：哥特与风格化夜晚元素，不进入 AI 数据。'
                      'naiwa_kept：传统没有、我们多出的其它元素，按大牌的决定（2026-11-27）作为奶蛙版特有象征保留，与传统意象分开。'
                      '标注说明见 MINOR_ANNOT_BRIEF.md。'),

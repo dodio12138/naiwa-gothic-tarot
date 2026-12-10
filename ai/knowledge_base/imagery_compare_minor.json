@@ -1,5 +1,5 @@
 {
-  "$comment": "56 张小牌：韦特传统意象与我们实际牌面的对照（子代理看图标注、独立审查，待人工核对）。traditional.status：present 一致 / altered 有改动 / absent 画面没有；basis：waite_text 出自韦特 1911 原文，smith_image 为原文没写的 Smith 原画通行意象。style_removed：哥特与风格化夜晚元素，不进入 AI 数据。naiwa_kept：传统没有、我们多出的其它元素，按大牌的决定（2026-11-27）作为奶蛙版特有象征保留，与传统意象分开。标注说明见 MINOR_ANNOT_BRIEF.md。",
+  "$comment": "56 张小牌：韦特传统意象与我们实际牌面的对照（子代理看图标注、独立审查，待人工核对）。traditional.status：present 一致 / altered 有改动（zh_ours 是照我们画面写的说法，提示词里用它）/ absent 画面没有；basis：waite_text 出自韦特 1911 原文，smith_image 为原文没写的 Smith 原画通行意象。style_removed：哥特与风格化夜晚元素，不进入 AI 数据。naiwa_kept：传统没有、我们多出的其它元素，按大牌的决定（2026-11-27）作为奶蛙版特有象征保留，与传统意象分开。标注说明见 MINOR_ANNOT_BRIEF.md。",
   "cards": {
     "wands_01": {
       "traditional": [
@@ -41,7 +41,8 @@
           "status": "altered",
           "symbol_ref": "gothic_castle",
           "basis": "smith_image",
-          "note": "传统也有；我们是大型尖塔哥特城堡，带拱形引水桥"
+          "note": "传统也有；我们是大型尖塔哥特城堡，带拱形引水桥",
+          "zh_ours": "远处山上连着引水拱桥的城堡"
         }
       ],
       "style_removed": [
@@ -87,7 +88,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_with_globe",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统是穿长袍戴帽的男子"
+          "note": "人物由奶蛙代替；传统是穿长袍戴帽的男子",
+          "zh_ours": "站在城垛上、把小地球仪抱在胸前的人"
         },
         {
           "rws": "battlemented_roof",
@@ -111,7 +113,8 @@
           "status": "altered",
           "symbol_ref": "held_wand",
           "basis": "waite_text",
-          "note": "左手握杖一致；但杖底立在平台地面上，没有搭在垛口上"
+          "note": "左手握杖一致；但杖底立在平台地面上，没有搭在垛口上",
+          "zh_ours": "手里握着、杖底立在平台上的权杖"
         },
         {
           "rws": "staff_fixed_in_ring",
@@ -119,7 +122,8 @@
           "status": "altered",
           "symbol_ref": "fixed_wand",
           "basis": "waite_text",
-          "note": "有固定的第二根权杖，但是用金色托架固定在左侧墙上，不是简单的铁环"
+          "note": "有固定的第二根权杖，但是用金色托架固定在左侧墙上，不是简单的铁环",
+          "zh_ours": "用金托架固定在墙上的另一根权杖"
         },
         {
           "rws": "looking_out",
@@ -127,7 +131,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙面朝观者，没有在眺望；海和岸在它身后右侧"
+          "note": "奶蛙面朝观者，没有在眺望；海和岸在它身后右侧",
+          "zh_ours": "站在高处、面朝前方的人"
         },
         {
           "rws": "sea_and_shore",
@@ -189,7 +194,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_back_view",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；背对观者一致，奶蛙头侧向右露出一只眼"
+          "note": "人物由奶蛙代替；背对观者一致，奶蛙头侧向右露出一只眼",
+          "zh_ours": "背对观者、侧头望向海面的人"
         },
         {
           "rws": "cliff_edge",
@@ -283,7 +289,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_bouquets",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统是两个人各举花束，我们只有一个奶蛙，双手各举一束"
+          "note": "人物由奶蛙代替；传统是两个人各举花束，我们只有一个奶蛙，双手各举一束",
+          "zh_ours": "双手各举一束花的人"
         },
         {
           "rws": "manor_house",
@@ -291,7 +298,8 @@
           "status": "altered",
           "symbol_ref": "gothic_manor",
           "basis": "waite_text",
-          "note": "传统也有；传统是小庄园城楼，我们是带尖塔彩窗的大型哥特建筑"
+          "note": "传统也有；传统是小庄园城楼，我们是带尖塔彩窗的大型哥特建筑",
+          "zh_ours": "身后带尖塔和彩窗的大型建筑"
         },
         {
           "rws": "bridge_over_moat",
@@ -345,7 +353,8 @@
           "status": "altered",
           "symbol_ref": "five_naiwas",
           "basis": "waite_text",
-          "note": "人物由五只奶蛙代替，数量一致；传统人物衣着各异，我们五只一模一样"
+          "note": "人物由五只奶蛙代替，数量一致；传统人物衣着各异，我们五只一模一样",
+          "zh_ours": "围成一圈、弓步握杖的五个人"
         },
         {
           "rws": "brandished_staves",
@@ -397,7 +406,8 @@
           "status": "altered",
           "symbol_ref": "laurelled_rider",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；也戴月桂冠、骑马"
+          "note": "人物由奶蛙代替；也戴月桂冠、骑马",
+          "zh_ours": "戴桂冠的骑马人"
         },
         {
           "rws": "staff_with_laurel_crown",
@@ -405,7 +415,8 @@
           "status": "altered",
           "symbol_ref": "laurel_wand",
           "basis": "waite_text",
-          "note": "传统是杖上挂一个月桂花环；我们是杖顶分枝长成月桂环"
+          "note": "传统是杖上挂一个月桂花环；我们是杖顶分枝长成月桂环",
+          "zh_ours": "杖顶分枝弯成月桂环的权杖"
         },
         {
           "rws": "footmen_with_staves",
@@ -413,7 +424,8 @@
           "status": "altered",
           "symbol_ref": "cheering_naiwas",
           "basis": "waite_text",
-          "note": "随从由一群小奶蛙代替，在欢呼、举五根权杖；另有后方模糊人群"
+          "note": "随从由一群小奶蛙代替，在欢呼、举五根权杖；另有后方模糊人群",
+          "zh_ours": "马两侧举杖欢呼的几个人"
         },
         {
           "rws": "horse",
@@ -421,7 +433,8 @@
           "status": "altered",
           "symbol_ref": "white_horse",
           "basis": "smith_image",
-          "note": "白马一致；传统马衣是绿色，我们是暗红金绣"
+          "note": "白马一致；传统马衣是绿色，我们是暗红金绣",
+          "zh_ours": "披暗红马衣的白马"
         }
       ],
       "style_removed": [
@@ -462,7 +475,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_on_summit",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披着暗红披风"
+          "note": "人物由奶蛙代替；披着暗红披风",
+          "zh_ours": "两脚叉开站在岩石顶上的人"
         },
         {
           "rws": "craggy_eminence",
@@ -478,7 +492,8 @@
           "status": "altered",
           "symbol_ref": "held_wand",
           "basis": "waite_text",
-          "note": "传统是挥杖迎击；我们双手斜握横在胸前，更像格挡"
+          "note": "传统是挥杖迎击；我们双手斜握横在胸前，更像格挡",
+          "zh_ours": "双手斜握、横在胸前的权杖"
         },
         {
           "rws": "six_staves_from_below",
@@ -486,7 +501,8 @@
           "status": "altered",
           "symbol_ref": "wands_from_below",
           "basis": "waite_text",
-          "note": "只有 5 根，数量不对；下方没有人，只有杖从岩石四周伸上来"
+          "note": "只有 5 根，数量不对；下方没有人，只有杖从岩石四周伸上来",
+          "zh_ours": "从岩石下方四周斜伸上来的几根权杖"
         }
       ],
       "style_removed": [
@@ -522,7 +538,8 @@
           "status": "altered",
           "symbol_ref": "flying_wands",
           "basis": "waite_text",
-          "note": "只有 7 根，数量不对；传统是斜向下落，我们看起来是朝右上飞，还拖着光焰"
+          "note": "只有 7 根，数量不对；传统是斜向下落，我们看起来是朝右上飞，还拖着光焰",
+          "zh_ours": "拖着光尾、平行向上斜飞的一组权杖"
         },
         {
           "rws": "open_country",
@@ -546,7 +563,8 @@
           "status": "altered",
           "symbol_ref": "hill_castle",
           "basis": "smith_image",
-          "note": "传统是小屋，我们是城堡"
+          "note": "传统是小屋，我们是城堡",
+          "zh_ours": "远处山丘上的城堡"
         }
       ],
       "style_removed": [
@@ -592,7 +610,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_standing",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披破旧深红斗篷、身上有擦痕"
+          "note": "人物由奶蛙代替；披破旧深红斗篷、身上有擦痕",
+          "zh_ours": "披着破旧斗篷、握杖站在岩石上的人"
         },
         {
           "rws": "leaning_on_staff",
@@ -600,7 +619,8 @@
           "status": "altered",
           "symbol_ref": "held_wand",
           "basis": "waite_text",
-          "note": "奶蛙握着杖站立，身体没有明显倚靠在杖上"
+          "note": "奶蛙握着杖站立，身体没有明显倚靠在杖上",
+          "zh_ours": "一手在肩高处握着的竖立权杖"
         },
         {
           "rws": "expectant_look",
@@ -608,7 +628,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙表情平静，眼睛望向右上方，看不出警惕张望"
+          "note": "奶蛙表情平静，眼睛望向右上方，看不出警惕张望",
+          "zh_ours": "平静地望向上方的神情"
         },
         {
           "rws": "eight_staves_palisade",
@@ -616,7 +637,8 @@
           "status": "altered",
           "symbol_ref": "fence_wands",
           "basis": "waite_text",
-          "note": "栅栏只有 7 根（数量不对）；排列整齐、竖立这点一致，杖上都长叶"
+          "note": "栅栏只有 7 根（数量不对）；排列整齐、竖立这点一致，杖上都长叶",
+          "zh_ours": "身后排成栅栏的一排权杖"
         },
         {
           "rws": "bandaged_head",
@@ -624,7 +646,8 @@
           "status": "altered",
           "symbol_ref": "cheek_bandage",
           "basis": "smith_image",
-          "note": "传统是头上缠绷带；我们是脸颊上贴一块创可贴"
+          "note": "传统是头上缠绷带；我们是脸颊上贴一块创可贴",
+          "zh_ours": "脸颊上贴着的一块创可贴"
         },
         {
           "rws": "green_landscape",
@@ -673,7 +696,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_walking",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；有汗珠显出吃力，但身体没有明显弯腰被压垮"
+          "note": "人物由奶蛙代替；有汗珠显出吃力，但身体没有明显弯腰被压垮",
+          "zh_ours": "背着重担侧身迈步、冒着汗的人"
         },
         {
           "rws": "ten_staves",
@@ -681,7 +705,8 @@
           "status": "altered",
           "symbol_ref": "wand_bundle",
           "basis": "waite_text",
-          "note": "看起来多于 10 根（数不清）；传统是双臂抱在身前，我们是用绳捆好背在背后"
+          "note": "看起来多于 10 根（数不清）；传统是双臂抱在身前，我们是用绳捆好背在背后",
+          "zh_ours": "用麻绳捆好、斜背在背上的一大捆权杖"
         },
         {
           "rws": "face_hidden",
@@ -689,7 +714,8 @@
           "status": "altered",
           "symbol_ref": "sweat_face",
           "basis": "smith_image",
-          "note": "传统人物低头、脸被杖挡住；我们的脸露在外，抬眼望向村庄"
+          "note": "传统人物低头、脸被杖挡住；我们的脸露在外，抬眼望向村庄",
+          "zh_ours": "露出脸、挂着汗珠望向村庄的人"
         },
         {
           "rws": "town_ahead",
@@ -753,7 +779,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_holding_wand",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；站在废墟石阶上双手握杖"
+          "note": "人物由奶蛙代替；站在废墟石阶上双手握杖",
+          "zh_ours": "站在石阶上双手握杖的人"
         },
         {
           "rws": "proclamation",
@@ -777,7 +804,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "smith_image",
-          "note": "传统人物仰看杖顶；奶蛙眼睛大致看前方，没有明显在看杖"
+          "note": "传统人物仰看杖顶；奶蛙眼睛大致看前方，没有明显在看杖",
+          "zh_ours": "握着发芽权杖、目光朝前的人"
         },
         {
           "rws": "feathered_hat",
@@ -793,7 +821,8 @@
           "status": "altered",
           "symbol_ref": "red_cape",
           "basis": "smith_image",
-          "note": "有外衣，但我们是绣金叶藤蔓的深红短斗篷，看不到火蜥蜴"
+          "note": "有外衣，但我们是绣金叶藤蔓的深红短斗篷，看不到火蜥蜴",
+          "zh_ours": "胸前别着金扣的深红短斗篷"
         },
         {
           "rws": "desert",
@@ -855,7 +884,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_rider",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；表情平静，正对画面"
+          "note": "人物由奶蛙代替；表情平静，正对画面",
+          "zh_ours": "正对画面、举杖骑马的人"
         },
         {
           "rws": "rearing_horse",
@@ -871,7 +901,8 @@
           "status": "altered",
           "symbol_ref": "raised_wand",
           "basis": "waite_text",
-          "note": "杖长中等、高举，长叶，杖尖发光"
+          "note": "杖长中等、高举，长叶，杖尖发光",
+          "zh_ours": "高举斜指上方、长着嫩叶的权杖"
         },
         {
           "rws": "armor",
@@ -887,7 +918,8 @@
           "status": "altered",
           "symbol_ref": "desert_hills",
           "basis": "waite_text",
-          "note": "没有金字塔；远处只有淡淡的沙丘山影，周围是石拱废墟"
+          "note": "没有金字塔；远处只有淡淡的沙丘山影，周围是石拱废墟",
+          "zh_ours": "远处淡淡的沙丘和山影"
         },
         {
           "rws": "salamander_tunic",
@@ -952,7 +984,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_queen",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；戴红宝石金冠、披金色火蜥蜴纹斗篷"
+          "note": "人物由奶蛙代替；戴红宝石金冠、披金色火蜥蜴纹斗篷",
+          "zh_ours": "戴冠端坐在王座上的人"
         },
         {
           "rws": "wand_in_leaf",
@@ -984,7 +1017,8 @@
           "status": "altered",
           "symbol_ref": "lion_throne",
           "basis": "smith_image",
-          "note": "我们只有两侧扶手的狮头，椅背上没有狮子"
+          "note": "我们只有两侧扶手的狮头，椅背上没有狮子",
+          "zh_ours": "扶手雕着狮头的王座"
         },
         {
           "rws": "black_cat",
@@ -1000,7 +1034,8 @@
           "status": "altered",
           "symbol_ref": "sunflowers",
           "basis": "smith_image",
-          "note": "传统在王座上；我们长在前景两侧"
+          "note": "传统在王座上；我们长在前景两侧",
+          "zh_ours": "前景两侧的一丛丛向日葵"
         }
       ],
       "style_removed": [
@@ -1051,7 +1086,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_king",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；端坐、一手扶狮头"
+          "note": "人物由奶蛙代替；端坐、一手扶狮头",
+          "zh_ours": "端坐王座、一手搭着狮头的人"
         },
         {
           "rws": "flowering_wand",
@@ -1059,7 +1095,8 @@
           "status": "altered",
           "symbol_ref": "flowering_wand",
           "basis": "waite_text",
-          "note": "开 4 朵白花；传统是举起，我们是竖握在身侧，没有高举"
+          "note": "开 4 朵白花；传统是举起，我们是竖握在身侧，没有高举",
+          "zh_ours": "竖握在身侧、开着白花的权杖"
         },
         {
           "rws": "crown",
@@ -1083,7 +1120,8 @@
           "status": "altered",
           "symbol_ref": "lion_armrests",
           "basis": "waite_text",
-          "note": "狮子在两侧扶手而不是椅背；椅背刻的是火蜥蜴"
+          "note": "狮子在两侧扶手而不是椅背；椅背刻的是火蜥蜴",
+          "zh_ours": "王座两侧扶手上的狮头"
         },
         {
           "rws": "salamander",
@@ -1150,7 +1188,8 @@
           "status": "altered",
           "symbol_ref": "hand_from_cloud",
           "basis": "waite_text",
-          "note": "传统是从云中伸出的手掌托杯；我们的手从白金色衣袖伸出，衣袖半隐在亮云中，手指托着杯沿"
+          "note": "传统是从云中伸出的手掌托杯；我们的手从白金色衣袖伸出，衣袖半隐在亮云中，手指托着杯沿",
+          "zh_ours": "从云中衣袖里伸出、托着杯沿的手"
         },
         {
           "rws": "cup",
@@ -1166,7 +1205,8 @@
           "status": "altered",
           "symbol_ref": "five_streams",
           "basis": "waite_text",
-          "note": "我们是五道水流"
+          "note": "我们是五道水流",
+          "zh_ours": "杯中流出的五道水流"
         },
         {
           "rws": "water_lilies",
@@ -1241,7 +1281,8 @@
           "status": "altered",
           "symbol_ref": "two_naiwa_pledging",
           "basis": "waite_text",
-          "note": "人物由两只奶蛙代替，外形一样，没有男女之分；都站在水边石上"
+          "note": "人物由两只奶蛙代替，外形一样，没有男女之分；都站在水边石上",
+          "zh_ours": "水边石上面对面站着的两个人"
         },
         {
           "rws": "exchanging_cups",
@@ -1257,7 +1298,8 @@
           "status": "altered",
           "symbol_ref": "twisted_ribbons",
           "basis": "waite_text",
-          "note": "我们只有两条交缠的发光丝带，没有杖身和蛇"
+          "note": "我们只有两条交缠的发光丝带，没有杖身和蛇",
+          "zh_ours": "两杯上方交缠成螺旋的发光丝带"
         },
         {
           "rws": "winged_lion_head",
@@ -1322,7 +1364,8 @@
           "status": "altered",
           "symbol_ref": "three_naiwa",
           "basis": "waite_text",
-          "note": "人物由三只奶蛙代替，没有长袍和花环"
+          "note": "人物由三只奶蛙代替，没有长袍和花环",
+          "zh_ours": "前二后一站在一起的三个人"
         },
         {
           "rws": "raised_cups",
@@ -1346,7 +1389,8 @@
           "status": "altered",
           "symbol_ref": "three_naiwa",
           "basis": "smith_image",
-          "note": "三只奶蛙站着围在一起，没有跳舞动作"
+          "note": "三只奶蛙站着围在一起，没有跳舞动作",
+          "zh_ours": "三个人站着围在一起"
         },
         {
           "rws": "flower_wreaths",
@@ -1413,7 +1457,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_arms_folded",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；同样坐在树下、双臂抱胸，但腿向前伸，背靠树干"
+          "note": "人物由奶蛙代替；同样坐在树下、双臂抱胸，但腿向前伸，背靠树干",
+          "zh_ours": "背靠树干、伸腿抱臂坐着的人"
         },
         {
           "rws": "three_cups",
@@ -1445,7 +1490,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_arms_folded",
           "basis": "waite_text",
-          "note": "奶蛙表情平静、直视前方，看不出不满"
+          "note": "奶蛙表情平静、直视前方，看不出不满",
+          "zh_ours": "抱臂直视前方的平静神情"
         },
         {
           "rws": "arms_folded",
@@ -1504,7 +1550,8 @@
           "status": "altered",
           "symbol_ref": "hooded_cloak",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；斗篷为深灰带金色刺绣、别黑玫瑰，传统是一身黑斗篷、低头垂肩"
+          "note": "人物由奶蛙代替；斗篷为深灰带金色刺绣、别黑玫瑰，传统是一身黑斗篷、低头垂肩",
+          "zh_ours": "披深灰兜帽斗篷、双手垂下的人"
         },
         {
           "rws": "three_spilled_cups",
@@ -1520,7 +1567,8 @@
           "status": "altered",
           "symbol_ref": "standing_cups",
           "basis": "waite_text",
-          "note": "数量一致；传统在人物身后，我们在奶蛙右侧河边石上"
+          "note": "数量一致；传统在人物身后，我们在奶蛙右侧河边石上",
+          "zh_ours": "立在河边青苔大石上的两只杯"
         },
         {
           "rws": "looking_at_spilled",
@@ -1528,7 +1576,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙视线朝右下，和倒杯所在方向一致，但分不清是看倒杯还是立杯；表情带淡笑，头没有低下，没有传统的哀伤垂肩姿态"
+          "note": "奶蛙视线朝右下，和倒杯所在方向一致，但分不清是看倒杯还是立杯；表情带淡笑，头没有低下，没有传统的哀伤垂肩姿态",
+          "zh_ours": "视线朝向倒杯一侧、带淡笑的人"
         },
         {
           "rws": "bridge",
@@ -1544,7 +1593,8 @@
           "status": "altered",
           "symbol_ref": "gothic_castle",
           "basis": "waite_text",
-          "note": "传统也有；传统是一座小城楼，我们是山上的大型哥特城堡带废墟拱廊，风格化明显"
+          "note": "传统也有；传统是一座小城楼，我们是山上的大型哥特城堡带废墟拱廊，风格化明显",
+          "zh_ours": "远处山上的城堡与残破拱廊"
         },
         {
           "rws": "river",
@@ -1593,7 +1643,8 @@
           "status": "altered",
           "symbol_ref": "small_naiwa_giving",
           "basis": "waite_text",
-          "note": "人物由两只奶蛙代替，一小一大，大的不像孩子"
+          "note": "人物由两只奶蛙代替，一小一大，大的不像孩子",
+          "zh_ours": "一小一大的两个人"
         },
         {
           "rws": "old_garden",
@@ -1625,7 +1676,8 @@
           "status": "altered",
           "symbol_ref": "big_naiwa_receiving",
           "basis": "smith_image",
-          "note": "接的一方是一只更大的奶蛙"
+          "note": "接的一方是一只更大的奶蛙",
+          "zh_ours": "伸手要接花杯、个子较大的人"
         },
         {
           "rws": "old_buildings",
@@ -1633,7 +1685,8 @@
           "status": "altered",
           "symbol_ref": "gothic_castle",
           "basis": "smith_image",
-          "note": "传统是村舍式的旧房屋，我们是哥特城堡"
+          "note": "传统是村舍式的旧房屋，我们是哥特城堡",
+          "zh_ours": "背后尖塔林立的城堡"
         },
         {
           "rws": "walking_guard",
@@ -1692,7 +1745,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_from_behind",
           "basis": "smith_image",
-          "note": "人物由奶蛙代替；同样背对观者，但不是黑色剪影，站在湖边岩石上"
+          "note": "人物由奶蛙代替；同样背对观者，但不是黑色剪影，站在湖边岩石上",
+          "zh_ours": "背对观者、站在湖边仰望杯子的人"
         },
         {
           "rws": "cups_on_clouds",
@@ -1820,7 +1874,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_walking_away",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；同样背身走开，头侧向右"
+          "note": "人物由奶蛙代替；同样背身走开，头侧向右",
+          "zh_ours": "背对杯子、沿石径走开的人"
         },
         {
           "rws": "dejected_aspect",
@@ -1828,7 +1883,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_walking_away",
           "basis": "waite_text",
-          "note": "奶蛙表情平静，看不出沮丧"
+          "note": "奶蛙表情平静，看不出沮丧",
+          "zh_ours": "走开时平静的神情"
         },
         {
           "rws": "stacked_cups",
@@ -1836,7 +1892,8 @@
           "status": "altered",
           "symbol_ref": "eight_cups",
           "basis": "smith_image",
-          "note": "数量一致；我们是两排各四只，整齐没有缺口"
+          "note": "数量一致；我们是两排各四只，整齐没有缺口",
+          "zh_ours": "岩石上整齐排成两排的八只杯"
         },
         {
           "rws": "red_cloak",
@@ -1844,7 +1901,8 @@
           "status": "altered",
           "symbol_ref": "short_cape",
           "basis": "smith_image",
-          "note": "我们是深紫近黑的短斗篷，带金色刺绣"
+          "note": "我们是深紫近黑的短斗篷，带金色刺绣",
+          "zh_ours": "向后飘的深紫破边短斗篷"
         },
         {
           "rws": "staff",
@@ -1860,7 +1918,8 @@
           "status": "altered",
           "symbol_ref": "eclipse_moon",
           "basis": "smith_image",
-          "note": "传统也有；传统是带人脸的月亮叠着日食，我们是被黑影遮住只剩一弯亮边的月亮，没有人脸"
+          "note": "传统也有；传统是带人脸的月亮叠着日食，我们是被黑影遮住只剩一弯亮边的月亮，没有人脸",
+          "zh_ours": "被黑影遮住、只剩一弯亮边的月亮"
         },
         {
           "rws": "mountains",
@@ -1927,7 +1986,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_seated",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；没有穿衣，坐在雕花木长椅上"
+          "note": "人物由奶蛙代替；没有穿衣，坐在雕花木长椅上",
+          "zh_ours": "放松后靠、坐在长椅上的人"
         },
         {
           "rws": "contented_expression",
@@ -1935,7 +1995,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_face",
           "basis": "waite_text",
-          "note": "传统人物一脸满足；奶蛙嘴是平线、直视前方，看不出明显满足"
+          "note": "传统人物一脸满足；奶蛙嘴是平线、直视前方，看不出明显满足",
+          "zh_ours": "直视前方、嘴角平直的平静神情"
         },
         {
           "rws": "arms_crossed",
@@ -1943,7 +2004,8 @@
           "status": "altered",
           "symbol_ref": "hands_on_belly",
           "basis": "smith_image",
-          "note": "我们是双手交叠放在肚子上"
+          "note": "我们是双手交叠放在肚子上",
+          "zh_ours": "双手交叠放在肚子上"
         },
         {
           "rws": "nine_cups",
@@ -1959,7 +2021,8 @@
           "status": "altered",
           "symbol_ref": "curved_table",
           "basis": "waite_text",
-          "note": "弧形一致；传统在人物身后，我们在奶蛙面前"
+          "note": "弧形一致；传统在人物身后，我们在奶蛙面前",
+          "zh_ours": "面前铺着桌布的弧形长桌"
         },
         {
           "rws": "blue_cloth",
@@ -1975,7 +2038,8 @@
           "status": "altered",
           "symbol_ref": "carved_settee",
           "basis": "smith_image",
-          "note": "传统是简单木凳，我们是雕花长椅加锦缎坐垫"
+          "note": "传统是简单木凳，我们是雕花长椅加锦缎坐垫",
+          "zh_ours": "铺着坐垫的雕花木长椅"
         },
         {
           "rws": "red_cap",
@@ -2047,7 +2111,8 @@
           "status": "altered",
           "symbol_ref": "big_naiwa_pair",
           "basis": "waite_text",
-          "note": "人物由两只大奶蛙代替，看不出男女"
+          "note": "人物由两只大奶蛙代替，看不出男女",
+          "zh_ours": "分站两边的两个大人"
         },
         {
           "rws": "arm_around",
@@ -2063,7 +2128,8 @@
           "status": "altered",
           "symbol_ref": "big_naiwa_pair",
           "basis": "waite_text",
-          "note": "传统各举一臂，我们两只都高举双手"
+          "note": "传统各举一臂，我们两只都高举双手",
+          "zh_ours": "两人都高举双手、手掌张开"
         },
         {
           "rws": "beholding_rainbow",
@@ -2071,7 +2137,8 @@
           "status": "altered",
           "symbol_ref": "faces_forward",
           "basis": "waite_text",
-          "note": "奶蛙脸朝前方，没有抬头看彩虹；表情是平嘴，看不出惊叹"
+          "note": "奶蛙脸朝前方，没有抬头看彩虹；表情是平嘴，看不出惊叹",
+          "zh_ours": "面朝前方、神情平静的两个人"
         },
         {
           "rws": "dancing_children",
@@ -2079,7 +2146,8 @@
           "status": "altered",
           "symbol_ref": "dancing_little_ones",
           "basis": "waite_text",
-          "note": "由两只小奶蛙代替，手拉手抬腿跳舞，一致"
+          "note": "由两只小奶蛙代替，手拉手抬腿跳舞，一致",
+          "zh_ours": "手拉手抬腿跳舞的两个孩子"
         },
         {
           "rws": "home_scene",
@@ -2149,7 +2217,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_page",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统穿带莲花纹的短袍，我们是绣百合的灰蓝斗篷"
+          "note": "人物由奶蛙代替；传统穿带莲花纹的短袍，我们是绣百合的灰蓝斗篷",
+          "zh_ours": "披灰蓝斗篷、站在礁石上的侍从"
         },
         {
           "rws": "cup_in_hand",
@@ -2173,7 +2242,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "传统侍从专注地看着鱼；奶蛙脸朝前、大致看向观者，没有看鱼，表情平静"
+          "note": "传统侍从专注地看着鱼；奶蛙脸朝前、大致看向观者，没有看鱼，表情平静",
+          "zh_ours": "举着杯、目光朝向观者的人"
         },
         {
           "rws": "hat_with_scarf",
@@ -2181,7 +2251,8 @@
           "status": "altered",
           "symbol_ref": "lily_cap",
           "basis": "smith_image",
-          "note": "传统软帽垂长巾，我们是软帽插百合、垂缎带"
+          "note": "传统软帽垂长巾，我们是软帽插百合、垂缎带",
+          "zh_ours": "插着百合、垂下缎带的软帽"
         },
         {
           "rws": "sea",
@@ -2235,7 +2306,8 @@
           "status": "altered",
           "symbol_ref": "armored_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；银甲加绣百合斗篷"
+          "note": "人物由奶蛙代替；银甲加绣百合斗篷",
+          "zh_ours": "穿银甲、披灰蓝斗篷的骑士"
         },
         {
           "rws": "winged_helmet",
@@ -2259,7 +2331,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "安静缓行、不好战一致；奶蛙只是平静直视前方，看不出做梦、出神的感觉"
+          "note": "安静缓行、不好战一致；奶蛙只是平静直视前方，看不出做梦、出神的感觉",
+          "zh_ours": "平静直视前方、不好战的骑士"
         },
         {
           "rws": "cup_held_out",
@@ -2267,7 +2340,8 @@
           "status": "altered",
           "symbol_ref": "held_cup",
           "basis": "smith_image",
-          "note": "传统单手向前伸出杯，我们双手捧在胸前"
+          "note": "传统单手向前伸出杯，我们双手捧在胸前",
+          "zh_ours": "双手捧在胸前的杯"
         },
         {
           "rws": "fish_tunic",
@@ -2322,7 +2396,8 @@
           "status": "altered",
           "symbol_ref": "queen_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；珍珠小冠、海蓝绣百合斗篷"
+          "note": "人物由奶蛙代替；珍珠小冠、海蓝绣百合斗篷",
+          "zh_ours": "戴小冠、披海蓝斗篷坐在王座上的人"
         },
         {
           "rws": "covered_cup",
@@ -2330,7 +2405,8 @@
           "status": "altered",
           "symbol_ref": "lidded_cup",
           "basis": "smith_image",
-          "note": "传统杯盖合着，我们杯盖被掀开，杯里有发光的水"
+          "note": "传统杯盖合着，我们杯盖被掀开，杯里有发光的水",
+          "zh_ours": "杯盖被掀开、盛着发光的水的带盖圣杯"
         },
         {
           "rws": "gazing_at_cup",
@@ -2338,7 +2414,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙直视前方，没有看杯"
+          "note": "奶蛙直视前方，没有看杯",
+          "zh_ours": "捧着杯却直视前方的人"
         },
         {
           "rws": "carved_throne",
@@ -2346,7 +2423,8 @@
           "status": "altered",
           "symbol_ref": "shell_throne",
           "basis": "smith_image",
-          "note": "传统雕小水精，我们是扇贝靠背、海马和海星"
+          "note": "传统雕小水精，我们是扇贝靠背、海马和海星",
+          "zh_ours": "扇贝靠背、刻着海马和海星的王座"
         },
         {
           "rws": "throne_on_shore",
@@ -2370,7 +2448,8 @@
           "status": "altered",
           "symbol_ref": "rocks_shells",
           "basis": "smith_image",
-          "note": "是深色礁石和贝壳，不是卵石"
+          "note": "是深色礁石和贝壳，不是卵石",
+          "zh_ours": "脚边的深色礁石、浅水和贝壳"
         }
       ],
       "style_removed": [
@@ -2421,7 +2500,8 @@
           "status": "altered",
           "symbol_ref": "king_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；金冠、深蓝斗篷"
+          "note": "人物由奶蛙代替；金冠、深蓝斗篷",
+          "zh_ours": "戴金冠、披深蓝斗篷的国王"
         },
         {
           "rws": "short_sceptre",
@@ -2461,7 +2541,8 @@
           "status": "altered",
           "symbol_ref": "leaping_fish",
           "basis": "waite_text",
-          "note": "是一条银鱼，不是海豚；在画面左侧，与船相对"
+          "note": "是一条银鱼，不是海豚；在画面左侧，与船相对",
+          "zh_ours": "从浪里跃起的一条银鱼"
         },
         {
           "rws": "calm_king",
@@ -2523,7 +2604,8 @@
           "status": "altered",
           "symbol_ref": "silver_sword",
           "basis": "waite_text",
-          "note": "传统剑尖朝上；我们主剑身朝下，拳头上方另有一截尖刃，结构看起来两头有尖"
+          "note": "传统剑尖朝上；我们主剑身朝下，拳头上方另有一截尖刃，结构看起来两头有尖",
+          "zh_ours": "握在手中、长剑身朝下的剑"
         },
         {
           "rws": "crown_on_point",
@@ -2531,7 +2613,8 @@
           "status": "altered",
           "symbol_ref": "laurel_wreath",
           "basis": "waite_text",
-          "note": "传统是一顶王冠套在朝上的剑尖；我们是一圈金色桂叶环，套在拳头上方那截尖刃上"
+          "note": "传统是一顶王冠套在朝上的剑尖；我们是一圈金色桂叶环，套在拳头上方那截尖刃上",
+          "zh_ours": "套在拳头上方尖刃上的桂叶环"
         },
         {
           "rws": "olive_palm_branches",
@@ -2606,7 +2689,8 @@
           "status": "altered",
           "symbol_ref": "closed_eyes",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；没有蒙眼布，只是闭着眼"
+          "note": "人物由奶蛙代替；没有蒙眼布，只是闭着眼",
+          "zh_ours": "闭着双眼的人"
         },
         {
           "rws": "seated_figure",
@@ -2614,7 +2698,8 @@
           "status": "altered",
           "symbol_ref": "stone_bench",
           "basis": "smith_image",
-          "note": "人物由奶蛙代替；坐姿一致，没有白袍"
+          "note": "人物由奶蛙代替；坐姿一致，没有白袍",
+          "zh_ours": "坐在石凳上的人"
         },
         {
           "rws": "two_swords_crossed",
@@ -2622,7 +2707,8 @@
           "status": "altered",
           "symbol_ref": "crossed_swords",
           "basis": "waite_text",
-          "note": "传统两把剑扛在肩上竖着朝上；我们两把剑在胸前交叉成 X，剑尖斜指左上右上，没有靠在肩上"
+          "note": "传统两把剑扛在肩上竖着朝上；我们两把剑在胸前交叉成 X，剑尖斜指左上右上，没有靠在肩上",
+          "zh_ours": "在胸前交叉成X形的两把剑"
         },
         {
           "rws": "arms_crossed",
@@ -2630,7 +2716,8 @@
           "status": "altered",
           "symbol_ref": "hands_on_hilts",
           "basis": "smith_image",
-          "note": "传统双臂交叉；我们两只手各握一柄放在胸腹前，手臂不交叉，交叉的是剑身"
+          "note": "传统双臂交叉；我们两只手各握一柄放在胸腹前，手臂不交叉，交叉的是剑身",
+          "zh_ours": "两手各握剑柄放在胸前"
         },
         {
           "rws": "stone_bench",
@@ -2703,7 +2790,8 @@
           "status": "altered",
           "symbol_ref": "pierced_heart",
           "basis": "waite_text",
-          "note": "传统是一颗光滑的红心；我们是暗红色、带鳞纹和裂纹的石雕感心"
+          "note": "传统是一颗光滑的红心；我们是暗红色、带鳞纹和裂纹的石雕感心",
+          "zh_ours": "被刺穿、布满裂纹的暗红石心"
         },
         {
           "rws": "three_swords",
@@ -2773,7 +2861,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_resting",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统是穿盔甲、合掌的石像，我们是闭眼睡着的奶蛙，头枕靠垫，毯子铺在石凳头上，没有盖在身上"
+          "note": "人物由奶蛙代替；传统是穿盔甲、合掌的石像，我们是闭眼睡着的奶蛙，头枕靠垫，毯子铺在石凳头上，没有盖在身上",
+          "zh_ours": "闭眼躺在石凳上安睡的人"
         },
         {
           "rws": "praying_hands",
@@ -2781,7 +2870,8 @@
           "status": "altered",
           "symbol_ref": "hands_on_belly",
           "basis": "waite_text",
-          "note": "传统双手合掌在胸前；我们一只手搭肚子、一只手放胸前"
+          "note": "传统双手合掌在胸前；我们一只手搭肚子、一只手放胸前",
+          "zh_ours": "一手搭腹、一手放胸前的姿势"
         },
         {
           "rws": "tomb",
@@ -2789,7 +2879,8 @@
           "status": "altered",
           "symbol_ref": "stone_bench",
           "basis": "waite_text",
-          "note": "传统是石棺；我们是带哥特雕纹的长石凳"
+          "note": "传统是石棺；我们是带哥特雕纹的长石凳",
+          "zh_ours": "侧面带雕花的长石凳"
         },
         {
           "rws": "three_swords_hanging",
@@ -2813,7 +2904,8 @@
           "status": "altered",
           "symbol_ref": "tracery_window",
           "basis": "smith_image",
-          "note": "窗户在左上，但玻璃透明，没有彩色玻璃画"
+          "note": "窗户在左上，但玻璃透明，没有彩色玻璃画",
+          "zh_ours": "透明菱格玻璃的高大尖窗"
         }
       ],
       "style_removed": [
@@ -2864,7 +2956,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_face",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；表情平淡，看不出轻蔑或得意"
+          "note": "人物由奶蛙代替；表情平淡，看不出轻蔑或得意",
+          "zh_ours": "神情平淡、望向那两人的得胜者"
         },
         {
           "rws": "two_retreating_figures",
@@ -2888,7 +2981,8 @@
           "status": "altered",
           "symbol_ref": "held_swords",
           "basis": "waite_text",
-          "note": "传统两把扛在左肩、一把单手拿着剑尖朝地；我们三把一起用双手斜抱在胸前"
+          "note": "传统两把扛在左肩、一把单手拿着剑尖朝地；我们三把一起用双手斜抱在胸前",
+          "zh_ours": "双手斜抱在胸前的三把剑"
         },
         {
           "rws": "water",
@@ -2950,7 +3044,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_punting",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；撑篙姿势一致，站在船尾"
+          "note": "人物由奶蛙代替；撑篙姿势一致，站在船尾",
+          "zh_ours": "站在船尾撑篙的人"
         },
         {
           "rws": "punt",
@@ -2982,7 +3077,8 @@
           "status": "altered",
           "symbol_ref": "upright_swords",
           "basis": "smith_image",
-          "note": "只有 5 把（数量不对）；竖立排列一致"
+          "note": "只有 5 把（数量不对）；竖立排列一致",
+          "zh_ours": "竖立在船中间的一排剑"
         },
         {
           "rws": "far_shore",
@@ -2990,7 +3086,8 @@
           "status": "altered",
           "symbol_ref": "far_shore_castle",
           "basis": "waite_text",
-          "note": "传统也有对岸；我们的对岸上是哥特城堡"
+          "note": "传统也有对岸；我们的对岸上是哥特城堡",
+          "zh_ours": "雾中有城堡与废墟的对岸"
         },
         {
           "rws": "rough_and_smooth_water",
@@ -3054,7 +3151,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_striding",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；迈大步快走，看不出踮脚"
+          "note": "人物由奶蛙代替；迈大步快走，看不出踮脚",
+          "zh_ours": "抱着五把剑大步走开的人"
         },
         {
           "rws": "five_swords_carried",
@@ -3086,7 +3184,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "smith_image",
-          "note": "传统回头望向营地；我们身体往右走、脸朝左前方营地一侧，没有明显扭头回望"
+          "note": "传统回头望向营地；我们身体往右走、脸朝左前方营地一侧，没有明显扭头回望",
+          "zh_ours": "边走边望向营地一侧的脸"
         },
         {
           "rws": "camp_figures",
@@ -3145,7 +3244,8 @@
           "status": "altered",
           "symbol_ref": "loose_ribbons",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统是被布条紧紧捆住上身和双臂，我们只是几圈松垮的白纱丝带，双手是自由的"
+          "note": "人物由奶蛙代替；传统是被布条紧紧捆住上身和双臂，我们只是几圈松垮的白纱丝带，双手是自由的",
+          "zh_ours": "身上松松缠着白纱、双手自由的人"
         },
         {
           "rws": "blindfold",
@@ -3161,7 +3261,8 @@
           "status": "altered",
           "symbol_ref": "planted_swords",
           "basis": "waite_text",
-          "note": "只有 7 把（数量不对）；都竖插在地上，左四右三，前方空着"
+          "note": "只有 7 把（数量不对）；都竖插在地上，左四右三，前方空着",
+          "zh_ours": "竖插在身边两侧泥地里的剑"
         },
         {
           "rws": "castle_on_cliff",
@@ -3169,7 +3270,8 @@
           "status": "altered",
           "symbol_ref": "gothic_castle",
           "basis": "smith_image",
-          "note": "传统也有；我们是大型哥特城堡，带引水拱桥和瀑布"
+          "note": "传统也有；我们是大型哥特城堡，带引水拱桥和瀑布",
+          "zh_ours": "雾中山顶连着引水拱桥的城堡"
         },
         {
           "rws": "boggy_ground",
@@ -3218,7 +3320,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_in_bed",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；坐起姿势一致"
+          "note": "人物由奶蛙代替；坐起姿势一致",
+          "zh_ours": "在床上坐起的人"
         },
         {
           "rws": "face_in_hands",
@@ -3226,7 +3329,8 @@
           "status": "altered",
           "symbol_ref": "hands_on_cheeks",
           "basis": "waite_text",
-          "note": "传统是双手捂住脸埋头；我们双手只贴在两颊，脸露在外，睁眼直视前方，更像惊恐而不是哭泣"
+          "note": "传统是双手捂住脸埋头；我们双手只贴在两颊，脸露在外，睁眼直视前方，更像惊恐而不是哭泣",
+          "zh_ours": "双手贴着脸颊、睁着眼坐在床上的人"
         },
         {
           "rws": "nine_swords",
@@ -3234,7 +3338,8 @@
           "status": "altered",
           "symbol_ref": "wall_swords",
           "basis": "waite_text",
-          "note": "只有 8 把（数量不对）；传统是悬在空中黑背景前，我们是挂在墙上，都水平排列"
+          "note": "只有 8 把（数量不对）；传统是悬在空中黑背景前，我们是挂在墙上，都水平排列",
+          "zh_ours": "墙上横挂的一排剑"
         },
         {
           "rws": "dark_background",
@@ -3242,7 +3347,8 @@
           "status": "altered",
           "symbol_ref": "stone_chamber",
           "basis": "smith_image",
-          "note": "传统是纯黑背景；我们是夜里的深色石室"
+          "note": "传统是纯黑背景；我们是夜里的深色石室",
+          "zh_ours": "夜里有裂纹的深色石墙"
         },
         {
           "rws": "bed",
@@ -3258,7 +3364,8 @@
           "status": "altered",
           "symbol_ref": "rose_thorn_quilt",
           "basis": "smith_image",
-          "note": "有花纹被子，但是黑玫瑰与金荆棘图案，没有星座符号；黑玫瑰部分属风格化"
+          "note": "有花纹被子，但是黑玫瑰与金荆棘图案，没有星座符号；黑玫瑰部分属风格化",
+          "zh_ours": "织着荆棘图案的被子"
         },
         {
           "rws": "carved_bed_panel",
@@ -3317,7 +3424,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_lying",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；俯卧一致，但奶蛙没有受伤，侧脸贴地、睁着眼像在歇息"
+          "note": "人物由奶蛙代替；俯卧一致，但奶蛙没有受伤，侧脸贴地、睁着眼像在歇息",
+          "zh_ours": "侧脸贴地趴在石滩上的人"
         },
         {
           "rws": "ten_swords_in_back",
@@ -3325,7 +3433,8 @@
           "status": "altered",
           "symbol_ref": "row_of_swords",
           "basis": "waite_text",
-          "note": "数量一致；传统十把剑都刺在人物背上，我们是在奶蛙身后插成一排，完全没有刺到奶蛙"
+          "note": "数量一致；传统十把剑都刺在人物背上，我们是在奶蛙身后插成一排，完全没有刺到奶蛙",
+          "zh_ours": "身后竖插成一排的十把剑"
         },
         {
           "rws": "black_sky",
@@ -3333,7 +3442,8 @@
           "status": "altered",
           "symbol_ref": "dark_clouds",
           "basis": "smith_image",
-          "note": "传统是一片纯黑天空；我们是翻涌的乌云"
+          "note": "传统是一片纯黑天空；我们是翻涌的乌云",
+          "zh_ours": "翻涌的乌云天空"
         },
         {
           "rws": "dawn_horizon",
@@ -3414,7 +3524,8 @@
           "status": "altered",
           "symbol_ref": "standing_on_rock",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统在快步行走，我们是站定在岩石上"
+          "note": "人物由奶蛙代替；传统在快步行走，我们是站定在岩石上",
+          "zh_ours": "站定在岩石上的人"
         },
         {
           "rws": "sword_upright_both_hands",
@@ -3422,7 +3533,8 @@
           "status": "altered",
           "symbol_ref": "held_sword",
           "basis": "waite_text",
-          "note": "双手握一致；剑身斜向右上，不是笔直竖起"
+          "note": "双手握一致；剑身斜向右上，不是笔直竖起",
+          "zh_ours": "双手握在胸前、斜指上方的剑"
         },
         {
           "rws": "rugged_land",
@@ -3430,7 +3542,8 @@
           "status": "altered",
           "symbol_ref": "windblown_grass",
           "basis": "waite_text",
-          "note": "我们是长草被风吹倒的山坡和岩石"
+          "note": "我们是长草被风吹倒的山坡和岩石",
+          "zh_ours": "长草被风吹倒的山坡与岩石"
         },
         {
           "rws": "wild_clouds",
@@ -3446,7 +3559,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙平静地直视前方，没有张望的姿态"
+          "note": "奶蛙平静地直视前方，没有张望的姿态",
+          "zh_ours": "平静直视前方的目光"
         },
         {
           "rws": "flock_of_birds",
@@ -3495,7 +3609,8 @@
           "status": "altered",
           "symbol_ref": "charging_rider",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；全速冲锋一致"
+          "note": "人物由奶蛙代替；全速冲锋一致",
+          "zh_ours": "挺身骑马向前冲的人"
         },
         {
           "rws": "sword_raised",
@@ -3579,7 +3694,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_face",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；正面端坐，传统是侧身朝右"
+          "note": "人物由奶蛙代替；正面端坐，传统是侧身朝右",
+          "zh_ours": "正面端坐王座的人"
         },
         {
           "rws": "sword_vertical",
@@ -3587,7 +3703,8 @@
           "status": "altered",
           "symbol_ref": "upright_sword",
           "basis": "waite_text",
-          "note": "竖握一致；但剑柄末端悬在扶手上方，没有抵在扶手上"
+          "note": "竖握一致；但剑柄末端悬在扶手上方，没有抵在扶手上",
+          "zh_ours": "竖握在扶手上方、剑尖朝天的剑"
         },
         {
           "rws": "extended_left_hand",
@@ -3595,7 +3712,8 @@
           "status": "altered",
           "symbol_ref": "raised_open_hand",
           "basis": "waite_text",
-          "note": "手抬起一致；我们是掌心朝上抬到肩旁，不是向前伸出"
+          "note": "手抬起一致；我们是掌心朝上抬到肩旁，不是向前伸出",
+          "zh_ours": "抬到肩旁、掌心朝上的手"
         },
         {
           "rws": "severe_countenance",
@@ -3603,7 +3721,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_face",
           "basis": "waite_text",
-          "note": "奶蛙表情平静，直视前方，看不出严厉或哀伤"
+          "note": "奶蛙表情平静，直视前方，看不出严厉或哀伤",
+          "zh_ours": "平静直视前方的面容"
         },
         {
           "rws": "crown",
@@ -3681,7 +3800,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_frontal",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；正面端坐一致"
+          "note": "人物由奶蛙代替；正面端坐一致",
+          "zh_ours": "正面端坐王座、神情端正的人"
         },
         {
           "rws": "unsheathed_sword",
@@ -3721,7 +3841,8 @@
           "status": "altered",
           "symbol_ref": "cypress_trees",
           "basis": "smith_image",
-          "note": "我们是四棵细高的柏树"
+          "note": "我们是四棵细高的柏树",
+          "zh_ours": "王座两侧细高的柏树"
         },
         {
           "rws": "low_clouds",
@@ -3802,7 +3923,8 @@
           "status": "altered",
           "symbol_ref": "gothic_arch",
           "basis": "smith_image",
-          "note": "传统是绿篱围出的拱口；我们是爬满藤蔓和暗红玫瑰的哥特石拱门"
+          "note": "传统是绿篱围出的拱口；我们是爬满藤蔓和暗红玫瑰的哥特石拱门",
+          "zh_ours": "爬满常春藤、通向远景的石拱门"
         },
         {
           "rws": "garden_path",
@@ -3884,7 +4006,8 @@
           "status": "altered",
           "symbol_ref": "dancing_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；单脚站立、一腿踢起、两手上举"
+          "note": "人物由奶蛙代替；单脚站立、一腿踢起、两手上举",
+          "zh_ours": "单脚站立、踢腿举手起舞的人"
         },
         {
           "rws": "pentacle_each_hand",
@@ -3892,7 +4015,8 @@
           "status": "altered",
           "symbol_ref": "floating_pentacles",
           "basis": "waite_text",
-          "note": "两枚星币悬在双手上方的空中，没有握在手里"
+          "note": "两枚星币悬在双手上方的空中，没有握在手里",
+          "zh_ours": "悬在双手上方空中的两枚星币"
         },
         {
           "rws": "endless_cord",
@@ -3977,7 +4101,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_sculptor",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；拿锤和凿，站在脚手架上"
+          "note": "人物由奶蛙代替；拿锤和凿，站在脚手架上",
+          "zh_ours": "站在脚手架上执锤凿的雕刻匠"
         },
         {
           "rws": "monastery",
@@ -3985,7 +4110,8 @@
           "status": "altered",
           "symbol_ref": "carved_stone_arch",
           "basis": "waite_text",
-          "note": "传统是教堂室内的哥特拱；我们是户外花园里的雕花石拱门，尖拱形式传统也有"
+          "note": "传统是教堂室内的哥特拱；我们是户外花园里的雕花石拱门，尖拱形式传统也有",
+          "zh_ours": "雕满卷叶花草的户外尖拱石门"
         },
         {
           "rws": "three_pentacles_arch",
@@ -4001,7 +4127,8 @@
           "status": "altered",
           "symbol_ref": "hooded_helpers",
           "basis": "smith_image",
-          "note": "传统是一位修士和一位披斗篷的人；我们是两只穿同样棕色兜帽长袍的小奶蛙，背对画面"
+          "note": "传统是一位修士和一位披斗篷的人；我们是两只穿同样棕色兜帽长袍的小奶蛙，背对画面",
+          "zh_ours": "两个穿棕色兜帽长袍的身影"
         },
         {
           "rws": "plans",
@@ -4017,7 +4144,8 @@
           "status": "altered",
           "symbol_ref": "wooden_scaffold",
           "basis": "smith_image",
-          "note": "我们是绳绑的木脚手架"
+          "note": "我们是绳绑的木脚手架",
+          "zh_ours": "绳绑的木脚手架"
         }
       ],
       "style_removed": [
@@ -4078,7 +4206,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_seated",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；没有王冠，表情平静"
+          "note": "人物由奶蛙代替；没有王冠，表情平静",
+          "zh_ours": "没戴冠、正面坐着的人"
         },
         {
           "rws": "crown",
@@ -4094,7 +4223,8 @@
           "status": "altered",
           "symbol_ref": "head_pentacle",
           "basis": "waite_text",
-          "note": "没有王冠，星币直接竖着顶在头上"
+          "note": "没有王冠，星币直接竖着顶在头上",
+          "zh_ours": "竖着顶在头顶上的星币"
         },
         {
           "rws": "clasped_pentacle",
@@ -4172,7 +4302,8 @@
           "status": "altered",
           "symbol_ref": "two_naiwas",
           "basis": "waite_text",
-          "note": "人物由两只奶蛙代替（一大一小）；站着面朝画面，不像在走；表情平淡，不像传统那样愁苦"
+          "note": "人物由两只奶蛙代替（一大一小）；站着面朝画面，不像在走；表情平淡，不像传统那样愁苦",
+          "zh_ours": "雪地里并排站着的一大一小两个人"
         },
         {
           "rws": "snowstorm",
@@ -4196,7 +4327,8 @@
           "status": "altered",
           "symbol_ref": "wooden_cane",
           "basis": "smith_image",
-          "note": "传统是一副腋下拐杖；我们是大奶蛙拄一根带横柄的木拐杖"
+          "note": "传统是一副腋下拐杖；我们是大奶蛙拄一根带横柄的木拐杖",
+          "zh_ours": "其中一人拄着的单根木拐杖"
         },
         {
           "rws": "bandages",
@@ -4255,7 +4387,8 @@
           "status": "altered",
           "symbol_ref": "merchant_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；深红绣金斗篷"
+          "note": "人物由奶蛙代替；深红绣金斗篷",
+          "zh_ours": "披深红斗篷、商人模样的人"
         },
         {
           "rws": "scales",
@@ -4279,7 +4412,8 @@
           "status": "altered",
           "symbol_ref": "kneeling_naiwas",
           "basis": "waite_text",
-          "note": "人物由两只小奶蛙代替，披破麻布；两人这个数量来自 Smith 原画"
+          "note": "人物由两只小奶蛙代替，披破麻布；两人这个数量来自 Smith 原画",
+          "zh_ours": "跪在石地上接星币的两个人"
         },
         {
           "rws": "six_pentacles_above",
@@ -4348,7 +4482,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_leaning",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；戴草帽、披深红斗篷，双手交叠搭在锄头柄上"
+          "note": "人物由奶蛙代替；戴草帽、披深红斗篷，双手交叠搭在锄头柄上",
+          "zh_ours": "双手搭在锄头柄上倚着的人"
         },
         {
           "rws": "staff",
@@ -4427,7 +4562,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_craftsman",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；系皮围裙、挂工具袋，锤凿敲刻金币；韦特原文说是「石匠」，我们刻的是金属金币"
+          "note": "人物由奶蛙代替；系皮围裙、挂工具袋，锤凿敲刻金币；韦特原文说是「石匠」，我们刻的是金属金币",
+          "zh_ours": "执锤凿刻星币的工匠"
         },
         {
           "rws": "trophies_displayed",
@@ -4435,7 +4571,8 @@
           "status": "altered",
           "symbol_ref": "hanging_pentacles",
           "basis": "waite_text",
-          "note": "传统是一根竖柱上一列挂着；我们是木板墙上两列各 4 枚，共 8 枚"
+          "note": "传统是一根竖柱上一列挂着；我们是木板墙上两列各 4 枚，共 8 枚",
+          "zh_ours": "木板墙上挂成两列的成品星币"
         },
         {
           "rws": "carving_pentacle",
@@ -4451,7 +4588,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "smith_image",
-          "note": "传统低头专注；奶蛙眼睛望向前方，没在看手里的星币"
+          "note": "传统低头专注；奶蛙眼睛望向前方，没在看手里的星币",
+          "zh_ours": "抬眼望向前方的工匠"
         },
         {
           "rws": "leather_apron",
@@ -4483,7 +4621,8 @@
           "status": "altered",
           "symbol_ref": "gothic_spires",
           "basis": "smith_image",
-          "note": "传统也有远处城镇；我们远处是哥特尖塔城堡和石拱廊"
+          "note": "传统也有远处城镇；我们远处是哥特尖塔城堡和石拱廊",
+          "zh_ours": "远处尖塔林立的城堡"
         }
       ],
       "style_removed": [
@@ -4544,7 +4683,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_robed",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；墨绿天鹅绒斗篷绣金葡萄藤"
+          "note": "人物由奶蛙代替；墨绿天鹅绒斗篷绣金葡萄藤",
+          "zh_ours": "披墨绿斗篷站在园中的人"
         },
         {
           "rws": "bird_on_wrist",
@@ -4584,7 +4724,8 @@
           "status": "altered",
           "symbol_ref": "hanging_pentacles",
           "basis": "smith_image",
-          "note": "传统星币堆在人物两侧藤下；我们挂在藤上，而且是 10 枚"
+          "note": "传统星币堆在人物两侧藤下；我们挂在藤上，而且是 10 枚",
+          "zh_ours": "挂在葡萄藤间的星币"
         },
         {
           "rws": "hand_on_pentacle",
@@ -4600,7 +4741,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_robed",
           "basis": "smith_image",
-          "note": "传统是绣花长袍；我们是墨绿天鹅绒斗篷绣金葡萄藤"
+          "note": "传统是绣花长袍；我们是墨绿天鹅绒斗篷绣金葡萄藤",
+          "zh_ours": "葡萄藤纹样的墨绿长斗篷"
         },
         {
           "rws": "snail",
@@ -4653,7 +4795,8 @@
           "status": "altered",
           "symbol_ref": "elder_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披墨绿金纹长袍、拄金手杖坐在石长椅上，外形看不出年长"
+          "note": "人物由奶蛙代替；披墨绿金纹长袍、拄金手杖坐在石长椅上，外形看不出年长",
+          "zh_ours": "披长袍、拄金手杖坐在石椅上的人"
         },
         {
           "rws": "man_and_woman",
@@ -4661,7 +4804,8 @@
           "status": "altered",
           "symbol_ref": "talking_pair",
           "basis": "waite_text",
-          "note": "由两只成年奶蛙代替，看不出男女，在庭院里面对面交谈，一只抱书"
+          "note": "由两只成年奶蛙代替，看不出男女，在庭院里面对面交谈，一只抱书",
+          "zh_ours": "庭院里面对面交谈的两个人"
         },
         {
           "rws": "child",
@@ -4669,7 +4813,8 @@
           "status": "altered",
           "symbol_ref": "child_naiwa",
           "basis": "waite_text",
-          "note": "由小奶蛙代替；坐在地上带笑，眼睛看着大狗，不是好奇地望着"
+          "note": "由小奶蛙代替；坐在地上带笑，眼睛看着大狗，不是好奇地望着",
+          "zh_ours": "坐在地上、手搭两只狗头的小孩"
         },
         {
           "rws": "child_hand_on_dog",
@@ -4685,7 +4830,8 @@
           "status": "altered",
           "symbol_ref": "white_dogs",
           "basis": "waite_text",
-          "note": "两只白狗，一大一小，在小奶蛙身边亲昵/睡觉，没有围着长者"
+          "note": "两只白狗，一大一小，在小奶蛙身边亲昵/睡觉，没有围着长者",
+          "zh_ours": "依偎在小孩身边的一大一小两只白狗"
         },
         {
           "rws": "archway",
@@ -4693,7 +4839,8 @@
           "status": "altered",
           "symbol_ref": "gothic_archway",
           "basis": "waite_text",
-          "note": "传统也有拱门；我们画成哥特尖拱，带镂空和黑玫瑰"
+          "note": "传统也有拱门；我们画成哥特尖拱，带镂空和黑玫瑰",
+          "zh_ours": "爬满常春藤的雕花尖拱门"
         },
         {
           "rws": "house_and_domain",
@@ -4701,7 +4848,8 @@
           "status": "altered",
           "symbol_ref": "town_and_castle",
           "basis": "waite_text",
-          "note": "拱门外是小镇、拱廊和山顶城堡，看不到单独的宅门"
+          "note": "拱门外是小镇、拱廊和山顶城堡，看不到单独的宅门",
+          "zh_ours": "拱门外的小镇、拱廊和山顶城堡"
         },
         {
           "rws": "tree_of_life_pentacles",
@@ -4709,7 +4857,8 @@
           "status": "altered",
           "symbol_ref": "arch_pentacles",
           "basis": "smith_image",
-          "note": "我们是沿拱门弧形排成一圈，只有 9 枚"
+          "note": "我们是沿拱门弧形排成一圈，只有 9 枚",
+          "zh_ours": "沿拱门弧形排成一圈的星币"
         },
         {
           "rws": "coat_of_arms",
@@ -4778,7 +4927,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_page",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；墨绿贝雷帽、墨绿金纹短斗篷"
+          "note": "人物由奶蛙代替；墨绿贝雷帽、墨绿金纹短斗篷",
+          "zh_ours": "戴贝雷帽、披短斗篷的侍从"
         },
         {
           "rws": "intent_gaze",
@@ -4786,7 +4936,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙头朝前，眼珠偏向星币，看不准是否专注凝视"
+          "note": "奶蛙头朝前，眼珠偏向星币，看不准是否专注凝视",
+          "zh_ours": "眼珠偏向星币的目光"
         },
         {
           "rws": "pentacle_over_hands",
@@ -4794,7 +4945,8 @@
           "status": "altered",
           "symbol_ref": "raised_pentacle",
           "basis": "waite_text",
-          "note": "传统星币悬在双手上方；我们双手握着竖举在脸旁"
+          "note": "传统星币悬在双手上方；我们双手握着竖举在脸旁",
+          "zh_ours": "双手竖举在脸旁的一枚星币"
         },
         {
           "rws": "moves_slowly",
@@ -4802,7 +4954,8 @@
           "status": "altered",
           "symbol_ref": "standing_still",
           "basis": "waite_text",
-          "note": "奶蛙站定不动，看不出行走"
+          "note": "奶蛙站定不动，看不出行走",
+          "zh_ours": "双脚并立站定"
         },
         {
           "rws": "ploughed_field",
@@ -4834,7 +4987,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_page",
           "basis": "smith_image",
-          "note": "传统是红色头巾帽；我们是墨绿天鹅绒贝雷帽插金羽"
+          "note": "传统是红色头巾帽；我们是墨绿天鹅绒贝雷帽插金羽",
+          "zh_ours": "插着羽毛的墨绿贝雷帽"
         },
         {
           "rws": "distant_mountain",
@@ -4887,7 +5041,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_knight",
           "basis": "smith_image",
-          "note": "人物由奶蛙代替；穿墨绿金橡叶纹布/皮面铠甲，不是金属板甲"
+          "note": "人物由奶蛙代替；穿墨绿金橡叶纹布/皮面铠甲，不是金属板甲",
+          "zh_ours": "穿布面铠甲、骑在马上的人"
         },
         {
           "rws": "heavy_horse",
@@ -4935,7 +5090,8 @@
           "status": "altered",
           "symbol_ref": "oak_tree",
           "basis": "smith_image",
-          "note": "没有插在头盔或马头上的橡叶；橡叶出现在头顶橡树和斗篷、马衣的刺绣上"
+          "note": "没有插在头盔或马头上的橡叶；橡叶出现在头顶橡树和斗篷、马衣的刺绣上",
+          "zh_ours": "头顶铺满橡叶的老橡树"
         },
         {
           "rws": "helmet",
@@ -4988,7 +5144,8 @@
           "status": "altered",
           "symbol_ref": "green_velvet_cape",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；戴小金冠、苔绿天鹅绒斗篷"
+          "note": "人物由奶蛙代替；戴小金冠、苔绿天鹅绒斗篷",
+          "zh_ours": "戴小金冠、披苔绿斗篷的人"
         },
         {
           "rws": "contemplating_coin",
@@ -4996,7 +5153,8 @@
           "status": "altered",
           "symbol_ref": "gaze_forward",
           "basis": "waite_text",
-          "note": "传统低头凝视星币；我们直视前方"
+          "note": "传统低头凝视星币；我们直视前方",
+          "zh_ours": "抱着星币直视前方的人"
         },
         {
           "rws": "pentacle_in_lap",
@@ -5004,7 +5162,8 @@
           "status": "altered",
           "symbol_ref": "held_pentacle",
           "basis": "smith_image",
-          "note": "传统平放在膝上双手捧着；我们竖抱在胸腹前"
+          "note": "传统平放在膝上双手捧着；我们竖抱在胸腹前",
+          "zh_ours": "双手竖抱在胸前的星币"
         },
         {
           "rws": "crown",
@@ -5052,7 +5211,8 @@
           "status": "altered",
           "symbol_ref": "distant_hills",
           "basis": "smith_image",
-          "note": "远处有雾气中的林木山坡和坡顶方塔，看不到田野，大部分远景被哥特废墟占去"
+          "note": "远处有雾气中的林木山坡和坡顶方塔，看不到田野，大部分远景被哥特废墟占去",
+          "zh_ours": "雾中林木山坡与坡顶方塔"
         }
       ],
       "style_removed": [
@@ -5098,7 +5258,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_king",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；墨绿天鹅绒葡萄纹长斗篷"
+          "note": "人物由奶蛙代替；墨绿天鹅绒葡萄纹长斗篷",
+          "zh_ours": "披葡萄纹长斗篷端坐王座的人"
         },
         {
           "rws": "bull_heads_throne",
@@ -5114,7 +5275,8 @@
           "status": "altered",
           "symbol_ref": "main_pentacle",
           "basis": "waite_text",
-          "note": "刻五角星；传统放在膝上用手托着，我们竖靠在扶手边，左手按在顶上"
+          "note": "刻五角星；传统放在膝上用手托着，我们竖靠在扶手边，左手按在顶上",
+          "zh_ours": "竖靠扶手、手按在顶上的星币"
         },
         {
           "rws": "dark_face",
@@ -5162,7 +5324,8 @@
           "status": "altered",
           "symbol_ref": "terraced_vineyards",
           "basis": "smith_image",
-          "note": "我们是远处梯田葡萄园，近处是葡萄藤和玫瑰"
+          "note": "我们是远处梯田葡萄园，近处是葡萄藤和玫瑰",
+          "zh_ours": "远处梯田葡萄园与近处葡萄藤"
         },
         {
           "rws": "castle",
@@ -5170,7 +5333,8 @@
           "status": "altered",
           "symbol_ref": "gothic_ruins",
           "basis": "smith_image",
-          "note": "传统也有城堡；我们远处是哥特尖塔拱廊废墟和城堡"
+          "note": "传统也有城堡；我们远处是哥特尖塔拱廊废墟和城堡",
+          "zh_ours": "远处的废墟拱廊与城堡"
         }
       ],
       "style_removed": [

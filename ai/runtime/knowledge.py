@@ -72,7 +72,8 @@ class Knowledge:
         }
         mc = self.minor_compare.get(card_id)
         if mc:
-            ctx['visible_traditional'] = [t['zh'] for t in mc['traditional'] if t['status'] != 'absent']
+            # 有改动的意象用我们画面的说法（zh_ours），免得模型照传统叫法说出画面里没有的东西
+            ctx['visible_traditional'] = [t.get('zh_ours') or t['zh'] for t in mc['traditional'] if t['status'] != 'absent']
             ctx['naiwa_specific'] = [x['zh'] for x in mc['naiwa_kept']]
             ctx['traditional_not_in_picture'] = [t['zh'] for t in mc['traditional'] if t['status'] == 'absent']
         kb = self.kb.get(card_id)
