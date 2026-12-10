@@ -74,7 +74,7 @@
 - [x] 第三批语料 + 第二次训练 `naiwa-sft2:1.7b`；新建留出测试集 78 条与盲评（`ai/eval/`）：规则通过 52%→82%→88%，盲评第二版胜第一版 80:53
 - [x] 两万条语料（第一、二波）一次训练出 v3-sft / v3-dpo（Kaggle 双卡 7.3 小时）；验收 5 条过 4 条，盲评对第二版胜率 81%，采用 `naiwa-v3-dpo:1.7b` 为运行时默认模型（2026-12-09，见 `ai/eval/README.md`）
 - [x] 第四批纠错对照（v3-dpo 自己的回答 vs 审查改写，1,177 对）在 v3-dpo 上补训偏好，出 v3-dpo2b；盲评对 v3-dpo 81:34，采用 `naiwa-v3-dpo2b:1.7b` 为运行时默认模型（2026-12-10）
-- [x] 56 张小牌画面标注：子代理看图标注 + 独立审查，写入 `data/visual_symbols.json` 与 `ai/knowledge_base/imagery_compare_minor.json`，运行时已接入（2026-12-10，见 `ai/knowledge_base/minor_annot/README.md`）；12 张牌的花色物件数和牌号对不上
+- [x] 56 张小牌画面标注：子代理看图标注 + 独立审查，写入 `data/visual_symbols.json` 与 `ai/knowledge_base/imagery_compare_minor.json`，运行时已接入（2026-12-10，见 `ai/knowledge_base/minor_annot/README.md`）；其中 12 张花色物件数和牌号对不上，已从头重画并重标（2026-12-10）
 - 下一步：写小牌语料（先定改动意象在提示词里的说法），补三张解读、压缩两类，全量重训 v4
 
 ### 之后

@@ -475,8 +475,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_on_summit",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披着暗红披风",
-          "zh_ours": "两脚叉开站在岩石顶上的人"
+          "note": "人物由奶蛙代替；没穿衣物和披风，两脚叉开站稳；神情平静，不像传统那样奋力",
+          "zh_ours": "两脚叉开、稳稳站在岩顶上的人"
         },
         {
           "rws": "craggy_eminence",
@@ -492,40 +492,59 @@
           "status": "altered",
           "symbol_ref": "held_wand",
           "basis": "waite_text",
-          "note": "传统是挥杖迎击；我们双手斜握横在胸前，更像格挡",
-          "zh_ours": "双手斜握、横在胸前的权杖"
+          "note": "传统是举杖迎击；我们双手斜握横在身前，更像格挡防守",
+          "zh_ours": "双手斜握、横挡在身前的权杖"
         },
         {
           "rws": "six_staves_from_below",
           "zh": "从下方向他举起的六根权杖",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "wands_from_below",
           "basis": "waite_text",
-          "note": "只有 5 根，数量不对；下方没有人，只有杖从岩石四周伸上来",
-          "zh_ours": "从岩石下方四周斜伸上来的几根权杖"
+          "note": "6 根，从岩石下方竖起朝向岩顶，看不到持杖的人（传统也看不到）；我们的杖头泛金光、缠藤蔓"
         }
       ],
       "style_removed": [
         {
           "id": "gothic_ruins",
-          "zh": "远处哥特尖拱废墟",
+          "zh": "远处山崖上的哥特城堡与尖拱拱廊废墟",
           "note": ""
+        },
+        {
+          "id": "dark_roses_thorns",
+          "zh": "暗红近黑的玫瑰与金褐色荆棘藤",
+          "note": "颜色是暗红带黑，按暗红近黑的玫瑰归这里"
         }
       ],
       "naiwa_kept": [
         {
-          "id": "crimson_roses",
-          "zh": "岩缝里的深红玫瑰",
-          "note": "判断不准：颜色是深红不是近黑，暂不算风格化"
+          "id": "tattered_banners",
+          "zh": "左上两面撕破的红旗",
+          "note": "可呼应争斗、守阵地的气氛，但传统没有"
         },
         {
-          "id": "wind_cape",
-          "zh": "被风吹起的破边暗红金绣披风",
+          "id": "setting_sun",
+          "zh": "右上的落日与橙红晚霞",
+          "note": "落日不在风格化清单里，暂放这里"
+        },
+        {
+          "id": "waterfall",
+          "zh": "右侧山崖上的两道瀑布",
+          "note": ""
+        },
+        {
+          "id": "autumn_tree",
+          "zh": "左上角挂橙金叶子的树",
           "note": ""
         },
         {
           "id": "flying_petals",
-          "zh": "随风飘的红色花瓣",
+          "zh": "空中飘的红花瓣",
+          "note": ""
+        },
+        {
+          "id": "glowing_tips",
+          "zh": "下方权杖杖头的金光",
           "note": ""
         }
       ]
@@ -535,11 +554,10 @@
         {
           "rws": "flight_of_wands",
           "zh": "穿过开阔原野飞行的八根权杖",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "flying_wands",
           "basis": "waite_text",
-          "note": "只有 7 根，数量不对；传统是斜向下落，我们看起来是朝右上飞，还拖着光焰",
-          "zh_ours": "拖着光尾、平行向上斜飞的一组权杖"
+          "note": "8 根，平行斜向右下落，和传统一致；我们分成两组各四根，身后多了金色光焰尾迹"
         },
         {
           "rws": "open_country",
@@ -563,42 +581,57 @@
           "status": "altered",
           "symbol_ref": "hill_castle",
           "basis": "smith_image",
-          "note": "传统是小屋，我们是城堡",
-          "zh_ours": "远处山丘上的城堡"
+          "note": "传统是小屋，我们是尖塔城堡",
+          "zh_ours": "远处山丘上的尖塔城堡"
         }
       ],
       "style_removed": [
         {
-          "id": "gothic_ruins",
-          "zh": "哥特拱廊与尖塔废墟",
+          "id": "gothic_balcony",
+          "zh": "奶蛙脚下的哥特尖拱石栏杆和左侧雕花石柱",
+          "note": ""
+        },
+        {
+          "id": "gothic_style_castle",
+          "zh": "右侧城堡的哥特尖塔样式",
+          "note": "城堡本身对应传统 distant_building"
+        },
+        {
+          "id": "gothic_bridge",
+          "zh": "右下角带尖塔的拱桥",
           "note": ""
         },
         {
           "id": "black_roses_thorns",
-          "zh": "黑玫瑰与成套的金色荆棘藤",
+          "zh": "黑玫瑰与带刺藤蔓",
           "note": ""
-        },
-        {
-          "id": "stone_column",
-          "zh": "左侧顶部弯成哥特尖拱的石柱",
-          "note": "放大看柱顶弯成尖拱，属哥特拱门的一部分"
         }
       ],
       "naiwa_kept": [
         {
-          "id": "naiwa_standing",
-          "zh": "站在岩石上的奶蛙",
+          "id": "naiwa_on_balcony",
+          "zh": "站在石栏杆上望向一旁的奶蛙",
           "note": "传统画面没有人物"
         },
         {
           "id": "light_trails",
-          "zh": "权杖身后的金橙色光焰尾迹",
+          "zh": "权杖身后的金色光焰尾迹",
           "note": ""
         },
         {
-          "id": "cypress_trees",
-          "zh": "谷地里的柏树",
+          "id": "sun_banner",
+          "zh": "石柱上的太阳纹红旗",
           "note": ""
+        },
+        {
+          "id": "snowy_mountains",
+          "zh": "远处的雪山",
+          "note": ""
+        },
+        {
+          "id": "red_leaves",
+          "zh": "左侧的红色秋叶",
+          "note": "判断不准：秋叶不在风格化清单里，暂放这里"
         }
       ]
     },
@@ -608,19 +641,18 @@
           "rws": "figure_with_staff",
           "zh": "持杖站立的人",
           "status": "altered",
-          "symbol_ref": "naiwa_standing",
+          "symbol_ref": "naiwa_leaning",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披破旧深红斗篷、身上有擦痕",
-          "zh_ours": "披着破旧斗篷、握杖站在岩石上的人"
+          "note": "人物由奶蛙代替；披破旧暗红斗篷，身上有擦痕",
+          "zh_ours": "双臂交叠倚在杖上站着的人"
         },
         {
           "rws": "leaning_on_staff",
           "zh": "倚着权杖",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "held_wand",
           "basis": "waite_text",
-          "note": "奶蛙握着杖站立，身体没有明显倚靠在杖上",
-          "zh_ours": "一手在肩高处握着的竖立权杖"
+          "note": "奶蛙双臂交叠搭在杖顶上倚着"
         },
         {
           "rws": "expectant_look",
@@ -628,26 +660,25 @@
           "status": "altered",
           "symbol_ref": "naiwa_gaze",
           "basis": "waite_text",
-          "note": "奶蛙表情平静，眼睛望向右上方，看不出警惕张望",
-          "zh_ours": "平静地望向上方的神情"
+          "note": "奶蛙表情平静、直视观者，看不出警惕张望",
+          "zh_ours": "平静、略带疲惫的直视神情"
         },
         {
           "rws": "eight_staves_palisade",
           "zh": "身后排成栅栏的八根权杖",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "fence_wands",
           "basis": "waite_text",
-          "note": "栅栏只有 7 根（数量不对）；排列整齐、竖立这点一致，杖上都长叶",
-          "zh_ours": "身后排成栅栏的一排权杖"
+          "note": "8 根竖立、等距排成一排；我们的杖上缠着红布条"
         },
         {
           "rws": "bandaged_head",
           "zh": "头上缠着绷带",
           "status": "altered",
-          "symbol_ref": "cheek_bandage",
+          "symbol_ref": "head_bandage",
           "basis": "smith_image",
-          "note": "传统是头上缠绷带；我们是脸颊上贴一块创可贴",
-          "zh_ours": "脸颊上贴着的一块创可贴"
+          "note": "传统是头上缠一圈绷带；我们是额头贴一块纱布",
+          "zh_ours": "额头上贴着的一块纱布"
         },
         {
           "rws": "green_landscape",
@@ -655,36 +686,46 @@
           "status": "absent",
           "symbol_ref": null,
           "basis": "smith_image",
-          "note": "背景是晚霞下的哥特废墟和暗色山脊，没有传统那种开阔绿野"
+          "note": "背景是晚霞下的哥特教堂废墟，没有开阔绿野"
         }
       ],
       "style_removed": [
         {
           "id": "gothic_ruins",
-          "zh": "左侧哥特尖拱石柱和远处的哥特废墟",
+          "zh": "左侧哥特尖拱大窗、右侧花窗和远处的哥特教堂废墟",
           "note": ""
         },
         {
-          "id": "black_roses_thorns",
-          "zh": "前景的黑玫瑰与金色荆棘藤",
+          "id": "dark_roses_thorns",
+          "zh": "角落里暗红近黑的玫瑰与荆棘藤",
           "note": ""
         }
       ],
       "naiwa_kept": [
-        {
-          "id": "fire_brazier",
-          "zh": "左侧燃火的铁火盆",
-          "note": "判断不准：火光接近「蜡烛/烛台」一类风格化光源，但它是篝火性质，暂放这里"
-        },
         {
           "id": "tattered_cape_scuffs",
           "zh": "破旧撕裂的斗篷和身上的擦痕",
           "note": "可呼应久战负伤的状态，但传统里没有"
         },
         {
-          "id": "autumn_leaves",
-          "zh": "四周的红色秋叶藤蔓",
-          "note": "判断不准：秋叶不在风格化清单里，同 wands_01 暂放这里"
+          "id": "red_cloth_strips",
+          "zh": "权杖上缠的破红布条",
+          "note": ""
+        },
+        {
+          "id": "embers",
+          "zh": "空中飘的火星",
+          "note": ""
+        },
+        {
+          "id": "red_ivy",
+          "zh": "左上的红色爬山虎",
+          "note": "判断不准：秋叶不在风格化清单里，暂放这里"
+        },
+        {
+          "id": "red_petals",
+          "zh": "石板地上的红花瓣",
+          "note": ""
         }
       ]
     },
@@ -696,78 +737,78 @@
           "status": "altered",
           "symbol_ref": "naiwa_walking",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；有汗珠显出吃力，但身体没有明显弯腰被压垮",
-          "zh_ours": "背着重担侧身迈步、冒着汗的人"
+          "note": "人物由奶蛙代替；身体直立没有弯腰，表情平静，看不出被压得吃力",
+          "zh_ours": "抱着一大捆杖、身子挺直走来的人"
         },
         {
           "rws": "ten_staves",
           "zh": "人物扛着的十根权杖",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "wand_bundle",
           "basis": "waite_text",
-          "note": "看起来多于 10 根（数不清）；传统是双臂抱在身前，我们是用绳捆好背在背后",
-          "zh_ours": "用麻绳捆好、斜背在背上的一大捆权杖"
+          "note": "10 根，抱在身前，和传统一致；我们用两道麻绳捆住，上端分成两把散开"
         },
         {
           "rws": "face_hidden",
           "zh": "脸埋在权杖后面",
           "status": "altered",
-          "symbol_ref": "sweat_face",
+          "symbol_ref": "naiwa_face",
           "basis": "smith_image",
-          "note": "传统人物低头、脸被杖挡住；我们的脸露在外，抬眼望向村庄",
-          "zh_ours": "露出脸、挂着汗珠望向村庄的人"
+          "note": "传统人物低头、脸被杖挡住；我们的脸夹在两把杖中间露出来，直视观者",
+          "zh_ours": "从两把杖之间露出、直视前方的脸"
         },
         {
           "rws": "town_ahead",
           "zh": "前方远处的房屋或小镇",
-          "status": "present",
+          "status": "altered",
           "symbol_ref": "village",
           "basis": "smith_image",
-          "note": "传统也有；我们是山坡上几座冒炊烟的红瓦石屋"
+          "note": "传统人物朝小镇走去；我们的村镇在奶蛙身后右侧，奶蛙朝观者方向走",
+          "zh_ours": "身后山坡上的一片石屋村镇"
         }
       ],
       "style_removed": [
         {
-          "id": "gothic_arches",
-          "zh": "左侧哥特尖拱石柱与远处哥特废墟",
+          "id": "gothic_ruins",
+          "zh": "左侧哥特尖塔与尖拱废墟",
           "note": ""
         },
         {
-          "id": "aqueduct_ruins",
-          "zh": "右侧山顶的引水桥废墟",
-          "note": "判断不准：是圆拱古引水桥而非哥特式，但按「废墟」归入风格化"
+          "id": "gothic_style_village",
+          "zh": "村镇建筑的哥特尖塔样式",
+          "note": "村镇本身对应传统 town_ahead"
         },
         {
-          "id": "black_roses_thorns",
-          "zh": "黑玫瑰与金色荆棘藤",
+          "id": "dark_roses_thorns",
+          "zh": "暗红近黑的玫瑰与荆棘藤",
           "note": ""
         }
       ],
       "naiwa_kept": [
         {
-          "id": "winding_path",
-          "zh": "通往村庄的蜿蜒土路",
+          "id": "rope_binding",
+          "zh": "捆住权杖的两道麻绳",
           "note": ""
         },
         {
-          "id": "cypress_trees",
-          "zh": "路边山坡上的柏树",
+          "id": "rocky_path",
+          "zh": "岩石小路",
           "note": ""
         },
         {
-          "id": "sunset_mountains",
-          "zh": "远处山峦与落日",
-          "note": "落日不在风格化清单里，暂放这里"
+          "id": "sun_burst",
+          "zh": "杖捆后面耀眼的太阳",
+          "note": "判断不准：太阳不在风格化清单里，暂放这里"
         },
         {
-          "id": "sweat",
-          "zh": "奶蛙脸上的汗珠",
-          "note": "可呼应吃力的状态"
+          "id": "orange_tree",
+          "zh": "右侧橙红叶子的树",
+          "note": ""
         },
         {
-          "id": "autumn_leaves",
-          "zh": "四周的红色秋叶藤蔓",
-          "note": "判断不准：同 wands_01 暂放这里"
+          "id": "tattered_cape",
+          "zh": "破旧的暗红斗篷",
+          "note": "可呼应长途跋涉、负重"
         }
       ]
     },
@@ -3044,16 +3085,17 @@
           "status": "altered",
           "symbol_ref": "naiwa_punting",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；撑篙姿势一致，站在船尾",
-          "zh_ours": "站在船尾撑篙的人"
+          "note": "人物由奶蛙代替；站在船尾撑篙，姿势一致，披灰蓝破边斗篷",
+          "zh_ours": "站在船尾撑长篙的人"
         },
         {
           "rws": "punt",
           "zh": "平底小船",
-          "status": "present",
+          "status": "altered",
           "symbol_ref": "wooden_boat",
           "basis": "waite_text",
-          "note": "我们的木船船舷雕金色藤纹"
+          "note": "我们是船头翘起、镶金卷纹的木船，不是平底方头的小船",
+          "zh_ours": "船头翘起的旧木船"
         },
         {
           "rws": "hooded_passenger",
@@ -3061,24 +3103,23 @@
           "status": "present",
           "symbol_ref": "cloaked_passenger",
           "basis": "waite_text",
-          "note": "背对画面坐在船头"
+          "note": "背对画面坐在船中"
         },
         {
           "rws": "child_passenger",
           "zh": "乘客身旁的小孩",
-          "status": "absent",
-          "symbol_ref": null,
+          "status": "present",
+          "symbol_ref": "small_passenger",
           "basis": "smith_image",
-          "note": "船上只有一个乘客"
+          "note": "一个披兜帽斗篷的小身影坐在大身影旁边，看不出是不是小孩，按体型对应"
         },
         {
           "rws": "six_swords_upright",
           "zh": "竖在船上的六把剑",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "upright_swords",
           "basis": "smith_image",
-          "note": "只有 5 把（数量不对）；竖立排列一致",
-          "zh_ours": "竖立在船中间的一排剑"
+          "note": "6 把，左右各三把夹着乘客"
         },
         {
           "rws": "far_shore",
@@ -3086,16 +3127,24 @@
           "status": "altered",
           "symbol_ref": "far_shore_castle",
           "basis": "waite_text",
-          "note": "传统也有对岸；我们的对岸上是哥特城堡",
-          "zh_ours": "雾中有城堡与废墟的对岸"
+          "note": "传统也有对岸；我们的对岸是崖上的哥特城堡和瀑布",
+          "zh_ours": "雾中对岸崖上的城堡与拱桥"
+        },
+        {
+          "rws": "smooth_course",
+          "zh": "平稳的航程",
+          "status": "present",
+          "symbol_ref": "calm_water",
+          "basis": "waite_text",
+          "note": "韦特原文写 the course is smooth；船四周水面平静，只有细波纹"
         },
         {
           "rws": "rough_and_smooth_water",
           "zh": "一边湍急、一边平静的水面",
-          "status": "present",
-          "symbol_ref": "rough_water",
+          "status": "absent",
+          "symbol_ref": null,
           "basis": "smith_image",
-          "note": "湍急水在船尾瀑布一侧，前方水面平静"
+          "note": "船四周水面都平静，看不到湍急的一侧"
         }
       ],
       "style_removed": [
@@ -3105,41 +3154,36 @@
           "note": "对岸本身对应传统 far_shore"
         },
         {
-          "id": "gothic_ruins",
-          "zh": "左侧崖顶与对岸的哥特拱门废墟",
+          "id": "gothic_bridges",
+          "zh": "对岸的哥特拱桥",
           "note": ""
         },
         {
-          "id": "purple_mist",
-          "zh": "紫灰色的天空与云雾",
-          "note": ""
-        },
-        {
-          "id": "black_roses",
-          "zh": "左右下角的黑玫瑰",
+          "id": "black_roses_thorns",
+          "zh": "左侧的黑玫瑰与金色荆棘藤，以及船舷上同款的金色荆棘藤与黑玫瑰雕纹",
           "note": ""
         }
       ],
       "naiwa_kept": [
         {
-          "id": "waterfall_cliff",
-          "zh": "左侧悬崖上的瀑布",
+          "id": "waterfalls",
+          "zh": "对岸山崖上的瀑布",
           "note": ""
         },
         {
-          "id": "white_feathers",
-          "zh": "空中和水面的白羽毛",
+          "id": "feathers",
+          "zh": "空中的黑羽毛和水面的白羽毛",
           "note": ""
         },
         {
-          "id": "low_sun",
-          "zh": "贴近地平线的太阳与水面金光",
-          "note": "判断不准：太阳不在风格化清单里，暂放这里"
+          "id": "light_rays",
+          "zh": "乌云缝里照下的天光",
+          "note": "判断不准：属天气光效，不在风格化清单里，暂放这里"
         },
         {
-          "id": "boat_carving",
-          "zh": "船舷的金色藤叶雕纹",
-          "note": "判断不准：属于道具装饰，可能该并入 wooden_boat 描述"
+          "id": "mist",
+          "zh": "远处的灰白雾气",
+          "note": "雾是灰白色不是紫色，暂放这里"
         }
       ]
     },
@@ -3244,25 +3288,24 @@
           "status": "altered",
           "symbol_ref": "loose_ribbons",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；传统是被布条紧紧捆住上身和双臂，我们只是几圈松垮的白纱丝带，双手是自由的",
-          "zh_ours": "身上松松缠着白纱、双手自由的人"
+          "note": "人物由奶蛙代替；传统是布条紧紧捆住上身和双臂，我们只是几圈松垮的银灰布带，双手是自由的",
+          "zh_ours": "身上松松绕着几圈布带、双手自由的人"
         },
         {
           "rws": "blindfold",
           "zh": "蒙住双眼",
-          "status": "absent",
-          "symbol_ref": null,
+          "status": "present",
+          "symbol_ref": "blindfold",
           "basis": "waite_text",
-          "note": "奶蛙没有蒙眼，眼睛睁着直视前方"
+          "note": "银灰色半透明布带蒙眼"
         },
         {
           "rws": "swords_around",
           "zh": "身边的八把剑",
-          "status": "altered",
+          "status": "present",
           "symbol_ref": "planted_swords",
           "basis": "waite_text",
-          "note": "只有 7 把（数量不对）；都竖插在地上，左四右三，前方空着",
-          "zh_ours": "竖插在身边两侧泥地里的剑"
+          "note": "8 把都竖插在地上，左右各一列四把，前方空着"
         },
         {
           "rws": "castle_on_cliff",
@@ -3271,7 +3314,7 @@
           "symbol_ref": "gothic_castle",
           "basis": "smith_image",
           "note": "传统也有；我们是大型哥特城堡，带引水拱桥和瀑布",
-          "zh_ours": "雾中山顶连着引水拱桥的城堡"
+          "zh_ours": "雾中崖顶带拱桥和瀑布的城堡"
         },
         {
           "rws": "boggy_ground",
@@ -3284,20 +3327,20 @@
       ],
       "style_removed": [
         {
-          "id": "black_roses",
-          "zh": "前景的两朵黑玫瑰",
-          "note": ""
-        },
-        {
           "id": "gothic_style_castle",
           "zh": "城堡的哥特尖塔样式与拱形引水桥",
-          "note": "城堡本身对应传统 castle_on_cliff，只把哥特化样式算风格化"
+          "note": "城堡本身对应传统 castle_on_cliff"
+        },
+        {
+          "id": "black_roses_thorns",
+          "zh": "前景挂水珠的黑玫瑰与金色荆棘藤",
+          "note": ""
         }
       ],
       "naiwa_kept": [
         {
-          "id": "dripping_tree",
-          "zh": "左上挂水珠、叶子稀疏发黄的老树",
+          "id": "gnarled_tree",
+          "zh": "左上挂金褐叶子的老树",
           "note": ""
         },
         {
@@ -3306,9 +3349,14 @@
           "note": ""
         },
         {
-          "id": "rain_mist",
-          "zh": "细雨和浓雾",
-          "note": "判断不准：雾气是灰白色不是紫色，暂放这里"
+          "id": "white_feathers",
+          "zh": "空中和积水上的白羽毛",
+          "note": ""
+        },
+        {
+          "id": "storm_clouds_mist",
+          "zh": "翻滚的乌云和浓雾",
+          "note": "判断不准：雾是灰白色不是紫色，暂放这里"
         }
       ]
     },
@@ -3327,10 +3375,10 @@
           "rws": "face_in_hands",
           "zh": "双手掩面哀伤",
           "status": "altered",
-          "symbol_ref": "hands_on_cheeks",
+          "symbol_ref": "hands_over_eyes",
           "basis": "waite_text",
-          "note": "传统是双手捂住脸埋头；我们双手只贴在两颊，脸露在外，睁眼直视前方，更像惊恐而不是哭泣",
-          "zh_ours": "双手贴着脸颊、睁着眼坐在床上的人"
+          "note": "传统是双手捂脸埋头；我们双手捂住眼睛、头没低下，嘴露在外是一条平线，看不出哭泣",
+          "zh_ours": "坐在床上、双手捂住眼睛的人"
         },
         {
           "rws": "nine_swords",
@@ -3338,8 +3386,8 @@
           "status": "altered",
           "symbol_ref": "wall_swords",
           "basis": "waite_text",
-          "note": "只有 8 把（数量不对）；传统是悬在空中黑背景前，我们是挂在墙上，都水平排列",
-          "zh_ours": "墙上横挂的一排剑"
+          "note": "数量 9 把一致，都水平排列；传统悬在黑背景前，我们挂在墙上，分三组、每组三把",
+          "zh_ours": "墙上分三组横挂的九把剑"
         },
         {
           "rws": "dark_background",
@@ -3362,10 +3410,10 @@
           "rws": "quilt",
           "zh": "带玫瑰与星座符号的被子",
           "status": "altered",
-          "symbol_ref": "rose_thorn_quilt",
+          "symbol_ref": "damask_quilt",
           "basis": "smith_image",
-          "note": "有花纹被子，但是黑玫瑰与金荆棘图案，没有星座符号；黑玫瑰部分属风格化",
-          "zh_ours": "织着荆棘图案的被子"
+          "note": "有花纹被子，但是深蓝暗花和金色卷藤，没有玫瑰与星座符号",
+          "zh_ours": "深蓝暗花、镶卷藤花边的被子"
         },
         {
           "rws": "carved_bed_panel",
@@ -3373,7 +3421,7 @@
           "status": "absent",
           "symbol_ref": null,
           "basis": "smith_image",
-          "note": "床头只有卷叶与尖拱装饰，没有人物打斗雕刻"
+          "note": "床头只有金色卷叶饰，没有人物打斗雕刻"
         }
       ],
       "style_removed": [
@@ -3383,36 +3431,41 @@
           "note": ""
         },
         {
-          "id": "candle",
-          "zh": "床头蜡烛与烛台",
+          "id": "gothic_window",
+          "zh": "哥特尖拱花窗与石柱尖拱",
           "note": ""
         },
         {
-          "id": "gothic_window",
-          "zh": "哥特尖拱窗与石柱",
+          "id": "gothic_ruins",
+          "zh": "窗外的哥特废墟",
           "note": ""
         },
         {
           "id": "black_roses",
-          "zh": "墙上、床头柜、被子上的黑玫瑰",
+          "zh": "左下的黑玫瑰和被子上的黑色花瓣",
           "note": ""
         },
         {
           "id": "gold_thorn_vines",
-          "zh": "墙上与被子上和黑玫瑰成套的金色荆棘藤",
-          "note": "按试标口径：与黑玫瑰成套的金色荆棘藤算风格化"
+          "zh": "和黑玫瑰成套的金色荆棘藤",
+          "note": ""
         },
         {
           "id": "gothic_furniture_carving",
-          "zh": "床头的哥特尖拱镂空与金色卷叶雕花、雕花床头柜",
-          "note": "床本身对应传统 bed，只把哥特雕花家具样式算风格化"
+          "zh": "床头的金色卷叶雕饰与尖顶床柱",
+          "note": "床本身对应传统 bed，只把雕花样式算风格化"
+        },
+        {
+          "id": "canopy_drape",
+          "zh": "深蓝绣金纹床帐",
+          "note": "判断不准：偏哥特室内装饰，按风格化处理"
         }
       ],
       "naiwa_kept": [
         {
-          "id": "nightstand_books",
-          "zh": "床头柜和叠放的旧书",
-          "note": "床头柜的哥特雕花另记在 style_removed"
+          "id": "falling_feathers",
+          "zh": "空中飘落的白羽毛",
+          "note": ""
         }
       ]
     },
@@ -4387,8 +4440,8 @@
           "status": "altered",
           "symbol_ref": "merchant_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；深红绣金斗篷",
-          "zh_ours": "披深红斗篷、商人模样的人"
+          "note": "人物由奶蛙代替；墨绿绣金斗篷、羽饰软帽",
+          "zh_ours": "披天鹅绒斗篷、戴羽饰软帽的人"
         },
         {
           "rws": "scales",
@@ -4396,15 +4449,16 @@
           "status": "present",
           "symbol_ref": "balance_scale",
           "basis": "waite_text",
-          "note": "秤盘是空的、持平，没在称东西"
+          "note": "秤盘空着、持平，没在称东西"
         },
         {
           "rws": "distributing_coins",
           "zh": "把钱分给穷苦的人",
-          "status": "present",
-          "symbol_ref": "giving_coin",
+          "status": "altered",
+          "symbol_ref": "golden_sparkles",
           "basis": "waite_text",
-          "note": "正递给左边那只，右边那只已经拿到"
+          "note": "奶蛙伸手向小奶蛙施予，但手里没有钱币，洒下的是金色光点",
+          "zh_ours": "伸手向跪着的人洒下金色光点"
         },
         {
           "rws": "needy_kneeling",
@@ -4413,64 +4467,59 @@
           "symbol_ref": "kneeling_naiwas",
           "basis": "waite_text",
           "note": "人物由两只小奶蛙代替，披破麻布；两人这个数量来自 Smith 原画",
-          "zh_ours": "跪在石地上接星币的两个人"
+          "zh_ours": "披破麻布、跪着仰头举手的两个人"
         },
         {
           "rws": "six_pentacles_above",
           "zh": "画面上方悬着的六枚星币",
-          "status": "absent",
-          "symbol_ref": null,
+          "status": "present",
+          "symbol_ref": "six_floating_pentacles",
           "basis": "smith_image",
-          "note": "星币都在手里和钱袋里，空中没有"
+          "note": "排成倒三角 3-2-1"
         }
       ],
       "style_removed": [
         {
-          "id": "gothic_cathedral",
-          "zh": "远处的哥特大教堂尖塔",
+          "id": "gothic_arcade",
+          "zh": "两侧哥特尖拱石拱廊",
           "note": ""
         },
         {
-          "id": "gothic_colonnade",
-          "zh": "左上哥特尖拱石柱廊",
+          "id": "gothic_spires",
+          "zh": "远处的哥特尖塔",
           "note": ""
         },
         {
           "id": "black_roses_thorns",
-          "zh": "黑玫瑰与金色荆棘藤",
-          "note": ""
+          "zh": "黑玫瑰与成套的荆棘藤",
+          "note": "荆棘藤偏棕金色，按口径和黑玫瑰一起算风格化"
         }
       ],
       "naiwa_kept": [
         {
-          "id": "apple_orchard",
-          "zh": "结红苹果的果园",
+          "id": "golden_sparkles",
+          "zh": "从手下洒落的金色光点",
+          "note": "代替传统的递钱动作；判断不准：也可视为 distributing_coins 的改动本身"
+        },
+        {
+          "id": "stone_steps",
+          "zh": "奶蛙站的石阶，比小奶蛙高一截",
           "note": ""
         },
         {
-          "id": "market_stalls",
-          "zh": "集市摊位与红色帐篷",
+          "id": "cypress_trees",
+          "zh": "背景的柏树",
           "note": ""
         },
         {
-          "id": "fruit_cart",
-          "zh": "装苹果和葡萄的木推车",
+          "id": "white_roses",
+          "zh": "左侧的白玫瑰",
           "note": ""
         },
         {
-          "id": "fruit_basket",
-          "zh": "右侧一篮梨等水果",
-          "note": ""
-        },
-        {
-          "id": "coin_purse",
-          "zh": "倒在地上滑出星币的深红钱袋",
-          "note": ""
-        },
-        {
-          "id": "fallen_leaves",
-          "zh": "地上的红色落叶",
-          "note": ""
+          "id": "feathered_cap",
+          "zh": "奶蛙的羽饰天鹅绒软帽",
+          "note": "判断不准：偏衣着，但能对应商人身份"
         }
       ]
     },
@@ -4562,17 +4611,17 @@
           "status": "altered",
           "symbol_ref": "naiwa_craftsman",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；系皮围裙、挂工具袋，锤凿敲刻金币；韦特原文说是「石匠」，我们刻的是金属金币",
-          "zh_ours": "执锤凿刻星币的工匠"
+          "note": "人物由奶蛙代替；系皮围裙，锤凿刻金币；韦特原文说是「石匠」，我们刻的是金属金币",
+          "zh_ours": "系皮围裙、用锤凿刻星币的人"
         },
         {
           "rws": "trophies_displayed",
           "zh": "作为成品展示的星币",
           "status": "altered",
-          "symbol_ref": "hanging_pentacles",
+          "symbol_ref": "post_pentacles",
           "basis": "waite_text",
-          "note": "传统是一根竖柱上一列挂着；我们是木板墙上两列各 4 枚，共 8 枚",
-          "zh_ours": "木板墙上挂成两列的成品星币"
+          "note": "和传统一样挂在一根竖柱上，但柱上是 5 枚，另 2 枚成品放在桌上",
+          "zh_ours": "木柱上用链子串挂的五枚星币"
         },
         {
           "rws": "carving_pentacle",
@@ -4589,7 +4638,7 @@
           "symbol_ref": "naiwa_gaze",
           "basis": "smith_image",
           "note": "传统低头专注；奶蛙眼睛望向前方，没在看手里的星币",
-          "zh_ours": "抬眼望向前方的工匠"
+          "zh_ours": "手上干着活、眼睛望向前方的人"
         },
         {
           "rws": "leather_apron",
@@ -4605,7 +4654,7 @@
           "status": "present",
           "symbol_ref": "workbench",
           "basis": "smith_image",
-          "note": "我们有木凳、树桩砧台和前景大工作台"
+          "note": "粗木桌"
         },
         {
           "rws": "pentacle_on_ground",
@@ -4613,65 +4662,65 @@
           "status": "absent",
           "symbol_ref": null,
           "basis": "smith_image",
-          "note": "地上没有星币；多出的金币摞在工作台上和绿布上"
+          "note": "地上没有星币；柱上和桌上之外没有别的星币"
         },
         {
           "rws": "distant_town",
           "zh": "远处的小镇",
           "status": "altered",
-          "symbol_ref": "gothic_spires",
+          "symbol_ref": "gothic_cathedral",
           "basis": "smith_image",
-          "note": "传统也有远处城镇；我们远处是哥特尖塔城堡和石拱廊",
-          "zh_ours": "远处尖塔林立的城堡"
+          "note": "传统也有远处城镇；我们背景是较近的哥特大教堂和拱廊",
+          "zh_ours": "远处有尖塔和花窗的大教堂"
         }
       ],
       "style_removed": [
         {
-          "id": "gothic_spires_style",
-          "zh": "远处哥特尖塔城堡的样式",
-          "note": "远景城镇本身对应传统 distant_town，只把哥特尖塔样式算风格化"
+          "id": "gothic_cathedral_style",
+          "zh": "背景大教堂的哥特尖塔与花窗样式",
+          "note": "远景建筑本身对应传统 distant_town，只把哥特样式算风格化"
+        },
+        {
+          "id": "gothic_arcade",
+          "zh": "常春藤哥特尖拱拱廊与左上石拱",
+          "note": ""
+        },
+        {
+          "id": "black_roses",
+          "zh": "黑玫瑰",
+          "note": ""
+        },
+        {
+          "id": "gold_thorn_vines",
+          "zh": "和黑玫瑰成套的金刺荆棘藤",
+          "note": ""
         }
       ],
       "naiwa_kept": [
         {
-          "id": "workshop_porch",
-          "zh": "爬满常春藤的木梁作坊门廊和石屋",
-          "note": ""
-        },
-        {
-          "id": "tools",
-          "zh": "工具袋、工具筒里的凿子、钳子等工具",
+          "id": "tool_pocket",
+          "zh": "围裙口袋里的三把工具",
           "note": ""
         },
         {
           "id": "gold_shavings",
-          "zh": "砧台和工作台上的金色碎屑",
+          "zh": "桌上的金色卷屑",
           "note": ""
         },
         {
-          "id": "coin_stack",
-          "zh": "工作台上的一叠金币和绿布上的一枚",
-          "note": "数量上让画面星币总数超过 8"
+          "id": "table_pentacles",
+          "zh": "桌上两枚刻好的星币",
+          "note": "和柱上 5 枚合起来是成品 7 枚"
         },
         {
-          "id": "green_cloth",
-          "zh": "镶金边的墨绿布",
+          "id": "cypress_trees",
+          "zh": "背景的柏树",
           "note": ""
         },
         {
-          "id": "red_banner",
-          "zh": "墙上的暗红金穗旗幡",
-          "note": "判断不准：旗幡偏装饰，也可能算风格化"
-        },
-        {
-          "id": "pink_roses",
-          "zh": "左侧淡粉白色的攀援玫瑰",
-          "note": "不是黑玫瑰，按普通花保留"
-        },
-        {
-          "id": "stone_arcade",
-          "zh": "远处的石拱廊",
-          "note": "判断不准：圆拱不算典型哥特，也可视为远景城镇的一部分"
+          "id": "white_rose_bushes",
+          "zh": "背景的白玫瑰丛",
+          "note": ""
         }
       ]
     },
@@ -4683,8 +4732,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_robed",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；墨绿天鹅绒斗篷绣金葡萄藤",
-          "zh_ours": "披墨绿斗篷站在园中的人"
+          "note": "人物由奶蛙代替；墨绿天鹅绒斗篷绣金葡萄叶，戴月桂冠",
+          "zh_ours": "披葡萄叶纹斗篷、站在藤间的人"
         },
         {
           "rws": "bird_on_wrist",
@@ -4692,40 +4741,41 @@
           "status": "present",
           "symbol_ref": "hooded_falcon",
           "basis": "waite_text",
-          "note": "戴皮头罩的猎鹰停在左手护手上，和 Smith 原画同在左手"
+          "note": "戴皮头罩的猎鹰停在左手上；没有护手"
         },
         {
           "rws": "grapevines_abundance",
           "zh": "满园葡萄藤",
           "status": "present",
-          "symbol_ref": "grape_arbor",
+          "symbol_ref": "grapevines",
           "basis": "waite_text",
           "note": ""
         },
         {
           "rws": "manor_house",
           "zh": "宅邸",
-          "status": "present",
-          "symbol_ref": "manor",
+          "status": "altered",
+          "symbol_ref": "hilltop_castle",
           "basis": "waite_text",
-          "note": "托斯卡纳式石宅，带拱廊和旗帜"
+          "note": "远处是山顶尖塔城堡，不是庄园宅邸",
+          "zh_ours": "远处山顶上的尖塔城堡"
         },
         {
           "rws": "wide_domain",
           "zh": "广阔的庄园",
-          "status": "present",
-          "symbol_ref": "terraced_vineyards",
+          "status": "absent",
+          "symbol_ref": null,
           "basis": "waite_text",
-          "note": "梯田葡萄园铺满山坡"
+          "note": "背景是树林山坡和废墟拱廊，看不到成片庄园或葡萄田"
         },
         {
           "rws": "pentacles_on_vines",
           "zh": "葡萄藤间的星币",
           "status": "altered",
-          "symbol_ref": "hanging_pentacles",
+          "symbol_ref": "vine_pentacles",
           "basis": "smith_image",
-          "note": "传统星币堆在人物两侧藤下；我们挂在藤上，而且是 10 枚",
-          "zh_ours": "挂在葡萄藤间的星币"
+          "note": "传统星币堆在人物两侧藤下；我们挂在藤上，两侧各 3、底部 3，共 9 枚",
+          "zh_ours": "挂在葡萄藤上的九枚星币"
         },
         {
           "rws": "hand_on_pentacle",
@@ -4733,7 +4783,7 @@
           "status": "absent",
           "symbol_ref": null,
           "basis": "smith_image",
-          "note": "奶蛙右手搭在自己肚子上，没碰星币"
+          "note": "奶蛙右手垂在身侧，没碰星币"
         },
         {
           "rws": "floral_robe",
@@ -4741,8 +4791,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_robed",
           "basis": "smith_image",
-          "note": "传统是绣花长袍；我们是墨绿天鹅绒斗篷绣金葡萄藤",
-          "zh_ours": "葡萄藤纹样的墨绿长斗篷"
+          "note": "传统是绣花长袍；我们是墨绿天鹅绒斗篷绣金葡萄叶",
+          "zh_ours": "绣满葡萄叶与葡萄串的长斗篷"
         },
         {
           "rws": "snail",
@@ -4753,37 +4803,48 @@
           "note": "画面里找不到蜗牛"
         }
       ],
-      "style_removed": [],
+      "style_removed": [
+        {
+          "id": "gothic_columns",
+          "zh": "左上哥特尖拱花窗石柱",
+          "note": ""
+        },
+        {
+          "id": "gothic_ruins",
+          "zh": "右侧哥特废墟拱廊",
+          "note": ""
+        },
+        {
+          "id": "castle_spires_style",
+          "zh": "远处城堡的哥特尖塔样式",
+          "note": "城堡本体对应传统 manor_house（altered），只把哥特尖塔样式算风格化"
+        },
+        {
+          "id": "black_roses",
+          "zh": "黑玫瑰",
+          "note": ""
+        },
+        {
+          "id": "thorn_vines",
+          "zh": "和黑玫瑰成套的荆棘藤",
+          "note": ""
+        }
+      ],
       "naiwa_kept": [
         {
-          "id": "white_lilies",
-          "zh": "右下的白百合",
-          "note": ""
-        },
-        {
-          "id": "grape_basket",
-          "zh": "左下一篮葡萄",
-          "note": ""
-        },
-        {
-          "id": "stone_column",
-          "zh": "缠藤的石柱",
-          "note": ""
-        },
-        {
-          "id": "balustrade",
-          "zh": "右侧石栏杆",
+          "id": "laurel_wreath",
+          "zh": "头上的金色月桂冠",
           "note": ""
         },
         {
           "id": "cypress_trees",
-          "zh": "山坡上的柏树",
+          "zh": "背景的柏树",
           "note": ""
         },
         {
-          "id": "stone_arcade",
-          "zh": "大宅旁的多孔石拱廊",
-          "note": "判断不准：圆拱不算哥特，可视为大宅一部分"
+          "id": "green_grapes",
+          "zh": "青绿葡萄串",
+          "note": "紫葡萄对应传统葡萄藤，青葡萄只是同类补充；判断不准"
         }
       ]
     },
@@ -4795,8 +4856,8 @@
           "status": "altered",
           "symbol_ref": "elder_naiwa",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；披墨绿金纹长袍、拄金手杖坐在石长椅上，外形看不出年长",
-          "zh_ours": "披长袍、拄金手杖坐在石椅上的人"
+          "note": "人物由奶蛙代替；毛领墨绿金纹长袍、拄金顶长杖坐在雕花金椅上，外形看不出年长",
+          "zh_ours": "披毛领长袍、拄杖坐在雕花椅上的人"
         },
         {
           "rws": "man_and_woman",
@@ -4804,8 +4865,8 @@
           "status": "altered",
           "symbol_ref": "talking_pair",
           "basis": "waite_text",
-          "note": "由两只成年奶蛙代替，看不出男女，在庭院里面对面交谈，一只抱书",
-          "zh_ours": "庭院里面对面交谈的两个人"
+          "note": "由两只奶蛙代替，一穿长袍一穿长裙，在拱门内的庭院里相对交谈；体形看不出男女",
+          "zh_ours": "拱门内一袍一裙、相对交谈的两个人"
         },
         {
           "rws": "child",
@@ -4813,16 +4874,16 @@
           "status": "altered",
           "symbol_ref": "child_naiwa",
           "basis": "waite_text",
-          "note": "由小奶蛙代替；坐在地上带笑，眼睛看着大狗，不是好奇地望着",
-          "zh_ours": "坐在地上、手搭两只狗头的小孩"
+          "note": "由小奶蛙代替；躲在长裙奶蛙身后探头，望向画面左侧",
+          "zh_ours": "躲在长裙者身后探头的孩子"
         },
         {
           "rws": "child_hand_on_dog",
           "zh": "孩子的手搭在狗身上",
-          "status": "present",
-          "symbol_ref": "child_naiwa",
+          "status": "absent",
+          "symbol_ref": null,
           "basis": "waite_text",
-          "note": "小奶蛙两只手各搭在一只狗头上"
+          "note": "小奶蛙的手搭在长裙上，离狗很远"
         },
         {
           "rws": "two_dogs",
@@ -4830,8 +4891,8 @@
           "status": "altered",
           "symbol_ref": "white_dogs",
           "basis": "waite_text",
-          "note": "两只白狗，一大一小，在小奶蛙身边亲昵/睡觉，没有围着长者",
-          "zh_ours": "依偎在小孩身边的一大一小两只白狗"
+          "note": "两只白色长毛狗趴在长者左右两侧，安静地趴着，没有凑向长者",
+          "zh_ours": "趴在坐椅两侧的两只白色长毛狗"
         },
         {
           "rws": "archway",
@@ -4839,26 +4900,26 @@
           "status": "altered",
           "symbol_ref": "gothic_archway",
           "basis": "waite_text",
-          "note": "传统也有拱门；我们画成哥特尖拱，带镂空和黑玫瑰",
-          "zh_ours": "爬满常春藤的雕花尖拱门"
+          "note": "传统也有拱门；我们画成哥特尖拱，带镂空，爬满常春藤和黑玫瑰",
+          "zh_ours": "雕花石柱撑起、爬满常春藤的尖拱门"
         },
         {
           "rws": "house_and_domain",
           "zh": "宅院与领地",
           "status": "altered",
-          "symbol_ref": "town_and_castle",
+          "symbol_ref": "courtyard_arcade",
           "basis": "waite_text",
-          "note": "拱门外是小镇、拱廊和山顶城堡，看不到单独的宅门",
-          "zh_ours": "拱门外的小镇、拱廊和山顶城堡"
+          "note": "拱门内是带喷泉的庭院、哥特拱廊和大教堂",
+          "zh_ours": "拱门内带喷泉的庭院、拱廊和教堂"
         },
         {
           "rws": "tree_of_life_pentacles",
           "zh": "按生命之树排列的十枚星币",
           "status": "altered",
-          "symbol_ref": "arch_pentacles",
+          "symbol_ref": "pillar_pentacles",
           "basis": "smith_image",
-          "note": "我们是沿拱门弧形排成一圈，只有 9 枚",
-          "zh_ours": "沿拱门弧形排成一圈的星币"
+          "note": "数量 10 枚一致；排法是两根门柱各竖排 5 枚，不是生命之树",
+          "zh_ours": "两根门柱上各竖嵌五枚的十枚星币"
         },
         {
           "rws": "coat_of_arms",
@@ -4866,24 +4927,24 @@
           "status": "absent",
           "symbol_ref": null,
           "basis": "smith_image",
-          "note": "拱门上没有纹章"
+          "note": "拱门和门柱上没有纹章"
         }
       ],
       "style_removed": [
         {
-          "id": "black_roses",
-          "zh": "拱门和前景的黑玫瑰",
-          "note": ""
-        },
-        {
-          "id": "gold_tendrils",
-          "zh": "与黑玫瑰成套的金色卷藤",
-          "note": ""
-        },
-        {
           "id": "gothic_arch_style",
           "zh": "拱门的哥特尖拱与镂空样式",
           "note": "拱门本身对应传统 archway，只把哥特样式算风格化"
+        },
+        {
+          "id": "gothic_arcade_cathedral",
+          "zh": "庭院的哥特拱廊、花窗和大教堂尖塔",
+          "note": "庭院本体对应传统 house_and_domain，只把哥特样式算风格化"
+        },
+        {
+          "id": "black_roses",
+          "zh": "拱门上和四角的黑玫瑰",
+          "note": ""
         }
       ],
       "naiwa_kept": [
@@ -4894,28 +4955,28 @@
         },
         {
           "id": "cypress_trees",
-          "zh": "拱门外的柏树",
+          "zh": "拱门内的柏树",
           "note": ""
         },
         {
-          "id": "pentagram_book",
-          "zh": "奶蛙抱着的刻五角星的书",
+          "id": "pink_roses",
+          "zh": "庭院里的粉红玫瑰",
           "note": ""
         },
         {
-          "id": "gold_cane",
-          "zh": "长者手里的金手杖",
+          "id": "gold_staff",
+          "zh": "长者手里的金顶长杖",
           "note": ""
         },
         {
-          "id": "sleeping_puppy",
-          "zh": "睡着的小白狗",
-          "note": "狗本身对应传统，「一只在睡觉、一只伸舌头亲昵」是我们的姿态"
+          "id": "gilded_chair",
+          "zh": "长者坐的雕花金扶手椅",
+          "note": ""
         },
         {
-          "id": "garden_flowers",
-          "zh": "前景的小白花和粉花",
-          "note": ""
+          "id": "child_hiding",
+          "zh": "小奶蛙躲在长裙奶蛙身后探头",
+          "note": "这是我们的姿态，传统孩子是在看狗、摸狗"
         }
       ]
     },
@@ -5258,8 +5319,8 @@
           "status": "altered",
           "symbol_ref": "naiwa_king",
           "basis": "waite_text",
-          "note": "人物由奶蛙代替；墨绿天鹅绒葡萄纹长斗篷",
-          "zh_ours": "披葡萄纹长斗篷端坐王座的人"
+          "note": "人物由奶蛙代替；墨绿天鹅绒葡萄纹斗篷",
+          "zh_ours": "披葡萄纹斗篷、端坐王座的人"
         },
         {
           "rws": "bull_heads_throne",
@@ -5267,7 +5328,7 @@
           "status": "present",
           "symbol_ref": "bull_throne",
           "basis": "waite_text",
-          "note": "两侧扶手正面各一个长角公牛头"
+          "note": "椅背左右两角各一个长角公牛头"
         },
         {
           "rws": "pentacle",
@@ -5275,8 +5336,8 @@
           "status": "altered",
           "symbol_ref": "main_pentacle",
           "basis": "waite_text",
-          "note": "刻五角星；传统放在膝上用手托着，我们竖靠在扶手边，左手按在顶上",
-          "zh_ours": "竖靠扶手、手按在顶上的星币"
+          "note": "刻五角星；传统托在膝上，我们竖靠在右腿外侧，右手按在顶上",
+          "zh_ours": "竖靠在腿边、手按其顶的五角星币"
         },
         {
           "rws": "dark_face",
@@ -5290,17 +5351,17 @@
           "rws": "crown",
           "zh": "王冠",
           "status": "present",
-          "symbol_ref": "leaf_crown",
+          "symbol_ref": "gem_crown",
           "basis": "smith_image",
-          "note": "金叶饰冠镶绿宝石"
+          "note": "百合花饰金冠镶绿宝石"
         },
         {
           "rws": "sceptre",
           "zh": "手中的权杖",
           "status": "present",
-          "symbol_ref": "orb_sceptre",
+          "symbol_ref": "gem_sceptre",
           "basis": "smith_image",
-          "note": "顶端带宝球，在右手"
+          "note": "镶绿宝石的金权杖"
         },
         {
           "rws": "grapevine_robe",
@@ -5308,45 +5369,39 @@
           "status": "present",
           "symbol_ref": "naiwa_king",
           "basis": "smith_image",
-          "note": "斗篷绣满葡萄串和藤叶"
+          "note": "斗篷绣满金葡萄叶和紫葡萄串"
         },
         {
           "rws": "grapevines",
           "zh": "四周的葡萄藤",
-          "status": "present",
-          "symbol_ref": "grapevines",
+          "status": "absent",
+          "symbol_ref": null,
           "basis": "smith_image",
-          "note": ""
+          "note": "四周是玫瑰，没有葡萄藤；葡萄只在斗篷刺绣上"
         },
         {
           "rws": "garden",
           "zh": "王座周围的花园",
-          "status": "altered",
-          "symbol_ref": "terraced_vineyards",
+          "status": "absent",
+          "symbol_ref": null,
           "basis": "smith_image",
-          "note": "我们是远处梯田葡萄园，近处是葡萄藤和玫瑰",
-          "zh_ours": "远处梯田葡萄园与近处葡萄藤"
+          "note": "王座周围是玫瑰丛，但都是深酒红玫瑰（已归风格化），看不到传统的花园"
         },
         {
           "rws": "castle",
           "zh": "背后的城堡",
           "status": "altered",
-          "symbol_ref": "gothic_ruins",
+          "symbol_ref": "hilltop_castle",
           "basis": "smith_image",
-          "note": "传统也有城堡；我们远处是哥特尖塔拱廊废墟和城堡",
-          "zh_ours": "远处的废墟拱廊与城堡"
+          "note": "传统也有城堡；我们远处是山顶哥特尖塔城堡",
+          "zh_ours": "远处山顶上的尖塔城堡"
         }
       ],
       "style_removed": [
         {
-          "id": "dark_roses",
-          "zh": "暗红近黑的玫瑰",
-          "note": ""
-        },
-        {
-          "id": "gold_thorn_vines",
-          "zh": "与黑玫瑰成套的金色荆棘藤",
-          "note": ""
+          "id": "wine_red_roses",
+          "zh": "四周的深酒红色玫瑰",
+          "note": "判断不准：颜色是深酒红，比黑玫瑰红，按「暗红近黑的玫瑰」口径归风格化"
         },
         {
           "id": "throne_tracery",
@@ -5354,36 +5409,31 @@
           "note": "王座本身对应传统，只把哥特镂空算风格化"
         },
         {
-          "id": "gothic_ruins_style",
-          "zh": "远处城堡的哥特尖塔与废墟拱廊样式",
-          "note": "城堡本身对应传统 castle，只把哥特样式算风格化"
+          "id": "castle_spires_style",
+          "zh": "远处城堡的哥特尖塔样式",
+          "note": "城堡本体对应传统 castle，只把哥特样式算风格化"
+        },
+        {
+          "id": "ruined_arcade",
+          "zh": "右侧拱廊废墟",
+          "note": ""
         }
       ],
       "naiwa_kept": [
         {
-          "id": "grape_bowl",
-          "zh": "左下一金碗青紫葡萄",
-          "note": ""
-        },
-        {
-          "id": "scattered_coins",
-          "zh": "碗后和台阶上散落的 4 枚金币",
-          "note": "让画面星币总数超过 1 枚"
-        },
-        {
-          "id": "white_flowers",
-          "zh": "右侧的白色小花",
+          "id": "throne_steps",
+          "zh": "王座前的石阶",
           "note": ""
         },
         {
           "id": "cypress_trees",
-          "zh": "远处的柏树",
+          "zh": "远处山坡的柏树",
           "note": ""
         },
         {
-          "id": "orb_sceptre_grapes",
-          "zh": "权杖宝球上的葡萄纹",
-          "note": "判断不准：属道具装饰细节"
+          "id": "lion_clasps",
+          "zh": "胸前两枚狮头金扣",
+          "note": "判断不准：偏衣着装饰，但图案明确"
         }
       ]
     }

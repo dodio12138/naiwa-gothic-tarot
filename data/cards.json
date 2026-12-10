@@ -2565,13 +2565,13 @@
           "en": "Six sticks below. I only have one, but I'm standing higher."
         },
         {
-          "zh": "风把我的披风吹起来了。看起来很英勇。其实是风大。",
-          "en": "The wind blew my cape up. Looks heroic. It's just windy."
+          "zh": "风把旗子吹起来了。看起来很英勇。其实是风大。",
+          "en": "The wind blew the banners up. Looks heroic. It's just windy."
         }
       ],
       "scene": {
-        "zh": "橙红色的晚霞下，奶蛙站在岩石山顶，双手横握一根发芽的权杖，六根权杖从山脊下方伸上来，披风被风吹起。",
-        "en": "Under an orange-red sky Naiwa stands on a rocky summit holding a sprouting wand crosswise, six wands rising from below the ridge, its cape blown back by the wind."
+        "zh": "橙红色的落日晚霞下，奶蛙两脚叉开站在岩石山顶，双手斜握一根发芽的权杖横在身前，六根权杖从岩石下方朝上竖起，旁边飘着两面破旧的红旗。",
+        "en": "Under an orange-red sunset Naiwa stands feet apart on a rocky summit holding a sprouting wand diagonally across its body, six wands rising from below the rock, two tattered red banners flying nearby."
       },
       "origin": {
         "zh": "韦特牌中，一个人站在高处挥杖抵挡下方伸来的六根木杖，两只脚穿着不一样的鞋——仓促应战。它代表捍卫自己的位置与信念，以少敌多。",
@@ -2645,8 +2645,8 @@
       },
       "whispers": [
         {
-          "zh": "八根权杖从我头上飞过去了。我只来得及抬头。",
-          "en": "Eight wands flew over my head. I only had time to look up."
+          "zh": "八根权杖从我头上飞过去了。我只来得及看一眼。",
+          "en": "Eight wands flew over my head. I only had time to glance."
         },
         {
           "zh": "它们飞得很快。我走得很慢。但我们去同一个地方。",
@@ -2654,8 +2654,8 @@
         }
       ],
       "scene": {
-        "zh": "晴朗的正午蓝天下，八根发芽的权杖排成一列斜飞过绿色山丘，奶蛙站在下面小小地仰头看着。",
-        "en": "Under a bright noon sky eight sprouting wands fly diagonally in formation over green hills while a small Naiwa looks up from below."
+        "zh": "晴朗的蓝天下，八根发芽的权杖分成两组斜飞过天空、拖着金色光焰，披暗红斗篷的奶蛙站在哥特石栏杆上望向右边，下面是河谷和绿色山丘。",
+        "en": "Under a clear blue sky eight sprouting wands fly diagonally in two groups trailing golden flame, while Naiwa in a dark red cape stands on a gothic stone balustrade looking off to the right over a river valley and green hills."
       },
       "origin": {
         "zh": "这是韦特牌里少见没有人物的一张：八根木杖斜飞过开阔的田野与河流。它象征快速的行动、远方的消息、旅行，以及「箭已离弦」的状态。",
@@ -2738,8 +2738,8 @@
         }
       ],
       "scene": {
-        "zh": "阴沉的黄昏里，篝火映红废墟，奶蛙头上贴着小绷带，倚着一根权杖站岗，身后八根权杖排成栅栏。",
-        "en": "In an overcast dusk lit by a campfire, Naiwa wears a small bandage and leans on one wand, keeping watch before a fence of eight wands."
+        "zh": "橙金色的晚霞映着哥特教堂废墟，奶蛙额头贴着纱布、披着破旧斗篷，双臂交叠搭在身前一根权杖顶上，身后八根缠着红布条的权杖排成栅栏。",
+        "en": "Under an orange-gold sunset before gothic cathedral ruins, Naiwa, gauze on its forehead and a tattered cape on its shoulders, rests its folded arms on top of one wand before a fence of eight wands tied with red cloth."
       },
       "origin": {
         "zh": "韦特牌中，一个头缠绷带的人倚杖而立，警惕地回望，身后八根木杖排成一道墙。它代表经历挫折后仍坚持的韧性，也提醒过度防备会让人疲惫。",
@@ -2804,8 +2804,8 @@
         ]
       },
       "up": {
-        "zh": "你抱着一大捆权杖走向远方的村庄，责任太多压得看不见前路。终点不远，但这样走太辛苦。",
-        "en": "You carry a huge bundle of wands toward a distant village, so loaded you can't see the road. The end is near, but this is too heavy."
+        "zh": "你抱着一大捆权杖一步步往前走，责任太多压得看不见前路。终点不远，但这样走太辛苦。",
+        "en": "You trudge on with a huge bundle of wands, so loaded you can't see the road. The end is near, but this is too heavy."
       },
       "rev": {
         "zh": "终于学会放下一些担子，或者已经被压垮。分工、拒绝和休息都是能力。",
@@ -2817,13 +2817,13 @@
           "en": "I'm carrying ten sticks. My belly leads the way."
         },
         {
-          "zh": "村庄就在前面。我闭上眼睛也能走到。因为看不见路。",
-          "en": "The village is just ahead. I could walk there with my eyes closed — I can't see the road anyway."
+          "zh": "终点就在前面。我闭上眼睛也能走到。反正也看不见脚下的路。",
+          "en": "The finish is just ahead. I could walk there with my eyes closed — I can't see the path under my feet anyway."
         }
       ],
       "scene": {
-        "zh": "金色的夕阳里，奶蛙抱着一大捆发芽的权杖，肚子顶在前面，一步一步走向远方的村庄。",
-        "en": "In golden sunset Naiwa hugs a huge bundle of sprouting wands, belly pushing forward, plodding step by step toward a distant village."
+        "zh": "金橙色的太阳在背后放光，奶蛙把一大捆麻绳捆着的发芽权杖抱在胸前，脸从两把权杖中间露出来，沿着岩石小路朝前走，身后山坡上是村镇。",
+        "en": "With a golden-orange sun blazing behind it, Naiwa hugs a huge rope-bound bundle of sprouting wands to its chest, face peeking out between two leafy sprays, walking forward along a rocky path with a hillside town behind."
       },
       "origin": {
         "zh": "传统画面中，一个人弯腰抱着十根木杖走向远处的房屋，脸几乎被杖挡住。这是火元素走到极限：成功带来的责任，变成了沉重的负担。",
@@ -4820,8 +4820,8 @@
         ]
       },
       "up": {
-        "zh": "小船载着六把剑，从湍急的水面驶向平静的彼岸。离开困境的路虽然安静，却在一点点变好。",
-        "en": "A small boat carries six swords from rough water toward a calmer shore. The way out of trouble is quiet, but it's getting better bit by bit."
+        "zh": "小船载着六把剑，在平静的水面上驶向远方的彼岸。离开困境的路虽然安静，却在一点点变好。",
+        "en": "A small boat carries six swords over calm water toward a distant shore. The way out of trouble is quiet, but it's getting better bit by bit."
       },
       "rev": {
         "zh": "想离开却走不了，或者带着旧包袱上路。",
@@ -4829,17 +4829,17 @@
       },
       "whispers": [
         {
-          "zh": "我在撑船。船上的那位一直没说话。我也没说。",
-          "en": "I'm poling the boat. The one aboard hasn't said a word. Neither have I."
+          "zh": "我在撑船。船上的两位一直没说话。我也没说。",
+          "en": "I'm poling the boat. The two aboard haven't said a word. Neither have I."
         },
         {
-          "zh": "这边的水很急，前面的水很平。我们慢慢过去。",
-          "en": "The water here is rough; ahead it's calm. We'll get there slowly."
+          "zh": "水面很平，对岸还很远。我们慢慢过去。",
+          "en": "The water is calm; the far shore is still a long way off. We'll get there slowly."
         }
       ],
       "scene": {
-        "zh": "清冷的黎明，奶蛙站在小木船的船尾撑篙，船头坐着一个安静的披斗篷小身影，船上立着六把银剑；一边是湍急的水，前方是平静的水面和远处有塔楼的海岸。",
-        "en": "In a cool dawn Naiwa poles a small wooden boat from the stern, a quiet cloaked figure at the bow, six silver swords standing in the boat; rough water to one side, calm water and a towered shore ahead."
+        "zh": "乌云密布的灰色天空下，奶蛙站在旧木船的船尾撑篙，船中背对着坐着一大一小两个披兜帽斗篷的身影，两边各立着三把银剑；四周水面平静，远处雾中的山崖上有座哥特城堡。",
+        "en": "Under a heavy grey sky Naiwa poles an old wooden boat from the stern, two hooded, cloaked figures, one large and one small, sitting amidships with their backs turned, three silver swords standing on each side; the water all around is calm, a gothic castle on misty cliffs in the distance."
       },
       "origin": {
         "zh": "传统画面中，船夫撑着载有母子的小船驶向对岸，船上插着六把剑；船一侧水流湍急，另一侧平静。它是带着伤痛的过渡与迁移：离开风暴，驶向更安稳的地方。",
@@ -4988,8 +4988,8 @@
         ]
       },
       "up": {
-        "zh": "奶蛙被丝带松松地缠着，周围插着八把剑。看起来被困住了，其实丝带一挣就开——困住你的更多是想法。",
-        "en": "Naiwa is loosely wrapped in ribbon, ringed by eight swords. It looks trapped, yet the ribbon would slip with one shrug — what holds you is mostly thought."
+        "zh": "奶蛙被丝带松松地缠着，两边插着八把剑。看起来被困住了，其实丝带一挣就开——困住你的更多是想法。",
+        "en": "Naiwa is loosely wrapped in ribbon, flanked by eight swords. It looks trapped, yet the ribbon would slip with one shrug — what holds you is mostly thought."
       },
       "rev": {
         "zh": "意识到自己其实可以离开，开始一点点挣脱束缚。",
@@ -5006,8 +5006,8 @@
         }
       ],
       "scene": {
-        "zh": "雾气笼罩的阴天湿地上，奶蛙身上松松地缠着白丝带，周围一圈插着八把银剑，远处山上有座城堡。",
-        "en": "On a misty overcast marsh Naiwa stands loosely wrapped in white ribbon, ringed by eight silver swords planted in the ground, a castle on a distant hill."
+        "zh": "乌云翻滚的阴天湿地上，奶蛙蒙着眼睛，身上松松地绕着几圈银灰色丝带，左右两边各插着四把银剑，远处雾中的山崖上有座城堡。",
+        "en": "On a stormy overcast marsh Naiwa stands blindfolded, loosely looped in silver-grey ribbon, four silver swords planted on each side, a castle on a misty cliff in the distance."
       },
       "origin": {
         "zh": "传统画面中，一位被蒙眼、松绑的女子站在泥地里，周围立着八把剑，远处是城堡。绳索并不牢固，剑也没有完全围住她——它讲的是自我设限与无力感。",
@@ -5085,13 +5085,13 @@
           "en": "I can't sleep. The swords on the wall are still there. When I reach nine, I start over."
         },
         {
-          "zh": "蜡烛还亮着。只要它亮着，我就不是一个人。",
-          "en": "The candle is still lit. As long as it is, I'm not alone."
+          "zh": "月亮还亮着。只要它亮着，我就不是一个人。",
+          "en": "The moon is still shining. As long as it is, I'm not alone."
         }
       ],
       "scene": {
-        "zh": "漆黑的夜里，奶蛙在雕花木床上坐起，双手捂着脸颊，床头一支小蜡烛亮着，身后深色石墙上整齐横挂着九把银剑。",
-        "en": "In the dark of night Naiwa sits up in a carved wooden bed, hands pressed to its cheeks, a small candle lit on the bedside, nine silver swords hung in rows on the dark stone wall behind."
+        "zh": "夜里的哥特石室中，奶蛙盖着深蓝被子在雕花床上坐起，双手捂住眼睛，身后深色石墙上分三组横挂着九把银剑，尖拱窗外是一轮满月。",
+        "en": "In a gothic stone chamber at night Naiwa sits up in an ornate bed under a dark blue quilt, hands over its eyes, nine silver swords hung in three groups on the dark stone wall behind, a full moon beyond the pointed window."
       },
       "origin": {
         "zh": "韦特牌中，一个人深夜从床上坐起掩面哭泣，墙上横挂九把剑，被子上绣着玫瑰与星座符号。它是焦虑、噩梦与自责，很多痛苦来自脑中而非现实。",
@@ -5996,8 +5996,8 @@
         ]
       },
       "up": {
-        "zh": "奶蛙一手拿着天平，一手把星币分给需要的人。有给有收，资源在流动中变得公平。",
-        "en": "Naiwa holds a balance in one hand and gives coins with the other. Giving and receiving keep resources flowing fairly."
+        "zh": "奶蛙一手拿着天平，一手把金色光点洒给需要的人。有给有收，资源在流动中变得公平。",
+        "en": "Naiwa holds a balance in one hand and scatters golden sparkles with the other. Giving and receiving keep resources flowing fairly."
       },
       "rev": {
         "zh": "给予带着条件，或者付出与回报严重失衡。",
@@ -6005,8 +6005,8 @@
       },
       "whispers": [
         {
-          "zh": "我在发金币。天平是用来确认我没有多给的。",
-          "en": "I'm handing out coins. The scale is to make sure I don't give too much."
+          "zh": "我在撒金色的光点。天平是用来确认我没有多给的。",
+          "en": "I'm scattering golden sparkles. The scale is to make sure I don't give too much."
         },
         {
           "zh": "他们跪着。我说站起来吧，地上凉。",
@@ -6014,8 +6014,8 @@
         }
       ],
       "scene": {
-        "zh": "明亮温暖的正午，果园旁的小镇广场上，奶蛙披着深红商人斗篷，一手提着金色小天平，一手把星币递给两只跪在面前的小奶蛙。",
-        "en": "At bright warm noon in a town square by an orchard, Naiwa in a deep red merchant's cape holds a small golden scale in one hand and gives coins to two small Naiwas kneeling before it."
+        "zh": "阳光明亮的哥特庭园里，奶蛙戴着羽饰软帽、披墨绿绣金斗篷站在石阶上，一手提着金色天平，一手洒下一串金色光点，两只披破麻布的小奶蛙跪在阶下伸手去接，六枚星币悬在头顶。",
+        "en": "In a sunlit gothic garden Naiwa, in a feathered cap and a dark green gold-embroidered cloak, stands on stone steps holding a golden scale in one hand and letting golden sparkles fall from the other, two small Naiwas in ragged burlap kneeling below to catch them, six coins floating overhead."
       },
       "origin": {
         "zh": "传统画面中，一位富商一手持天平，一手向跪地的乞丐施舍金币。它讲的是慷慨与公平，也提醒人们注意施与受之间的权力关系。",
@@ -6182,8 +6182,8 @@
         }
       ],
       "scene": {
-        "zh": "明亮清晨的阳光下，奶蛙系着小皮围裙坐在作坊外结实的木工作台前，用小凿子和锤子在一枚金币上刻五芒星，旁边木柱上挂着已经完成的星币，一共八枚。",
-        "en": "In bright morning sun Naiwa in a small leather apron sits at a sturdy workbench outside a workshop, carving a five-pointed star into a gold coin with a chisel and hammer; finished coins hang on a post beside it, eight in all."
+        "zh": "阳光明亮的哥特庭园里，奶蛙系着皮围裙坐在木桌前，用凿子和锤子在一枚金币上刻五芒星，桌上还放着两枚刻好的，旁边木柱上串挂着五枚，一共八枚。",
+        "en": "In a sunlit gothic garden Naiwa in a leather apron sits at a wooden table, carving a five-pointed star into a gold coin with chisel and hammer; two finished coins lie beside it and five more hang on a post, eight in all."
       },
       "origin": {
         "zh": "传统画面中，一位工匠坐在长凳上专心地雕刻星币，已完成的作品挂在一旁的柱子上，远处是城镇。它是学徒精神：专注练习、精进技艺、脚踏实地地积累。",
@@ -6266,8 +6266,8 @@
         }
       ],
       "scene": {
-        "zh": "温暖的金色午后，奶蛙穿着绣金的绿色长袍站在茂盛的葡萄园里，举起的三指小手上停着一只戴头罩的小猎鹰，九枚星币挂在葡萄藤间，远处是一座宅邸。",
-        "en": "In warm golden afternoon light Naiwa in a gold-embroidered green robe stands in a lush vineyard, a small hooded falcon on its raised hand, nine coins hanging among the vines, a manor in the distance."
+        "zh": "金色阳光下的葡萄园平台上，奶蛙戴着金色月桂冠、披着绣金葡萄叶的墨绿斗篷，举起的小手上停着一只戴头罩的猎鹰，九枚星币挂在葡萄藤间，远处山顶是一座城堡。",
+        "en": "On a sunlit vineyard terrace Naiwa, in a gold laurel wreath and a dark green cloak embroidered with gold grape leaves, holds up a small hand where a hooded falcon perches, nine coins hanging among the vines, a castle on a distant hilltop."
       },
       "origin": {
         "zh": "韦特牌中，一位衣着华丽的女子站在丰收的葡萄园里，手上停着戴头罩的猎鹰，身旁九枚星币。她代表通过自律与努力得来的独立、优雅与富足。",
@@ -6345,13 +6345,13 @@
           "en": "Ten coins on the archway. The oldest Naiwa says there used to be just one."
         },
         {
-          "zh": "小的那只在摸狗。狗很白，摸起来很软。",
-          "en": "The little one is petting the dogs. They're very white and very soft."
+          "zh": "小的那只躲在大人身后。狗很白，看起来很软。",
+          "en": "The little one is hiding behind a grown-up. The dogs are very white and look very soft."
         }
       ],
       "scene": {
-        "zh": "明亮温暖的午后，爬满常春藤的宏伟石拱门上嵌着十枚星币，拱门下的庭院里，年长的奶蛙穿着花纹华袍坐在长椅上，两只成年奶蛙在聊天，一只小奶蛙在摸两只友好的白狗，拱门外是繁荣的小镇。",
-        "en": "On a bright warm afternoon an ivy-covered stone archway is set with ten coins; in the courtyard an elder Naiwa in a patterned robe sits on a bench, two adults chat, and a small Naiwa pets two friendly white dogs, a prosperous town beyond."
+        "zh": "爬满常春藤和黑玫瑰的哥特尖拱门两根门柱上各嵌着五枚星币，门前一只披毛领长袍的奶蛙拄着长杖坐在雕花金椅上，两只白色长毛狗趴在左右；门内庭院里两只奶蛙在说话，一只小奶蛙从长裙后探出头，远处是喷泉和大教堂尖塔。",
+        "en": "An ivy- and black-rose-covered gothic archway is set with ten coins, five down each pillar; before it a Naiwa in a fur-collared robe sits on a carved golden chair holding a staff, a long-haired white dog lying on each side; in the courtyard beyond, two Naiwas talk while a small Naiwa peeks out from behind a gown, a fountain and cathedral spires in the distance."
       },
       "origin": {
         "zh": "传统画面中，一位老人坐在拱门下抚摸两只白狗，一对年轻夫妇和孩子在旁，十枚星币排列成生命之树的形状。它是物质层面的最终圆满：家族、财富与世代传承。",
@@ -6686,8 +6686,8 @@
         }
       ],
       "scene": {
-        "zh": "温暖的金色傍晚，奶蛙戴着缀有小叶子的金冠、穿着绣满葡萄藤的深色长袍，坐在刻着公牛头的宽大石座上，膝上放着一枚大星币，手握金色短权杖，四周是葡萄藤和富饶的城堡花园。",
-        "en": "In warm golden late-afternoon light Naiwa, in a leaf-trimmed gold crown and a dark robe embroidered with vines, sits on a broad bull-carved throne with a large coin on its knee and a short golden sceptre, grapevines and a rich castle garden around it."
+        "zh": "金色的夕照里，奶蛙戴着镶绿宝石的金冠、披着绣满金葡萄叶和紫葡萄的墨绿斗篷，端坐在椅背刻着公牛头的石王座上，一手按着身侧的大星币，一手握着镶绿宝石的金权杖，四周开满深红玫瑰，远处山顶是城堡。",
+        "en": "In golden sunset light Naiwa, in a green-gemmed gold crown and a dark green cloak embroidered with gold leaves and purple grapes, sits upright on a stone throne with bull heads carved on its back, one hand on a large coin propped at its side and the other holding a green-gemmed golden sceptre, wine-red roses all around and a castle on a distant hill."
       },
       "origin": {
         "zh": "传统画面中，国王坐在饰有公牛头的王座上，长袍上满是葡萄纹样，手持星币与权杖，身后是城堡与葡萄园。他是物质世界的成功者：富足、稳重、慷慨而有责任感。",

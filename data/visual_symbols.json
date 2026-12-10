@@ -2625,123 +2625,170 @@
     {
       "artwork_id": "naiwa.classic.wands_07",
       "card_id": "wands_07",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/wands_07.webp",
       "visual_description": {
-        "zh": "橙红色的晚霞下，披着破边暗红金绣披风的奶蛙两脚叉开站在高高的岩石顶上，双手斜握一根发芽的木权杖横在胸前；下方五根发芽的权杖从岩石四周斜伸上来，岩缝里开着深红玫瑰，远处是哥特废墟。",
-        "en": "Under an orange-red evening sky, Naiwa in a ragged-edged dark red cape with gold embroidery stands feet apart atop a high rock, holding a sprouting wooden wand diagonally across its chest with both hands; below, five sprouting wands angle up from around the rock, crimson roses grow in the cracks, and gothic ruins lie in the distance."
+        "zh": "橙红色的落日晚霞下，奶蛙两脚叉开站在一块大岩石顶上，双手斜握一根发芽的权杖横在身前；岩石下方一排六根缠着藤蔓、杖头泛金光的权杖朝上竖起，围着岩顶。左上挂着两面破旧的红旗，远处山崖上是哥特城堡与拱廊废墟，前景开着暗红近黑的玫瑰。",
+        "en": "Under an orange-red sunset, Naiwa stands feet apart on top of a large rock, holding a sprouting wand diagonally across its body with both hands; below the rock a row of six vine-wrapped wands with glowing tips rise toward the summit. Two tattered red banners hang at upper left, gothic castles and arcade ruins line the distant cliffs, and dark, near-black red roses grow in the foreground."
       },
       "suit_objects": {
         "kind": "wand",
-        "count": 6,
-        "detail": "奶蛙双手斜握一根（左手在上（画面右侧）、右手在下（画面左侧），杖头朝右上长绿叶）；下方从岩石四周斜伸上来五根：左侧两根、中下一根、右侧两根，都长着绿叶、杖头朝上指向奶蛙所在的岩顶。共 6 根（放大逐根数过），与牌号 7 不一致，下方少一根。"
+        "count": 7,
+        "detail": "奶蛙手里 1 根：双手斜握，从画面左下（低端泛金光、带两片叶）斜到画面右上（杖头长着一簇绿叶），杖身缠着细藤。岩石下方前景 6 根，从左到右一排，杖头尖、泛金色光，缠着扭曲的藤蔓、长着小绿叶；左边几根往右倾、右边几根往左倾，都朝岩顶方向。放大逐根数过：下方 6 + 手中 1 = 7，与牌号一致。左上两面红旗的旗杆是细直杆、不长叶，不算权杖。"
       },
       "visual_symbols": [
         {
           "id": "naiwa_on_summit",
           "region": "中央",
-          "zh": "奶蛙两脚叉开站在岩石顶上，像在防守，眼睛直视观者，嘴是一条平线",
-          "en": "Naiwa stands feet apart on the rock summit in a defensive stance, eyes on the viewer, mouth a flat line",
+          "zh": "奶蛙两脚叉开稳稳站在岩石顶上，身体正对观者，没穿披风；眼睛直视观者，嘴是一条平线，表情平静、沉着",
+          "en": "Naiwa stands firmly feet apart on the rock summit, body facing the viewer, wearing no cape; eyes on the viewer, mouth a flat line, calm and composed",
           "rws_ref": "figure_on_height"
         },
         {
           "id": "held_wand",
           "region": "中央，奶蛙手中",
-          "zh": "奶蛙双手斜握一根带疙瘩的木权杖横在胸前，杖头朝右上长着绿叶",
-          "en": "Naiwa grips a knobbly wooden wand diagonally across its chest with both hands, leafy tip pointing up to the right",
+          "zh": "奶蛙双手斜握一根带疙瘩、缠细藤的木权杖横在胸腹前：画面左侧那只手（它的右手）在下、握在肚子旁，画面右侧那只手（它的左手）在上、靠近肩膀；杖头朝右上长着一簇绿叶，左下端泛金光",
+          "en": "Naiwa holds a knobbly, vine-wrapped wooden wand diagonally across its chest and belly: the hand on the frame-left (its right) grips low by the belly, the hand on the frame-right (its left) grips high near the shoulder; the leafy tip points up to the right and the lower-left end glows gold",
           "rws_ref": "brandished_staff"
         },
         {
           "id": "wands_from_below",
           "region": "前景",
-          "zh": "五根发芽的木权杖从岩石下方四周斜伸上来，杖头长绿叶，指向岩顶",
-          "en": "five sprouting wooden wands angle up from below around the rock, leafy tips pointing toward the summit",
+          "zh": "六根缠着扭曲藤蔓的木权杖在岩石下方排成一排朝上竖起，杖头尖而泛金色光，长着小绿叶，两侧的杖向中间倾、朝着岩顶",
+          "en": "six wooden wands wrapped in twisting vines stand in a row below the rock, their pointed tips glowing gold and sprouting small green leaves; the outer ones lean inward toward the summit",
           "rws_ref": "six_staves_from_below"
         },
         {
-          "id": "wind_cape",
-          "region": "中央偏左",
-          "zh": "暗红天鹅绒披风，边缘破碎，绣金色叶纹，胸前金色圆形花饰扣，被风吹向左后方",
-          "en": "a dark red velvet cape with frayed edges and gold leaf embroidery, fastened by a round gold flower clasp, blown back to the left by the wind",
-          "rws_ref": null
-        },
-        {
           "id": "rocky_summit",
-          "region": "中央与前景",
-          "zh": "粗糙的大岩石山顶",
-          "en": "a rough, rocky summit",
+          "region": "中央至前景",
+          "zh": "奶蛙脚下是一块高耸、粗糙的褐色大岩石",
+          "en": "a tall, rough brown rock beneath Naiwa's feet",
           "rws_ref": "craggy_eminence"
         },
         {
-          "id": "crimson_roses",
-          "region": "左下与右侧",
-          "zh": "岩缝和左下角开着深红玫瑰",
-          "en": "crimson roses grow in the rock cracks and at lower left",
+          "id": "tattered_banners",
+          "region": "左上",
+          "zh": "左上两根旗杆上挂着两面撕破的暗红色旗子，旗面有金色纹章，随风飘",
+          "en": "two torn dark red banners with gold emblems hang from poles at upper left, fluttering in the wind",
+          "rws_ref": null
+        },
+        {
+          "id": "autumn_tree",
+          "region": "左上角",
+          "zh": "左上角一棵树伸出枝干，挂着橙金色的叶子",
+          "en": "a tree reaches in at the upper left corner with orange-gold leaves",
           "rws_ref": null
         },
         {
           "id": "gothic_ruins",
-          "region": "左上与右侧背景",
-          "zh": "远处左右都是残破的哥特尖拱废墟",
-          "en": "ruined gothic pointed arches in the distance on both sides",
+          "region": "背景",
+          "zh": "远处山崖上是好几座哥特尖塔城堡和尖拱拱廊（引水拱桥样）废墟",
+          "en": "several gothic spired castles and pointed-arch arcade (aqueduct-like) ruins on the distant cliffs",
+          "rws_ref": null
+        },
+        {
+          "id": "waterfall",
+          "region": "右侧背景",
+          "zh": "右侧山崖上有两道细瀑布：一道在右上拱廊废墟下方，一道在右侧中部山崖",
+          "en": "two thin waterfalls on the cliffs at right: one below the arcade ruins at upper right, one on the cliffs at mid-right",
+          "rws_ref": null
+        },
+        {
+          "id": "setting_sun",
+          "region": "右上",
+          "zh": "一轮大大的落日挂在右上，天空满是橙红色的云",
+          "en": "a large setting sun at upper right in a sky full of orange-red clouds",
+          "rws_ref": null
+        },
+        {
+          "id": "dark_roses_thorns",
+          "region": "左侧与前景",
+          "zh": "左侧和前景右下开着暗红近黑的大玫瑰，底部缠着带刺的金褐色荆棘藤",
+          "en": "large dark, near-black red roses on the left and at lower right, with gold-brown thorny vines along the bottom",
           "rws_ref": null
         },
         {
           "id": "flying_petals",
           "region": "空中",
-          "zh": "红色花瓣随风飘",
-          "en": "red petals blown on the wind",
+          "zh": "几片红色花瓣在空中飘",
+          "en": "a few red petals drift through the air",
           "rws_ref": null
         }
       ],
       "rws_absent": [],
       "naiwa_specific": [
-        "哥特废墟",
-        "深红玫瑰",
-        "破边金绣披风",
-        "晚霞"
+        "哥特城堡与拱廊废墟",
+        "暗红近黑的玫瑰",
+        "金色荆棘藤",
+        "破旧的红旗",
+        "落日",
+        "瀑布",
+        "秋叶树",
+        "飘落的红花瓣",
+        "杖头的金光"
       ],
       "lighting": {
-        "zh": "橙红色晚霞，暖色逆光从右后方照来，空气里有暖色雾霭",
-        "en": "orange-red evening glow with warm backlight from the right rear and a warm haze"
+        "zh": "落日从右上方逆光照来，整幅橙红暖色，山谷里有暖色雾霭，前景六根权杖的杖头发着金光",
+        "en": "the setting sun backlights the scene from the upper right, warm orange-red overall with warm haze in the valley; the tips of the six foreground wands glow gold"
       },
-      "notes": "下方只数到 5 根权杖（加奶蛙手里 1 根共 6 根），与牌号 7 和 scene「六根权杖从山脊下方伸上来」都不一致。奶蛙不是挥杖，而是双手斜横在胸前像格挡。岩缝里的玫瑰是深红色，不像近黑，归类不准。",
+      "notes": "新图下方 6 根 + 手中 1 根共 7 根，与牌号一致，scene「六根权杖从山脊下方伸上来」也对得上。scene 写「披风被风吹起」，新图奶蛙没有披风。scene 写「横握」，画面是斜握横在身前，像格挡，不是传统那种举杖迎击。奶蛙表情平静沉着，不是传统人物那种奋力迎战的神情。下方 6 根权杖是自己竖着，看不到举杖的人（传统也看不到人）。左上红旗的旗杆不算权杖。玫瑰是暗红带黑色阴影，按「暗红近黑的玫瑰」归 style_removed。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.wands_08",
       "card_id": "wands_08",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/wands_08.webp",
       "visual_description": {
-        "zh": "晴朗蓝天下，七根发芽的木权杖拖着金橙色火光尾迹，平行斜着飞过天空，杖头的绿叶朝右上方；奶蛙站在左下的岩石上，面朝前方。远处是哥特拱廊废墟、河谷、绿色丘陵和山上的城堡，前景和左侧是黑玫瑰与金色荆棘藤。",
-        "en": "Under a clear blue sky, seven sprouting wooden wands trailing golden-orange streaks fly in parallel across the sky, leafy tips toward the upper right; Naiwa stands on a rock at lower left, facing forward. In the distance are gothic arcade ruins, a river valley, green hills and a castle on a hill, with black roses and golden thorny vines in the foreground and at left."
+        "zh": "晴朗蓝天下，八根发芽的木权杖分成上下两组、每组四根，平行地从左上斜向右下飞过天空，身后拖着金色光焰；披暗红金绣披风的奶蛙站在左侧哥特石栏杆上，望向右边。下方是开阔的河谷、绿色丘陵和远山，右侧山上有座哥特城堡，前景是黑玫瑰。",
+        "en": "Under a clear blue sky, eight sprouting wooden wands in two groups of four fly in parallel from upper left to lower right, trailing golden flame; Naiwa, in a dark red cape with gold embroidery, stands on a gothic stone balustrade at left, looking to the right. Below lie an open river valley, green hills and distant mountains, a gothic castle on a hill at right, and black roses in the foreground."
       },
       "suit_objects": {
         "kind": "wand",
-        "count": 7,
-        "detail": "七根木权杖在画面右上的天空中平行排列、斜着飞，长着绿叶的一端在右上、光尾拖在左下，看起来是朝右上方飞。放大逐根数过只有 7 根，与牌号 8 和 scene「八根」不一致。"
+        "count": 8,
+        "detail": "天空中两组各 4 根，共 8 根（放大逐根数过），彼此平行。每根是带疙瘩的木杖，杖身长着几簇绿叶，右下一端是圆钝的杖头，左上一端拖着金橙色光焰，看起来是从左上往右下斜着落下来。与牌号一致。"
       },
       "visual_symbols": [
         {
           "id": "flying_wands",
           "region": "右上天空",
-          "zh": "七根发芽的木权杖平行斜飞，身后拖着金橙色的光焰尾迹，杖头绿叶朝右上",
-          "en": "seven sprouting wooden wands fly in parallel, trailing golden-orange streaks of light, leafy ends toward the upper right",
+          "zh": "八根发芽的木权杖分上下两组、每组四根平行斜飞，从左上往右下落，左上端拖着金橙色光焰尾迹",
+          "en": "eight sprouting wooden wands in two parallel groups of four fly diagonally down from upper left to lower right, trailing golden-orange flame from their upper-left ends",
           "rws_ref": "flight_of_wands"
         },
         {
-          "id": "naiwa_standing",
-          "region": "左下",
-          "zh": "奶蛙站在左下的岩石上，身体朝向观者，眼睛略偏右看，嘴是一条平线、表情平静，双手垂在身侧，没有仰头看权杖",
-          "en": "Naiwa stands on a rock at lower left, body facing the viewer, eyes glancing slightly right, mouth a flat line, calm, hands at its sides; it is not looking up at the wands",
+          "id": "naiwa_on_balcony",
+          "region": "左侧中部",
+          "zh": "奶蛙站在哥特雕花石栏杆顶上，身体略朝右，双手垂在身侧；眼睛望向画面右侧，嘴是一条平线，表情平静，没有仰头看权杖",
+          "en": "Naiwa stands on top of a carved gothic stone balustrade, body turned slightly right, hands at its sides; its eyes look to the right of the frame, mouth a flat line, calm, not looking up at the wands",
+          "rws_ref": null
+        },
+        {
+          "id": "red_cape",
+          "region": "奶蛙肩上",
+          "zh": "暗红色天鹅绒披风，绣着金色花纹，胸前一枚金色圆扣，下摆垂在栏杆上",
+          "en": "a dark red velvet cape with gold embroidery and a round gold clasp, its hem draped over the balustrade",
+          "rws_ref": null
+        },
+        {
+          "id": "gothic_balcony",
+          "region": "左下至中央",
+          "zh": "奶蛙脚下是一段带哥特尖拱镂空的石栏杆，左侧是雕花哥特石柱",
+          "en": "a stone balustrade pierced with gothic pointed arches under Naiwa, and a carved gothic column at left",
+          "rws_ref": null
+        },
+        {
+          "id": "sun_banner",
+          "region": "左上",
+          "zh": "左侧石柱上挂着一面暗红色旗帜，上面绣着金色太阳",
+          "en": "a dark red banner embroidered with a golden sun hangs from the column at left",
           "rws_ref": null
         },
         {
           "id": "open_country",
           "region": "右下背景",
-          "zh": "开阔的河谷，绿色田野和丘陵，远处是蓝色山脉",
-          "en": "an open river valley with green fields and hills and blue mountains beyond",
+          "zh": "开阔的谷地，绿色田野、树林和丘陵，远处是山脉，最高峰顶有雪",
+          "en": "an open valley of green fields, woods and hills, with mountains beyond, the highest peak snow-capped",
           "rws_ref": "open_country"
         },
         {
@@ -2754,152 +2801,149 @@
         {
           "id": "hill_castle",
           "region": "右侧背景",
-          "zh": "远处山丘顶上有一座城堡",
-          "en": "a castle on a distant hilltop",
+          "zh": "右侧山丘顶上一座尖塔哥特城堡",
+          "en": "a spired gothic castle on a hilltop at right",
           "rws_ref": "distant_building"
         },
         {
-          "id": "gothic_ruins",
-          "region": "中景",
-          "zh": "奶蛙身后和谷地里有好几段哥特尖拱拱廊和尖塔废墟",
-          "en": "several gothic pointed-arch arcades and spired ruins behind Naiwa and across the valley",
-          "rws_ref": null
-        },
-        {
-          "id": "stone_column",
-          "region": "左侧",
-          "zh": "左侧一根粗大的石柱，柱顶弯成哥特尖拱，缠着荆棘藤、红叶和黑玫瑰",
-          "en": "a massive stone column at left whose top curves into a gothic pointed arch, wound with thorny vines, red leaves and black roses",
+          "id": "gothic_bridge",
+          "region": "右下角",
+          "zh": "右下角河上有一座带尖塔的拱桥",
+          "en": "an arched bridge with spires over the river at lower right",
           "rws_ref": null
         },
         {
           "id": "black_roses_thorns",
-          "region": "左侧与右下前景",
-          "zh": "左侧石柱上和右下前景开着黑玫瑰，缠着金色荆棘藤和红叶",
-          "en": "black roses with golden thorny vines and red leaves on the left column and in the lower right foreground",
+          "region": "左下与下方前景",
+          "zh": "左下和下方前景开着黑玫瑰，配着红色、金色叶子和带刺藤蔓",
+          "en": "black roses with red and gold leaves and thorny vines at lower left and along the bottom",
           "rws_ref": null
         },
         {
-          "id": "cypress_trees",
-          "region": "右侧背景",
-          "zh": "谷地里有几棵细高的柏树",
-          "en": "a few slender cypress trees in the valley",
+          "id": "red_leaves",
+          "region": "左侧",
+          "zh": "左侧石柱上爬着红色秋叶",
+          "en": "red autumn leaves climb the column at left",
           "rws_ref": null
         }
       ],
       "rws_absent": [],
       "naiwa_specific": [
-        "哥特拱廊废墟",
+        "哥特石栏杆与石柱",
+        "哥特城堡",
+        "哥特拱桥",
         "黑玫瑰",
         "金色荆棘藤",
         "光焰尾迹",
-        "柏树",
-        "奶蛙站在一旁"
+        "太阳纹旗帜",
+        "站在一旁的奶蛙",
+        "雪山",
+        "红色秋叶"
       ],
       "lighting": {
-        "zh": "晴朗明亮的日光，蓝天白云，光线从右侧照来，色彩饱和",
-        "en": "bright clear daylight, blue sky with white clouds, light from the right, saturated colours"
+        "zh": "晴朗明亮的日光，蓝天白云，暖色阳光从左侧照在奶蛙和石柱上，远景清晰饱和",
+        "en": "bright clear daylight with blue sky and white clouds; warm sunlight from the left falls on Naiwa and the column, the distance crisp and saturated"
       },
-      "notes": "天上只数到 7 根权杖（放大逐根数过），与牌号 8 和 scene「八根」不一致；scene 写奶蛙「小小地仰头看着」，画面中奶蛙占画面不小，面朝观者，没有仰头看权杖。权杖飞行方向按光尾推断是朝右上，传统是斜向下落向地面。",
+      "notes": "新图天上 8 根，与牌号和 scene「八根」一致；scene 写「排成一列」，画面是分成上下两组各四根。scene 写奶蛙「站在下面小小地仰头看着」，画面中奶蛙站在左侧石栏杆上、占画面不小，眼睛望向右侧，没有仰头看权杖。权杖飞行方向按光尾判断是从左上往右下落，属推断。传统画面没有人物。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.wands_09",
       "card_id": "wands_09",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/wands_09.webp",
       "visual_description": {
-        "zh": "橙红晚霞和乌云下的哥特废墟里，披破旧深红斗篷、脸颊贴着创可贴、身上带擦痕的奶蛙站在岩石上，一手握住身旁一根竖立的发芽权杖，另一手搭在肚子上；身后一排七根发芽权杖竖成栅栏，左侧铁火盆里燃着火，前景是黑玫瑰和金色荆棘藤。",
-        "en": "Among gothic ruins under an orange-red sunset and dark clouds, Naiwa in a tattered dark red cape, with a bandage on its cheek and scuffs on its body, stands on a rock gripping an upright sprouting wand beside it, the other hand on its belly; seven sprouting wands stand in a fence-like row behind, fire burns in an iron brazier at left, and black roses and gold thorny vines fill the foreground."
+        "zh": "橙金色晚霞下的哥特教堂废墟前，额头贴着纱布、披破旧暗红斗篷的奶蛙站在石板地上，双臂交叠搭在身前一根竖立的权杖顶上；身后左侧八根缠着红布条的发芽权杖等距竖成一排栅栏，前景角落是暗红玫瑰和带刺的荆棘藤。",
+        "en": "Before gothic cathedral ruins under an orange-gold sunset, Naiwa, with gauze on its forehead and a tattered dark red cape, stands on stone paving with both arms folded over the top of an upright wand in front of it; behind it to the left, eight sprouting wands tied with red cloth strips stand evenly spaced like a palisade, with dark red roses and thorny vines in the foreground corners."
       },
       "suit_objects": {
         "kind": "wand",
-        "count": 8,
-        "detail": "身后左半边竖着一排 7 根，彼此间隔排成栅栏，都长着绿叶，多数杖顶尖而泛金光；奶蛙右侧（画面右边）手里握着 1 根，杖底立在岩石上，杖顶长叶、泛金光。共 8 根（放大数过栅栏是 7 根，奶蛙右侧身后没有别的杖），与牌号 9 不一致。"
+        "count": 9,
+        "detail": "身后栅栏 8 根：从画面左边起等距竖成一排。左起前 3 根从顶到地完整可见；第 4、5、6 根上段可见，下段依次被奶蛙的斗篷和身体挡住；第 7 根只在奶蛙头左侧露出上段，第 8 根只在奶蛙头顶右后露出上段和叶子。每根都是带疙瘩的木杖，顶端和杖身长着嫩绿叶；前 6 根缠着几圈破红布条，第 7、8 根露出的部分看不到布条。奶蛙手里 1 根：竖立在身前，杖底撑在石板地上，上端被交叠的双臂压住，杖身缠红布条、中段长一小枝叶。放大逐根数过：8 + 1 = 9，与牌号一致。"
       },
       "visual_symbols": [
         {
           "id": "fence_wands",
           "region": "左侧至中央背景",
-          "zh": "七根带疙瘩的木权杖等距竖成一排栅栏，杖上长着嫩绿叶子，多数杖顶尖、泛金光",
-          "en": "seven gnarled wooden wands stand evenly spaced in a fence-like row, sprouting green leaves, most with pointed, gold-glowing tips",
+          "zh": "八根带疙瘩的木权杖等距竖成一排栅栏，顶端和杖身长着嫩绿叶；左起前六根缠着几圈破旧红布条。只有左起前三根完整可见，第四到第八根都被奶蛙的斗篷、身体或头挡住一部分，最右两根只露出上段",
+          "en": "eight knobbly wooden wands stand evenly spaced in a palisade-like row, sprouting fresh green leaves at the top and along the shafts; the first six from the left are wrapped with strips of ragged red cloth. Only the three leftmost are fully visible; the fourth to eighth are partly hidden by Naiwa's cape, body or head, and the two rightmost show only their upper parts",
           "rws_ref": "eight_staves_palisade"
         },
         {
           "id": "held_wand",
-          "region": "画面右侧，奶蛙手中",
-          "zh": "奶蛙一只手在肩膀高度握住一根竖立的发芽权杖，杖底撑在岩石上，杖顶长着叶子、泛金光",
-          "en": "Naiwa grips an upright sprouting wand at shoulder height, its foot planted on the rock, leafy and gold-glowing at the top",
+          "region": "奶蛙身前",
+          "zh": "一根竖立的权杖撑在奶蛙身前的地上，杖身缠红布条，中段长一小枝叶",
+          "en": "an upright wand planted on the ground in front of Naiwa, wrapped with red cloth, a small leafy sprig at mid-shaft",
           "rws_ref": "leaning_on_staff"
         },
         {
-          "id": "naiwa_standing",
-          "region": "中央",
-          "zh": "奶蛙站在岩石上，身体正对前方，另一只手搭在肚子侧面，没有明显把身体靠在杖上",
-          "en": "Naiwa stands on a rock facing forward, its other hand on the side of its belly, not clearly leaning its weight on the wand",
+          "id": "naiwa_leaning",
+          "region": "画面右半",
+          "zh": "奶蛙站着，双臂交叠搭在权杖顶上，把身体的重量靠在杖上",
+          "en": "Naiwa stands with both arms folded over the top of the wand, resting its weight on it",
           "rws_ref": "figure_with_staff"
         },
         {
-          "id": "cheek_bandage",
-          "region": "奶蛙脸上",
-          "zh": "奶蛙左脸颊（画面左侧）贴着一块米色创可贴",
-          "en": "a beige adhesive bandage on Naiwa's cheek (left side of the frame)",
+          "id": "head_bandage",
+          "region": "奶蛙额头",
+          "zh": "奶蛙额头偏画面右侧（它的左额）贴着一块米白色纱布",
+          "en": "a patch of off-white gauze on Naiwa's forehead, toward the frame-right (its left brow)",
           "rws_ref": "bandaged_head"
         },
         {
           "id": "naiwa_gaze",
-          "region": "中央",
-          "zh": "眼睛望向画面右上方，嘴是一条平线，表情平静，看不出警惕张望",
-          "en": "eyes look toward the upper right of the frame, mouth a flat line, calm; no clear wary or watchful look",
+          "region": "奶蛙脸上",
+          "zh": "眼睛直视观者，嘴是一条平线，表情平静、有点疲惫的沉稳，看不出明显的戒备张望",
+          "en": "eyes looking straight at the viewer, mouth a flat line, calm and quietly weary; no obvious wary watchfulness",
           "rws_ref": "expectant_look"
         },
         {
           "id": "tattered_cape",
           "region": "奶蛙肩上",
-          "zh": "深红色斗篷边缘破烂撕裂，上面有金色藤叶刺绣，胸前一枚金色太阳纹圆扣",
-          "en": "a dark red cape with torn, ragged edges and gold vine embroidery, fastened with a round gold sun-pattern clasp",
+          "zh": "暗红色斗篷边缘破烂撕裂，绣着金色藤叶纹，胸前一枚铜色星纹圆扣",
+          "en": "a dark red cape with torn, ragged edges and gold vine embroidery, fastened by a round bronze star-pattern clasp",
           "rws_ref": null
         },
         {
           "id": "body_scuffs",
           "region": "奶蛙身上",
-          "zh": "肚子、手臂和腿上有几道褐色擦痕和污迹",
-          "en": "several brown scuffs and smudges on Naiwa's belly, arm and legs",
-          "rws_ref": null
-        },
-        {
-          "id": "fire_brazier",
-          "region": "左下",
-          "zh": "一只铁铸火盆里燃着橙色火焰，映亮左侧",
-          "en": "an iron brazier burning with orange flames, lighting the left side",
+          "zh": "手臂和肚子上有几处浅褐色擦痕污迹",
+          "en": "a few faint brown scuffs and smudges on Naiwa's arms and belly",
           "rws_ref": null
         },
         {
           "id": "gothic_ruins",
-          "region": "背景与左右两侧",
-          "zh": "左侧是爬满红叶的哥特尖拱石柱，远处山脊和右侧是哥特尖拱废墟",
-          "en": "red-leaf-covered gothic pointed arches on the left, and gothic arch ruins along the distant ridge and on the right",
+          "region": "背景",
+          "zh": "左侧是爬满红叶的哥特尖拱大窗，右上是尖塔林立的哥特教堂废墟，右侧还有一扇哥特花窗",
+          "en": "tall gothic pointed windows overgrown with red leaves at left, spired gothic cathedral ruins at upper right, and a gothic tracery window at right",
           "rws_ref": null
         },
         {
-          "id": "autumn_leaves",
-          "region": "四周",
-          "zh": "画面上方和四周爬着红色秋叶藤蔓",
-          "en": "red autumn-leaf vines frame the top and sides",
+          "id": "red_ivy",
+          "region": "左上",
+          "zh": "红色爬山虎叶子从左上垂下来",
+          "en": "red ivy leaves hang from the upper left",
           "rws_ref": null
         },
         {
-          "id": "black_roses_thorns",
-          "region": "左下前景",
-          "zh": "前景有几朵黑玫瑰和带刺的金色荆棘藤",
-          "en": "black roses and gold thorny vines in the lower-left foreground",
+          "id": "embers",
+          "region": "空中",
+          "zh": "空中飘着细小的金色火星",
+          "en": "tiny golden sparks float in the air",
           "rws_ref": null
         },
         {
-          "id": "rocky_ground",
+          "id": "stone_paving",
           "region": "前景",
-          "zh": "奶蛙脚下是一片灰色岩石台地",
-          "en": "Naiwa stands on a patch of grey rocky ground",
+          "zh": "脚下是龟裂的石板地，散落着红色花瓣，栅栏在地上投出长影",
+          "en": "cracked stone paving strewn with red petals, the palisade casting long shadows across it",
+          "rws_ref": null
+        },
+        {
+          "id": "dark_roses_thorns",
+          "region": "左下与右下角",
+          "zh": "左下和右下角开着暗红近黑的玫瑰，缠着带刺的荆棘藤",
+          "en": "dark, near-black red roses with thorny vines at the lower left and lower right corners",
           "rws_ref": null
         }
       ],
@@ -2907,145 +2951,126 @@
         "green_landscape"
       ],
       "naiwa_specific": [
-        "哥特废墟",
-        "黑玫瑰",
-        "金色荆棘藤",
-        "铁火盆",
-        "秋叶藤蔓",
+        "哥特教堂废墟",
+        "暗红近黑的玫瑰",
+        "荆棘藤",
+        "红色爬山虎",
+        "飘浮的火星",
         "破旧斗篷",
-        "身上的擦痕"
+        "杖上的红布条",
+        "身上的擦痕",
+        "红花瓣"
       ],
       "lighting": {
-        "zh": "黄昏时分，天空橙红晚霞夹着厚重乌云，左侧火盆和逆光给画面镀上暖橙色",
-        "en": "dusk, with an orange-red sunset sky under heavy dark clouds; the brazier and backlight cast warm orange tones"
+        "zh": "橙金色的晚霞逆光从背后照来，栅栏在石板地上投出朝前的长影，空气里飘着火星和暖色雾，整体暖橙色调",
+        "en": "orange-gold sunset backlight from behind casts the palisade's long shadows forward across the paving; sparks and warm haze fill the air, warm orange overall"
       },
-      "notes": "栅栏只数到 7 根，加手里 1 根共 8 根，与牌号 9 不一致；scene 写「身后八根权杖排成栅栏」，实际栅栏 7 根。scene 写「头上贴着小绷带」，画面是脸颊上贴创可贴，头顶没有绷带。scene 写「倚着一根权杖站岗」，画面中奶蛙只是握着身旁的杖站着，身体没有明显倚靠。scene 写「篝火」，画面是铁火盆里的火。奶蛙表情平静，眼睛望向右上方，看不出传统那种戒备等敌的神情。",
+      "notes": "新图栅栏 8 根 + 手中 1 根共 9 根，与牌号和 scene「身后八根权杖排成栅栏」一致。scene 写「篝火映红废墟」，画面里没有篝火，只有空中飘的火星和晚霞光。scene 写「阴沉的黄昏」，画面是橙金色晚霞，云多但不阴沉。scene 写「头上贴着小绷带」，画面是额头偏右贴一块纱布，对得上。奶蛙确实把双臂搭在杖顶倚着。表情平静、直视观者，看不出传统那种警惕等敌的神情。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.wands_10",
       "card_id": "wands_10",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/wands_10.webp",
       "visual_description": {
-        "zh": "橙红夕阳下，披破旧深红斗篷的奶蛙用粗麻绳把一大捆长着绿叶的权杖背在身后，双手攥着胸前的绳子，脸上淌着汗，沿着蜿蜒的土路往右边山坡上冒着炊烟的村庄走去；左侧是爬满红叶的哥特拱门废墟，右下是黑玫瑰和金色荆棘藤。",
-        "en": "Under an orange-red setting sun, Naiwa in a tattered dark red cape carries a huge rope-bound bundle of leafy wands on its back, both hands gripping the rope at its chest, sweat on its face, walking a winding dirt path toward a village with smoking chimneys on the hillside at right; red-leaf-covered gothic arch ruins stand at left, black roses and gold thorny vines at lower right."
+        "zh": "金橙色的太阳在背后放光，披破旧暗红金绣斗篷的奶蛙用双臂把一大捆用麻绳捆住的权杖抱在胸前，朝画面前方迈步走在岩石小路上；杖捆上端分成左右两把散开、顶上长满绿叶，奶蛙的脸夹在中间露出来。左边是哥特废墟，右后方山坡上是有尖塔的村镇，前景角落是暗红玫瑰与荆棘藤。",
+        "en": "With a golden-orange sun blazing behind it, Naiwa, in a tattered dark red cape with gold embroidery, hugs a large rope-bound bundle of wands to its chest and steps toward the viewer along a rocky path; the bundle fans out above into two leafy sprays with Naiwa's face showing between them. Gothic ruins stand at left, a spired town sits on the hillside behind to the right, and dark red roses and thorny vines fill the foreground corners."
       },
       "suit_objects": {
         "kind": "wand",
-        "count": null,
-        "detail": "一大捆，用粗麻绳捆了几道，斜背在奶蛙背后（不是抱在胸前），杖头朝左上张开，顶端长满绿叶。放大能分辨的杖头约 12–15 个，捆身处看着约 15 根以上，根部互相遮挡、又有分叉，数不清；看起来多于 10 根，与牌号 10 不一定一致。"
+        "count": 10,
+        "detail": "一大捆，用两道粗麻绳捆住，奶蛙双臂环抱在胸腹前。上端分成两把：画面左边 5 根往左上散开，右边 5 根往右上散开，顶端都长着绿叶，共 10 根（放大逐根数过杖顶）。捆底露出的断面能看清 9 个，另一根应被挡住。与牌号一致。"
       },
       "visual_symbols": [
         {
           "id": "wand_bundle",
-          "region": "奶蛙背后",
-          "zh": "一大捆带疙瘩的木权杖用粗麻绳捆着，斜背在奶蛙背上，杖头往左上散开、长满嫩绿叶子，看起来多于十根（数不清）",
-          "en": "a huge bundle of gnarled wooden wands bound with thick rope, slung diagonally across Naiwa's back, fanning up-left and full of green leaves, apparently more than ten (uncountable)",
-          "rws_ref": "ten_staves"
-        },
-        {
-          "id": "rope_straps",
           "region": "奶蛙胸前",
-          "zh": "麻绳从肩上绕到胸前，奶蛙双手攥着两股绳子",
-          "en": "the rope loops over Naiwa's shoulders, and it grips two strands at its chest with both hands",
-          "rws_ref": null
+          "zh": "一大捆带疙瘩的木权杖用两道粗麻绳捆着，奶蛙抱在胸前；上端分成左右两把各 5 根散开，顶上长满嫩绿叶，下端截口朝下",
+          "en": "a large bundle of knobbly wooden wands bound with two thick ropes, hugged to Naiwa's chest; above, it fans into two sprays of five, topped with fresh green leaves, the cut ends pointing down",
+          "rws_ref": "ten_staves"
         },
         {
           "id": "naiwa_walking",
           "region": "中央",
-          "zh": "奶蛙侧身朝右迈步走在土路上，身体前倾不明显，肚子挺在前面",
-          "en": "Naiwa walks toward the right along the path, belly forward, without an obvious forward stoop",
+          "zh": "奶蛙朝画面前方（观者方向）迈步，画面左边那只脚在前，身体直立、没有弯腰，双手扶着杖捆",
+          "en": "Naiwa steps toward the viewer, the frame-left foot forward, body upright without stooping, both hands holding the bundle",
           "rws_ref": "burdened_man"
         },
         {
-          "id": "sweat_face",
-          "region": "奶蛙脸上",
-          "zh": "脸颊上挂着几颗汗珠，眼睛望向右前方（村庄方向），嘴是平线略往下",
-          "en": "beads of sweat on its cheek; eyes look ahead to the right toward the village, mouth flat and slightly downturned",
+          "id": "naiwa_face",
+          "region": "两把权杖之间",
+          "zh": "奶蛙的脸夹在左右两把权杖中间露出来，眼睛直视观者，嘴是一条平线，表情平静",
+          "en": "Naiwa's face shows between the two sprays of wands, eyes on the viewer, mouth a flat line, calm",
           "rws_ref": "face_hidden"
         },
         {
           "id": "tattered_cape",
-          "region": "奶蛙身上",
-          "zh": "深红色斗篷下摆破烂，带金色花纹刺绣，胸前一枚金色圆扣",
-          "en": "a dark red cape with ragged hem and gold embroidered pattern, fastened by a round gold clasp",
+          "region": "奶蛙身后",
+          "zh": "暗红色斗篷下摆破烂，绣金色藤叶纹，胸前左侧一枚金色太阳纹圆扣，斗篷往画面左后飘起",
+          "en": "a dark red cape with a ragged hem and gold vine embroidery, a round gold sun-pattern clasp at the shoulder, billowing back to the left",
           "rws_ref": null
         },
         {
           "id": "village",
           "region": "右侧中景",
-          "zh": "右边山坡上几座红瓦石屋，烟囱冒着白烟",
-          "en": "a few red-tiled stone houses on the hillside at right, chimneys sending up white smoke",
+          "zh": "右后方山坡上一片石屋村镇，有几座尖塔",
+          "en": "a stone-house town with several spires on the hillside behind to the right",
           "rws_ref": "town_ahead"
         },
         {
-          "id": "winding_path",
-          "region": "前景至右侧",
-          "zh": "一条碎石土路从奶蛙脚下蜿蜒通向村庄",
-          "en": "a winding gravel path runs from Naiwa's feet toward the village",
+          "id": "rocky_path",
+          "region": "前景",
+          "zh": "奶蛙脚下是一条岩石小路，两旁是碎石坡",
+          "en": "a rocky path under Naiwa's feet with stony slopes on either side",
           "rws_ref": null
         },
         {
-          "id": "sunset_mountains",
-          "region": "右上背景",
-          "zh": "远处起伏的山峦，夕阳正落在山后",
-          "en": "rolling distant mountains with the sun setting behind them",
+          "id": "sun_burst",
+          "region": "右上",
+          "zh": "太阳在右上方杖捆后面放出耀眼光芒，满天金橙色云",
+          "en": "the sun blazes behind the bundle at upper right, the sky full of golden-orange clouds",
           "rws_ref": null
         },
         {
-          "id": "cypress_trees",
-          "region": "右侧",
-          "zh": "路边和山坡上有几棵细高的柏树",
-          "en": "a few slender cypress trees along the path and hillside",
-          "rws_ref": null
-        },
-        {
-          "id": "aqueduct_ruins",
-          "region": "右侧背景山顶",
-          "zh": "右侧山顶有一段拱形引水桥废墟和残塔",
-          "en": "ruined arched aqueduct and a broken tower on the right hilltop",
-          "rws_ref": null
-        },
-        {
-          "id": "gothic_arches",
+          "id": "gothic_ruins",
           "region": "左侧",
-          "zh": "左侧是爬满红叶藤蔓的哥特尖拱石柱，远处山上也有哥特废墟",
-          "en": "gothic pointed arches overgrown with red-leaf vines at left, more gothic ruins on the far hill",
+          "zh": "左侧是高大的哥特尖塔、尖拱废墟，左上角有枯树枝",
+          "en": "tall gothic spires and pointed-arch ruins at left, with bare branches at the top left corner",
           "rws_ref": null
         },
         {
-          "id": "black_roses_thorns",
-          "region": "左侧与右下前景",
-          "zh": "左侧拱柱上和右下角有黑玫瑰与带刺的金色荆棘藤",
-          "en": "black roses and gold thorny vines on the left arch and in the lower right",
+          "id": "orange_tree",
+          "region": "右侧中景",
+          "zh": "右侧坡上一棵橙红色叶子的树",
+          "en": "a tree with orange-red leaves on the slope at right",
           "rws_ref": null
         },
         {
-          "id": "autumn_leaves",
-          "region": "四周",
-          "zh": "红色秋叶藤蔓爬满画面上方和两侧",
-          "en": "red autumn-leaf vines frame the top and sides",
+          "id": "dark_roses_thorns",
+          "region": "左下与右下",
+          "zh": "左下和右下开着暗红近黑的玫瑰，缠着带刺的荆棘藤和金色叶子",
+          "en": "dark, near-black red roses with thorny vines and gold leaves at the lower left and lower right",
           "rws_ref": null
         }
       ],
       "rws_absent": [],
       "naiwa_specific": [
-        "哥特拱门废墟",
-        "引水桥废墟",
-        "黑玫瑰",
-        "金色荆棘藤",
-        "蜿蜒土路",
-        "柏树",
-        "秋叶藤蔓",
-        "破旧斗篷",
-        "汗珠"
+        "哥特废墟",
+        "有尖塔的村镇",
+        "暗红近黑的玫瑰",
+        "荆棘藤",
+        "麻绳",
+        "岩石小路",
+        "耀眼的太阳",
+        "橙叶树",
+        "破旧斗篷"
       ],
       "lighting": {
-        "zh": "金橙色夕阳从右侧低低照来，晚霞满天，整体暖红色调",
-        "en": "a low golden-orange sun from the right with a sky full of sunset clouds, warm red tones overall"
+        "zh": "金橙色的太阳从右上方杖捆后面逆光照来，满天暖色云，整幅金橙暖调，奶蛙正面在柔和的暖光里",
+        "en": "a golden-orange sun backlights the scene from behind the bundle at upper right, warm clouds fill the sky, the whole image glowing golden-orange, Naiwa's front in soft warm light"
       },
-      "notes": "权杖数量数不清，count 留空（null）。scene 写「抱着一大捆」，画面中权杖用麻绳捆好斜背在背上，双手攥的是胸前的绳子，不是抱着杖；权杖看起来多于 10 根（可分辨杖头约 12–15 个，数不清）。scene 写「一步一步走向远方的村庄」，村庄在右侧山坡上不算很远。奶蛙脸露在外、望向村庄，脸上有汗，不是传统那种把脸埋在杖后的姿态。",
+      "notes": "新图数到 10 根（杖顶左右各 5），与牌号一致；捆底只看得清 9 个截口，第 10 根应被挡住。scene 写「抱着一大捆」，对得上；scene 写「肚子顶在前面」，杖捆贴在肚子上，大致对得上。scene 写「一步一步走向远方的村庄」，画面中奶蛙朝观者方向走，村镇在它身后右侧，不是朝村子走。奶蛙身体直立、脸露在外直视观者，表情平静，看不出被压垮的吃力，和传统人物低头弯腰、脸埋在杖后不同。旧图的汗珠新图没有。",
       "review_status": "draft"
     },
     {
@@ -5636,114 +5661,129 @@
     {
       "artwork_id": "naiwa.classic.swords_06",
       "card_id": "swords_06",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/swords_06.webp",
       "visual_description": {
-        "zh": "黄昏（或黎明）时分，奶蛙站在一条雕金色藤纹的小木船船尾，双手握着长篙撑船；船中间并排竖着五把银剑，船头坐着一个披兜帽斗篷的身影，背对画面望向前方；船尾一侧是悬崖瀑布激起的白浪，前方是平静如镜的水面和远处有哥特城堡的岸，低低的太阳在水上铺出金光。",
-        "en": "At dusk (or dawn), Naiwa stands at the stern of a small wooden boat carved with gold vines, punting with a long pole held in both hands; five silver swords stand upright in a row amidships, and a hooded, cloaked figure sits in the bow with its back to us, facing ahead. Beside the stern, white water churns below a cliff waterfall, while ahead lies mirror-calm water and a far shore with a gothic castle, the low sun laying a golden path across the water."
+        "zh": "乌云密布的灰色天空下，天光从云缝里照向远处崖上的哥特城堡；披灰蓝破边斗篷的奶蛙站在一条旧木船的船尾，双手握长篙撑船；船中坐着一大一小两个披兜帽斗篷的身影，背对画面，两人两侧各竖着三把银剑。水面平静泛着细波纹，船舷雕着金色荆棘藤和一朵黑玫瑰，空中飘着黑白羽毛。",
+        "en": "Under a heavy grey sky, light breaks through the clouds onto a gothic castle on distant cliffs; Naiwa, in a ragged grey-blue cape, stands at the stern of an old wooden boat punting with a long pole in both hands. Amidships sit two hooded, cloaked figures, one large and one small, backs to the viewer, with three silver swords standing upright on each side of them. The water is calm with fine ripples, the hull is carved with golden thorny vines and a black rose, and black and white feathers drift in the air."
       },
       "suit_objects": {
         "kind": "sword",
-        "count": 5,
-        "detail": "船中间竖着五把银剑，剑柄朝上、剑尖插在船里，从左到右并排等距，金色护手。放大逐把数过只有五把，与牌号 6 不一致。"
+        "count": 6,
+        "detail": "船中竖着 6 把银剑，剑柄朝上、剑身插在船里：左边 3 把立在大身影前面、小身影左侧，右边 3 把立在小身影右侧、靠近船头；都是银色剑身、雕花十字护手、圆球剑首。放大逐把数过共 6 把，与牌号一致。"
       },
       "visual_symbols": [
         {
           "id": "upright_swords",
           "region": "中央",
-          "zh": "五把银剑剑柄朝上，竖直并排立在船中间，水里有倒影",
-          "en": "five silver swords stand upright in a row amidships, hilts up, reflected in the water",
+          "zh": "六把银剑剑柄朝上竖立在船中，左三把、右三把，夹着两个乘客",
+          "en": "six silver swords stand hilt-up amidships, three on the left and three on the right, flanking the two passengers",
           "rws_ref": "six_swords_upright"
         },
         {
           "id": "naiwa_punting",
           "region": "左侧",
-          "zh": "奶蛙站在船尾，一只手在上、一只手在下握着一根长木篙斜插进左侧水里撑船；脸略朝右（船头方向），眼珠偏右，嘴是一条平线，表情平静",
-          "en": "Naiwa stands at the stern gripping a long wooden pole with one hand high and one low, angled into the water at left; its face turns slightly right toward the bow, pupils toward the right, mouth a flat line, calm",
+          "zh": "奶蛙站在船尾，画面右侧那只手（它的左手）在上、画面左侧那只手在下握着一根长木篙，篙斜插进船后左侧的水里；眼睛直视观者，嘴是一条平线，表情平静",
+          "en": "Naiwa stands at the stern gripping a long wooden pole, the frame-right hand (its left) high and the other low, the pole angled into the water behind the boat at left; eyes on the viewer, mouth a flat line, calm",
           "rws_ref": "ferryman"
         },
         {
+          "id": "naiwa_cape",
+          "region": "奶蛙肩上",
+          "zh": "灰蓝色斗篷边缘破烂，绣着金色藤叶纹，胸前一枚铜色圆扣，下摆往左后飘",
+          "en": "a grey-blue cape with ragged edges and gold vine embroidery, a round bronze clasp at the chest, its hem blowing back to the left",
+          "rws_ref": null
+        },
+        {
           "id": "cloaked_passenger",
-          "region": "右侧",
-          "zh": "船头坐着一个披深褐色兜帽斗篷的身影，斗篷边有金色藤纹，背对画面望向前方的岸",
-          "en": "a figure in a dark brown hooded cloak with gold vine trim sits in the bow, back to the viewer, facing the far shore",
+          "region": "中央",
+          "zh": "船中坐着一个披深褐近黑兜帽斗篷的大身影，斗篷有金色纹饰，背对画面，兜帽边飘出几缕头发",
+          "en": "a large figure in a dark brown, near-black hooded cloak with gold trim sits amidships, back to the viewer, a few strands of hair blowing from the hood",
           "rws_ref": "hooded_passenger"
         },
         {
+          "id": "small_passenger",
+          "region": "中央偏右",
+          "zh": "大身影右边坐着一个披灰褐兜帽斗篷的小身影，也背对画面",
+          "en": "a small figure in a grey-brown hooded cloak sits to the right of the large one, also with its back to the viewer",
+          "rws_ref": "child_passenger"
+        },
+        {
           "id": "wooden_boat",
-          "region": "中央",
-          "zh": "一条旧木船，船舷上雕着金色藤叶花纹",
-          "en": "an old wooden boat with gold vine-and-leaf carving along its side",
+          "region": "中央至右下",
+          "zh": "一条旧木船，船头往画面右前方翘起，镶金色卷纹；船舷上雕着金色荆棘藤和一朵黑玫瑰",
+          "en": "an old wooden boat whose prow curls up toward the front right with gilded scrollwork; the hull is carved with golden thorny vines and a black rose",
           "rws_ref": "punt"
         },
         {
-          "id": "rough_water",
-          "region": "左侧",
-          "zh": "船尾一侧是悬崖瀑布冲下来的湍急白浪",
-          "en": "rough white water churns beside the stern below a cliff waterfall",
-          "rws_ref": "rough_and_smooth_water"
-        },
-        {
           "id": "calm_water",
-          "region": "右侧与前方",
-          "zh": "船头前方水面平静如镜，倒映着天空和夕阳光带",
-          "en": "ahead of the bow the water is mirror-calm, reflecting the sky and a path of sunlight",
-          "rws_ref": "rough_and_smooth_water"
+          "region": "前景与四周",
+          "zh": "船四周水面平静，只有细细的波纹和篙入水处的涟漪，倒映着天光",
+          "en": "the water around the boat is calm, with only fine ripples and rings where the pole enters, reflecting the light",
+          "rws_ref": "smooth_course"
         },
         {
           "id": "far_shore_castle",
           "region": "右上背景",
-          "zh": "远处雾中的岸上有一座尖塔哥特城堡和拱门废墟",
-          "en": "on the misty far shore stands a spired gothic castle with ruined arches",
+          "zh": "远处雾中的崖上是哥特尖塔城堡，连着几座拱桥",
+          "en": "on misty distant cliffs stands a spired gothic castle linked by arched bridges",
           "rws_ref": "far_shore"
         },
         {
-          "id": "low_sun",
+          "id": "waterfalls",
+          "region": "右侧背景",
+          "zh": "对岸山崖上挂着好几道瀑布",
+          "en": "several waterfalls pour down the far cliffs",
+          "rws_ref": null
+        },
+        {
+          "id": "light_rays",
           "region": "右上",
-          "zh": "低低的太阳挨着地平线，天空紫灰色，云层泛着橙紫色光",
-          "en": "a low sun near the horizon under a purple-grey sky, clouds lit orange and violet",
+          "zh": "乌云裂开，几道天光斜照向城堡",
+          "en": "the dark clouds part and shafts of light slant down toward the castle",
           "rws_ref": null
         },
         {
-          "id": "waterfall_cliff",
-          "region": "左上",
-          "zh": "左侧黑色悬崖上有瀑布倾泻，崖顶有哥特拱门废墟",
-          "en": "a waterfall pours down dark cliffs at left, with gothic arch ruins on top",
+          "id": "feathers",
+          "region": "空中与水面",
+          "zh": "左侧空中飘着几片黑羽毛，水面上漂着白羽毛",
+          "en": "black feathers drift in the air at left, white feathers float on the water",
           "rws_ref": null
         },
         {
-          "id": "white_feathers",
-          "region": "四周与水面",
-          "zh": "几片白羽毛在空中飘、落在水面上",
-          "en": "a few white feathers drift in the air and float on the water",
+          "id": "black_roses_thorns",
+          "region": "左上与左下",
+          "zh": "左上和左下角是挂水珠的黑玫瑰和带刺的金色荆棘藤",
+          "en": "dew-covered black roses with golden thorny vines at the upper left and lower left",
           "rws_ref": null
         },
         {
-          "id": "black_roses",
-          "region": "左下与右下",
-          "zh": "左右下角岸边有黑玫瑰",
-          "en": "black roses on the banks in both lower corners",
+          "id": "mist",
+          "region": "背景",
+          "zh": "远处水面和山崖笼着灰白雾气",
+          "en": "grey-white mist over the distant water and cliffs",
           "rws_ref": null
         }
       ],
       "rws_absent": [
-        "child_passenger"
+        "rough_and_smooth_water"
       ],
       "naiwa_specific": [
         "哥特城堡",
-        "哥特拱门废墟",
+        "哥特拱桥",
         "黑玫瑰",
-        "紫色云雾",
-        "悬崖瀑布",
-        "白羽毛",
-        "低垂的太阳",
-        "船舷金色藤纹"
+        "金色荆棘藤",
+        "船舷金色荆棘雕纹",
+        "瀑布",
+        "黑白羽毛",
+        "云缝天光",
+        "灰白雾气"
       ],
       "lighting": {
-        "zh": "黄昏或黎明的低角度阳光从右侧远处照来，水面金光，天空和雾带紫灰色，近处偏冷",
-        "en": "low dusk or dawn sun from the far right, gold on the water, purple-grey sky and mist, cooler tones nearby"
+        "zh": "阴沉的灰色天空，乌云厚重，只有右上云缝里漏下几道天光照在城堡上，水面泛银光，整体冷灰色调，奶蛙的黄色最亮",
+        "en": "an overcast grey sky with heavy clouds; only a few shafts of light break through at upper right onto the castle, the water glints silver, cold grey overall with Naiwa's yellow the brightest note"
       },
-      "notes": "只数到 5 把剑（放大逐把数过），与牌号 6 不一致；scene 写「六把银剑」。scene 写「清冷的黎明」，画面中太阳低挂、天空泛橙紫，看不准是黎明还是黄昏。船头只有一个披斗篷的身影，没有小孩。湍急水在船尾左侧，平静水在前方右侧。",
+      "notes": "新图船上 6 把剑，与牌号和 scene「六把银剑」一致。scene 写「船头坐着一个安静的披斗篷小身影」，画面是船中坐着一大一小两个披兜帽斗篷的身影，都背对画面。scene 写「一边是湍急的水」，画面里四周水面都平静，看不到湍急的一侧。scene 写「清冷的黎明」，画面是乌云密布、云缝透光，看不出是不是黎明。奶蛙表情平静、直视观者。",
       "review_status": "draft"
     },
     {
@@ -5859,177 +5899,198 @@
     {
       "artwork_id": "naiwa.classic.swords_08",
       "card_id": "swords_08",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/swords_08.webp",
       "visual_description": {
-        "zh": "阴雨雾蒙的湿地上，奶蛙站在积水泥地里，身上松松地缠着几圈半透明白丝带，眼睛睁着直视前方；四周插着七把银剑，前方留着空缺，远处雾中山上有带引水拱桥和瀑布的哥特城堡。",
-        "en": "On a rainy, misty marsh Naiwa stands in muddy puddles, loosely wrapped in a few loops of translucent white ribbon, eyes open and looking straight ahead; seven silver swords are planted around it leaving the front open, and a gothic castle with an arched aqueduct and waterfalls sits on a distant fog-bound hill."
+        "zh": "乌云翻滚的阴天里，奶蛙站在泥泞积水的湿地上，眼睛被一条银灰色半透明布带蒙住，身上松松地绕着几圈同样的布带，双手垂在身侧没被绑住；左右两边各有四把银剑剑尖朝下插在地里排成一列，前方空着。远处雾中崖顶有一座窗里亮灯的哥特城堡，山崖挂着瀑布，前景是挂水珠的黑玫瑰。",
+        "en": "Under a churning overcast sky, Naiwa stands in a muddy, waterlogged marsh, its eyes covered by a translucent silver-grey band, a few loose loops of the same ribbon around its body, hands hanging free at its sides; four silver swords stand point-down in a row on each side, the front left open. On a misty clifftop in the distance is a gothic castle with lit windows above waterfalls, and dew-covered black roses fill the foreground."
       },
       "suit_objects": {
         "kind": "sword",
-        "count": 7,
-        "detail": "共 7 把，剑尖朝下插在泥地里、剑柄朝上，银色剑身、金银雕花十字护手和圆球剑首。奶蛙左侧 4 把（最左前一把、其后一把、奶蛙肩后一把、左前方一把略微前倾）；右侧 3 把（奶蛙右臂后一把、右前一把、最右后一把）。正前方没有剑，没有围成整圈。只数到 7 把，与牌号 8 不一致，奶蛙身后可能有被身体挡住的。"
+        "count": 8,
+        "detail": "共 8 把，剑尖朝下插在泥地里、剑柄朝上：奶蛙左边（画面左侧）4 把排成一列，右边（画面右侧）4 把排成一列，都在奶蛙两侧稍后，前方和正后方没有剑。银色剑身、雕花十字护手和尖顶剑首。放大逐把数过共 8 把，与牌号一致。"
       },
       "visual_symbols": [
         {
-          "id": "loose_ribbons",
-          "region": "中央",
-          "zh": "几圈半透明的白纱丝带松松地缠在奶蛙胸腹和上臂，一端在两侧随风飘起，双手露在外面没被绑住",
-          "en": "a few loops of translucent white gauze ribbon wrap loosely around Naiwa's chest, belly and upper arms, ends fluttering at the sides; both hands are free",
-          "rws_ref": "bound_figure"
-        },
-        {
-          "id": "naiwa_open_eyes",
-          "region": "中央",
-          "zh": "奶蛙没有蒙眼，眼睛睁着直视前方，嘴是一条平线，双手垂在身侧（一只搭在肚子上）",
-          "en": "Naiwa is not blindfolded; its eyes are open looking straight ahead, mouth a flat line, hands at its sides (one resting on its belly)",
+          "id": "blindfold",
+          "region": "奶蛙眼睛",
+          "zh": "一条银灰色半透明布带横着蒙住奶蛙双眼，带尾在画面右侧随风飘起；只露出一条平线的嘴",
+          "en": "a translucent silver-grey band is tied across Naiwa's eyes, its ends fluttering out to the right; only its flat-line mouth shows",
           "rws_ref": "blindfold"
         },
         {
+          "id": "loose_ribbons",
+          "region": "奶蛙身上",
+          "zh": "同样的银灰布带松松地绕着奶蛙肩膀、肚子和腿绕了几圈，双手垂在身侧，没有被绑住",
+          "en": "the same silver-grey ribbon winds loosely around Naiwa's shoulder, belly and legs; its hands hang free at its sides, not tied",
+          "rws_ref": "bound_figure"
+        },
+        {
+          "id": "naiwa_standing",
+          "region": "中央",
+          "zh": "奶蛙身体正对观者，两脚分开站在积水里，站得笔直",
+          "en": "Naiwa faces the viewer squarely, standing straight with feet apart in the water",
+          "rws_ref": null
+        },
+        {
           "id": "planted_swords",
-          "region": "四周",
-          "zh": "七把银剑竖插在奶蛙周围的泥地里，左四右三，前方留空",
-          "en": "seven silver swords stand planted in the mud around Naiwa, four on the left and three on the right, open at the front",
+          "region": "左右两侧",
+          "zh": "八把银剑剑尖朝下插在泥地里，左边四把、右边四把各排成一列，前方空着",
+          "en": "eight silver swords stand point-down in the mud, a row of four on each side, the front left open",
           "rws_ref": "swords_around"
         },
         {
           "id": "marsh_puddles",
           "region": "前景与中央",
-          "zh": "泥泞湿地上到处是积水，倒映着奶蛙的黄色身影，杂草挂着水珠",
-          "en": "the muddy marsh is full of puddles reflecting Naiwa's yellow figure, with wet grass beaded with drops",
+          "zh": "泥泞湿地上到处是积水，倒映着奶蛙的黄色身影和剑，杂草和石头挂着水",
+          "en": "the muddy marsh is full of puddles reflecting Naiwa's yellow figure and the swords, with wet grass and stones",
           "rws_ref": "boggy_ground"
         },
         {
           "id": "gothic_castle",
           "region": "右上背景",
-          "zh": "雾中山顶上一座尖塔哥特城堡，连着拱形引水桥，窗里亮着暖光，山崖上挂着几道瀑布",
-          "en": "a spired gothic castle on a misty hilltop joined by an arched aqueduct, warm light in its windows, with several waterfalls on the cliffs",
+          "zh": "雾中崖顶一座尖塔哥特城堡，窗里亮着暖光，连着拱形引水桥，下方山崖挂着几道瀑布",
+          "en": "a spired gothic castle on a misty clifftop with warm light in its windows, joined to an arched aqueduct, waterfalls on the cliffs below",
           "rws_ref": "castle_on_cliff"
         },
         {
-          "id": "dripping_tree",
+          "id": "gnarled_tree",
           "region": "左上",
-          "zh": "一棵枝干扭曲的树从左上伸进画面，挂着黄褐色小叶和水珠",
-          "en": "a gnarled tree reaches in from the upper left, with small yellow-brown leaves and hanging water drops",
+          "zh": "一棵枝干扭曲的树从左上伸进画面，挂着金褐色的叶子",
+          "en": "a gnarled tree reaches in from the upper left with gold-brown leaves",
           "rws_ref": null
         },
         {
-          "id": "black_roses",
+          "id": "white_feathers",
+          "region": "空中与地面",
+          "zh": "几片白羽毛在空中飘，也有落在积水上的",
+          "en": "a few white feathers drift in the air and lie on the puddles",
+          "rws_ref": null
+        },
+        {
+          "id": "storm_clouds",
+          "region": "天空",
+          "zh": "灰黑色乌云翻滚，远处山谷笼着浓雾",
+          "en": "grey-black storm clouds churn overhead, thick mist fills the distant valley",
+          "rws_ref": null
+        },
+        {
+          "id": "black_roses_thorns",
           "region": "左下与右下前景",
-          "zh": "左下和右下各一朵挂着水珠的黑玫瑰",
-          "en": "a dew-covered black rose at the lower left and another at the lower right",
-          "rws_ref": null
-        },
-        {
-          "id": "rain_mist",
-          "region": "全画面",
-          "zh": "灰白雾气笼罩远景，空中有细雨水珠",
-          "en": "grey-white mist covers the distance, with fine rain in the air",
+          "zh": "左下和右下开着挂水珠的黑玫瑰，缠着带刺的金色荆棘藤",
+          "en": "dew-covered black roses with golden thorny vines at the lower left and lower right",
           "rws_ref": null
         }
       ],
-      "rws_absent": [
-        "blindfold"
-      ],
+      "rws_absent": [],
       "naiwa_specific": [
         "哥特城堡",
         "引水拱桥",
         "瀑布",
         "黑玫瑰",
-        "挂水珠的老树",
-        "细雨"
+        "金色荆棘藤",
+        "挂金叶的老树",
+        "白羽毛",
+        "乌云浓雾"
       ],
       "lighting": {
-        "zh": "阴雨天的灰白漫射光，雾气浓，整体冷灰，只有奶蛙的黄色和城堡窗里的一点暖光",
-        "en": "flat grey diffuse light of a rainy day, heavy mist, cold grey overall, broken only by Naiwa's yellow and a little warm light in the castle windows"
+        "zh": "阴天的灰白漫射光，乌云和浓雾让整幅冷灰，只有奶蛙的黄色、剑身的银光和城堡窗里的一点暖光",
+        "en": "flat grey diffuse light of an overcast day; storm clouds and heavy mist make everything cold grey, broken only by Naiwa's yellow, the silver glint of the blades and a little warm light in the castle windows"
       },
-      "notes": "只数到 7 把剑（放大逐把数过），与牌号 8 和 scene「八把银剑」不一致，可能有一把被奶蛙身体挡住但看不到任何剑身露出；剑在奶蛙左右两侧和身后，前方空着，不算「周围一圈」。奶蛙没有蒙眼，双手是空出来的。scene 写「城堡」，画面是带引水桥和瀑布的大型哥特城堡。",
+      "notes": "新图 8 把剑，与牌号和 scene「八把银剑」一致；但 scene 写「周围一圈」，画面是左右两侧各一列四把，前后都空着，不是围成一圈。scene 没写蒙眼，新图奶蛙眼睛被布带蒙住（传统也蒙眼）。丝带是银灰色半透明，不是纯白。双手没被绑。看不到眼睛，表情只能看到平线嘴，显得平静。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.swords_09",
       "card_id": "swords_09",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/swords_09.webp",
       "visual_description": {
-        "zh": "夜里的哥特石室中，奶蛙盖着深色被子坐在雕花金属床上，双手贴在两颊，睁着眼望向前方；身后墙上一排整齐横挂着八把银剑，右侧尖拱窗外是满月，床头柜上点着一支蜡烛。",
-        "en": "In a gothic stone chamber at night, Naiwa sits up in an ornate bed under a dark quilt, hands pressed to its cheeks, eyes open and staring ahead; eight silver swords hang in a neat horizontal column on the wall behind, a full moon shows through a pointed window at right, and a candle burns on the nightstand."
+        "zh": "夜里的哥特石室中，奶蛙盖着深蓝花纹被子坐在雕花金属床上，双手捂住眼睛，嘴露在外面是一条平线；身后深色石墙上分三组、每组三把，共九把银剑水平横挂；右侧尖拱花窗外是云中的满月和哥特废墟，几根白羽毛在空中飘落。",
+        "en": "In a gothic stone chamber at night, Naiwa sits up in an ornate metal bed under a dark blue patterned quilt, both hands covering its eyes, its mouth a flat line left uncovered; nine silver swords hang horizontally on the dark stone wall behind in three groups of three; through a pointed tracery window at right a full moon shines among clouds above gothic ruins, and a few white feathers drift through the air."
       },
       "suit_objects": {
         "kind": "sword",
-        "count": 8,
-        "detail": "墙上上下排成一列，共 8 把，全部水平横挂，剑柄朝左（金色十字护手），剑尖朝右，彼此平行等距。只数到 8 把，与牌号 9 不一致。"
+        "count": 9,
+        "detail": "墙上上下排成一列，分三组、每组 3 把，共 9 把（放大逐把数过）；全部水平横挂、彼此平行，剑柄在左（黑色缠柄、银色十字护手和圆头），剑尖朝右。与牌号 9 一致。"
       },
       "visual_symbols": [
         {
           "id": "wall_swords",
           "region": "上方背景",
-          "zh": "深色石墙上上下一列整齐横挂着八把银色长剑，金色护手，剑柄在左、剑尖朝右",
-          "en": "eight silver longswords with gold crossguards hang horizontally in a neat column on the dark stone wall, hilts left, points right",
+          "zh": "深色石墙上九把银色长剑水平横挂，分三组、每组三把，银色十字护手、黑色缠柄，剑柄在左、剑尖朝右",
+          "en": "nine silver longswords hang horizontally on the dark stone wall in three groups of three, with silver crossguards and black-wrapped grips, hilts left and points right",
           "rws_ref": "nine_swords"
         },
         {
           "id": "naiwa_in_bed",
           "region": "中央",
-          "zh": "奶蛙在床上坐起，下半身盖着被子，背靠灰色枕头",
-          "en": "Naiwa sits up in bed, lower body under the covers, leaning against grey pillows",
+          "zh": "奶蛙在床上坐起，下半身盖在被子里，背靠灰蓝色枕头",
+          "en": "Naiwa sits up in bed, lower body under the quilt, leaning against grey-blue pillows",
           "rws_ref": "figure_sitting_up"
         },
         {
-          "id": "hands_on_cheeks",
+          "id": "hands_over_eyes",
           "region": "中央",
-          "zh": "双手贴在两颊，脸没有被遮住，眼睛睁着直视前方，嘴是一条平线",
-          "en": "both hands pressed to its cheeks; the face is not covered, eyes open staring ahead, mouth a flat line",
+          "zh": "双手捂住两只眼睛（指缝边只露出一点眼眶），嘴没被遮住，是一条平直的线",
+          "en": "both hands cover its eyes (only a sliver of the eye rims shows at the edges), its mouth uncovered, a flat straight line",
           "rws_ref": "face_in_hands"
         },
         {
           "id": "ornate_bed",
           "region": "中央",
-          "zh": "深色雕花床头，镶金色卷叶装饰和尖拱镂空，床柱有金色尖顶",
-          "en": "a dark carved headboard with gilded scrollwork and pointed-arch tracery, gold-finialed bedposts",
+          "zh": "深色金属床架，床头有金色卷叶雕饰，两根床柱顶上是金色尖顶球饰",
+          "en": "a dark metal bed frame with gilded scrollwork on the headboard and gold finials on the two posts",
           "rws_ref": "bed"
         },
         {
-          "id": "rose_thorn_quilt",
+          "id": "damask_quilt",
           "region": "前景",
-          "zh": "深灰蓝色被子上织着黑玫瑰和金色荆棘图案",
-          "en": "a dark grey-blue quilt patterned with black roses and gold thorny vines",
+          "zh": "深蓝色暗花被子，边缘绣着金色卷藤花纹，上面落着一两片黑色花瓣",
+          "en": "a dark blue damask quilt edged with gold scrolling vines, a dark petal or two lying on it",
           "rws_ref": "quilt"
-        },
-        {
-          "id": "full_moon_window",
-          "region": "右上",
-          "zh": "右侧哥特尖拱窗外是云中的满月",
-          "en": "a full moon among clouds through a gothic pointed window at right",
-          "rws_ref": null
-        },
-        {
-          "id": "candle",
-          "region": "右侧",
-          "zh": "床头柜上金色烛台里点着一支白蜡烛",
-          "en": "a lit white candle in a gold candlestick on the nightstand",
-          "rws_ref": null
-        },
-        {
-          "id": "nightstand_books",
-          "region": "右侧",
-          "zh": "雕花床头柜上叠着几本旧书，旁边一朵黑玫瑰",
-          "en": "a few old books stacked on a carved nightstand beside a black rose",
-          "rws_ref": null
-        },
-        {
-          "id": "black_roses_thorns",
-          "region": "墙面四周",
-          "zh": "墙上爬着金色荆棘藤，间或开着黑玫瑰",
-          "en": "gold thorny vines with black roses creep over the walls",
-          "rws_ref": null
         },
         {
           "id": "stone_chamber",
           "region": "背景",
-          "zh": "有裂纹的深色石墙和哥特石柱",
-          "en": "cracked dark stone walls and gothic columns",
+          "zh": "有裂纹的深色石墙、哥特石柱和尖拱",
+          "en": "cracked dark stone walls with gothic columns and pointed arches",
           "rws_ref": "dark_background"
+        },
+        {
+          "id": "moon_window",
+          "region": "右上",
+          "zh": "右侧高大的哥特尖拱花窗，窗外云中一轮满月，月光斜射进屋",
+          "en": "a tall gothic pointed tracery window at right, a full moon among clouds outside, moonbeams slanting into the room",
+          "rws_ref": null
+        },
+        {
+          "id": "ruins_outside",
+          "region": "右侧窗外",
+          "zh": "窗外远处是夜色中的哥特废墟",
+          "en": "gothic ruins in the night beyond the window",
+          "rws_ref": null
+        },
+        {
+          "id": "falling_feathers",
+          "region": "画面各处",
+          "zh": "几根白色羽毛在空中飘落，被子上也落着一根",
+          "en": "a few white feathers drift through the air, one resting on the quilt",
+          "rws_ref": null
+        },
+        {
+          "id": "canopy_drape",
+          "region": "左上",
+          "zh": "左上角垂着深蓝色绣金纹的床帐",
+          "en": "a dark blue gold-patterned bed drape hangs at upper left",
+          "rws_ref": null
+        },
+        {
+          "id": "black_roses_thorns",
+          "region": "左下与右侧",
+          "zh": "左下角一丛黑玫瑰缠着金色荆棘藤，右侧床边也有金色荆棘藤",
+          "en": "black roses wound with gold thorny vines at lower left, more gold thorny vines by the bed at right",
+          "rws_ref": null
         }
       ],
       "rws_absent": [
@@ -6037,17 +6098,18 @@
       ],
       "naiwa_specific": [
         "满月",
-        "蜡烛",
-        "哥特尖拱窗",
+        "哥特尖拱花窗",
+        "窗外哥特废墟",
         "黑玫瑰",
         "金色荆棘藤",
-        "床头柜与旧书"
+        "飘落的白羽毛",
+        "床帐"
       ],
       "lighting": {
-        "zh": "深夜的冷蓝色调，窗外月光和右侧烛光是主要光源，烛光给右侧墙面染上暖橙色",
-        "en": "cold blue night tones lit by moonlight from the window and a warm orange candle glow on the right"
+        "zh": "深夜的冷蓝色调，主要光源是右侧窗外的月光，斜射的光束照亮剑和奶蛙；没有烛光",
+        "en": "cold blue night tones; the main light is moonlight from the window at right, its beams catching the swords and Naiwa; no candlelight"
       },
-      "notes": "墙上只数到 8 把剑（放大逐把数过），与牌号 9 不一致；scene 说「九把银剑」。scene 写「雕花木床」，床头看起来是深色金属/木质带金饰，材质看不准。奶蛙双手贴在脸颊两侧，眼睛睁着直视前方，不是捂脸哭泣。",
+      "notes": "新图墙上 9 把剑，与牌号一致（旧图 8 把）。scene 写「床头一支小蜡烛亮着」，新图里没有蜡烛和床头柜；scene 写「双手捂着脸颊」，新图是双手捂住眼睛，嘴露在外；scene 写「雕花木床」，床架看起来是深色金属带金饰。scene 没写的：窗外满月与废墟、飘落的白羽毛、左下黑玫瑰与金色荆棘藤、床帐。奶蛙眼睛被手遮住，看不到视线；嘴是平线，看不出哭泣。",
       "review_status": "draft"
     },
     {
@@ -7179,115 +7241,113 @@
     {
       "artwork_id": "naiwa.classic.pentacles_06",
       "card_id": "pentacles_06",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/pentacles_06.webp",
       "visual_description": {
-        "zh": "晴朗温暖的正午，果园旁的集市广场上，披深红绣金斗篷的奶蛙站着，一手高高提着一架金色小天平，一手把一枚星币递向左边跪着的小奶蛙；右边跪着的小奶蛙已经双手捧着一枚星币。两只小奶蛙都披着破麻布。脚前一只深红绒布钱袋倒在地上，滑出三枚星币。背后是苹果树、集市摊位和远处的哥特大教堂尖塔。",
-        "en": "At warm, sunny noon in a market square beside an orchard, Naiwa stands in a deep red gold-embroidered cloak, one hand holding up a small gold balance scale, the other offering a pentacle to a small Naiwa kneeling on the left; the small Naiwa kneeling on the right already holds a pentacle in both hands. Both small Naiwas wear ragged burlap. A deep red velvet purse lies on the ground in front, three pentacles sliding out. Behind are apple trees, market stalls and the spires of a distant gothic cathedral."
+        "zh": "阳光明亮的哥特庭园里，戴羽饰绿天鹅绒软帽、披墨绿绣金斗篷的奶蛙站在石阶上，左手提着一架金色天平，右手掌心朝下伸向前方，洒下一串金色光点；阶下两只披破麻布的小奶蛙跪在石地上，举起双手去接。头顶空中呈倒三角悬着六枚金星币，四周是黑玫瑰、常春藤石拱廊和远处的哥特尖塔。",
+        "en": "In a sunlit gothic garden, Naiwa in a feathered green velvet cap and a dark green gold-embroidered cloak stands on stone steps, holding a gold balance scale in its left hand and stretching its right hand forward palm-down, letting fall a stream of golden sparkles; below the steps two small Naiwas in ragged burlap kneel on the paving, raising their hands to catch them. Six gold pentacles float overhead in an inverted triangle, surrounded by black roses, an ivy-covered stone arcade and distant gothic spires."
       },
       "suit_objects": {
         "kind": "pentacle",
-        "count": 5,
-        "detail": "散的星币共五枚：奶蛙右手（画面左）拿着一枚正递出去；右边跪着的小奶蛙双手捧着一枚；前景倒着的深红钱袋口滑出三枚，平放和斜靠在石地上。币面都是实心五角星。另外奶蛙斗篷胸前有一枚刻五角星的金圆扣，算上它才是六。不算扣子时与牌号 6 不一致。"
+        "count": 6,
+        "detail": "6 枚：都悬在画面上方空中，排成倒三角——上排 3 枚、中排 2 枚、下排 1 枚，币面是实心五角星，周围有卷草纹边，发着光。奶蛙斗篷胸前有一枚花瓣纹金圆扣、软帽上有一颗金色圆饰，都不是星币，不计入。手里和地上都没有星币。与牌号 6 一致。"
       },
       "visual_symbols": [
         {
+          "id": "six_floating_pentacles",
+          "region": "上方空中",
+          "zh": "六枚金星币悬在空中，排成倒三角（3-2-1），发着金光",
+          "en": "six gold pentacles float in the air in an inverted triangle (3-2-1), glowing",
+          "rws_ref": "six_pentacles_above"
+        },
+        {
           "id": "merchant_naiwa",
           "region": "中央",
-          "zh": "奶蛙站着，披深红天鹅绒斗篷，斗篷上绣金色藤叶，胸前一枚五角星金扣；眼睛直视前方，没有看着小奶蛙，嘴是一条平线",
-          "en": "Naiwa stands in a deep red velvet cloak embroidered with gold vines, fastened by a gold star clasp; its eyes look straight ahead rather than at the small Naiwas, mouth a flat line",
+          "zh": "奶蛙站在石阶上，披墨绿天鹅绒斗篷、绣金色卷叶，米白内衬围巾，胸前一枚花瓣纹金圆扣；头戴墨绿天鹅绒软帽，帽箍上有金饰和一根米白长羽毛；眼睛直视前方，没看小奶蛙，嘴是一条平线",
+          "en": "Naiwa stands on stone steps in a dark green velvet cloak embroidered with gold scrolling leaves, a cream inner scarf and a petal-patterned gold clasp at the chest; it wears a dark green velvet cap with a gold ornament and a long cream feather; its eyes look straight ahead, not at the small Naiwas, mouth a flat line",
           "rws_ref": "merchant"
         },
         {
           "id": "balance_scale",
-          "region": "右侧",
-          "zh": "奶蛙左手（画面右）高高提着一架雕花金色天平，两只秤盘是空的，左右持平",
-          "en": "Naiwa's left hand (screen right) holds up an ornate gold balance scale; both pans are empty and level",
+          "region": "右侧（奶蛙左手中）",
+          "zh": "奶蛙左手提着一架金色天平，两只秤盘空着，左右持平",
+          "en": "Naiwa's left hand holds up a gold balance scale, both pans empty and level",
           "rws_ref": "scales"
         },
         {
-          "id": "giving_coin",
-          "region": "左侧",
-          "zh": "奶蛙右手（画面左）捏着一枚星币伸向左边跪着的小奶蛙",
-          "en": "Naiwa's right hand (screen left) holds out a pentacle toward the small Naiwa kneeling on the left",
+          "id": "golden_sparkles",
+          "region": "左侧（奶蛙右手下）",
+          "zh": "奶蛙右手掌心朝下伸向前方，手下洒落一串金色光点，落向小奶蛙；手里没有拿星币",
+          "en": "Naiwa's right hand reaches forward palm-down, a stream of golden sparkles falling from it toward the small Naiwas; it holds no coin",
           "rws_ref": "distributing_coins"
         },
         {
           "id": "kneeling_naiwas",
-          "region": "左下与右下",
-          "zh": "两只小奶蛙披着破麻布跪在石地上：左边那只双手张开伸向星币，右边那只已经双手捧着一枚星币",
-          "en": "two small Naiwas in ragged burlap kneel on the paving: the left one reaches up with open hands toward the coin, the right one already holds a pentacle in both hands",
+          "region": "左下",
+          "zh": "两只小奶蛙披着打补丁的破麻布，跪在石阶下的石板地上，都仰头举起双手伸向光点和奶蛙；左边那只嘴是一条略往下撇的短线，神情有点愁",
+          "en": "two small Naiwas in patched, ragged burlap kneel on the paving below the steps, both looking up and raising their hands toward the sparkles and Naiwa; the left one has a short, slightly downturned mouth and looks a little worried",
           "rws_ref": "needy_kneeling"
         },
         {
-          "id": "coin_purse",
-          "region": "前景中央",
-          "zh": "一只深红绒布钱袋倒在地上，系着金色绳子和流苏，袋口滑出三枚星币",
-          "en": "a deep red velvet purse with gold cord and tassels lies on the ground, three pentacles sliding from its mouth",
+          "id": "stone_steps",
+          "region": "中下",
+          "zh": "奶蛙脚下是几级长着青苔的石阶",
+          "en": "a few mossy stone steps under Naiwa's feet",
           "rws_ref": null
         },
         {
-          "id": "apple_orchard",
-          "region": "右侧背景",
-          "zh": "右侧是结满红苹果的苹果树",
-          "en": "apple trees laden with red apples on the right",
+          "id": "gothic_arcade",
+          "region": "左侧与右侧背景",
+          "zh": "两侧是爬满常春藤的哥特尖拱石拱廊和石柱",
+          "en": "ivy-covered gothic pointed-arch stone arcades and columns on both sides",
           "rws_ref": null
         },
         {
-          "id": "market_stalls",
-          "region": "左侧与右侧",
-          "zh": "左边有红色垂边帐篷下的木轮推车，装着苹果和葡萄；右边有红篷摊位和一篮梨等水果",
-          "en": "on the left a wooden-wheeled cart of apples and grapes under a red fringed awning; on the right a red-awning stall and a basket of pears and other fruit",
+          "id": "gothic_spires",
+          "region": "左上背景",
+          "zh": "远处是哥特教堂的尖塔",
+          "en": "the spires of a gothic church in the distance",
           "rws_ref": null
         },
         {
-          "id": "gothic_cathedral",
+          "id": "cypress_trees",
           "region": "背景",
-          "zh": "远处是有多座尖塔的哥特大教堂",
-          "en": "a gothic cathedral with many spires in the distance",
+          "zh": "几棵高耸的柏树",
+          "en": "several tall cypress trees",
           "rws_ref": null
         },
         {
-          "id": "gothic_colonnade",
-          "region": "左上",
-          "zh": "左上是哥特尖拱石柱廊",
-          "en": "a gothic pointed-arch stone colonnade at upper left",
+          "id": "white_roses",
+          "region": "左侧中景",
+          "zh": "左侧一丛开白色小花的玫瑰",
+          "en": "a bush of small white roses on the left",
           "rws_ref": null
         },
         {
           "id": "black_roses_thorns",
-          "region": "左上与右下",
-          "zh": "左上石柱上和右下角是黑玫瑰和金色荆棘藤",
-          "en": "black roses and gold thorny vines on the upper-left columns and at lower right",
-          "rws_ref": null
-        },
-        {
-          "id": "fallen_leaves",
-          "region": "左下地面",
-          "zh": "石地上散落着几片红色落叶",
-          "en": "a few red fallen leaves scattered on the paving",
+          "region": "四周（右上、右侧、右下、左侧中景、左下角）",
+          "zh": "右上角、右侧、右下、左侧白玫瑰丛旁和左下角都开着黑玫瑰，缠着带刺的藤",
+          "en": "black roses with thorny vines at the upper-right corner, right side, lower right, beside the white roses at left, and the lower-left corner",
           "rws_ref": null
         }
       ],
-      "rws_absent": [
-        "six_pentacles_above"
-      ],
+      "rws_absent": [],
       "naiwa_specific": [
-        "哥特大教堂",
-        "哥特石柱廊",
+        "哥特石拱廊",
+        "哥特尖塔",
         "黑玫瑰",
-        "金色荆棘藤",
-        "苹果树果园",
-        "集市摊位",
-        "水果推车",
-        "深红钱袋",
-        "落叶"
+        "荆棘藤",
+        "金色光点",
+        "石阶",
+        "柏树",
+        "白玫瑰",
+        "羽饰软帽"
       ],
       "lighting": {
-        "zh": "明亮温暖的正午阳光，从右上方照下，金黄暖色调",
-        "en": "bright warm noon sunlight from the upper right, golden and warm"
+        "zh": "明亮温暖的白天阳光，从左上方穿过树叶洒下光束，金黄暖色调",
+        "en": "bright warm daylight streaming in shafts from the upper left through the leaves, golden and warm"
       },
-      "notes": "散的星币只数到五枚（手里一枚、小奶蛙手里一枚、钱袋里滑出三枚），加上斗篷胸前的五角星扣才是六。传统六枚星币悬在画面上方，我们没有。天平秤盘是空的，没有在称钱。scene 写「把星币递给两只跪在面前的小奶蛙」，画面中只在递给左边那只，右边那只已经拿到一枚。奶蛙眼睛看着前方，没有看小奶蛙。",
+      "notes": "新图六枚星币悬在空中，与牌号一致（旧图散币只有 5 枚）。scene 写「深红商人斗篷」，新图是墨绿绣金斗篷加羽饰软帽；scene 写「一手把星币递给两只小奶蛙」，新图手里没有星币，是从手下洒落金色光点；scene 写「果园旁的小镇广场」，新图是哥特石拱廊庭园，看不到果园和集市。天平秤盘是空的，没在称东西。奶蛙眼睛直视前方，没看小奶蛙；两只小奶蛙都仰头举手。",
       "review_status": "draft"
     },
     {
@@ -7399,378 +7459,358 @@
     {
       "artwork_id": "naiwa.classic.pentacles_08",
       "card_id": "pentacles_08",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/pentacles_08.webp",
       "visual_description": {
-        "zh": "阳光明亮的作坊门廊下，系着皮背带围裙的奶蛙坐在木凳上，右手握锤、左手扶凿，在树桩砧台上的一枚金星币上敲刻；右侧木板墙上两列共挂着八枚金星币，工作台上还摞着一叠金币、散落金屑和工具，左后方是粉白玫瑰、石拱廊和哥特尖塔。",
-        "en": "Under a sunlit workshop porch, Naiwa in a leather bib apron sits on a wooden stool, hammer in its right hand and chisel in its left, striking a gold pentacle on a tree-stump block; eight gold pentacles hang in two columns on a wooden board to the right, while a stack of coins, gold shavings and tools lie on the workbench, with pale pink roses, a stone arcade and gothic spires behind on the left."
+        "zh": "阳光明亮的哥特庭园里，系着皮背带围裙的奶蛙坐在木椅上，右手握锤、左手扶凿，凿尖抵在木桌上一枚金星币的五角星上；桌上还放着两枚刻好的金星币，右边木柱上用链子竖挂着五枚金星币。四周是黑玫瑰和带刺藤，背景是常春藤哥特拱廊、柏树和一座哥特大教堂。",
+        "en": "In a sunlit gothic garden, Naiwa in a leather bib apron sits on a wooden chair, hammer in its right hand and chisel in its left, the chisel tip set on the star of a gold pentacle on a wooden table; two more finished gold pentacles lie on the table, and five gold pentacles hang on a chain down a wooden post at right. Black roses and thorny vines surround the scene, with an ivy-covered gothic arcade, cypresses and a gothic cathedral behind."
       },
       "suit_objects": {
         "kind": "pentacle",
-        "count": 15,
-        "detail": "约 15 枚：右侧木板墙上挂着 8 枚（两列各 4 枚，用金链和挂钩串着，都刻五角星）；树桩砧台上 1 枚正在被凿刻；右侧工作台上一叠约 5 枚（被画面右边缘截掉一部分，数不准）；叠币前方绿布上平放 1 枚。挂起来的「成品」正好 8 枚，但画面里的星币总数明显多于牌号 8。"
+        "count": 8,
+        "detail": "8 枚：右侧木柱上用金链竖着串挂 5 枚；木桌上平放 3 枚——最左一枚正被凿刻（周围落着金屑），中间、右边两枚已刻好。币面都是实心五角星。与牌号 8 一致。"
       },
       "visual_symbols": [
         {
           "id": "naiwa_craftsman",
-          "region": "中央偏左",
-          "zh": "奶蛙坐在木凳上，穿深棕色皮背带围裙，腰间挂着皮工具袋（插着两把凿子类工具），右手握铁锤、锤头对着凿柄上端，左手扶着一根凿子抵在星币上",
-          "en": "Naiwa sits on a wooden stool in a dark brown leather bib apron with a leather tool pouch holding two chisel-like tools at its waist; its right hand holds an iron hammer poised over the top of the chisel, while its left hand holds the chisel against a pentacle",
+          "region": "左侧中景",
+          "zh": "奶蛙坐在木椅上，穿深棕皮背带围裙，围裙口袋里插着三把凿子类工具；右手握铁锤停在胸前，左手握凿子，凿尖抵在星币上",
+          "en": "Naiwa sits on a wooden chair in a dark brown leather bib apron whose pocket holds three chisel-like tools; its right hand holds an iron hammer poised at chest height and its left holds a chisel whose tip rests on a pentacle",
           "rws_ref": "artisan_at_work"
         },
         {
           "id": "naiwa_gaze",
-          "region": "中央偏左",
-          "zh": "奶蛙眼睛大致望向画面前方/右前方，没有低头看手里的活，嘴是一条平直的线，表情平静",
-          "en": "Naiwa's eyes look roughly forward/right-forward rather than down at its work; its mouth is a flat line and its expression calm",
+          "region": "左侧中景",
+          "zh": "奶蛙眼睛望向画面前方，没有低头看手里的活，嘴是一条平线，表情平静",
+          "en": "Naiwa's eyes look out toward the viewer rather than down at its work, mouth a flat line, calm",
           "rws_ref": "focused_on_work"
         },
         {
           "id": "carving_pentacle",
           "region": "中央",
-          "zh": "树桩做的砧台上平放一枚大金星币，五角星已刻出，凿尖正抵在星上，周围落满金色碎屑",
-          "en": "a large gold pentacle lies flat on a tree-stump block, its star already cut, the chisel tip resting on it, gold shavings scattered around",
+          "zh": "木桌左端一枚金星币正被凿刻，凿尖抵在五角星上，周围散着金色卷屑",
+          "en": "a gold pentacle at the left end of the table being carved, the chisel tip on its star, curled gold shavings around it",
           "rws_ref": "carving_pentacle"
         },
         {
-          "id": "hanging_pentacles",
+          "id": "post_pentacles",
           "region": "右侧",
-          "zh": "右侧深色木板墙上两列各 4 枚、共 8 枚金星币，用金链串挂在铁钩上",
-          "en": "on the dark wooden board at right, eight gold pentacles hang in two columns of four, linked by gold chains from iron hooks",
+          "zh": "右侧粗木柱上用金链上下串挂着五枚金星币",
+          "en": "five gold pentacles hang one below another on a gold chain down the thick wooden post at right",
           "rws_ref": "trophies_displayed"
         },
         {
+          "id": "table_pentacles",
+          "region": "右侧中景",
+          "zh": "木桌上另平放着两枚刻好的金星币",
+          "en": "two more finished gold pentacles lie flat on the table",
+          "rws_ref": null
+        },
+        {
           "id": "workbench",
-          "region": "前景",
-          "zh": "厚重的旧木工作台，上面散着金色卷屑、一把钳子和一根铁块/锉",
-          "en": "a heavy old wooden workbench strewn with curled gold shavings, a pair of pliers and an iron bar or file",
+          "region": "中央",
+          "zh": "粗糙的旧木桌，上面散着金色卷屑",
+          "en": "a rough old wooden table strewn with gold shavings",
           "rws_ref": "workbench"
         },
         {
-          "id": "coin_stack",
-          "region": "右侧前景",
-          "zh": "工作台右端摞着一叠约 5 枚金币，前面绿布上还平放 1 枚",
-          "en": "a stack of about five gold coins at the right end of the bench, with one more lying flat on a green cloth in front",
+          "id": "gothic_cathedral",
+          "region": "上方背景",
+          "zh": "远处蓝天下一座有尖塔和高大尖拱花窗的哥特大教堂",
+          "en": "a gothic cathedral with spires and tracery windows under blue sky",
+          "rws_ref": "distant_town"
+        },
+        {
+          "id": "gothic_arcade",
+          "region": "中央背景",
+          "zh": "爬满常春藤的哥特尖拱拱廊",
+          "en": "an ivy-covered gothic pointed-arch arcade",
           "rws_ref": null
         },
         {
-          "id": "tool_cup",
-          "region": "右侧",
-          "zh": "木桶形笔筒里插着几把凿子和锥子",
-          "en": "a wooden cup holding several chisels and awls",
+          "id": "stone_arch",
+          "region": "左上",
+          "zh": "左上角一道石拱，上面缠着带刺藤和黑玫瑰",
+          "en": "a stone arch at upper left wound with thorny vines and black roses",
           "rws_ref": null
         },
         {
-          "id": "green_cloth",
-          "region": "右下前景",
-          "zh": "一块镶金边的墨绿色布搭在工作台边垂下",
-          "en": "a dark green cloth with a gold border draped over the edge of the bench",
-          "rws_ref": null
-        },
-        {
-          "id": "workshop_porch",
-          "region": "上方与右侧",
-          "zh": "木梁搭的作坊门廊，柱子和横梁爬满常春藤，后面是带木窗的石墙房屋",
-          "en": "a timber-beamed workshop porch overgrown with ivy, with a stone building and wooden window behind",
-          "rws_ref": null
-        },
-        {
-          "id": "red_banner",
-          "region": "中上",
-          "zh": "房屋墙上垂着一面暗红色带金穗边的旗幡",
-          "en": "a dark red banner with gold fringe hangs on the building wall",
-          "rws_ref": null
-        },
-        {
-          "id": "pink_roses",
-          "region": "左侧",
-          "zh": "左侧攀着一丛开淡粉白色玫瑰的蔷薇",
-          "en": "a climbing rose with pale pink-white blooms on the left",
-          "rws_ref": null
-        },
-        {
-          "id": "stone_arcade",
+          "id": "cypress_trees",
           "region": "左侧背景",
-          "zh": "一道多孔石拱廊（像高架渠）",
-          "en": "a multi-arched stone arcade, like an aqueduct",
-          "rws_ref": "distant_town"
+          "zh": "一排高耸的柏树",
+          "en": "a row of tall cypresses",
+          "rws_ref": null
         },
         {
-          "id": "gothic_spires",
-          "region": "左上背景",
-          "zh": "远处蓝天下一座尖塔林立的哥特城堡/教堂",
-          "en": "a gothic castle or cathedral with many spires under blue sky in the distance",
-          "rws_ref": "distant_town"
+          "id": "white_rose_bushes",
+          "region": "背景",
+          "zh": "拱廊前几丛开白花的玫瑰灌木",
+          "en": "bushes of white roses before the arcade",
+          "rws_ref": null
+        },
+        {
+          "id": "black_roses_thorns",
+          "region": "右下、左上与右上",
+          "zh": "右下前景、左上和右侧木柱旁开着黑玫瑰，缠着带金色尖刺的绿藤",
+          "en": "black roses on green vines with gold thorns in the lower right foreground, upper left and beside the post at right",
+          "rws_ref": null
         }
       ],
       "rws_absent": [
         "pentacle_on_ground"
       ],
       "naiwa_specific": [
-        "作坊门廊",
-        "工具袋",
-        "工具筒",
+        "哥特大教堂",
+        "哥特拱廊",
+        "黑玫瑰",
+        "金刺荆棘藤",
+        "柏树",
+        "白玫瑰丛",
         "金屑",
-        "一叠金币",
-        "绿布",
-        "暗红旗幡",
-        "淡粉玫瑰",
-        "常春藤",
-        "石拱廊",
-        "哥特尖塔"
+        "工具口袋"
       ],
       "lighting": {
-        "zh": "明亮温暖的晨间/上午阳光，从左上方照进门廊，金黄暖色调，金币反光强",
-        "en": "bright warm morning sunlight slanting into the porch from the upper left, golden and warm, with strong glints on the coins"
+        "zh": "明亮温暖的白天阳光，从左上方照来，金黄暖色调，金币反光强",
+        "en": "bright warm daylight from the upper left, golden and warm, with strong glints on the coins"
       },
-      "notes": "scene 写「一共八枚」，挂起来的确是 8 枚，但另有砧台上 1 枚、工作台上一叠约 5 枚和绿布上 1 枚，总数约 15 枚，与牌号不一致；scene 写「挂在木柱上」，画面是挂在木板墙上两列；scene 写「坐在工作台前」，奶蛙坐在木凳上，面前是树桩砧台，工作台在前景。奶蛙没有低头看手里的活，眼睛望向前方，表情平静。",
+      "notes": "新图星币共 8 枚，与牌号一致（旧图约 15 枚）。scene 写「木柱上挂着已经完成的星币，一共八枚」，新图柱上只挂 5 枚，另有 3 枚在桌上（含正在刻的一枚）；scene 写「坐在作坊外」，新图看不到作坊，是哥特庭园。scene 写「用小凿子和锤子在一枚金币上刻五芒星」，画面一致，但锤子停在胸前，不是正在敲。奶蛙眼睛望向前方，没低头看活，表情平静。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.pentacles_09",
       "card_id": "pentacles_09",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/pentacles_09.webp",
       "visual_description": {
-        "zh": "金色午后的葡萄架下，披墨绿金线葡萄藤纹天鹅绒长斗篷的奶蛙站在石板路上，左手戴皮护手、举在肩旁，上面停着一只戴皮头罩的猎鹰，右手搭在肚子上；头顶和左侧葡萄藤间挂着金星币和紫葡萄，远处山坡梯田葡萄园上是一座托斯卡纳式大宅，右下开着白百合，左下一篮葡萄。",
-        "en": "Under a grape arbor in golden afternoon light, Naiwa in a long dark green velvet cloak embroidered with gold grapevines stands on a stone path, its gloved left hand raised by its shoulder with a hooded falcon perched on it and its right hand resting on its belly; gold pentacles and purple grapes hang among the vines overhead and to the left, a Tuscan-style manor stands above terraced vineyards in the distance, white lilies bloom at lower right and a basket of grapes sits at lower left."
+        "zh": "金色阳光下的葡萄园平台上，头戴金色月桂冠、披墨绿天鹅绒金葡萄叶纹斗篷的奶蛙站着，左手举在肩旁，上面停着一只戴棕色皮头罩的猎鹰；四周葡萄藤挂满紫、青葡萄，左右两侧各挂三枚、底部一排三枚金星币。背景是哥特尖拱石柱、废墟拱廊、柏树和山顶城堡，四角开着黑玫瑰、缠着带刺藤。",
+        "en": "On a sunlit vineyard terrace, Naiwa in a gold laurel wreath and a dark green velvet cloak patterned with gold grape leaves stands with its left hand raised beside its shoulder, a falcon in a brown leather hood perched on it; grapevines heavy with purple and green grapes surround it, with three gold pentacles hanging on each side and a row of three along the bottom. Behind are gothic pointed-arch columns, a ruined arcade, cypresses and a hilltop castle, with black roses and thorny vines in the corners."
       },
       "suit_objects": {
         "kind": "pentacle",
-        "count": 10,
-        "detail": "葡萄藤上挂着 10 枚金星币：左侧石柱一带 6 枚（从上往下错落排列），顶部藤架 3 枚，右侧中景葡萄藤上 1 枚；都用小环挂着、刻五角星。另外斗篷胸前有一枚刻星的小圆扣，不计入。数量比牌号 9 多一枚。"
+        "count": 9,
+        "detail": "9 枚：左侧葡萄藤上从上往下挂 3 枚，右侧葡萄藤上从上往下挂 3 枚，底部前景藤上横排 3 枚；都用小环挂着，币面是实心五角星、外圈有花纹。奶蛙斗篷胸前有一枚花瓣纹金圆扣，不是星币，不计入。与牌号 9 一致。"
       },
       "visual_symbols": [
         {
           "id": "naiwa_robed",
           "region": "中央",
-          "zh": "奶蛙站在石板路上，披墨绿天鹅绒长斗篷，绣满金色葡萄串与藤叶，米白色内衬，胸前一枚刻星金圆扣，右手（画面左侧）搭在肚子前、抓着斗篷边",
-          "en": "Naiwa stands on a stone path in a long dark green velvet cloak embroidered with gold grape clusters and vine leaves, cream-lined, fastened by a star-engraved gold clasp; its right hand (frame left) rests in front of its belly, gripping the cloak edge",
+          "zh": "奶蛙站在石平台上，披墨绿天鹅绒长斗篷，绣满金色葡萄叶和葡萄串，米金色内衬，胸前一枚花瓣纹金圆扣；右手垂在身侧",
+          "en": "Naiwa stands on a stone terrace in a long dark green velvet cloak embroidered with gold grape leaves and clusters, lined in cream and gold, fastened by a petal-patterned gold clasp; its right hand hangs at its side",
           "rws_ref": "woman_figure"
+        },
+        {
+          "id": "laurel_wreath",
+          "region": "奶蛙头顶",
+          "zh": "头戴一顶金色月桂叶冠",
+          "en": "a gold laurel wreath on its head",
+          "rws_ref": null
         },
         {
           "id": "naiwa_gaze",
           "region": "中央",
-          "zh": "奶蛙眼睛望向画面前方，没有看猎鹰，嘴是一条平直的线，表情平静",
-          "en": "Naiwa looks forward rather than at the falcon, mouth a flat line, expression calm",
+          "zh": "奶蛙眼睛直视前方，没看猎鹰，嘴是一条平线，表情平静",
+          "en": "Naiwa looks straight ahead, not at the falcon, mouth a flat line, calm",
           "rws_ref": null
         },
         {
           "id": "hooded_falcon",
-          "region": "右侧中景（奶蛙左手上）",
-          "zh": "奶蛙左手戴着棕色皮护手举在肩旁，上面停着一只褐白斑纹的猎鹰，头戴棕色皮质小头罩，顶上有饰结，后面垂一根带穗的细绳；头罩上能看到一只眼睛（像是露在外面）；护手下垂一根金穗",
-          "en": "Naiwa's left hand wears a brown leather gauntlet raised beside its shoulder, on which perches a brown-and-white speckled falcon in a small brown leather hood with a topknot and a tasselled cord trailing behind; an eye is visible on the hood, apparently uncovered; a gold tassel hangs from the gauntlet",
+          "region": "右侧（奶蛙左手上）",
+          "zh": "奶蛙左手举在肩旁、没戴护手，上面停着一只褐白斑纹的猎鹰，头戴棕红色皮头罩，顶上有一小簇饰结，系着皮绳；头罩上看得到一只眼睛；猎鹰头朝画面左边",
+          "en": "Naiwa's bare left hand is raised beside its shoulder with a brown-and-white speckled falcon perched on it, wearing a reddish-brown leather hood with a small topknot and leather ties; one eye is visible on the hood; the falcon faces frame left",
           "rws_ref": "bird_on_wrist"
         },
         {
-          "id": "hanging_pentacles",
-          "region": "左侧、顶部与右侧",
-          "zh": "10 枚金星币挂在葡萄藤间，左侧 6 枚、顶部 3 枚、右侧 1 枚",
-          "en": "ten gold pentacles hang among the vines: six on the left, three across the top, one at right",
+          "id": "vine_pentacles",
+          "region": "左侧、右侧与底部",
+          "zh": "九枚金星币挂在葡萄藤上：左右两侧各 3 枚竖排，底部 3 枚横排",
+          "en": "nine gold pentacles hang on the vines: three down each side and three across the bottom",
           "rws_ref": "pentacles_on_vines"
         },
         {
-          "id": "grape_arbor",
-          "region": "上方与左侧",
-          "zh": "茂盛的葡萄藤架覆盖画面上方，挂满紫红葡萄串",
-          "en": "a lush grape arbor covers the top of the frame, heavy with purple-red bunches",
+          "id": "grapevines",
+          "region": "四周",
+          "zh": "四周葡萄藤茂盛，挂满紫红和青绿的葡萄串",
+          "en": "lush grapevines all around, heavy with purple-red and pale green bunches",
           "rws_ref": "grapevines_abundance"
         },
         {
-          "id": "manor",
+          "id": "hilltop_castle",
           "region": "右上背景",
-          "zh": "远处山坡上一座带拱廊的托斯卡纳式石砌大宅，挂着绿底金星旗，旁边连着一道多孔石拱廊",
-          "en": "a Tuscan-style stone manor with arcades on a distant hillside, hung with green banners bearing gold stars, joined by a multi-arched stone arcade",
+          "zh": "远处山顶上一座有尖塔的城堡",
+          "en": "a castle with spires on a distant hilltop",
           "rws_ref": "manor_house"
         },
         {
-          "id": "terraced_vineyards",
+          "id": "gothic_columns",
+          "region": "左上",
+          "zh": "左上是哥特尖拱花窗样式的石柱拱",
+          "en": "gothic pointed-arch stone columns with tracery at upper left",
+          "rws_ref": null
+        },
+        {
+          "id": "ruined_arcade",
+          "region": "右侧背景",
+          "zh": "右侧中景和背景有残缺的哥特尖拱拱廊",
+          "en": "ruined gothic pointed-arch arcades in the right middle ground and background",
+          "rws_ref": null
+        },
+        {
+          "id": "cypress_forest",
           "region": "背景",
-          "zh": "大宅下面是成排的梯田葡萄园，夹着高耸的柏树",
-          "en": "rows of terraced vineyards below the manor, dotted with tall cypresses",
-          "rws_ref": "wide_domain"
-        },
-        {
-          "id": "stone_column",
-          "region": "左侧",
-          "zh": "一根缠满葡萄藤的石柱",
-          "en": "a stone column wrapped in grapevines",
+          "zh": "山坡上的柏树和树林",
+          "en": "cypresses and woods on the hillside",
           "rws_ref": null
         },
         {
-          "id": "balustrade",
-          "region": "右侧中景",
-          "zh": "右边一道石栏杆",
-          "en": "a stone balustrade on the right",
-          "rws_ref": null
-        },
-        {
-          "id": "white_lilies",
-          "region": "右下前景",
-          "zh": "几朵盛开的白百合",
-          "en": "several white lilies in full bloom",
-          "rws_ref": null
-        },
-        {
-          "id": "grape_basket",
-          "region": "左下前景",
-          "zh": "一只藤篮装满紫葡萄",
-          "en": "a wicker basket full of purple grapes",
-          "rws_ref": null
-        },
-        {
-          "id": "stone_path",
-          "region": "前景",
-          "zh": "铺石小路",
-          "en": "a paved stone path",
+          "id": "black_roses_thorns",
+          "region": "四角与两侧",
+          "zh": "四角和两侧开着黑玫瑰，缠着带尖刺的褐色藤",
+          "en": "black roses with spiky brown thorny vines in the corners and along the sides",
           "rws_ref": null
         }
       ],
       "rws_absent": [
         "hand_on_pentacle",
-        "snail"
+        "snail",
+        "wide_domain"
       ],
       "naiwa_specific": [
-        "石柱",
-        "石栏杆",
-        "白百合",
-        "葡萄篮",
+        "月桂冠",
+        "哥特石柱拱",
+        "哥特废墟拱廊",
+        "山顶城堡尖塔",
+        "黑玫瑰",
+        "荆棘藤",
         "柏树",
-        "梯田葡萄园",
-        "石拱廊"
+        "青葡萄"
       ],
       "lighting": {
-        "zh": "温暖的金色午后阳光，从右上方照来，整体金黄暖色调",
-        "en": "warm golden afternoon sunlight from the upper right, an overall golden warm tone"
+        "zh": "温暖的金色白天阳光，从右上方照来，蓝天白云，整体金黄暖色调",
+        "en": "warm golden daylight from the upper right under a blue sky with white clouds, an overall golden tone"
       },
-      "notes": "scene 写九枚星币，画面数出 10 枚，比牌号多一枚；scene 写「绿色长袍」，画面是墨绿天鹅绒长斗篷，内衬米白；scene 写「三指小手」，看不出是三指；猎鹰在奶蛙左手（画面右侧），奶蛙没在看猎鹰，眼睛望向前方，表情平静；猎鹰头罩上看得到一只眼睛，像是没遮住。",
+      "notes": "新图星币 9 枚，与牌号一致（旧图 10 枚）。scene 写「绿色长袍」，新图是墨绿天鹅绒斗篷；scene 写「举起的三指小手上停着猎鹰」，手指数看不清，手上没戴护手；scene 写「远处是一座宅邸」，新图远处是山顶的尖塔城堡，近处是哥特废墟拱廊，看不到宅邸和成片葡萄园。scene 没写月桂冠、黑玫瑰和荆棘藤。猎鹰头罩上能看到一只眼睛。奶蛙眼睛直视前方，没看猎鹰，表情平静。",
       "review_status": "draft"
     },
     {
       "artwork_id": "naiwa.classic.pentacles_10",
       "card_id": "pentacles_10",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/pentacles_10.webp",
       "visual_description": {
-        "zh": "爬满常春藤和黑玫瑰的哥特石拱门上嵌着一圈九枚金星币，拱门下的庭院里，披墨绿金纹长袍的奶蛙拄着金手杖坐在石长椅上；后面两只奶蛙站着交谈，一只抬手比划、一只抱着刻五角星的书；前景一只小奶蛙坐在地上，一手摸着伸舌头的大白狗、一手搭在睡着的小白狗头上；拱门外是喷泉、柏树、红瓦小镇和山上城堡。",
-        "en": "A gothic stone archway overgrown with ivy and black roses is set with an arc of nine gold pentacles; in the courtyard below, a Naiwa in a dark green gold-patterned robe sits on a stone bench holding a gold cane, two Naiwas stand behind talking, one gesturing and one hugging a book marked with a pentagram, and a small Naiwa sits on the ground in front with one hand on a big white dog with its tongue out and the other on a sleeping white puppy; beyond the arch are a fountain, cypresses, a red-roofed town and a hilltop castle."
+        "zh": "爬满常春藤和黑玫瑰的哥特尖拱门下，两根门柱上各竖嵌五枚金星币；前景一只披毛领墨绿金纹长袍的奶蛙坐在雕花金椅上，右手拄着金顶长杖，左右各趴着一只白色长毛大狗；拱门内的庭院里，一只穿墨绿长袍的奶蛙抬手对着一只穿米金长裙的奶蛙说话，一只小奶蛙从长裙后探出头。远处是喷泉、哥特拱廊、柏树和大教堂尖塔。",
+        "en": "Beneath an ivy- and black-rose-covered gothic pointed archway, five gold pentacles are set down each of the two pillars; in the foreground a Naiwa in a fur-collared dark green gold-patterned robe sits on a carved gilded chair holding a gold-topped staff, a long-haired white dog lying on each side; in the courtyard beyond the arch, a Naiwa in a dark green robe gestures toward a Naiwa in a cream-and-gold gown, while a small Naiwa peeks out from behind the gown. A fountain, gothic arcades, cypresses and cathedral spires lie beyond."
       },
       "suit_objects": {
         "kind": "pentacle",
-        "count": 9,
-        "detail": "拱门上沿弧形排着 9 枚大金星币（左侧 4 枚、顶中 1 枚、右侧 4 枚），都刻五角星。另有长者胸前一枚刻星圆扣、一只奶蛙抱的书封面有圆圈五角星纹，均不计入。数量比牌号 10 少一枚。"
+        "count": 10,
+        "detail": "10 枚：左右两根拱门石柱上各竖排 5 枚大金星币，嵌在柱面上，币面是实心五角星。长者胸前有一枚小金扣，不是星币，不计入。与牌号 10 一致。"
       },
       "visual_symbols": [
         {
-          "id": "arch_pentacles",
-          "region": "上方拱门",
-          "zh": "9 枚金星币沿拱门弧形排成一圈，嵌在常春藤和金色卷藤之间",
-          "en": "nine gold pentacles set in an arc around the archway among ivy and gold scrolling tendrils",
+          "id": "pillar_pentacles",
+          "region": "左右两侧门柱",
+          "zh": "两根拱门石柱上各竖嵌 5 枚金星币，共 10 枚",
+          "en": "five gold pentacles set vertically into each of the two arch pillars, ten in all",
           "rws_ref": "tree_of_life_pentacles"
         },
         {
           "id": "gothic_archway",
           "region": "上方与两侧",
-          "zh": "雕花石柱撑起的尖拱门，拱腹和柱间有哥特镂空，爬满常春藤",
-          "en": "a pointed stone archway on carved columns with gothic tracery, covered in ivy",
+          "zh": "雕花石柱撑起的哥特尖拱门，拱顶有镂空花饰，爬满常春藤和黑玫瑰",
+          "en": "a gothic pointed archway on carved stone pillars with tracery at the top, overgrown with ivy and black roses",
           "rws_ref": "archway"
         },
         {
           "id": "elder_naiwa",
-          "region": "左侧",
-          "zh": "一只奶蛙坐在雕花石长椅上，披墨绿天鹅绒长袍绣金叶纹，胸前刻星金扣，右手拄着一根金色手杖，左手搭在扶手上；眼睛望向右边，表情平静；从外形看不出年长，只靠长袍和手杖区分",
-          "en": "a Naiwa sits on a carved stone bench in a dark green velvet robe with gold leaf embroidery and a star clasp, its right hand on a gold cane and its left on the armrest; it looks to the right, calm; nothing in its body shows age, only the robe and cane set it apart",
+          "region": "左侧前景",
+          "zh": "一只奶蛙坐在雕花金色扶手椅上，披墨绿天鹅绒长袍、绣金叶纹，领口一圈米色毛领，胸前一枚小金扣；右手拄一根金色雕花顶的长杖，左手搭在扶手上；眼睛望向前方，表情平静。外形看不出年长，只靠毛领长袍和长杖区分",
+          "en": "a Naiwa sits on a carved gilded armchair in a dark green velvet robe with gold leaf embroidery and a cream fur collar, a small gold clasp at the chest; its right hand holds a long staff with an ornate gold top and its left rests on the armrest; it looks ahead, calm. Nothing in its body shows age; only the fur-trimmed robe and staff set it apart",
           "rws_ref": "ancient_personage"
         },
         {
-          "id": "talking_pair",
-          "region": "中央与右侧中景",
-          "zh": "两只成年奶蛙站在庭院里面对面：中间的一只望向右边、抬起一只手向右比划，右边的一只侧脸朝左，双手把一本棕色皮面书抱在胸前；两只嘴都是平直短线，表情平静，没有穿衣服",
-          "en": "two adult Naiwas stand facing each other in the courtyard: the middle one looks right and gestures to the right with a raised hand, the right one faces left and hugs a brown leather book to its chest; both have flat mouths and calm expressions, and wear no clothing",
-          "rws_ref": "man_and_woman"
-        },
-        {
-          "id": "pentagram_book",
-          "region": "右侧中景",
-          "zh": "右边奶蛙抱的书封面上压着圆圈五角星纹",
-          "en": "the book held by the right-hand Naiwa has a circled pentagram on its cover",
-          "rws_ref": null
-        },
-        {
-          "id": "child_naiwa",
-          "region": "前景中央",
-          "zh": "一只小奶蛙坐在地上，带着笑，眼睛看向右边的大狗，左手搭在大白狗头上，右手放在小狗头上",
-          "en": "a small Naiwa sits on the ground smiling, eyes toward the big dog on the right, its left hand on the big dog's head and its right on the puppy's head",
-          "rws_ref": "child"
-        },
-        {
           "id": "white_dogs",
-          "region": "前景",
-          "zh": "两只白色长毛狗：右边一只大狗趴着、闭眼伸舌头蹭着小奶蛙，左边一只小狗趴着睡觉",
-          "en": "two long-haired white dogs: a big one lying on the right, eyes closed and tongue out, nuzzling the small Naiwa, and a puppy asleep on the left",
+          "region": "前景左右",
+          "zh": "两只白色长毛大狗，分别趴在长者椅子左右两侧，头都朝画面右边，表情温顺",
+          "en": "two long-haired white dogs lie on either side of the elder's chair, both heads turned toward frame right, calm",
           "rws_ref": "two_dogs"
         },
         {
+          "id": "talking_pair",
+          "region": "中景",
+          "zh": "拱门内两只奶蛙相对站着：左边的穿墨绿金纹长袍，侧身朝右，抬起一只手向对方比划；右边的穿米金色绣花长裙，双手交握在身前，脸朝左看着对方；两只嘴都是平线，表情平静",
+          "en": "two Naiwas stand facing each other inside the arch: the left one in a dark green gold-patterned robe turns right and gestures with a raised hand; the right one in a cream-and-gold embroidered gown clasps its hands in front and looks left at the other; both have flat mouths and calm expressions",
+          "rws_ref": "man_and_woman"
+        },
+        {
+          "id": "child_naiwa",
+          "region": "右侧中景",
+          "zh": "一只小奶蛙躲在米金长裙奶蛙身后探出头和上身，一只手搭在长裙上，眼睛望向画面左侧，嘴是一条短斜线",
+          "en": "a small Naiwa peeks out with its head and upper body from behind the gowned Naiwa, one hand on the gown, eyes toward frame left, mouth a short slanted line",
+          "rws_ref": "child"
+        },
+        {
           "id": "fountain",
-          "region": "中央背景",
-          "zh": "庭院里一座多层石喷泉在喷水",
-          "en": "a tiered stone fountain spraying in the courtyard",
+          "region": "左侧背景",
+          "zh": "庭院里一座多层石喷泉",
+          "en": "a tiered stone fountain in the courtyard",
           "rws_ref": null
         },
         {
-          "id": "town_and_castle",
+          "id": "courtyard_arcade",
           "region": "背景",
-          "zh": "拱门外是红瓦房屋的小镇、带圆拱的石拱廊和挂蓝旗的建筑，远处山顶一座城堡",
-          "en": "beyond the arch lies a red-roofed town, a round-arched stone arcade and buildings hung with blue banners, with a castle on the distant hilltop",
+          "zh": "庭院四周是哥特尖拱拱廊和花窗，后面是尖塔林立的大教堂",
+          "en": "gothic pointed arcades and tracery windows around the courtyard, a many-spired cathedral beyond",
           "rws_ref": "house_and_domain"
         },
         {
           "id": "cypress_trees",
           "region": "背景",
-          "zh": "几棵高耸的柏树",
-          "en": "several tall cypress trees",
+          "zh": "拱门内几棵高耸的柏树",
+          "en": "several tall cypresses beyond the arch",
+          "rws_ref": null
+        },
+        {
+          "id": "pink_roses",
+          "region": "右侧中景",
+          "zh": "拱门内右侧一丛粉红玫瑰",
+          "en": "a bush of pink roses inside the arch at right",
+          "rws_ref": null
+        },
+        {
+          "id": "stone_path",
+          "region": "前景到中景",
+          "zh": "石板路通向拱门内，中间有几级台阶",
+          "en": "a flagstone path leading through the arch with a few steps",
           "rws_ref": null
         },
         {
           "id": "black_roses",
-          "region": "拱门上方与前景四角",
-          "zh": "拱门上和画面下方两角开着黑玫瑰",
-          "en": "black roses on the archway and in the lower corners",
-          "rws_ref": null
-        },
-        {
-          "id": "gold_tendrils",
-          "region": "拱门上",
-          "zh": "拱门表面缠着金色卷曲的藤蔓",
-          "en": "gold curling tendrils wind over the archway",
-          "rws_ref": null
-        },
-        {
-          "id": "garden_flowers",
-          "region": "前景与两侧",
-          "zh": "前景有小白花，两侧有粉红小花",
-          "en": "small white flowers in front and pink flowers at the sides",
+          "region": "拱门上与四角",
+          "zh": "拱门上、两侧和画面四角开着黑玫瑰",
+          "en": "black roses on the archway, the sides and the four corners",
           "rws_ref": null
         }
       ],
       "rws_absent": [
-        "coat_of_arms"
+        "coat_of_arms",
+        "child_hand_on_dog"
       ],
       "naiwa_specific": [
         "哥特尖拱镂空",
         "黑玫瑰",
-        "金色卷藤",
+        "常春藤",
         "喷泉",
         "柏树",
-        "刻五角星的书",
-        "金手杖",
-        "小白花"
+        "粉红玫瑰",
+        "大教堂尖塔",
+        "金顶长杖",
+        "雕花金椅"
       ],
       "lighting": {
-        "zh": "明亮温暖的午后阳光，蓝天白云，金黄暖色调",
-        "en": "bright warm afternoon sunlight under blue sky with white clouds, golden and warm"
+        "zh": "明亮温暖的白天阳光，从右上方照来，蓝天白云，金黄暖色调",
+        "en": "bright warm daylight from the upper right under blue sky and white clouds, golden and warm"
       },
-      "notes": "scene 写拱门上嵌着十枚星币，画面只有 9 枚，比牌号少一枚；scene 写「年长的奶蛙」，画面上外形看不出年长，只是穿长袍、拄手杖；scene 写「两只成年奶蛙在聊天」，画面中两只面对面、一只抬手比划、一只抱书，看不出男女；小奶蛙是坐在地上、一手搭一只狗，不是站着摸狗；狗在小奶蛙身边，没有围着长者。",
+      "notes": "新图星币 10 枚，与牌号一致（旧图 9 枚）。scene 写「嵌在拱门上」，新图是两根门柱上各 5 枚；scene 写「年长的奶蛙坐在长椅上」，新图坐的是雕花金扶手椅，外形看不出年长；scene 写「一只小奶蛙在摸两只白狗」，新图小奶蛙躲在长裙奶蛙身后，手搭在长裙上，没碰狗，两只狗趴在长者两侧；scene 写「拱门外是繁荣的小镇」，新图拱门内是哥特庭院、拱廊和大教堂，看不到小镇。两只站着的奶蛙一穿长袍一穿长裙，像一男一女，但从体形看不出性别。",
       "review_status": "draft"
     },
     {
@@ -8100,129 +8140,115 @@
     {
       "artwork_id": "naiwa.classic.pentacles_14",
       "card_id": "pentacles_14",
-      "artwork_version": 1,
+      "artwork_version": 2,
       "image": "public/cards/art-full/pentacles_14.webp",
       "visual_description": {
-        "zh": "金色夕照下，戴镶绿宝石叶饰金冠的奶蛙坐在两侧扶手雕着公牛头的石王座上，披绣满葡萄串与藤叶的墨绿天鹅绒长斗篷，右手握一根顶端是绿金宝球的金权杖，左手按着竖靠在身侧的一枚大金星币；四周垂着葡萄藤，左下一碗葡萄和几枚金币，两边开着暗红近黑的玫瑰，远处是梯田葡萄园、柏树和哥特拱廊废墟。",
-        "en": "In golden sunset light, Naiwa in a leaf-trimmed gold crown set with green gems sits on a stone throne whose armrests are carved with bull heads, wearing a long dark green velvet cloak embroidered with grape clusters and vines; its right hand holds a gold sceptre topped with a green-and-gold orb, and its left hand rests on a large gold pentacle standing upright at its side; grapevines hang all around, a bowl of grapes and several gold coins lie at lower left, near-black dark red roses bloom on both sides, and terraced vineyards, cypresses and gothic arcade ruins stretch into the distance."
+        "zh": "金色夕照下，戴镶绿宝石金冠的奶蛙端坐在哥特石王座上，椅背两角各雕一个长角公牛头；它披着绣满金葡萄叶和紫葡萄串的墨绿天鹅绒斗篷，胸前两枚狮头金扣连着金链，右手按着靠在身侧的一枚大金星币，左手握一根镶绿宝石的金权杖。四周开满深酒红色玫瑰，远处山顶是哥特城堡，右侧有拱廊废墟和柏树。",
+        "en": "In golden sunset light, Naiwa in a gold crown set with green gems sits upright on a gothic stone throne whose back is carved at each top corner with a long-horned bull head; it wears a dark green velvet cloak embroidered with gold grape leaves and purple grape clusters, fastened by two lion-head gold clasps joined by a chain, its right hand resting on a large gold pentacle propped at its side and its left holding a gold sceptre set with a green gem. Deep wine-red roses bloom all around, a gothic castle stands on a distant hilltop, and arcade ruins and cypresses lie to the right."
       },
       "suit_objects": {
         "kind": "pentacle",
-        "count": 5,
-        "detail": "5 枚：1 枚大金星币竖靠在奶蛙左侧（画面右侧）的王座扶手上，刻五角星、葡萄串和藤叶，奶蛙左手按在顶上；左下另有 4 枚：一枚立在葡萄碗后面，一枚斜靠在台阶上，它下面还平躺着一枚（只露出带花纹的厚边），再往下一枚斜靠在下一级台阶上。斗篷胸前另有一枚刻星圆扣，不计入。主星币 1 枚与传统相符，但画面里还多出 4 枚散落的金币。"
+        "count": 1,
+        "detail": "1 枚：一枚大金星币竖靠在奶蛙右腿外侧（画面左侧），奶蛙右手按在币顶，币面刻五角星，外圈一圈月桂叶纹。胸前有两枚狮头金圆扣，不是星币，不计入。画面别处（台阶、地面、背景）没有其它星币。与宫廷牌一枚星币相符。"
       },
       "visual_symbols": [
         {
           "id": "naiwa_king",
           "region": "中央",
-          "zh": "奶蛙端坐在王座上，披墨绿天鹅绒长斗篷，绣满金色葡萄叶和紫葡萄串，胸前一枚刻星金圆扣",
-          "en": "Naiwa sits upright on the throne in a long dark green velvet cloak embroidered with gold vine leaves and purple grape clusters, fastened by a star-engraved gold clasp",
+          "zh": "奶蛙端坐在王座上，披墨绿天鹅绒斗篷，绣满金色葡萄叶和紫葡萄串，胸前两枚狮头金扣，中间连着一道扭绳状金链",
+          "en": "Naiwa sits upright on the throne in a dark green velvet cloak embroidered with gold grape leaves and purple grape clusters, fastened by two lion-head gold clasps joined by a single twisted rope-like gold chain",
           "rws_ref": "king_figure"
         },
         {
           "id": "naiwa_face",
           "region": "中央",
-          "zh": "奶蛙眼睛直视前方，嘴是一条平直的线，表情平静；黄色的脸",
+          "zh": "奶蛙眼睛直视前方，嘴是一条平线，表情平静；脸是黄色",
           "en": "Naiwa looks straight ahead with a flat mouth and calm expression; its face is yellow",
           "rws_ref": null
         },
         {
-          "id": "leaf_crown",
+          "id": "gem_crown",
           "region": "奶蛙头顶",
-          "zh": "一顶金冠，冠沿是金叶饰，镶着几颗深绿宝石",
-          "en": "a gold crown rimmed with gold leaves and set with dark green gems",
+          "zh": "一顶金冠，冠尖是百合花饰，镶着几颗绿宝石",
+          "en": "a gold crown with fleur-de-lis points set with green gems",
           "rws_ref": "crown"
         },
         {
-          "id": "orb_sceptre",
-          "region": "左侧（奶蛙右手中）",
-          "zh": "右手握着一根金权杖，顶端是一颗绿底金叶葡萄纹的宝球",
-          "en": "in its right hand a gold sceptre topped by a green orb decorated with gold leaves and grapes",
+          "id": "gem_sceptre",
+          "region": "右侧（奶蛙左手中）",
+          "zh": "左手握着一根金权杖，杖头是百合花形金饰托着一颗椭圆形深绿宝石，顶上是金色洋葱形尖顶",
+          "en": "in its left hand a gold sceptre whose fleur-de-lis head cradles an oval dark green gem, topped by a gold onion-shaped finial",
           "rws_ref": "sceptre"
         },
         {
           "id": "main_pentacle",
-          "region": "右侧",
-          "zh": "一枚大金星币竖靠在王座右侧扶手上，币面刻五角星、葡萄串和藤叶，奶蛙左手按在币顶",
-          "en": "a large gold pentacle stands upright against the throne's right armrest, engraved with a star, grapes and vine leaves, Naiwa's left hand resting on top",
+          "region": "左侧（奶蛙右手下）",
+          "zh": "一枚大金星币竖靠在奶蛙右腿外侧，币面刻五角星和一圈月桂叶纹，奶蛙右手按在币顶",
+          "en": "a large gold pentacle stands against Naiwa's right thigh, engraved with a star inside a laurel wreath, its right hand resting on top",
           "rws_ref": "pentacle"
         },
         {
           "id": "bull_throne",
-          "region": "两侧扶手",
-          "zh": "石王座两侧扶手正面各雕一个长角公牛头，下面配月桂叶纹",
-          "en": "the front of each stone armrest is carved with a long-horned bull head above laurel leaves",
+          "region": "王座椅背两角",
+          "zh": "石王座高椅背左右两角各雕一个长角公牛头",
+          "en": "a long-horned bull head carved at each top corner of the stone throne back",
           "rws_ref": "bull_heads_throne"
         },
         {
           "id": "throne_tracery",
           "region": "上方",
-          "zh": "王座高椅背是哥特尖拱和镂空花窗样式",
-          "en": "the tall throne back is shaped as a gothic pointed arch with tracery",
+          "zh": "王座椅背是哥特尖拱镂空花饰，长着青苔",
+          "en": "the throne back has gothic pointed-arch tracery, with moss growing on it",
           "rws_ref": null
         },
         {
-          "id": "grapevines",
-          "region": "上方与左侧",
-          "zh": "头顶和左侧垂满葡萄藤和紫红葡萄串",
-          "en": "grapevines and purple-red grape clusters hang overhead and on the left",
-          "rws_ref": "grapevines"
-        },
-        {
-          "id": "grape_bowl_coins",
-          "region": "左下前景",
-          "zh": "一只金碗盛着青、紫葡萄，旁边地上堆着更多紫葡萄，碗后和台阶上散着 4 枚金星币（其中一枚平躺，只露出厚边）",
-          "en": "a gold bowl of green and purple grapes with more purple grapes piled beside it, and four gold pentacles behind the bowl and on the steps (one lying flat, only its thick rim showing)",
+          "id": "throne_steps",
+          "region": "下方",
+          "zh": "王座前三级长青苔的石阶",
+          "en": "three mossy stone steps before the throne",
           "rws_ref": null
         },
         {
-          "id": "dark_roses",
-          "region": "左侧与右下",
-          "zh": "两侧和右下角开着暗红近黑的玫瑰，缠着金色荆棘藤",
-          "en": "near-black dark red roses with gold thorny vines on both sides and the lower right",
+          "id": "wine_red_roses",
+          "region": "四周",
+          "zh": "画面四周开满深酒红色玫瑰，带刺枝条伸到前景",
+          "en": "deep wine-red roses fill the surroundings, thorny stems reaching into the foreground",
           "rws_ref": null
         },
         {
-          "id": "white_flowers",
-          "region": "右侧",
-          "zh": "右侧一丛白色小花",
-          "en": "a cluster of small white flowers on the right",
-          "rws_ref": null
-        },
-        {
-          "id": "terraced_vineyards",
+          "id": "hilltop_castle",
           "region": "右上背景",
-          "zh": "远处山坡上成排的梯田葡萄园和柏树",
-          "en": "rows of terraced vineyards and cypresses on the distant slopes",
-          "rws_ref": "garden"
-        },
-        {
-          "id": "gothic_ruins",
-          "region": "右上背景",
-          "zh": "远处是尖塔与尖拱拱廊的哥特废墟和城堡，后面是群山",
-          "en": "gothic ruins with spires and pointed arcades and a castle in the distance, mountains beyond",
+          "zh": "远处山顶一座尖塔林立的哥特城堡，山坡上有柏树",
+          "en": "a many-spired gothic castle on a distant hilltop, cypresses on the slopes",
           "rws_ref": "castle"
+        },
+        {
+          "id": "ruined_arcade",
+          "region": "右侧背景",
+          "zh": "右侧爬满藤叶的石拱廊废墟",
+          "en": "an overgrown stone arcade ruin at right",
+          "rws_ref": null
         }
       ],
       "rws_absent": [
-        "dark_face"
+        "dark_face",
+        "grapevines",
+        "garden"
       ],
       "naiwa_specific": [
-        "哥特王座椅背",
-        "哥特拱廊废墟",
-        "暗红近黑玫瑰",
-        "金色荆棘藤",
-        "葡萄碗",
-        "散落金币",
-        "白色小花",
-        "柏树",
-        "梯田葡萄园"
+        "哥特王座镂空",
+        "哥特城堡尖塔",
+        "拱廊废墟",
+        "深酒红玫瑰",
+        "狮头金扣",
+        "石阶",
+        "柏树"
       ],
       "lighting": {
-        "zh": "金色傍晚夕照，从右上方照来，天空橙粉色，整体金黄偏暗的暖色调",
-        "en": "golden late-afternoon sunset light from the upper right under an orange-pink sky, warm golden tones with deep shadows"
+        "zh": "金色傍晚夕照，从右上方照来，天空橙粉色云彩，整体金黄暖色调、阴影偏深",
+        "en": "golden sunset light from the upper right under orange-pink clouds, warm golden tones with deep shadows"
       },
-      "notes": "scene 写「膝上放着一枚大星币」，画面中星币竖靠在王座右侧扶手上，奶蛙左手按在顶上，不在膝上；scene 写「金色短权杖」，画面是顶端带绿金宝球的权杖；scene 写「富饶的城堡花园」，远景是梯田葡萄园和哥特拱廊废墟；scene 没写左下的葡萄碗和散落的 4 枚金币。奶蛙脸是黄色、表情平静直视前方，看不出韦特说的「脸色偏暗、略显慵懒」。",
+      "notes": "scene 写「膝上放着一枚大星币」，新图星币竖靠在右腿外侧，右手按在币顶，不在膝上；scene 写「金色短权杖」，新图是镶绿宝石的长金权杖；scene 写「刻着公牛头的宽大石座」，公牛头在椅背两角；scene 写「四周是葡萄藤和富饶的城堡花园」，新图四周是玫瑰，看不到葡萄藤，葡萄只出现在斗篷刺绣上；远处有山顶城堡。scene 写「缀有小叶子的金冠」，新图金冠是百合花饰镶绿宝石。玫瑰是深酒红色，比黑玫瑰红，归类见 compare。奶蛙脸是黄色、表情平静直视，看不出韦特说的「脸色偏暗、略显慵懒」。",
       "review_status": "draft"
     }
   ]

@@ -138,3 +138,26 @@ Full-bleed vertical 2:3 illustration that fills the entire canvas edge to edge, 
 | pentacles_12 | Knight of Pentacles | Naiwa sits on a heavy black horse standing still, holding a star-coin, ploughed fields behind |
 | pentacles_13 | Queen of Pentacles | Naiwa on a throne in a flowering garden cradles a star-coin, a rabbit nearby |
 | pentacles_14 | King of Pentacles | Naiwa on a throne carved with bull heads, robe embroidered with grapes, holding a star-coin and sceptre |
+
+## 重画：花色物件数量不对的 12 张（2026-12-10）
+
+画面标注时发现这 12 张的权杖 / 宝剑 / 星币数量和牌号不符（见 `ai/knowledge_base/minor_annot/README.md`）。从头重新生成，仍按「角色参考 + 同组参考大牌」上传，不上传旧牌面。
+
+**经验**：只写「exactly eight」生成器仍会数错（权杖八、权杖十第一次分别出了 7 根、9 根）。把数量拆成**看得出的分组**（4 + 4、3 + 3 + 3、5 + 5……），再加一句「These N are the only X in the whole image — please count them before finishing」，12 张都数对了。星币牌要写明「衣服、地面、宝座上都没有别的金币」，否则会多出散落的币。
+
+模板同上（角色锁定前缀 + 花色母题 + Scene + Lighting + 风格后缀），Scene 用下表：
+
+| ID | 参考大牌 | Scene |
+|---|---|---|
+| wands_07 | 06 恋人 | Naiwa stands on a rocky hilltop gripping one wand defensively across its body; below the ridge exactly six other wands rise up toward it in an evenly spaced row, all six tips clearly visible — seven wands in total (one in Naiwa's hands plus six rising from below) |
+| wands_08 | 19 太阳 | EIGHT wands fly in parallel, slanting downward from the upper left toward the lower right as if about to land, in two groups with a visible gap: an upper group of FOUR and a lower group of FOUR (4 + 4 = 8); Naiwa watches from a stone balcony over green hills and a river |
+| wands_09 | 19 太阳 | a weary Naiwa with a small bandage on its head leans on one wand held in its hands; behind it a fence of exactly eight upright wands in a single evenly spaced row — nine wands in total |
+| wands_10 | 19 太阳 | Naiwa walks toward a distant village hugging a rope-tied bundle of TEN wands; above its head the tops spread like an open fan, FIVE leaning left and FIVE leaning right (5 + 5 = 10) |
+| swords_06 | 00 愚者 | Naiwa poles a small boat across calm grey water; a cloaked companion and a smaller cloaked figure sit in it; SIX swords stand upright in the front of the boat, THREE on the left and THREE on the right (3 + 3 = 6) |
+| swords_08 | 00 愚者 | Naiwa stands on wet ground loosely wrapped in a ribbon, a light blindfold ribbon over its eyes; EIGHT swords planted point-down, FOUR on its left and FOUR on its right (4 + 4 = 8); a castle on a far hill |
+| swords_09 | 16 高塔 | at night Naiwa sits up in bed, both hands pressed over its eyes; on the wall behind, NINE swords hang horizontally in THREE groups of THREE (3 + 3 + 3 = 9) |
+| pentacles_06 | 19 太阳 | Naiwa in a merchant's robe holds a balance scale and lets tiny golden sparkles fall into the raised hands of two smaller kneeling Naiwas; above, SIX star-coins float as a triangle, THREE / TWO / ONE (3 + 2 + 1 = 6); no coins in hands, on the scale or the ground |
+| pentacles_08 | 19 太阳 | Naiwa in a leather apron carves a star-coin at a workbench; FIVE finished coins hang in a column on a tall post, THREE lie on the bench including the one being carved (5 + 3 = 8) |
+| pentacles_09 | 19 太阳 | Naiwa in an elegant robe stands in a vineyard with a hooded falcon on its hand; star-coins hang among the vines in THREE clusters of THREE — left, right and along the low vines at the bottom (3 + 3 + 3 = 9) |
+| pentacles_10 | 19 太阳 | an elder Naiwa sits with two white dogs; under a stone archway two adult Naiwas talk and a small Naiwa child peeks out; TEN coins set into the archway, FIVE down each pillar (5 + 5 = 10) |
+| pentacles_14 | 08 力量 | Naiwa with a small crown sits on a throne carved with bull heads, robe embroidered with grapevines, one hand resting a single star-coin on its knee, the other holding a sceptre; exactly ONE coin in the whole image |
