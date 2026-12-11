@@ -67,3 +67,12 @@ python3 ai/train/eval_corpus.py qwen3:1.7b naiwa-sft:1.7b
 
 ## 重新生成笔记本
 笔记本由 `make_notebook.py` 生成，改参数或代码请改它再运行：`python3 ai/train/make_notebook.py`。
+
+## 第五次训练（v4，大小牌 78 张全量重训）
+数据见 `ai/corpus/README.md`「v4 训练数据」：SFT 训练 21,811 条，DPO 训练 4,752 对。
+1. 笔记本由 `make_notebook_v4.py` 生成，它在第三版的生成脚本上只改了几处：
+   - 读 `v4_*.jsonl`
+   - 候选命名 v4-sft / v4-dpo
+   - 偏好训练学习率 2e-5，加 `rpo_alpha` 0.5（第四次训练验证过：5e-6 几乎学不动）
+2. 先跑 `kaggle_lora_qwen3_v4_smoke.ipynb`，再跑 `kaggle_lora_qwen3_v4.ipynb`。设置同第三版：GPU T4 x2、Internet 打开、Save & Run All。预计 7～8 小时，超时会存断点，可续训。
+3. 本机：`bash ai/train/import_to_ollama.sh <gguf> naiwa-v4-dpo:1.7b`（sft 同理）。按第三版的 5 条标准验收，另加小牌留出集 `heldout_v3_minor`，盲评对 v3-dpo2b。
