@@ -119,8 +119,34 @@ for (const c of cards.filter((x) => x.arcana === 'minor' && x.rank >= 2 && x.ran
 }
 if (decans.size !== 36) err(`天体仪：36 个旬只解析出 ${decans.size} 个`);
 
+/* ── 知识星座（编辑数据） ── */
+const graph = read('data/graph.json');
+const cardIds = new Set(cards.map((c) => c.id));
+const tIds = new Set();
+if (graph.review !== 'draft' && graph.review !== 'reviewed') err('graph.review 只能是 draft / reviewed');
+for (const th of graph.themes || []) {
+  const w = th.id || '(无 ID)';
+  if (!/^theme_[a-z_]+$/.test(th.id || '')) err(`${w}：主题 ID 应为 theme_ 加小写英文`);
+  if (tIds.has(th.id)) err(`${w}：主题 ID 重复`);
+  tIds.add(th.id);
+  zhen(th.name, `${w}.name`); zhen(th.desc, `${w}.desc`);
+  if (!th.members?.length || th.members.length < 2) err(`${w}：至少要串起两张牌`);
+  for (const m of th.members || []) if (!cardIds.has(m)) err(`${w}：牌 ${m} 不存在`);
+  if (new Set(th.members).size !== th.members.length) err(`${w}：成员重复`);
+}
+const pairs = new Set();
+(graph.contrasts || []).forEach((c, i) => {
+  if (!cardIds.has(c.a) || !cardIds.has(c.b) || c.a === c.b) err(`graph.contrasts[${i}]：两张牌不对`);
+  const k = [c.a, c.b].sort().join('|');
+  if (pairs.has(k)) err(`graph.contrasts[${i}]：对照重复`);
+  pairs.add(k);
+  zhen(c.text, `graph.contrasts[${i}].text`);
+});
+for (let n = 1; n <= 10; n++) zhen(graph.numbers?.[n], `graph.numbers.${n}`);
+for (let n = 11; n <= 14; n++) zhen(graph.ranks?.[n], `graph.ranks.${n}`);
+
 if (errors.length) {
   console.error(`数据校验失败（${errors.length} 项）：\n  - ${errors.join('\n  - ')}`);
   process.exit(1);
 }
-console.log(`数据校验通过：${cards.length} 张牌，${spreads.length} 个牌阵，${archetypes.length} 个原型，${decans.size} 个旬`);
+console.log(`数据校验通过：${cards.length} 张牌，${spreads.length} 个牌阵，${archetypes.length} 个原型，${decans.size} 个旬，${tIds.size} 个主题，${pairs.size} 组对照`);

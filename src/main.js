@@ -1189,7 +1189,8 @@ function modalHTML(c) {
     <div class="m-sec m-lore"><h4>${t('mScene')}</h4><p>${L.scene}</p></div>
     ${L.origin ? `<div class="m-sec m-lore"><h4>${t('mOrigin')}</h4><p>${L.origin}</p>
       <p class="m-astro"><b>${t('mAstro')}</b>${L.astro}</p></div>` : ''}
-    ${d.id.startsWith('major_') ? `<div class="m-temple"><button class="plate sm" type="button" data-temple="${d.id}">${t('toTemple')} ›</button></div>` : ''}`;
+    <div class="m-temple">${d.id.startsWith('major_') ? `<button class="plate sm" type="button" data-temple="${d.id}">${t('toTemple')} ›</button>` : ''}
+      <button class="plate sm" type="button" data-tograph="${d.id}">${t('toGraph')} ›</button></div>`;
 }
 
 function openModal(c) {
@@ -1254,6 +1255,11 @@ function closeModal() {
 }
 
 modal.addEventListener('click', (e) => {
+  const tg = e.target.closest('[data-tograph]');
+  if (tg) {
+    closeModal();
+    return enterCosmos({ view: 'graph', node: tg.dataset.tograph });
+  }
   const tb = e.target.closest('[data-temple]');
   if (tb) {
     const focus = S.picked.length && S.phase !== 'intro' ? S.picked.map((c) => c.data.id) : [];

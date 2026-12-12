@@ -8,6 +8,7 @@ import CARDS_DATA from '../data/cards.json';
 import ARCH_DATA from '../data/archetypes.json';
 import { artSrc } from './cards.js';
 import { getLang, titleCase } from './i18n.js';
+import { makeGraph } from './graph.js';
 import './cosmos.css';
 
 const RAW = CARDS_DATA.cards;
@@ -73,7 +74,7 @@ const MINOR_ARCH = {
 /* ════════ 文案 ════════ */
 const TXT = {
   zh: {
-    astro: '天体仪', temple: '原型神殿', close: '关闭',
+    astro: '天体仪', temple: '原型神殿', graph: '知识星座', toGraph: '在知识星座中看', close: '关闭',
     astroHint: '点一个星座、行星或旬，看它对应哪张牌',
     astroNote: '黄金黎明体系的象征对应，不是天文观测；不同流派的对应会有出入。',
     elements: '元素', fire: '火', water: '水', air: '风', earth: '土',
@@ -93,7 +94,7 @@ const TXT = {
     gateSkip: '点击跳过',
   },
   en: {
-    astro: 'Astrolabe', temple: 'Temple of Archetypes', close: 'Close',
+    astro: 'Astrolabe', temple: 'Temple of Archetypes', tabTemple: 'Temple', graph: 'Constellations', toGraph: 'Open in Constellations', close: 'Close',
     astroHint: 'Tap a sign, planet or decan to see its card',
     astroNote: 'Symbolic correspondences of the Golden Dawn — not astronomical observation. Traditions differ.',
     elements: 'Elements', fire: 'Fire', water: 'Water', air: 'Air', earth: 'Earth',
@@ -229,6 +230,14 @@ const elIcon = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${{
   air: '<path d="M12 4l8.5 15h-17zM6.4 13.5h11.2"/>', earth: '<path d="M12 20L3.5 5h17zM6.4 10.5h11.2"/>',
 }[k]}</svg>`;
 
+/* ════════ 知识星座（src/graph.js） ════════ */
+let graphView = null;
+const G = () => (graphView ??= makeGraph({
+  RAW, BY_ID, ARCH, PLANETS, SIGNS, ELEMENTS, DECANS, en, L, esc, cardName, archName, nameOf, artSrc, UI, ICON, star4, SVG_DEFS, reduced,
+  audio: () => deps?.audio,
+}));
+const graphBtn = (id) => `<button class="cz-go cz-tog" type="button" data-graph="${id}">${tx('toGraph')} ›</button>`;
+
 /* ════════ DOM ════════ */
 let root, deps, state = { view: 'astro', sel: null, el: null, card: 'major_00', domain: 'astral', st: 'balance', focus: new Set(), houses: null };
 let gateTl = null;
@@ -248,7 +257,11 @@ function build() {
   root.style.setProperty('--starchart', `url("${UI('starchart.webp')}")`);
   document.body.appendChild(root);
   root.addEventListener('click', onClick);
+  root.addEventListener('input', (e) => { if (state.view === 'graph') G().onInput(e); });
+  root.addEventListener('pointerover', (e) => { if (state.view === 'graph') G().onHover(e); });
+  root.addEventListener('focusin', (e) => { if (state.view === 'graph') G().onHover(e); });
   root.addEventListener('keydown', (e) => {
+    if (state.view === 'graph' && G().onKey(e)) return;
     if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.cz-node')) { e.preventDefault(); onClick(e); }
     if (state.view === 'temple' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.target.closest('input')) step(e.key === 'ArrowLeft' ? -1 : 1);
   });
@@ -259,15 +272,14 @@ function render() {
     <div class="cz-sky" aria-hidden="true"></div>
     <header class="cz-head">
       <div class="cz-tabs" role="tablist">
-        <button class="plate sm" type="button" role="tab" data-view="astro" aria-selected="${state.view === 'astro'}">${tx('astro')}</button>
-        <img class="cz-emblem" src="${UI('emblem.webp')}" alt="" aria-hidden="true">
-        <button class="plate sm" type="button" role="tab" data-view="temple" aria-selected="${state.view === 'temple'}">${tx('temple')}</button>
+        ${['astro', 'temple', 'graph'].map((v) => `<button class="plate sm" type="button" role="tab" data-view="${v}" aria-selected="${state.view === v}">${(v === 'temple' && tx('tabTemple')) || tx(v)}</button>`).join('')}
       </div>
       <i class="cz-div" aria-hidden="true"></i>
       <button class="plate sm icon cz-close" type="button" data-close aria-label="${tx('close')}">✕</button>
     </header>
-    <div class="cz-body">${state.view === 'astro' ? astroHTML() : templeHTML()}</div>`;
+    <div class="cz-body">${state.view === 'astro' ? astroHTML() : state.view === 'temple' ? templeHTML() : G().html()}</div>`;
   if (state.view === 'astro') paintAstro();
+  if (state.view === 'graph') G().mount(root);
 }
 
 /* ── 天体仪 ── */
@@ -299,7 +311,7 @@ function infoHTML() {
     return `<h3><span class="glyph">${g.g}&#xFE0E;</span>${esc(tx('sign')(nameOf(g)))}</h3>
       <p class="cz-meta">${tx('elementOf')(tx(g.el))} · ${tx('ruler')} ${p.g}&#xFE0E; ${esc(nameOf(p))} · ${tx('range')(g.i * 30, g.i * 30 + 30)}</p>
       ${state.houses?.[g.i] ? `<h4>${tx('houseOf')}</h4>${houseRow(g.i, false)}` : ''}
-      <h4>${tx('majorOf')}</h4>${cardBtn(g.card)}${templeBtn(g.card)}
+      <h4>${tx('majorOf')}</h4>${cardBtn(g.card)}${templeBtn(g.card)}${graphBtn(`sign:${g.key}`)}
       <h4>${tx('decansOf')}</h4><div class="cz-cards">${DECANS.filter((d) => d.sign === g.key).map((d) => decanRow(d)).join('')}</div>`;
   }
   if (s.type === 'planet') {
@@ -307,7 +319,7 @@ function infoHTML() {
     const ruled = SIGNS.filter((g) => g.ruler === p.key);
     return `<h3><span class="glyph">${p.g}&#xFE0E;</span>${esc(nameOf(p))}</h3>
       <p class="cz-meta">${tx('planets')} · ${tx('rules')} ${ruled.map((g) => `${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}`).join('、')}</p>
-      <h4>${tx('majorOf')}</h4>${cardBtn(p.card)}${templeBtn(p.card)}
+      <h4>${tx('majorOf')}</h4>${cardBtn(p.card)}${templeBtn(p.card)}${graphBtn(`planet:${p.key}`)}
       <h4>${tx('decansRuled')}</h4><div class="cz-cards">${DECANS.filter((d) => d.planet === p.key).map((d) => decanRow(d)).join('')}</div>`;
   }
   if (s.type === 'element') {
@@ -315,13 +327,13 @@ function infoHTML() {
     const suit = RAW.filter((c) => c.suit === e.suit && (c.rank === 1 || c.rank > 10)).map((c) => c.id);
     return `<h3><span class="glyph el e-${e.key}">${elIcon(e.key)}</span>${tx(e.key)}</h3>
       <p class="cz-meta">${tx('elSigns')} ${SIGNS.filter((g) => g.el === e.key).map((g) => `${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}`).join('、')} · ${tx('elSuit')} ${tx('suit')[e.suit]}</p>
-      <h4>${tx('majorOf')}${e.secondary ? ` <small>${tx('secondary')}</small>` : ''}</h4>${cardBtn(e.card)}${templeBtn(e.card)}
+      <h4>${tx('majorOf')}${e.secondary ? ` <small>${tx('secondary')}</small>` : ''}</h4>${cardBtn(e.card)}${templeBtn(e.card)}${graphBtn(`element:${e.key}`)}
       <h4>${tx('elCourt')}</h4><div class="cz-cards">${suit.map((id) => cardBtn(id, true)).join('')}</div>`;
   }
   const d = DECAN[s.key], g = SIGN[d.sign], p = PLANET[d.planet];
   return `<h3><span class="glyph">${g.g}&#xFE0E;</span>${esc(tx('sign')(nameOf(g)))} · ${tx('nth')[d.n]}</h3>
     <p class="cz-meta">${p.g}&#xFE0E; ${esc(nameOf(p))} · ${tx('range')(d.i * 10, d.i * 10 + 10)}</p>
-    ${cardBtn(d.card)}
+    ${cardBtn(d.card)}${graphBtn(d.card)}
     <h4>${tx('majorOf')}</h4><div class="cz-cards">${cardBtn(g.card, true)}${cardBtn(p.card, true)}</div>`;
 }
 // 黄道十二宫牌阵：第 i 宫抽到的牌（自然宫位：第 n 宫 ↔ 第 n 个星座）
@@ -455,6 +467,7 @@ function templeHTML() {
       <div class="cz-links">
         <button class="plate sm" type="button" data-card="${state.card}">${tx('viewCard')}</button>
         <button class="plate sm" type="button" data-toastro="${state.card}">${tx('toAstro')}</button>
+        <button class="plate sm" type="button" data-graph="${state.card}">${tx('toGraph')}</button>
       </div>
       <p class="cz-note">${tx('templeNote')}</p>
     </div>`;
@@ -501,6 +514,9 @@ function onClick(e) {
   if (t.closest('[data-close]')) return closeCosmos();
   if (t.closest('.cz-gate')) { gateTl?.progress(1); return; }
   const v = t.closest('[data-view]'); if (v) { deps?.audio?.click(); return switchView(v.dataset.view); }
+  const gr = t.closest('[data-graph]'); if (gr) { deps?.audio?.click(); G().setCenter(gr.dataset.graph); return switchView('graph'); }
+  const as = t.closest('[data-astro]'); if (as) { deps?.audio?.click(); const [type, key] = as.dataset.astro.split(':'); return switchView('astro', { sel: { type, key } }); }
+  if (state.view === 'graph' && G().onClick(e)) return;
   const n = t.closest('[data-type]'); if (n) return select(n.dataset.type, n.dataset.key);
   const go = t.closest('[data-temple]'); if (go) { deps?.audio?.click(); return switchView('temple', { card: go.dataset.temple }); }
   const ta = t.closest('[data-toastro]'); if (ta) { deps?.audio?.click(); return switchView('astro', { sel: nodeOfCard(ta.dataset.toastro) }); }
@@ -550,7 +566,8 @@ function playGate() {
 
 /* ════════ 入口 ════════ */
 /**
- * @param o.view   'astro' | 'temple'
+ * @param o.view   'astro' | 'temple' | 'graph'
+ * @param o.node   知识星座以哪个节点为中心（牌 ID，或 'sign:aries' / 'planet:mars' / 'element:fire'）
  * @param o.card   原型神殿打开哪张大牌
  * @param o.focus  本次抽到的牌（id 数组），在天体仪和神殿里标出
  * @param o.gate   是否播放「开启神秘之门」过渡
@@ -564,6 +581,7 @@ export function openCosmos(o = {}) {
   if (o.houses !== undefined) state.houses = o.houses?.length === 12 ? o.houses : null;
   else if (o.focus) state.houses = null;
   if (o.card && ARCH[o.card]) state.card = o.card;
+  if (o.node) G().setCenter(o.node);
   state.view = o.view || state.view;
   state.sel = o.view === 'astro' && o.focus?.length ? null : (o.sel !== undefined ? o.sel : state.sel);
   const wasOpen = !root.hidden;

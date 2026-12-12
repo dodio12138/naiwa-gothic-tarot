@@ -1,0 +1,367 @@
+{
+  "$comment": "知识星座（docs/design-cosmos.md 第 7、8.3 节）的编辑数据。牌与星座 / 行星 / 元素的传统对应、大牌顺序、六个原型节点都由 cards.json 与 archetypes.json 在运行时推出，这里只放需要编辑的部分：themes 是奶蛙项目原创的主题（把几张牌按共同母题串起来，属于象征解释，不是传统对应）；contrasts 是语义对照（两张牌放在一起看）；numbers / ranks 是同数字、同宫廷等级的结构节点（数字含义与 src/reading.js 一致）。review 为 draft 表示还没有经过人工审定，界面上不得标为已核实。",
+  "review": "draft",
+  "themes": [
+    {
+      "id": "theme_threshold",
+      "name": {
+        "zh": "启程与门槛",
+        "en": "Thresholds"
+      },
+      "desc": {
+        "zh": "从一个阶段跨进下一个阶段的时刻：出发、告别、被唤醒，或渡到对岸。",
+        "en": "Moments of crossing from one stage into the next: setting out, letting go, being called awake, or reaching the far shore."
+      },
+      "members": [
+        "major_00",
+        "major_13",
+        "major_20",
+        "wands_01",
+        "swords_06"
+      ]
+    },
+    {
+      "id": "theme_balance",
+      "name": {
+        "zh": "平衡与调和",
+        "en": "Balance"
+      },
+      "desc": {
+        "zh": "在两股力量之间找到合适的位置：权衡、调配、同时托住几件事。",
+        "en": "Finding the right place between two forces: weighing, blending, keeping several things in the air."
+      },
+      "members": [
+        "major_11",
+        "major_14",
+        "pentacles_02"
+      ]
+    },
+    {
+      "id": "theme_cycles",
+      "name": {
+        "zh": "周期与轮转",
+        "en": "Cycles"
+      },
+      "desc": {
+        "zh": "起落、盈亏、结束又开始：轮子会转，月有圆缺，一圈走完又接上下一圈。",
+        "en": "Rise and fall, waxing and waning, endings that lead into beginnings: the wheel turns, the moon fills and empties, one round closes as the next begins."
+      },
+      "members": [
+        "major_10",
+        "major_13",
+        "major_18",
+        "major_21"
+      ]
+    },
+    {
+      "id": "theme_light_in_dark",
+      "name": {
+        "zh": "暗中的光",
+        "en": "Light in the Dark"
+      },
+      "desc": {
+        "zh": "在看不清的时候，靠一点微光往前走：提灯、星光、月光。",
+        "en": "Moving forward by a small light when you cannot see well: a lantern, starlight, moonlight."
+      },
+      "members": [
+        "major_09",
+        "major_17",
+        "major_18",
+        "cups_08"
+      ]
+    },
+    {
+      "id": "theme_will",
+      "name": {
+        "zh": "意志与驾驭",
+        "en": "Will"
+      },
+      "desc": {
+        "zh": "把想法变成行动、把力量引到一个方向：用工具、握缰绳，或者温柔地驯服。",
+        "en": "Turning intention into action and steering force in one direction — with tools, with reins, or by gentle taming."
+      },
+      "members": [
+        "major_01",
+        "major_07",
+        "major_08",
+        "wands_14"
+      ]
+    },
+    {
+      "id": "theme_order",
+      "name": {
+        "zh": "秩序与传统",
+        "en": "Order & Tradition"
+      },
+      "desc": {
+        "zh": "规则、制度和守住的东西：它们给人安全感，也可能变成限制。",
+        "en": "Rules, institutions and the things we hold on to: they give security, and can also become limits."
+      },
+      "members": [
+        "major_04",
+        "major_05",
+        "major_11",
+        "pentacles_04"
+      ]
+    },
+    {
+      "id": "theme_choice",
+      "name": {
+        "zh": "选择",
+        "en": "Choice"
+      },
+      "desc": {
+        "zh": "面前不止一条路：要做决定，或者迟迟不肯决定。",
+        "en": "More than one road ahead: a decision to make, or one put off again and again."
+      },
+      "members": [
+        "major_06",
+        "swords_02",
+        "cups_07",
+        "wands_02"
+      ]
+    },
+    {
+      "id": "theme_bondage",
+      "name": {
+        "zh": "束缚与执念",
+        "en": "Binding & Attachment"
+      },
+      "desc": {
+        "zh": "被锁住的感觉：有时锁在外面，有时是自己不肯松开的手。",
+        "en": "The feeling of being bound: sometimes the lock is outside, sometimes it is a hand that will not let go."
+      },
+      "members": [
+        "major_15",
+        "swords_08",
+        "pentacles_04"
+      ]
+    },
+    {
+      "id": "theme_upheaval",
+      "name": {
+        "zh": "崩塌与重建",
+        "en": "Upheaval"
+      },
+      "desc": {
+        "zh": "旧的东西倒下、触底，然后才有重新开始的空间。",
+        "en": "What is old falls and hits bottom, and that clears room to begin again."
+      },
+      "members": [
+        "major_16",
+        "major_13",
+        "swords_10",
+        "pentacles_05"
+      ]
+    },
+    {
+      "id": "theme_nurture",
+      "name": {
+        "zh": "丰盛与滋养",
+        "en": "Nurture"
+      },
+      "desc": {
+        "zh": "照顾、生长、富足：自己被养好，也去养别人。",
+        "en": "Care, growth, plenty: being well nourished, and nourishing others."
+      },
+      "members": [
+        "major_03",
+        "pentacles_09",
+        "pentacles_13",
+        "pentacles_06"
+      ]
+    },
+    {
+      "id": "theme_intuition",
+      "name": {
+        "zh": "直觉与未知",
+        "en": "Intuition"
+      },
+      "desc": {
+        "zh": "还说不清、却已经感觉到的东西：帷幕后面、水面下面。",
+        "en": "What is felt before it can be said: behind the veil, beneath the water."
+      },
+      "members": [
+        "major_02",
+        "major_18",
+        "cups_13"
+      ]
+    },
+    {
+      "id": "theme_perspective",
+      "name": {
+        "zh": "换个角度",
+        "en": "Perspective"
+      },
+      "desc": {
+        "zh": "停下来、倒过来、退到一边，看见原来看不到的。",
+        "en": "Pausing, turning upside down, stepping aside — and seeing what could not be seen before."
+      },
+      "members": [
+        "major_12",
+        "major_09",
+        "swords_04"
+      ]
+    },
+    {
+      "id": "theme_joy",
+      "name": {
+        "zh": "喜悦与坦诚",
+        "en": "Joy"
+      },
+      "desc": {
+        "zh": "敞开的、被看见的快乐：庆祝、团聚、阳光底下。",
+        "en": "Open joy that is seen and shared: celebration, reunion, life in the sunlight."
+      },
+      "members": [
+        "major_19",
+        "cups_10",
+        "wands_04",
+        "cups_03"
+      ]
+    },
+    {
+      "id": "theme_wholeness",
+      "name": {
+        "zh": "完成与整合",
+        "en": "Wholeness"
+      },
+      "desc": {
+        "zh": "一个圆合上了：心愿满足、积累传下去、各部分终于成为一体。",
+        "en": "A circle closes: a wish fulfilled, a legacy handed on, the parts finally becoming one."
+      },
+      "members": [
+        "major_21",
+        "pentacles_10",
+        "cups_09",
+        "cups_10"
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "a": "major_01",
+      "b": "major_02",
+      "text": {
+        "zh": "魔术师把力量往外用，女祭司把知道的藏在里面：一显一隐。",
+        "en": "The Magician turns power outward; the High Priestess keeps what she knows within — one revealed, one hidden."
+      }
+    },
+    {
+      "a": "major_03",
+      "b": "major_04",
+      "text": {
+        "zh": "女皇让东西生长，皇帝给东西立规矩：滋养与秩序。",
+        "en": "The Empress lets things grow; the Emperor gives them order — nurture and structure."
+      }
+    },
+    {
+      "a": "major_19",
+      "b": "major_18",
+      "text": {
+        "zh": "太阳下一切清楚，月光下一切朦胧：明朗与不确定。",
+        "en": "Under the sun all is clear; under the moon all is hazy — clarity and uncertainty."
+      }
+    },
+    {
+      "a": "major_06",
+      "b": "major_15",
+      "text": {
+        "zh": "在韦特牌的传统画面里，这两张牌的构图彼此呼应：一边是自愿的结合与选择，一边是被欲望和执念锁住的牵绊。",
+        "en": "In the traditional Rider–Waite images the two cards echo each other in composition: on one side a bond freely chosen, on the other a tie held by desire and compulsion."
+      }
+    },
+    {
+      "a": "major_07",
+      "b": "major_08",
+      "text": {
+        "zh": "战车靠缰绳和意志往前冲，力量靠耐心和温柔驯服：刚与柔。",
+        "en": "The Chariot drives on by reins and will; Strength tames by patience and gentleness — hard and soft."
+      }
+    },
+    {
+      "a": "major_04",
+      "b": "major_16",
+      "text": {
+        "zh": "皇帝建起结构，高塔让结构倒下：建立与崩塌。",
+        "en": "The Emperor builds structures; the Tower brings them down — building and collapse."
+      }
+    },
+    {
+      "a": "major_11",
+      "b": "major_10",
+      "text": {
+        "zh": "正义讲的是自己的选择和后果，命运之轮讲的是自己左右不了的起落：责任与时运。",
+        "en": "Justice is about your choices and their consequences; the Wheel is about rises and falls beyond your control — responsibility and fortune."
+      }
+    },
+    {
+      "a": "major_00",
+      "b": "major_21",
+      "text": {
+        "zh": "愚者站在起点，世界站在终点；一个圆从零开始，也在这里合上。",
+        "en": "The Fool stands at the start, the World at the end; the circle that begins at zero closes here."
+      }
+    }
+  ],
+  "numbers": {
+    "1": {
+      "zh": "一 · 开始与种子",
+      "en": "One · Beginnings"
+    },
+    "2": {
+      "zh": "二 · 平衡与选择",
+      "en": "Two · Balance & choice"
+    },
+    "3": {
+      "zh": "三 · 成长与合作",
+      "en": "Three · Growth & cooperation"
+    },
+    "4": {
+      "zh": "四 · 稳定与停顿",
+      "en": "Four · Stability & pause"
+    },
+    "5": {
+      "zh": "五 · 变动与摩擦",
+      "en": "Five · Change & friction"
+    },
+    "6": {
+      "zh": "六 · 调和与交换",
+      "en": "Six · Harmony & exchange"
+    },
+    "7": {
+      "zh": "七 · 考验与评估",
+      "en": "Seven · Testing & weighing"
+    },
+    "8": {
+      "zh": "八 · 推进与重复",
+      "en": "Eight · Momentum & repetition"
+    },
+    "9": {
+      "zh": "九 · 将近完成",
+      "en": "Nine · Nearing completion"
+    },
+    "10": {
+      "zh": "十 · 完成与转折",
+      "en": "Ten · Completion & turning"
+    }
+  },
+  "ranks": {
+    "11": {
+      "zh": "侍从 · 学习与消息",
+      "en": "Pages · Learning & messages"
+    },
+    "12": {
+      "zh": "骑士 · 行动与追寻",
+      "en": "Knights · Action & pursuit"
+    },
+    "13": {
+      "zh": "王后 · 内在的掌握",
+      "en": "Queens · Inner mastery"
+    },
+    "14": {
+      "zh": "国王 · 外在的掌控",
+      "en": "Kings · Outer command"
+    }
+  }
+}
