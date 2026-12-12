@@ -486,7 +486,8 @@ function pickSlotGeom(n) {
 // （横屏手机、手机上解读面板打开时只剩上半屏），就改用横排，牌名标签照常跟着牌位
 function revealSlotGeom() {
   const grid = GRID[S.key];
-  const a = slotGeomFor(grid);
+  const ring = SPREADS[S.key].ring;
+  const a = slotGeomFor(grid, ring);
   if (grid.length < 4) return a;
   // 备选：按牌位顺序排成 1～3 排；明显更大时才用（牌名标签照常跟着牌位，横放的牌改回竖放）
   let best = null;
@@ -502,9 +503,11 @@ function revealSlotGeom() {
   }
   // 优先保留牌阵本身的形状（十字、马蹄、凯尔特十字）；只有牌被挤得太小、或排成几排能大一倍时才改排
   const small = a[0].w < (vp().mobile ? 56 : 72);
+  // 排成一圈的牌阵（黄道十二宫）只在牌太小时才改排
+  if (ring) return small && best[0].w > a[0].w * 1.15 ? best : a;
   return (small && best[0].w > a[0].w * 1.15) || best[0].w > a[0].w * 2 ? best : a;
 }
-function slotGeomFor(g) {
+function slotGeomFor(g, ring = false) {
   const { W, H, mobile, sheet } = vp();
   const area = { x0: INSET.l, x1: W - INSET.r, y0: (mobile ? 58 : 76) + INSET.t, y1: H - (mobile ? 34 : 44) - INSET.b };
   if (S.readingOpen) {
@@ -515,21 +518,22 @@ function slotGeomFor(g) {
   const xs = g.map(([x]) => x), ys = g.map(([, y]) => y);
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
   const spanX = maxX - minX, spanY = maxY - minY;
-  const sx = 1.14;
-  const label = mobile ? 40 : 54;   // 标签两行：位置 + 牌名
+  // 一圈的牌阵不显示牌下标签，牌可以挨得更紧
+  const sx = ring ? 1.08 : 1.14;
+  const label = ring ? 0 : mobile ? 40 : 54;   // 标签两行：位置 + 牌名
   const byW = ((area.x1 - area.x0) * 0.92) / (spanX * sx + 1);
   // 行距至少要容得下牌下方的标签，否则上一排的标签会被下一排的牌盖住
-  let sy = 1.16, w = 0;
+  let sy = ring ? 1.06 : 1.16, w = 0;
   for (let k = 0; k < 3; k++) {
     const byH = ((area.y1 - area.y0 - label) * 0.94) / ((spanY * sy + 1) * 1.5);
     w = Math.min(byW, byH, mobile ? 260 : 330);
-    if (spanY === 0) break;
+    if (spanY === 0 || ring) break;
     sy = Math.max(1.16, 1 + (label + 10) / (w * 1.5));
   }
   const h = w * 1.5;
   const cx = (area.x0 + area.x1) / 2 - ((minX + maxX) / 2) * w * sx;
   const cy = (area.y0 + area.y1) / 2 - label / 2 - ((minY + maxY) / 2) * h * sy;
-  return g.map(([gx, gy, cross]) => ({ x: cx + gx * w * sx, y: cy + gy * h * sy, w, h, rot: cross ? 90 : 0 }));
+  return g.map(([gx, gy, cross]) => ({ x: cx + gx * w * sx, y: cy + gy * h * sy, w, h, rot: cross ? 90 : 0, ring }));
 }
 
 /* ════════ 流程 ════════ */
@@ -936,7 +940,7 @@ async function afterPick() {
 function layoutReveal(d = 0.8) {
   const geo = revealSlotGeom();
   const tl = gsap.timeline();
-  const compact = geo[0].w < 84;
+  const compact = geo[0].w < 84 || geo[0].ring;   // 排成一圈时标签会压到邻牌，收起
   tl.to(stage.querySelectorAll('.slot .label'), { opacity: compact ? 0 : 1, duration: 0.3 }, 0);
   S.slots.forEach((s, i) => {
     const g = geo[i];
@@ -1120,7 +1124,12 @@ function openReading() {
 readingInner.addEventListener('click', (e) => {
   if (e.target.closest('[data-again]')) return restart();
   if (e.target.closest('[data-share]')) return openShare();
-  if (e.target.closest('[data-gate]')) return enterCosmos({ view: 'astro', focus: S.picked.map((c) => c.data.id), gate: true });
+  if (e.target.closest('[data-gate]')) {
+    // 黄道十二宫：把每一宫抽到的牌带进天体仪，第 n 宫对应第 n 个星座
+    const sp = spreadText(S.key);
+    const houses = SPREADS[S.key].ring ? S.picked.slice().sort((a, b) => a.slot - b.slot).map((c) => ({ card: c.data.id, name: sp.positions[c.slot], reversed: c.reversed })) : null;
+    return enterCosmos({ view: 'astro', focus: S.picked.map((c) => c.data.id), gate: true, houses });
+  }
   const item = e.target.closest('.r-item');
   if (item) {
     const c = S.picked.find((x) => x.slot === +item.dataset.slot);
@@ -1385,9 +1394,9 @@ async function enterCosmos(o) {
   cosmos ??= await import('./cosmos.js');
   cosmos.openCosmos({
     ...o, audio,
-    openCard(id, el, posText) {
+    openCard(id, el, posText, reversed = false) {
       const data = CARDS.find((c) => c.id === id);
-      if (data) openModal({ data, reversed: false, el, posText });
+      if (data) openModal({ data, reversed, el, posText });
     },
   });
 }

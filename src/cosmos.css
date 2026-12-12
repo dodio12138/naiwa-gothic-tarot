@@ -181,6 +181,8 @@ body.lang-en .cz-card b { font-family: var(--serif-en); letter-spacing: .02em; }
   box-shadow: 0 8px 18px rgba(0,0,0,.6);
 }
 .cz-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cz-thumb.rev img:first-child { rotate: 180deg; }
+.cz-rev { margin-left: 8px; padding: 0 6px; font-style: normal; font-size: 10.5px; font-weight: 400; letter-spacing: .1em; color: #f0d6de; background: rgba(138,68,88,.7); border-radius: 2px; vertical-align: 2px; }
 
 /* ── 原型神殿 ── */
 .cz-temple { max-width: 1000px; margin: 0 auto; padding: 0 24px; }

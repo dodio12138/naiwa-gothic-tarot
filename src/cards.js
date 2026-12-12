@@ -44,6 +44,8 @@ const spreadView = (s, k) => {
     home: s.home !== false,
     menu: s.menu !== false,
     category: s.category || 'traditional',
+    ring: !!s.ring,
+    ids: s.positions.map((p) => p.id),
     note: s.note?.[k] || '',
     // 「牌与牌之间」：按位置下标给出要对照看的两张牌
     links: (s.links || []).map((l) => ({ a: idx[l.from], b: idx[l.to], text: l.text[k] })),

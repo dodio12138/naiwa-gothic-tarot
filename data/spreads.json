@@ -1,5 +1,5 @@
 {
-  "$comment": "牌阵配置。positions 按抽牌顺序排列；x / y 是揭示时的格位（以牌宽为单位，0,0 为中心，y 向下为正，可以是小数、可以不对称）；cross=true 表示这张横放压在同一格的牌上（凯尔特十字第 2 张，只是摆法，和逆位无关）。home=false 的牌阵不出现在首页的三个按钮里，而在「更多牌阵」里；menu=false 的不出现在任何选择列表里。links 是解读面板里「牌与牌之间」要对照看的位置；questions 是留给用户的开放式反思问题；note 是原创牌阵的说明。",
+  "$comment": "牌阵配置。positions 按抽牌顺序排列；x / y 是揭示时的格位（以牌宽为单位，0,0 为中心，y 向下为正，可以是小数、可以不对称）；cross=true 表示这张横放压在同一格的牌上（凯尔特十字第 2 张，只是摆法，和逆位无关）。home=false 的牌阵不出现在首页的三个按钮里，而在「更多牌阵」里；menu=false 的不出现在任何选择列表里。links 是解读面板里「牌与牌之间」要对照看的位置；questions 是留给用户的开放式反思问题；note 是原创牌阵的说明。ring=true 表示牌排成一圈（黄道十二宫）：揭示时不显示牌下标签、行距不为标签留空，只有牌被挤得太小才改排成几排。",
   "spreads": [
     {
       "id": "daily",
@@ -631,6 +631,246 @@
           "en": "How much of the possible outcome is still yours to change?"
         }
       ]
+    },
+    {
+      "id": "zodiac",
+      "home": false,
+      "category": "traditional",
+      "ring": true,
+      "name": {
+        "zh": "黄道十二宫",
+        "en": "Zodiac Wheel"
+      },
+      "sub": {
+        "zh": "十二张牌 · 生活的十二个面向",
+        "en": "Twelve cards · twelve areas of life"
+      },
+      "positions": [
+        {
+          "id": "self",
+          "x": -3.48,
+          "y": 0.49,
+          "name": {
+            "zh": "第一宫 · 自我",
+            "en": "House I · Self"
+          },
+          "meaning": {
+            "zh": "你此刻呈现给世界的样子，和你如何开始一件事。",
+            "en": "How you meet the world right now, and how you begin things."
+          }
+        },
+        {
+          "id": "resources",
+          "x": -2.55,
+          "y": 1.34,
+          "name": {
+            "zh": "第二宫 · 资源",
+            "en": "House II · Resources"
+          },
+          "meaning": {
+            "zh": "钱、物质，以及你真正看重的东西。",
+            "en": "Money, possessions, and what you truly value."
+          }
+        },
+        {
+          "id": "communication",
+          "x": -0.93,
+          "y": 1.84,
+          "name": {
+            "zh": "第三宫 · 沟通",
+            "en": "House III · Communication"
+          },
+          "meaning": {
+            "zh": "说话、学习，和身边近处的往来。",
+            "en": "Words, learning, and the people close at hand."
+          }
+        },
+        {
+          "id": "roots",
+          "x": 0.93,
+          "y": 1.84,
+          "name": {
+            "zh": "第四宫 · 根基",
+            "en": "House IV · Roots"
+          },
+          "meaning": {
+            "zh": "家、家人，和让你安下心来的地方。",
+            "en": "Home, family, and where you feel settled."
+          }
+        },
+        {
+          "id": "joy",
+          "x": 2.55,
+          "y": 1.34,
+          "name": {
+            "zh": "第五宫 · 创造",
+            "en": "House V · Creativity"
+          },
+          "meaning": {
+            "zh": "恋爱、玩乐、创作，和让你发光的事。",
+            "en": "Romance, play, making things — what makes you shine."
+          }
+        },
+        {
+          "id": "daily",
+          "x": 3.48,
+          "y": 0.49,
+          "name": {
+            "zh": "第六宫 · 日常",
+            "en": "House VI · Daily Life"
+          },
+          "meaning": {
+            "zh": "工作的日常、习惯与身体。",
+            "en": "Everyday work, habits and the body."
+          }
+        },
+        {
+          "id": "partnership",
+          "x": 3.48,
+          "y": -0.49,
+          "name": {
+            "zh": "第七宫 · 关系",
+            "en": "House VII · Partnership"
+          },
+          "meaning": {
+            "zh": "伴侣、合作，和一对一的关系。",
+            "en": "Partners, collaborators, one-to-one bonds."
+          }
+        },
+        {
+          "id": "shared",
+          "x": 2.55,
+          "y": -1.34,
+          "name": {
+            "zh": "第八宫 · 共享与蜕变",
+            "en": "House VIII · Sharing & Change"
+          },
+          "meaning": {
+            "zh": "与他人共有的东西、亲密，和需要经历的转变。",
+            "en": "What you share with others, intimacy, and the changes you go through."
+          }
+        },
+        {
+          "id": "horizons",
+          "x": 0.93,
+          "y": -1.84,
+          "name": {
+            "zh": "第九宫 · 远方",
+            "en": "House IX · Horizons"
+          },
+          "meaning": {
+            "zh": "信念、远行，和想弄懂的更大的道理。",
+            "en": "Beliefs, journeys, and the bigger questions you want to understand."
+          }
+        },
+        {
+          "id": "calling",
+          "x": -0.93,
+          "y": -1.84,
+          "name": {
+            "zh": "第十宫 · 志业",
+            "en": "House X · Calling"
+          },
+          "meaning": {
+            "zh": "事业、名声，和你想成为的样子。",
+            "en": "Career, reputation, and who you want to become."
+          }
+        },
+        {
+          "id": "community",
+          "x": -2.55,
+          "y": -1.34,
+          "name": {
+            "zh": "第十一宫 · 群体",
+            "en": "House XI · Community"
+          },
+          "meaning": {
+            "zh": "朋友、团体，和对未来的愿望。",
+            "en": "Friends, groups, and your hopes for the future."
+          }
+        },
+        {
+          "id": "hidden",
+          "x": -3.48,
+          "y": -0.49,
+          "name": {
+            "zh": "第十二宫 · 隐秘",
+            "en": "House XII · The Hidden"
+          },
+          "meaning": {
+            "zh": "独处、潜意识，和该放下的东西。",
+            "en": "Solitude, the unconscious, and what is ready to be let go."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "self",
+          "to": "partnership",
+          "text": {
+            "zh": "第一宫与第七宫：你怎样看自己，和你在关系里成为怎样的人，常常互相照见。",
+            "en": "Houses I and VII: how you see yourself and who you become with another often mirror each other."
+          }
+        },
+        {
+          "from": "roots",
+          "to": "calling",
+          "text": {
+            "zh": "第四宫与第十宫：根基和志业是一条轴的两端，向外走多远，取决于向内扎得多深。",
+            "en": "Houses IV and X: roots and calling are two ends of one axis — how far you reach out depends on how deep you are rooted."
+          }
+        },
+        {
+          "from": "resources",
+          "to": "shared",
+          "text": {
+            "zh": "第二宫与第八宫：自己的东西和与人共有的东西，边界在哪里？",
+            "en": "Houses II and VIII: where is the line between what is yours and what you share?"
+          }
+        },
+        {
+          "from": "communication",
+          "to": "horizons",
+          "text": {
+            "zh": "第三宫与第九宫：身边的小事与远方的大道理，哪一边在这时更需要你？",
+            "en": "Houses III and IX: the near and everyday or the far and big — which needs you more now?"
+          }
+        },
+        {
+          "from": "joy",
+          "to": "community",
+          "text": {
+            "zh": "第五宫与第十一宫：一个人的快乐与一群人的愿望，可以怎样彼此滋养？",
+            "en": "Houses V and XI: how can your own joy and a group's hopes nourish each other?"
+          }
+        },
+        {
+          "from": "daily",
+          "to": "hidden",
+          "text": {
+            "zh": "第六宫与第十二宫：日常里的疲惫，有时来自还没被看见的东西。",
+            "en": "Houses VI and XII: everyday tiredness sometimes comes from something not yet seen."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "十二张牌里，哪一宫的牌让你停下来想得最久？",
+          "en": "Which house's card made you pause the longest?"
+        },
+        {
+          "zh": "有没有哪一宫的牌，和你对那部分生活的感觉正好相反？",
+          "en": "Is there a house whose card runs opposite to how that part of life feels to you?"
+        },
+        {
+          "zh": "接下来一段时间，你最想先照顾哪一个面向？",
+          "en": "Which area of life would you most like to tend first, in the days ahead?"
+        }
+      ],
+      "note": {
+        "zh": "十二宫的含义按占星学里通行的说法改写，用来照见生活的十二个面向，不是星盘推算，也不预测未来。第一宫从左侧开始、逆时针排列，和天体仪的黄道方向一致；解读后可以在天体仪里查看每一宫对应的星座。",
+        "en": "The house meanings follow common astrological usage, rewritten as twelve areas of life to reflect on — not a birth chart, and not a forecast. House I starts on the left and the wheel runs counter-clockwise, matching the Astrolabe; after the reading you can see each house's sign there."
+      }
     },
     {
       "id": "mirror",

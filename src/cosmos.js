@@ -89,6 +89,7 @@ const TXT = {
     kinds: { traditional: '传统对应', analogy: '原创类比', image: '牌面意象' },
     domains: { astral: '天体', mythos: '神话', psyche: '心理', logos: '哲学', genesis: '规律', symbol: '符号' },
     toAstro: '在天体仪中看', prev: '上一张', next: '下一张', drawn: '本次抽到',
+    houses: '本次的十二宫', housesHint: '第 n 宫对应第 n 个星座（白羊起）。点星座看这一宫抽到的牌。', houseOf: '本次在这一宫', rev: '逆位',
     gateSkip: '点击跳过',
   },
   en: {
@@ -108,6 +109,7 @@ const TXT = {
     kinds: { traditional: 'Traditional', analogy: 'Original analogy', image: 'Card imagery' },
     domains: { astral: 'Astral', mythos: 'Mythos', psyche: 'Psyche', logos: 'Logos', genesis: 'Genesis', symbol: 'Symbol' },
     toAstro: 'View on the Astrolabe', prev: 'Previous', next: 'Next', drawn: 'Drawn this time',
+    houses: 'Your twelve houses', housesHint: 'House n pairs with the n-th sign, starting from Aries. Tap a sign to see the card drawn for its house.', houseOf: 'Drawn for this house', rev: 'reversed',
     gateSkip: 'Tap to skip',
   },
 };
@@ -228,7 +230,7 @@ const elIcon = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${{
 }[k]}</svg>`;
 
 /* ════════ DOM ════════ */
-let root, deps, state = { view: 'astro', sel: null, el: null, card: 'major_00', domain: 'astral', st: 'balance', focus: new Set() };
+let root, deps, state = { view: 'astro', sel: null, el: null, card: 'major_00', domain: 'astral', st: 'balance', focus: new Set(), houses: null };
 let gateTl = null;
 const $ = (s) => root.querySelector(s);
 
@@ -287,6 +289,8 @@ function infoHTML() {
   const s = state.sel;
   if (!s) {
     const focus = [...state.focus];
+    if (state.houses) return `<p class="cz-hint">${tx('housesHint')}</p>
+      <h4>${tx('houses')}</h4><div class="cz-cards">${state.houses.map((_, i) => houseRow(i)).join('')}</div>`;
     return `<p class="cz-hint">${tx('astroHint')}</p>
       ${focus.length ? `<h4>${tx('drawn')}</h4><div class="cz-cards">${focus.map((id) => cardBtn(id, true)).join('')}</div>` : ''}`;
   }
@@ -294,6 +298,7 @@ function infoHTML() {
     const g = SIGN[s.key], p = PLANET[g.ruler];
     return `<h3><span class="glyph">${g.g}&#xFE0E;</span>${esc(tx('sign')(nameOf(g)))}</h3>
       <p class="cz-meta">${tx('elementOf')(tx(g.el))} · ${tx('ruler')} ${p.g}&#xFE0E; ${esc(nameOf(p))} · ${tx('range')(g.i * 30, g.i * 30 + 30)}</p>
+      ${state.houses?.[g.i] ? `<h4>${tx('houseOf')}</h4>${houseRow(g.i, false)}` : ''}
       <h4>${tx('majorOf')}</h4>${cardBtn(g.card)}${templeBtn(g.card)}
       <h4>${tx('decansOf')}</h4><div class="cz-cards">${DECANS.filter((d) => d.sign === g.key).map((d) => decanRow(d)).join('')}</div>`;
   }
@@ -319,6 +324,13 @@ function infoHTML() {
     ${cardBtn(d.card)}
     <h4>${tx('majorOf')}</h4><div class="cz-cards">${cardBtn(g.card, true)}${cardBtn(p.card, true)}</div>`;
 }
+// 黄道十二宫牌阵：第 i 宫抽到的牌（自然宫位：第 n 宫 ↔ 第 n 个星座）
+const houseRow = (i, small = true) => {
+  const h = state.houses[i], g = SIGNS[i];
+  return `<button class="cz-card ${small ? 'sm' : ''} focus" type="button" data-card="${h.card}" data-pos="${esc(h.name)}" ${h.reversed ? 'data-rev="1"' : ''}>
+    ${thumb(h.card, h.reversed ? 'rev' : '')}<span><b>${esc(cardName(h.card))}${h.reversed ? `<em class="cz-rev">${tx('rev')}</em>` : ''}</b>
+    <small>${esc(h.name)} · ${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}</small></span></button>`;
+};
 const decanRow = (d) => cardBtn(d.card, true).replace('<small>', `<small>${tx('nth')[d.n]} · ${PLANET[d.planet].g}&#xFE0E; ${esc(nameOf(PLANET[d.planet]))} · `);
 const templeBtn = (id) => (ARCH[id] ? `<button class="plate sm cz-go" type="button" data-temple="${id}">${tx('toTemple')} ›</button>` : '');
 
@@ -514,7 +526,7 @@ function onClick(e) {
     return;
   }
   const cb = t.closest('[data-card]');
-  if (cb) deps?.openCard?.(cb.dataset.card, cb.querySelector('.cz-thumb') || cb, archName(cb.dataset.card));
+  if (cb) deps?.openCard?.(cb.dataset.card, cb.querySelector('.cz-thumb') || cb, cb.dataset.pos || archName(cb.dataset.card), !!cb.dataset.rev);
 }
 
 /* ════════ 开启神秘之门：牌缘光线延展 → 背景暗化 → 星环展开（可跳过，减少动效时直接淡入） ════════ */
@@ -542,12 +554,15 @@ function playGate() {
  * @param o.card   原型神殿打开哪张大牌
  * @param o.focus  本次抽到的牌（id 数组），在天体仪和神殿里标出
  * @param o.gate   是否播放「开启神秘之门」过渡
+ * @param o.houses 黄道十二宫牌阵：[{ card, name, reversed }] × 12，按宫位顺序；不传且带 focus 时清空
  * @param o.openCard(id, el, posText)  打开牌义大图（由 main.js 提供）
  */
 export function openCosmos(o = {}) {
   if (!root) build();
   deps = { ...deps, ...o };
   if (o.focus) state.focus = new Set(o.focus);
+  if (o.houses !== undefined) state.houses = o.houses?.length === 12 ? o.houses : null;
+  else if (o.focus) state.houses = null;
   if (o.card && ARCH[o.card]) state.card = o.card;
   state.view = o.view || state.view;
   state.sel = o.view === 'astro' && o.focus?.length ? null : (o.sel !== undefined ? o.sel : state.sel);
