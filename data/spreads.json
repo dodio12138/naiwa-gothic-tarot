@@ -157,6 +157,440 @@
       ]
     },
     {
+      "id": "problem",
+      "home": false,
+      "category": "traditional",
+      "name": {
+        "zh": "问题解析",
+        "en": "Untangling a Problem"
+      },
+      "sub": {
+        "zh": "三张牌 · 现状 / 阻碍 / 建议",
+        "en": "Three cards · Situation / Obstacle / Advice"
+      },
+      "positions": [
+        {
+          "id": "situation",
+          "x": -1,
+          "y": 0,
+          "name": {
+            "zh": "现状",
+            "en": "Situation"
+          },
+          "meaning": {
+            "zh": "事情现在的样子，包括你已经注意到和还没注意到的部分。",
+            "en": "How things stand now — including what you've noticed and what you haven't yet."
+          }
+        },
+        {
+          "id": "obstacle",
+          "x": 0,
+          "y": 0,
+          "name": {
+            "zh": "阻碍",
+            "en": "Obstacle"
+          },
+          "meaning": {
+            "zh": "卡住的地方：可能在外面，也可能在你自己的习惯里。",
+            "en": "Where things get stuck — out in the world, or in your own habits."
+          }
+        },
+        {
+          "id": "advice",
+          "x": 1,
+          "y": 0,
+          "name": {
+            "zh": "建议",
+            "en": "Advice"
+          },
+          "meaning": {
+            "zh": "一个可以试试的方向，不是唯一的答案。",
+            "en": "A direction worth trying — not the only answer."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "situation",
+          "to": "obstacle",
+          "text": {
+            "zh": "现状与阻碍：阻碍有时就藏在现状里你最不想细看的那一块。",
+            "en": "Situation and obstacle: sometimes the obstacle hides in the part of the situation you'd rather not look at too closely."
+          }
+        },
+        {
+          "from": "obstacle",
+          "to": "advice",
+          "text": {
+            "zh": "阻碍与建议：建议不一定是绕开阻碍，也可能是换一种方式和它相处。",
+            "en": "Obstacle and advice: the advice need not be a way around the obstacle — it may be a different way of living with it."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "如果阻碍那张牌是一位朋友，它想提醒你什么？",
+          "en": "If the obstacle card were a friend, what would it be trying to tell you?"
+        },
+        {
+          "zh": "照着建议那张牌，今天就能迈出的最小一步是什么？",
+          "en": "Following the advice card, what is the smallest step you could take today?"
+        }
+      ]
+    },
+    {
+      "id": "bodymind",
+      "home": false,
+      "category": "traditional",
+      "name": {
+        "zh": "身心灵",
+        "en": "Body · Mind · Spirit"
+      },
+      "sub": {
+        "zh": "三张牌 · 身体 / 思想 / 精神",
+        "en": "Three cards · Body / Mind / Spirit"
+      },
+      "note": {
+        "zh": "用来反思的比喻，不能代替医疗或心理方面的专业意见。",
+        "en": "A metaphor for reflection — not a substitute for professional medical or mental-health advice."
+      },
+      "positions": [
+        {
+          "id": "body",
+          "x": -1.1,
+          "y": 0.35,
+          "name": {
+            "zh": "身体",
+            "en": "Body"
+          },
+          "meaning": {
+            "zh": "身体的状态：精力、休息、感官和日常节奏。",
+            "en": "The body: energy, rest, the senses and daily rhythm."
+          }
+        },
+        {
+          "id": "mind",
+          "x": 0,
+          "y": 0,
+          "name": {
+            "zh": "思想",
+            "en": "Mind"
+          },
+          "meaning": {
+            "zh": "脑子里在转的东西：念头、计划和担心。",
+            "en": "What's turning over in your head: thoughts, plans and worries."
+          }
+        },
+        {
+          "id": "spirit",
+          "x": 1.1,
+          "y": -0.35,
+          "name": {
+            "zh": "精神",
+            "en": "Spirit"
+          },
+          "meaning": {
+            "zh": "让你觉得有意义、心里有所寄托的东西。",
+            "en": "What gives you meaning and something to hold on to."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "body",
+          "to": "mind",
+          "text": {
+            "zh": "身体与思想：累的时候，念头可能也跟着变沉；想得太多，身体也可能跟着绷紧。",
+            "en": "Body and mind: when you're tired, thoughts can grow heavier; when you overthink, the body may tighten too."
+          }
+        },
+        {
+          "from": "mind",
+          "to": "spirit",
+          "text": {
+            "zh": "思想与精神：想清楚的事，和真正在乎的事，是不是同一件？",
+            "en": "Mind and spirit: is what you've thought through the same as what you truly care about?"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "三张牌里，哪一层这周最需要你多照顾一点？",
+          "en": "Which of the three layers needs a little more care from you this week?"
+        },
+        {
+          "zh": "身体那张牌，和你此刻真实的感觉对得上吗？",
+          "en": "Does the body card match how you actually feel right now?"
+        }
+      ]
+    },
+    {
+      "id": "relation",
+      "home": false,
+      "category": "traditional",
+      "name": {
+        "zh": "情感关系",
+        "en": "Relationship"
+      },
+      "sub": {
+        "zh": "三张牌 · 自我 / 对方（你眼中） / 关系",
+        "en": "Three cards · Self / Other (as you see them) / Bond"
+      },
+      "note": {
+        "zh": "关系牌阵只能照见你自己的视角，不能推断对方真实的想法和感受。",
+        "en": "A relationship spread can only reflect your own view — it cannot tell you what the other person really thinks or feels."
+      },
+      "positions": [
+        {
+          "id": "self",
+          "x": -1.1,
+          "y": 0,
+          "name": {
+            "zh": "自我",
+            "en": "Self"
+          },
+          "meaning": {
+            "zh": "你在这段关系里的状态与需要。",
+            "en": "Your state and needs in this relationship."
+          }
+        },
+        {
+          "id": "other",
+          "x": 1.1,
+          "y": 0,
+          "name": {
+            "zh": "对方（你眼中）",
+            "en": "Other (as you see them)"
+          },
+          "meaning": {
+            "zh": "你眼中的对方：这是你的印象，不代表对方真实的想法。",
+            "en": "The other person as you see them — your impression, not their actual thoughts."
+          }
+        },
+        {
+          "id": "bond",
+          "x": 0,
+          "y": 0,
+          "name": {
+            "zh": "关系",
+            "en": "Bond"
+          },
+          "meaning": {
+            "zh": "在你看来，两个人之间正在发生的事。",
+            "en": "What, as you sense it, is happening between the two of you."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "self",
+          "to": "other",
+          "text": {
+            "zh": "自我与对方：你看对方的方式，有时也映出你自己的期待。",
+            "en": "Self and other: the way you see them sometimes reflects your own expectations."
+          }
+        },
+        {
+          "from": "self",
+          "to": "bond",
+          "text": {
+            "zh": "自我与关系：你带进这段关系的东西，怎样影响了它现在的样子？",
+            "en": "Self and bond: how has what you bring into it shaped the way things are now?"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "如果想知道对方真实的想法，你可以直接问对方些什么？",
+          "en": "If you want to know what they really think, what could you ask them directly?"
+        },
+        {
+          "zh": "在这段关系里，你最希望被看见的是什么？",
+          "en": "In this relationship, what part of you most wants to be seen?"
+        }
+      ]
+    },
+    {
+      "id": "explore",
+      "home": false,
+      "category": "traditional",
+      "name": {
+        "zh": "自我探索",
+        "en": "Self-Discovery"
+      },
+      "sub": {
+        "zh": "三张牌 · 意识 / 潜意识 / 行动",
+        "en": "Three cards · Conscious / Subconscious / Action"
+      },
+      "note": {
+        "zh": "这里的「意识」和「潜意识」是反思用的比喻，不是心理测评。",
+        "en": "“Conscious” and “subconscious” are metaphors for reflection here — not a psychological assessment."
+      },
+      "positions": [
+        {
+          "id": "conscious",
+          "x": -0.55,
+          "y": -0.55,
+          "name": {
+            "zh": "意识",
+            "en": "Conscious"
+          },
+          "meaning": {
+            "zh": "你清楚知道、也说得出口的部分。",
+            "en": "What you know clearly and can put into words."
+          }
+        },
+        {
+          "id": "unconscious",
+          "x": -0.55,
+          "y": 0.55,
+          "name": {
+            "zh": "潜意识",
+            "en": "Subconscious"
+          },
+          "meaning": {
+            "zh": "还没被你留意或说出口、却可能在影响你的东西。",
+            "en": "What you haven't noticed or put into words yet, but may still be moving you."
+          }
+        },
+        {
+          "id": "action",
+          "x": 0.75,
+          "y": 0,
+          "name": {
+            "zh": "行动",
+            "en": "Action"
+          },
+          "meaning": {
+            "zh": "把前两张放在一起看之后，可以去做的一件事。",
+            "en": "One thing you could do, holding the first two cards in view."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "conscious",
+          "to": "unconscious",
+          "text": {
+            "zh": "意识与潜意识：说出口的理由，和没说出口的感觉，是一致的，还是在互相拉扯？",
+            "en": "Conscious and subconscious: do the reasons you give and the feelings you don't voice agree, or pull against each other?"
+          }
+        },
+        {
+          "from": "unconscious",
+          "to": "action",
+          "text": {
+            "zh": "潜意识与行动：不必先解开所有的谜才行动，把那份没说出口的感觉也算进去就好。",
+            "en": "Subconscious and action: you don't have to solve every mystery before acting — just let that unspoken feeling count too."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "潜意识那张牌里，有没有一个让你意外、却又有点熟悉的画面？",
+          "en": "Is there an image in the subconscious card that surprises you, yet feels a little familiar?"
+        },
+        {
+          "zh": "行动那张牌，明天可以变成哪一件小事？",
+          "en": "What one small thing could the action card become tomorrow?"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "home": false,
+      "category": "traditional",
+      "name": {
+        "zh": "决策探索",
+        "en": "Weighing a Choice"
+      },
+      "sub": {
+        "zh": "三张牌 · 选择 A / 选择 B / 考虑因素",
+        "en": "Three cards · Option A / Option B / What to weigh"
+      },
+      "note": {
+        "zh": "抽牌前先在心里定好哪个选项是 A、哪个是 B。牌不替你做决定，只帮你把两边看得更清楚。",
+        "en": "Before drawing, decide which option is A and which is B. The cards do not decide for you — they help you see both sides more clearly."
+      },
+      "positions": [
+        {
+          "id": "a",
+          "x": -1.1,
+          "y": -0.25,
+          "name": {
+            "zh": "选择 A",
+            "en": "Option A"
+          },
+          "meaning": {
+            "zh": "选 A 之后，你可能会处在什么样的状态。",
+            "en": "How things might feel if you take option A."
+          }
+        },
+        {
+          "id": "b",
+          "x": 1.1,
+          "y": -0.25,
+          "name": {
+            "zh": "选择 B",
+            "en": "Option B"
+          },
+          "meaning": {
+            "zh": "选 B 之后，你可能会处在什么样的状态。",
+            "en": "How things might feel if you take option B."
+          }
+        },
+        {
+          "id": "factor",
+          "x": 0,
+          "y": 0.4,
+          "name": {
+            "zh": "考虑因素",
+            "en": "What to weigh"
+          },
+          "meaning": {
+            "zh": "做决定时值得放在心上的东西。",
+            "en": "What is worth keeping in mind as you decide."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "a",
+          "to": "b",
+          "text": {
+            "zh": "两个选项：先别急着比好坏，看看两张牌各自讲的是什么样的心情。",
+            "en": "The two options: before weighing which is better, notice the mood each card carries."
+          }
+        },
+        {
+          "from": "a",
+          "to": "factor",
+          "text": {
+            "zh": "选择 A 与考虑因素：把这张牌放到 A 旁边，它像是在支持 A，还是在提醒你 A 的难处？",
+            "en": "Option A and what to weigh: set this card beside A — does it seem to back A, or point to what A will ask of you?"
+          }
+        },
+        {
+          "from": "b",
+          "to": "factor",
+          "text": {
+            "zh": "选择 B 与考虑因素：再把它放到 B 旁边看看。放在哪一边时，你心里更踏实？",
+            "en": "Option B and what to weigh: now set it beside B. Next to which option do you feel more settled?"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "如果两个选项都不存在，你真正想要的是什么？",
+          "en": "If neither option existed, what would you actually want?"
+        },
+        {
+          "zh": "哪一张牌让你松了口气，哪一张让你心里一紧？",
+          "en": "Which card brings a sense of relief, and which makes you tense up?"
+        }
+      ]
+    },
+    {
       "id": "five",
       "home": true,
       "category": "traditional",
@@ -955,6 +1389,178 @@
         {
           "zh": "阴影那张牌里，有没有你其实需要的力量？",
           "en": "Is there a strength you actually need inside the shadow card?"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "home": false,
+      "category": "original",
+      "name": {
+        "zh": "系统演化",
+        "en": "System in Motion"
+      },
+      "sub": {
+        "zh": "三张牌 · 初始状态 / 扰动 / 演化方向",
+        "en": "Three cards · Initial state / Disturbance / Direction"
+      },
+      "note": {
+        "zh": "原创牌阵：借系统科学里「扰动」「演化」的说法打比方，不是科学预测。",
+        "en": "An original spread that borrows the language of systems science — disturbance, evolution — as metaphor, not scientific prediction."
+      },
+      "positions": [
+        {
+          "id": "initial",
+          "x": -1.1,
+          "y": 0,
+          "name": {
+            "zh": "初始状态",
+            "en": "Initial state"
+          },
+          "meaning": {
+            "zh": "事情原本的样子：一种已经习惯了的平衡。",
+            "en": "How things were before — a balance you'd grown used to."
+          }
+        },
+        {
+          "id": "disturbance",
+          "x": 0,
+          "y": 0.3,
+          "name": {
+            "zh": "扰动",
+            "en": "Disturbance"
+          },
+          "meaning": {
+            "zh": "打破平衡的那件事：变故、新消息，或一个新念头。",
+            "en": "What upset the balance: a sudden change, some news, or a new idea."
+          }
+        },
+        {
+          "id": "direction",
+          "x": 1.1,
+          "y": -0.3,
+          "name": {
+            "zh": "演化方向",
+            "en": "Direction"
+          },
+          "meaning": {
+            "zh": "系统可能重新安顿下来的方向，仍然会受你的选择影响。",
+            "en": "Where things may settle anew — still shaped by your choices."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "initial",
+          "to": "disturbance",
+          "text": {
+            "zh": "初始状态与扰动：旧的平衡里，哪一部分最先被撼动？",
+            "en": "Initial state and disturbance: which part of the old balance was the first to shift?"
+          }
+        },
+        {
+          "from": "disturbance",
+          "to": "direction",
+          "text": {
+            "zh": "扰动与演化方向：扰动不只是麻烦，也可能为新的秩序腾出位置。",
+            "en": "Disturbance and direction: a disturbance is not only trouble — it may also make room for a new order."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "扰动出现之后，有什么是你想保留下来的？",
+          "en": "After the disturbance, what do you want to keep?"
+        },
+        {
+          "zh": "演化方向那张牌，需要你主动推一把，还是给它一点时间？",
+          "en": "Does the direction card need a push from you, or a little time?"
+        }
+      ]
+    },
+    {
+      "id": "cosmic",
+      "home": false,
+      "category": "original",
+      "name": {
+        "zh": "宇宙神谕",
+        "en": "Cosmic Oracle"
+      },
+      "sub": {
+        "zh": "三张牌 · 起源 / 引力 / 轨迹",
+        "en": "Three cards · Origin / Gravity / Path"
+      },
+      "note": {
+        "zh": "原创牌阵：借天体运行的意象打比方，既不是科学结论，也不是占星推算。",
+        "en": "An original spread that uses the motion of celestial bodies as imagery — neither a scientific claim nor an astrological calculation."
+      },
+      "positions": [
+        {
+          "id": "origin",
+          "x": -1.15,
+          "y": 0.25,
+          "name": {
+            "zh": "起源",
+            "en": "Origin"
+          },
+          "meaning": {
+            "zh": "这件事从哪里开始，最初是什么在推动它。",
+            "en": "Where this began, and what first set it in motion."
+          }
+        },
+        {
+          "id": "gravity",
+          "x": 0,
+          "y": -0.3,
+          "name": {
+            "zh": "引力",
+            "en": "Gravity"
+          },
+          "meaning": {
+            "zh": "现在把你往某个方向拉的力量：渴望、责任，或身边的人。",
+            "en": "What is pulling you one way now: desire, duty, or the people around you."
+          }
+        },
+        {
+          "id": "path",
+          "x": 1.15,
+          "y": 0.25,
+          "name": {
+            "zh": "轨迹",
+            "en": "Path"
+          },
+          "meaning": {
+            "zh": "如果顺着这股引力走下去，可能画出的轨迹。",
+            "en": "The path you might trace if you follow that pull."
+          }
+        }
+      ],
+      "links": [
+        {
+          "from": "origin",
+          "to": "gravity",
+          "text": {
+            "zh": "起源与引力：一开始推动你的，和现在拉着你的，还是同一股力吗？",
+            "en": "Origin and gravity: is what first moved you the same force that pulls you now?"
+          }
+        },
+        {
+          "from": "gravity",
+          "to": "path",
+          "text": {
+            "zh": "引力与轨迹：轨迹并非注定，方向偏一点点，落点就会不同。",
+            "en": "Gravity and path: a path is not fixed — shift the angle a little and you land somewhere else."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "zh": "引力那张牌，是你想靠近的，还是想挣脱的？",
+          "en": "Is the gravity card something you want to draw closer to, or break away from?"
+        },
+        {
+          "zh": "如果能给轨迹加一点力，你想往哪边推？",
+          "en": "If you could add a little force to the path, which way would you push?"
         }
       ]
     },

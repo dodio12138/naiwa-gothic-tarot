@@ -511,7 +511,8 @@ function revealSlotGeom() {
 }
 function slotGeomFor(g, ring = false) {
   const { W, H, mobile, sheet } = vp();
-  const area = { x0: INSET.l, x1: W - INSET.r, y0: (mobile ? 58 : 76) + INSET.t, y1: H - (mobile ? 34 : 44) - INSET.b };
+  // 手机顶部的状态文字到 75px 左右，牌位从它下面开始（竖向排的牌阵贴顶时不压字）
+  const area = { x0: INSET.l, x1: W - INSET.r, y0: (mobile ? 80 : 76) + INSET.t, y1: H - (mobile ? 34 : 44) - INSET.b };
   if (S.readingOpen) {
     if (sheet) area.y1 = H * 0.44 - 4;
     else area.x1 = W - Math.min(440, W * 0.38);
@@ -1360,16 +1361,18 @@ function miniLayout(key) {
 function renderPicker() {
   $('#picker-title').textContent = t('pickerTitle');
   const keys = Object.keys(SPREADS).filter((k) => SPREADS[k].menu);
-  const group = (cat) => {
-    const ks = keys.filter((k) => SPREADS[k].category === cat);
-    return `<h3 class="pk-cat">${t(cat === 'original' ? 'catOriginal' : 'catTraditional')}</h3>
+  // 三张牌的牌阵（经典和原创）单独成组：同样三张牌，换一种问法
+  const three = (k) => SPREADS[k].positions.length === 3;
+  const group = (title, ks) => `<h3 class="pk-cat">${title}</h3>
       <div class="pk-grid">${ks.map((k) => {
         const sp = spreadText(k);
+        const tag = three(k) && SPREADS[k].category === 'original' ? `<em class="pk-tag">${t('tagOriginal')}</em>` : '';
         return `<button class="pk-item" type="button" data-spread="${k}">${miniLayout(k)}
-          <b>${sp.name}</b><small>${t('nCards')(sp.positions.length)} · ${sp.sub.replace(/^.+? · /, '')}</small></button>`;
+          <b>${sp.name}${tag}</b><small>${t('nCards')(sp.positions.length)} · ${sp.sub.replace(/^.+? · /, '')}</small></button>`;
       }).join('')}</div>`;
-  };
-  $('#picker-list').innerHTML = group('traditional') + group('original');
+  $('#picker-list').innerHTML = group(t('catTraditional'), keys.filter((k) => !three(k) && SPREADS[k].category === 'traditional'))
+    + group(t('catThree'), keys.filter(three))
+    + group(t('catOriginal'), keys.filter((k) => !three(k) && SPREADS[k].category === 'original'));
 }
 function openPicker() {
   if (S.busy || S.phase !== 'intro') return;

@@ -1108,6 +1108,7 @@ body.lang-en .pk-cat { font-family: var(--serif-en); letter-spacing: .16em; }
 .pk-item:hover, .pk-item:focus-visible { border-color: var(--gold-hi); background: rgba(44,24,36,.75); transform: translateY(-3px); }
 .pk-item b { font-size: 17px; letter-spacing: .24em; color: var(--gold-hi); font-weight: 600; }
 body.lang-en .pk-item b { font-family: var(--serif-en); letter-spacing: .08em; font-size: 15px; }
+.pk-tag { margin-left: 8px; padding: 0 5px; font-style: normal; font-size: 10px; font-weight: 400; letter-spacing: .12em; color: var(--muted); border: 1px solid rgba(200,138,69,.4); vertical-align: 2px; }
 .pk-item small { font-size: 12px; letter-spacing: .06em; color: var(--muted); text-align: center; line-height: 1.6; }
 .pk-item .mini { position: relative; width: 120px; height: 84px; margin-bottom: 4px; }
 .pk-item .mini i {
