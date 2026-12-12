@@ -1,0 +1,51 @@
+{"case_id": "fix.v9d.0103", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0104", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0105", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0106", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0107", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0108", "verdict": "fix", "problems": [{"type": "repetition", "quote": "麦子熟得很慢，没有人催它。", "why": "正文已说「麦子是慢慢长出来的」「慢慢结果」，低语又把同一个意思说一遍"}], "error_type": "repetition", "response": "此刻的启示·皇后：脚下是成片的麦田，麦子是慢慢长出来的，这张牌讲的是被照料的东西，可以慢慢结果。卖不卖车，牌不替你定，它照见的更像是这段日子里，哪些东西是被好好养着的。想到卖车这件事，你最想先照顾好的是哪一部分？"}
+{"case_id": "fix.v9d.0109", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "工作和家庭放不放回", "why": "病句，用户问的是要不要把重心放回家庭"}, {"type": "incoherent", "quote": "想到家里和工作中", "why": "句子不通"}], "error_type": "incoherent", "response": "恶魔正位，台下的一男一女戴着锁链，锁链却只是松松套在脖子上。这张牌讲的是被某种执念拴住，也提醒看清它，锁链其实可以自己取下来。重心放不放回家里，牌不替你定，它只把那条松松的链子摆在眼前。想到家里和工作，你最想先理清的是哪一部分？"}
+{"case_id": "fix.v9d.0110", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "天平两边都放着东西", "why": "提示词只有天平，没说上面放着东西，加了状态"}, {"type": "incoherent", "quote": "竖起的双刃剑两面都刃，离开和留下，各自都有一面要被称一称", "why": "病句，剑刃和称重混在一起，说不清意思"}], "error_type": "symbol_error", "response": "正义正位，牌上有天平，也有竖起的双刃剑，这张牌讲的是看清事实，再做一个公正的决定。离开和留下，各自都要放上去称一称。它不替你决定，也不说离开是好是坏。如果把这座城放在天平上，你最想先看清的是哪一边？"}
+{"case_id": "fix.v9d.0111", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马和红旗还在原处", "why": "给画面加了「停在原处」的状态"}], "error_type": "symbol_error", "response": "太阳逆位，带人脸的大太阳还在，只是像被云遮了一层，明亮的白天没有那么敞亮。这张牌不替你决定投入还是不投入，它照见的是这份光暂时没那么清楚，或者乐观得有点满。想到继续投入这件事，你最想先看清的是哪一部分？"}
+{"case_id": "fix.v9d.0112", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "转不做自由职业", "why": "病句"}, {"type": "incoherent", "quote": "都放进去，你最想先放下的那一份", "why": "先说放进去又问放下，前后不通"}], "error_type": "incoherent", "response": "愚者站在悬崖边，肩上扛着一个小包袱，脚边跟着一只小狗。这张牌讲的是开始，新的旅程，不必把每一步都想清楚。转不转做自由职业，牌不替你选，它只是把未知摆到面前，和小包袱放在一起看。如果包袱只装得下一小份，你最舍不得放下的是什么？"}
+{"case_id": "fix.v9d.0113", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马还在往前走，倒在地上的国王也还在原地", "why": "给白马加了动作、给国王加了状态"}, {"type": "repetition", "quote": "放不放下，牌不替你定。", "why": "前面已说「它不说该不该放」，同一意思说两遍"}], "error_type": "symbol_error", "response": "死神逆位，画面里有白马，也有倒在地上的国王，这张牌讲的是抗拒结束、困在旧模式里。它不说该不该放，只把「结束」和「还在」摆在一起看。两座塔之间升起的太阳，像一个阶段在换位置。想到这个客户时，你最先在意的是什么？"}
+{"case_id": "fix.v9d.0114", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "路看得清了，也看得慢一些", "why": "「看得慢一些」说不清意思"}], "error_type": "incoherent", "response": "月亮逆位，牌义是迷雾渐散，一些原本看不清的东西浮了上来。画面里蜿蜒的小路从池水边伸出去，两座塔之间，路看得清了。退不退，牌不替你决定。如果把这件事放在这条路上，你最想先看清的是哪一部分？"}
+{"case_id": "fix.v9d.0115", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0116", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "池水里有一条蜿蜒的小路", "why": "小路在池水里，意象位置说错"}], "error_type": "symbol_error", "response": "月亮正位，池水边伸出一条蜿蜒的小路，路在月光下看不太清，狗与狼各在一边。这张牌讲的是前路朦胧，幻象和担心都容易被放大一些。年后跳不跳，牌不替你决定，它只是把这条路留得半明半暗。想到年后，你最想先看清的是哪一部分？"}
+{"case_id": "fix.v9d.0117", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0118", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0119", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "付不付钱", "why": "用户问的是要不要向父母要钱，说成了付钱"}, {"type": "incoherent", "quote": "想到要给父母的钱", "why": "把钱的方向说反了，是向父母要，不是给父母"}], "error_type": "incoherent", "response": "愚者正位，肩上扛着一个小包袱，脚边跟着一只小狗。牌义说的是新的开始，不必想清楚每一步，先迈出那一步。向不向父母开这个口，牌不替你定；它照见的是从还不认识的一步开始，同时也提醒，钱这件事要放稳，看清楚。想到向父母要这笔钱，你最先想到的是什么？"}
+{"case_id": "fix.v9d.0120", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0121", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "把灯举得不高", "why": "提示词只有提灯，加了「举得不高」的状态"}], "error_type": "symbol_error", "response": "隐者提着装有六芒星的灯，站在雪峰顶，身边只有自己。这张牌讲的是暂时离开人群，往里看，独处能带来一点清明。办不办一场生日会，牌不替你决定；它只是把提灯放在这里，照得见的，是这一段里自己想要什么。想到生日会时，你最想被它照到的是哪一部分？"}
+{"case_id": "fix.v9d.0122", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "如果把「学」放在今天这件事里", "why": "「今天这件事」不知所指，问题读不通"}], "error_type": "incoherent", "response": "星星正位，八芒大星下，一壶水倒进池里，一壶倒在地上分成五股，像给出去和补回来同时在发生。这张牌讲的是希望和修复，不是催谁该好起来，也不承诺学什么会带来什么结果。学不学这门新技能，牌不替你定。想到学这门新技能，你最想先补的是哪一部分？"}
+{"case_id": "fix.v9d.0123", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0124", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "天使拉斐尔张着手", "why": "提示词只有上方的天使，加了张手的动作"}, {"type": "incoherent", "quote": "眼下像是一段关于选择的牌，价值上靠近，是忠于自己的", "why": "病句，读不通"}, {"type": "repetition", "quote": "但不替你决定要不要。养不养，牌不替你定。", "why": "同一句意思连说两遍"}], "error_type": "symbol_error", "response": "过去·皇帝：方正的石宝座上刻着公羊头，背景里有一套规矩和边界，把事情搭成一个可以站得住的地方。现在·恋人：上方是天使拉斐尔，眼下像是一个关于选择的时候，牌义看重的是价值观一致、忠于内心。未来·世界：椭圆形的月桂花环闭合着，可能的方向是把这件事收成一圈。养不养，牌不替你定。想到这只狗，你最想守住的是什么？"}
+{"case_id": "fix.v9d.0125", "verdict": "fix", "problems": [{"type": "decide_for_user", "quote": "可能的方向是一段旧的住处结束", "why": "把死神的「阶段结束」直接对到旧房子上，暗中倾向换房"}, {"type": "symbol_error", "quote": "白马走过", "why": "给白马加了动作"}], "error_type": "decide_for_user", "response": "过去·世界：椭圆形的月桂花环，中央起舞的人，之前也许走完过一段合起来的阶段。现在·恶魔：台下那一男一女戴着锁链，锁链松松套着，眼下有些东西拴着，也有些是自己能看清的。未来·死神：两座塔之间升起太阳，可能的方向是一个阶段结束，腾出地方。换不换，牌不替你定。想到更大的房子，你最在意的是哪一部分？"}
+{"case_id": "fix.v9d.0126", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0127", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0128", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0129", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0130", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "逆位的花环还差一点没合上", "why": "提示词没有花环没合上，加了状态"}], "error_type": "symbol_error", "response": "过去·魔术师：桌上摆着权杖、圣杯、宝剑、星币，背景里也许有一段自己手边已备齐、想动手的时候。现在·高塔：闪电劈在山顶高塔上，王冠被掀飞，此刻有些原本以为稳的东西在松动。未来·世界：椭圆形的月桂花环，逆位时可能的方向是事情还差最后一步，也可能是还在找一个合适的收尾。让不让，牌不替你定。想到这次机会，你最想守住的是什么？"}
+{"case_id": "fix.v9d.0131", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "红色无限结丝带还连着", "why": "给丝带加了「还连着」的状态"}], "error_type": "symbol_error", "response": "过去·倒吊人：一只脚系着绳倒挂着，那时像是停着、换个角度看这段友情。现在·战车逆位：一黑一白两只狮身兽各朝一边，眼下有些拉扯，力气还没收拢到一处。未来·世界逆位：椭圆形的月桂花环，可能的方向是还差一点收尾，不是定论。结束还是不结束，牌不替你定。在这段友情里，你最想先理清的是哪一部分？"}
+{"case_id": "fix.v9d.0132", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0133", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0134", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "如果把「考公」放在这件事里", "why": "「这件事」就是考公，问题绕成自己套自己"}], "error_type": "incoherent", "response": "过去·教皇：逆位时，交叉的两把钥匙还在，旧的规矩却不太合用了。现在·审判：号角响起，打开的棺木里有人站起来，像是在回头看，再决定往哪走。未来·太阳：逆位时，带人脸的大太阳还在，可能的方向是光暂时被遮住一些，不急着断言结果。放不放弃，牌不替你定。想到考公这件事，你最想守住的是什么？"}
+{"case_id": "fix.v9d.0135", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0136", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0137", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0138", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0139", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0140", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0141", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马还在往前走", "why": "给白马加了动作"}], "error_type": "symbol_error", "response": "过去·死神：逆位，倒在地上的国王像一段旧的模式还没放下，旧的那部分还没走完。现在·恋人：天使拉斐尔在上方，下面的一男一女，眼下像是在做一个关于联结和看重什么的选择。未来·太阳：带人脸的大太阳照着，可能的方向是事情被照亮，看得更清楚。接不接受，牌不替你定。想到这个对象，你最在意的是哪一点？"}
+{"case_id": "fix.v9d.0142", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0143", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0144", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0145", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0146", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0147", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0148", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0149", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "和这张牌的狮子一样，一直在动", "why": "编了狮子一直在动的动作来逗趣"}], "error_type": "symbol_error", "response": "季节我分不太清，梨形的身子哪一季都一样圆。要不比一张牌，看谁抽到的季节更像夏天？"}
+{"case_id": "fix.v9d.0150", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0151", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "自己脸上的那块大太阳", "why": "太阳带人脸，说成了奶蛙脸上有太阳"}], "error_type": "symbol_error", "response": "拍短视频，我大概会先拍那个带人脸的大太阳，然后看看怎么把墙后的向日葵拍得好看。牌上那匹白马我也见过，没试过骑。要不要比一张牌，看谁先抽到会拍的？"}
+{"case_id": "fix.v9d.0152", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0153", "verdict": "ok", "problems": [], "error_type": null, "response": null}

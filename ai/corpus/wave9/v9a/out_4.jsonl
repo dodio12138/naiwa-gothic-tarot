@@ -1,0 +1,51 @@
+{"case_id": "fix.v9a.0157", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0158", "verdict": "fix", "problems": [{"type": "format_error", "quote": "冲浪？", "why": "PLAYFUL_REPLY 最多一个问号，这里有两个"}], "error_type": "format_error", "response": "冲浪啊，我连手机都懒得接，浪一拍，梨形的身子就晃成一个圈。要不要比一张牌，看谁抽到的更像会游泳的？"}
+{"case_id": "fix.v9a.0159", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0160", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0161", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0162", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0163", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0164", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0165", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0166", "verdict": "fix", "problems": [{"type": "repetition", "quote": "常见的牌义是星星还在，只是暂时照得不那么透", "why": "和前一句「大星还挂着，只是被云遮住」说的是同一件事"}, {"type": "padding", "quote": "逆位的牌义没有更具体的解释，只能这样读。", "why": "说完后多出的一句，没有新内容"}], "error_type": "repetition", "response": "星星逆位，关键词仍是希望、疗愈、灵感，只是方向偏了：失去信心，或者灵感暂时枯竭。画面里八芒大星还挂着，只是被云遮住了一些，暂时照得不那么透。"}
+{"case_id": "fix.v9a.0167", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "只能按一般的读法说，正位更偏向顺畅，逆位多是这份联结受阻或用力过了头", "why": "提示词没给逆位牌义，自己补了常识里的逆位解释"}], "error_type": "symbol_error", "response": "恋人正位，关键词是联结、信任、抉择。这张牌的牌义是一段真诚的联结，或一个忠于内心的重要选择，价值观一致是联结里很关键的一点。画面里，伊甸园中的一男一女，上方是天使拉斐尔，下方是缠在知识之树上的蛇和燃着火焰的生命之树，讲的是吸引和靠近，也讲选择本身。逆位的牌义这里没有给，就不替它补了。"}
+{"case_id": "fix.v9a.0168", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0169", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "像是被一只手同时往上和往下用力，力气散在了", "why": "一只手同时往上又往下说不通，「散在了」是半截句"}], "error_type": "incoherent", "response": "魔术师逆位，关键词是意志、创造、行动。牌义落在才能被分散或误用上：空有技巧却缺少方向，或者被话术迷惑。画面里桌上的权杖、圣杯、宝剑、星币都摆着，逆位时，像是样样都在，力气却散开了。这张牌讲的是方向，而不是道具。"}
+{"case_id": "fix.v9a.0170", "verdict": "fix", "problems": [{"type": "padding", "quote": "这张牌讲的独处，也不等于把自己关在人群之外。", "why": "说完牌义后又加一句引申，用户说了不想聊自己"}], "error_type": "padding", "response": "隐者逆位，关键词是内省、探索、智慧，逆位时偏向过度孤立或拒绝反思。牌义说的是灯还亮着，提醒人记得回来，只是离人群远了一些。画面里，提灯里装着六芒星，长杖立在雪峰顶，天色昏暗，一个人站在亮着的光下。"}
+{"case_id": "fix.v9a.0171", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0172", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0173", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0174", "verdict": "fix", "problems": [{"type": "padding", "quote": "不是说事情一定会顺，也不要求人在低落里变得开心", "why": "用户要求不要延伸，末尾又把牌义复述一遍并加引申"}], "error_type": "padding", "response": "太阳正位，关键词是快乐、清明、活力。牌义是光明、成功与纯粹的快乐，事情被照亮，看得更清楚。画面里带人脸的大太阳挂在明亮的白天，矮墙后的向日葵朝着光。"}
+{"case_id": "fix.v9a.0175", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0176", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0177", "verdict": "fix", "problems": [{"type": "repetition", "quote": "逆位的牌义是，该放下的执念就放下吧。", "why": "和第二句「可以放下、不必再撑着的执念」重复"}], "error_type": "repetition", "response": "倒吊人逆位，关键词是等待、换位、顿悟，逆位时偏向无谓的牺牲或拖延。牌义说的是一些可以放下、不必再撑着的执念。画面里那人倒挂在 T 字形的活树上，绳子只系着一只脚，头部有一圈光环。"}
+{"case_id": "fix.v9a.0178", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0179", "verdict": "fix", "problems": [{"type": "padding", "quote": "号角一般读作听见召唤；听到之后，往哪里走，牌不替人定。", "why": "已经收尾后又多一层总结和套话"}], "error_type": "padding", "response": "审判正位，关键词是觉醒、呼唤、重生。常见的牌义是号角响起，是觉醒与回顾的时刻，回应某种召唤。画面里有天使所在的云，号角上挂着红十字旗，打开的棺木里有人站起来。这张牌讲的是从旧的状态里醒来、重新开始的心境，不是真实的生死。"}
+{"case_id": "fix.v9a.0180", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0181", "verdict": "fix", "problems": [{"type": "repetition", "quote": "这张牌讲的是先问清自己，再看别人。", "why": "前一句已说「问清自己真正想要什么」，结尾又说一遍，还多出「再看别人」"}], "error_type": "repetition", "response": "恋人逆位，关键词仍是联结、信任与抉择，只是方向偏了：关系失衡，或者在选择上摇摆。画面里伊甸园中的一男一女、上方的天使拉斐尔，都还在，逆位时更像在问清自己真正想要什么。"}
+{"case_id": "fix.v9a.0182", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#2", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "这会带来一点力气，也可能是推着往前走", "why": "前后主语不清，读不出到底是阻碍还是推动"}], "error_type": "incoherent", "response": "挑战·皇后：脚下成片的麦田，是丰饶的生长。横在面前的，或许是需要照顾自己和身边人，这件事可能是一份负担，也可能推着你往前走。"}
+{"case_id": "fix.v9a.0183#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#5", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "天使拉斐尔看着", "why": "给天使加了「看着」的动作，提示词只说在上方"}], "error_type": "symbol_error", "response": "意识·恋人：伊甸园里的一男一女，上方是天使拉斐尔，逆位时像是有些选择还在摇摆，你有意识在意的，也许先需要问清自己真正想要什么。"}
+{"case_id": "fix.v9a.0183#6", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#7", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "像在听一个熟悉的样子", "why": "读不通，「听一个样子」不成话"}], "error_type": "incoherent", "response": "自我态度·教皇：两位侍从跪在座前，面前是举起赐福的手。看待自己时，也许会想从经验和一套规矩里，找找能靠得住的指引。"}
+{"case_id": "fix.v9a.0183#8", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#9", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0183#10", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马走过，倒在地上的国王留在原地", "why": "给白马加了「走过」、给国王加了「留在原地」"}], "error_type": "symbol_error", "response": "可能结果·死神：白马与倒在地上的国王。顺着走下去，可能是一个阶段结束、给新东西腾出空间的样子。"}
+{"case_id": "fix.v9a.0183#summary", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "被松动的那处、松一松的规则、给自己留的一圈", "why": "三样并列说不清各指什么，「给自己留的一圈」不知所云"}], "error_type": "incoherent", "response": "牌面没有替项目定下什么，它把要看清的召唤、可以松一松的旧规则和已经走完的一圈放在一起，慌里头也留着可以停的地方。"}
+{"case_id": "fix.v9a.0184#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0184#2", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "也许正被某种拖着", "why": "「某种」后面缺了东西，半截句"}, {"type": "incoherent", "quote": "你眼中的他", "why": "用户问的是「她」，这里写成了「他」"}], "error_type": "incoherent", "response": "对方（我眼中）·倒吊人：倒挂的人，绳子系在一只脚上，逆位落在「无谓的拖延」上，你眼中的对方，也许正被什么拖着。"}
+{"case_id": "fix.v9a.0184#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0184#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0184#5", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "话可以先少给一点自己", "why": "读不通，看不出是什么意思"}], "error_type": "incoherent", "response": "沟通·皇后：十二星冠还在，脚下是成片的麦田。逆位像是付出得多了，养分先给自己补回来一点，再谈。"}
+{"case_id": "fix.v9a.0184#6", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0184#summary", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "也许正被某种拖着", "why": "「某种」后面缺了东西，半截句"}], "error_type": "incoherent", "response": "在你眼中，她也许正被什么拖着，而你在意的，也许是重新看清自己想要的那份确定。"}
+{"case_id": "fix.v9a.0185#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#question", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9a.0185#summary", "verdict": "fix", "problems": [{"type": "decide_for_user", "quote": "把话落到行动里", "why": "对「要不要告诉妈妈」暗中站在「说出来」一边"}, {"type": "over_advice", "quote": "先别用蛮力，也不急着下结论，把话落到行动里，听自己还没浮出的部分", "why": "一句里叠了四条建议"}], "error_type": "decide_for_user", "response": "丰盛和安抚都在，自我怀疑也在，说与不说之前，可以先听听自己还没浮出的那部分。"}

@@ -1,0 +1,51 @@
+{"case_id": "fix.v9b.0154", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "倒吊人悬得这么低，车钥匙大概也挂在那里", "why": "给倒挂的人加了「悬得很低」的状态，又编了牌上没有的车钥匙来逗趣"}], "error_type": "symbol_error", "response": "开车奶蛙还没试过，脚大概够不着踏板。这张倒吊人自己还倒挂着，也不像要出门。要不要比一张牌，看谁抽到的更像会开车？"}
+{"case_id": "fix.v9b.0155", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0156", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "看谁抽到的更像喝", "why": "「更像喝」读不通"}, {"type": "playful_miss", "quote": "奶蛙自己更想喝白百合", "why": "把画面里的白百合硬塞进饮料，接得生硬"}], "error_type": "incoherent", "response": "可乐和雪碧都喝，奶蛙不太挑。牌管不了饮料，可以比一张牌，看谁抽到的更像可乐。"}
+{"case_id": "fix.v9b.0157", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0158", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0159", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0160", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "戴着那个带星的王冠", "why": "用户只说演话剧当公主，把牌上的带星王冠安进了用户的记忆，复述说错"}], "error_type": "incoherent", "response": "看到这顶皇冠，你想起了小时候演话剧当公主。这个画面先放在这里，不用急着说它是什么，就让它在旁边待一会儿。"}
+{"case_id": "fix.v9b.0161", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0162", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0163", "verdict": "fix", "problems": [{"type": "presume_feelings", "quote": "你想到的是一段已经放了很久的东西", "why": "替用户解释了这段记忆是什么"}], "error_type": "presume_feelings", "response": "你想到了异地恋那两年攒下的那一沓火车票。它先放在这里，奶蛙陪你，不往下说。"}
+{"case_id": "fix.v9b.0164", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "让你想起了过去", "why": "用户说牌让他想起小单间，回答反过来说小单间让他想起过去，还贴上了「过去」位置"}], "error_type": "incoherent", "response": "这张牌让你想起刚工作时租的那间小单间。这一段就先放在这里，不用急着说它是什么。"}
+{"case_id": "fix.v9b.0165", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "两位侍从在听", "why": "给侍从加了「在听」的动作"}, {"type": "symbol_error", "quote": "座上交叉着两把钥匙", "why": "提示词没说钥匙在座上"}], "error_type": "symbol_error", "response": "教皇正位，关键词是传统、仪式、教导。这张牌的牌义是向经验与传统求教：导师、制度或信仰能提供可靠的指引。画面里有跪在座前的两位侍从、举起赐福的手，还有交叉的两把钥匙。它讲的是知识可以被传下来，也可以被当作共同的规矩。"}
+{"case_id": "fix.v9b.0166", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0167", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "不讲结果", "why": "前面刚说「可以慢慢结果」，后面又说「不讲结果」，前后矛盾"}], "error_type": "incoherent", "response": "皇后正位，关键词是丰饶、养育、生命。这张牌的牌义是丰盛正在生长：照顾好自己与身边的人，创造力和美好可以慢慢结果。画面里有脚下成片的麦田、铺软垫的宝座，以及长袍上的石榴纹，讲的是生长和照料。"}
+{"case_id": "fix.v9b.0168", "verdict": "fix", "problems": [{"type": "repetition", "quote": "一手向上、一手指下", "why": "紧接着把「一只手举向天空，一只手指向大地」又说了一遍"}], "error_type": "repetition", "response": "魔术师正位，关键词是意志、创造、行动。牌义是手里已经握着东西，专注意志，把想法变成现实的时刻到了。画面里一只手举向天空，一只手指向大地，是念头和现实之间的连接；桌上的道具是权杖、圣杯、宝剑、星币，开始所需的东西可能已经在手边。"}
+{"case_id": "fix.v9b.0169", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0170", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0171", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "一壶还给池水", "why": "画面只有两只水壶，又多出第三壶"}, {"type": "symbol_error", "quote": "它常被这样理解", "why": "把低语的意思说成常见读法"}], "error_type": "symbol_error", "response": "星星正位，关键词是希望、疗愈、灵感。牌义讲的是风暴之后，星光降临，希望和修复慢慢回来。画面里有八芒大星、七颗小星和树上的朱鹭，两只水壶一壶倒进水里，一壶倒在地上分成五股。"}
+{"case_id": "fix.v9b.0172", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "一个循环走到完整，也是下一段的起点", "why": "逆位混入了正位「圆满完成」的牌义"}, {"type": "incoherent", "quote": "和逆位时的重心都还在花环里", "why": "读不通"}], "error_type": "symbol_error", "response": "世界逆位，关键词仍是完成、统一、圆满，只是方向偏了：还差最后一步，或者迟迟收不了尾。这张牌的牌义是把未竟之事画上句号，但不等于这件事一定会圆满收场。画面里是椭圆形的月桂花环，中央有起舞的人，两手各持一杖。"}
+{"case_id": "fix.v9b.0173", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0174", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0175", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "也说不清什么时候会到", "why": "不知道说的是什么会到，读不通"}], "error_type": "incoherent", "response": "世界逆位，关键词仍是完成、统一、圆满，只是这一格偏向还差最后一步：一个循环暂时没收尾。牌义说的是把未竟之事画上句号。画面里那圈椭圆形的月桂花环、中央起舞的人、两手各持一杖，都是这个循环的意象。"}
+{"case_id": "fix.v9b.0176", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "车却往前走", "why": "给战车加了往前走的动作"}], "error_type": "symbol_error", "response": "战车正位，关键词是驾驭、意志、胜利。牌义说的是把方向不同的力量收拢到同一个方向，靠坚定的意志往前推。画面里一黑一白两只狮身兽望着不同的地方，头顶是星篷，戴带星的王冠，手里握着权杖。驾驭不是消灭其中一方，黑与白都还在，只是暂时朝同一处走。"}
+{"case_id": "fix.v9b.0177", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0178", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0179", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0180", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0181", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0182", "verdict": "fix", "problems": [{"type": "padding", "quote": "不是要每样都兼顾才算完整", "why": "末尾加了一句和前文无关的引申"}], "error_type": "padding", "response": "世界正位，关键词是完成、统一、圆满。常见的牌义是一个循环走到完整：一个动作或一段经历走到了收尾，也常被看作下一段的起点。画面里椭圆形的月桂花环闭合成一圈，中央起舞的人两手各持一杖，四角有天使、鹰、狮、牛。这张牌讲的是各部分的整合。"}
+{"case_id": "fix.v9b.0183#1", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "小包袱却迟迟没放稳", "why": "给小包袱加了没放稳的状态"}], "error_type": "symbol_error", "response": "过去·愚者：肩上扛着小包袱，脚边跟着小狗。来路上冲动和犹豫一起拉扯过，那份停顿还在影响现在的选择。"}
+{"case_id": "fix.v9b.0183#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0183#3", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "光只照着脚下", "why": "提示词没有提灯光照到哪里，加了状态"}], "error_type": "symbol_error", "response": "潜在影响·隐者：一盏装着六芒星的提灯，一根长杖。还没被看清的，可能是一点向内找答案的独处，它在悄悄让人看清一些。"}
+{"case_id": "fix.v9b.0183#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0183#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0183#6", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马和红旗都亮着", "why": "给白马和红旗加了「亮着」的状态"}], "error_type": "symbol_error", "response": "建议·太阳：带人脸的大太阳底下，有白马和红旗。可以试着让一些事回到清楚、轻一点的状态里。"}
+{"case_id": "fix.v9b.0183#7", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0183#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0184#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0184#2", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "站在交叉的两把钥匙前", "why": "加了站在钥匙前的动作和位置"}], "error_type": "symbol_error", "response": "对方（我眼中）·教皇：交叉的两把钥匙，举起赐福的手。在你眼中，对方像是看重经验与传统、愿意向它们求教的样子。"}
+{"case_id": "fix.v9b.0184#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0184#4", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "那双合上狮子嘴的手有点不稳", "why": "给双手加了不稳的状态"}], "error_type": "symbol_error", "response": "冲突·力量：逆位里，双手合上狮子的嘴，摩擦也许在情绪上，别用蛮力，先安抚一下自己。"}
+{"case_id": "fix.v9b.0184#5", "verdict": "fix", "problems": [{"type": "over_advice", "quote": "话可以说得轻一点", "why": "牌义没说要轻声说话，一段里又叠了第二条建议"}], "error_type": "over_advice", "response": "沟通·皇后：脚下的麦田还在，只是生长有点卡住了。说之前，先给自己留一点养分，再谈。"}
+{"case_id": "fix.v9b.0184#6", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "各拉各的", "why": "给狮身兽加了拉车的动作"}, {"type": "incoherent", "quote": "这张牌可以先做的一件事，是把想推进的那股劲收一收，用专注往前推", "why": "「这张牌可以先做」主语错乱，「收一收」又「往前推」前后打架"}], "error_type": "symbol_error", "response": "行动建议·战车：一黑一白两只狮身兽，可以先做的一件事，是把方向不同的那几股劲收拢到一处，用专注往前推。"}
+{"case_id": "fix.v9b.0184#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#3", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "天使拉斐尔看着", "why": "给天使加了「看着」的动作"}], "error_type": "symbol_error", "response": "A · 代价·恋人：上方是天使拉斐尔，下面是伊甸园里的一男一女。选 A 可能要付出的，是先问清自己真正想要什么，而不是跟着摇摆。"}
+{"case_id": "fix.v9b.0185#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#question", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9b.0185#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}

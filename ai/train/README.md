@@ -76,3 +76,21 @@ python3 ai/train/eval_corpus.py qwen3:1.7b naiwa-sft:1.7b
    - 偏好训练学习率 2e-5，加 `rpo_alpha` 0.5（第四次训练验证过：5e-6 几乎学不动）
 2. 先跑 `kaggle_lora_qwen3_v4_smoke.ipynb`，再跑 `kaggle_lora_qwen3_v4.ipynb`。设置同第三版：GPU T4 x2、Internet 打开、Save & Run All。预计 7～8 小时，超时会存断点，可续训。
 3. 本机：`bash ai/train/import_to_ollama.sh <gguf> naiwa-v4-dpo:1.7b`（sft 同理）。按第三版的 5 条标准验收，另加小牌留出集 `heldout_v3_minor`，盲评对 v3-dpo2b。
+
+**结果（2026-12-11～12）**：一次跑完，全程 9.25 小时（33,292 秒）。
+- 监督训练 2 轮，7.02 小时：验证损失 1.607（0.5 轮）→ 1.468（1.5 轮）→ 1.4575（2 轮），训练损失 1.506。
+- 偏好训练 149 步，约 44 秒一步：中途验证损失 0.998；各步损失约 0.8～0.9，偏向改写版的比例约 84～92%，分差约 2.5～2.8。
+- 对照生成 60 条（笔记本自带的硬检查三个版本都是 0 条问题）：整句重复 未微调 1 / v4-sft 0 / v4-dpo 0；「照见」2 / 2 / 5；同一段里出现两次「可能的方向」0 / 0 / 2。
+- 本机验收见 `ai/eval/README.md`「v4 验收」：规则测试都过，小牌盲评大胜，但大牌输给 v3-dpo2b，暂不采用。
+
+## 第六次训练（v4-dpo2）：在 v4-dpo 上补一轮纠错偏好训练
+做法同第四次训练（v3-dpo2b）。数据：
+- 第九批纠错对照 `dpo9_*`：v4-dpo 自己在 740 个新大牌输入上的回答 vs 审查改写，见 `ai/corpus/README.md`「第九批」。
+- 第四批纠错对照 `dpo6_train`，过 1 遍。
+- v4 偏好训练里的小牌和三张 / 压缩对照，全部过 1 遍，保住小牌的提升。
+- v4 偏好训练里的大牌旧对照，抽 600 对。
+
+1. 笔记本由 `make_notebook_v4dpo2.py` 生成：`kaggle_v4dpo2_qwen3.ipynb`、`kaggle_v4dpo2_qwen3_smoke.ipynb`。
+2. Kaggle 上 **Add Input → Notebook Output** 挂第四版训练笔记本（`kaggle-lora-qwen3-v4`）跑完的版本，要用里面的 `sft_adapter/`、`dpo_adapter/`。GPU T4 x2，Internet 打开，Save & Run All。
+3. 起点和参考模型都是 v4-dpo（两层 LoRA 依次合并），再加一层新 LoRA（r 8，只训注意力）。第九批过 3 遍，学习率 2e-5，beta 0.1，`rpo_alpha` 0.5。验证用 `dpo9_val`。
+4. 输出 `naiwa-qwen3-1.7b-v4-dpo2.q8_0.gguf`、`compare_dpo2.json`（第九批测试集 + v4 测试集抽 40 条，v4-dpo / v4-dpo2 对照）、`dpo2_log.json`、`train_meta.json`。本机导入为 `naiwa-v4-dpo2:1.7b`，按 v4 同样的标准验收，盲评对 v3-dpo2b。

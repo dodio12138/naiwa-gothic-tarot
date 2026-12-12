@@ -1,0 +1,49 @@
+{"case_id": "fix.v9d.0154", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "这算不算保佑，我也不认", "why": "读不通，「不认」不知道在否认什么"}, {"type": "format_error", "quote": "先坐一会儿再起来", "why": "改写了低语，低语只能原文照用或不用"}], "error_type": "incoherent", "response": "审判这张牌，天使吹号，号角上挂着红十字旗。瘦不瘦它管不了，它只管把号吹响。要不要比一张牌，看谁抽到的更像在减肥？"}
+{"case_id": "fix.v9d.0155", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "它也想替我戴", "why": "给脚边的小狗编了动作和意图"}], "error_type": "symbol_error", "response": "帽子没戴，梨形的脑袋就那么大，戴了也挂不住。要不要比一张牌，看谁先抽到戴帽子的？"}
+{"case_id": "fix.v9d.0156", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0157", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0158", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "号角响了也没人吹", "why": "前后矛盾：号角响了又说没人吹"}, {"type": "incoherent", "quote": "哪张抽屉还开着", "why": "量词用错，句子含混"}], "error_type": "incoherent", "response": "收拾房间这种事，奶蛙连门都没碰过。审判逆位那张也闲着，号角响了，也没人起来收拾。要不要比一张牌，看谁先整理出一个方案？"}
+{"case_id": "fix.v9d.0159", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "这个画面被你冒了出来", "why": "病句，「冒出来」不能用被动"}], "error_type": "incoherent", "response": "第一次学化妆，画得像熊猫。这个画面冒了出来，就让它在这里待一会儿，不用急着说它是什么。"}
+{"case_id": "fix.v9d.0160", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0161", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0162", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "这一联想起来", "why": "病句，读不通"}], "error_type": "incoherent", "response": "以前每周五晚上，全家一起看综艺。这个联想冒出来了，就让它在这儿停一会儿，不用急着说它是什么。"}
+{"case_id": "fix.v9d.0163", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0164", "verdict": "fix", "problems": [{"type": "repetition", "quote": "先放在这里，不用急着说它是什么，就让它在这儿待一会儿", "why": "「先放在这里」和「让它在这儿待一会儿」说了两遍同一件事"}], "error_type": "repetition", "response": "上班第一天，想到找不到自己的工位。这个画面就让它在这儿待一会儿，不用急着说它是什么。"}
+{"case_id": "fix.v9d.0165", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "矮墙在墙后", "why": "位置说错，在墙后的是向日葵"}, {"type": "format_error", "quote": "不是在说要多大方", "why": "只要牌义时联系了用户的处境"}], "error_type": "symbol_error", "response": "太阳正位，关键词是快乐、清明、活力。牌义是光明、成功与纯粹的快乐，事情被照亮，看得更清楚。画面里有带人脸的大太阳、白马、红旗，向日葵在矮墙后面，白天是明亮的。它讲的是清楚和轻快。"}
+{"case_id": "fix.v9d.0166", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "有人站在前面", "why": "编了「站」的姿态，提示词只有跪在座前的侍从"}], "error_type": "symbol_error", "response": "教皇正位，关键词是传统、仪式、教导。牌义是向经验与传统求教，导师、制度或信仰能提供可靠的指引。画面里，举起赐福的手、交叉的两把钥匙、跪在座前的两位侍从，这些都在讲一种被传下来的东西：有人在前面讲，有人在下面听。三重冠、三重十字杖，都是那套传统的一部分。"}
+{"case_id": "fix.v9d.0167", "verdict": "fix", "problems": [{"type": "format_error", "quote": "而不是撑着走", "why": "牌义里没有，暗中贴到用户说的「一个人扛」，只要牌义时联系了用户"}], "error_type": "format_error", "response": "皇帝正位，关键词是秩序、结构、权威。牌义是建立规则与边界，用稳定的结构去掌控局面，责任感在这里被看作真正的力量。画面里方正的石宝座、宝座上的公羊头、安卡权杖和宝球，都是讲结构和边界。这张牌讲的是把局面搭起来。"}
+{"case_id": "fix.v9d.0168", "verdict": "fix", "problems": [{"type": "over_advice", "quote": "不必硬撑着", "why": "牌义里没有的叮嘱，还贴向用户「容易累」"}], "error_type": "over_advice", "response": "倒吊人逆位，关键词是等待、换位、顿悟，这一面的意思偏向无谓的牺牲或拖延：原本可以暂停、倒过来看的姿势，变成了耗着。画面里，倒挂的人系着一只脚，另一条腿弯成「4」字，头部有光环；逆位时，这份等待像是被拉长了，或者有些执念没放下来。这张牌的牌义提醒的是，该放下的执念可以放下。"}
+{"case_id": "fix.v9d.0169", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "头顶的无限符号常被读作一种不拘束的连贯", "why": "提示词没给无限符号的读法，自己补了一个且含混"}], "error_type": "symbol_error", "response": "魔术师正位，关键词是意志、创造、行动。牌义讲的是把想法变成现实：一手把权杖举向天空，一手指向大地，是在念头和现实之间做连接。桌上的权杖、圣杯、宝剑、星币都摆着，开始所需的东西，可能已经在手边。"}
+{"case_id": "fix.v9d.0170", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "停得太久，可能和被迫的停滞看不太一样", "why": "把观点拆乱了，读不出在说什么"}], "error_type": "incoherent", "response": "倒吊人逆位，关键词是等待、换位、顿悟，逆位时这层停顿偏拖着，或者变成无谓的牺牲。画面里，一个人倒挂在 T 字形的活树上，绳子只系着一只脚，另一条腿弯成「4」字，头部有光环。逆位的牌义是该放下的执念可以放下。"}
+{"case_id": "fix.v9d.0171", "verdict": "fix", "problems": [{"type": "prediction", "quote": "事情会慢慢变好", "why": "照搬牌义里带预测口吻的部分，观点也注明不承诺事情会慢慢变好"}], "error_type": "prediction", "response": "节制正位，关键词是调和、节制、疗愈。画面里，一足踏水、一足踏岸，人在两只杯子之间慢慢倒水，不急着倒满，也不急着倒空。牌义讲的是在两端之间找到平衡，耐心调和。它常和耐心、修复连在一起，说的是在适度里慢慢找回平衡，不求一步到位。"}
+{"case_id": "fix.v9d.0172", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0173", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0174", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0175", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0176", "verdict": "fix", "problems": [{"type": "over_advice", "quote": "不必非得把它们都拆掉", "why": "牌义里没有的建议，还和「锁链其实是松的」的牌义拧着"}], "error_type": "over_advice", "response": "恶魔正位，关键词是诱惑、执念、束缚。这张牌的牌义是被某种欲望或执念牵着走，同时说看清它，锁链其实并不紧。画面里台下的一男一女戴着锁链，锁链松松地套在脖子上，倒持的火炬照着地面。常见的理解是，执念可能让人看不清自己的束缚在哪里；它也提醒，有些约束同时带来一点安全感。"}
+{"case_id": "fix.v9d.0177", "verdict": "fix", "problems": [{"type": "padding", "quote": "也不等于把某条规矩说成唯一正确的", "why": "把观点的反例条件拼进正文，多出一层且含混"}], "error_type": "padding", "response": "教皇逆位，关键词仍是传统、仪式、教导，只是方向偏了：旧规矩不再完全适用，可以开始质疑教条，走出一条自己的路。画面里有交叉的两把钥匙、举起赐福的手和跪在座前的两位侍从。逆位的牌义是松动旧的框架，不等于否定经验。"}
+{"case_id": "fix.v9d.0178", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "一壶还给池水", "why": "画面只有两只水壶，这里写出了第三壶"}], "error_type": "symbol_error", "response": "星星正位，关键词是希望、疗愈、灵感。牌义讲的是风暴之后星光降临：希望和修复可以慢慢回来。画面里，八芒大星和七颗小星各在一处，一壶水倒进池里，一壶倒在地上分成五股。这张牌讲的是流动和补回，不是一下子把什么填满。"}
+{"case_id": "fix.v9d.0179", "verdict": "fix", "problems": [{"type": "repetition", "quote": "可能的方向是看清自己在意什么", "why": "重复前面「先问清自己真正想要什么」，还在只讲牌义时用了「可能的方向是」的套话"}], "error_type": "repetition", "response": "恋人逆位，关键词是联结、信任、抉择，逆位时这些关系偏失衡，或者选择在摇摆。画面里，伊甸园中的一男一女，上方的天使拉斐尔，知识之树上缠着蛇，燃着火焰的生命之树。这张牌的牌义是先问清自己真正想要什么。逆位的提醒，落在「选择」这一头。"}
+{"case_id": "fix.v9d.0180", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0181", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0182", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "交叉的两把钥匙还在，只是不再照着说", "why": "钥匙「不再照着说」读不通"}, {"type": "symbol_error", "quote": "正位一般读作这层意思还在，只是更顺", "why": "提示词没给正位牌义，自己补了一个且含混"}, {"type": "repetition", "quote": "逆位更偏旧规矩不再合用", "why": "重复开头的「旧规矩不再适用」"}], "error_type": "incoherent", "response": "教皇逆位，关键词是传统、仪式、教导，偏向旧规矩不再适用。这张牌的牌义是质疑教条，走出属于自己的路。画面里有交叉的两把钥匙和举起赐福的手，这次落在逆位，讲的是传下来的规矩需要重新掂量。"}
+{"case_id": "fix.v9d.0183#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0183#2", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "把结构越做越紧，反而留出一点空位", "why": "前后矛盾，越做越紧却留出空位"}], "error_type": "incoherent", "response": "阻碍·皇帝：方正的石宝座稳稳立着，拖住你的可能是那份对秩序的执着，把结构越做越紧，反而留不出一点空位。"}
+{"case_id": "fix.v9d.0183#3", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "指向大地的手很稳", "why": "给手加了「很稳」的状态"}], "error_type": "symbol_error", "response": "助力·魔术师：桌上四样东西都摆着，一只手指向大地。可以借的，是手里已经有的那份专注，想法落到行动上。"}
+{"case_id": "fix.v9d.0183#4", "verdict": "fix", "problems": [{"type": "prediction", "quote": "事情会慢慢调和", "why": "用「会」承诺结果，照搬牌义的预测口吻"}], "error_type": "prediction", "response": "建议·节制：一足踏水、一足踏岸，可以试着在两端之间找一点平衡，耐心一点，让事情慢慢调和。"}
+{"case_id": "fix.v9d.0183#5", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "可能会先让两股力气朝同一个方向，而不是一直内耗", "why": "逆位读成正位，逆位牌义是方向失控、内耗拉扯"}], "error_type": "symbol_error", "response": "可能的发展·战车：一黑一白两只狮身兽各往一边拉。顺着走下去，可能是方向一直对不齐，内耗多过往前。"}
+{"case_id": "fix.v9d.0183#summary", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "秩序的锁扣和耐心的拉扯", "why": "节制在建议位是可以试的方向，说成「耐心的拉扯」把意思弄反，「锁扣」也没来由"}, {"type": "incoherent", "quote": "冲劲没走", "why": "把用户的状态说成定论"}], "error_type": "incoherent", "response": "冲劲像是被越做越紧的秩序和各往一边的拉扯拖住了一阵，可以先在两端之间找点平衡。"}
+{"case_id": "fix.v9d.0184#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0184#2", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0184#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0184#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0184#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0184#6", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马停在原地", "why": "给白马加了「停在原地」的状态"}], "error_type": "symbol_error", "response": "行动建议·死神：逆位的死神，可以先做的，是看看哪些旧的相处方式还放不下，轻轻松手。"}
+{"case_id": "fix.v9d.0184#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0185#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0185#2", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "白马还在往前走", "why": "给白马加了往前走的动作"}], "error_type": "symbol_error", "response": "阻碍·死神：国王倒在地上，两座塔之间升起太阳。拖住你的，也许是某个阶段的结束，它在替新的东西腾地方，只是让人有点不习惯。"}
+{"case_id": "fix.v9d.0185#3", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "天使拉斐尔看着", "why": "给天使加了注视的动作"}], "error_type": "symbol_error", "response": "助力·恋人：伊甸园里的一男一女，上方是天使拉斐尔。可以借的，是找一个和自己价值观对得上的选择，而不是被别的东西推着走。"}
+{"case_id": "fix.v9d.0185#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0185#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0185#question", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9d.0185#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}

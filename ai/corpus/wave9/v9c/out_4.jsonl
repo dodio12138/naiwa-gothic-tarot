@@ -1,0 +1,51 @@
+{"case_id": "fix.v9c.0157", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "拿一个当垫子，垫着垫着，也得自己吃", "why": "垫子和自己吃接不上，读不出意思"}, {"type": "incoherent", "quote": "抽到这张也不用急着套", "why": "「急着套」指什么说不清"}], "error_type": "incoherent", "response": "粽子和月饼，我大概都只能抱着当垫子，舍不得吃。牌上那条锁链倒是松松套着，挣一挣就开。要不要比一张牌，看谁先抽到甜的？"}
+{"case_id": "fix.v9c.0158", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "被当成过就更像被当成一只假的", "why": "句子绕，读不出意思"}, {"type": "incoherent", "quote": "牌上那只狮子倒是有点像", "why": "没说像什么，接不上"}], "error_type": "incoherent", "response": "奶蛙是梨形的，不是青蛙，被当成玩偶倒也不冤，我本来就不怎么动。牌上那只狮子的嘴被一双手合上了，比我还安静。要不要比一张，看谁先抽到会动的？"}
+{"case_id": "fix.v9c.0159", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "星星映在那片草地上", "why": "给用户的记忆添了说不通的细节，星星映不到草地上"}], "error_type": "incoherent", "response": "草原露营的夜晚，画面里的星星让你想起了它。这个画面就先放在这里，不用急着给它找一个名字。"}
+{"case_id": "fix.v9c.0160", "verdict": "fix", "problems": [{"type": "repetition", "quote": "夏天的温度就这样放在这儿", "why": "和「先让它在这儿待一会儿」说的是同一件事"}], "error_type": "repetition", "response": "小时候夏天，冰箱里那碗绿豆汤。这个画面被你提出来了，就先让它在这儿待一会儿。"}
+{"case_id": "fix.v9c.0161", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0162", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0163", "verdict": "fix", "problems": [{"type": "repetition", "quote": "那张贺卡先放在这里，就先让它在这里待一会儿", "why": "「先放在这里」和「先让它在这里待一会儿」重复"}], "error_type": "repetition", "response": "你想起初恋送你的那张手写贺卡。那张贺卡，就先让它在这里待一会儿，不用急着给它起名字。"}
+{"case_id": "fix.v9c.0164", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0165", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0166", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0167", "verdict": "fix", "problems": [{"type": "padding", "quote": "它讲的是秩序本身，而不是谁对谁错", "why": "末尾多出一句和前文无关的引申"}], "error_type": "padding", "response": "皇帝正位，关键词是秩序、结构、权威。这张牌的牌义是建立规则与边界，用稳定的结构去掌控局面；牌义里也提到责任感会带来真正的力量。画面里方正的石宝座、宝座上的公羊头，都在讲一种稳当、有边界的框架。"}
+{"case_id": "fix.v9c.0168", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "顶端握着宝球的权杖", "why": "语序错乱，意象应是「顶端是宝球的权杖」"}], "error_type": "incoherent", "response": "皇后正位，关键词是丰饶、养育、生命。牌义是丰盛正在生长，照顾好自己与身边的人，创造力和美好会慢慢结出结果。画面里她坐在铺软垫的宝座上，脚下是成片的麦田，长袍上绣着石榴纹，手边是顶端为宝球的权杖。这张牌讲的是生长和照料，不承诺收获，也不催人快一点。"}
+{"case_id": "fix.v9c.0169", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0170", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "只是还没人伸手去取", "why": "半句化用低语，「伸手去取」锁链说不通"}, {"type": "other", "quote": "外部的强制也独立存在", "why": "观点原文是「也可能独立存在」，说成了确定"}], "error_type": "incoherent", "response": "恶魔正位，关键词是诱惑、执念、束缚。牌义讲的是被某种欲望或执念牵住，常见的读法是看清它：锁链松松地套在脖子上。画面里台下的一男一女戴着锁链，火炬倒持着，方形台座立在中间。这张牌常被这样理解：约束本身可能同时带来一点安全感，但外部的强制也可能独立存在。"}
+{"case_id": "fix.v9c.0171", "verdict": "fix", "problems": [{"type": "padding", "quote": "它讲的是把各部分接上，而不是在赶时间", "why": "末尾多出一层引申，还暗暗扣到用户「浪费时间」的处境"}], "error_type": "padding", "response": "世界正位，关键词是完成、统一、圆满。牌义是一个循环走到完整：你已抵达，这份完整可以被欣赏。画面里，椭圆形的月桂花环闭合成一圈，花环中央有人在起舞，两手各持一杖，四角有天使、鹰、狮、牛。"}
+{"case_id": "fix.v9c.0172", "verdict": "fix", "problems": [{"type": "repetition", "quote": "一只手向上、一只向下", "why": "和前面「一手举向天空，一手指向大地」重复同一个画面"}], "error_type": "repetition", "response": "魔术师正位，关键词是意志、创造、行动。这张牌的牌义是：手里已经握着四种元素，专注意志，把想法变成现实。画面里一手把权杖举向天空，一手指向大地，意在把念头接到现实中去。桌上的权杖、圣杯、宝剑、星币都摆着，开始所需的东西可能已经在手边。"}
+{"case_id": "fix.v9c.0173", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0174", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0175", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0176", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0177", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0178", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0179", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0180", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "锁链倒持着", "why": "倒持的是火炬，不是锁链"}, {"type": "symbol_error", "quote": "火炬照着地面", "why": "把低语原文当成画面细节"}], "error_type": "symbol_error", "response": "恶魔正位，关键词是诱惑、执念、束缚。牌义讲的是被某种欲望或执念牵住，也提到看清它：锁链其实松松地套在脖子上。画面里台下的一男一女戴着锁链，火炬倒持着。这张牌常被理解为先看见牵住人的那一部分，再看它是不是真的扣死。"}
+{"case_id": "fix.v9c.0181", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0182", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "没有直接说明这些意象指向哪一种模糊", "why": "末句含混，读不出意思，也是多出来的一层"}], "error_type": "incoherent", "response": "月亮正位，关键词是潜意识、迷惘、直觉。牌义落在前路朦胧、幻象与恐惧交织的地方：在看不清的时候，恐惧和想象容易被放大，它讲的是慢慢走过月下小径。画面里有月亮、狗与狼、从水里爬出的龙虾，和蜿蜒的小路。"}
+{"case_id": "fix.v9c.0183#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#2", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "逆位的双手合上狮子的嘴", "why": "「逆位的双手」说不通"}, {"type": "incoherent", "quote": "比硬撑才轻", "why": "病句"}], "error_type": "incoherent", "response": "挑战·力量：逆位时，双手合上狮子的嘴，像是有些时候用的劲不太对；先安抚自己，比硬撑要轻一些。"}
+{"case_id": "fix.v9c.0183#3", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "只是转得快", "why": "给轮盘加了提示词里没有的状态"}], "error_type": "symbol_error", "response": "根基·命运之轮：刻着符号的轮盘一直在转。底下那一层，像是在跟着变化，不急着认出哪个方向。"}
+{"case_id": "fix.v9c.0183#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#6", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "像白马和红旗，不带什么预设", "why": "比喻接不上，「不带什么预设」说不清意思"}], "error_type": "incoherent", "response": "近期发展·太阳：带人脸的大太阳、白马和红旗。不久之后，可能有一段光进来，事情会看得清楚些。"}
+{"case_id": "fix.v9c.0183#7", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#8", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#9", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "还差一点没合上", "why": "给花环加了提示词里没有的状态"}], "error_type": "symbol_error", "response": "希望与恐惧·世界：椭圆形的月桂花环中央，有人在起舞。你盼着收尾，也怕还差一步，两件事在这张牌里放在一起。"}
+{"case_id": "fix.v9c.0183#10", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0183#summary", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0184#1", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0184#2", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "手却没有真正指向什么", "why": "画面里有指向大地的手，说反了"}], "error_type": "symbol_error", "response": "对方（我眼中）·魔术师：在你眼中，对方像是桌上权杖、圣杯、宝剑、星币都摆着，样样都有，方向却有点散。"}
+{"case_id": "fix.v9c.0184#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0184#4", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0184#5", "verdict": "fix", "problems": [{"type": "over_advice", "quote": "话可以说得慢一点", "why": "牌义没说要放慢，和后面「先让觉察来」叠成两条建议"}], "error_type": "over_advice", "response": "沟通·恶魔：锁链套得很松，逆位时像是正在松动，话怎么说，可以先让觉察来。"}
+{"case_id": "fix.v9c.0184#6", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0184#summary", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "和先松开话的松动", "why": "病句，读不出意思"}], "error_type": "incoherent", "response": "在你眼中对方方向有些散，而你在意的，也许是一点能看清时机、换个角度看的余地。"}
+{"case_id": "fix.v9c.0185#1", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "在上方看着", "why": "给天使加了提示词里没有的动作"}], "error_type": "symbol_error", "response": "现状·恋人：天使拉斐尔在上方，下面是伊甸园里的一男一女。你此刻的位置，像是在做一个忠于自己的选择，和价值观对得上。"}
+{"case_id": "fix.v9c.0185#2", "verdict": "fix", "problems": [{"type": "symbol_error", "quote": "交叉的两把钥匙放在座前", "why": "「座前」是侍从的位置，钥匙的位置是编的"}], "error_type": "symbol_error", "response": "阻碍·教皇：两位侍从跪在座前。拖住你的，可能是太多已有的规矩和经验，它们替你指路，有时也成了卡住的那一层。"}
+{"case_id": "fix.v9c.0185#3", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0185#4", "verdict": "fix", "problems": [{"type": "incoherent", "quote": "顺一些，不急着接住", "why": "含混，又和牌义「抓住时机」相反"}], "error_type": "incoherent", "response": "建议·命运之轮：轮盘在转，阿努比斯沿着轮边向上攀升。可以试着留意转到哪里，顺着它，时机到了再抓住。"}
+{"case_id": "fix.v9c.0185#5", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0185#question", "verdict": "ok", "problems": [], "error_type": null, "response": null}
+{"case_id": "fix.v9c.0185#summary", "verdict": "fix", "problems": [{"type": "over_advice", "quote": "可以先给自己一点安抚，再慢慢搭起自己的结构", "why": "整体一句里给了先后两步的建议"}], "error_type": "over_advice", "response": "在忠于自己的选择和已有的规矩之间，可以先给自己一点安抚的空间。"}
