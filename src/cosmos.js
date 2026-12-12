@@ -125,7 +125,7 @@ const nameOf = (o) => (en() ? o.en : o.zh);
 
 /* ════════ 天体仪几何 ════════ */
 // 黄经 0°（白羊 0°）在左侧，逆时针增加（传统星盘画法）；SVG 的 y 轴朝下
-const R = { dOut: 480, dIn: 418, sOut: 418, sIn: 326, orbit: 236, core: 112 };
+const R = { limb: 500, scale: 482, dOut: 470, dIn: 410, sOut: 410, sIn: 318, orbit: 232, core: 108 };
 const pt = (lon, r) => { const a = (lon * Math.PI) / 180; return [-r * Math.cos(a), r * Math.sin(a)]; };
 const f = (n) => n.toFixed(1);
 function seg(l1, l2, r1, r2) {
@@ -133,51 +133,99 @@ function seg(l1, l2, r1, r2) {
   return `M${f(a)} ${f(b)}A${r2} ${r2} 0 0 0 ${f(c)} ${f(d)}L${f(e)} ${f(g)}A${r1} ${r1} 0 0 1 ${f(h)} ${f(k)}Z`;
 }
 const planetPos = (i) => { const a = (-90 + (i * 360) / 7) * Math.PI / 180; return [Math.cos(a) * R.orbit, Math.sin(a) * R.orbit]; };
+// 四芒星（装饰用）
+const star4 = (x, y, r, k = 0.28) => {
+  const p = [];
+  for (let i = 0; i < 8; i++) { const a = (i * Math.PI) / 4 - Math.PI / 2, rr = i % 2 ? r * k : r; p.push(`${f(x + Math.cos(a) * rr)},${f(y + Math.sin(a) * rr)}`); }
+  return `<polygon class="cz-star" points="${p.join(' ')}"/>`;
+};
+// 镀金渐变、光晕等共用定义（天体仪和神殿的星环都用）
+const SVG_DEFS = `
+  <linearGradient id="czg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7a4216"/><stop offset=".3" stop-color="#f2c77e"/><stop offset=".55" stop-color="#c88a45"/>
+    <stop offset=".8" stop-color="#ecc98a"/><stop offset="1" stop-color="#7a4216"/></linearGradient>
+  <radialGradient id="czseg" cx="0" cy="0" r="520" gradientUnits="userSpaceOnUse">
+    <stop offset=".55" stop-color="#1d1522" stop-opacity=".92"/><stop offset="1" stop-color="#2a1a26" stop-opacity=".92"/></radialGradient>
+  <radialGradient id="czorb"><stop offset="0" stop-color="#3a2833"/><stop offset="1" stop-color="#140e15"/></radialGradient>
+  <radialGradient id="czhalo"><stop offset="0" stop-color="#f6d9a0" stop-opacity=".5"/><stop offset=".45" stop-color="#c88a45" stop-opacity=".14"/><stop offset="1" stop-color="#c88a45" stop-opacity="0"/></radialGradient>
+  <filter id="czglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
 
 function astroSVG() {
   const decans = DECANS.map((d) => {
     const l = d.i * 10, c = BY_ID[d.card];
     const [x, y] = pt(l + 5, (R.dOut + R.dIn) / 2);
     return `<g class="cz-node cz-decan s-${c.suit}" data-type="decan" data-key="${d.key}" tabindex="0" role="button" aria-label="${esc(cardName(d.card))}">
-      <path d="${seg(l, l + 10, R.dIn, R.dOut)}"/><text x="${f(x)}" y="${f(y)}">${c.rank}</text></g>`;
+      <path d="${seg(l, l + 10, R.dIn, R.dOut)}"/><text x="${f(x)}" y="${f(y)}">${c.num}</text></g>`;
   }).join('');
   const signs = SIGNS.map((s) => {
     const l = s.i * 30;
     const [x, y] = pt(l + 15, (R.sIn + R.sOut) / 2);
     return `<g class="cz-node cz-sign e-${s.el}" data-type="sign" data-key="${s.key}" tabindex="0" role="button" aria-label="${esc(tx('sign')(nameOf(s)))}">
       <path d="${seg(l, l + 30, R.sIn, R.sOut)}"/>
-      <text class="g" x="${f(x)}" y="${f(y - 14)}">${s.g}&#xFE0E;</text><text class="n" x="${f(x)}" y="${f(y + 22)}">${esc(nameOf(s))}</text></g>`;
+      <text class="g" x="${f(x)}" y="${f(y - 15)}">${s.g}&#xFE0E;</text><text class="n" x="${f(x)}" y="${f(y + 24)}">${esc(nameOf(s))}</text></g>`;
   }).join('');
   const trigons = ELEMENTS.map((e) => {
-    const ps = SIGNS.filter((s) => s.el === e.key).map((s) => pt(s.i * 30 + 15, R.sIn - 6).map(f).join(' '));
+    const ps = SIGNS.filter((s) => s.el === e.key).map((s) => pt(s.i * 30 + 15, R.sIn - 8).map(f).join(' '));
     return `<polygon class="cz-trigon e-${e.key}" data-el="${e.key}" points="${ps.join(' ')}"/>`;
   }).join('');
   const planets = PLANETS.map((p, i) => {
     const [x, y] = planetPos(i);
     return `<g class="cz-node cz-planet" data-type="planet" data-key="${p.key}" tabindex="0" role="button" aria-label="${esc(nameOf(p))}" transform="translate(${f(x)} ${f(y)})">
-      <circle r="36"/><text class="g" y="2">${p.g}&#xFE0E;</text><text class="n" y="58">${esc(nameOf(p))}</text></g>`;
+      <circle class="o" r="38"/><circle class="i" r="31"/><text class="g" y="2">${p.g}&#xFE0E;</text><text class="n" y="62">${esc(nameOf(p))}</text></g>`;
   }).join('');
-  const ticks = Array.from({ length: 72 }, (_, i) => {
-    const [a, b] = pt(i * 5, R.dOut), [c, d] = pt(i * 5, R.dOut + (i % 2 ? 6 : 12));
-    return `<line x1="${f(a)}" y1="${f(b)}" x2="${f(c)}" y2="${f(d)}"/>`;
+  // 星盘边缘的刻度：每 1° 一短刻，5° 中刻，10° 长刻
+  const ticks = Array.from({ length: 360 }, (_, i) => {
+    const len = i % 10 === 0 ? 14 : i % 5 === 0 ? 9 : 4;
+    const [a, b] = pt(i, R.scale), [c, d] = pt(i, R.scale - len);
+    return `<line x1="${f(a)}" y1="${f(b)}" x2="${f(c)}" y2="${f(d)}"${i % 10 ? '' : ' class="l"'}/>`;
+  }).join('');
+  // 星座分界上的小菱形、四个方位的四芒星
+  const marks = SIGNS.map((s) => { const [x, y] = pt(s.i * 30, (R.limb + R.scale) / 2); return `<rect class="cz-mk" x="${f(x - 4)}" y="${f(y - 4)}" width="8" height="8" transform="rotate(45 ${f(x)} ${f(y)})"/>`; }).join('')
+    + [0, 90, 180, 270].map((l) => { const [x, y] = pt(l, R.limb + 14); return star4(x, y, 16); }).join('');
+  // 中心徽章四周的光芒
+  const rays = Array.from({ length: 48 }, (_, i) => {
+    const a = (i * 360) / 48, [x1, y1] = pt(a, R.core + 8), [x2, y2] = pt(a, R.core + (i % 4 === 0 ? 46 : i % 2 ? 18 : 28));
+    return `<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}"/>`;
   }).join('');
   return `
-  <svg class="cz-svg" viewBox="-512 -512 1024 1024" role="group" aria-label="${esc(tx('astro'))}">
-    <defs><clipPath id="cz-core"><circle r="${R.core - 8}"/></clipPath>
-      <radialGradient id="cz-glow"><stop offset="0" stop-color="#ecc98a" stop-opacity=".35"/><stop offset="1" stop-color="#ecc98a" stop-opacity="0"/></radialGradient></defs>
-    <image href="${UI('starchart.webp')}" x="-470" y="-470" width="940" height="940" class="cz-chart"/>
-    <g class="cz-ring cz-ticks">${ticks}</g>
-    <circle class="cz-ring" r="${R.dOut}"/><circle class="cz-ring" r="${R.dIn}"/><circle class="cz-ring" r="${R.sIn}"/>
-    <circle class="cz-ring dash" r="${R.orbit}"/>
+  <svg class="cz-svg" viewBox="-540 -540 1080 1080" role="group" aria-label="${esc(tx('astro'))}">
+    <defs>${SVG_DEFS}<clipPath id="cz-core"><circle r="${R.core - 12}"/></clipPath></defs>
+    <circle r="${R.limb + 30}" fill="url(#czhalo)" class="cz-aura"/>
+    <g class="cz-spin"><image href="${UI('starchart.webp')}" x="-470" y="-470" width="940" height="940" class="cz-chart"/></g>
+    <circle class="cz-line" r="${R.limb}"/><circle class="cz-line thin" r="${R.limb - 5}"/>
+    <circle class="cz-line" r="${R.scale}"/>
+    <g class="cz-ticks">${ticks}</g>
+    <g class="cz-marks">${marks}</g>
     <g class="cz-decans">${decans}</g>
     <g class="cz-signs">${signs}</g>
+    <circle class="cz-line" r="${R.dOut}"/><circle class="cz-line" r="${R.sIn}"/><circle class="cz-line thin" r="${R.sIn - 7}"/>
     <g class="cz-trigons">${trigons}</g>
+    <circle class="cz-line orbit" r="${R.orbit}"/>
     <g class="cz-planets">${planets}</g>
-    <circle r="${R.core + 30}" fill="url(#cz-glow)"/>
-    <circle class="cz-ring core" r="${R.core}"/>
-    <image href="${UI('naidan-avatar.webp')}" x="${-R.core + 8}" y="${-R.core + 8}" width="${(R.core - 8) * 2}" height="${(R.core - 8) * 2}" clip-path="url(#cz-core)" class="cz-naiwa"/>
+    <g class="cz-rays">${rays}</g>
+    <circle r="${R.core + 40}" fill="url(#czhalo)"/>
+    <circle class="cz-line core" r="${R.core}"/><circle class="cz-line thin" r="${R.core - 7}"/>
+    <image href="${UI('naidan-avatar.webp')}" x="${-R.core + 12}" y="${-R.core + 12}" width="${(R.core - 12) * 2}" height="${(R.core - 12) * 2}" clip-path="url(#cz-core)" class="cz-naiwa"/>
   </svg>`;
 }
+
+/* 小图标（24×24，描线） */
+const ICON = {
+  astral: '<path d="M12 2.5l1.6 6.1 6.1 1.6-6.1 1.6L12 17.9l-1.6-6.1-6.1-1.6 6.1-1.6z"/><circle cx="18.5" cy="18.5" r="1.4"/><circle cx="5" cy="19" r=".9"/>',
+  mythos: '<path d="M12 3c2.6 3 4 5.3 4 7.6A4 4 0 0 1 8 10.6C8 8.3 9.4 6 12 3z"/><path d="M12 8.5c1 1.2 1.6 2.1 1.6 3a1.6 1.6 0 0 1-3.2 0c0-.9.6-1.8 1.6-3z"/><path d="M9 14.6h6l-1.2 6.4h-3.6z"/>',
+  psyche: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r=".8"/>',
+  logos: '<path d="M4 6.5h16M5.5 4h13l1.5 2.5M6.5 6.5v11M10 6.5v11M14 6.5v11M17.5 6.5v11M4.5 17.5h15l1 2.5h-17z"/>',
+  genesis: '<ellipse cx="12" cy="12" rx="9.5" ry="3.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.6" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.3"/>',
+  symbol: '<circle cx="7.5" cy="12" r="4"/><circle cx="7.5" cy="12" r="1.4"/><path d="M11.5 12H21M17.5 12v3.5M20 12v2.5"/>',
+  sun: '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+  moon: '<path d="M15.5 3.5A8.6 8.6 0 1 0 20.5 16 7 7 0 0 1 15.5 3.5z"/>',
+};
+const icon = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+// 元素符号（炼金术三角）
+const elIcon = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${{
+  fire: '<path d="M12 4l8.5 15h-17z"/>', water: '<path d="M12 20L3.5 5h17z"/>',
+  air: '<path d="M12 4l8.5 15h-17zM6.4 13.5h11.2"/>', earth: '<path d="M12 20L3.5 5h17zM6.4 10.5h11.2"/>',
+}[k]}</svg>`;
 
 /* ════════ DOM ════════ */
 let root, deps, state = { view: 'astro', sel: null, el: null, card: 'major_00', domain: 'astral', st: 'balance', focus: new Set() };
@@ -195,6 +243,7 @@ function build() {
   root.hidden = true;
   root.setAttribute('role', 'dialog');
   root.setAttribute('aria-modal', 'true');
+  root.style.setProperty('--starchart', `url("${UI('starchart.webp')}")`);
   document.body.appendChild(root);
   root.addEventListener('click', onClick);
   root.addEventListener('keydown', (e) => {
@@ -205,11 +254,14 @@ function build() {
 
 function render() {
   root.innerHTML = `
+    <div class="cz-sky" aria-hidden="true"></div>
     <header class="cz-head">
-      <div class="seg cz-tabs" role="tablist">
-        <button type="button" role="tab" data-view="astro" aria-selected="${state.view === 'astro'}">${tx('astro')}</button>
-        <button type="button" role="tab" data-view="temple" aria-selected="${state.view === 'temple'}">${tx('temple')}</button>
+      <div class="cz-tabs" role="tablist">
+        <button class="plate sm" type="button" role="tab" data-view="astro" aria-selected="${state.view === 'astro'}">${tx('astro')}</button>
+        <img class="cz-emblem" src="${UI('emblem.webp')}" alt="" aria-hidden="true">
+        <button class="plate sm" type="button" role="tab" data-view="temple" aria-selected="${state.view === 'temple'}">${tx('temple')}</button>
       </div>
+      <i class="cz-div" aria-hidden="true"></i>
       <button class="plate sm icon cz-close" type="button" data-close aria-label="${tx('close')}">✕</button>
     </header>
     <div class="cz-body">${state.view === 'astro' ? astroHTML() : templeHTML()}</div>`;
@@ -223,9 +275,9 @@ function astroHTML() {
       <div class="cz-wheel">${astroSVG()}</div>
       <aside class="cz-info">
         <div class="cz-els" role="group" aria-label="${tx('elements')}">
-          ${ELEMENTS.map((e) => `<button type="button" class="cz-el e-${e.key}" data-type="element" data-key="${e.key}">${tx(e.key)}</button>`).join('')}
+          ${ELEMENTS.map((e) => `<button type="button" class="cz-el e-${e.key}" data-type="element" data-key="${e.key}">${elIcon(e.key)}<span>${tx(e.key)}</span></button>`).join('')}
         </div>
-        <div class="cz-detail" aria-live="polite">${infoHTML()}</div>
+        <div class="cz-panel cz-detail" aria-live="polite">${infoHTML()}</div>
         <p class="cz-note">${tx('astroNote')}</p>
       </aside>
     </div>`;
@@ -256,7 +308,7 @@ function infoHTML() {
   if (s.type === 'element') {
     const e = ELEMENT[s.key];
     const suit = RAW.filter((c) => c.suit === e.suit && (c.rank === 1 || c.rank > 10)).map((c) => c.id);
-    return `<h3><span class="glyph el e-${e.key}"></span>${tx(e.key)}</h3>
+    return `<h3><span class="glyph el e-${e.key}">${elIcon(e.key)}</span>${tx(e.key)}</h3>
       <p class="cz-meta">${tx('elSigns')} ${SIGNS.filter((g) => g.el === e.key).map((g) => `${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}`).join('、')} · ${tx('elSuit')} ${tx('suit')[e.suit]}</p>
       <h4>${tx('majorOf')}${e.secondary ? ` <small>${tx('secondary')}</small>` : ''}</h4>${cardBtn(e.card)}${templeBtn(e.card)}
       <h4>${tx('elCourt')}</h4><div class="cz-cards">${suit.map((id) => cardBtn(id, true)).join('')}</div>`;
@@ -316,42 +368,75 @@ function nodeOfCard(id) {
 
 /* ── 原型神殿 ── */
 const DOMAIN_KEYS = ['astral', 'mythos', 'psyche', 'logos', 'genesis', 'symbol'];
+// 六个节点在神殿里的位置（百分比，大屏）；小屏改成网格
+const NODE_POS = { astral: [50, 7], mythos: [13, 31], psyche: [87, 31], logos: [13, 69], genesis: [87, 69], symbol: [50, 93] };
+const HALL = [900, 720];
+// 牌后的尖拱窗与星环
+function altarSVG() {
+  const ticks = Array.from({ length: 120 }, (_, i) => {
+    const a = (i * 3 * Math.PI) / 180, r1 = 262, r2 = i % 5 ? 254 : 246;
+    return `<line x1="${f(Math.cos(a) * r1)}" y1="${f(Math.sin(a) * r1)}" x2="${f(Math.cos(a) * r2)}" y2="${f(Math.sin(a) * r2)}"/>`;
+  }).join('');
+  const dots = Array.from({ length: 12 }, (_, i) => {
+    const a = (i * 30 * Math.PI) / 180, x = Math.cos(a) * 284, y = Math.sin(a) * 284;
+    return `<rect class="cz-mk" x="${f(x - 4)}" y="${f(y - 4)}" width="8" height="8" transform="rotate(45 ${f(x)} ${f(y)})"/>`;
+  }).join('');
+  // 尖拱：两段弧在顶上交成尖顶，拱顶正好落在「天体」徽章下方
+  const w = 168, sy = 24, rr = 2 * w, apex = sy - Math.sqrt(rr * rr - w * w);
+  const arch = (k) => { const W = w + k, A = apex - k * 1.4, B = 250 + k, Y = sy; return `M${-W} ${B}L${-W} ${Y}Q${-W} ${f((Y + A) / 2)} 0 ${f(A)}Q${W} ${f((Y + A) / 2)} ${W} ${Y}L${W} ${B}`; };
+  return `
+  <svg class="cz-altar-svg" viewBox="-320 -380 640 760" aria-hidden="true">
+    <defs>${SVG_DEFS}</defs>
+    <circle r="300" fill="url(#czhalo)"/>
+    <g class="cz-spin slow"><circle class="cz-line" r="270"/><circle class="cz-line thin" r="240"/><g class="cz-ticks">${ticks}</g>${dots}</g>
+    <circle class="cz-line orbit" r="214"/>
+    <path class="cz-arch" d="${arch(0)}"/><path class="cz-arch thin" d="${arch(14)}"/>
+  </svg>`;
+}
 function templeHTML() {
   const a = ARCH[state.card], c = BY_ID[state.card];
   const i = MAJORS.indexOf(c);
   const T = TXT[en() ? 'en' : 'zh'];
+  const [W, H] = HALL;
+  const lines = DOMAIN_KEYS.map((k) => {
+    const [x, y] = NODE_POS[k], X = (x / 100) * W, Y = (y / 100) * H, mx = X + (W / 2 - X) * 0.42, my = Y + (H / 2 - Y) * 0.42;
+    return `<g class="cz-ray d-${k} ${state.domain === k ? 'on' : ''}" data-ray="${k}"><line x1="${f(X)}" y1="${f(Y)}" x2="${W / 2}" y2="${H / 2}"/>${star4(mx, my, 7)}</g>`;
+  }).join('');
   return `
     <div class="cz-temple">
       <nav class="cz-strip" aria-label="${tx('pickCard')}">
         ${MAJORS.map((m) => `<button type="button" class="cz-pick ${m.id === state.card ? 'on' : ''} ${state.focus.has(m.id) ? 'focus' : ''}" data-pick="${m.id}" aria-label="${esc(cardName(m.id))}" ${m.id === state.card ? 'aria-current="true"' : ''}>${thumb(m.id)}<small>${m.num}</small></button>`).join('')}
       </nav>
       <div class="cz-hall">
-        ${DOMAIN_KEYS.map((k) => {
-          const d = a.domains[k];
-          return `<button type="button" class="cz-dom d-${k} ${state.domain === k ? 'on' : ''}" data-domain="${k}" aria-pressed="${state.domain === k}">
-            <span class="cz-dk">${T.domains[k]}</span><b>${esc(L(d.title))}</b></button>`;
-        }).join('')}
+        <svg class="cz-rays" viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs>${SVG_DEFS}</defs>${lines}</svg>
         <div class="cz-altar">
+          ${altarSVG()}
           <button type="button" class="cz-step prev" data-step="-1" aria-label="${tx('prev')}" ${i === 0 ? 'disabled' : ''}>‹</button>
           <button type="button" class="cz-big" data-card="${state.card}" aria-label="${tx('viewCard')}">${thumb(state.card)}</button>
           <button type="button" class="cz-step next" data-step="1" aria-label="${tx('next')}" ${i === MAJORS.length - 1 ? 'disabled' : ''}>›</button>
         </div>
-        <div class="cz-title">
-          <div class="cz-eyebrow">${c.num} · ${esc(cardName(c.id))}${state.focus.has(c.id) ? ` · ${tx('drawn')}` : ''}</div>
-          <h2>${esc(L(a.name))}</h2>
-          <div class="cz-alt">${esc(en() ? a.name.zh : a.name.en)}</div>
-          <p class="cz-drive"><b>${tx('drive')}</b>${esc(L(a.drive))}</p>
-        </div>
+        ${DOMAIN_KEYS.map((k) => {
+          const d = a.domains[k], [x, y] = NODE_POS[k];
+          return `<button type="button" class="cz-dom d-${k} ${state.domain === k ? 'on' : ''}" style="--x:${x}%;--y:${y}%" data-domain="${k}" aria-pressed="${state.domain === k}">
+            <span class="cz-medal">${icon(k)}</span><span class="cz-dk">${T.domains[k]}</span><b>${esc(L(d.title))}</b></button>`;
+        }).join('')}
       </div>
-      <section class="cz-domain" aria-live="polite">${domainHTML()}</section>
+      <div class="cz-title">
+        <div class="cz-eyebrow">${c.num} · ${esc(cardName(c.id))}${state.focus.has(c.id) ? ` · ${tx('drawn')}` : ''}</div>
+        <h2>${esc(L(a.name))}</h2>
+        <div class="cz-alt">${esc(en() ? a.name.zh : a.name.en)}</div>
+        <i class="cz-div" aria-hidden="true"></i>
+        <p class="cz-drive"><b>${tx('drive')}</b>${esc(L(a.drive))}</p>
+      </div>
+      <section class="cz-panel cz-domain" aria-live="polite">${domainHTML()}</section>
       <section class="cz-sides">
-        <div class="cz-side light"><h4>${tx('light')}</h4><div>${L(a.light).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
-        <div class="cz-side shadow"><h4>${tx('shadow')}</h4><div>${L(a.shadow).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
+        <div class="cz-panel cz-side light"><h4>${icon('sun')}${tx('light')}</h4><div>${L(a.light).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
+        <div class="cz-panel cz-side shadow"><h4>${icon('moon')}${tx('shadow')}</h4><div>${L(a.shadow).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
       </section>
-      <section class="cz-states">
+      <section class="cz-panel cz-states">
         <h4>${tx('states')}</h4>
-        <div class="seg cz-stseg" role="radiogroup" aria-label="${tx('states')}">
-          ${Object.keys(T.stateKeys).map((k) => `<button type="button" role="radio" data-st="${k}" aria-checked="${state.st === k}">${T.stateKeys[k]}</button>`).join('')}
+        <div class="cz-gauge" role="radiogroup" aria-label="${tx('states')}">
+          ${Object.keys(T.stateKeys).map((k) => `<button type="button" role="radio" data-st="${k}" aria-checked="${state.st === k}"><i></i><span>${T.stateKeys[k]}</span></button>`).join('')}
         </div>
         <p class="cz-sttext" aria-live="polite">${esc(L(a.states[state.st]))}</p>
       </section>
@@ -364,7 +449,7 @@ function templeHTML() {
 }
 function domainHTML() {
   const d = ARCH[state.card].domains[state.domain];
-  return `<div class="cz-kind k-${d.kind}">${tx('kinds')[d.kind]}</div><h3>${esc(L(d.title))}</h3><p>${esc(L(d.text))}</p>`;
+  return `<div class="cz-dhead"><span class="cz-medal sm">${icon(state.domain)}</span><div><div class="cz-kind k-${d.kind}">${tx('kinds')[d.kind]}</div><h3>${esc(L(d.title))}</h3></div></div><p>${esc(L(d.text))}</p>`;
 }
 
 function setCard(id, dir = 0) {
@@ -379,7 +464,8 @@ function setCard(id, dir = 0) {
   strip.querySelector('.on')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
   if (!reduced) {
     gsap.fromTo(body.querySelector('.cz-big'), { x: dir * 40, opacity: 0, rotationY: dir * 18 }, { x: 0, opacity: 1, rotationY: 0, duration: 0.6, ease: 'expo.out' });
-    gsap.fromTo(body.querySelectorAll('.cz-dom, .cz-title > *'), { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'power3.out', stagger: 0.03 });
+    gsap.fromTo(body.querySelectorAll('.cz-dom, .cz-ray'), { opacity: 0 }, { opacity: 1, duration: 0.5, ease: 'power2.out', stagger: 0.04, clearProps: 'opacity' });
+    gsap.fromTo(body.querySelectorAll('.cz-title > *'), { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out', stagger: 0.04 });
   }
 }
 function step(d) {
@@ -413,6 +499,7 @@ function onClick(e) {
     state.domain = dm.dataset.domain;
     deps?.audio?.click();
     root.querySelectorAll('.cz-dom').forEach((b) => { const on = b.dataset.domain === state.domain; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    root.querySelectorAll('.cz-ray').forEach((g) => g.classList.toggle('on', g.dataset.ray === state.domain));
     const box = $('.cz-domain'); box.innerHTML = domainHTML();
     if (!reduced) gsap.fromTo(box.children, { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: 'power3.out', stagger: 0.04 });
     if (innerWidth < 900) box.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
@@ -439,7 +526,7 @@ function playGate() {
   gate.innerHTML = '<i></i>';
   root.prepend(gate);
   gate.dataset.skip = tx('gateSkip');
-  const rings = svg.querySelectorAll('.cz-ring:not(.cz-ticks), .cz-sign path, .cz-decan path');
+  const rings = svg.querySelectorAll('.cz-line, .cz-sign path, .cz-decan path');
   gateTl = gsap.timeline({ onComplete() { gate.remove(); gateTl = null; svg.querySelectorAll('[style]').forEach((x) => x.removeAttribute('style')); } });
   gateTl.fromTo(gate.querySelector('i'), { scale: 0.05, opacity: 1 }, { scale: 3.2, opacity: 0, duration: 1.6, ease: 'expo.out' }, 0)
     .fromTo(gate, { opacity: 1 }, { opacity: 0, duration: 0.6 }, 1.0)

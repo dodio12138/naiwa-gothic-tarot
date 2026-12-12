@@ -1,25 +1,298 @@
-/* ───────── 天体仪 + 原型神殿（src/cosmos.js） ───────── */
+/* ───────── 天体仪 + 原型神殿（src/cosmos.js） ─────────
+   风格：镀金细线 + 尖拱 + 星盘刻度，和牌框、铭牌、分隔饰条同一套金色 */
 #cosmos {
-  --fire: #e2854f; --water: #6aa4cf; --air: #c2ccd8; --earth: #9bba67;
+  --fire: #e2854f; --water: #6aa4cf; --air: #c9d2dc; --earth: #9bba67;
+  --g1: #7a4216; --g2: #c88a45; --g3: #f2c77e;
   position: fixed; inset: 0; z-index: 46; display: flex; flex-direction: column;
   background:
-    radial-gradient(80% 60% at 50% 45%, rgba(42,24,40,.55), transparent 70%),
-    radial-gradient(120% 80% at 50% 0%, rgba(30,21,39,.97), rgba(13,9,12,.985) 60%);
-  backdrop-filter: blur(8px);
+    radial-gradient(70% 55% at 50% 50%, rgba(58,28,48,.5), transparent 72%),
+    radial-gradient(120% 90% at 50% 120%, rgba(60,22,34,.55), transparent 60%),
+    radial-gradient(120% 80% at 50% -10%, #1f1628 0%, transparent 60%),
+    #0b080b;
 }
+/* 远处的星图：极慢地转 */
+.cz-sky {
+  position: absolute; left: 50%; top: 50%; width: max(150vmax, 1400px); aspect-ratio: 1; translate: -50% -50%;
+  background: var(--starchart, none) center / contain no-repeat; opacity: .07; pointer-events: none;
+  animation: cz-spin 600s linear infinite;
+}
+#cosmos::after {   /* 暗角 */
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.75) 100%);
+}
+@keyframes cz-spin { to { rotate: 360deg; } }
+
+/* ── 顶栏：铭牌标签 + 徽记 + 分隔饰条 ── */
 .cz-head {
-  position: relative; flex: none; display: flex; justify-content: center; align-items: center;
-  padding: calc(16px + var(--top-safe)) 70px 10px;
+  position: relative; z-index: 2; flex: none; display: flex; flex-direction: column; align-items: center;
+  padding: calc(14px + var(--top-safe)) 70px 0;
 }
-.cz-tabs button { padding: 8px 18px; font-size: 14px; letter-spacing: .2em; }
-.cz-tabs button[aria-selected="true"] { color: #1a1015; background: linear-gradient(180deg, #f2d496, #c88a45); font-weight: 700; }
-body.lang-en .cz-tabs button { font-family: var(--serif-en); letter-spacing: .08em; font-size: 13px; }
+.cz-tabs { display: flex; align-items: center; gap: 14px; }
+.cz-tabs .plate { --h: 40px; font-size: 14px; letter-spacing: .26em; filter: brightness(.62) saturate(.7); transition: filter .35s; }
+.cz-tabs .plate:hover { filter: brightness(.9); }
+.cz-tabs .plate[aria-selected="true"] { filter: brightness(1.12) drop-shadow(0 0 14px var(--glow)); }
+body.lang-en .cz-tabs .plate { font-family: var(--serif-en); letter-spacing: .1em; font-size: 12.5px; }
+.cz-emblem { width: 34px; height: auto; filter: drop-shadow(0 0 10px rgba(236,201,138,.45)); }
+.cz-div {
+  display: block; width: min(420px, 80%); aspect-ratio: 640 / 73; margin: 8px auto 0;
+  background: var(--divider-img) center / contain no-repeat; opacity: .85;
+}
 .cz-close { position: absolute; top: calc(14px + var(--top-safe)); right: max(18px, var(--sa-r)); }
-.cz-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(30px + var(--sa-b)); }
-.cz-note { margin: 18px 0 0; font-size: 11.5px; line-height: 1.75; color: #7d7068; letter-spacing: .04em; }
+.cz-body { position: relative; z-index: 1; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(36px + var(--sa-b)); scrollbar-width: thin; scrollbar-color: rgba(200,138,69,.35) transparent; }
+.cz-note { margin: 18px 0 0; font-size: 11.5px; line-height: 1.8; color: #7d7068; letter-spacing: .04em; }
+
+/* ── 通用：哥特面板（双层金边，上下各一颗菱形饰钉） ── */
+.cz-panel {
+  position: relative; padding: 24px 26px 22px;
+  background:
+    linear-gradient(180deg, rgba(236,201,138,.05), transparent 30%),
+    linear-gradient(180deg, rgba(32,21,34,.92), rgba(15,10,16,.94));
+  border: 1px solid rgba(200,138,69,.55);
+  box-shadow: inset 0 0 0 4px rgba(11,8,11,.85), inset 0 0 0 5px rgba(200,138,69,.25), 0 24px 60px rgba(0,0,0,.55);
+}
+.cz-panel::before, .cz-panel::after {
+  content: ''; position: absolute; left: 50%; width: 11px; height: 11px; translate: -50% 0; rotate: 45deg;
+  background: linear-gradient(135deg, var(--g3), var(--g1)); box-shadow: 0 0 10px rgba(236,201,138,.5);
+}
+.cz-panel::before { top: -6px; } .cz-panel::after { bottom: -6px; }
+/* 小标题：两侧金线 */
+.cz-detail h4, .cz-temple h4 {
+  display: flex; align-items: center; gap: 10px; margin: 20px 0 10px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: .32em; color: var(--gold);
+}
+.cz-detail h4::before, .cz-detail h4::after, .cz-temple h4::before, .cz-temple h4::after {
+  content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(200,138,69,.6));
+}
+.cz-detail h4::after, .cz-temple h4::after { background: linear-gradient(270deg, transparent, rgba(200,138,69,.6)); }
+.cz-detail h4 small { letter-spacing: .02em; color: #7d7068; font-weight: 400; }
+body.lang-en .cz-detail h4, body.lang-en .cz-temple h4 { font-family: var(--serif-en); letter-spacing: .2em; }
+.cz-medal {
+  display: grid; place-items: center; width: 58px; aspect-ratio: 1; border-radius: 50%; flex: none;
+  color: var(--gold-hi);
+  background: radial-gradient(circle at 50% 35%, #3a2833, #130d14 70%);
+  border: 1.5px solid var(--g2);
+  box-shadow: inset 0 0 0 4px #140d14, inset 0 0 0 5px rgba(236,201,138,.35), 0 6px 18px rgba(0,0,0,.6);
+  transition: box-shadow .35s, color .35s, transform .45s var(--ease-out);
+}
+.cz-medal svg { width: 46%; height: 46%; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.cz-medal.sm { width: 46px; }
+
+/* ── SVG 共用 ── */
+.cz-line { fill: none; stroke: url(#czg); stroke-width: 1.6; pointer-events: none; }
+.cz-line.thin { stroke-width: .8; opacity: .55; }
+.cz-line.orbit { stroke: rgba(200,138,69,.4); stroke-width: 1; stroke-dasharray: 1 7; stroke-linecap: round; }
+.cz-line.core { stroke-width: 2.6; }
+.cz-ticks line { stroke: rgba(200,138,69,.5); stroke-width: 1; }
+.cz-ticks line.l { stroke: var(--g3); stroke-width: 1.4; }
+.cz-mk { fill: url(#czg); }
+.cz-star { fill: url(#czg); filter: drop-shadow(0 0 4px rgba(242,199,126,.6)); }
+.cz-spin { transform-box: view-box; transform-origin: 0 0; animation: cz-spin 360s linear infinite; }
+.cz-spin.slow { animation-duration: 240s; animation-direction: reverse; }
+
+/* ── 天体仪 ── */
+.cz-astro {
+  display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 34px; align-items: start;
+  max-width: 1280px; margin: 0 auto; padding: 8px 30px 0;
+}
+.cz-wheel { display: grid; place-items: center; position: sticky; top: 0; }
+.cz-svg { width: min(100%, calc(100vh - 150px - var(--top-safe)), 840px); height: auto; overflow: visible; }
+.cz-svg text { text-anchor: middle; dominant-baseline: central; font-family: var(--serif-zh); pointer-events: none; }
+.cz-aura { pointer-events: none; }
+.cz-chart { opacity: .2; pointer-events: none; }
+.cz-naiwa { pointer-events: none; }
+.cz-rays line { stroke: url(#czg); stroke-width: 1.2; opacity: .55; }
+.cz-node { cursor: pointer; outline: none; transition: opacity .35s; }
+.cz-node path { fill: url(#czseg); stroke: rgba(200,138,69,.38); stroke-width: 1; transition: fill .3s, stroke .3s; }
+.cz-node:hover path, .cz-node:focus-visible path { fill: rgba(120,70,40,.42); }
+.cz-decan text { font-size: 17px; font-weight: 600; font-family: var(--serif-en); letter-spacing: .02em; }
+.cz-decan.s-wands text { fill: var(--fire); }
+.cz-decan.s-cups text { fill: var(--water); }
+.cz-decan.s-swords text { fill: var(--air); }
+.cz-decan.s-pentacles text { fill: var(--earth); }
+.cz-sign .g { font-size: 44px; fill: var(--gold-hi); }
+.cz-sign .n { font-size: 18px; fill: #b9a690; letter-spacing: .14em; }
+body.lang-en .cz-sign .n { font-family: var(--serif-en); font-size: 14px; letter-spacing: .02em; }
+.cz-sign.e-fire .g { fill: #f2b884; } .cz-sign.e-water .g { fill: #a8cdea; }
+.cz-sign.e-air .g { fill: #e6ebf1; } .cz-sign.e-earth .g { fill: #c4da97; }
+.cz-planet .o { fill: url(#czorb); stroke: url(#czg); stroke-width: 2; transition: stroke-width .3s; }
+.cz-planet .i { fill: none; stroke: rgba(236,201,138,.35); stroke-width: 1; }
+.cz-planet:hover .o, .cz-planet:focus-visible .o { stroke-width: 3; }
+.cz-planet .g { font-size: 36px; fill: var(--gold-hi); }
+.cz-planet .n { font-size: 17px; fill: #b9a690; letter-spacing: .12em; }
+body.lang-en .cz-planet .n { font-family: var(--serif-en); font-size: 14px; letter-spacing: 0; }
+.cz-node.on path { fill: rgba(200,138,69,.42); stroke: var(--g3); stroke-width: 2.2; filter: url(#czglow); }
+.cz-node.on .o { fill: #5a3a2c; stroke-width: 3.2; filter: url(#czglow); }
+.cz-node.on text { fill: #fff3da; }
+.cz-node.rel path { fill: rgba(140,84,44,.3); stroke: rgba(236,201,138,.65); }
+.cz-node.rel .o { stroke-width: 3; }
+.cz-node.dim { opacity: .3; }
+.cz-node.focus path, .cz-node.focus .o { stroke: var(--yellow); stroke-width: 2.6; animation: cz-pulse 2.4s ease-in-out infinite; }
+@keyframes cz-pulse { 50% { stroke-opacity: .3; } }
+.cz-trigon { fill: none; stroke-width: 2.4; stroke-linejoin: round; opacity: 0; transition: opacity .4s; pointer-events: none; filter: url(#czglow); }
+.cz-trigon.on { opacity: .9; }
+.cz-trigon.e-fire { stroke: var(--fire); } .cz-trigon.e-water { stroke: var(--water); }
+.cz-trigon.e-air { stroke: var(--air); } .cz-trigon.e-earth { stroke: var(--earth); }
+
+.cz-info { padding: 6px 0 24px; user-select: text; }
+.cz-els { display: flex; justify-content: space-between; gap: 6px; margin: 0 6px 24px; }
+.cz-el {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px;
+  font-size: 13px; letter-spacing: .3em; color: var(--muted); transition: color .25s;
+}
+.cz-el svg {
+  width: 50px; height: 50px; padding: 13px; border-radius: 50%;
+  fill: none; stroke: var(--c); stroke-width: 1.6; stroke-linejoin: round;
+  background: radial-gradient(circle at 50% 35%, #33242e, #120c13 70%);
+  border: 1.5px solid rgba(200,138,69,.55);
+  box-shadow: inset 0 0 0 3px #120c13, inset 0 0 0 4px rgba(236,201,138,.2);
+  transition: box-shadow .3s, border-color .3s, transform .4s var(--ease-out);
+}
+.cz-el.e-fire { --c: var(--fire); } .cz-el.e-water { --c: var(--water); } .cz-el.e-air { --c: var(--air); } .cz-el.e-earth { --c: var(--earth); }
+.cz-el:hover { color: var(--text); }
+.cz-el:hover svg { transform: translateY(-2px); }
+.cz-el.on { color: var(--gold-hi); }
+.cz-el.on svg { border-color: var(--c); box-shadow: inset 0 0 0 3px #120c13, inset 0 0 0 4px var(--c), 0 0 22px color-mix(in srgb, var(--c) 55%, transparent); }
+body.lang-en .cz-el { font-family: var(--serif-en); letter-spacing: .08em; font-size: 12px; }
+.cz-detail { min-height: 120px; }
+.cz-detail h3 { margin: 0 0 6px; text-align: center; font-size: 25px; font-weight: 900; letter-spacing: .16em; color: var(--gold-hi); text-shadow: 0 0 18px rgba(222,161,80,.35); }
+body.lang-en .cz-detail h3 { font-family: var(--serif-en); letter-spacing: .04em; font-size: 22px; }
+.cz-detail .glyph { margin-right: 10px; font-weight: 400; }
+.cz-detail .glyph.el svg { width: 22px; height: 22px; vertical-align: -3px; fill: none; stroke-width: 1.8; stroke-linejoin: round; }
+.glyph.e-fire svg { stroke: var(--fire); } .glyph.e-water svg { stroke: var(--water); } .glyph.e-air svg { stroke: var(--air); } .glyph.e-earth svg { stroke: var(--earth); }
+.cz-meta { margin: 0 0 6px; text-align: center; font-size: 12.5px; line-height: 1.8; color: var(--muted); letter-spacing: .04em; }
+.cz-hint { margin: 4px 0; text-align: center; font-size: 14px; line-height: 1.9; color: var(--muted); letter-spacing: .08em; }
+.cz-cards { display: grid; gap: 4px; }
+.cz-card {
+  display: flex; align-items: center; gap: 14px; width: 100%; padding: 6px 8px; text-align: left;
+  border: 1px solid transparent; transition: background .25s, border-color .25s;
+}
+.cz-card:hover { background: linear-gradient(90deg, rgba(200,138,69,.16), transparent); border-color: rgba(200,138,69,.25); }
+.cz-card.focus { border-color: rgba(246,217,79,.5); background: linear-gradient(90deg, rgba(246,217,79,.08), transparent); }
+.cz-card .cz-thumb { width: 64px; flex: none; }
+.cz-card.sm .cz-thumb { width: 40px; }
+.cz-card span:last-child { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.cz-card b { font-size: 15.5px; letter-spacing: .12em; color: var(--text); }
+.cz-card.sm b { font-size: 13.5px; }
+.cz-card small { font-size: 12px; color: var(--muted); line-height: 1.5; }
+body.lang-en .cz-card b { font-family: var(--serif-en); letter-spacing: .02em; }
+.cz-go { display: flex; width: fit-content; margin: 12px auto 0; }
+.cz-thumb {
+  position: relative; display: block; aspect-ratio: 2 / 3; border-radius: 3px; overflow: hidden; background: #0c0809;
+  box-shadow: 0 8px 18px rgba(0,0,0,.6);
+}
+.cz-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ── 原型神殿 ── */
+.cz-temple { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+.cz-strip {
+  position: relative; display: flex; gap: 8px; overflow-x: auto; padding: 10px 4px 16px; margin: 0 -4px;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+}
+.cz-strip::-webkit-scrollbar { display: none; }
+.cz-pick { flex: none; width: 44px; display: flex; flex-direction: column; align-items: center; gap: 5px; opacity: .5; transition: opacity .25s, transform .4s var(--ease-out); }
+.cz-pick:first-child { margin-left: 36px; } .cz-pick:last-child { margin-right: 36px; }
+.cz-pick small { font-family: var(--serif-en); font-size: 10px; color: var(--gold); letter-spacing: .08em; }
+.cz-pick .cz-thumb { width: 100%; }
+.cz-pick:hover { opacity: .9; }
+.cz-pick.on { opacity: 1; transform: translateY(-4px) scale(1.08); }
+.cz-pick.on .cz-thumb { box-shadow: 0 0 0 1.5px var(--gold-hi), 0 0 18px var(--glow); }
+.cz-pick.on small { color: var(--gold-hi); }
+.cz-pick.focus .cz-thumb::after { content: ''; position: absolute; top: 4px; right: 4px; width: 7px; height: 7px; rotate: 45deg; background: var(--yellow); box-shadow: 0 0 6px var(--yellow); }
+
+.cz-hall { position: relative; width: min(900px, 100%); aspect-ratio: 900 / 720; margin: 14px auto 0; }
+.cz-rays { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.cz-ray line { stroke: rgba(200,138,69,.32); stroke-width: 1; stroke-dasharray: 2 6; stroke-linecap: round; transition: stroke .35s; }
+.cz-ray .cz-star { opacity: .55; transition: opacity .35s; }
+.cz-ray.on line { stroke: url(#czg); stroke-width: 1.6; stroke-dasharray: none; filter: url(#czglow); }
+.cz-ray.on .cz-star { opacity: 1; }
+.cz-altar {
+  position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 29%;
+  display: flex; align-items: center; justify-content: center; perspective: 1200px;
+}
+.cz-altar-svg { position: absolute; left: 50%; top: 50%; width: 222%; translate: -50% -48.5%; overflow: visible; pointer-events: none; }
+.cz-arch { fill: none; stroke: url(#czg); stroke-width: 2; filter: drop-shadow(0 0 6px rgba(236,201,138,.35)); }
+.cz-arch.thin { stroke-width: 1; opacity: .5; }
+.cz-big { position: relative; z-index: 1; width: 100%; }
+.cz-big .cz-thumb { width: 100%; box-shadow: 0 30px 70px rgba(0,0,0,.8), 0 0 60px rgba(222,161,80,.22); transition: transform .5s var(--ease-out), box-shadow .5s; }
+.cz-big:hover .cz-thumb { transform: translateY(-5px); box-shadow: 0 36px 80px rgba(0,0,0,.8), 0 0 80px rgba(222,161,80,.32); }
+.cz-step {
+  position: absolute; top: 50%; translate: 0 -50%; z-index: 2; width: 36px; height: 60px;
+  font-family: var(--serif-en); font-size: 34px; line-height: 1; color: var(--gold); text-shadow: 0 0 10px rgba(0,0,0,.8);
+  transition: color .2s, opacity .2s;
+}
+.cz-step.prev { left: -46px; } .cz-step.next { right: -46px; }
+.cz-step:hover { color: var(--gold-hi); }
+.cz-step:disabled { opacity: .18; cursor: default; }
+.cz-dom {
+  position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; z-index: 1;
+  display: flex; flex-direction: column; align-items: center; gap: 5px; width: 172px; text-align: center;
+}
+.cz-dom .cz-dk { font-size: 10.5px; letter-spacing: .4em; color: var(--gold); text-shadow: 0 0 6px #0b080b; }
+.cz-dom b { font-size: 14.5px; font-weight: 600; letter-spacing: .08em; line-height: 1.45; color: #e7d9c2; transition: color .3s; text-shadow: 0 0 6px #0b080b, 0 0 12px #0b080b; }
+body.lang-en .cz-dom .cz-dk { font-family: var(--serif-en); letter-spacing: .26em; }
+body.lang-en .cz-dom b { font-family: var(--serif-en); letter-spacing: 0; font-size: 13.5px; }
+.cz-dom:hover .cz-medal { transform: translateY(-3px); box-shadow: inset 0 0 0 4px #140d14, inset 0 0 0 5px rgba(236,201,138,.6), 0 0 20px rgba(222,161,80,.35); }
+.cz-dom.on .cz-medal {
+  color: #fff1d2; border-color: var(--g3);
+  background: radial-gradient(circle at 50% 35%, #6b4530, #26161c 72%);
+  box-shadow: inset 0 0 0 4px #2a1a1e, inset 0 0 0 5px var(--g3), 0 0 30px rgba(236,201,138,.55);
+}
+.cz-dom.on b { color: var(--gold-hi); }
+.cz-title { text-align: center; margin-top: 40px; }
+.cz-eyebrow { font-size: 12px; letter-spacing: .32em; color: var(--gold); }
+body.lang-en .cz-eyebrow { font-family: var(--serif-en); }
+.cz-title h2 {
+  margin: 8px 0 2px; font-size: 40px; font-weight: 900; letter-spacing: .34em; text-indent: .34em;
+  background: linear-gradient(180deg, #fff0cf 10%, #ecc98a 45%, #b07434 95%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(222,161,80,.3));
+}
+body.lang-en .cz-title h2 { font-family: var(--serif-en); letter-spacing: .1em; text-indent: .1em; font-size: 34px; }
+.cz-alt { font-family: var(--serif-en); font-size: 13px; letter-spacing: .3em; color: var(--muted); text-transform: uppercase; }
+body.lang-en .cz-alt { font-family: var(--serif-zh); text-transform: none; }
+.cz-title .cz-div { width: min(320px, 70%); margin-top: 10px; }
+.cz-drive { margin: 10px 0 0; font-size: 16px; letter-spacing: .1em; color: var(--text); }
+.cz-drive b { margin-right: 12px; font-size: 11.5px; font-weight: 600; letter-spacing: .3em; color: var(--gold); }
+
+.cz-domain { max-width: 660px; margin: 34px auto 0; user-select: text; }
+.cz-dhead { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+.cz-domain h3 { margin: 6px 0 0; font-size: 21px; letter-spacing: .14em; color: var(--gold-hi); }
+body.lang-en .cz-domain h3 { font-family: var(--serif-en); letter-spacing: .02em; font-size: 19px; }
+.cz-domain p { margin: 0; font-size: 15px; line-height: 2; color: #ddd0c4; }
+.cz-kind { display: inline-block; padding: 1px 10px; font-size: 10.5px; letter-spacing: .2em; border: 1px solid currentColor; border-radius: 1px; }
+.cz-kind.k-traditional { color: var(--gold-hi); }
+.cz-kind.k-analogy { color: #c7a6e0; }
+.cz-kind.k-image { color: #a9c46f; }
+.cz-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 660px; margin: 26px auto 0; }
+.cz-side { padding: 18px 20px 20px; }
+.cz-side h4 { margin-top: 0 !important; }
+.cz-side h4 svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; flex: none; order: 0; }
+.cz-side h4::before { order: -1; }
+.cz-side div { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.cz-side span { padding: 4px 14px; font-size: 14px; letter-spacing: .12em; clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); }
+.cz-side.light span { color: #1a1015; background: linear-gradient(180deg, #f6dca4, #c88a45); }
+.cz-side.shadow h4 { color: #d58aa0; }
+.cz-side.shadow span { color: #f0d6de; background: linear-gradient(180deg, #8a4458, #4e2232); }
+.cz-states { max-width: 660px; margin: 26px auto 0; }
+.cz-states h4 { margin-top: 0 !important; }
+.cz-gauge { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); margin: 6px 0 0; }
+.cz-gauge::before { content: ''; position: absolute; left: 12.5%; right: 12.5%; top: 10px; height: 1px; background: linear-gradient(90deg, rgba(200,138,69,.2), rgba(236,201,138,.7), rgba(200,138,69,.2)); }
+.cz-gauge button { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 0 4px; font-size: 13px; letter-spacing: .2em; color: var(--muted); transition: color .25s; }
+.cz-gauge i {
+  width: 14px; height: 14px; rotate: 45deg; margin-top: 3px; background: #140d14; border: 1.5px solid var(--g2);
+  transition: background .3s, box-shadow .3s, scale .35s var(--ease-out);
+}
+.cz-gauge button:hover { color: var(--text); }
+.cz-gauge button[aria-checked="true"] { color: var(--gold-hi); font-weight: 700; }
+.cz-gauge button[aria-checked="true"] i { background: linear-gradient(135deg, var(--g3), var(--g1)); box-shadow: 0 0 14px rgba(242,199,126,.75); scale: 1.3; }
+body.lang-en .cz-gauge button { letter-spacing: .02em; font-size: 12px; font-family: var(--serif-en); }
+.cz-sttext { min-height: 3.8em; margin: 16px 0 0; text-align: center; font-size: 15px; line-height: 1.95; color: #ddd0c4; user-select: text; }
+.cz-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.cz-temple > .cz-note { max-width: 660px; margin: 20px auto 0; text-align: center; }
 
 /* 开启神秘之门 */
-.cz-gate { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; background: rgba(6,4,6,.92); cursor: pointer; }
+.cz-gate { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; background: rgba(6,4,6,.94); cursor: pointer; }
 .cz-gate i {
   width: 60vmin; aspect-ratio: 1; border-radius: 50%;
   background: radial-gradient(circle, rgba(255,236,190,.95) 0, rgba(236,201,138,.55) 18%, rgba(200,138,69,.18) 42%, transparent 70%);
@@ -29,210 +302,42 @@ body.lang-en .cz-tabs button { font-family: var(--serif-en); letter-spacing: .08
   font-size: 12px; letter-spacing: .2em; color: rgba(236,201,138,.5);
 }
 
-/* ── 天体仪 ── */
-.cz-astro {
-  display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; align-items: start;
-  max-width: 1240px; margin: 0 auto; padding: 4px 28px 0;
-}
-.cz-wheel { display: grid; place-items: center; position: sticky; top: 0; }
-.cz-svg { width: min(100%, calc(100vh - 110px - var(--top-safe)), 820px); height: auto; overflow: visible; }
-.cz-svg text { text-anchor: middle; dominant-baseline: central; font-family: var(--serif-zh); pointer-events: none; }
-.cz-chart { opacity: .22; pointer-events: none; }
-.cz-ring { fill: none; stroke: rgba(200,138,69,.38); stroke-width: 1.4; pointer-events: none; }
-.cz-ring.dash { stroke-dasharray: 3 9; stroke: rgba(200,138,69,.3); }
-.cz-ring.core { stroke: rgba(236,201,138,.7); stroke-width: 2; }
-.cz-ticks line { stroke: rgba(200,138,69,.45); stroke-width: 1.2; }
-.cz-naiwa { pointer-events: none; }
-.cz-node { cursor: pointer; outline: none; transition: opacity .35s; }
-.cz-node path { fill: rgba(22,16,26,.62); stroke: rgba(200,138,69,.32); stroke-width: 1.2; transition: fill .3s, stroke .3s; }
-.cz-node:hover path, .cz-node:focus-visible path { fill: rgba(200,138,69,.2); }
-.cz-decan text { font-size: 21px; font-weight: 700; font-family: var(--serif-en); }
-.cz-decan.s-wands text { fill: var(--fire); }
-.cz-decan.s-cups text { fill: var(--water); }
-.cz-decan.s-swords text { fill: var(--air); }
-.cz-decan.s-pentacles text { fill: var(--earth); }
-.cz-sign .g { font-size: 42px; fill: var(--gold-hi); }
-.cz-sign .n { font-size: 19px; fill: var(--muted); letter-spacing: .1em; }
-body.lang-en .cz-sign .n { font-family: var(--serif-en); font-size: 15px; letter-spacing: 0; }
-.cz-sign.e-fire .g { fill: #f0b07a; } .cz-sign.e-water .g { fill: #9cc6e6; }
-.cz-sign.e-air .g { fill: #dfe5ec; } .cz-sign.e-earth .g { fill: #bcd48f; }
-.cz-planet circle { fill: #1c1522; stroke: rgba(200,138,69,.6); stroke-width: 1.6; transition: fill .3s, stroke .3s; }
-.cz-planet:hover circle, .cz-planet:focus-visible circle { fill: #2e2130; }
-.cz-planet .g { font-size: 36px; fill: var(--gold-hi); }
-.cz-planet .n { font-size: 18px; fill: var(--muted); }
-body.lang-en .cz-planet .n { font-family: var(--serif-en); font-size: 15px; }
-.cz-node.on path { fill: rgba(236,201,138,.34); stroke: var(--gold-hi); stroke-width: 2.4; }
-.cz-node.on circle { fill: rgba(236,201,138,.3); stroke: var(--gold-hi); stroke-width: 3; }
-.cz-node.on text { fill: #fff6e2; }
-.cz-node.rel path { fill: rgba(200,138,69,.17); stroke: rgba(236,201,138,.6); }
-.cz-node.rel circle { stroke: var(--gold-hi); }
-.cz-node.dim { opacity: .34; }
-.cz-node.focus path, .cz-node.focus circle { stroke: var(--yellow); stroke-width: 3; animation: cz-pulse 2.4s ease-in-out infinite; }
-@keyframes cz-pulse { 50% { stroke-opacity: .35; } }
-.cz-trigon { fill: none; stroke-width: 2.4; stroke-linejoin: round; opacity: 0; transition: opacity .4s; pointer-events: none; }
-.cz-trigon.on { opacity: .85; }
-.cz-trigon.e-fire { stroke: var(--fire); } .cz-trigon.e-water { stroke: var(--water); }
-.cz-trigon.e-air { stroke: var(--air); } .cz-trigon.e-earth { stroke: var(--earth); }
-
-.cz-info { padding: 8px 0 20px; user-select: text; }
-.cz-els { display: flex; gap: 8px; margin-bottom: 18px; }
-.cz-el {
-  flex: 1; padding: 7px 0; border: 1px solid rgba(200,138,69,.35); border-radius: 3px;
-  font-size: 14px; letter-spacing: .2em; color: var(--muted); transition: color .25s, background .25s, border-color .25s;
-}
-.cz-el::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--c); vertical-align: 1px; }
-.cz-el.e-fire { --c: var(--fire); } .cz-el.e-water { --c: var(--water); } .cz-el.e-air { --c: var(--air); } .cz-el.e-earth { --c: var(--earth); }
-.cz-el:hover { color: var(--text); }
-.cz-el.on { color: var(--text); border-color: var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); }
-body.lang-en .cz-el { font-family: var(--serif-en); letter-spacing: .06em; font-size: 12.5px; }
-.cz-detail h3 { margin: 0 0 6px; font-size: 23px; font-weight: 900; letter-spacing: .14em; color: var(--gold-hi); }
-body.lang-en .cz-detail h3 { font-family: var(--serif-en); letter-spacing: .04em; font-size: 21px; }
-.cz-detail .glyph { margin-right: 10px; font-weight: 400; }
-.cz-detail .glyph.el { display: inline-block; width: 16px; height: 16px; border-radius: 50%; vertical-align: 1px; }
-.glyph.e-fire { background: var(--fire); } .glyph.e-water { background: var(--water); } .glyph.e-air { background: var(--air); } .glyph.e-earth { background: var(--earth); }
-.cz-meta { margin: 0 0 16px; font-size: 13px; line-height: 1.7; color: var(--muted); }
-.cz-detail h4, .cz-temple h4 {
-  margin: 18px 0 8px; font-size: 11.5px; font-weight: 600; letter-spacing: .3em; color: var(--gold);
-}
-.cz-detail h4 small { letter-spacing: .04em; color: #7d7068; font-weight: 400; }
-.cz-hint { margin: 6px 0; font-size: 14px; line-height: 1.8; color: var(--muted); }
-.cz-cards { display: grid; gap: 6px; }
-.cz-card {
-  display: flex; align-items: center; gap: 12px; width: 100%; padding: 6px; text-align: left;
-  border: 1px solid transparent; border-radius: 4px; transition: background .25s, border-color .25s;
-}
-.cz-card:hover { background: rgba(200,138,69,.1); border-color: rgba(200,138,69,.3); }
-.cz-card.focus { border-color: rgba(246,217,79,.55); }
-.cz-card .cz-thumb { width: 62px; flex: none; }
-.cz-card.sm .cz-thumb { width: 40px; }
-.cz-card span:last-child { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.cz-card b { font-size: 15px; letter-spacing: .1em; color: var(--text); }
-.cz-card.sm b { font-size: 13.5px; }
-.cz-card small { font-size: 12px; color: var(--muted); line-height: 1.5; }
-body.lang-en .cz-card b { font-family: var(--serif-en); letter-spacing: .02em; }
-.cz-go { margin: 10px 0 0 6px; }
-.cz-thumb {
-  position: relative; display: block; aspect-ratio: 2 / 3; border-radius: 3px; overflow: hidden; background: #0c0809;
-  box-shadow: 0 8px 18px rgba(0,0,0,.55);
-}
-.cz-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-
-/* ── 原型神殿 ── */
-.cz-temple { max-width: 980px; margin: 0 auto; padding: 0 24px; }
-.cz-strip {
-  display: flex; gap: 8px; overflow-x: auto; padding: 6px 4px 12px; margin: 0 -4px 6px;
-  scrollbar-width: thin; scrollbar-color: rgba(200,138,69,.35) transparent;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
-          mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
-}
-.cz-pick { flex: none; width: 46px; display: flex; flex-direction: column; align-items: center; gap: 4px; opacity: .55; transition: opacity .25s, transform .35s var(--ease-out); }
-.cz-pick:first-child { margin-left: 18px; } .cz-pick:last-child { margin-right: 18px; }
-.cz-pick small { font-family: var(--serif-en); font-size: 10px; color: var(--gold); letter-spacing: .1em; }
-.cz-pick .cz-thumb { width: 100%; }
-.cz-pick:hover { opacity: .9; }
-.cz-pick.on { opacity: 1; transform: translateY(-3px); }
-.cz-pick.on .cz-thumb { box-shadow: 0 0 0 2px var(--gold-hi), 0 0 18px var(--glow); }
-.cz-pick.focus .cz-thumb::after { content: ''; position: absolute; top: 4px; right: 4px; width: 7px; height: 7px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 6px var(--yellow); }
-
-.cz-hall {
-  display: grid; align-items: center; gap: 14px 22px;
-  grid-template-columns: 1fr auto 1fr;
-  grid-template-areas:
-    ".      astral  ."
-    "mythos altar   psyche"
-    "logos  altar   genesis"
-    ".      symbol  ."
-    "title  title   title";
-}
-.d-astral { grid-area: astral; } .d-mythos { grid-area: mythos; } .d-psyche { grid-area: psyche; }
-.d-logos { grid-area: logos; } .d-genesis { grid-area: genesis; } .d-symbol { grid-area: symbol; }
-.cz-dom {
-  display: flex; flex-direction: column; gap: 4px; max-width: 220px; padding: 10px 16px;
-  border: 1px solid rgba(200,138,69,.3); border-radius: 4px; background: rgba(22,16,26,.6);
-  text-align: center; transition: border-color .25s, background .25s, transform .35s var(--ease-out);
-}
-.d-astral, .d-symbol { justify-self: center; }
-.d-mythos, .d-logos { justify-self: end; }
-.d-psyche, .d-genesis { justify-self: start; }
-.cz-dom:hover { border-color: rgba(236,201,138,.6); transform: translateY(-2px); }
-.cz-dom.on { border-color: var(--gold-hi); background: rgba(200,138,69,.2); box-shadow: 0 0 22px rgba(222,161,80,.22); }
-.cz-dk { font-size: 11px; letter-spacing: .32em; color: var(--gold); }
-.cz-dom b { font-size: 15px; letter-spacing: .08em; color: var(--text); line-height: 1.45; }
-body.lang-en .cz-dk { font-family: var(--serif-en); letter-spacing: .2em; }
-body.lang-en .cz-dom b { font-family: var(--serif-en); letter-spacing: 0; font-size: 14px; }
-.cz-altar { grid-area: altar; position: relative; display: flex; align-items: center; justify-content: center; perspective: 1200px; }
-.cz-altar::before {
-  content: ''; position: absolute; width: 150%; aspect-ratio: 1; border-radius: 50%; pointer-events: none;
-  border: 1px solid rgba(200,138,69,.25);
-  background: radial-gradient(circle, rgba(222,161,80,.16), transparent 62%);
-}
-.cz-big { position: relative; width: clamp(170px, 24vw, 250px); }
-.cz-big .cz-thumb { width: 100%; box-shadow: 0 26px 60px rgba(0,0,0,.75), 0 0 50px rgba(222,161,80,.18); transition: transform .5s var(--ease-out); }
-.cz-big:hover .cz-thumb { transform: translateY(-4px); }
-.cz-step {
-  position: absolute; top: 50%; translate: 0 -50%; width: 34px; height: 54px; z-index: 1;
-  font-size: 30px; line-height: 1; color: var(--gold); transition: color .2s, opacity .2s;
-}
-.cz-step.prev { left: -44px; } .cz-step.next { right: -44px; }
-.cz-step:hover { color: var(--gold-hi); }
-.cz-step:disabled { opacity: .2; cursor: default; }
-.cz-title { grid-area: title; text-align: center; margin-top: 8px; }
-.cz-eyebrow { font-family: var(--serif-en); font-size: 12px; letter-spacing: .3em; color: var(--gold); }
-body:not(.lang-en) .cz-eyebrow { font-family: var(--serif-zh); }
-.cz-title h2 { margin: 6px 0 2px; font-size: 34px; font-weight: 900; letter-spacing: .3em; color: var(--gold-hi); text-shadow: 0 0 24px rgba(222,161,80,.3); }
-body.lang-en .cz-title h2 { font-family: var(--serif-en); letter-spacing: .08em; font-size: 30px; }
-.cz-alt { font-family: var(--serif-en); font-size: 14px; letter-spacing: .14em; color: var(--muted); }
-body.lang-en .cz-alt { font-family: var(--serif-zh); }
-.cz-drive { margin: 12px 0 0; font-size: 15px; color: var(--text); }
-.cz-drive b { margin-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: var(--gold); }
-
-.cz-domain {
-  margin: 24px auto 0; max-width: 640px; padding: 18px 22px; user-select: text;
-  border: 1px solid var(--line); border-radius: 4px; background: rgba(18,13,20,.6);
-}
-.cz-domain h3 { margin: 6px 0 8px; font-size: 19px; letter-spacing: .12em; color: var(--gold-hi); }
-body.lang-en .cz-domain h3 { font-family: var(--serif-en); letter-spacing: .02em; }
-.cz-domain p { margin: 0; font-size: 15px; line-height: 1.9; color: #ddd0c4; }
-.cz-kind { display: inline-block; padding: 1px 9px; border-radius: 9px; font-size: 11px; letter-spacing: .16em; border: 1px solid currentColor; }
-.cz-kind.k-traditional { color: var(--gold-hi); }
-.cz-kind.k-analogy { color: #c3a2dc; }
-.cz-kind.k-image { color: var(--iris); }
-.cz-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 640px; margin: 8px auto 0; }
-.cz-side div { display: flex; flex-wrap: wrap; gap: 6px; }
-.cz-side span { padding: 3px 12px; border-radius: 12px; font-size: 13.5px; letter-spacing: .08em; }
-.cz-side.light span { color: #1a1015; background: linear-gradient(180deg, #f2d496, #c88a45); }
-.cz-side.shadow span { color: #e9cfd8; background: rgba(117,54,68,.55); border: 1px solid rgba(213,138,160,.35); }
-.cz-states { max-width: 640px; margin: 4px auto 0; }
-.cz-stseg { width: 100%; }
-.cz-stseg button { flex: 1; padding: 8px 4px; font-size: 13px; letter-spacing: .16em; }
-body.lang-en .cz-stseg button { letter-spacing: .02em; font-size: 12px; }
-.cz-sttext { min-height: 3.6em; margin: 12px 0 0; font-size: 15px; line-height: 1.85; color: #ddd0c4; user-select: text; }
-.cz-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-.cz-temple > .cz-note { max-width: 640px; margin: 18px auto 0; text-align: center; }
-
 @media (max-width: 900px) {
-  .cz-astro { grid-template-columns: 1fr; padding: 0 14px; gap: 6px; }
+  .cz-astro { grid-template-columns: 1fr; padding: 0 14px; gap: 10px; }
   .cz-wheel { position: static; }
-  .cz-svg { width: min(100%, 560px); }
+  .cz-svg { width: min(100%, 580px); }
+  .cz-info { max-width: 560px; margin: 0 auto; width: 100%; }
 }
-@media (max-width: 700px) {
-  .cz-head { padding: calc(12px + var(--top-safe)) 60px 8px; justify-content: flex-start; padding-left: max(14px, var(--sa-l)); }
-  .cz-tabs button { padding: 7px 12px; font-size: 13px; letter-spacing: .1em; }
+/* 小屏：牌在上，六个节点排成网格，不画连线 */
+@media (max-width: 760px) {
+  .cz-head { padding: calc(10px + var(--top-safe)) 56px 0 14px; align-items: flex-start; }
+  .cz-tabs { gap: 8px; }
+  .cz-tabs .plate { --h: 34px; font-size: 12.5px; letter-spacing: .1em; padding: 0 18px; }
+  .cz-emblem { width: 24px; }
+  .cz-head > .cz-div { width: 100%; margin-top: 6px; }
   .cz-close { top: calc(10px + var(--top-safe)); right: max(12px, var(--sa-r)); }
-  .cz-temple { padding: 0 14px; }
-  .cz-hall {
-    grid-template-columns: 1fr 1fr; gap: 10px;
-    grid-template-areas: "altar altar" "title title" "astral mythos" "psyche logos" "genesis symbol";
-  }
-  .cz-dom { justify-self: stretch !important; max-width: none; padding: 9px 10px; }
-  .cz-dom b { font-size: 13.5px; }
-  .cz-big { width: 46vw; }
-  .cz-step.prev { left: -40px; } .cz-step.next { right: -40px; }
-  .cz-title { margin: 0 0 6px; }
-  .cz-title h2 { font-size: 27px; letter-spacing: .2em; }
-  .cz-domain { margin-top: 14px; padding: 14px 16px; }
-  .cz-sides { grid-template-columns: 1fr; gap: 0; }
+  /* 神殿拆成一列：牌 → 名称 → 六个节点（三列网格） → 面板 */
+  .cz-temple { padding: 0 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 6px; }
+  .cz-temple > * { grid-column: 1 / -1; order: 5; }
+  .cz-strip { order: 0; }
+  .cz-hall { display: contents; }
+  .cz-rays { display: none; }
+  .cz-altar { order: 1; position: relative; left: auto; top: auto; translate: none; grid-column: 1 / -1; width: 52vw; margin: 40px auto 30px; }
+  .cz-title { order: 2; }
+  .cz-dom { order: 3; grid-column: auto; position: static; translate: none; width: auto; gap: 4px; margin-top: 18px; }
+  .cz-dom .cz-medal { width: 50px; }
+  .cz-dom b { font-size: 13px; }
+  .cz-dom .cz-dk { letter-spacing: .3em; }
+  .cz-step.prev { left: -42px; } .cz-step.next { right: -42px; }
+  .cz-title { margin-top: 10px; }
+  .cz-title h2 { font-size: 30px; letter-spacing: .24em; text-indent: .24em; }
+  .cz-domain { margin-top: 26px; }
+  .cz-panel { padding: 20px 18px 18px; }
+  .cz-sides { grid-template-columns: 1fr; gap: 18px; }
+  .cz-domain, .cz-sides, .cz-states { width: 100%; }
+  .cz-el svg { width: 44px; height: 44px; padding: 11px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cz-node.focus path, .cz-node.focus circle { animation: none; }
+  .cz-node.focus path, .cz-node.focus .o { animation: none; }
+  .cz-sky, .cz-spin { animation: none; }
 }
