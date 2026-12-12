@@ -2,6 +2,7 @@
 //   · 牌：ID 唯一且格式正确、中英文字段齐全、牌面图片存在
 //   · 光效：只能引用存在的牌
 //   · 牌阵：ID 唯一、位置 ID 与格位不重复、中英文齐全
+//   · 原型（天体仪 / 原型神殿）：22 张大牌各一条、字段齐全；36 个旬从小牌对应里解析，无遗漏或重复
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -84,8 +85,42 @@ for (const s of spreads) {
 }
 for (const need of ['daily', 'one', 'three', 'five']) if (!sIds.has(need)) err(`缺少牌阵 ${need}（代码里直接用到）`);
 
+/* ── 原型神殿 ── */
+const { archetypes } = read('data/archetypes.json');
+const majors = cards.filter((c) => c.arcana === 'major').map((c) => c.id);
+const aCards = new Set(), aIds = new Set();
+for (const a of archetypes) {
+  const w = a.id || '(无 ID)';
+  if (!/^arc_[a-z_]+$/.test(a.id || '')) err(`${w}：原型 ID 应为 arc_ 加小写英文`);
+  if (aIds.has(a.id)) err(`${w}：原型 ID 重复`);
+  aIds.add(a.id);
+  if (!majors.includes(a.card)) err(`${w}：card ${a.card} 不是大牌`);
+  if (aCards.has(a.card)) err(`${w}：${a.card} 有两条原型`);
+  aCards.add(a.card);
+  zhen(a.name, `${w}.name`); zhen(a.drive, `${w}.drive`);
+  for (const k of ['light', 'shadow']) if (!a[k]?.zh?.length || a[k].zh.length !== a[k].en?.length) err(`${w}.${k}：中英文数量不一致或为空`);
+  for (const k of ['lack', 'balance', 'excess', 'blocked']) zhen(a.states?.[k], `${w}.states.${k}`);
+  const KIND = { astral: 'traditional', mythos: 'analogy', psyche: 'analogy', logos: 'analogy', genesis: 'analogy', symbol: 'image' };
+  for (const [k, kind] of Object.entries(KIND)) {
+    const d = a.domains?.[k];
+    if (!d) { err(`${w}.domains.${k}：缺少`); continue; }
+    if (d.kind !== kind) err(`${w}.domains.${k}：kind 应为 ${kind}`);
+    zhen(d.title, `${w}.domains.${k}.title`); zhen(d.text, `${w}.domains.${k}.text`);
+  }
+}
+for (const id of majors) if (!aCards.has(id)) err(`${id}：缺少原型`);
+const decans = new Set();
+for (const c of cards.filter((x) => x.arcana === 'minor' && x.rank >= 2 && x.rank <= 10)) {
+  const m = c.astro?.zh?.match(/^(白羊|金牛|双子|巨蟹|狮子|处女|天秤|天蝎|射手|摩羯|水瓶|双鱼)座第([一二三])旬 · (太阳|月亮|水星|金星|火星|木星|土星)（/);
+  if (!m) { err(`${c.id}.astro：天体仪解析不出旬（应为「白羊座第一旬 · 火星（0–10°）」这类）`); continue; }
+  const k = m[1] + m[2];
+  if (decans.has(k)) err(`${c.id}：${m[1]}座第${m[2]}旬重复`);
+  decans.add(k);
+}
+if (decans.size !== 36) err(`天体仪：36 个旬只解析出 ${decans.size} 个`);
+
 if (errors.length) {
   console.error(`数据校验失败（${errors.length} 项）：\n  - ${errors.join('\n  - ')}`);
   process.exit(1);
 }
-console.log(`数据校验通过：${cards.length} 张牌，${spreads.length} 个牌阵`);
+console.log(`数据校验通过：${cards.length} 张牌，${spreads.length} 个牌阵，${archetypes.length} 个原型，${decans.size} 个旬`);

@@ -482,6 +482,7 @@ body.picking { touch-action: none; }                       /* 选牌时手指滑
 .m-lore p { font-size: 13.5px; line-height: 1.85; color: #bfb2a6; }
 .m-astro { margin-top: 8px !important; font-size: 12.5px !important; color: var(--gold-hi) !important; letter-spacing: .06em; }
 .m-astro b { margin-right: 10px; font-weight: 400; font-size: 11px; letter-spacing: .2em; color: var(--gold); }
+.m-temple { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .r-advice { margin: 6px 0 0; font-size: 13px; line-height: 1.7; color: #cdbfa8; }
 .r-advice b { margin-right: 8px; font-weight: 400; font-size: 11px; letter-spacing: .2em; color: var(--gold); }
 body.lang-en .m-facets dt, body.lang-en .r-advice b, body.lang-en .m-astro b { letter-spacing: .1em; }

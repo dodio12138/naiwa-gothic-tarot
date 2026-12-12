@@ -1,0 +1,491 @@
+// 天体仪 + 原型神殿（设计稿 docs/design-cosmos.md 第 4、6、8 节，V1）
+//   天体仪：外环 36 旬（小牌 2～10）、中环 12 星座、内环古典七曜、中心奶蛙；元素层可切换。
+//           对应采用黄金黎明体系，数据直接取自 data/cards.json 的 astro 字段，是象征性星图，不是天文观测。
+//   原型神殿：22 张大牌的原创原型（data/archetypes.json）：六个知识节点、光明面 / 阴影面、四种表达状态。
+//           原型描述处境里的行为模式，不是人格测评；类比节点标明是类比。
+import { gsap } from 'gsap';
+import CARDS_DATA from '../data/cards.json';
+import ARCH_DATA from '../data/archetypes.json';
+import { artSrc } from './cards.js';
+import { getLang, titleCase } from './i18n.js';
+import './cosmos.css';
+
+const RAW = CARDS_DATA.cards;
+const BY_ID = Object.fromEntries(RAW.map((c) => [c.id, c]));
+const MAJORS = RAW.filter((c) => c.arcana === 'major');
+const ARCH = Object.fromEntries(ARCH_DATA.archetypes.map((a) => [a.card, a]));
+const UI = (f) => `${import.meta.env.BASE_URL}ui/${f}`;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ════════ 对应表（黄金黎明） ════════ */
+const PLANETS = [   // 迦勒底序
+  { key: 'saturn', g: '♄', zh: '土星', en: 'Saturn', card: 'major_21' },
+  { key: 'jupiter', g: '♃', zh: '木星', en: 'Jupiter', card: 'major_10' },
+  { key: 'mars', g: '♂', zh: '火星', en: 'Mars', card: 'major_16' },
+  { key: 'sun', g: '☉', zh: '太阳', en: 'The Sun', card: 'major_19' },
+  { key: 'venus', g: '♀', zh: '金星', en: 'Venus', card: 'major_03' },
+  { key: 'mercury', g: '☿', zh: '水星', en: 'Mercury', card: 'major_01' },
+  { key: 'moon', g: '☽', zh: '月亮', en: 'The Moon', card: 'major_02' },
+];
+const SIGNS = [
+  ['aries', '♈', '白羊', 'Aries', 'fire', 'major_04', 'mars'],
+  ['taurus', '♉', '金牛', 'Taurus', 'earth', 'major_05', 'venus'],
+  ['gemini', '♊', '双子', 'Gemini', 'air', 'major_06', 'mercury'],
+  ['cancer', '♋', '巨蟹', 'Cancer', 'water', 'major_07', 'moon'],
+  ['leo', '♌', '狮子', 'Leo', 'fire', 'major_08', 'sun'],
+  ['virgo', '♍', '处女', 'Virgo', 'earth', 'major_09', 'mercury'],
+  ['libra', '♎', '天秤', 'Libra', 'air', 'major_11', 'venus'],
+  ['scorpio', '♏', '天蝎', 'Scorpio', 'water', 'major_13', 'mars'],
+  ['sagittarius', '♐', '射手', 'Sagittarius', 'fire', 'major_14', 'jupiter'],
+  ['capricorn', '♑', '摩羯', 'Capricorn', 'earth', 'major_15', 'saturn'],
+  ['aquarius', '♒', '水瓶', 'Aquarius', 'air', 'major_17', 'saturn'],
+  ['pisces', '♓', '双鱼', 'Pisces', 'water', 'major_18', 'jupiter'],
+].map(([key, g, zh, en, el, card, ruler], i) => ({ key, g, zh, en, el, card, ruler, i }));
+const ELEMENTS = [
+  { key: 'fire', zh: '火', en: 'Fire', suit: 'wands', card: 'major_20' },
+  { key: 'water', zh: '水', en: 'Water', suit: 'cups', card: 'major_12' },
+  { key: 'air', zh: '风', en: 'Air', suit: 'swords', card: 'major_00' },
+  { key: 'earth', zh: '土', en: 'Earth', suit: 'pentacles', card: 'major_21', secondary: true },
+];
+const SIGN = Object.fromEntries(SIGNS.map((s) => [s.key, s]));
+const PLANET = Object.fromEntries(PLANETS.map((p) => [p.key, p]));
+const ELEMENT = Object.fromEntries(ELEMENTS.map((e) => [e.key, e]));
+
+// 36 旬：从小牌 2～10 的 astro（如「白羊座第一旬 · 火星（0–10°）」）解析，按黄经排好
+const NTH = { 一: 0, 二: 1, 三: 2 };
+const DECANS = RAW.filter((c) => c.arcana === 'minor' && c.rank >= 2 && c.rank <= 10).map((c) => {
+  const m = c.astro.zh.match(/^(.+?)座第([一二三])旬 · (.+?)（/);
+  if (!m) throw new Error(`旬解析失败：${c.id}`);
+  const sign = SIGNS.find((s) => s.zh === m[1]);
+  const planet = PLANETS.find((p) => p.zh === m[3]);
+  return { key: c.id, card: c.id, sign: sign.key, n: NTH[m[2]], planet: planet.key, i: sign.i * 3 + NTH[m[2]] };
+}).sort((a, b) => a.i - b.i);
+const DECAN = Object.fromEntries(DECANS.map((d) => [d.key, d]));
+
+// 小牌原型名（设计稿 5.1 / 5.2；只有名称，动力与光影面待 V2 补全）
+const MINOR_ARCH = {
+  wands: ['创始者|The Initiator', '规划者|The Planner', '开拓者|The Pioneer', '建设者|The Builder', '竞争者|The Competitor', '胜利者|The Victor', '捍卫者|The Defender', '奔赴者|The Swift', '守卫者|The Guardian', '负重者|The Burdened', '冒险家|The Adventurer', '先锋|The Vanguard', '激励者|The Inspirer', '领袖|The Leader'],
+  cups: ['感受者|The Feeler', '联结者|The Connector', '庆祝者|The Celebrant', '沉思者|The Contemplative', '失落者|The Mourner', '怀旧者|The Nostalgic', '幻想者|The Dreamer of Dreams', '离去者|The Departing', '满足者|The Contented', '归属者|The Kindred', '诗人|The Poet', '浪漫主义者|The Romantic', '共情者|The Empath', '调停者|The Mediator'],
+  swords: ['洞察者|The Seer', '犹豫者|The Hesitant', '心碎者|The Heartbroken', '休憩者|The Resting', '争胜者|The Contender', '渡行者|The Crosser', '策略家|The Schemer', '受困者|The Captive', '忧虑者|The Worrier', '崩溃者|The Fallen', '调查者|The Investigator', '辩论者|The Debater', '洞察者|The Discerner', '战略家|The Strategist'],
+  pentacles: ['播种者|The Sower', '协调者|The Balancer', '工匠|The Craftsman', '守财者|The Keeper', '流亡者|The Exile', '施予者|The Giver', '耕耘者|The Cultivator', '学徒|The Apprentice', '自足者|The Self-Sufficient', '继承者|The Heir', '求学者|The Scholar', '实干家|The Doer', '滋养者|The Nurturer', '管理者|The Steward'],
+};
+
+/* ════════ 文案 ════════ */
+const TXT = {
+  zh: {
+    astro: '天体仪', temple: '原型神殿', close: '关闭',
+    astroHint: '点一个星座、行星或旬，看它对应哪张牌',
+    astroNote: '黄金黎明体系的象征对应，不是天文观测；不同流派的对应会有出入。',
+    elements: '元素', fire: '火', water: '水', air: '风', earth: '土',
+    sign: (s) => `${s}座`, ruler: '守护星', range: (a, b) => `黄道 ${a}–${b}°`,
+    elementOf: (e) => `${e}象星座`, rules: '守护', decansOf: '三个旬', decansRuled: '它主管的旬',
+    nth: ['第一旬', '第二旬', '第三旬'], decan: '旬',
+    planets: '古典七曜', suit: { wands: '权杖', cups: '圣杯', swords: '宝剑', pentacles: '星币' },
+    elSigns: '星座', elSuit: '花色', elCourt: '元素之根与宫廷牌', secondary: '（次要对应：世界的主要对应是土星）',
+    majorOf: '对应大牌', toTemple: '进入原型神殿', viewCard: '查看牌义', archOf: '原型',
+    pickCard: '选择一张大牌', drive: '核心动力', light: '光明面', shadow: '阴影面',
+    states: '表达状态', stateKeys: { lack: '不足', balance: '适度', excess: '过度', blocked: '受阻' },
+    templeNote: '原型名称与光影面是奶蛙项目的原创设计，描述处境里的行为模式，不是人格测评，也不以抽到的牌推断你是怎样的人。',
+    kinds: { traditional: '传统对应', analogy: '原创类比', image: '牌面意象' },
+    domains: { astral: '天体', mythos: '神话', psyche: '心理', logos: '哲学', genesis: '规律', symbol: '符号' },
+    toAstro: '在天体仪中看', prev: '上一张', next: '下一张', drawn: '本次抽到',
+    gateSkip: '点击跳过',
+  },
+  en: {
+    astro: 'Astrolabe', temple: 'Temple of Archetypes', close: 'Close',
+    astroHint: 'Tap a sign, planet or decan to see its card',
+    astroNote: 'Symbolic correspondences of the Golden Dawn — not astronomical observation. Traditions differ.',
+    elements: 'Elements', fire: 'Fire', water: 'Water', air: 'Air', earth: 'Earth',
+    sign: (s) => s, ruler: 'Ruler', range: (a, b) => `${a}–${b}° of the zodiac`,
+    elementOf: (e) => `${e} sign`, rules: 'Rules', decansOf: 'Its three decans', decansRuled: 'Decans it rules',
+    nth: ['1st decan', '2nd decan', '3rd decan'], decan: 'decan',
+    planets: 'The seven classical planets', suit: { wands: 'Wands', cups: 'Cups', swords: 'Swords', pentacles: 'Pentacles' },
+    elSigns: 'Signs', elSuit: 'Suit', elCourt: 'Root and court cards', secondary: '(secondary — the World is mainly Saturn)',
+    majorOf: 'Major Arcana', toTemple: 'Enter the Temple', viewCard: 'Card meaning', archOf: 'Archetype',
+    pickCard: 'Choose a Major Arcana card', drive: 'Core drive', light: 'Light', shadow: 'Shadow',
+    states: 'Expression', stateKeys: { lack: 'Deficient', balance: 'Balanced', excess: 'Excessive', blocked: 'Blocked' },
+    templeNote: "Archetype names and their light and shadow are Naiwa's own design. They describe patterns of behaviour in a situation — not a personality test, and a drawn card says nothing about who you are.",
+    kinds: { traditional: 'Traditional', analogy: 'Original analogy', image: 'Card imagery' },
+    domains: { astral: 'Astral', mythos: 'Mythos', psyche: 'Psyche', logos: 'Logos', genesis: 'Genesis', symbol: 'Symbol' },
+    toAstro: 'View on the Astrolabe', prev: 'Previous', next: 'Next', drawn: 'Drawn this time',
+    gateSkip: 'Tap to skip',
+  },
+};
+const en = () => getLang() === 'en';
+const tx = (k) => TXT[en() ? 'en' : 'zh'][k];
+const L = (o) => (o ? o[en() ? 'en' : 'zh'] : '');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const cardName = (id) => { const c = BY_ID[id]; return en() ? titleCase(c.name.en) : c.name.zh; };
+const minorArch = (id) => {
+  const c = BY_ID[id]; const s = MINOR_ARCH[c.suit][c.rank - 1].split('|');
+  return en() ? s[1] : s[0];
+};
+const archName = (id) => (ARCH[id] ? L(ARCH[id].name) : (BY_ID[id].arcana === 'minor' ? minorArch(id) : ''));
+const nameOf = (o) => (en() ? o.en : o.zh);
+
+/* ════════ 天体仪几何 ════════ */
+// 黄经 0°（白羊 0°）在左侧，逆时针增加（传统星盘画法）；SVG 的 y 轴朝下
+const R = { dOut: 480, dIn: 418, sOut: 418, sIn: 326, orbit: 236, core: 112 };
+const pt = (lon, r) => { const a = (lon * Math.PI) / 180; return [-r * Math.cos(a), r * Math.sin(a)]; };
+const f = (n) => n.toFixed(1);
+function seg(l1, l2, r1, r2) {
+  const [a, b] = pt(l1, r2), [c, d] = pt(l2, r2), [e, g] = pt(l2, r1), [h, k] = pt(l1, r1);
+  return `M${f(a)} ${f(b)}A${r2} ${r2} 0 0 0 ${f(c)} ${f(d)}L${f(e)} ${f(g)}A${r1} ${r1} 0 0 1 ${f(h)} ${f(k)}Z`;
+}
+const planetPos = (i) => { const a = (-90 + (i * 360) / 7) * Math.PI / 180; return [Math.cos(a) * R.orbit, Math.sin(a) * R.orbit]; };
+
+function astroSVG() {
+  const decans = DECANS.map((d) => {
+    const l = d.i * 10, c = BY_ID[d.card];
+    const [x, y] = pt(l + 5, (R.dOut + R.dIn) / 2);
+    return `<g class="cz-node cz-decan s-${c.suit}" data-type="decan" data-key="${d.key}" tabindex="0" role="button" aria-label="${esc(cardName(d.card))}">
+      <path d="${seg(l, l + 10, R.dIn, R.dOut)}"/><text x="${f(x)}" y="${f(y)}">${c.rank}</text></g>`;
+  }).join('');
+  const signs = SIGNS.map((s) => {
+    const l = s.i * 30;
+    const [x, y] = pt(l + 15, (R.sIn + R.sOut) / 2);
+    return `<g class="cz-node cz-sign e-${s.el}" data-type="sign" data-key="${s.key}" tabindex="0" role="button" aria-label="${esc(tx('sign')(nameOf(s)))}">
+      <path d="${seg(l, l + 30, R.sIn, R.sOut)}"/>
+      <text class="g" x="${f(x)}" y="${f(y - 14)}">${s.g}&#xFE0E;</text><text class="n" x="${f(x)}" y="${f(y + 22)}">${esc(nameOf(s))}</text></g>`;
+  }).join('');
+  const trigons = ELEMENTS.map((e) => {
+    const ps = SIGNS.filter((s) => s.el === e.key).map((s) => pt(s.i * 30 + 15, R.sIn - 6).map(f).join(' '));
+    return `<polygon class="cz-trigon e-${e.key}" data-el="${e.key}" points="${ps.join(' ')}"/>`;
+  }).join('');
+  const planets = PLANETS.map((p, i) => {
+    const [x, y] = planetPos(i);
+    return `<g class="cz-node cz-planet" data-type="planet" data-key="${p.key}" tabindex="0" role="button" aria-label="${esc(nameOf(p))}" transform="translate(${f(x)} ${f(y)})">
+      <circle r="36"/><text class="g" y="2">${p.g}&#xFE0E;</text><text class="n" y="58">${esc(nameOf(p))}</text></g>`;
+  }).join('');
+  const ticks = Array.from({ length: 72 }, (_, i) => {
+    const [a, b] = pt(i * 5, R.dOut), [c, d] = pt(i * 5, R.dOut + (i % 2 ? 6 : 12));
+    return `<line x1="${f(a)}" y1="${f(b)}" x2="${f(c)}" y2="${f(d)}"/>`;
+  }).join('');
+  return `
+  <svg class="cz-svg" viewBox="-512 -512 1024 1024" role="group" aria-label="${esc(tx('astro'))}">
+    <defs><clipPath id="cz-core"><circle r="${R.core - 8}"/></clipPath>
+      <radialGradient id="cz-glow"><stop offset="0" stop-color="#ecc98a" stop-opacity=".35"/><stop offset="1" stop-color="#ecc98a" stop-opacity="0"/></radialGradient></defs>
+    <image href="${UI('starchart.webp')}" x="-470" y="-470" width="940" height="940" class="cz-chart"/>
+    <g class="cz-ring cz-ticks">${ticks}</g>
+    <circle class="cz-ring" r="${R.dOut}"/><circle class="cz-ring" r="${R.dIn}"/><circle class="cz-ring" r="${R.sIn}"/>
+    <circle class="cz-ring dash" r="${R.orbit}"/>
+    <g class="cz-decans">${decans}</g>
+    <g class="cz-signs">${signs}</g>
+    <g class="cz-trigons">${trigons}</g>
+    <g class="cz-planets">${planets}</g>
+    <circle r="${R.core + 30}" fill="url(#cz-glow)"/>
+    <circle class="cz-ring core" r="${R.core}"/>
+    <image href="${UI('naidan-avatar.webp')}" x="${-R.core + 8}" y="${-R.core + 8}" width="${(R.core - 8) * 2}" height="${(R.core - 8) * 2}" clip-path="url(#cz-core)" class="cz-naiwa"/>
+  </svg>`;
+}
+
+/* ════════ DOM ════════ */
+let root, deps, state = { view: 'astro', sel: null, el: null, card: 'major_00', domain: 'astral', st: 'balance', focus: new Set() };
+let gateTl = null;
+const $ = (s) => root.querySelector(s);
+
+const thumb = (id, extra = '') => `<span class="cz-thumb ${extra}"><img src="${artSrc(id)}" alt="" loading="lazy"><img src="${UI('frame-sm.webp')}" alt="" loading="lazy"></span>`;
+const cardBtn = (id, small = false) => `
+  <button class="cz-card ${small ? 'sm' : ''} ${state.focus.has(id) ? 'focus' : ''}" type="button" data-card="${id}">
+    ${thumb(id)}<span><b>${esc(cardName(id))}</b><small>${esc(archName(id))}</small></span></button>`;
+
+function build() {
+  root = document.createElement('section');
+  root.id = 'cosmos';
+  root.hidden = true;
+  root.setAttribute('role', 'dialog');
+  root.setAttribute('aria-modal', 'true');
+  document.body.appendChild(root);
+  root.addEventListener('click', onClick);
+  root.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.cz-node')) { e.preventDefault(); onClick(e); }
+    if (state.view === 'temple' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.target.closest('input')) step(e.key === 'ArrowLeft' ? -1 : 1);
+  });
+}
+
+function render() {
+  root.innerHTML = `
+    <header class="cz-head">
+      <div class="seg cz-tabs" role="tablist">
+        <button type="button" role="tab" data-view="astro" aria-selected="${state.view === 'astro'}">${tx('astro')}</button>
+        <button type="button" role="tab" data-view="temple" aria-selected="${state.view === 'temple'}">${tx('temple')}</button>
+      </div>
+      <button class="plate sm icon cz-close" type="button" data-close aria-label="${tx('close')}">✕</button>
+    </header>
+    <div class="cz-body">${state.view === 'astro' ? astroHTML() : templeHTML()}</div>`;
+  if (state.view === 'astro') paintAstro();
+}
+
+/* ── 天体仪 ── */
+function astroHTML() {
+  return `
+    <div class="cz-astro">
+      <div class="cz-wheel">${astroSVG()}</div>
+      <aside class="cz-info">
+        <div class="cz-els" role="group" aria-label="${tx('elements')}">
+          ${ELEMENTS.map((e) => `<button type="button" class="cz-el e-${e.key}" data-type="element" data-key="${e.key}">${tx(e.key)}</button>`).join('')}
+        </div>
+        <div class="cz-detail" aria-live="polite">${infoHTML()}</div>
+        <p class="cz-note">${tx('astroNote')}</p>
+      </aside>
+    </div>`;
+}
+
+function infoHTML() {
+  const s = state.sel;
+  if (!s) {
+    const focus = [...state.focus];
+    return `<p class="cz-hint">${tx('astroHint')}</p>
+      ${focus.length ? `<h4>${tx('drawn')}</h4><div class="cz-cards">${focus.map((id) => cardBtn(id, true)).join('')}</div>` : ''}`;
+  }
+  if (s.type === 'sign') {
+    const g = SIGN[s.key], p = PLANET[g.ruler];
+    return `<h3><span class="glyph">${g.g}&#xFE0E;</span>${esc(tx('sign')(nameOf(g)))}</h3>
+      <p class="cz-meta">${tx('elementOf')(tx(g.el))} · ${tx('ruler')} ${p.g}&#xFE0E; ${esc(nameOf(p))} · ${tx('range')(g.i * 30, g.i * 30 + 30)}</p>
+      <h4>${tx('majorOf')}</h4>${cardBtn(g.card)}${templeBtn(g.card)}
+      <h4>${tx('decansOf')}</h4><div class="cz-cards">${DECANS.filter((d) => d.sign === g.key).map((d) => decanRow(d)).join('')}</div>`;
+  }
+  if (s.type === 'planet') {
+    const p = PLANET[s.key];
+    const ruled = SIGNS.filter((g) => g.ruler === p.key);
+    return `<h3><span class="glyph">${p.g}&#xFE0E;</span>${esc(nameOf(p))}</h3>
+      <p class="cz-meta">${tx('planets')} · ${tx('rules')} ${ruled.map((g) => `${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}`).join('、')}</p>
+      <h4>${tx('majorOf')}</h4>${cardBtn(p.card)}${templeBtn(p.card)}
+      <h4>${tx('decansRuled')}</h4><div class="cz-cards">${DECANS.filter((d) => d.planet === p.key).map((d) => decanRow(d)).join('')}</div>`;
+  }
+  if (s.type === 'element') {
+    const e = ELEMENT[s.key];
+    const suit = RAW.filter((c) => c.suit === e.suit && (c.rank === 1 || c.rank > 10)).map((c) => c.id);
+    return `<h3><span class="glyph el e-${e.key}"></span>${tx(e.key)}</h3>
+      <p class="cz-meta">${tx('elSigns')} ${SIGNS.filter((g) => g.el === e.key).map((g) => `${g.g}&#xFE0E; ${esc(tx('sign')(nameOf(g)))}`).join('、')} · ${tx('elSuit')} ${tx('suit')[e.suit]}</p>
+      <h4>${tx('majorOf')}${e.secondary ? ` <small>${tx('secondary')}</small>` : ''}</h4>${cardBtn(e.card)}${templeBtn(e.card)}
+      <h4>${tx('elCourt')}</h4><div class="cz-cards">${suit.map((id) => cardBtn(id, true)).join('')}</div>`;
+  }
+  const d = DECAN[s.key], g = SIGN[d.sign], p = PLANET[d.planet];
+  return `<h3><span class="glyph">${g.g}&#xFE0E;</span>${esc(tx('sign')(nameOf(g)))} · ${tx('nth')[d.n]}</h3>
+    <p class="cz-meta">${p.g}&#xFE0E; ${esc(nameOf(p))} · ${tx('range')(d.i * 10, d.i * 10 + 10)}</p>
+    ${cardBtn(d.card)}
+    <h4>${tx('majorOf')}</h4><div class="cz-cards">${cardBtn(g.card, true)}${cardBtn(p.card, true)}</div>`;
+}
+const decanRow = (d) => cardBtn(d.card, true).replace('<small>', `<small>${tx('nth')[d.n]} · ${PLANET[d.planet].g}&#xFE0E; ${esc(nameOf(PLANET[d.planet]))} · `);
+const templeBtn = (id) => (ARCH[id] ? `<button class="plate sm cz-go" type="button" data-temple="${id}">${tx('toTemple')} ›</button>` : '');
+
+// 选中 / 元素层 / 本次抽到的牌 → SVG 上的高亮
+function paintAstro() {
+  const s = state.sel;
+  root.querySelectorAll('.cz-node').forEach((n) => {
+    const { type, key } = n.dataset;
+    const on = s && s.type === type && s.key === key;
+    let rel = false;
+    if (s && !on) {
+      if (s.type === 'sign') rel = (type === 'decan' && DECAN[key].sign === s.key) || (type === 'planet' && SIGN[s.key].ruler === key);
+      if (s.type === 'planet') rel = (type === 'decan' && DECAN[key].planet === s.key) || (type === 'sign' && SIGN[key].ruler === s.key);
+      if (s.type === 'decan') rel = (type === 'sign' && DECAN[s.key].sign === key) || (type === 'planet' && DECAN[s.key].planet === key);
+      if (s.type === 'element') rel = (type === 'sign' && SIGN[key].el === s.key) || (type === 'decan' && SIGN[DECAN[key].sign].el === s.key);
+    }
+    const card = type === 'decan' ? key : (type === 'sign' ? SIGN[key] : PLANET[key]).card;
+    n.classList.toggle('on', !!on);
+    n.classList.toggle('rel', rel);
+    n.classList.toggle('dim', !!s && !on && !rel);
+    n.classList.toggle('focus', state.focus.has(card));
+  });
+  root.querySelectorAll('.cz-trigon').forEach((p) => p.classList.toggle('on', s?.type === 'element' && s.key === p.dataset.el));
+  root.querySelectorAll('.cz-el').forEach((b) => b.classList.toggle('on', s?.type === 'element' && s.key === b.dataset.key));
+}
+
+function select(type, key) {
+  state.sel = state.sel && state.sel.type === type && state.sel.key === key ? null : { type, key };
+  deps?.audio?.click();
+  const box = $('.cz-detail');
+  box.innerHTML = infoHTML();
+  paintAstro();
+  if (!reduced) gsap.fromTo(box.children, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power3.out', stagger: 0.03 });
+  if (innerWidth < 900 && state.sel) box.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+}
+
+// 一张牌在天体仪上的位置
+function nodeOfCard(id) {
+  if (DECAN[id]) return { type: 'decan', key: id };
+  const s = SIGNS.find((g) => g.card === id); if (s) return { type: 'sign', key: s.key };
+  const p = PLANETS.find((x) => x.card === id); if (p) return { type: 'planet', key: p.key };
+  const e = ELEMENTS.find((x) => x.card === id && !x.secondary); if (e) return { type: 'element', key: e.key };
+  const c = BY_ID[id];
+  if (c?.arcana === 'minor') return { type: 'element', key: ELEMENTS.find((x) => x.suit === c.suit).key };
+  return null;
+}
+
+/* ── 原型神殿 ── */
+const DOMAIN_KEYS = ['astral', 'mythos', 'psyche', 'logos', 'genesis', 'symbol'];
+function templeHTML() {
+  const a = ARCH[state.card], c = BY_ID[state.card];
+  const i = MAJORS.indexOf(c);
+  const T = TXT[en() ? 'en' : 'zh'];
+  return `
+    <div class="cz-temple">
+      <nav class="cz-strip" aria-label="${tx('pickCard')}">
+        ${MAJORS.map((m) => `<button type="button" class="cz-pick ${m.id === state.card ? 'on' : ''} ${state.focus.has(m.id) ? 'focus' : ''}" data-pick="${m.id}" aria-label="${esc(cardName(m.id))}" ${m.id === state.card ? 'aria-current="true"' : ''}>${thumb(m.id)}<small>${m.num}</small></button>`).join('')}
+      </nav>
+      <div class="cz-hall">
+        ${DOMAIN_KEYS.map((k) => {
+          const d = a.domains[k];
+          return `<button type="button" class="cz-dom d-${k} ${state.domain === k ? 'on' : ''}" data-domain="${k}" aria-pressed="${state.domain === k}">
+            <span class="cz-dk">${T.domains[k]}</span><b>${esc(L(d.title))}</b></button>`;
+        }).join('')}
+        <div class="cz-altar">
+          <button type="button" class="cz-step prev" data-step="-1" aria-label="${tx('prev')}" ${i === 0 ? 'disabled' : ''}>‹</button>
+          <button type="button" class="cz-big" data-card="${state.card}" aria-label="${tx('viewCard')}">${thumb(state.card)}</button>
+          <button type="button" class="cz-step next" data-step="1" aria-label="${tx('next')}" ${i === MAJORS.length - 1 ? 'disabled' : ''}>›</button>
+        </div>
+        <div class="cz-title">
+          <div class="cz-eyebrow">${c.num} · ${esc(cardName(c.id))}${state.focus.has(c.id) ? ` · ${tx('drawn')}` : ''}</div>
+          <h2>${esc(L(a.name))}</h2>
+          <div class="cz-alt">${esc(en() ? a.name.zh : a.name.en)}</div>
+          <p class="cz-drive"><b>${tx('drive')}</b>${esc(L(a.drive))}</p>
+        </div>
+      </div>
+      <section class="cz-domain" aria-live="polite">${domainHTML()}</section>
+      <section class="cz-sides">
+        <div class="cz-side light"><h4>${tx('light')}</h4><div>${L(a.light).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
+        <div class="cz-side shadow"><h4>${tx('shadow')}</h4><div>${L(a.shadow).map((w) => `<span>${esc(w)}</span>`).join('')}</div></div>
+      </section>
+      <section class="cz-states">
+        <h4>${tx('states')}</h4>
+        <div class="seg cz-stseg" role="radiogroup" aria-label="${tx('states')}">
+          ${Object.keys(T.stateKeys).map((k) => `<button type="button" role="radio" data-st="${k}" aria-checked="${state.st === k}">${T.stateKeys[k]}</button>`).join('')}
+        </div>
+        <p class="cz-sttext" aria-live="polite">${esc(L(a.states[state.st]))}</p>
+      </section>
+      <div class="cz-links">
+        <button class="plate sm" type="button" data-card="${state.card}">${tx('viewCard')}</button>
+        <button class="plate sm" type="button" data-toastro="${state.card}">${tx('toAstro')}</button>
+      </div>
+      <p class="cz-note">${tx('templeNote')}</p>
+    </div>`;
+}
+function domainHTML() {
+  const d = ARCH[state.card].domains[state.domain];
+  return `<div class="cz-kind k-${d.kind}">${tx('kinds')[d.kind]}</div><h3>${esc(L(d.title))}</h3><p>${esc(L(d.text))}</p>`;
+}
+
+function setCard(id, dir = 0) {
+  if (!ARCH[id] || id === state.card) return;
+  state.card = id;
+  deps?.audio?.click();
+  const body = $('.cz-body');
+  const sx = body.querySelector('.cz-strip')?.scrollLeft || 0;
+  body.innerHTML = templeHTML();
+  const strip = body.querySelector('.cz-strip');
+  strip.scrollLeft = sx;
+  strip.querySelector('.on')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+  if (!reduced) {
+    gsap.fromTo(body.querySelector('.cz-big'), { x: dir * 40, opacity: 0, rotationY: dir * 18 }, { x: 0, opacity: 1, rotationY: 0, duration: 0.6, ease: 'expo.out' });
+    gsap.fromTo(body.querySelectorAll('.cz-dom, .cz-title > *'), { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'power3.out', stagger: 0.03 });
+  }
+}
+function step(d) {
+  const i = MAJORS.findIndex((m) => m.id === state.card) + d;
+  if (i >= 0 && i < MAJORS.length) setCard(MAJORS[i].id, d);
+}
+
+function switchView(view, opts = {}) {
+  state.view = view;
+  if (opts.card && ARCH[opts.card]) state.card = opts.card;
+  if (opts.sel !== undefined) state.sel = opts.sel;
+  render();
+  const body = $('.cz-body');
+  body.scrollTop = 0;
+  if (view === 'temple') body.querySelector('.cz-strip .on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  if (!reduced) gsap.fromTo(body.firstElementChild, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out' });
+}
+
+function onClick(e) {
+  const t = e.target;
+  if (t.closest('[data-close]')) return closeCosmos();
+  if (t.closest('.cz-gate')) { gateTl?.progress(1); return; }
+  const v = t.closest('[data-view]'); if (v) { deps?.audio?.click(); return switchView(v.dataset.view); }
+  const n = t.closest('[data-type]'); if (n) return select(n.dataset.type, n.dataset.key);
+  const go = t.closest('[data-temple]'); if (go) { deps?.audio?.click(); return switchView('temple', { card: go.dataset.temple }); }
+  const ta = t.closest('[data-toastro]'); if (ta) { deps?.audio?.click(); return switchView('astro', { sel: nodeOfCard(ta.dataset.toastro) }); }
+  const pk = t.closest('[data-pick]'); if (pk) { const a = MAJORS.findIndex((m) => m.id === state.card), b = MAJORS.findIndex((m) => m.id === pk.dataset.pick); return setCard(pk.dataset.pick, Math.sign(b - a)); }
+  const sp = t.closest('[data-step]'); if (sp) return step(+sp.dataset.step);
+  const dm = t.closest('[data-domain]');
+  if (dm) {
+    state.domain = dm.dataset.domain;
+    deps?.audio?.click();
+    root.querySelectorAll('.cz-dom').forEach((b) => { const on = b.dataset.domain === state.domain; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    const box = $('.cz-domain'); box.innerHTML = domainHTML();
+    if (!reduced) gsap.fromTo(box.children, { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: 'power3.out', stagger: 0.04 });
+    if (innerWidth < 900) box.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+    return;
+  }
+  const st = t.closest('[data-st]');
+  if (st) {
+    state.st = st.dataset.st;
+    deps?.audio?.click();
+    root.querySelectorAll('[data-st]').forEach((b) => b.setAttribute('aria-checked', b.dataset.st === state.st));
+    $('.cz-sttext').textContent = L(ARCH[state.card].states[state.st]);
+    return;
+  }
+  const cb = t.closest('[data-card]');
+  if (cb) deps?.openCard?.(cb.dataset.card, cb.querySelector('.cz-thumb') || cb, archName(cb.dataset.card));
+}
+
+/* ════════ 开启神秘之门：牌缘光线延展 → 背景暗化 → 星环展开（可跳过，减少动效时直接淡入） ════════ */
+function playGate() {
+  const svg = $('.cz-svg');
+  if (reduced || !svg) return;
+  const gate = document.createElement('div');
+  gate.className = 'cz-gate';
+  gate.innerHTML = '<i></i>';
+  root.prepend(gate);
+  gate.dataset.skip = tx('gateSkip');
+  const rings = svg.querySelectorAll('.cz-ring:not(.cz-ticks), .cz-sign path, .cz-decan path');
+  gateTl = gsap.timeline({ onComplete() { gate.remove(); gateTl = null; svg.querySelectorAll('[style]').forEach((x) => x.removeAttribute('style')); } });
+  gateTl.fromTo(gate.querySelector('i'), { scale: 0.05, opacity: 1 }, { scale: 3.2, opacity: 0, duration: 1.6, ease: 'expo.out' }, 0)
+    .fromTo(gate, { opacity: 1 }, { opacity: 0, duration: 0.6 }, 1.0)
+    .fromTo(svg, { scale: 0.6, rotation: -40, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 1.8, ease: 'expo.out', transformOrigin: '50% 50%' }, 0.25)
+    .fromTo(rings, { opacity: 0 }, { opacity: 1, duration: 0.8, stagger: { each: 0.012, from: 'random' } }, 0.5)
+    .fromTo(svg.querySelectorAll('.cz-planet'), { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, duration: 0.7, ease: 'back.out(2)', stagger: 0.07 }, 1.1)
+    .fromTo($('.cz-info'), { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.7, ease: 'power3.out' }, 1.3);
+}
+
+/* ════════ 入口 ════════ */
+/**
+ * @param o.view   'astro' | 'temple'
+ * @param o.card   原型神殿打开哪张大牌
+ * @param o.focus  本次抽到的牌（id 数组），在天体仪和神殿里标出
+ * @param o.gate   是否播放「开启神秘之门」过渡
+ * @param o.openCard(id, el, posText)  打开牌义大图（由 main.js 提供）
+ */
+export function openCosmos(o = {}) {
+  if (!root) build();
+  deps = { ...deps, ...o };
+  if (o.focus) state.focus = new Set(o.focus);
+  if (o.card && ARCH[o.card]) state.card = o.card;
+  state.view = o.view || state.view;
+  state.sel = o.view === 'astro' && o.focus?.length ? null : (o.sel !== undefined ? o.sel : state.sel);
+  const wasOpen = !root.hidden;
+  render();
+  document.body.classList.add('in-cosmos');
+  root.hidden = false;
+  $('.cz-body').scrollTop = 0;
+  if (state.view === 'temple') $('.cz-strip .on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  if (o.gate && state.view === 'astro') return playGate();
+  if (!wasOpen && !reduced) {
+    gsap.fromTo(root, { opacity: 0 }, { opacity: 1, duration: 0.4 });
+    gsap.fromTo($('.cz-body').firstElementChild, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' });
+  }
+}
+export function closeCosmos() {
+  if (!root || root.hidden) return;
+  gateTl?.kill(); gateTl = null;
+  deps?.audio?.close?.();
+  const done = () => { root.hidden = true; gsap.set(root, { clearProps: 'opacity' }); document.body.classList.remove('in-cosmos'); deps?.onClose?.(); };
+  if (reduced) done(); else gsap.to(root, { opacity: 0, duration: 0.25, onComplete: done });
+}
+export const isCosmosOpen = () => !!root && !root.hidden;
+export const hasArchetype = (id) => !!ARCH[id];
+export const archetypeName = (id) => archName(id);
+export function relabelCosmos() { if (isCosmosOpen()) render(); }
+// 校验用：36 旬齐全且不重复
+export const COSMOS_CHECK = { decans: DECANS.length, unique: new Set(DECANS.map((d) => d.i)).size };

@@ -1,0 +1,2597 @@
+{
+ "$comment": "22 张大牌的原创原型（奶蛙项目原创语义设计，不是荣格提出的标准对应）。原型名、核心动力、光影面见 docs/design-cosmos.md 4.1；表达状态见第 6 节；六个知识节点：astral 为黄金黎明传统对应，mythos/psyche/logos/genesis 为原创类比，symbol 为牌面意象。",
+ "archetypes": [
+  {
+   "id": "arc_wanderer",
+   "card": "major_00",
+   "name": {
+    "zh": "旅人",
+    "en": "The Wanderer"
+   },
+   "drive": {
+    "zh": "探索未知",
+    "en": "Exploring the unknown"
+   },
+   "light": {
+    "zh": [
+     "自由",
+     "开放"
+    ],
+    "en": [
+     "Freedom",
+     "Openness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "鲁莽",
+     "逃避"
+    ],
+    "en": [
+     "Recklessness",
+     "Escape"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "停在熟悉的地方不肯动身，每一步都要先确认安全，新的可能还没开始就被放下。",
+     "en": "Staying where things are familiar, needing every step to be safe first; new possibilities are set down before they begin."
+    },
+    "balance": {
+     "zh": "带着好奇出发，不必知道终点，边走边看，随时愿意调整路线。",
+     "en": "Setting out with curiosity, not needing to know the destination, watching along the way and willing to change course."
+    },
+    "excess": {
+     "zh": "只顾往前跳，不看脚下，把出发本身当成目的，一路留下没收尾的事。",
+     "en": "Leaping ahead without looking down, treating departure as the goal itself and leaving unfinished things along the road."
+    },
+    "blocked": {
+     "zh": "想出发却被处境拦住，责任、条件或时机都不允许，包袱收好了却迈不出门。",
+     "en": "Ready to leave but held back by circumstance — duties, means or timing say no. The bundle is packed, yet the door stays shut."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风元素",
+      "en": "Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把愚者对应风元素，现代占星另配天王星。风无形、流动、不受拘束，呼应愚者轻装出发、不被既定路线束缚的样子。",
+      "en": "The Golden Dawn assigns the Fool to the element of Air; modern astrology adds Uranus. Air is formless, moving and unbound, echoing a traveller who sets out light and off any fixed route."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "英雄启程",
+      "en": "The hero's departure"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "坎贝尔在《千面英雄》中把许多英雄故事的开端概括为「启程」：离开熟悉的世界，回应召唤。愚者可以借这个叙事母题来读。",
+      "en": "In The Hero with a Thousand Faces, Campbell describes how many hero stories begin with a departure: leaving the known world to answer a call. The Fool can be read through this narrative pattern."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "经验开放性",
+      "en": "Openness to experience"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "人格心理学「大五」模型里的开放性，指对新经验、新想法的接纳程度。可以借它理解愚者的好奇，但牌面不是人格测量。",
+      "en": "Openness in the Big Five model of personality describes how readily someone takes in new experiences and ideas. It helps frame the Fool's curiosity, but a card is not a personality test."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "自知无知",
+      "en": "Socratic ignorance"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "苏格拉底承认自己无知，反而保有追问的空间。愚者的编号「0」也可以这样类比：不预设答案，才有路可走。",
+      "en": "Socrates admitted his own ignorance, and that kept the questions open. The Fool's number zero can be read the same way: holding no answer in advance leaves room for a path."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "探索与利用",
+      "en": "Exploration vs. exploitation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "强化学习里，智能体要在尝试新选项与使用已知好选项之间权衡。愚者像偏向探索的一端；只探索不利用，也有代价。",
+      "en": "In reinforcement learning, an agent must balance trying new options against using ones it already knows work. The Fool resembles the exploring end — and pure exploration has its own cost."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "悬崖与行囊",
+      "en": "Cliff and bundle"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面里，年轻人背着行囊走向悬崖，行囊是轻便的全部家当，悬崖是未知的边缘。奶蛙版中，它在月下的悬崖边拎着一个小包袱。",
+      "en": "In the Waite image a young man carries a bundle toward a cliff: a light load of all he owns, at the edge of the unknown. In Naiwa's version, it holds a tiny bundle at a moonlit cliff edge."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_creator",
+   "card": "major_01",
+   "name": {
+    "zh": "创造者",
+    "en": "The Creator"
+   },
+   "drive": {
+    "zh": "将可能变为现实",
+    "en": "Turning possibility into reality"
+   },
+   "light": {
+    "zh": [
+     "技巧",
+     "创造"
+    ],
+    "en": [
+     "Skill",
+     "Creation"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "操纵",
+     "欺骗"
+    ],
+    "en": [
+     "Manipulation",
+     "Deception"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "想法很多却停在脑中，手边的工具迟迟没有拿起，事情一直停在「也许可以」。",
+     "en": "Many ideas that stay in the head; the tools at hand are never picked up, and things remain at \"maybe\"."
+    },
+    "balance": {
+     "zh": "把知识、工具和意图对准同一处，让想法一步步落成看得见的东西。",
+     "en": "Aiming knowledge, tools and intent at the same point, so that an idea becomes something visible, step by step."
+    },
+    "excess": {
+     "zh": "技巧压过了目的，开始用话术和手段左右他人，把控制当成了创造。",
+     "en": "Technique outgrows purpose; clever words and tactics start steering other people, and control is mistaken for creation."
+    },
+    "blocked": {
+     "zh": "能力和方法都在，却缺少材料、条件或机会，手里的工具一时无处施展。",
+     "en": "The ability and the methods are there, but materials, conditions or chances are missing; the tools have nowhere to work."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水星",
+      "en": "Mercury"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "在黄金黎明的对应传统里，魔术师属水星。占星象征中水星主管思维、语言、技艺与交换，正呼应魔术师灵巧地调用手边一切资源。",
+      "en": "In the Golden Dawn tradition the Magician belongs to Mercury. In astrological symbolism Mercury rules thought, speech, craft and exchange — like the Magician deftly using everything on the table."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "普罗米修斯",
+      "en": "Prometheus"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "普罗米修斯从众神那里盗火交给人类，火从此成为技艺的开端。借这个神话可以理解魔术师把能力带到人间的一面，也提醒其中的代价。",
+      "en": "Prometheus stole fire from the gods and gave it to people, and craft began with it. The myth sheds light on the Magician bringing power down to earth — and on the price that can come with it."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自我效能感",
+      "en": "Self-efficacy"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "班杜拉提出的自我效能感，指一个人对自己能否完成某件事的判断。它像魔术师的内在条件：相信能做到，才会拿起工具。",
+      "en": "Self-efficacy, Bandura's term, is a person's belief about whether they can carry something out. It works like the Magician's inner condition: the tools get picked up once it seems doable."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "潜能与实现",
+      "en": "Potentiality and actuality"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "亚里士多德区分潜能与实现：种子潜在地是一棵树，长成了才算实现。魔术师的动力，可以类比为推动潜能走向实现的那一步。",
+      "en": "Aristotle distinguished potentiality from actuality: a seed is potentially a tree, and becomes one only by growing. The Magician's drive can be likened to the step that carries potential into act."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "导体与电路",
+      "en": "Conductor and circuit"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "两端有了电势差，还要有导体接通，才会形成电流。魔术师一手向天、一手指地，可以类比为那段导体；这只是形象的比喻。",
+      "en": "A difference in potential produces a current only when a conductor closes the circuit. With one hand raised and one pointing down, the Magician can be pictured as that conductor — an image, nothing more."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "四元素器具",
+      "en": "The four tools"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面里，桌上摆着权杖、圣杯、宝剑和星币，代表四元素与四个花色。奶蛙版里它们摆在石祭坛上，奶蛙一手举杖、一手指地。",
+      "en": "In the Waite image the table holds a wand, cup, sword and pentacle: the four elements and the four suits of the Minor Arcana. Naiwa's version lays them on a narrow stone altar as Naiwa raises a wand in one hand and points down with the other."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_mystic",
+   "card": "major_02",
+   "name": {
+    "zh": "守秘者",
+    "en": "The Mystic"
+   },
+   "drive": {
+    "zh": "理解隐藏事物",
+    "en": "Understanding what is hidden"
+   },
+   "light": {
+    "zh": [
+     "直觉",
+     "洞察"
+    ],
+    "en": [
+     "Intuition",
+     "Insight"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "封闭",
+     "神秘化"
+    ],
+    "en": [
+     "Closing off",
+     "Mystification"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "只信摆在明处的信息，忽略细微的感受与迹象，答案出现了也认不出来。",
+     "en": "Trusting only what is in plain sight and passing over faint feelings and signs, so an answer goes unrecognized when it appears."
+    },
+    "balance": {
+     "zh": "安静地观察，允许未知暂时保持未知，到合适的时候才把看到的说出口。",
+     "en": "Watching quietly, letting the unknown stay unknown for a while, and speaking of what was seen only when the time is right."
+    },
+    "excess": {
+     "zh": "把一切都藏在帷幕之后，话越说越少、越说越玄，让人无从靠近。",
+     "en": "Keeping everything behind the veil; words grow fewer and more cryptic until no one can come close."
+    },
+    "blocked": {
+     "zh": "隐约察觉到了什么，却缺少安静的空间或可以信任的对象，感受无法成形。",
+     "en": "Sensing something faintly but lacking quiet space or someone to trust, so the feeling never takes shape."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "月亮",
+      "en": "The Moon"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将女祭司对应月亮。占星象征里，月亮代表内在感受、节律与反射之光，呼应女祭司不靠言语、只在静中映照的知识。",
+      "en": "The Golden Dawn links the High Priestess to the Moon. In astrological symbolism the Moon stands for inner feeling, rhythm and reflected light — like her knowing, which mirrors in stillness rather than speaks."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "厄琉息斯秘仪",
+      "en": "The Eleusinian Mysteries"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "古希腊的厄琉息斯秘仪要求入会者守密，具体仪式至今所知有限。借它类比守秘者：有些理解只在亲身经历中传递，不对外宣讲。",
+      "en": "Initiates of the ancient Greek Eleusinian Mysteries were sworn to secrecy, and little of the rite is known today. It offers an analogy for the Mystic: some understanding passes only through experience, never by announcement."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "直觉加工",
+      "en": "Intuitive processing"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "心理学的双加工理论区分快速的直觉与缓慢的推理。女祭司可以类比前者：不经言语推导就先有判断，而直觉也需要被检验。",
+      "en": "Dual-process theories in psychology separate fast intuition from slow reasoning. The High Priestess resembles the first: a sense that arrives before words do — and intuition still needs checking."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "默会知识",
+      "en": "Tacit knowledge"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "博兰尼说，我们知道的比能说出的多，比如骑车、认出一张脸。女祭司怀中的古卷可借此理解：有些知识确实存在，却难以完整写下。",
+      "en": "Polanyi observed that we know more than we can tell — riding a bike, recognising a face. The scroll in her arms can be read this way: some knowledge is real yet hard to write down in full."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "隐状态",
+      "en": "Hidden states"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "隐马尔可夫模型里，真正的状态看不见，只能从可观测的信号去推断。守秘者面对的世界与此相似：帷幕后有东西，只能间接去读。",
+      "en": "In a hidden Markov model the true state can't be seen and must be inferred from observable signals. The Mystic's world is similar: something lies behind the veil, readable only indirectly."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "石榴帷幕",
+      "en": "The pomegranate veil"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，女祭司身后的石榴帷幕遮住神殿深处，象征尚未揭开的奥秘。奶蛙版里，它坐在黑白双柱之间，帷幕挡住了后面的东西。",
+      "en": "In the Waite image a veil patterned with pomegranates hangs behind her, hiding the temple's depths — mysteries not yet revealed. In Naiwa's version it sits between black and white pillars as the veil hides what lies behind."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_mother",
+   "card": "major_03",
+   "name": {
+    "zh": "母亲",
+    "en": "The Mother"
+   },
+   "drive": {
+    "zh": "滋养生命",
+    "en": "Nurturing life"
+   },
+   "light": {
+    "zh": [
+     "包容",
+     "丰饶"
+    ],
+    "en": [
+     "Embrace",
+     "Abundance"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "溺爱",
+     "占有"
+    ],
+    "en": [
+     "Smothering",
+     "Possessiveness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "照顾总是顾不上，自己和身边的人都缺少养分，生长停在了半途。",
+     "en": "Care keeps falling through; oneself and those nearby go without nourishment, and growth stops halfway."
+    },
+    "balance": {
+     "zh": "给出足够的温暖与空间，让人和事按照自己的节奏慢慢长出来。",
+     "en": "Offering enough warmth and room for people and things to grow at their own pace."
+    },
+    "excess": {
+     "zh": "给得太多太满，把对方留在身边、替对方做决定，关怀变成了包围。",
+     "en": "Giving too much, keeping the other close and deciding for them, until care turns into enclosure."
+    },
+    "blocked": {
+     "zh": "心里想要照顾，却缺少时间、资源或被接受的机会，暖意找不到去处。",
+     "en": "Wanting to care but lacking time, resources or the chance to be accepted; the warmth has nowhere to go."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "金星",
+      "en": "Venus"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把皇后对应金星。占星象征里，金星关乎爱、美、感官与丰盛；韦特画面中皇后身旁的心形盾牌上就刻着金星符号。",
+      "en": "The Golden Dawn assigns the Empress to Venus. In astrological symbolism Venus concerns love, beauty, the senses and plenty — and the heart-shaped shield beside the Waite Empress bears Venus's sign."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "得墨忒耳",
+      "en": "Demeter"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "女儿珀耳塞福涅被带入冥府，谷物女神得墨忒耳哀伤，大地随之荒芜，神话以此解释季节。借她可理解滋养的丰饶，也理解失去。",
+      "en": "When her daughter Persephone was taken to the underworld, the grain goddess Demeter grieved and the earth went barren — the myth's account of the seasons. She helps illuminate both nurture's plenty and the pain of loss."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "足够好的母亲",
+      "en": "The good-enough mother"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "温尼科特提出「足够好的母亲」：照料不必完美，适度的不完美反而给孩子留出成长的空间。可借此理解滋养与溺爱之间的分寸。",
+      "en": "Winnicott's \"good-enough mother\" need not be perfect; small, bearable shortfalls leave a child room to grow. The idea helps locate the line between nurture and smothering."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "关怀伦理",
+      "en": "The ethics of care"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "关怀伦理由吉利根、诺丁斯等人发展，强调具体关系中的回应与责任，而不只是抽象原则。它可以帮助理解母亲原型的照顾方式。",
+      "en": "The ethics of care, developed by Gilligan, Noddings and others, stresses responsiveness and responsibility within real relationships rather than abstract rules alone. It helps describe the Mother's way of caring."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "养分循环",
+      "en": "Nutrient cycling"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "生态系统里，落叶腐烂后养分回到土壤，再被新的生命吸收。母亲原型的丰饶可以这样类比：滋养不是单向的给予，而是一个循环。",
+      "en": "In an ecosystem, fallen leaves decay, their nutrients return to the soil, and new life takes them up. The Mother's abundance can be pictured this way: nurture is not a one-way gift but a cycle."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "金色麦穗",
+      "en": "Golden wheat"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，成熟的麦子长在皇后脚边，象征收获与孕育。奶蛙版的魔法花园里，金色麦穗和黑玫瑰、石榴一起围在它的宝座四周。",
+      "en": "In the Waite image ripe wheat grows at the Empress's feet, a sign of harvest and fertility. In Naiwa's enchanted garden, golden wheat surrounds its throne together with dark roses and pomegranates."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_ruler",
+   "card": "major_04",
+   "name": {
+    "zh": "统治者",
+    "en": "The Ruler"
+   },
+   "drive": {
+    "zh": "建立秩序",
+    "en": "Building order"
+   },
+   "light": {
+    "zh": [
+     "责任",
+     "稳定"
+    ],
+    "en": [
+     "Responsibility",
+     "Stability"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "专制",
+     "控制"
+    ],
+    "en": [
+     "Tyranny",
+     "Control"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "规则和边界都很模糊，事情各自散开，没有人愿意担起定下框架的责任。",
+     "en": "Rules and boundaries are vague, things drift apart, and no one will take on the work of setting a frame."
+    },
+    "balance": {
+     "zh": "定下清楚的规则与边界，承担决定的后果，让周围的人有可以依靠的结构。",
+     "en": "Setting clear rules and boundaries, owning the results of decisions, and giving others a structure they can lean on."
+    },
+    "excess": {
+     "zh": "秩序收得过紧，不容商量，一切都必须按照自己的方式运转。",
+     "en": "Order pulled too tight, beyond discussion; everything must run one's own way."
+    },
+    "blocked": {
+     "zh": "有能力也有意愿建立秩序，却没有授权或位置，规划始终无法落地。",
+     "en": "Able and willing to build order, but without the mandate or the position, so the plans never land."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "白羊座",
+      "en": "Aries"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将皇帝对应白羊座。白羊是黄道第一宫，在占星象征中代表开创、主动与领导，呼应皇帝从荒地上立起秩序的力量。",
+      "en": "The Golden Dawn links the Emperor to Aries. As the first sign of the zodiac, Aries stands in astrological symbolism for initiative, drive and leadership — the force that raises order on bare ground."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "宙斯的统治",
+      "en": "The reign of Zeus"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "宙斯推翻提坦后，与兄弟分掌天空、海洋和冥界，奥林匹斯的秩序由此建立。它是理解皇帝的一个类比：秩序始于一次划分。",
+      "en": "After overthrowing the Titans, Zeus divided sky, sea and underworld with his brothers, and Olympian order began. It is one analogy for the Emperor: order starts with a division."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "执行功能",
+      "en": "Executive function"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "心理学中的执行功能包括计划、抑制冲动和灵活切换。它像一个内在的统治者，负责排定先后、守住边界，但只是理解的类比。",
+      "en": "In psychology, executive function covers planning, inhibiting impulses and switching flexibly. It resembles an inner ruler that sets priorities and holds boundaries — offered here only as an analogy."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "利维坦",
+      "en": "Leviathan"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "霍布斯在《利维坦》中设想，人们为摆脱「人人相互为战」的状态，把权力交给主权者。借它可以思考秩序的价值，也思考控制的代价。",
+      "en": "In Leviathan, Hobbes imagines people handing power to a sovereign to escape a war of all against all. It is a way to weigh the value of order — and the cost of control."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "层级结构",
+      "en": "Hierarchy"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "赫伯特·西蒙用钟表匠的寓言说明：分层组装的系统更稳定，出错时不必从头再来。统治者的秩序可以类比为这种一层层搭起的结构。",
+      "en": "Herbert Simon's parable of two watchmakers shows that systems built in stable layers survive interruptions better. The Ruler's order can be likened to that kind of layered structure."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "公羊头王座",
+      "en": "The ram-headed throne"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，皇帝石座上的公羊头对应白羊座，象征开创与权威。奶蛙版的王座是黑曜石的，刻着四个公羊头，奶蛙持杖握球端坐。",
+      "en": "In the Waite image the Emperor's stone throne is carved with ram heads for Aries, signs of initiative and authority. Naiwa's throne is obsidian with four ram heads, and it sits holding a scepter and a golden orb."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_mentor",
+   "card": "major_05",
+   "name": {
+    "zh": "导师",
+    "en": "The Mentor"
+   },
+   "drive": {
+    "zh": "传承意义",
+    "en": "Passing on meaning"
+   },
+   "light": {
+    "zh": [
+     "教育",
+     "信念"
+    ],
+    "en": [
+     "Teaching",
+     "Conviction"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "教条",
+     "盲从"
+    ],
+    "en": [
+     "Dogma",
+     "Blind obedience"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "经验无人传下，也无处可学，每个人都从零开始摸索，共同的意义渐渐散了。",
+     "en": "No one passes on experience and there is nowhere to learn; everyone starts from zero, and shared meaning slowly scatters."
+    },
+    "balance": {
+     "zh": "把可靠的经验和价值传给后来的人，同时留出提问和修正的余地。",
+     "en": "Handing reliable experience and values to those who come next, while leaving room for questions and revision."
+    },
+    "excess": {
+     "zh": "规矩被当成不可动的真理，只求照做、不许发问，传承变成了服从。",
+     "en": "Rules are treated as untouchable truth — follow, don't ask — and passing on becomes obeying."
+    },
+    "blocked": {
+     "zh": "有值得传递的东西，却找不到愿意倾听的人，或没有可以依托的场合。",
+     "en": "Holding something worth passing on, but finding no one willing to listen, or no place to do it."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "金牛座",
+      "en": "Taurus"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将教皇对应金牛座。占星象征里，金牛属固定土象，代表稳固、积累与持守，呼应教皇所守护的、经久不变的传统。",
+      "en": "The Golden Dawn links the Hierophant to Taurus. In astrological symbolism Taurus is fixed earth — steadiness, accumulation, keeping — echoing the lasting tradition the Hierophant guards."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "门托尔",
+      "en": "Mentor"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "《奥德赛》里，雅典娜化身老人门托尔，指引奥德修斯之子特勒马科斯，英文「导师」一词由此而来。它帮助理解引路人的角色。",
+      "en": "In the Odyssey, Athena takes the form of old Mentor to guide Odysseus's son Telemachus, and the English word \"mentor\" comes from him. The story helps frame the Mentor as a guide."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "最近发展区",
+      "en": "Zone of proximal development"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "维果茨基提出最近发展区：在更有经验者的帮助下，人能做到独自做不到的事。导师的教导可借此理解，好的引导恰好够得着。",
+      "en": "Vygotsky's zone of proximal development is what someone can do with help from a more experienced person but not yet alone. It helps explain good teaching: guidance that is just within reach."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "述而不作",
+      "en": "Transmit, not invent"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "孔子自述「述而不作，信而好古」，把自己看作传统的传述者。借它可以理解导师对传承的重视，也留意传承与守旧之间的界线。",
+      "en": "Confucius described himself as one who transmits rather than invents, trusting and loving the ancient. It helps show the Mentor's care for tradition — and the line between passing it on and clinging to it."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "遗传复制",
+      "en": "Genetic copying"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "DNA 复制要有很高的保真度，信息才能代代相传；偶尔的变异又给演化留下余地。传统可以这样类比：既要忠实，也不能一成不变。",
+      "en": "DNA replication needs high fidelity for information to pass between generations, while rare variation leaves room for evolution. Tradition can be likened to this: faithful, yet never entirely fixed."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "交叉的钥匙",
+      "en": "The crossed keys"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，教皇脚下两把交叉的钥匙常被读作天国与人间之钥，象征传下的权柄。奶蛙版里，钥匙交叉放在地上，小侍者跪在座前。",
+      "en": "In the Waite image two keys cross at the Hierophant's feet, often read as keys to heaven and earth — authority handed down. In Naiwa's version two crossed keys lie on the floor while small acolytes kneel before it."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_lover",
+   "card": "major_06",
+   "name": {
+    "zh": "爱人",
+    "en": "The Lover"
+   },
+   "drive": {
+    "zh": "建立联结并选择",
+    "en": "Connecting and choosing"
+   },
+   "light": {
+    "zh": [
+     "亲密",
+     "承诺"
+    ],
+    "en": [
+     "Intimacy",
+     "Commitment"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "依附",
+     "沉溺"
+    ],
+    "en": [
+     "Clinging",
+     "Losing oneself"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "与人保持着安全距离，不愿投入也不愿决定，关系一直停在若即若离。",
+     "en": "Keeping a safe distance, unwilling to commit or to decide; the bond stays half-near, half-far."
+    },
+    "balance": {
+     "zh": "真诚地靠近对方，也清楚自己看重什么，在联结之中做出自己的选择。",
+     "en": "Drawing close sincerely while knowing what one values, and making one's own choice within the bond."
+    },
+    "excess": {
+     "zh": "把全部重心放在关系上，离开对方就失去方向，选择也交给了别人。",
+     "en": "Putting all one's weight on the relationship; without the other there is no direction, and choices are handed away."
+    },
+    "blocked": {
+     "zh": "有想靠近的人或想做的选择，却被距离、处境或他人的意愿隔开。",
+     "en": "There is someone to draw near to, or a choice to make, but distance, circumstance or others' wishes stand between."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双子座",
+      "en": "Gemini"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将恋人对应双子座。占星象征里，双子是一对孪生者，关乎交流、往来与二元，呼应恋人牌中两者相遇、彼此回应。",
+      "en": "The Golden Dawn links the Lovers to Gemini. In astrological symbolism Gemini is the twins — exchange, conversation, duality — echoing two figures who meet and answer each other."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "厄洛斯与普赛克",
+      "en": "Eros and Psyche"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "阿普列尤斯笔下，普赛克被禁止看丈夫厄洛斯的脸，她举灯看了，两人因此分离，历经考验才重聚。可借此理解信任与看见的张力。",
+      "en": "In Apuleius, Psyche is forbidden to look at her husband Eros; she lifts a lamp, they are parted, and only after trials do they reunite. The tale helps show the tension between trust and seeing in intimacy."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "依恋理论",
+      "en": "Attachment theory"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "鲍尔比的依恋理论认为，可靠的联结像「安全基地」，让人敢向外探索。借它理解亲密与独立并不矛盾；这只是角度，不用来给人分类。",
+      "en": "Bowlby's attachment theory describes a reliable bond as a secure base from which to explore. It shows closeness and independence need not conflict — a lens for understanding, not for labelling people."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "非此即彼",
+      "en": "Either/Or"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "克尔凯郭尔在《非此即彼》中讨论选择如何塑造一个人。恋人牌的岔路可以借此理解：选择不只是挑一个选项，也是在决定成为谁。",
+      "en": "In Either/Or, Kierkegaard explores how choosing shapes a self. The fork in the Lovers can be read this way: a choice is not only picking an option but deciding who to become."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "帕累托前沿",
+      "en": "The Pareto front"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "多目标权衡里，帕累托前沿上的方案，都无法在不牺牲某项目标的前提下改进另一项。恋人的选择也常如此：没有全优解，只有取舍。",
+      "en": "In multi-objective trade-offs, no option on the Pareto front can improve one goal without giving up another. The Lover's choices are often like this: no perfect answer, only trade-offs."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两棵树",
+      "en": "The two trees"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，女子身后是缠蛇的知识之树，男子身后是燃着火焰的树，常被读作欲望与灵性。奶蛙版里，一棵开黑玫瑰，一棵结红果。",
+      "en": "In the Waite image the serpent-wound Tree of Knowledge stands behind the woman and a flaming tree behind the man, often read as desire and spirit. In Naiwa's version one tree bears dark roses, the other red fruit."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_conqueror",
+   "card": "major_07",
+   "name": {
+    "zh": "征服者",
+    "en": "The Conqueror"
+   },
+   "drive": {
+    "zh": "推进行动",
+    "en": "Driving action forward"
+   },
+   "light": {
+    "zh": [
+     "意志",
+     "方向"
+    ],
+    "en": [
+     "Will",
+     "Direction"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "支配",
+     "冒进"
+    ],
+    "en": [
+     "Domination",
+     "Rashness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "方向迟迟定不下来，几股力量互相牵扯，车停在原地，始终没有出发。",
+     "en": "Direction stays undecided, several forces pull against each other, and the chariot sits where it is."
+    },
+    "balance": {
+     "zh": "认清目标，把相互拉扯的力量收拢到同一个方向，稳稳地向前推进。",
+     "en": "Seeing the goal clearly, gathering opposing forces into one direction, and moving steadily forward."
+    },
+    "excess": {
+     "zh": "只管向前冲，碾过别人的意愿，也不顾路况，把胜利当成唯一的标准。",
+     "en": "Charging ahead, rolling over others' wishes and ignoring the road, with victory as the only measure."
+    },
+    "blocked": {
+     "zh": "方向已经清楚，却被外部的阻力卡住，车停在城门前，门迟迟不开。",
+     "en": "The direction is clear, but outside resistance holds things up; the chariot waits at a gate that won't open."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "巨蟹座",
+      "en": "Cancer"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将战车对应巨蟹座。占星象征中巨蟹关乎守护与外壳，像蟹以硬壳护住柔软的内部，呼应战车的甲胄与向前的意志。",
+      "en": "The Golden Dawn links the Chariot to Cancer. In astrological symbolism Cancer concerns protection and the shell — a crab's hard casing around a soft interior, echoing the chariot's armour and forward will."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "法厄同驾日车",
+      "en": "Phaethon's sun chariot"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "法厄同向父亲赫利俄斯借来太阳车，却驾驭不住天马，险些焚毁大地。借这个神话理解战车：推进需要驾驭，冒进就会失控。",
+      "en": "Phaethon borrowed the sun chariot from his father Helios but could not hold the horses, and nearly set the earth ablaze. The myth frames the Chariot: momentum needs steering, and rashness loses control."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "趋避冲突",
+      "en": "Approach–avoidance conflict"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "勒温描述过趋避冲突：同一个目标既吸引人，又让人想回避。黑白两兽朝向不同，可以借此理解行动之前那种内在的拉扯。",
+      "en": "Kurt Lewin described approach–avoidance conflict: one goal that both draws and repels. The black and white beasts facing different ways help picture that inner pull before acting."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "灵魂马车",
+      "en": "The soul's chariot"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "柏拉图在《斐德罗篇》中把灵魂比作御者驾驭两匹马，一匹驯良，一匹难驯。战车的黑白两兽与此相映，可类比意志对相反力量的统合。",
+      "en": "In the Phaedrus, Plato likens the soul to a charioteer driving two horses, one noble and one unruly. The Chariot's black and white beasts mirror this, as an image of will uniting opposing forces."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "力的合成",
+      "en": "Composition of forces"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "物理中，几个力作用于同一物体，效果取决于它们的矢量和，方向相反就会抵消。征服者的推进可类比为让各股力合成同一个方向。",
+      "en": "In physics, several forces on one body act as their vector sum, and opposing ones cancel out. The Conqueror's drive can be likened to bringing those forces into one resultant direction."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "黑白狮身兽",
+      "en": "Black and white sphinxes"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，战车前一黑一白两只狮身人面兽代表相反的力量，驭者没有缰绳，全凭意志驾驭。奶蛙版里，两只狮身兽望着不同的方向。",
+      "en": "In the Waite image a black and a white sphinx before the chariot stand for opposing forces; the driver holds no reins and steers by will. In Naiwa's version the two sphinxes look different ways."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_tamer",
+   "card": "major_08",
+   "name": {
+    "zh": "驯兽者",
+    "en": "The Tamer"
+   },
+   "drive": {
+    "zh": "协调本能与意志",
+    "en": "Reconciling instinct and will"
+   },
+   "light": {
+    "zh": [
+     "勇气",
+     "自制"
+    ],
+    "en": [
+     "Courage",
+     "Self-control"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "压抑",
+     "强迫"
+    ],
+    "en": [
+     "Suppression",
+     "Coercion"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "本能的冲动直接主导了行动，来不及停一下，事后才发觉偏离了本意。",
+     "en": "Raw impulse takes over before there is time to pause, and only afterward does the drift from one's intent show."
+    },
+    "balance": {
+     "zh": "承认内在的冲动，用耐心与温和去引导它，力量与柔软同时在场。",
+     "en": "Acknowledging inner impulses and guiding them with patience and gentleness — strength and softness present together."
+    },
+    "excess": {
+     "zh": "把本能一味压下去，靠硬撑维持平静，看似克制，其实一直在较劲。",
+     "en": "Pushing instinct down and holding calm by sheer effort; it looks like restraint but is a constant struggle."
+    },
+    "blocked": {
+     "zh": "想安抚内心的躁动，却一直处在紧张的处境里，找不到喘息的余地。",
+     "en": "Wanting to soothe inner unrest while staying in tense circumstances, with no room to breathe."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "狮子座",
+      "en": "Leo"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将力量对应狮子座，并因此把它排在第八。占星象征中狮子由太阳守护，关乎勇气、心与生命力，正是牌中那头狮子。",
+      "en": "The Golden Dawn links Strength to Leo, which is why it placed the card at VIII. In astrological symbolism Leo is ruled by the Sun and speaks of courage, heart and vitality — the lion on the card."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "涅墨亚狮子",
+      "en": "The Nemean lion"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "赫拉克勒斯的第一项功业，是制服刀枪不入的涅墨亚狮子，他最终徒手扼死了它。这是蛮力的版本，与力量牌的温柔恰成对照。",
+      "en": "Heracles' first labour was the Nemean lion, whose hide no weapon could pierce; in the end he strangled it bare-handed. It is the version by force — a useful contrast to the card's gentleness."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "情绪调节",
+      "en": "Emotion regulation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "情绪调节研究区分不同的策略，比如重新评估处境，或强行压抑表达。驯兽者的温柔更接近前者；这是理解的框架，不是评判。",
+      "en": "Research on emotion regulation separates strategies such as reappraising a situation and forcibly suppressing expression. The Tamer's gentleness sits closer to the first — a frame for understanding, not a verdict."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "以情制情",
+      "en": "Affect restrains affect"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "斯宾诺莎在《伦理学》中认为，一种情感只能被更强的相反情感克制。借此理解力量牌：驯服本能靠的不是压制，而是另一种力量。",
+      "en": "In the Ethics, Spinoza holds that an affect can be restrained only by a stronger, opposing affect. It helps read the card: instinct is tamed not by suppression but by another kind of force."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "柔顺控制",
+      "en": "Compliance control"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "机器人接触易碎物体时，常用柔顺控制：不硬推到目标位置，而是让力与位移保持弹性的关系。力量牌那轻轻一搭，可作此类比。",
+      "en": "When robots handle fragile objects they often use compliance control: instead of forcing a set position, they keep force and motion in an elastic relationship. The card's light touch can be likened to this."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "狮子与手",
+      "en": "The lion and the hand"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，女子轻轻合上狮子的嘴，头顶有无限符号，象征以温柔驯服本能。奶蛙版里，黑狮低头，奶蛙用三根手指搭在鬃毛上。",
+      "en": "In the Waite image a woman gently closes a lion's jaws beneath an infinity sign — instinct tamed by gentleness. In Naiwa's version a black lion bows its head as Naiwa rests three fingers on its mane."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_sage",
+   "card": "major_09",
+   "name": {
+    "zh": "智者",
+    "en": "The Sage"
+   },
+   "drive": {
+    "zh": "寻求理解",
+    "en": "Seeking understanding"
+   },
+   "light": {
+    "zh": [
+     "智慧",
+     "反思"
+    ],
+    "en": [
+     "Wisdom",
+     "Reflection"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "孤立",
+     "傲慢"
+    ],
+    "en": [
+     "Isolation",
+     "Arrogance"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "一直被外界的声音推着走，很少停下来独处，想法还没沉淀就被新的事情覆盖。",
+     "en": "Carried along by outside voices and rarely alone; thoughts are buried by new demands before they can settle."
+    },
+    "balance": {
+     "zh": "适时退到一旁，安静地整理所见所思，再把得到的理解带回人群。",
+     "en": "Stepping aside at the right time to sort through what was seen and thought, then bringing the understanding back."
+    },
+    "excess": {
+     "zh": "越走越远，不再回来，把独处变成了隔绝，觉得别人都不会懂。",
+     "en": "Going further and further without returning, until solitude becomes separation and others seem unable to understand."
+    },
+    "blocked": {
+     "zh": "需要一段独处和思考的时间，却被事务与人情围住，灯一直点不起来。",
+     "en": "Needing time alone to think but surrounded by tasks and obligations; the lamp never gets lit."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "处女座",
+      "en": "Virgo"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将隐者对应处女座。占星象征中处女座属变动土象，关乎分辨、整理与细致的观察，呼应隐者在静处一点点辨明事物。",
+      "en": "The Golden Dawn links the Hermit to Virgo. In astrological symbolism Virgo is mutable earth — discernment, sorting and careful observation — echoing the Hermit clarifying things bit by bit in quiet."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "奥丁求智",
+      "en": "Odin's quest for wisdom"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "北欧神话中，奥丁以一只眼睛为代价，换得饮用密米尔泉水的机会，从而获得智慧。它帮助理解智者：真正的理解往往需要付出与舍弃。",
+      "en": "In Norse myth, Odin gave one eye for a drink from Mímir's well and gained wisdom by it. The story helps frame the Sage: real understanding often asks for something to be given up."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "元认知",
+      "en": "Metacognition"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "元认知指对自己思考过程的觉察与调节，比如知道自己哪里还不懂。隐者的提灯向内照，可借此理解；它说的是能力，不是性格。",
+      "en": "Metacognition is awareness and regulation of one's own thinking — knowing, for instance, what one doesn't yet understand. The Hermit's inward lantern can be read this way; it names a capacity, not a character."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "洞穴之喻",
+      "en": "The allegory of the cave"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "柏拉图的洞穴之喻里，走出洞穴的人看见了阳光，又回到洞中告诉同伴。隐者离开人群、再用自己的光为后来者照路，可以借此理解。",
+      "en": "In Plato's allegory of the cave, the one who climbs out sees the sun and returns to tell the others. The Hermit, who leaves the crowd and then lights the way for those behind, can be read through it."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "信噪比",
+      "en": "Signal-to-noise ratio"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "信号淹没在噪声里时，测量就难以分辨。智者离开喧嚣，可以类比为提高信噪比：不是信号变强了，而是干扰变少了。",
+      "en": "When a signal is buried in noise, measurement struggles to pick it out. The Sage stepping away from the din is like raising the signal-to-noise ratio: not a stronger signal, just less interference."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "提灯与六芒星",
+      "en": "Lantern and hexagram"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，隐者的灯里有一颗六芒星，常被读作智慧之光，为后来者照路。奶蛙版里，它在狭窄的雪山脊上提着这盏灯，一手拄杖。",
+      "en": "In the Waite image the Hermit's lantern holds a six-pointed star, often read as the light of wisdom that guides those behind. In Naiwa's version it carries this lantern along a narrow snowy ridge, leaning on a staff."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_weaver",
+   "card": "major_10",
+   "name": {
+    "zh": "命运编织者",
+    "en": "The Weaver"
+   },
+   "drive": {
+    "zh": "理解变化",
+    "en": "Understanding change"
+   },
+   "light": {
+    "zh": [
+     "适应",
+     "灵活"
+    ],
+    "en": [
+     "Adaptability",
+     "Flexibility"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "宿命",
+     "投机"
+    ],
+    "en": [
+     "Fatalism",
+     "Gambling on chance"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "把局面当成固定不变，计划一成不变，变化来了只觉得意外和措手不及。",
+     "en": "Treating the situation as fixed and the plan as unchangeable, so change arrives only as a shock."
+    },
+    "balance": {
+     "zh": "看见事情的起落自有节奏，在变化中调整位置，顺势而行而不随波逐流。",
+     "en": "Seeing that rises and falls have their own rhythm, shifting position as things change — moving with the current without being swept away."
+    },
+    "excess": {
+     "zh": "把一切交给运气，不断押注下一次转机，只追逐时机，忽略手上的事。",
+     "en": "Leaving everything to luck, betting again and again on the next turn, chasing timing while neglecting the work at hand."
+    },
+    "blocked": {
+     "zh": "已经察觉局面在变，却被既有的安排绑住，看得见转向，自己却转不过去。",
+     "en": "Noticing that things are shifting but bound by existing arrangements; the turn is visible, yet one cannot turn with it."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "木星",
+      "en": "Jupiter"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统将命运之轮对应木星。占星象征中，木星被称为「大吉星」，关乎扩展、机遇与好运，呼应轮子转向高处的时刻。",
+      "en": "The Golden Dawn links the Wheel of Fortune to Jupiter. In astrological symbolism Jupiter is the \"greater benefic\", tied to expansion, opportunity and luck — the moment the wheel turns upward."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "命运三女神",
+      "en": "The Moirai"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "希腊神话中，克洛托纺线、拉刻西斯量线、阿特洛波斯剪线，定下每个人的命数。编织者之名可借此理解，但牌讲的是变化，不是注定。",
+      "en": "In Greek myth Clotho spins the thread, Lachesis measures it and Atropos cuts it, setting each life's span. The Weaver's name draws on them, but the card is about understanding change, not fate sealed."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "控制点",
+      "en": "Locus of control"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "罗特提出的控制点，描述人倾向把结果归因于自身还是外部。命运之轮可借此理解：哪些在自己手里，哪些不在。它不用来给人分类。",
+      "en": "Rotter's locus of control describes whether people tend to credit outcomes to themselves or to outside forces. The Wheel can be read through it: what is in one's hands and what is not. It is not for labelling people."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "命运之轮",
+      "en": "Fortune's wheel"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "波爱修斯在《哲学的慰藉》里借哲学女神之口说：命运女神的轮子本性就是转动，得失原本不会长久。这一意象在中世纪流传很广。",
+      "en": "In The Consolation of Philosophy, Boethius has Lady Philosophy explain that Fortune's wheel by nature turns, and gains and losses do not last. The image spread widely through the Middle Ages."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "均值回归",
+      "en": "Regression to the mean"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "统计里，一次极端的结果之后，下一次往往更接近平均。命运之轮可以借此类比：顶点和低谷都不常驻，但这并不预测具体的转机。",
+      "en": "In statistics, an extreme result tends to be followed by one closer to the average. The Wheel can be likened to this: peaks and troughs don't last — though it predicts no particular turn."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "转轮",
+      "en": "The wheel"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特画面中，轮上刻着 TARO 与炼金符号，顶端坐着狮身人面兽，象征起落循环。奶蛙版的金轮刻满炼金符号，奶蛙在轮底仰望。",
+      "en": "In the Waite image the wheel bears the letters TARO and alchemical signs, with a sphinx on top — the cycle of rise and fall. In Naiwa's version the golden wheel is covered in alchemical signs, and Naiwa looks up from below."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_judge",
+   "card": "major_11",
+   "name": {
+    "zh": "裁决者",
+    "en": "The Judge"
+   },
+   "drive": {
+    "zh": "建立公平",
+    "en": "Establishing fairness"
+   },
+   "light": {
+    "zh": [
+     "公正",
+     "责任"
+    ],
+    "en": [
+     "Fairness",
+     "Responsibility"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "苛刻",
+     "僵化"
+    ],
+    "en": [
+     "Harshness",
+     "Rigidity"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "需要判断的事迟迟不下结论，标准随场合摇摆，该由谁负责也说不清。",
+     "en": "Decisions are put off, standards shift with the setting, and no one is quite sure who answers for what."
+    },
+    "balance": {
+     "zh": "先看清事实再衡量，规则对人对己一致，做出判断后承担它带来的后果。",
+     "en": "Facts are seen clearly before weighing; the same rule applies to self and others, and the judgment's consequences are owned."
+    },
+    "excess": {
+     "zh": "每件事都要算清对错，规则压过了情境，衡量变成审判，不留余地。",
+     "en": "Every matter must be settled right or wrong; rules override context, weighing turns into sentencing, and no margin is left."
+    },
+    "blocked": {
+     "zh": "是非看得清楚，却缺少说话的位置或可依的规则，判断无处落地。",
+     "en": "Right and wrong are plain to see, but there is no standing to speak or rule to rely on, so the judgment has nowhere to land."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天秤座",
+      "en": "Libra"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把正义配给天秤座。天秤是基本风象，以秤为记号，在占星象征里关联权衡、关系与对等，正对应这张牌的天平。",
+      "en": "The Golden Dawn assigns Justice to Libra. A cardinal air sign marked by the scales, Libra stands in astrological symbolism for weighing, relationship and parity — the card's own balance."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "忒弥斯与狄刻",
+      "en": "Themis and Dike"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "希腊神话里，忒弥斯代表神圣的法度，女儿狄刻代表人间的公正。借这对母女看：公平既要有规矩，也要落到具体的事上。",
+      "en": "In Greek myth Themis embodies divine law and her daughter Dike justice among people. Through the pair, fairness needs both a standing rule and a hearing for each case."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "公正世界信念",
+      "en": "Just-world belief"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "勒纳描述过「公正世界信念」：相信人总得其所应得。它带来安全感，也会让人责怪受害者，可借来看公平怎样变得苛刻。",
+      "en": "Melvin Lerner described the just-world belief: people get what they deserve. It reassures, yet can lead to blaming victims — a lens on how fairness turns harsh."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "无知之幕",
+      "en": "The veil of ignorance"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "罗尔斯设想：不知自己将处于社会哪个位置时，人会选什么规则？它靠「看不见自己」求公平；牌上的正义睁着眼，可两相对照。",
+      "en": "Rawls asked what rules we would choose not knowing our place in society — fairness by not seeing oneself. Tarot's Justice keeps her eyes open; the two make a useful contrast."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "作用与反作用",
+      "en": "Action and reaction"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "牛顿第三定律：施力于他物，必受到等大反向的力。可借来比喻公平所求的对等，但人事并不服从力学定律。",
+      "en": "Newton's third law: push on something and it pushes back equally in the opposite direction. An image for the parity fairness asks for — though human affairs follow no such law."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "天平与剑",
+      "en": "Scales and sword"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，正义一手天平、一手直剑：天平是权衡，剑是决断。奶蛙版中，奶蛙端坐两根暗柱间的石座，同样持剑与天平。",
+      "en": "In the Waite tradition Justice holds scales and an upright sword: weighing, then deciding. On the Naiwa card, Naiwa sits on a stone seat between two dark pillars with the same sword and scales."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_sacrifice",
+   "card": "major_12",
+   "name": {
+    "zh": "牺牲者",
+    "en": "The Sacrifice"
+   },
+   "drive": {
+    "zh": "转换视角",
+    "en": "Shifting perspective"
+   },
+   "light": {
+    "zh": [
+     "接纳",
+     "超越"
+    ],
+    "en": [
+     "Acceptance",
+     "Transcendence"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "自我消耗",
+     "停滞"
+    ],
+    "en": [
+     "Self-depletion",
+     "Stagnation"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "始终用同一个角度看问题，不肯停下来，越用力越绕回原处。",
+     "en": "The problem is always viewed from the same angle; there is no pausing, and the harder the push, the more it circles back."
+    },
+    "balance": {
+     "zh": "主动停一停，把惯常的视角倒过来，在等待里让新的理解慢慢浮现。",
+     "en": "A pause is chosen, the usual view is turned upside down, and new understanding is given time to surface."
+    },
+    "excess": {
+     "zh": "停顿拉得太长，让步成了习惯，为别人付出到把自己也耗空。",
+     "en": "The pause stretches too long, yielding becomes habit, and giving to others drains the self dry."
+    },
+    "blocked": {
+     "zh": "想换一个角度，却被处境卡在半空，既回不到原路，也看不见新路。",
+     "en": "A new angle is wanted, but circumstances leave things suspended — no way back to the old road, no sight of a new one."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水元素",
+      "en": "Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把倒吊人配给水元素（现代另配海王星）。水象征承纳与随形，呼应倒悬时放下对抗、让视角自己转过来。",
+      "en": "The Golden Dawn assigns the Hanged Man to elemental Water (modern astrology adds Neptune). Water symbolises receiving and yielding to shape — like hanging still, resistance set down, the view turning by itself."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "奥丁悬树",
+      "en": "Odin on the tree"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "北欧诗篇《高人的箴言》里，奥丁在树上悬挂九夜，献祭于自己，得到卢恩文字。借它理解主动的悬停怎样换来领悟。",
+      "en": "In the Norse Hávamál, Odin hangs nine nights on a tree, sacrificed to himself, and wins the runes. The story shows how a chosen suspension can pay out in understanding."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "认知重评",
+      "en": "Cognitive reappraisal"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "认知重评指换一种方式理解同一处境，从而改变感受。事情没变，看法变了——与倒吊人的换位相近，只作对照。",
+      "en": "Cognitive reappraisal means reading the same situation differently, which changes how it feels. The facts stay; the reading shifts — close to the Hanged Man's reversal, offered only as a comparison."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "控制二分",
+      "en": "The dichotomy of control"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "爱比克泰德把事情分成「取决于我」与「不取决于我」，只在前者上用力。借它理解接纳：不是放弃，而是认清能做什么。",
+      "en": "Epictetus split things into what is up to us and what is not, putting effort only into the first. It helps explain acceptance: not giving up, but seeing what can be done."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "参考系转换",
+      "en": "Changing reference frames"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "同一运动在不同参考系里样子不同：船上看落球是直线，岸上看是弧线。借来理解倒吊人：现实未变，观看的位置变了。",
+      "en": "The same motion looks different from different frames: a ball dropped on a moving ship falls straight to those aboard, in an arc to those ashore. Read the Hanged Man this way: reality stays, the vantage point moves."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "T形树与倒悬",
+      "en": "The T-shaped tree"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，人倒挂在T形树上，一腿弯成「4」，头后光环示意悬停中的顿悟。奶蛙版中，发光丝带让奶蛙安全倒挂，脑后亮着金环。",
+      "en": "In the Waite tradition a man hangs from a T-shaped tree, one leg crossed into a '4', a halo behind his head — insight in suspension. On the Naiwa card a glowing ribbon holds Naiwa safely upside down, a golden halo behind its head."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_transformer",
+   "card": "major_13",
+   "name": {
+    "zh": "转化者",
+    "en": "The Transformer"
+   },
+   "drive": {
+    "zh": "结束并更新",
+    "en": "Ending and renewing"
+   },
+   "light": {
+    "zh": [
+     "放下",
+     "转化"
+    ],
+    "en": [
+     "Letting go",
+     "Transformation"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "毁灭",
+     "抗拒改变"
+    ],
+    "en": [
+     "Destruction",
+     "Resisting change"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "该结束的事一拖再拖，旧形式已经空了仍被留着，新的东西进不来。",
+     "en": "What should end keeps being postponed; the old form is hollow but kept, and nothing new can come in."
+    },
+    "balance": {
+     "zh": "承认一个阶段已经走完，好好收尾，把空出的位置留给接下来的东西。",
+     "en": "A chapter is acknowledged as finished, closed with care, and the space it leaves is held open for what comes next."
+    },
+    "excess": {
+     "zh": "一不顺就推倒重来，切断得太快太彻底，连还有用的部分也一起舍去。",
+     "en": "At the first setback everything is torn down; cuts come too fast and too deep, and what still works is thrown out too."
+    },
+    "blocked": {
+     "zh": "已经准备好结束，外在条件却迟迟不允许，人悬在旧与新之间。",
+     "en": "The ending is ready, but outer conditions will not allow it yet, leaving things suspended between old and new."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天蝎座",
+      "en": "Scorpio"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把死神配给天蝎座。天蝎是固定水象，在占星象征里关联深处、终结与再生，呼应这张牌所讲的结束一段、开启下一段。",
+      "en": "The Golden Dawn assigns Death to Scorpio. A fixed water sign, Scorpio stands in astrological symbolism for depths, endings and regeneration — echoing the card's closing of one phase to open the next."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "不死鸟",
+      "en": "The phoenix"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "古典传说中的不死鸟在寿命尽头死去，又从自身遗骸或灰烬中重生。借它理解死神牌：终结不是句号，而是更新的前提。",
+      "en": "The phoenix of classical legend dies at the end of its life and is reborn from its own remains or ashes. It helps read Death: an ending not as a full stop, but as the condition for renewal."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "哀伤的双程模型",
+      "en": "The dual process model of grief"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "施特勒贝与舒特的双程模型认为，面对丧失，人会在「面对失去」与「重建生活」间来回摆动。借它看：放下与更新常交替进行。",
+      "en": "Stroebe and Schut's dual process model holds that people facing loss move between attending to the loss and rebuilding life. Through it, letting go and renewal tend to alternate."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "万物流变",
+      "en": "Everything flows"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "赫拉克利特说，人不能两次踏进同一条河流：河还在，水已不同。借它理解死神牌：结束本身就是延续的一部分。",
+      "en": "Heraclitus held that no one steps into the same river twice: the river remains, the water does not. Through it, ending is part of continuing."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "相变",
+      "en": "Phase transition"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "水结冰时，分子还是那些分子，排列方式却整体改变，这是相变。可借来比喻死神牌：形态彻底变了，构成并未消失。",
+      "en": "When water freezes the molecules stay the same, but their arrangement changes as a whole — a phase transition. It serves as a comparison for Death: the form changes entirely, the substance remains."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "白玫瑰黑旗",
+      "en": "The white-rose banner"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，死神骑白马，举着绘白玫瑰的黑旗：黑是终结，白玫瑰是生命，结束里藏着新生。奶蛙版中，奶蛙骑小白马举着同样的旗。",
+      "en": "In the Waite tradition Death rides a white horse with a black banner bearing a white rose: black for ending, the rose for life — renewal held within the close. On the Naiwa card, Naiwa rides a small white horse with the same banner."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_alchemist",
+   "card": "major_14",
+   "name": {
+    "zh": "炼金术士",
+    "en": "The Alchemist"
+   },
+   "drive": {
+    "zh": "协调不同力量",
+    "en": "Harmonising different forces"
+   },
+   "light": {
+    "zh": [
+     "平衡",
+     "整合"
+    ],
+    "en": [
+     "Balance",
+     "Integration"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "过度妥协"
+    ],
+    "en": [
+     "Over-compromise"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "几股力量各行其是，只顾着一头，另一头被晾在一边，彼此接不上。",
+     "en": "Several forces pull separately; one side gets all the attention, the other is left aside, and they never meet."
+    },
+    "balance": {
+     "zh": "在不同的需要之间慢慢调配，一点点试比例，让它们融成可用的整体。",
+     "en": "Different needs are blended slowly, proportions tried a little at a time, until they form a workable whole."
+    },
+    "excess": {
+     "zh": "一味求稳求和，每一边都让一点，最后谁的需要都没被真正满足。",
+     "en": "Calm and harmony are sought at any cost; every side gives a little, and in the end no one's need is truly met."
+    },
+    "blocked": {
+     "zh": "知道该怎样调和，却缺少时间或空间慢慢去试，只能先维持原状。",
+     "en": "The right blend is known, but there is no time or room to test it slowly, so things are held as they are."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "射手座",
+      "en": "Sagittarius"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把节制配给射手座。射手是变动火象，在占星象征里关联远方、目标与对意义的追寻，呼应牌上通往远方太阳的路。",
+      "en": "The Golden Dawn assigns Temperance to Sagittarius. A mutable fire sign, it stands in astrological symbolism for distance, aim and the search for meaning — like the card's road toward a far sun."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "伊里斯",
+      "en": "Iris"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "彩虹女神伊里斯是众神的信使，连接天与地；赫西俄德写她以金壶取冥河之水供众神立誓。借她看节制：在两界之间传递。",
+      "en": "Iris, goddess of the rainbow, carries messages between sky and earth; Hesiod has her fetch Styx water in a golden jug for the gods' oaths. Through her, Temperance reads as a go-between for two worlds."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自我调节",
+      "en": "Self-regulation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "自我调节指人依目标调整注意、情绪与行为，多是小幅、反复的修正。借它理解节制的倒水：不求一次到位，而是持续微调。",
+      "en": "Self-regulation means adjusting attention, feelings and behaviour toward goals, mostly through small repeated corrections. It helps read Temperance's pouring: not one perfect move, but ongoing fine-tuning."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "中道",
+      "en": "The mean"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "亚里士多德认为德性是过度与不足之间的中道，如勇敢介于鲁莽与怯懦之间，且因人因事而定。节制的平衡同样不是平分。",
+      "en": "Aristotle held virtue to be a mean between excess and deficiency — courage between rashness and cowardice — set by person and case. Temperance's balance, likewise, is no simple split."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "负反馈",
+      "en": "Negative feedback"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "恒温器偏热就停、偏冷就加热，让系统围绕目标来回修正，这就是负反馈。可比喻节制：平衡靠不断校正，不是一劳永逸。",
+      "en": "A thermostat stops heating when too warm and starts when too cold, correcting around a set point — negative feedback. It serves as an image for Temperance: balance kept by constant adjustment."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两只杯子",
+      "en": "Two cups"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，天使一足踏水、一足踏岸，在两杯间倒水，象征调和对立。奶蛙版中，背着灰白小翅的奶蛙把银光在两只古杯间慢慢倒换。",
+      "en": "In the Waite tradition an angel, one foot in water and one on land, pours between two cups — opposites blended. On the Naiwa card, Naiwa, with small grey-white wings, slowly pours silver light between two antique cups."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_tempter",
+   "card": "major_15",
+   "name": {
+    "zh": "诱惑者",
+    "en": "The Tempter"
+   },
+   "drive": {
+    "zh": "满足欲望",
+    "en": "Satisfying desire"
+   },
+   "light": {
+    "zh": [
+     "本能觉察"
+    ],
+    "en": [
+     "Awareness of instinct"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "成瘾",
+     "束缚"
+    ],
+    "en": [
+     "Addiction",
+     "Bondage"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "察觉不到或不敢承认自己想要什么，欲望被压在底下，反而在暗中牵引。",
+     "en": "What is wanted goes unnoticed or unadmitted; desire is pushed down and pulls from underneath instead."
+    },
+    "balance": {
+     "zh": "认得清欲望从哪里来、有多重，能够享受，也知道哪一刻该松手。",
+     "en": "The source and weight of a desire are recognised; it can be enjoyed, and the moment to let go is known."
+    },
+    "excess": {
+     "zh": "一种满足接着下一种，越抓越紧，被想要的东西反过来牵着走。",
+     "en": "One satisfaction leads to the next, the grip tightens, and the thing wanted begins to lead."
+    },
+    "blocked": {
+     "zh": "欲望清楚而真实，却被处境、规矩或代价卡住，只能悬在原处。",
+     "en": "The desire is clear and real, but circumstance, rules or cost hold it in place, unresolved."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "摩羯座",
+      "en": "Capricorn"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把恶魔配给摩羯座。摩羯是基本土象，由土星守护，象征物质、野心与结构，呼应牌中被现实与欲望绑住的一面。",
+      "en": "The Golden Dawn assigns the Devil to Capricorn. A cardinal earth sign ruled by Saturn, it symbolises matter, ambition and structure — echoing the card's ties to the material and to desire."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "浮士德的契约",
+      "en": "Faust's pact"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "歌德《浮士德》里，浮士德与梅菲斯特立约：若他对某一刻说「请停留」，灵魂便归对方。借它看满足欲望与被欲望占有的界线。",
+      "en": "In Goethe's Faust, Faust wagers with Mephistopheles: should he ask any moment to stay, his soul is forfeit. The tale marks the line between satisfying a desire and being possessed by it."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "想要与喜欢",
+      "en": "Wanting and liking"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "贝里奇的研究区分了「想要」与「喜欢」：两者可以分开，想要越来越强，喜欢却不增。借它看诱惑者：追逐未必带来满足。",
+      "en": "Kent Berridge's research separates wanting from liking: they can come apart, wanting growing while liking does not. Through it, the Tempter's chase need not bring satisfaction."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "人的奴役",
+      "en": "Human bondage"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "斯宾诺莎在《伦理学》里把无力节制情感称为「奴役」，认为理解情感的成因能带来自由。借它看那条松锁链：先看清，才能取下。",
+      "en": "In the Ethics, Spinoza calls the inability to govern the emotions 'bondage', and holds that understanding their causes frees us. It sheds light on the loose chain: seen first, then lifted."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "路径依赖",
+      "en": "Path dependence"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "路径依赖指早期选择被不断强化，改道的成本越来越高，沿用至今的键盘布局常被举作例子。可借来比喻习惯怎样变成束缚。",
+      "en": "Path dependence is how early choices get reinforced until changing course grows costly — the keyboard layout still in use is the oft-cited case. It offers a comparison for habits hardening into bonds."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "松动的锁链",
+      "en": "The loose chains"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，一男一女被锁在恶魔台座下，锁链却很松，暗示束缚多出于自身。奶蛙版中，台下两个小影子的锁链也是松的。",
+      "en": "In the Waite tradition a man and a woman are chained below the Devil's pedestal, yet the chains are loose — bondage largely self-held. On the Naiwa card the two small shadows below wear loose chains too."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_destroyer",
+   "card": "major_16",
+   "name": {
+    "zh": "破坏者",
+    "en": "The Destroyer"
+   },
+   "drive": {
+    "zh": "打破旧结构",
+    "en": "Breaking old structures"
+   },
+   "light": {
+    "zh": [
+     "解构",
+     "解放"
+    ],
+    "en": [
+     "Deconstruction",
+     "Liberation"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "混乱",
+     "失控"
+    ],
+    "en": [
+     "Chaos",
+     "Loss of control"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明知结构早已不合用，仍一再修补维持，裂缝被遮住，却没有被正视。",
+     "en": "The structure is known to be failing, yet it is patched again and again; the cracks are covered, never faced."
+    },
+    "balance": {
+     "zh": "承认地基有误，让不再真实的东西倒下，在空出的地面上重新看清。",
+     "en": "A flawed foundation is admitted; what is no longer true is allowed to fall, and the cleared ground is seen anew."
+    },
+    "excess": {
+     "zh": "把所有东西一起推倒，破坏停不下来，连还能用的支撑也被拆掉。",
+     "en": "Everything is knocked down at once; the breaking cannot stop, and even supports that still hold are torn out."
+    },
+    "blocked": {
+     "zh": "冲击已经到来，却无处释放，旧结构摇摇欲坠又迟迟不倒。",
+     "en": "The shock has arrived but has nowhere to go; the old structure sways and still does not fall."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火星",
+      "en": "Mars"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把高塔配给火星。火星在占星象征里代表力量、冲突与突然的行动，有切开、击穿之意，呼应劈开高塔的闪电。",
+      "en": "The Golden Dawn assigns the Tower to Mars. In astrological symbolism Mars stands for force, conflict and sudden action, with a sense of cutting through — like the lightning that splits the tower."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "巴别塔",
+      "en": "The Tower of Babel"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "《创世记》里，人们合力建通天之塔，语言却被变乱，众人四散，塔没有建成。借它理解高塔：过高的确信会在某刻失去根基。",
+      "en": "In Genesis, people build a tower to reach heaven; their language is confused, they scatter, and it is never finished. Through it, overreaching certainty loses its footing at some moment."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "同化与顺应",
+      "en": "Assimilation and accommodation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "皮亚杰认为，新经验放得进旧框架是同化，放不进就得改造框架，叫顺应。借它看破坏者：有时被打破的是理解世界的方式。",
+      "en": "Piaget called fitting new experience into existing schemas assimilation, and reshaping the schema when it will not fit accommodation. Through it, what the Destroyer breaks is sometimes a way of understanding."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "范式转移",
+      "en": "Paradigm shift"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "库恩描述：反常累积到旧范式无法解释时，危机出现，最终被新范式取代。这有助于理解高塔：崩塌常是长期累积的结果。",
+      "en": "Kuhn described anomalies piling up until the old paradigm cannot explain them, bringing crisis and a new paradigm. It helps read the Tower: collapse is often the end of a long build-up."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "沙堆与临界",
+      "en": "The sandpile at criticality"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "沙堆模型里，沙粒一颗颗落下，多数只引起小滑落，偶尔一颗就引发大崩塌。可借来比喻高塔：一瞬间的事，早已累积很久。",
+      "en": "In the sandpile model, grains fall one by one; most cause small slides, but now and then one sets off a large avalanche. A comparison for the Tower: the sudden moment was long in the making."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "闪电与王冠",
+      "en": "Lightning and crown"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，闪电击中高塔，掀落冠形塔顶，象征立在虚假基础上的骄傲被击穿。奶蛙版中，金冠被掀飞，奶蛙在远处石阶上抬头看。",
+      "en": "In the Waite tradition lightning strikes the tower and throws off its crown-shaped top — pride on false ground pierced. On the Naiwa card the golden crown flies off while Naiwa looks up from a stone stair far away."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_dreamer",
+   "card": "major_17",
+   "name": {
+    "zh": "梦想家",
+    "en": "The Dreamer"
+   },
+   "drive": {
+    "zh": "寻找希望",
+    "en": "Seeking hope"
+   },
+   "light": {
+    "zh": [
+     "理想",
+     "信心"
+    ],
+    "en": [
+     "Ideals",
+     "Faith"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "幻想",
+     "逃避"
+    ],
+    "en": [
+     "Fantasy",
+     "Escape"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "看不见值得朝向的东西，只顾应付眼前，日子过得平而灰。",
+     "en": "Nothing ahead seems worth turning toward; only the present is managed, and days pass flat and grey."
+    },
+    "balance": {
+     "zh": "受损之后仍保留一个朝向，安静地补给自己，也愿意把所余分给别人。",
+     "en": "After damage a direction is kept; the self is quietly replenished, and what is left over is shared."
+    },
+    "excess": {
+     "zh": "只活在想象的未来里，愿景越来越亮，脚下的事却一件也没动。",
+     "en": "Life moves into an imagined future; the vision grows brighter while nothing underfoot is touched."
+    },
+    "blocked": {
+     "zh": "心里有清楚的方向，现实却迟迟没有回应，希望只能先收在心里。",
+     "en": "There is a clear direction within, but the world has not answered yet, so the hope is held inside for now."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水瓶座",
+      "en": "Aquarius"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把星星配给水瓶座。水瓶是固定风象，以持瓶倒水者为记号，象征理想、群体与未来，正呼应牌中倒水的人。",
+      "en": "The Golden Dawn assigns the Star to Aquarius. A fixed air sign marked by the water-bearer, it symbolises ideals, community and the future — mirrored by the figure pouring on the card."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "潘多拉的瓮",
+      "en": "Pandora's jar"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "赫西俄德写道，潘多拉打开瓮，灾祸散入人间，只有希望留在瓮里。解读历来不一，借它可看见：希望常在损失之后出现。",
+      "en": "Hesiod tells how Pandora opened the jar, releasing ills into the world, with only Hope left inside. Readings differ, but it shows hope often appearing after loss."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "希望理论",
+      "en": "Hope theory"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "斯奈德把希望拆成目标、通往目标的路径和走下去的动力。借它看梦想家：希望不只是一种感觉，也包括看得见的路。",
+      "en": "C. R. Snyder broke hope into goals, pathways to them, and the agency to keep going. Through it, the Dreamer's hope is more than a feeling — it includes a visible way."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "尚未",
+      "en": "The Not-Yet"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "布洛赫在《希望的原理》中用「尚未」描述尚未实现、却已在现实中萌芽的可能。借它理解星星：理想所指尚未到来，但并非凭空。",
+      "en": "In The Principle of Hope, Ernst Bloch uses the 'Not-Yet' for possibilities unrealised but already stirring in the present. Through it, what the Star points to has not arrived, but is not made of nothing."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "吸引子",
+      "en": "Attractor"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "动力系统里，吸引子是系统随时间趋向的状态，像水总往低处汇集。可借来比喻星星的希望：给出方向，不保证到达。",
+      "en": "In dynamical systems an attractor is a state a system tends toward over time, as water gathers in low ground. A comparison for the Star's hope: a direction, not a guaranteed arrival."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两只水壶",
+      "en": "Two pitchers"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，女子一壶倒回池中、一壶浇向大地，意为补给源头、滋养现实。奶蛙版中，奶蛙一只银壶向池里倒星光，一只浇着黑玫瑰。",
+      "en": "In the Waite tradition a woman pours one jug back into the pool and one onto the land — renewing the source, nourishing the ground. On the Naiwa card, Naiwa pours starlight into the pond from one silver pitcher and waters black roses with the other."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_shadow",
+   "card": "major_18",
+   "name": {
+    "zh": "潜行者",
+    "en": "The Shadow"
+   },
+   "drive": {
+    "zh": "面对未知",
+    "en": "Facing the unknown"
+   },
+   "light": {
+    "zh": [
+     "想象",
+     "觉察"
+    ],
+    "en": [
+     "Imagination",
+     "Awareness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "恐惧",
+     "幻觉"
+    ],
+    "en": [
+     "Fear",
+     "Illusion"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "只信看得见的东西，不肯在模糊处多停一下，直觉与梦被当作噪音略过。",
+     "en": "Only the visible is trusted; there is no lingering in the unclear, and intuition and dreams are dismissed as noise."
+    },
+    "balance": {
+     "zh": "在看不清的路上慢慢走，留意浮上来的感受与想象，不急着下定论。",
+     "en": "The unclear path is walked slowly; rising feelings and images are noticed, and conclusions are not rushed."
+    },
+    "excess": {
+     "zh": "想象一路扩大，每个影子都像危险，猜测叠着猜测，难分真假。",
+     "en": "Imagination keeps expanding until every shadow looks dangerous; guess piles on guess, and true and false blur."
+    },
+    "blocked": {
+     "zh": "察觉到有东西藏在暗处，却找不到语言或时机去看清，只能绕着走。",
+     "en": "Something is sensed in the half-light, but there are no words or moment to look at it, so it is walked around."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双鱼座",
+      "en": "Pisces"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把月亮配给双鱼座。双鱼是变动水象，以两条反向的鱼为记号，象征梦境、想象与界线消融，呼应半真半假的月光。",
+      "en": "The Golden Dawn assigns the Moon to Pisces. A mutable water sign marked by two fish swimming opposite ways, it symbolises dreams, imagination and dissolving boundaries — like half-true moonlight."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "迷宫与线团",
+      "en": "The labyrinth and the thread"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "忒修斯走进米诺陶洛斯的迷宫，靠阿里阿德涅的线团找到出路。借它理解月亮：在看不清的地方，需要一条能牵着走的线。",
+      "en": "Theseus enters the Minotaur's labyrinth and finds his way out by Ariadne's thread. Through it, the Moon suggests that where nothing is clear, what helps is a thread to follow."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "空想性错视",
+      "en": "Pareidolia"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "在云朵或墙纹里看见脸孔，叫空想性错视，是知觉在信息不足时的自动补全。借它看：想象能补出意义，也能补出不存在的危险。",
+      "en": "Seeing faces in clouds or wall stains is pareidolia — perception filling gaps when information is thin. Through it, imagination can supply meaning, and also dangers that are not there."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "梦境论证",
+      "en": "The dream argument"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "笛卡尔在《第一哲学沉思集》中问：怎么确定此刻不是在做梦？借这个怀疑看月亮：分不清真假时，先承认不确定，再找依据。",
+      "en": "In the Meditations, Descartes asks how he can be sure he is not dreaming. Through that doubt: when real and unreal blur, uncertainty is admitted first and grounds are sought after."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "暗视觉",
+      "en": "Night vision"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "光线很暗时，视觉改由视杆细胞主导：颜色褪去，细节变糊，正对着看反而不如用余光。可借来比喻月光下的处境：需要换一种看法。",
+      "en": "In dim light, vision shifts to the rod cells: colour fades, detail blurs, and looking straight at something works worse than glancing aside. A comparison for moonlight: it asks for a different way of looking."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "狗、狼与螯虾",
+      "en": "Dog, wolf and crayfish"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，狗与狼对月嚎叫，代表驯化与野性；螯虾爬出水池，代表深处浮上之物。奶蛙版中，黑狗白狼分立，池里探出小龙虾。",
+      "en": "In the Waite tradition a dog and a wolf howl at the moon — the tame and the wild — while a crayfish crawls from the pool, something rising from the depths. On the Naiwa card a black dog and a pale wolf stand apart, and a crayfish emerges from the pool."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_divine_child",
+   "card": "major_19",
+   "name": {
+    "zh": "神圣孩童",
+    "en": "The Divine Child"
+   },
+   "drive": {
+    "zh": "真实地表达生命",
+    "en": "Expressing life truly"
+   },
+   "light": {
+    "zh": [
+     "活力",
+     "坦诚"
+    ],
+    "en": [
+     "Vitality",
+     "Candour"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "自负",
+     "幼稚"
+    ],
+    "en": [
+     "Conceit",
+     "Childishness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "把自己收着，热情与喜好都藏起来，只拿出别人期待的那一面。",
+     "en": "The self is held back; enthusiasm and preferences are hidden, and only the expected side is shown."
+    },
+    "balance": {
+     "zh": "坦然展示自己本来的样子，喜悦不加修饰，周围的人也跟着暖起来。",
+     "en": "The self is shown as it is, joy unadorned, and those nearby are warmed by it too."
+    },
+    "excess": {
+     "zh": "光太亮，只照见自己，需要一直被看见，听不进别的声音。",
+     "en": "The light grows so bright it shows only the self; there is a constant need to be seen, and other voices go unheard."
+    },
+    "blocked": {
+     "zh": "想敞开地表达，却缺少一个安全的场合，热情只能暂时收住。",
+     "en": "Open expression is wanted, but there is no safe place for it, so the warmth is kept in for now."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "太阳",
+      "en": "The Sun"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把太阳牌配给太阳。太阳在占星象征里代表自我、生命力与中心，是照亮一切的那一点，呼应牌中孩子毫无遮掩的明亮。",
+      "en": "The Golden Dawn assigns the Sun card to the Sun. In astrological symbolism the Sun stands for self, vitality and the centre — the point that lights everything — echoing the child's unhidden brightness on the card."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "拉的太阳船",
+      "en": "The barque of Ra"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "古埃及神话里，太阳神拉白天乘船横越天空，夜里穿过冥界，清晨再度升起。借它理解太阳牌在月亮之后到来：光明会重新出现。",
+      "en": "In Egyptian myth the sun god Ra sails the sky by day, crosses the underworld by night and rises again at dawn. It frames the Sun coming after the Moon: light returns."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "真我",
+      "en": "The true self"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "温尼科特区分「真我」与「假我」：真我来自自发的表达，假我为迎合环境而形成。借它看神圣孩童：活力来自不必表演。",
+      "en": "Winnicott distinguished a true self, rooted in spontaneous expression, from a false self shaped to comply. Through it, the Divine Child's vitality comes from not having to perform."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "太阳喻",
+      "en": "The analogy of the sun"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "柏拉图在《理想国》里以太阳比喻善：太阳让万物可见，也让万物生长。借它理解太阳牌：光不只照亮，也让事物成形。",
+      "en": "In the Republic, Plato likens the Good to the sun, which makes things visible and makes them grow. Through it, the Sun's light does not only illuminate; it lets things take shape."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "光合作用",
+      "en": "Photosynthesis"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "植物借光合作用把阳光转成化学能，几乎所有食物链都由此开始。可借来比喻神圣孩童的活力：向外供给、让周围生长。",
+      "en": "Through photosynthesis plants turn sunlight into chemical energy, the start of nearly every food chain. A comparison for the Divine Child's vitality: energy that gives outward and lets things grow."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "太阳与向日葵",
+      "en": "Sun and sunflowers"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，太阳脸高悬，矮墙后开着向日葵，孩子骑白马举红旗。奶蛙版中，深色向日葵立在石墙后，古金太阳脸照亮花园。",
+      "en": "In the Waite tradition a sun face shines above sunflowers rising behind a low wall, as a child rides a white horse with a red banner. On the Naiwa card dark sunflowers stand behind a stone wall, lit by an antique-gold sun face."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_awakened",
+   "card": "major_20",
+   "name": {
+    "zh": "觉醒者",
+    "en": "The Awakened"
+   },
+   "drive": {
+    "zh": "重新理解自身",
+    "en": "Understanding oneself anew"
+   },
+   "light": {
+    "zh": [
+     "反思",
+     "更新"
+    ],
+    "en": [
+     "Reflection",
+     "Renewal"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "自责",
+     "自我否定"
+    ],
+    "en": [
+     "Self-blame",
+     "Self-negation"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "很少回头看自己走过的路，同样的模式一再出现，却没有停下来认出它。",
+     "en": "The road behind is rarely looked at; the same pattern keeps returning without being recognised."
+    },
+    "balance": {
+     "zh": "听见内在的召唤，诚实地回看过去，把经历重新理解，再站起来往前走。",
+     "en": "An inner call is heard; the past is looked at honestly, experience is understood anew, and one rises to go on."
+    },
+    "excess": {
+     "zh": "反思变成反复清算，每件旧事都拿出来再审一遍，只剩下对自己的指责。",
+     "en": "Reflection becomes endless reckoning; every old matter is tried again, until only self-accusation remains."
+    },
+    "blocked": {
+     "zh": "已经听见召唤，却被旧身份或他人的期待压住，站不起来去回应。",
+     "en": "The call has been heard, but an old identity or others' expectations weigh it down, and there is no rising to answer it."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火元素",
+      "en": "Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把审判配给火元素（现代另配冥王星）。火象征净化、点燃与转变，呼应号角声里旧状态被唤醒、重新开始。",
+      "en": "The Golden Dawn assigns Judgement to elemental Fire (modern astrology adds Pluto). Fire symbolises purifying, kindling and change — as an old state is woken by the trumpet and begins again."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "最后的审判",
+      "en": "The Last Judgement"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "基督教传统里，末日号角吹响，死者从坟墓复活受审，西方绘画反复描绘这一幕。借它看审判牌：重点不在惩罚，而在醒来站起。",
+      "en": "In Christian tradition the last trumpet sounds and the dead rise from their graves to be judged, a scene Western art paints again and again. Through it, the card's stress is less punishment than waking and rising."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "叙事身份",
+      "en": "Narrative identity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "麦克亚当斯提出，人通过讲述人生故事形成身份，而故事可以重讲。借它看觉醒者：重新理解自己，常是换一种方式讲过去。",
+      "en": "Dan McAdams proposed that people form identity through the life stories they tell, and stories can be retold. Through it, understanding oneself anew is often telling the past another way."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "省察的人生",
+      "en": "The examined life"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "柏拉图《申辩篇》记下苏格拉底的话：未经省察的人生不值得过。借它理解审判牌的反思：省察是为了看清，不是给自己定罪。",
+      "en": "Plato's Apology records Socrates saying the unexamined life is not worth living. Through it, Judgement's reflection is examining in order to see clearly, not to pass sentence on oneself."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "贝叶斯更新",
+      "en": "Bayesian updating"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "贝叶斯方法里，新证据按其分量调整原有判断，而不是全盘推翻或置之不理。可借来比喻觉醒者：在旧理解上修正，非重写一切。",
+      "en": "In Bayesian reasoning, new evidence adjusts a prior belief in proportion to its weight, neither overturning nor ignoring it. A comparison for the Awakened: revising old understanding, not rewriting all of it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "号角",
+      "en": "The trumpet"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，天使吹响挂红十字旗的号角，人们从棺中张臂起身，回应召唤。奶蛙版中，奶蛙吹响金号角，石匣打开，光灵升起。",
+      "en": "In the Waite tradition an angel sounds a trumpet hung with a red-cross banner and people rise from coffins with open arms, answering the call. On the Naiwa card, Naiwa blows a golden trumpet, stone chests open, and spirits of light rise."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_integrated_self",
+   "card": "major_21",
+   "name": {
+    "zh": "整合者",
+    "en": "The Integrated Self"
+   },
+   "drive": {
+    "zh": "达成整体性",
+    "en": "Achieving wholeness"
+   },
+   "light": {
+    "zh": [
+     "完整",
+     "统一"
+    ],
+    "en": [
+     "Wholeness",
+     "Unity"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "僵化",
+     "完美主义"
+    ],
+    "en": [
+     "Rigidity",
+     "Perfectionism"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "各个部分零散地并存，开了头的事越积越多，迟迟收不成一个整体。",
+     "en": "The parts sit side by side, unconnected; begun things pile up and never come together into a whole."
+    },
+    "balance": {
+     "zh": "把走过的各段连成一圈，让不同的部分各安其位，完成时也留着下一轮的开口。",
+     "en": "The stages travelled join into a circle, each part in its place, and completion leaves an opening for the next round."
+    },
+    "excess": {
+     "zh": "非要一切严丝合缝才算完成，圆被封死，任何变动都被当作破坏。",
+     "en": "Nothing counts as finished unless it fits perfectly; the circle is sealed shut, and any change feels like damage."
+    },
+    "blocked": {
+     "zh": "只差最后一步，却缺少收尾所需的条件，整体悬在将成未成之间。",
+     "en": "Only the last step remains, but the conditions to close are missing, so the whole hangs between almost and done."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土星",
+      "en": "Saturn"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把世界配给土星。土星位于古典七曜最外层，象征界限、时间与结构，也意味一轮的完成，呼应愚者之旅的终点。",
+      "en": "The Golden Dawn assigns the World to Saturn. Outermost of the seven classical planets, Saturn symbolises boundary, time and structure and the close of a round — fitting the end of the Fool's Journey."
+     }
+    },
+    "mythos": {
+     "title": {
+      "zh": "衔尾蛇",
+      "en": "Ouroboros"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "衔尾蛇咬着自己的尾巴，可上溯到古埃及，后在希腊炼金术文献中与「一即全」并列。借这个图像看世界牌：终点也是起点。",
+      "en": "The ouroboros, a serpent biting its own tail, goes back to ancient Egypt and later appears in Greek alchemical texts beside 'the All is One'. Through it, the World's end is also a beginning."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自性化",
+      "en": "Individuation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "荣格用「自性化」指逐步整合意识与无意识、成为更完整的自己，并认为它没有终点。借它看整合者：完整是持续整合，不是定型。",
+      "en": "Jung used 'individuation' for gradually integrating conscious and unconscious into a fuller self, a process he saw as never finished. Through it, the Integrated Self is ongoing integration, not a fixed shape."
+     }
+    },
+    "logos": {
+     "title": {
+      "zh": "整体与部分",
+      "en": "Whole and parts"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "亚里士多德在《形而上学》中指出，整体不只是部分的堆积，正如音节不等于字母之和。借它理解世界牌：部分相连，生出新整体。",
+      "en": "In the Metaphysics, Aristotle notes that a whole is more than a heap of parts, as a syllable is more than its letters. Through it, the World's parts join into something new."
+     }
+    },
+    "genesis": {
+     "title": {
+      "zh": "涌现",
+      "en": "Emergence"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "鸟群里每只鸟只跟随近旁几只，整群却画出流动的形状，无人指挥，这叫涌现。可借来比喻整合者：完整来自部分之间的关系。",
+      "en": "In a flock each bird follows only its nearest neighbours, yet the whole traces flowing shapes with no leader — emergence. A comparison for the Integrated Self: wholeness from relations between parts."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "椭圆花环",
+      "en": "The oval wreath"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "韦特传统里，持双杖的舞者在椭圆月桂花环中央，象征圆满。奶蛙版中，奶蛙漂浮在月桂、黑玫瑰与金丝带编的花环里，两手各持礼杖。",
+      "en": "In the Waite tradition a dancer with two wands moves inside an oval laurel wreath, a sign of fulfilment. On the Naiwa card, Naiwa floats inside a wreath of laurel, black roses and gold ribbon, a small wand in each hand."
+     }
+    }
+   }
+  }
+ ]
+}

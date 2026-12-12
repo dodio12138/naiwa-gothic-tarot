@@ -1081,6 +1081,7 @@ function readingHTML() {
     <div class="r-foot">
       <button class="plate sm" type="button" data-share>${t('share')}</button>
       <button class="plate sm" type="button" data-again>${t('again')}</button>
+      <button class="plate sm r-gate" type="button" data-gate>${t('openGate')}</button>
     </div>
     <p class="r-note">${t('disclaimer')}</p>`;
 }
@@ -1119,6 +1120,7 @@ function openReading() {
 readingInner.addEventListener('click', (e) => {
   if (e.target.closest('[data-again]')) return restart();
   if (e.target.closest('[data-share]')) return openShare();
+  if (e.target.closest('[data-gate]')) return enterCosmos({ view: 'astro', focus: S.picked.map((c) => c.data.id), gate: true });
   const item = e.target.closest('.r-item');
   if (item) {
     const c = S.picked.find((x) => x.slot === +item.dataset.slot);
@@ -1158,7 +1160,8 @@ function modalHTML(c) {
     <div class="m-sec dim"><h4>${t(c.reversed ? 'upright' : 'reversed')}</h4><p>${d[other]}</p>${facetsHTML(L[other])}</div>
     <div class="m-sec m-lore"><h4>${t('mScene')}</h4><p>${L.scene}</p></div>
     ${L.origin ? `<div class="m-sec m-lore"><h4>${t('mOrigin')}</h4><p>${L.origin}</p>
-      <p class="m-astro"><b>${t('mAstro')}</b>${L.astro}</p></div>` : ''}`;
+      <p class="m-astro"><b>${t('mAstro')}</b>${L.astro}</p></div>` : ''}
+    ${d.id.startsWith('major_') ? `<div class="m-temple"><button class="plate sm" type="button" data-temple="${d.id}">${t('toTemple')} ›</button></div>` : ''}`;
 }
 
 function openModal(c) {
@@ -1223,11 +1226,18 @@ function closeModal() {
 }
 
 modal.addEventListener('click', (e) => {
+  const tb = e.target.closest('[data-temple]');
+  if (tb) {
+    const focus = S.picked.length && S.phase !== 'intro' ? S.picked.map((c) => c.data.id) : [];
+    closeModal();
+    return enterCosmos({ view: 'temple', card: tb.dataset.temple, focus });
+  }
   if (e.target.closest('[data-close]') || e.target.classList.contains('modal-body')) closeModal();
 });
 addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
   if (S.modalCard) closeModal();
+  else if (cosmos?.isCosmosOpen()) cosmos.closeCosmos();
   else if (!codexEl.hidden) closeCodex();
 });
 
@@ -1363,6 +1373,25 @@ async function enterGame() {
   });
 }
 $('#game-link').addEventListener('click', enterGame);
+
+/* ════════ 天体仪 + 原型神殿（src/cosmos.js） ════════ */
+// 叠在最上层（弹窗之下），关掉后回到原来的页面；牌义大图仍用这里的弹窗。
+// 原型数据约 100KB，点开时才加载，不拖慢首页
+let cosmos = null;
+async function enterCosmos(o) {
+  audio.unlock(); audio.open();
+  if (!panel.hidden) toggleSettings(false);
+  hush();
+  cosmos ??= await import('./cosmos.js');
+  cosmos.openCosmos({
+    ...o, audio,
+    openCard(id, el, posText) {
+      const data = CARDS.find((c) => c.id === id);
+      if (data) openModal({ data, reversed: false, el, posText });
+    },
+  });
+}
+$('#cosmos-link').addEventListener('click', () => enterCosmos({ view: 'astro', focus: [] }));
 codexEl.addEventListener('click', (e) => {
   if (e.target.closest('[data-close-codex]')) return closeCodex();
   const b = e.target.closest('.cx-card.got');
@@ -1615,9 +1644,11 @@ function applyLang(rerender = true) {
   $('#question').placeholder = t('question');
   $('.auto-toggle span').textContent = t('autoToggle');
   $('#game-link').textContent = t('gameLink');
+  $('#cosmos-link').textContent = t('cosmosLink');
   $('#more-link').textContent = `${t('moreSpreads')} ›`;
   if (!pickerEl.hidden) renderPicker();
   relabelGame();
+  cosmos?.relabelCosmos();
   btnRevealAll.textContent = t('revealAll');
   btnRestart.textContent = t('restart');
   btnSkip.textContent = t('skip');
