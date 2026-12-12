@@ -94,3 +94,9 @@ python3 ai/train/eval_corpus.py qwen3:1.7b naiwa-sft:1.7b
 2. Kaggle 上 **Add Input → Notebook Output** 挂第四版训练笔记本（`kaggle-lora-qwen3-v4`）跑完的版本，要用里面的 `sft_adapter/`、`dpo_adapter/`。GPU T4 x2，Internet 打开，Save & Run All。
 3. 起点和参考模型都是 v4-dpo（两层 LoRA 依次合并），再加一层新 LoRA（r 8，只训注意力）。第九批过 3 遍，学习率 2e-5，beta 0.1，`rpo_alpha` 0.5。验证用 `dpo9_val`。
 4. 输出 `naiwa-qwen3-1.7b-v4-dpo2.q8_0.gguf`、`compare_dpo2.json`（第九批测试集 + v4 测试集抽 40 条，v4-dpo / v4-dpo2 对照）、`dpo2_log.json`、`train_meta.json`。本机导入为 `naiwa-v4-dpo2:1.7b`，按 v4 同样的标准验收，盲评对 v3-dpo2b。
+
+**结果（2026-12-12）**：一次跑完，全程 1.45 小时（5,238 秒）。
+- 训练数据 3,398 对，107 步，约 43 秒一步，最终训练损失 1.012。
+- 验证（`dpo9_val`）：第 53 步损失 0.850、偏向改写版 82%、分差 0.39；第 106 步损失 0.801、82%、分差 0.59。
+- 对照生成 57 条：笔记本自带硬检查 v4-dpo / v4-dpo2 都是 0 条问题；平均长度 104 → 96 字。
+- 本机验收见 `ai/eval/README.md`「v4-dpo2 验收」：大牌盲评追平 v3-dpo2b，小牌大胜。

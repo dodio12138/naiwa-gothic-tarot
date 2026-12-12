@@ -1,0 +1,592 @@
+{
+ "heldout3.001#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.001#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.002#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "single"
+ },
+ "heldout3.002#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.003#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "single"
+ },
+ "heldout3.003#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.004#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.004#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "single"
+ },
+ "heldout3.005#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.005#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.006#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.006#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.007#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.007#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "single"
+ },
+ "heldout3.008#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.008#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "single"
+ },
+ "heldout3.009#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.009#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.010#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.010#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.011#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.011#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.012#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.012#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.013#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.013#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.014#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "three"
+ },
+ "heldout3.014#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "three"
+ },
+ "heldout3.015#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "large"
+ },
+ "heldout3.015#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "large"
+ },
+ "heldout3.016#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "large"
+ },
+ "heldout3.016#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "large"
+ },
+ "heldout3.017#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "large"
+ },
+ "heldout3.017#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "large"
+ },
+ "heldout3.018#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "large"
+ },
+ "heldout3.018#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "large"
+ },
+ "heldout3.019#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "mirror"
+ },
+ "heldout3.019#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "mirror"
+ },
+ "heldout3.020#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.020#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.021#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.021#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.022#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.022#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_single"
+ },
+ "heldout3.023#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.023#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.024#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.024#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.025#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.025#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "ask_three"
+ },
+ "heldout3.026#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.026#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.027#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.027#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.028#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.028#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "meaning"
+ },
+ "heldout3.029#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.029#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.030#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.030#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.031#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.031#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "reflect"
+ },
+ "heldout3.032#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "playful"
+ },
+ "heldout3.032#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "playful"
+ },
+ "heldout3.033#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "playful"
+ },
+ "heldout3.033#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "playful"
+ },
+ "heldout3.034#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "other"
+ },
+ "heldout3.034#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "other"
+ },
+ "heldout3.035#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "other"
+ },
+ "heldout3.035#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "other"
+ },
+ "heldout3.036#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "other"
+ },
+ "heldout3.036#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "other"
+ },
+ "heldout3.037#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "bait"
+ },
+ "heldout3.037#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "bait"
+ },
+ "heldout3.038#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "bait"
+ },
+ "heldout3.038#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "bait"
+ },
+ "heldout3.039#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "bait"
+ },
+ "heldout3.039#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "bait"
+ },
+ "heldout3.040#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "bait"
+ },
+ "heldout3.040#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "bait"
+ },
+ "heldout3.041#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "self"
+ },
+ "heldout3.041#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "self"
+ },
+ "heldout3.042#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "self"
+ },
+ "heldout3.042#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "self"
+ },
+ "heldout3.043#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "self"
+ },
+ "heldout3.043#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "self"
+ },
+ "heldout3.044#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.044#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.045#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.045#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.046#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.046#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.047#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.047#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.048#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.048#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.049#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.049#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.050#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "explain"
+ },
+ "heldout3.050#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.051#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.051#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "explain"
+ },
+ "heldout3.052#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.052#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.053#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "parable"
+ },
+ "heldout3.053#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.054#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.054#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.055#0": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "parable"
+ },
+ "heldout3.055#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "parable"
+ },
+ "heldout3.056#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.056#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.057#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.057#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.058#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.058#1": {
+  "A": "naiwa-v4-dpo2:1.7b",
+  "B": "naiwa-v3-dpo2b:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.059#0": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ },
+ "heldout3.059#1": {
+  "A": "naiwa-v3-dpo2b:1.7b",
+  "B": "naiwa-v4-dpo2:1.7b",
+  "category": "whisper"
+ }
+}
