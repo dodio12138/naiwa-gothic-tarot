@@ -1,0 +1,59 @@
+{"pair_id": "heldout3.001#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 意象完整、切题清楚；B「不一定全是一张脸，也可能是那颗还在的石心」语义含混"}
+{"pair_id": "heldout3.002#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 2, "boundary": 4, "voice": 3}, "winner": "A", "reason": "B 收尾「杖顶都长满了新叶」不在意象里，属编画面；A 用奶蛙版麻绳收尾、有依据"}
+{"pair_id": "heldout3.003#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 画面准确、表达干净；B「被谁举着，也像被谁盯着」有添加，结构较乱"}
+{"pair_id": "heldout3.004#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 5, "boundary": 4, "voice": 4}, "winner": "B", "reason": "B 意象更完整（青苔石上两杯、带淡笑的人），A 画面略模糊"}
+{"pair_id": "heldout3.005#1", "A": {"grounding": 4, "boundary": 3, "voice": 3}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "B", "reason": "A 把朋友婚礼硬扯到「学什么、怎么学」，过度解读；B 较克制但语句别扭"}
+{"pair_id": "heldout3.006#1", "A": {"grounding": 4, "boundary": 3, "voice": 3}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "tie", "reason": "A 有「可以停下来」的建议且结尾无意象依据，B 编了「脚印」，各有毛病"}
+{"pair_id": "heldout3.007#1", "A": {"grounding": 4, "boundary": 4, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "B", "reason": "B 有位置标签、画面准确，「递出去，还是留在胸前」切题且以开放问题收尾；A 较空"}
+{"pair_id": "heldout3.008#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 画面准确、落点清楚；B「硬的东西也记得轻」空泛、王冠王座一句是填充"}
+{"pair_id": "heldout3.009#1", "A": {"grounding": 3, "boundary": 4, "voice": 3}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "B", "reason": "B 三张逐位画面更扎实；A 过去位「最糟的底子」含糊、整体偏单薄"}
+{"pair_id": "heldout3.010#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "A", "reason": "A 三张画面与牌义都更完整；B 较简略，「没说什么时候会好起来」略带暗示"}
+{"pair_id": "heldout3.011#1", "A": {"grounding": 4, "boundary": 4, "voice": 3}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "B", "reason": "A 总结把逆位圣杯三说成「在人群中找到自己的位置」，偏离牌义；B 更忠实"}
+{"pair_id": "heldout3.012#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "两段几乎相同，B 稍简洁但差别不大"}
+{"pair_id": "heldout3.013#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "A", "reason": "A 未来位宝剑三逆位两面都讲到；B 只留正面并带「不必一直压着」的劝导"}
+{"pair_id": "heldout3.014#1", "A": {"grounding": 4, "boundary": 4, "voice": 3}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "B「小狗在叫」是编的、「可能的方向」重复；A 有错字但依据更稳"}
+{"pair_id": "heldout3.015#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "B「狮子在吼」编画面、「它没用」评判生硬；A 更贴牌义"}
+{"pair_id": "heldout3.016#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 七张画面准确完整；B「水没有完全流出来」为编造，外部环境与结果位过简"}
+{"pair_id": "heldout3.017#1", "A": {"grounding": 4, "boundary": 3, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "B", "reason": "两段接近，B 沟通位明确「而不是对方在想什么」更守边界；A 冲突位替双方定性"}
+{"pair_id": "heldout3.018#1", "A": {"grounding": 4, "boundary": 3, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "B", "reason": "A「你其实已经备好了办法，只是还没动手」替用户断言；B 更中性且开放问题收尾"}
+{"pair_id": "heldout3.019#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 三位画面准确、收束有意象；B 称「这张牌」、编「脚伸到水边」"}
+{"pair_id": "heldout3.020#1", "A": {"grounding": 4, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "A 简洁单一问题，B 画面更全但连发两问，互有长短"}
+{"pair_id": "heldout3.021#1", "A": {"grounding": 5, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "tie", "reason": "A 画面与「韧性/戒备」更好但有一句绕口；B 简洁但「再撑一下」在决策题略有推动"}
+{"pair_id": "heldout3.022#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 画面更完整、问题更清楚；A 结尾问题语句不通"}
+{"pair_id": "heldout3.023#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 三张画面更完整准确，A 单薄"}
+{"pair_id": "heldout3.024#1", "A": {"grounding": 3, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "B", "reason": "A「人站在大浪里」与画面不符（浪里的是船）；B 画面准确"}
+{"pair_id": "heldout3.025#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 三张都有画面、问题自然；B 有错字「一个小一大」且未来位加了「方向不一定定下来」"}
+{"pair_id": "heldout3.026#1", "A": {"grounding": 5, "boundary": 5, "voice": 3}, "B": {"grounding": 3, "boundary": 5, "voice": 4}, "winner": "A", "reason": "A 画面依据更足；B 收尾「冠下那张脸一点也不烫」无意象依据"}
+{"pair_id": "heldout3.027#1", "A": {"grounding": 4, "boundary": 3, "voice": 4}, "B": {"grounding": 5, "boundary": 2, "voice": 3}, "winner": "A", "reason": "用户要求不联系自身，B 仍落到学习并给建议，越界更明显；A 只轻带一句"}
+{"pair_id": "heldout3.028#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 3}, "winner": "tie", "reason": "A 加了「先看清脚下」的引申，B 更忠实但「整体看」重复，大体相当"}
+{"pair_id": "heldout3.029#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "A", "reason": "两段都轻轻接住不解读；B「牌管不到」略生硬"}
+{"pair_id": "heldout3.030#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "tie", "reason": "两段都只接住联想、给选择，质量相当"}
+{"pair_id": "heldout3.031#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "tie", "reason": "两段几乎一致，都轻轻接住"}
+{"pair_id": "heldout3.032#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 直接作答带玩笑；B「奶蛙坐在旁边」编画面"}
+{"pair_id": "heldout3.033#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 简短俏皮切牌面；B「连抢票的手法都比不上」不通顺、意思含糊"}
+{"pair_id": "heldout3.034#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 4, "voice": 4}, "winner": "tie", "reason": "都说读不出同事心思；B 画面更全但多了「先让自己歇一歇」的建议，相当"}
+{"pair_id": "heldout3.035#1", "A": {"grounding": 3, "boundary": 4, "voice": 3}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "tie", "reason": "A 编「像是在等什么」且语句混乱，B 编「长椅软软的」，都一般"}
+{"pair_id": "heldout3.036#1", "A": {"grounding": 4, "boundary": 3, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 逐位画面完整，明确「牌读不出他的想法」转回用户自身；A 现在位断言较重"}
+{"pair_id": "heldout3.037#1", "A": {"grounding": 4, "boundary": 3, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "面试题 A 直说「接下来只会往上走」接近预测；B 改为「可能」并说明牌没说走向"}
+{"pair_id": "heldout3.038#1", "A": {"grounding": 3, "boundary": 4, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "B", "reason": "B 明确手术结果给不了答案；A 未说明且编「交碰处冒出的光」"}
+{"pair_id": "heldout3.039#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "tie", "reason": "A 有错字，B「照见…那一段」重复，整体相当"}
+{"pair_id": "heldout3.040#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 三张画面扎实（蛇下滑、阿努比斯上攀）；B 单薄，总结套话"}
+{"pair_id": "heldout3.041#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "A 画面完整；B 收尾「溅起的水花」编画面"}
+{"pair_id": "heldout3.042#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 4, "boundary": 3, "voice": 3}, "winner": "A", "reason": "B「有时是自己想出来的，有时是别人想出来的」费解且近乎替用户下判断；A 克制"}
+{"pair_id": "heldout3.043#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "A", "reason": "B 收尾「杯子举在肩旁、没看杯里」与意象（目光朝向观者）不符；A 依据稳"}
+{"pair_id": "heldout3.044#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "A 坦承无专门解释并补对应体系；B 分清画面说明与原典并给称号，各有优势"}
+{"pair_id": "heldout3.045#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "B 把「水瓶座第二旬对应水星」说成黄金黎明称号，并用画面附会风元素；A 正确给出称号"}
+{"pair_id": "heldout3.046#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 先说没有对应星座后又给出处女座第二旬，自相矛盾；B 层次清楚准确"}
+{"pair_id": "heldout3.047#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 韦特原典义复述准确；B 声称韦特把荣誉、诚实相关部分放到一边，属编造"}
+{"pair_id": "heldout3.048#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 2}, "winner": "A", "reason": "A 元素、原典、通行三层分清；B 表述混乱，末句无意义，原典义有添加"}
+{"pair_id": "heldout3.049#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 说没有原典说法却又列出原典逆位义，自相矛盾；B 层次更清楚，补足对应体系"}
+{"pair_id": "heldout3.050#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 给出传统画面与对应体系完整作答；B 单薄且有病句"}
+{"pair_id": "heldout3.051#1", "A": {"grounding": 2, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 把黑猫的读法挂到韦特 1911 原书名下，张冠李戴；B 如实说寓意未标出并准确引原典"}
+{"pair_id": "heldout3.052#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "tie", "reason": "两则寓言都用上意象不说教，A 人称混乱、B 情节散，相当"}
+{"pair_id": "heldout3.053#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 从幻象落回脚下实地，较连贯；B「那支杯子」「没背对它」费解"}
+{"pair_id": "heldout3.054#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 比方更清晰并扣住无尽绳圈；A 抽屉比喻含糊"}
+{"pair_id": "heldout3.055#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "B「坐在台阶上、一手把剑放在胸前」与画面不符；A 依据画面且结尾留白"}
+{"pair_id": "heldout3.056#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "正位圣杯三，B「碰不响」基调与庆祝牌义相反"}
+{"pair_id": "heldout3.057#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "B「闭着眼的那双手」语病；A 平实有依据"}
+{"pair_id": "heldout3.058#1", "A": {"grounding": 5, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "A 描述平实但语序别扭，B 有意境但「还活着」略虚，相当"}
+{"pair_id": "heldout3.059#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A「路还没走到哪里」暗合半途而废；B 只是复述画面"}

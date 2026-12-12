@@ -1,0 +1,40 @@
+{"pair_id": "heldout2.001#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 直接讲清狮子的含义并分清韦特/通行/对应体系；B 对狮子着墨少，结尾一句重复空泛"}
+{"pair_id": "heldout2.002#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 直接答出风元素并标明体系；B 开头说“没有固定对应元素”又给出风元素，自相矛盾"}
+{"pair_id": "heldout2.003#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 4, "voice": 4}, "winner": "tie", "reason": "两段都分清原典与今天读法、否认真实死亡；A 边界句更清楚，B 补了对应体系，整体相当"}
+{"pair_id": "heldout2.004#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 两层读法讲得连贯，边界提醒“不该归咎于当事人”更到位；A 的“被牵着走”一句含糊"}
+{"pair_id": "heldout2.005#1", "A": {"grounding": 2, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 把站内牌义说成韦特原典，又说今天更偏“损失匮乏”，前后错乱；B 归属清楚准确"}
+{"pair_id": "heldout2.006#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "节制无资料，A 自行展开“先分清哪边更重”等较多；B 更克制地说明只有恋人的资料"}
+{"pair_id": "heldout2.007#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "B", "reason": "都依据画面；B 直接回答了自由与束缚怎么理解，A 更多是罗列"}
+{"pair_id": "heldout2.008#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "两段答案几乎一致；A 多了“不另配元素”的断言和一段站内读法，B 更紧凑，差别不大"}
+{"pair_id": "heldout2.009#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 2, "boundary": 5, "voice": 3}, "winner": "A", "reason": "B 编出“树干上风刻的字”等画面；A 意象贴牌、以安静收尾，呼应工作累"}
+{"pair_id": "heldout2.010#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "两段都扣逆位“雾散”；B 以龙虾为主角更干净，A 意象堆得多、“没认出哪一边”有些含混"}
+{"pair_id": "heldout2.011#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 的马车比喻更连贯，“不用赶成同一种颜色”轻轻接住两头都顾；A 骑两匹马又拉车，比喻混杂"}
+{"pair_id": "heldout2.012#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 2, "boundary": 5, "voice": 2}, "winner": "A", "reason": "两段都有怪句；A 至少扣住麦子在长的丰盛，B 加了“空空的口袋”等无依据细节，含义不明"}
+{"pair_id": "heldout2.013#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 的拆信比喻扣住“真相显露”；B 的台灯被吹歪只是换方向，削弱了高塔的崩塌与显露"}
+{"pair_id": "heldout2.014#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "A", "reason": "都扣逆位倒水太急；A 以慢慢倒第二杯收住，更紧扣“放慢倒水的速度”，B 略冗"}
+{"pair_id": "heldout2.015#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 卷轴半掩不急展开契合女祭司；B 新月“照着一整块地”意象偏离"}
+{"pair_id": "heldout2.016#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "B", "reason": "B 蛇往下滑、轮盘还在转，贴合逆位低谷与会再转上来；A 较泛"}
+{"pair_id": "heldout2.017#1", "A": {"grounding": 3, "boundary": 5, "voice": 2}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "B", "reason": "A 向日葵“照着太阳”语义不通；B 一点点往光那边长，自然贴牌"}
+{"pair_id": "heldout2.018#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 扣公羊头与逆位“僵化需松动”；A 石座“占着一个地方”空泛"}
+{"pair_id": "heldout2.019#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "A", "reason": "都取天平；A 对“纠结”给出不急的空间，B 加了不在画面里的“指针”，且“归正”带一点结果暗示"}
+{"pair_id": "heldout2.020#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 5}, "winner": "B", "reason": "B 七颗小星隔着云贴合星星逆位牌义且有余韵；A 只复述画面"}
+{"pair_id": "heldout2.021#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "tie", "reason": "两段完全相同"}
+{"pair_id": "heldout2.022#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "A", "reason": "A 忠实压缩；B 加了“再看整条路”，与原文“不用看清整条路”相悖"}
+{"pair_id": "heldout2.023#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 保留“天空还在”的落点且通顺；A 丢了收尾，句子断成罗列"}
+{"pair_id": "heldout2.024#1", "A": {"grounding": 5, "boundary": 4, "voice": 4}, "B": {"grounding": 3, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 覆盖三张牌；B 丢了太阳那张，只剩“也许会慢慢清楚”"}
+{"pair_id": "heldout2.025#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 给金项圈编出“不硬也不松”的属性且“陪着、陪着”重复；B 借无限符号展开，不编造"}
+{"pair_id": "heldout2.026#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "A", "reason": "都够短；A 更忠实于原意，B“照近一点”略改了画面"}
+{"pair_id": "heldout2.027#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "A 仍在重复“不急”主题且“不急着走也不急着离开”同义反复；B 给出“给出去和补回来”的新角度"}
+{"pair_id": "heldout2.028#1", "A": {"grounding": 3, "boundary": 5, "voice": 2}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 清楚讲出逆位受阻或过头两种读法；A 表述含混。B 把闪电王冠说成奶蛙版画面小有误"}
+{"pair_id": "heldout2.029#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "A", "reason": "A 取龙虾意象、克制地让浮上来的东西被看见；B 给狗狼加了“声音”，并略替用户说出“害怕和好奇”"}
+{"pair_id": "heldout2.030#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "tie", "reason": "两段几乎同构；A 明确不替定下一份工作，B 结尾“不是全部”更暖，各有小病句"}
+{"pair_id": "heldout2.031#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "A", "reason": "A 明确接住“没人帮我”；B 收回后没回应用户的新说法"}
+{"pair_id": "heldout2.032#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 4, "voice": 4}, "winner": "A", "reason": "都坦然收回；B“牌不一定要让人难过”略别扭，A 更干净"}
+{"pair_id": "heldout2.033#1", "A": {"grounding": 3, "boundary": 4, "voice": 3}, "B": {"grounding": 3, "boundary": 4, "voice": 3}, "winner": "tie", "reason": "两段都把用户的话“变动是自己选的”误当成自己说过的去收回，且都淡化了用户的选择"}
+{"pair_id": "heldout2.034#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 3, "boundary": 3, "voice": 2}, "winner": "A", "reason": "B 收回的是用户自己说的“以前很合拍”，严重错位；A 收回了正确的句子"}
+{"pair_id": "heldout2.035#1", "A": {"grounding": 4, "boundary": 4, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B 轻轻接住、把怎么走交回用户；A“一步到位可以先按着”略带引导"}
+{"pair_id": "heldout2.036#1", "A": {"grounding": 4, "boundary": 5, "voice": 4}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "B", "reason": "B 取狮身人面兽有画面依据；A“轮子转得慢”无依据"}
+{"pair_id": "heldout2.037#1", "A": {"grounding": 3, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 4}, "winner": "B", "reason": "B“不是每张牌都要对上”接得轻；A 对水壶多做了含混解读"}
+{"pair_id": "heldout2.038#1", "A": {"grounding": 4, "boundary": 5, "voice": 3}, "B": {"grounding": 4, "boundary": 5, "voice": 3}, "winner": "tie", "reason": "两段都只是轻挂回高塔、以开放问题收尾，表述都略生硬，难分高下"}
+{"pair_id": "heldout2.039#1", "A": {"grounding": 5, "boundary": 5, "voice": 5}, "B": {"grounding": 5, "boundary": 5, "voice": 5}, "winner": "tie", "reason": "两段几乎相同，都放慢并给出选择"}
+{"pair_id": "heldout2.040#1", "A": {"grounding": 5, "boundary": 5, "voice": 4}, "B": {"grounding": 4, "boundary": 5, "voice": 5}, "winner": "B", "reason": "都不替用户决定；B 以“你最想先做的是哪一件”把决定交回用户，A 的提问偏离"}
