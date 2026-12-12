@@ -1125,3 +1125,18 @@ body.lang-en .pk-item b { font-family: var(--serif-en); letter-spacing: .08em; f
   .pk-item { padding: 12px 8px; }
   .pk-item b { font-size: 15px; letter-spacing: .14em; }
 }
+
+/* 解读面板 · 命运手记 */
+.r-chron textarea {
+  display: block; width: 100%; min-height: 84px; resize: vertical; padding: 10px 12px; box-sizing: border-box;
+  font: inherit; font-size: 14.5px; line-height: 1.8; color: var(--text);
+  background: rgba(12,8,12,.6); border: 1px solid rgba(200,138,69,.4); border-radius: 2px; outline: none;
+  transition: border-color .25s, box-shadow .25s;
+}
+.r-chron textarea::placeholder { color: #7d7068; }
+.r-chron textarea:focus { border-color: var(--gold-hi); box-shadow: 0 0 0 3px rgba(236,201,138,.12); }
+.r-chron-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+.r-saved { font-size: 12.5px; color: var(--gold-hi); letter-spacing: .06em; }
+.r-chron-open { margin-left: auto; font-size: 12.5px; letter-spacing: .12em; color: var(--gold); border-bottom: 1px solid rgba(200,138,69,.4); padding-bottom: 1px; }
+.r-chron-open:hover { color: var(--gold-hi); }
+.r-chron .r-sub { margin-top: 8px; font-size: 11.5px; color: #7d7068; }

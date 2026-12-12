@@ -117,6 +117,8 @@ const S = {
   phase: 'intro',     // intro → dealing → pick → gather → reveal → done
   key: null,
   spread: null,
+  chronicleId: null,  // 这次解读已经收进手记的那一条
+  note: '',           // 解读面板里写的感想（草稿，跟着会话保存）
   question: '',
   cards: [],          // 全部 22 张（洗好顺序）
   picked: [],
@@ -1082,12 +1084,27 @@ function readingHTML() {
       </div>`;
     }).join('')}
     ${layersHTML()}
+    ${chronicleHTML()}
     <div class="r-foot">
       <button class="plate sm" type="button" data-share>${t('share')}</button>
       <button class="plate sm" type="button" data-again>${t('again')}</button>
       <button class="plate sm r-gate" type="button" data-gate>${t('openGate')}</button>
     </div>
     <p class="r-note">${t('disclaimer')}</p>`;
+}
+
+// 命运手记：写几句感想，收进本机的手记（src/chronicle.js，IndexedDB，不上传）
+function chronicleHTML() {
+  return `<section class="r-layer r-chron">
+      <h3>${t('rChronicle')}</h3>
+      <textarea id="r-note" rows="3" maxlength="4000" placeholder="${esc(t('notePh'))}">${esc(S.note)}</textarea>
+      <div class="r-chron-row">
+        <button class="plate sm" type="button" data-keep>${t(S.chronicleId ? 'updateNote' : 'keepNote')}</button>
+        <span class="r-saved" role="status" aria-live="polite"></span>
+        <button class="r-chron-open" type="button" data-chronicle>${t('openChronicle')}</button>
+      </div>
+      <p class="r-sub">${t('noteLocal')}</p>
+    </section>`;
 }
 
 // 分层解读：牌与牌之间 → 整体 → 留给你的问题（src/reading.js，模板化，不预测）
@@ -1123,6 +1140,8 @@ function openReading() {
 
 readingInner.addEventListener('click', (e) => {
   if (e.target.closest('[data-again]')) return restart();
+  if (e.target.closest('[data-keep]')) return keepInChronicle(e.target.closest('[data-keep]'));
+  if (e.target.closest('[data-chronicle]')) return enterChronicle();
   if (e.target.closest('[data-share]')) return openShare();
   if (e.target.closest('[data-gate]')) {
     // 黄道十二宫：把每一宫抽到的牌带进天体仪，第 n 宫对应第 n 个星座
@@ -1247,6 +1266,7 @@ addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
   if (S.modalCard) closeModal();
   else if (cosmos?.isCosmosOpen()) cosmos.closeCosmos();
+  else if (chronicle?.isChronicleOpen()) chronicle.closeChronicle();
   else if (!codexEl.hidden) closeCodex();
 });
 
@@ -1387,6 +1407,71 @@ $('#game-link').addEventListener('click', enterGame);
 // 叠在最上层（弹窗之下），关掉后回到原来的页面；牌义大图仍用这里的弹窗。
 // 原型数据约 100KB，点开时才加载，不拖慢首页
 let cosmos = null;
+let chronicle = null;   // 命运手记模块，按需加载（applyLang 启动时就会用到，所以声明放在这里）
+/* ════════ 命运手记（src/chronicle.js，按需加载） ════════ */
+const loadChronicle = async () => (chronicle ??= await import('./chronicle.js'));
+const hhmm = (d) => `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+async function keepInChronicle(btn) {
+  if (!S.picked.length || btn.disabled) return;
+  audio.click();
+  btn.disabled = true;
+  const status = readingInner.querySelector('.r-saved');
+  try {
+    const ch = await loadChronicle();
+    const e = await ch.saveEntry({
+      id: S.chronicleId, key: S.key, question: S.question, note: S.note,
+      cards: S.picked.map((c) => ({ id: c.data.id, reversed: c.reversed, slot: c.slot, wi: c.wi })),
+    });
+    S.chronicleId = e.id;
+    saveSession();
+    btn.textContent = t('updateNote');
+    status.textContent = t('noteSaved')(hhmm(new Date(e.updated)));
+  } catch {
+    status.textContent = t('noteFail');
+  } finally {
+    btn.disabled = false;
+  }
+}
+let noteT = 0;
+readingInner.addEventListener('input', (e) => {
+  if (e.target.id !== 'r-note') return;
+  S.note = e.target.value;
+  readingInner.querySelector('.r-saved').textContent = '';
+  clearTimeout(noteT);
+  noteT = setTimeout(saveSession, 400);
+});
+async function enterChronicle() {
+  audio.unlock(); audio.click();
+  if (!panel.hidden) toggleSettings(false);
+  await loadChronicle();
+  chronicle.openChronicle({
+    audio,
+    onReplay: replayEntry,
+    onDelete(id) {   // 删掉的正是这次解读收进的那条：按钮改回「收进手记」
+      if (id !== S.chronicleId) return;
+      S.chronicleId = null;
+      saveSession();
+      const b = readingInner.querySelector('[data-keep]');
+      if (b) b.textContent = t('keepNote');
+      const st = readingInner.querySelector('.r-saved');
+      if (st) st.textContent = '';
+    },
+  });
+}
+// 回放：把这条手记里的牌原样摆回桌面（全部翻开）并打开解读；不计入图鉴、不算今日一签
+async function replayEntry(e) {
+  if (S.phase === 'game') return;
+  if (S.phase !== 'intro') await restart();
+  if (S.busy || S.phase !== 'intro') return;
+  S.busy = true;
+  hush();
+  await introOut();
+  restoreSession({ v: 1, key: e.key, question: e.question, cid: e.id, note: e.note, cards: e.cards.map((c) => ({ ...c, revealed: true })) });
+  saveSession();
+  S.busy = false;
+}
+$('#chronicle-link').addEventListener('click', () => { if (S.phase === 'intro' && !S.busy) enterChronicle(); });
+
 async function enterCosmos(o) {
   audio.unlock(); audio.open();
   if (!panel.hidden) toggleSettings(false);
@@ -1523,7 +1608,7 @@ async function restart() {
   reading.hidden = true;
   gsap.set(reading, { clearProps: 'transform' });
   stage.innerHTML = '';
-  Object.assign(S, { phase: 'intro', key: null, spread: null, cards: [], picked: [], slots: [], readingOpen: false, auto: false, fate: null, replay: false });
+  Object.assign(S, { phase: 'intro', key: null, spread: null, cards: [], picked: [], slots: [], readingOpen: false, auto: false, fate: null, replay: false, chronicleId: null, note: '' });
   clearSession();
   renderHomeExtras();
   setSkipping(false);
@@ -1654,10 +1739,12 @@ function applyLang(rerender = true) {
   $('.auto-toggle span').textContent = t('autoToggle');
   $('#game-link').textContent = t('gameLink');
   $('#cosmos-link').textContent = t('cosmosLink');
+  $('#chronicle-link').textContent = t('chronicleLink');
   $('#more-link').textContent = `${t('moreSpreads')} ›`;
   if (!pickerEl.hidden) renderPicker();
   relabelGame();
   cosmos?.relabelCosmos();
+  chronicle?.relabelChronicle();
   btnRevealAll.textContent = t('revealAll');
   btnRestart.textContent = t('restart');
   btnSkip.textContent = t('skip');
@@ -1727,7 +1814,7 @@ const SESSION_KEY = 'naiwa-tarot-session';
 function saveSession() {
   if (!S.key || !S.picked.length) return;
   const data = {
-    v: 1, key: S.key, question: S.question,
+    v: 1, key: S.key, question: S.question, cid: S.chronicleId, note: S.note,
     cards: S.picked.map((c) => ({ id: c.data.id, reversed: c.reversed, slot: c.slot, revealed: !!c.revealed, wi: c.wi })),
   };
   try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(data)); } catch { /* 忽略 */ }
@@ -1746,6 +1833,8 @@ function restoreSession(d) {
   S.key = d.key;
   S.spread = SPREADS[d.key];
   S.question = d.question || '';
+  S.chronicleId = d.cid || null;
+  S.note = d.note || '';
   $('#question').value = S.question;
   intro.classList.add('gone');
   intro.style.visibility = 'hidden';

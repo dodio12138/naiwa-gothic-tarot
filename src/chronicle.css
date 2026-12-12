@@ -1,0 +1,77 @@
+/* ───────── 命运手记（src/chronicle.js） ───────── */
+#chronicle {
+  position: fixed; inset: 0; z-index: 45; overflow-y: auto; overscroll-behavior: contain;
+  background:
+    radial-gradient(70% 50% at 50% 0%, rgba(58,28,48,.55), transparent 70%),
+    radial-gradient(120% 80% at 50% 0%, rgba(30,16,26,.97), rgba(11,8,11,.985) 60%);
+  backdrop-filter: blur(8px);
+  scrollbar-width: thin; scrollbar-color: rgba(200,138,69,.35) transparent;
+}
+#chronicle[hidden] { display: none; }
+.ch-inner { max-width: 760px; margin: 0 auto; padding: calc(70px + var(--top-safe)) 22px calc(60px + var(--sa-b)); }
+
+.ch-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 10px 2px 12px; margin-bottom: 18px; border-bottom: 1px solid rgba(200,138,69,.25);
+  font-size: 13px; letter-spacing: .12em; color: var(--muted);
+}
+.ch-tools { display: flex; gap: 6px; flex-wrap: wrap; }
+.ch-tools button, .ch-import {
+  padding: 5px 14px; font-size: 12.5px; letter-spacing: .14em; color: var(--gold-hi); cursor: pointer;
+  border: 1px solid rgba(200,138,69,.45); background: rgba(30,18,26,.6); transition: background .25s, border-color .25s, color .25s;
+}
+.ch-tools button:hover, .ch-import:hover { background: rgba(200,138,69,.16); border-color: var(--gold-hi); }
+.ch-tools button:disabled { opacity: .35; cursor: default; background: none; }
+.ch-import:focus-within { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+.ch-danger, .ch-del { color: #e3a2b3 !important; }
+.armed { color: #fff !important; background: rgba(150,48,74,.75) !important; border-color: #d0607e !important; }
+body.lang-en .ch-bar, body.lang-en .ch-tools button, body.lang-en .ch-import { letter-spacing: .04em; }
+
+.ch-toast { min-height: 20px; margin: -8px 0 8px; text-align: center; font-size: 13px; line-height: 20px; color: var(--gold-hi); opacity: 0; transition: opacity .3s; }
+.ch-toast.on { opacity: 1; }
+.ch-warn { margin: 0 0 18px; padding: 10px 14px; font-size: 13px; line-height: 1.8; color: #f0d6de; border: 1px solid rgba(208,96,126,.5); background: rgba(90,30,48,.35); }
+.ch-empty { margin: 50px auto; max-width: 420px; text-align: center; font-size: 14.5px; line-height: 2; color: var(--muted); letter-spacing: .06em; }
+.ch-privacy { margin: 30px auto 0; max-width: 520px; text-align: center; font-size: 11.5px; line-height: 1.9; color: #7d7068; letter-spacing: .04em; }
+
+/* 每一条：双层金边面板，上方一颗菱形饰钉 */
+.ch-list { display: grid; gap: 22px; }
+.ch-entry {
+  position: relative; overflow: hidden; padding: 20px 24px 16px;
+  background: linear-gradient(180deg, rgba(236,201,138,.05), transparent 30%), linear-gradient(180deg, rgba(32,21,34,.92), rgba(15,10,16,.94));
+  border: 1px solid rgba(200,138,69,.5);
+  box-shadow: inset 0 0 0 4px rgba(11,8,11,.85), inset 0 0 0 5px rgba(200,138,69,.22), 0 18px 44px rgba(0,0,0,.5);
+}
+.ch-entry > header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.ch-entry time { font-size: 12px; letter-spacing: .12em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ch-entry header b { font-size: 15px; font-weight: 600; letter-spacing: .24em; color: var(--gold-hi); }
+body.lang-en .ch-entry header b { font-family: var(--serif-en); letter-spacing: .06em; }
+.ch-q { margin: 10px 0 12px; font-size: 16px; line-height: 1.7; color: var(--text); letter-spacing: .04em; }
+.ch-q::before { content: '「'; color: var(--gold); } .ch-q::after { content: '」'; color: var(--gold); }
+body.lang-en .ch-q::before { content: '“'; } body.lang-en .ch-q::after { content: '”'; }
+.ch-q.none, .ch-note.none { font-size: 13px; color: #7d7068; font-style: italic; }
+.ch-q.none::before, .ch-q.none::after, body.lang-en .ch-q.none::before, body.lang-en .ch-q.none::after { content: none; }
+.ch-cards { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-end; }
+.ch-thumb { position: relative; width: 44px; aspect-ratio: 2 / 3; border-radius: 3px; overflow: hidden; background: #0c0809; box-shadow: 0 0 0 1px rgba(200,138,69,.55), 0 6px 14px rgba(0,0,0,.55); }
+.ch-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ch-thumb.rev img { rotate: 180deg; }
+.ch-thumb em { position: absolute; right: 2px; bottom: 2px; padding: 0 3px; font-style: normal; font-size: 9.5px; line-height: 1.4; color: #fff; background: rgba(138,68,88,.9); border-radius: 2px; }
+.ch-more { align-self: center; padding: 0 6px; font-family: var(--serif-en); font-size: 13px; color: var(--gold); }
+.ch-names { margin: 10px 0 0; font-size: 12.5px; line-height: 1.8; color: var(--muted); letter-spacing: .06em; }
+.ch-names i { margin: 0 6px; font-style: normal; color: rgba(200,138,69,.6); }
+.ch-names small { margin-left: 3px; font-size: 10px; color: #d58aa0; }
+.ch-note {
+  margin: 12px 0 0; padding: 10px 14px; font-size: 14.5px; line-height: 1.9; color: #ddd0c4; white-space: pre-wrap; overflow-wrap: anywhere;
+  border-left: 2px solid rgba(200,138,69,.55); background: rgba(236,201,138,.04);
+  display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden;
+}
+.ch-note.none { background: none; border-left-color: rgba(200,138,69,.2); }
+.ch-entry footer { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 14px; }
+.ch-del { padding: 4px 10px; font-size: 12.5px; letter-spacing: .14em; border: 1px solid transparent; transition: border-color .25s, background .25s; }
+.ch-del:hover { border-color: rgba(208,96,126,.5); }
+
+@media (max-width: 600px) {
+  .ch-inner { padding-left: 14px; padding-right: 14px; }
+  .ch-entry { padding: 16px 16px 12px; }
+  .ch-thumb { width: 38px; }
+  .ch-bar { justify-content: center; }
+}
