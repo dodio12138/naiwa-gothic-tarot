@@ -1,4 +1,4 @@
-"""单次解读：python3 ai/runtime/cli.py <牌阵> <牌:方向:位置> ... [--q 问题] [--say 用户说的话] [--model 模型名，默认 naiwa-v3-dpo2b:1.7b] [--trace]
+"""单次解读：python3 ai/runtime/cli.py <牌阵> <牌:方向:位置> ... [--q 问题] [--say 用户说的话] [--model 模型名，默认 naiwa-v4-dpo2:1.7b] [--trace]
 例：python3 ai/runtime/cli.py three major_16:r:past major_17:u:present major_18:u:future --q 分手以后我还能好起来吗
 方向：u 正位，r 逆位。--trace 打印完整调试轨迹（检索、状态、动作、提示词）。"""
 import json
