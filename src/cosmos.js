@@ -1,6 +1,7 @@
 // 天体仪 + 原型神殿（设计稿 docs/design-cosmos.md 第 4、6、8 节，V1）
 //   天体仪：外环 36 旬（小牌 2～10）、中环 12 星座、内环古典七曜、中心奶蛙；元素层可切换。
 //           对应采用黄金黎明体系，数据直接取自 data/cards.json 的 astro 字段，是象征性星图，不是天文观测。
+//   真实天空：src/sky.js（按设备时间算日月五星的真实黄经，和象征性星图分开）。
 //   原型神殿：78 张牌的原创原型（data/archetypes.json）：光明面 / 阴影面、四种表达状态；
 //           大牌六个知识节点，小牌四个（传统对应 / 数字阶段 / 心理类比 / 牌面意象）。
 //           原型描述处境里的行为模式，不是人格测评；类比节点标明是类比。
@@ -10,6 +11,7 @@ import ARCH_DATA from '../data/archetypes.json';
 import { artSrc } from './cards.js';
 import { getLang, titleCase } from './i18n.js';
 import { makeGraph } from './graph.js';
+import { makeSky } from './sky.js';
 import './cosmos.css';
 
 const RAW = CARDS_DATA.cards;
@@ -232,6 +234,12 @@ const G = () => (graphView ??= makeGraph({
   RAW, BY_ID, ARCH, PLANETS, SIGNS, ELEMENTS, DECANS, en, L, esc, cardName, archName, nameOf, artSrc, UI, ICON, star4, SVG_DEFS, reduced,
   audio: () => deps?.audio,
 }));
+/* ════════ 真实天空（src/sky.js） ════════ */
+let skyView = null;
+const SK = () => (skyView ??= makeSky({
+  SIGNS, PLANET, DECANS, BY_ID, R, pt, seg, f, SVG_DEFS, UI, esc, nameOf, en, reduced,
+  cardBtn: (id, small) => cardBtn(id, small), audio: () => deps?.audio,
+}));
 const graphBtn = (id) => `<button class="cz-go cz-tog" type="button" data-graph="${id}">${tx('toGraph')} ›</button>`;
 
 /* ════════ DOM ════════ */
@@ -253,11 +261,12 @@ function build() {
   root.style.setProperty('--starchart', `url("${UI('starchart.webp')}")`);
   document.body.appendChild(root);
   root.addEventListener('click', onClick);
-  root.addEventListener('input', (e) => { if (state.view === 'graph') G().onInput(e); });
+  root.addEventListener('input', (e) => { if (state.view === 'graph') G().onInput(e); if (state.view === 'sky') SK().onInput(e); });
   root.addEventListener('pointerover', (e) => { if (state.view === 'graph') G().onHover(e); });
   root.addEventListener('focusin', (e) => { if (state.view === 'graph') G().onHover(e); });
   root.addEventListener('keydown', (e) => {
     if (state.view === 'graph' && G().onKey(e)) return;
+    if (state.view === 'sky' && SK().onKey(e)) return;
     if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.cz-node')) { e.preventDefault(); onClick(e); }
     if (state.view === 'temple' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.target.closest('input')) step(e.key === 'ArrowLeft' ? -1 : 1);
   });
@@ -268,13 +277,14 @@ function render() {
     <div class="cz-sky" aria-hidden="true"></div>
     <header class="cz-head">
       <div class="cz-tabs" role="tablist">
-        ${['astro', 'temple', 'graph'].map((v) => `<button class="plate sm" type="button" role="tab" data-view="${v}" aria-selected="${state.view === v}">${(v === 'temple' && tx('tabTemple')) || tx(v)}</button>`).join('')}
+        ${['astro', 'temple', 'graph', 'sky'].map((v) => `<button class="plate sm" type="button" role="tab" data-view="${v}" aria-selected="${state.view === v}">${v === 'sky' ? SK().label() : (v === 'temple' && tx('tabTemple')) || tx(v)}</button>`).join('')}
       </div>
       <i class="cz-div" aria-hidden="true"></i>
       <button class="plate sm icon cz-close" type="button" data-close aria-label="${tx('close')}">✕</button>
     </header>
-    <div class="cz-body">${state.view === 'astro' ? astroHTML() : state.view === 'temple' ? templeHTML() : G().html()}</div>`;
+    <div class="cz-body">${state.view === 'astro' ? astroHTML() : state.view === 'temple' ? templeHTML() : state.view === 'sky' ? SK().html() : G().html()}</div>`;
   if (state.view === 'astro') paintAstro();
+  if (state.view === 'sky') SK().mount(root);
   if (state.view === 'graph') G().mount(root);
 }
 
@@ -505,6 +515,7 @@ function step(d) {
 }
 
 function switchView(view, opts = {}) {
+  if (view === 'sky' && state.view !== 'sky') SK().now();   // 每次切进来都从此刻开始
   state.view = view;
   if (opts.card && ARCH[opts.card]) state.card = opts.card;
   if (opts.sel !== undefined) state.sel = opts.sel;
@@ -523,6 +534,7 @@ function onClick(e) {
   const gr = t.closest('[data-graph]'); if (gr) { deps?.audio?.click(); G().setCenter(gr.dataset.graph); return switchView('graph'); }
   const as = t.closest('[data-astro]'); if (as) { deps?.audio?.click(); const [type, key] = as.dataset.astro.split(':'); return switchView('astro', { sel: { type, key } }); }
   if (state.view === 'graph' && G().onClick(e)) return;
+  if (state.view === 'sky' && SK().onClick(e)) return;
   const n = t.closest('[data-type]'); if (n) return select(n.dataset.type, n.dataset.key);
   const go = t.closest('[data-temple]'); if (go) { deps?.audio?.click(); return switchView('temple', { card: go.dataset.temple }); }
   const ta = t.closest('[data-toastro]'); if (ta) { deps?.audio?.click(); return switchView('astro', { sel: nodeOfCard(ta.dataset.toastro) }); }
@@ -579,7 +591,7 @@ function playGate() {
 
 /* ════════ 入口 ════════ */
 /**
- * @param o.view   'astro' | 'temple' | 'graph'
+ * @param o.view   'astro' | 'temple' | 'graph' | 'sky'
  * @param o.node   知识星座以哪个节点为中心（牌 ID，或 'sign:aries' / 'planet:mars' / 'element:fire'）
  * @param o.card   原型神殿打开哪张大牌
  * @param o.focus  本次抽到的牌（id 数组），在天体仪和神殿里标出

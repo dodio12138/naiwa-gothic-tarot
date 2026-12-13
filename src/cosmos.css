@@ -404,6 +404,55 @@ body.lang-en .gp-group h5 { letter-spacing: .08em; }
 .gp-row b { font-size: 14px; font-weight: 600; color: var(--text); letter-spacing: .06em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gp-row span { color: var(--c); }
 
+/* ── 真实天空 ── */
+.sk-dec path, .sk-sign path { fill: url(#czseg); stroke: rgba(200,138,69,.3); stroke-width: 1; }
+.sk-dec text { font-size: 17px; font-weight: 600; font-family: var(--serif-en); opacity: .55; }
+.sk-dec.s-wands text { fill: var(--fire); } .sk-dec.s-cups text { fill: var(--water); }
+.sk-dec.s-swords text { fill: var(--air); } .sk-dec.s-pentacles text { fill: var(--earth); }
+.sk-dec.occ path { fill: rgba(200,138,69,.32); stroke: rgba(236,201,138,.7); }
+.sk-dec.occ text { opacity: 1; }
+.sk-sign text.g { font-size: 30px; fill: var(--gold-hi); }
+.sk-sign text.n { font-size: 17px; fill: #b9a690; letter-spacing: .12em; }
+.sk-sign.e-fire text.g { fill: var(--fire); } .sk-sign.e-water text.g { fill: var(--water); }
+.sk-sign.e-air text.g { fill: var(--air); } .sk-sign.e-earth text.g { fill: var(--earth); }
+body.lang-en .sk-sign text.n { font-family: var(--serif-en); font-size: 14px; letter-spacing: 0; }
+.sk-mark { fill: var(--gold-hi); filter: drop-shadow(0 0 4px rgba(242,199,126,.8)); }
+.sk-ray { stroke: rgba(236,201,138,.4); stroke-width: 1.2; stroke-dasharray: 3 5; }
+.sk-ray.on { stroke: var(--gold-hi); stroke-dasharray: none; stroke-width: 2; }
+.sk-body { cursor: pointer; outline: none; }
+.sk-body .o { fill: url(#czorb); stroke: url(#czg); stroke-width: 2; transition: stroke-width .3s; }
+.sk-body .g { font-size: 30px; fill: var(--gold-hi); }
+.sk-body .r { font-size: 18px; fill: #e29aa8; font-family: var(--serif-en); }
+.sk-body:hover .o, .sk-body:focus-visible .o { stroke-width: 3.4; }
+.sk-body.on .o { fill: #5a3a2c; stroke-width: 3.4; filter: url(#czglow); }
+.sk-ctl { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0 0 12px; }
+.sk-step { width: 34px; height: 34px; font-size: 18px; color: var(--gold); border: 1px solid rgba(200,138,69,.4); border-radius: 50%; transition: color .2s, border-color .2s, background .2s; }
+.sk-step:hover { color: var(--gold-hi); border-color: var(--gold); background: rgba(200,138,69,.12); }
+.sk-dt { flex: 1 1 auto; min-width: 0; max-width: 220px; height: 34px; padding: 0 8px; font: inherit; font-size: 13.5px; color: var(--text); color-scheme: dark;
+  background: rgba(20,13,20,.8); border: 1px solid rgba(200,138,69,.4); border-radius: 2px; }
+.sk-now { margin-left: 10px; padding: 1px 10px; font-size: 12px; letter-spacing: .12em; color: var(--gold); border: 1px solid rgba(200,138,69,.5); border-radius: 2px; vertical-align: 1px; transition: color .2s, background .2s; }
+.sk-now:hover { color: var(--gold-hi); background: rgba(200,138,69,.14); }
+.sk-when { margin: 0 0 10px; text-align: center; font-size: 14px; letter-spacing: .06em; color: var(--gold-hi); }
+.sk-when small { color: var(--muted); font-size: 12px; }
+.sk-moonrow { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 8px; font-size: 13.5px; color: var(--text); }
+.sk-moonrow b { margin-right: 8px; color: var(--muted); font-weight: 400; letter-spacing: .1em; }
+.sk-moon { width: 30px; height: 30px; }
+.sk-moon .dark { fill: #2a2028; stroke: rgba(236,201,138,.4); stroke-width: 1; }
+.sk-moon .lit { fill: #f3e2b8; }
+.sk-list { display: grid; gap: 2px; margin: 6px 0 14px; }
+.sk-row { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; border: 1px solid transparent; transition: background .25s, border-color .25s; }
+.sk-row.on { border-color: rgba(236,201,138,.45); background: linear-gradient(90deg, rgba(200,138,69,.14), transparent); }
+.sk-head { display: flex; align-items: center; gap: 10px; padding: 6px 4px 6px 8px; text-align: left; min-width: 0; }
+.sk-g { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font-size: 18px; color: var(--gold-hi);
+  background: radial-gradient(circle at 50% 35%, #3a2833, #140e15); border: 1.5px solid rgba(200,138,69,.55); }
+.sk-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sk-txt b { font-size: 14.5px; letter-spacing: .1em; color: var(--text); font-weight: 600; }
+.sk-txt small { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.lang-en .sk-txt b { font-family: var(--serif-en); letter-spacing: .02em; }
+.sk-flag { margin-left: 8px; padding: 0 6px; font-style: normal; font-size: 10.5px; font-weight: 400; letter-spacing: .06em; color: #f0d6de; background: rgba(138,68,88,.7); border-radius: 2px; vertical-align: 2px; }
+.sk-row .cz-card { padding: 4px 6px; gap: 10px; }
+.sk-row .cz-card small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
 @media (max-width: 900px) {
   .cz-astro { grid-template-columns: 1fr; padding: 0 14px; gap: 10px; }
   .cz-wheel { position: static; }
@@ -420,6 +469,10 @@ body.lang-en .gp-group h5 { letter-spacing: .08em; }
   .cz-tabs .plate { --h: 34px; font-size: 12px; letter-spacing: .04em; padding: 0 12px; }
   body.lang-en .cz-tabs .plate { font-size: 10.5px; letter-spacing: 0; padding: 0 10px; }
   .cz-tabs { gap: 4px; }
+  .sk-ctl { flex-wrap: wrap; }
+  .sk-dt { flex: 1 1 150px; }
+  .sk-row { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .sk-txt small { white-space: normal; }
   .gp-crumbs { font-size: 11.5px; }
   .gp-label { font-size: 30px; stroke-width: 7px; }
   .gp-label.big { font-size: 36px; }
