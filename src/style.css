@@ -898,7 +898,9 @@ html[data-q="low"] .daily-btn .daily-emblem { animation: none; }
   .spread-btn .pips { height: 24px; }
   .spread-btn .pips i { width: 14px; height: 21px; margin: 0 -3px; }
   .spread-btn .plate { --h: 38px; width: 100%; padding: 0 10px; font-size: 13px; letter-spacing: .08em; white-space: nowrap; }
-  body.lang-en .spread-btn .plate { font-size: 10.5px; letter-spacing: .02em; padding: 0 8px; }
+  /* 英文名长（Cross of Guidance）：左右让出铭牌两端的尖角，放不下就居中折成两行 */
+  body.lang-en .spread-btn .plate { font-size: 10.5px; letter-spacing: .02em; padding: 0 calc(var(--h) * .45);
+    white-space: normal; line-height: 1.12; text-align: center; text-wrap: balance; }
   .spread-btn small { font-size: 10px; line-height: 1.35; white-space: normal; }
   .intro-foot { margin-top: 14px; gap: 8px 18px; }
   .codex-link, .auto-toggle { font-size: 12px; letter-spacing: .08em; }
