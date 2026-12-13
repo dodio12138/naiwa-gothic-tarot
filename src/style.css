@@ -552,6 +552,12 @@ body.lang-en .m-facets dt, body.lang-en .r-advice b, body.lang-en .m-astro b { l
   padding: 9px 0; border-bottom: 1px solid rgba(200,138,69,.12); cursor: pointer;
 }
 .st-row:last-child { border-bottom: 0; }
+/* 关于：外部链接（Hugging Face 模型） */
+.st-link { color: inherit; text-decoration: none; }
+.st-link .st-arrow { flex: none; font-style: normal; font-size: 16px; color: var(--gold); transition: transform .25s, color .25s; }
+.st-link:hover b, .st-link:focus-visible b { color: var(--gold-hi); }
+.st-link:hover .st-arrow, .st-link:focus-visible .st-arrow { color: var(--gold-hi); transform: translate(2px, -2px); }
+html.bili .st-about { display: none; }   /* B 站 Toy 版不放外链 */
 .st-row b { display: block; font-size: 14px; font-weight: 600; letter-spacing: .12em; color: var(--text); }
 .st-row small { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); letter-spacing: .05em; }
 /* 逆位概率滑杆 */
