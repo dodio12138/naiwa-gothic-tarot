@@ -186,8 +186,16 @@ body.lang-en .cz-card b { font-family: var(--serif-en); letter-spacing: .02em; }
 
 /* ── 原型神殿 ── */
 .cz-temple { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+/* 牌组分组：大阿卡纳 / 四花色 */
+.cz-groups { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+.cz-groups button { position: relative; padding: 4px 2px; font-size: 13px; letter-spacing: .24em; color: var(--gold); opacity: .55; transition: opacity .25s, color .25s; }
+.cz-groups button:hover { opacity: .9; }
+.cz-groups button.on { opacity: 1; color: var(--gold-hi); }
+.cz-groups button.on::after { content: ''; position: absolute; left: 20%; right: 20%; bottom: -2px; height: 1px; background: currentColor; box-shadow: 0 0 6px var(--glow); }
+.cz-groups button.focus::before { content: ''; position: absolute; top: 2px; right: -7px; width: 4px; height: 4px; border-radius: 50%; background: var(--gold-hi); box-shadow: 0 0 6px var(--glow); }
+body.lang-en .cz-groups button { font-family: var(--serif-en); letter-spacing: .1em; font-size: 12.5px; }
 .cz-strip {
-  position: relative; display: flex; gap: 8px; overflow-x: auto; padding: 10px 4px 16px; margin: 0 -4px;
+  position: relative; display: flex; justify-content: safe center; gap: 8px; overflow-x: auto; padding: 10px 4px 16px; margin: 0 -4px;
   scrollbar-width: none;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
           mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
@@ -266,6 +274,7 @@ body.lang-en .cz-domain h3 { font-family: var(--serif-en); letter-spacing: .02em
 .cz-kind.k-traditional { color: var(--gold-hi); }
 .cz-kind.k-analogy { color: #c7a6e0; }
 .cz-kind.k-image { color: #a9c46f; }
+.cz-kind.k-structure { color: #8fb3c9; }
 .cz-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 660px; margin: 26px auto 0; }
 .cz-side { padding: 18px 20px 20px; }
 .cz-side h4 { margin-top: 0 !important; }
@@ -421,7 +430,8 @@ body.lang-en .gp-group h5 { letter-spacing: .08em; }
   .cz-head > .cz-div { width: 100%; margin-top: 6px; }
   .cz-close { top: calc(10px + var(--top-safe)); right: max(12px, var(--sa-r)); }
   /* 神殿拆成一列：牌 → 名称 → 六个节点（三列网格） → 面板 */
-  .cz-temple { padding: 0 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 6px; }
+  /* 星环比屏幕宽：裁掉，免得整页能横向滚动（横条居中时会把页面推开） */
+  .cz-temple { padding: 0 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 6px; overflow-x: clip; }
   .cz-temple > * { grid-column: 1 / -1; order: 5; }
   .cz-strip { order: 0; }
   .cz-hall { display: contents; }
@@ -429,6 +439,11 @@ body.lang-en .gp-group h5 { letter-spacing: .08em; }
   .cz-altar { order: 1; position: relative; left: auto; top: auto; translate: none; grid-column: 1 / -1; width: 52vw; margin: 40px auto 30px; }
   .cz-title { order: 2; }
   .cz-dom { order: 3; grid-column: auto; position: static; translate: none; width: auto; gap: 4px; margin-top: 18px; }
+  .cz-temple.minor { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+  .cz-groups { order: 0; gap: 4px 12px; }
+  .cz-groups button { font-size: 12px; letter-spacing: .14em; }
+  body.lang-en .cz-groups { gap: 4px 10px; }
+  body.lang-en .cz-groups button { font-size: 11.5px; letter-spacing: .04em; }
   .cz-dom .cz-medal { width: 50px; }
   .cz-dom b { font-size: 13px; }
   .cz-dom .cz-dk { letter-spacing: .3em; }

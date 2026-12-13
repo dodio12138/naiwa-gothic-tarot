@@ -1,5 +1,5 @@
 {
- "$comment": "22 张大牌的原创原型（奶蛙项目原创语义设计，不是荣格提出的标准对应）。原型名、核心动力、光影面见 docs/design-cosmos.md 4.1；表达状态见第 6 节；六个知识节点：astral 为黄金黎明传统对应，mythos/psyche/logos/genesis 为原创类比，symbol 为牌面意象。",
+ "$comment": "78 张牌的原创原型（奶蛙项目原创语义设计，不是荣格提出的标准对应）。大牌：原型名、核心动力、光影面见 docs/design-cosmos.md 4.1，表达状态见第 6 节；六个知识节点：astral 为黄金黎明传统对应，mythos/psyche/logos/genesis 为原创类比，symbol 为牌面意象。小牌：原型名见设计稿 5.1 / 5.2（宝剑王后改名明辨者，与宝剑王牌的洞察者区分）；四个知识节点：astral 为黄金黎明传统对应（宫廷牌为现代常用对应），number 为本项目的数字阶段分类，psyche 为心理学类比，symbol 为本套奶蛙牌面的意象。",
  "archetypes": [
   {
    "id": "arc_wanderer",
@@ -2589,6 +2589,5382 @@
      "text": {
       "zh": "韦特传统里，持双杖的舞者在椭圆月桂花环中央，象征圆满。奶蛙版中，奶蛙漂浮在月桂、黑玫瑰与金丝带编的花环里，两手各持礼杖。",
       "en": "In the Waite tradition a dancer with two wands moves inside an oval laurel wreath, a sign of fulfilment. On the Naiwa card, Naiwa floats inside a wreath of laurel, black roses and gold ribbon, a small wand in each hand."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_initiator",
+   "card": "wands_01",
+   "name": {
+    "zh": "创始者",
+    "en": "The Initiator"
+   },
+   "drive": {
+    "zh": "点燃第一把火",
+    "en": "Lighting the first spark"
+   },
+   "light": {
+    "zh": [
+     "灵感",
+     "行动力"
+    ],
+    "en": [
+     "Inspiration",
+     "Momentum"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "冲动",
+     "空等火花"
+    ],
+    "en": [
+     "Impulsiveness",
+     "Waiting for the perfect spark"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "想法在脑子里转了很多圈，总觉得还没准备好，迟迟不肯做第一件小事。",
+     "en": "The idea circles in your head for weeks; it never feels ready, so the first small step never happens."
+    },
+    "balance": {
+     "zh": "抓住刚冒出来的念头，马上做一件小事让它落地，不急着把全部想清楚。",
+     "en": "You catch the idea while it's fresh and do one small thing to ground it, without needing the whole plan first."
+    },
+    "excess": {
+     "zh": "一个点子还没扎根，又被下一个点子吸走，手边堆满了只开了头的东西。",
+     "en": "Before one idea takes root the next one pulls you away, and the desk fills up with things that were only ever begun."
+    },
+    "blocked": {
+     "zh": "火已经点着，却没有时间、钱或许可去让它烧起来，只能先护着这点火苗。",
+     "en": "The spark has caught, but there's no time, money or permission to let it burn yet — all you can do is shelter the flame."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火元素之根",
+      "en": "Root of Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把每张王牌称作该元素「力量之根」，权杖王牌就是「火之力量之根」。火在这套象征里代表意志、热情与生命力，王牌是它还没分出任何形状之前最纯粹的那一点。",
+      "en": "The Golden Dawn calls each Ace the Root of the Powers of its element; the Ace of Wands is the Root of the Powers of Fire. Fire here stands for will, passion and vitality, and the Ace is that force at its purest, before it takes any shape."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王牌 · 起源",
+      "en": "Ace · Origin"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「起源」是本项目给王牌的分类：一件事最早的那一下。落在火元素里，它是「想做点什么」的冲动；同样是起源，圣杯是心里涌出的感受，宝剑是一个清楚的念头，星币是一个实在的机会。",
+      "en": "In this deck's scheme the Ace is the Origin: the very first moment of something. In Fire it is the urge to make or do. The other Aces start elsewhere — a welling feeling for Cups, a clear thought for Swords, a concrete chance for Pentacles."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "内在动机",
+      "en": "Intrinsic motivation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "德西与瑞安的自我决定理论里，内在动机指因为事情本身有趣、有意义而去做，不为奖励。权杖王牌那股「就是想做」的劲，可以类比内在动机刚被唤起的时刻。",
+      "en": "In Deci and Ryan's self-determination theory, intrinsic motivation means doing something because it is interesting or meaningful in itself, not for a reward. The Ace's plain 'I just want to make this' is like the moment that motivation first wakes up."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "差一点的指尖",
+      "en": "Fingertips almost touching"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙站在山坡岩石上，伸长一只手臂、五指张开，指尖离发光的杖底只差一点，还没碰到。像机会已经递到眼前，接不接得住，要看下一个动作。",
+      "en": "Naiwa stands on a hillside rock with one arm stretched high, fingers spread, its fingertips just short of the glowing end of the wand. The chance has been held out; whether it's caught depends on the next move."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_planner",
+   "card": "wands_02",
+   "name": {
+    "zh": "规划者",
+    "en": "The Planner"
+   },
+   "drive": {
+    "zh": "看清方向再出发",
+    "en": "Charting the way out"
+   },
+   "light": {
+    "zh": [
+     "远见",
+     "筹划"
+    ],
+    "en": [
+     "Foresight",
+     "Strategy"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "犹豫",
+     "画地为牢"
+    ],
+    "en": [
+     "Hesitation",
+     "Staying inside the walls"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "只顾眼前这一小块地方，没想过往外走，机会来了也不知道要不要接。",
+     "en": "Attention stays on the small patch already held; going further never comes up, so when an opening appears there's no sense of whether to take it."
+    },
+    "balance": {
+     "zh": "清点手里已经有的东西，看看远处想去哪里，再画出第一段真能走的路线。",
+     "en": "You take stock of what's already in hand, look at where you'd like to go, and draw a first leg of the route you can actually walk."
+    },
+    "excess": {
+     "zh": "地图越画越细，方案改了又改，迟迟不动身，计划本身成了躲着不出发的地方。",
+     "en": "The map gets ever more detailed and the plan keeps being revised; departure keeps slipping, and planning becomes a place to hide from leaving."
+    },
+    "blocked": {
+     "zh": "路线已经想清楚，却被眼下的合约、家务或资金拴在城墙里，只能先等。",
+     "en": "The route is clear, but a contract, family duties or money keep you behind the battlements for now."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "白羊座第一旬 · 火星",
+      "en": "Mars in Aries · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把权杖二配给白羊座第一旬的火星，称「统治之主」。白羊是基本火象，火星又是白羊的守护星，开创的力量叠在一起，像刚握住一点主导权，正盘算往哪里伸展。",
+      "en": "The Golden Dawn gives the Two of Wands to Mars in the first decan of Aries, calling it the Lord of Dominion. Aries is cardinal fire and Mars is its ruler, so initiative is doubled — like someone who has just gained a little command and is weighing where to extend it."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "二 · 二元",
+      "en": "Two · Duality"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "二是本项目里的「二元」阶段：一个变成两个，开始有了比较和选择。在火元素里，它是「留下还是出发」的掂量；同样是二，圣杯是两个人的相遇，星币是两头兼顾。",
+      "en": "Two is the Duality stage here: one becomes two, and comparison and choice begin. In Fire it is the weighing of staying against setting out. The other Twos differ — a meeting of two people in Cups, a juggling act in Pentacles."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "心理对照",
+      "en": "Mental contrasting"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "厄廷根提出的心理对照，是先想象想要的未来，再正视眼前会挡路的现实，把两者放在一起想。权杖二一手抱地球仪、人还在城墙上，很像这种远景和现状并看的时刻。",
+      "en": "Mental contrasting, developed by Gabriele Oettingen, means picturing the future you want and then facing the obstacles in the present, holding both in mind together. The Two of Wands, globe in hand but still on the wall, resembles that double view."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "墙上与手中的杖",
+      "en": "The fixed wand and the held wand"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左边石墙上一根权杖被金色托架扣住，奶蛙手里另一根立在地上，怀里还抱着黄铜架的小地球仪。一根像已经稳稳拿到的成果，一根像准备带出门的那一份。",
+      "en": "One wand is clamped to the wall by a gold bracket; Naiwa holds the other upright on the floor, a small brass-stand globe hugged to its chest. One feels like what has been secured, the other like what might be carried out into the world."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_pioneer",
+   "card": "wands_03",
+   "name": {
+    "zh": "开拓者",
+    "en": "The Pioneer"
+   },
+   "drive": {
+    "zh": "向外拓展",
+    "en": "Reaching outward"
+   },
+   "light": {
+    "zh": [
+     "耐心",
+     "格局"
+    ],
+    "en": [
+     "Patience",
+     "A wide view"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "焦躁",
+     "顾远忘近"
+    ],
+    "en": [
+     "Restlessness",
+     "Watching only the horizon"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "第一份成果拿到手就停住了，不敢把它送得更远，守着岸边那一点不放。",
+     "en": "The first result is in, and it stops there; nothing gets sent further out, and you keep close to the shore."
+    },
+    "balance": {
+     "zh": "该做的已经做完，把船放出去，站在高处留意动静，同时准备好下一步。",
+     "en": "The work is done and the ships are out. You keep watch from high ground while getting the next step ready."
+    },
+    "excess": {
+     "zh": "一下子铺得太开，同时押注好几条航线，每条都顾不过来，还嫌回报来得慢。",
+     "en": "Spreading too wide too fast — betting on several routes at once, unable to tend any of them, and annoyed that returns are slow."
+    },
+    "blocked": {
+     "zh": "船已经出港，风向或市场却不配合，消息迟迟不回，只能站在崖上干等。",
+     "en": "The ships have sailed, but the wind or the market won't cooperate; no word comes back, and all you can do is wait on the cliff."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "白羊座第二旬 · 太阳",
+      "en": "the Sun in Aries · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖三对应白羊座第二旬的太阳，黄金黎明称「稳固力量之主」。太阳在白羊座是传统上的旺位，光和开创力都很足，呼应这张牌第一批努力已经站稳、开始往外照的状态。",
+      "en": "The Three of Wands belongs to the Sun in the second decan of Aries, the Golden Dawn's Lord of Established Strength. The Sun is traditionally exalted in Aries, bright and enterprising — echoing a first effort that has found its footing and now shines outward."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "三 · 发展",
+      "en": "Three · Growth"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「发展」是三的阶段：最初的两样东西有了第一个成果。在火元素里，它表现为计划和事业向外延伸；圣杯三是朋友相聚的喜悦，星币三是几个人合作把东西做出来。",
+      "en": "Three is Growth: the first two elements produce a first result. In Fire this shows as a plan or venture extending outward; the Three of Cups is friends celebrating together, the Three of Pentacles people building something side by side."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "延迟满足",
+      "en": "Delay of gratification"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "米歇尔从1960年代末开始的「棉花糖」研究，观察孩子能否为了更大的奖励先等一会儿。权杖三的处境可以这样类比：船已经放出去了，回报要过一段时间才会回来。",
+      "en": "Walter Mischel's 'marshmallow' studies, begun in the late 1960s, looked at whether children could wait for a larger reward. The Three of Wands is like that waiting: the ships are out, and what they bring back will take time."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "背影与远帆",
+      "en": "A turned back and distant sails"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙背对我们站在崖顶，只侧过半张脸望向海面；三艘帆船一大两小，正驶向远方。看不到它的表情，只看得出它在等，也在看自己送出去的东西。",
+      "en": "Naiwa stands on the cliff with its back to us, half its face turned toward the sea, where three ships — one large, two small — head out toward the far horizon under a low sun. We can't read its expression, only that it is waiting and watching what it sent out."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_builder",
+   "card": "wands_04",
+   "name": {
+    "zh": "建设者",
+    "en": "The Builder"
+   },
+   "drive": {
+    "zh": "把成果安顿下来",
+    "en": "Giving the work a home"
+   },
+   "light": {
+    "zh": [
+     "安定",
+     "归属"
+    ],
+    "en": [
+     "Steadiness",
+     "Belonging"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "安于现状",
+     "粉饰太平"
+    ],
+    "en": [
+     "Settling in too deep",
+     "Papering over cracks"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "事情做成了却不停下来，没留时间庆祝，也没给人歇脚的地方，成果像一直没落地。",
+     "en": "The job is done but nobody stops: no time to celebrate, no place to rest, and the achievement never quite lands."
+    },
+    "balance": {
+     "zh": "给一个阶段立个门、办个小聚，请身边的人进来，承认这一段真的完成了。",
+     "en": "You mark the chapter with a gate and a small gathering, invite people in, and let yourself say this part is truly finished."
+    },
+    "excess": {
+     "zh": "舍不得离开这座花门，把一次完成当成永远，害怕任何变动打扰现在的安稳。",
+     "en": "Reluctant to leave the garlanded gate, you treat one completion as forever and fear any change that might disturb the calm."
+    },
+    "blocked": {
+     "zh": "想办一场团聚、搬进一个家，却被距离、手续或家人的分歧卡住，庆祝只好延后。",
+     "en": "You want the reunion or the move into a home, but distance, paperwork or family disagreement holds it up, and the celebration waits."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "白羊座第三旬 · 金星",
+      "en": "Venus in Aries · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖四对应白羊座第三旬的金星，黄金黎明称「圆满工作之主」。金星主和谐与愉悦，落在冲劲十足的白羊里，像奔忙一阵后终于停下来搭花门，把热情变成大家一起享受的安顿。",
+      "en": "The Four of Wands is Venus in the third decan of Aries, the Golden Dawn's Lord of Perfected Work. Venus brings harmony and pleasure into headlong Aries — like pausing after a rush of effort to raise a garland and turn the fire into something shared and settled."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "四 · 稳定",
+      "en": "Four · Stability"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "四在本项目里是「稳定」：有了四个角，东西才立得住。权杖四的稳定是热闹的，一场庆祝、一个家；星币四的稳定更像攥紧不放，宝剑四则是安静的休整。",
+      "en": "Four is Stability in this scheme: with four corners, a thing can stand. The stability of the Four of Wands is festive — a celebration, a home. The Four of Pentacles holds on tight; the Four of Swords is quiet rest."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "归属需要",
+      "en": "The need to belong"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "鲍迈斯特与利里在1995年提出，人有一种基本动机，想和他人建立稳定、持续、彼此在乎的关系。权杖四的花门与团聚，可以类比这种需要被满足的时刻。",
+      "en": "Baumeister and Leary argued in 1995 that people have a basic drive to form stable, lasting, caring bonds with others. The garland gate and the gathering of the Four of Wands are like a moment when that need is met."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "花环搭成的门",
+      "en": "The garland gate"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "四根缠着暗红丝带的权杖立在石座上，顶上挂着玫瑰、白百合和白纱编成的花环；奶蛙站在门下，两手各举一束花。门是一道界线：走进来，就算到了。",
+      "en": "Four wands wound with dark red ribbon stand on stone plinths, a garland of roses, white lilies and white cloth strung across their tops. Naiwa stands beneath with a bouquet in each hand. A gate is a threshold: step through, and you have arrived."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_competitor",
+   "card": "wands_05",
+   "name": {
+    "zh": "竞争者",
+    "en": "The Competitor"
+   },
+   "drive": {
+    "zh": "在碰撞里试出自己",
+    "en": "Finding yourself by pushing back"
+   },
+   "light": {
+    "zh": [
+     "切磋",
+     "活力"
+    ],
+    "en": [
+     "Sparring",
+     "Vigor"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "好斗",
+     "内耗"
+    ],
+    "en": [
+     "Combativeness",
+     "Spinning wheels"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "有不同意见也咽回去，怕一开口就伤和气，结果谁都没真正说出自己的想法。",
+     "en": "Disagreement gets swallowed for fear of spoiling the mood, and in the end nobody actually says what they think."
+    },
+    "balance": {
+     "zh": "把分歧摆上桌面，用力推一推对方的观点，也让自己的被推一推，散场后还能一起吃饭。",
+     "en": "Differences go on the table; you push hard on others' ideas and let yours be pushed too — and afterwards you can still share a meal."
+    },
+    "excess": {
+     "zh": "什么都要争个高下，小事也拉成比赛，力气都花在顶撞上，事情本身没往前走。",
+     "en": "Everything becomes a contest, even small things; the energy goes into clashing, and the actual work goes nowhere."
+    },
+    "blocked": {
+     "zh": "想好好较量一场，却没有对手、没有舞台，或规矩不许开口，劲只能憋在身体里。",
+     "en": "You want a real contest, but there's no rival, no arena, or the rules won't let you speak — so the energy stays bottled up."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "狮子座第一旬 · 土星",
+      "en": "Saturn in Leo · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖五对应狮子座第一旬的土星，黄金黎明称「争斗之主」。狮子是固定火象，爱表现自己；土星代表限制和压力。热烈的自我表达撞上约束，就成了画面里互相抵着的五根杖。",
+      "en": "The Five of Wands is Saturn in the first decan of Leo, the Golden Dawn's Lord of Strife. Leo, fixed fire, loves to shine; Saturn brings limits and pressure. Bright self-expression meeting restraint becomes five staves pressed against each other."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "五 · 冲突",
+      "en": "Five · Conflict"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「冲突」是本项目给五的分类：稳定的四被打破，摩擦出现了。在火元素里，冲突多是意志和表达之间的较劲，不一定伤人；圣杯五偏向失落，宝剑五则可能赢了却伤了关系。",
+      "en": "Five is Conflict here: the stable four is broken and friction starts. In Fire it is mostly a contest of wills and voices, and nobody need get hurt. The Five of Cups leans toward loss; the Five of Swords can mean winning at the cost of a relationship."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "任务冲突与关系冲突",
+      "en": "Task conflict vs. relationship conflict"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "组织心理学常把冲突分成两类：针对事情和观点的任务冲突，和针对人本身的关系冲突，后者通常更伤团队气氛。权杖五像停在任务冲突里的切磋，要留意别滑向后者。",
+      "en": "Organizational psychology often separates task conflict, about the work and ideas, from relationship conflict, about the people themselves — the second tends to hurt a team's climate more. The Five of Wands resembles sparring that stays on the task; the risk is sliding into the personal."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "交碰处的光点",
+      "en": "Sparks where the staves meet"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "五只奶蛙弓步围成一圈，五根发芽的杖在中间交错，前面两根交成一个X，碰在一起的地方迸出细小的光点。没有谁被打到，这些光更像较劲时冒出来的火花。",
+      "en": "Five Naiwas brace in a circle, their sprouting staves crossing in the middle, the front two forming an X, with tiny sparks where they meet. No one is struck; the light looks more like the spark of a good contest than of a fight."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_victor",
+   "card": "wands_06",
+   "name": {
+    "zh": "胜利者",
+    "en": "The Victor"
+   },
+   "drive": {
+    "zh": "让成功被看见",
+    "en": "Being seen to succeed"
+   },
+   "light": {
+    "zh": [
+     "大方",
+     "荣誉感"
+    ],
+    "en": [
+     "Graciousness",
+     "Pride in the work"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "虚荣",
+     "依赖掌声"
+    ],
+    "en": [
+     "Vanity",
+     "Needing applause"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明明做到了却不敢说，别人夸一句就急着推开，让成果悄悄过去，没人知道。",
+     "en": "You did it but won't say so; praise gets brushed off at once, and the achievement slips by unnoticed."
+    },
+    "balance": {
+     "zh": "坦然接受掌声，记得是谁一起举着杖，下了马回到队伍里也一样自在。",
+     "en": "You accept the applause openly, remember who raised their staves with you, and are just as easy once you dismount and rejoin the crowd."
+    },
+    "excess": {
+     "zh": "离不开欢呼，一安静下来就慌，开始为了被看见而做事，桂冠戴久了摘不下来。",
+     "en": "The cheering becomes a need; silence brings panic, work starts being done to be seen, and the laurels won't come off."
+    },
+    "blocked": {
+     "zh": "事情做成了，功劳却被记在别人名下，或者场合不允许公开，掌声迟迟没有来。",
+     "en": "The work succeeded, but the credit went to someone else, or the setting doesn't allow it to be shown, and the applause never comes."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "狮子座第二旬 · 木星",
+      "en": "Jupiter in Leo · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖六对应狮子座第二旬的木星，黄金黎明称「胜利之主」。狮子喜欢站在光里，木星象征扩大与好运，两者相遇，像成功被放大、被公开庆祝，正呼应骑马凯旋的画面。",
+      "en": "The Six of Wands is Jupiter in the second decan of Leo, the Golden Dawn's Lord of Victory. Leo loves the spotlight and Jupiter enlarges and blesses, so success is magnified and celebrated in public — a fitting match for the triumphant ride."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "六 · 调和",
+      "en": "Six · Harmony"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "本项目把六归为「调和」：五的混战之后，各方重新找到位置。在火元素里，调和的方式是一次公开的胜利，大家围着同一个人欢呼；圣杯六是旧日温情，星币六是给予与接受的平衡。",
+      "en": "Six is Harmony in this scheme: after the scuffle of five, everyone finds their place again. In Fire, harmony comes as a public victory, everyone cheering the same rider. The Six of Cups is old tenderness; the Six of Pentacles a balance of giving and receiving."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "镜中自我",
+      "en": "The looking-glass self"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "库利在1902年提出「镜中自我」：人会借想象别人怎么看自己，来形成对自己的看法。权杖六的凯旋可以这样类比：掌声像一面镜子，能看到一部分自己，但不是全部。",
+      "en": "Charles Cooley's 'looking-glass self' (1902) describes how we form a sense of ourselves by imagining how others see us. The Six of Wands can be read through it: applause is a mirror that shows part of you, not all of you."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "杖顶的月桂环",
+      "en": "The laurel ring on the wand"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙举起的权杖顶端分出两枝，弯成一圈月桂叶环，它头上也戴着月桂冠。月桂自古用来表彰胜者，这里它是从杖上长出来的，像荣誉是从自己做的事里长出来的。",
+      "en": "The wand Naiwa raises splits at the top into two branches curving into a ring of laurel, and a laurel wreath sits on its head. Laurel has long crowned victors; here it grows out of the wand itself, as if honour grew from the work."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_defender",
+   "card": "wands_07",
+   "name": {
+    "zh": "捍卫者",
+    "en": "The Defender"
+   },
+   "drive": {
+    "zh": "守住自己的位置",
+    "en": "Holding one's ground"
+   },
+   "light": {
+    "zh": [
+     "坚定",
+     "胆识"
+    ],
+    "en": [
+     "Resolve",
+     "Nerve"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "固执",
+     "孤军硬撑"
+    ],
+    "en": [
+     "Stubbornness",
+     "Fighting alone"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "别人一质疑就让步，好不容易占住的位置拱手让出，事后又后悔没坚持。",
+     "en": "At the first challenge you give way, handing over ground that was hard won, and regret it afterwards."
+    },
+    "balance": {
+     "zh": "清楚自己守的是什么，站稳脚，一根一根应对挑战，不必把每个人都当成敌人。",
+     "en": "You know what you're defending, plant your feet, and meet challenges one at a time without treating everyone as an enemy."
+    },
+    "excess": {
+     "zh": "把所有不同意见都当成进攻，寸步不让，连该接受的建议也挡在岩石下面。",
+     "en": "Every disagreement looks like an attack; you won't yield an inch, and even advice worth taking gets kept below the rock."
+    },
+    "blocked": {
+     "zh": "想守住立场，却没有发言的机会，也没人支持，资源被一点点抽走，只能勉强撑着。",
+     "en": "You mean to hold your position, but you get no chance to speak and no backing, and resources drain away while you barely hold on."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "狮子座第三旬 · 火星",
+      "en": "Mars in Leo · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖七对应狮子座第三旬的火星，黄金黎明称「勇气之主」。火星主争斗与勇气，到了骄傲的狮子座里更不肯退让，呼应奶蛙站在岩顶、以一对六的样子。",
+      "en": "The Seven of Wands is Mars in the third decan of Leo, the Golden Dawn's Lord of Valour. Mars brings fight and courage, and in proud Leo it refuses to back down — much like Naiwa on the summit, one against six."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "七 · 考验",
+      "en": "Seven · Trial"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "七在本项目里是「考验」：建立起来的东西要经受挑战。在火元素里，考验来自外面的竞争和质疑，要守住立场；圣杯七的考验是选项太多的迷惑，星币七是等待收成时的耐心。",
+      "en": "Seven is Trial: what has been built must now be tested. In Fire the test comes from outside — rivals and doubters — and the task is to hold your stance. The Seven of Cups tests you with too many choices; the Seven of Pentacles with the patience of waiting for harvest."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "从众",
+      "en": "Conformity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "阿希在1950年代让被试判断线段长短，同组其他人事先串通、一致答错。不少人会跟着改口，但多数回答仍坚持了自己。权杖七像多数一起压过来时，还要守住判断的处境。",
+      "en": "In the 1950s Solomon Asch had people judge line lengths while the rest of the group, in on the study, gave the same wrong answer. Many gave in at times, yet most answers held firm. The Seven of Wands resembles keeping your judgement when the majority leans in."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "岩顶与横握的杖",
+      "en": "The rock and the staff held across"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙叉开双脚站在高高的岩石顶上，双手斜握一根权杖横在身前；下面六根杖排成一排，杖头泛着金光，两边的朝中间倾、指向岩顶。它没有挥杖，更像是握稳了，等对方先动。",
+      "en": "Naiwa stands feet apart on a tall rock, a staff gripped diagonally across its body; below, six gold-tipped wands stand in a row, the outer ones leaning in toward the summit. It isn't swinging — it has a firm hold and is waiting for the other side to move."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_swift",
+   "card": "wands_08",
+   "name": {
+    "zh": "奔赴者",
+    "en": "The Swift"
+   },
+   "drive": {
+    "zh": "让事情飞快推进",
+    "en": "Letting things move fast"
+   },
+   "light": {
+    "zh": [
+     "效率",
+     "顺势"
+    ],
+    "en": [
+     "Speed",
+     "Going with the current"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "忙中出错",
+     "失控"
+    ],
+    "en": [
+     "Mistakes made in haste",
+     "Losing control"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "消息来了也压着不回，今天能推进的事拖到下周，好时机在犹豫里慢慢冷掉。",
+     "en": "Messages sit unanswered and what could move today gets pushed to next week; the good moment cools while you hesitate."
+    },
+    "balance": {
+     "zh": "趁着势头一件件接住、发出去，回消息、订行程、拍板，动作快，方向也看得清。",
+     "en": "You ride the momentum — answering, booking, deciding — moving quickly while still seeing where you're headed."
+    },
+    "excess": {
+     "zh": "同时开了太多条线，还没读完就回复，越快越乱，误会和返工跟在后面追。",
+     "en": "Too many threads at once, replying before you've finished reading; the faster it goes the messier it gets, with misunderstandings and redos close behind."
+    },
+    "blocked": {
+     "zh": "自己已经准备好全速前进，却卡在审批、物流或别人的回复上，杖悬在半空落不下来。",
+     "en": "You're ready to go full speed, but approvals, shipping or someone else's reply hold things up — the wands hang in mid-air."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "射手座第一旬 · 水星",
+      "en": "Mercury in Sagittarius · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖八对应射手座第一旬的水星，黄金黎明称「迅捷之主」。射手是变动火象，向往远方；水星主讯息与往来。两者合在一起，像消息和行程飞快地跨过开阔的距离，正如八根杖掠过天空。",
+      "en": "The Eight of Wands is Mercury in the first decan of Sagittarius, the Golden Dawn's Lord of Swiftness. Sagittarius, mutable fire, longs for distant places; Mercury rules messages and travel. Together they suggest news and journeys racing across open distance, like eight wands crossing the sky."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "八 · 变化",
+      "en": "Eight · Change"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "本项目把八归为「变化」：局面开始流动、加速。在火元素里，变化像箭离了弦，事情一下子快起来；宝剑八反而是被困住的感觉，圣杯八则是转身离开。",
+      "en": "Eight is Change here: the situation starts to flow and speed up. In Fire, change is the arrow leaving the string. By contrast the Eight of Swords feels trapped, and the Eight of Cups turns and walks away."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "速度—准确性权衡",
+      "en": "Speed–accuracy trade-off"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "认知心理学里，判断做得越快，出错率通常越高；想更准，就得放慢一点，这叫速度—准确性权衡。权杖八可以这样类比：顺势加速是好事，但要知道自己正站在哪一端。",
+      "en": "In cognitive psychology, faster decisions usually mean more errors, and greater accuracy costs time — the speed–accuracy trade-off. The Eight of Wands can be read through it: riding the momentum is good, as long as you know which end of the trade you're on."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "拖着光焰的八根杖",
+      "en": "Eight wands trailing flame"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "八根发芽的权杖分成两组、每组四根，平行地从左上斜飞向右下，尾端拖着金橙色的光焰。奶蛙站在石栏杆上望着右边，没有抬头看它们：东西已经发出去，正在路上。",
+      "en": "Eight sprouting wands in two parallel groups of four fly down from the upper left, trailing golden-orange flame. Naiwa stands on a stone balustrade looking off to the right, not up at them: what was sent is already on its way."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_guardian",
+   "card": "wands_09",
+   "name": {
+    "zh": "守卫者",
+    "en": "The Guardian"
+   },
+   "drive": {
+    "zh": "受了伤仍守着",
+    "en": "Standing guard after the blow"
+   },
+   "light": {
+    "zh": [
+     "韧性",
+     "警醒"
+    ],
+    "en": [
+     "Resilience",
+     "Alertness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "过度戒备",
+     "透支"
+    ],
+    "en": [
+     "Over-guardedness",
+     "Running on empty"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "受过一次伤就不再设防，或者干脆让出这个位置，没力气再守最后一段。",
+     "en": "After one injury you stop guarding at all, or simply give up the post, with no strength left for the last stretch."
+    },
+    "balance": {
+     "zh": "记得上次的伤，留着该有的警觉，靠着杖歇一口气，再守住剩下这一程。",
+     "en": "You remember the last wound and keep a sensible watch, lean on the staff to catch your breath, and see the final stretch through."
+    },
+    "excess": {
+     "zh": "把每个靠近的人都当成下一次伤害，栅栏越围越密，明明可以休息了也不敢放下。",
+     "en": "Everyone who comes near looks like the next blow; the palisade grows denser, and even when rest is possible you can't let your guard down."
+    },
+    "blocked": {
+     "zh": "很想停下来疗伤，却没有人能换班，局面也不让你离开，只好带着伤继续站着。",
+     "en": "You badly want to stop and heal, but no one can relieve you and the situation won't let you leave, so you keep standing, wound and all."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "射手座第二旬 · 月亮",
+      "en": "the Moon in Sagittarius · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖九对应射手座第二旬的月亮，黄金黎明称「强大力量之主」。月亮关联情绪、记忆和身体的节律，落在一路向前的射手座里，像带着旧伤和疲惫，仍撑着最后的力气。",
+      "en": "The Nine of Wands is the Moon in the second decan of Sagittarius, the Golden Dawn's Lord of Great Strength. The Moon is tied to feeling, memory and the body's rhythms; in forward-driving Sagittarius it suggests old wounds and fatigue carried along, with strength still held in reserve."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "九 · 积累",
+      "en": "Nine · Accumulation"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "本项目把九归为「积累」：一路走来的东西都压到了这一张。在火元素里，积累下来的是经验，也是伤和疲惫；圣杯九积累的是满足，星币九则是安稳的收获。",
+      "en": "Nine is Accumulation: everything gathered along the way lands on this card. In Fire what has built up is experience — and also injury and weariness. The Nine of Cups accumulates contentment; the Nine of Pentacles a secure harvest."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "心理韧性",
+      "en": "Resilience"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "心理学里的韧性，指经历逆境后仍能恢复和适应。马斯滕称它为「平凡的魔力」，因为它多半来自日常的支持和资源，而不是超人的意志。权杖九也一样：靠着杖歇口气，本身就是韧性。",
+      "en": "In psychology, resilience means recovering and adapting after adversity. Ann Masten called it 'ordinary magic', because it usually rests on everyday supports and resources rather than superhuman will. The Nine of Wands fits: leaning on the staff to rest is part of resilience."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "额上的纱布",
+      "en": "Gauze on the brow"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙额头贴着一块米白色纱布，斗篷边缘破了，手臂和肚子上有几处擦痕。它双臂交叠搭在杖顶，把身体的重量靠上去。伤还在，它还站着，平静里带一点累。",
+      "en": "A patch of off-white gauze sits on Naiwa's brow, its cape is torn at the edges, and there are scuffs on its arms and belly. It rests both arms on top of its staff, leaning its weight there. The wound is real; it is still standing, calm and a little tired."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_burdened",
+   "card": "wands_10",
+   "name": {
+    "zh": "负重者",
+    "en": "The Burdened"
+   },
+   "drive": {
+    "zh": "扛起全部责任",
+    "en": "Carrying all of it"
+   },
+   "light": {
+    "zh": [
+     "担当",
+     "毅力"
+    ],
+    "en": [
+     "Responsibility",
+     "Endurance"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "大包大揽",
+     "不会求助"
+    ],
+    "en": [
+     "Taking on everything",
+     "Never asking for help"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "该自己扛的那份也往外推，事情到最后没人接，答应过的事总差一截才完成。",
+     "en": "Even your own share gets pushed away; in the end nobody picks it up, and promised things always fall a little short."
+    },
+    "balance": {
+     "zh": "知道哪几根杖是自己的，扛得动就扛，扛不动就分出去，一步一步走到门口。",
+     "en": "You know which staves are yours; you carry what you can, hand off what you can't, and walk step by step to the door."
+    },
+    "excess": {
+     "zh": "什么都揽在怀里，怕放下一根就前功尽弃，人被杖捆挡住，看不见前面的路。",
+     "en": "You gather everything into your arms, afraid that dropping one staff will undo it all, until the bundle blocks your view of the road."
+    },
+    "blocked": {
+     "zh": "想把担子分出去，身边却没人能接，或者规定必须一个人完成，只能继续抱着走。",
+     "en": "You'd hand some of the load over, but there's no one to take it, or the rules say it's yours alone — so you keep carrying it."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "射手座第三旬 · 土星",
+      "en": "Saturn in Sagittarius · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "权杖十对应射手座第三旬的土星，黄金黎明称「压迫之主」。射手象征远行与扩张，土星代表重量和限制。扩张走到尽头，责任一样样加上来，热情被压成了负担。",
+      "en": "The Ten of Wands is Saturn in the third decan of Sagittarius, the Golden Dawn's Lord of Oppression. Sagittarius is expansion and far travel; Saturn is weight and limit. When expansion reaches its end, responsibilities pile on and passion is pressed into a burden."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "十 · 极限",
+      "en": "Ten · Limit"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "十在本项目里是「极限」：一个花色的力量走到头。火的极限是什么都想扛，热情变成重担；圣杯十是情感的圆满，星币十是家业的完成。这些阶段是设计上的归类，不是严格的成长顺序。",
+      "en": "Ten is Limit: a suit's force carried to its end. Fire's limit is wanting to carry everything, until passion turns into a load; the Ten of Cups is emotional fulfilment, the Ten of Pentacles a household complete. These stages are a design grouping, not a strict developmental sequence."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "角色过载",
+      "en": "Role overload"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "组织心理学里的角色过载，指一个人身上各种角色的要求，超出了能用的时间和精力。权杖十可以这样类比：每根杖单拿都不算重，全抱在一起，就挡住了视线。",
+      "en": "Role overload, in organizational psychology, describes the demands of someone's various roles exceeding the time and energy available. The Ten of Wands is like that: no single staff is heavy, but all of them together block the view."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两道麻绳",
+      "en": "Two ropes"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "一大捆权杖用两道粗麻绳捆在一起，上端散成左右两把，奶蛙的脸夹在中间露出来。它没有弯腰，表情也平静，可绳子捆得很紧，像这些担子早已和它分不开。",
+      "en": "A great bundle of wands is bound with two thick ropes, fanning into two sprays above, Naiwa's face peering out between them. It isn't stooping and looks calm, but the ropes are tight, as if the load and the bearer can no longer be told apart."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_adventurer",
+   "card": "wands_11",
+   "name": {
+    "zh": "冒险家",
+    "en": "The Adventurer"
+   },
+   "drive": {
+    "zh": "跟着好奇去试",
+    "en": "Following curiosity"
+   },
+   "light": {
+    "zh": [
+     "好奇",
+     "热忱"
+    ],
+    "en": [
+     "Curiosity",
+     "Eagerness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "三分钟热度",
+     "浮躁"
+    ],
+    "en": [
+     "Fizzling out",
+     "Scatteredness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "对什么都提不起兴趣，新消息刷过去就算了，总觉得没必要亲自去试一次。",
+     "en": "Nothing quite catches; news is skimmed and forgotten, and trying something yourself never seems worth the bother."
+    },
+    "balance": {
+     "zh": "遇到有意思的东西就去试一下，边学边问，不急着证明自己已经懂了。",
+     "en": "When something interesting turns up, you try it — learning and asking as you go, in no hurry to prove you already understand."
+    },
+    "excess": {
+     "zh": "新鲜劲一过就换下一个，收藏了一堆入门教程，没有一样学到第二步。",
+     "en": "Once the novelty fades you move on; a pile of beginner guides, and not one followed to step two."
+    },
+    "blocked": {
+     "zh": "很想去看看，却被预算、时间或身边人的不放心拦住，只能隔着石柱望向沙漠。",
+     "en": "You long to go and see, but budget, time or other people's worry hold you back, and you can only look at the desert between the columns."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火中之土",
+      "en": "Earth of Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "侍从是「火中之土」：火的热情落进土的具体，像一个念头开始变成手上的尝试。这是现代常用对应，不同流派说法不一，这里只取它的象征意味。",
+      "en": "The Page is Earth of Fire: fire's enthusiasm landing in earth's concreteness, an idea starting to become something tried by hand. This is a common modern attribution; schools differ, and it is used here only for its symbolism."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "侍从 · 探索",
+      "en": "Page · Exploring"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "本项目把宫廷牌分为探索、行动、内化、掌控，侍从是「探索」。在火元素里，探索是被热情牵着走的好奇；圣杯侍从探索感受，宝剑侍从探索想法，星币侍从探索一门手艺。",
+      "en": "This deck sorts the courts into Exploring, Acting, Inwardness and Mastery; the Page explores. In Fire, exploring is curiosity led by enthusiasm. The Page of Cups explores feelings, the Page of Swords ideas, the Page of Pentacles a craft."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "感觉寻求",
+      "en": "Sensation seeking"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "感觉寻求是祖克曼研究的一种人格特质：追求新奇、多变、强烈的体验，愿意为此冒些险，「容易厌倦」也是它的一面。权杖侍从跟着新鲜感出发，可以这样类比；新鲜劲一过就换下一个，也像那一面。",
+      "en": "Sensation seeking, a trait studied by Marvin Zuckerman, is the pull toward novel, varied and intense experiences, with some willingness to take risks for them; boredom susceptibility is one of its facets. The Page of Wands setting off after what's new is like that pull — and moving on once the novelty fades is like the other side of it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "杖顶的小芽苞",
+      "en": "The bud at the tip"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙双手握着的权杖缠着金色细藤，杖顶长着嫩叶和一个还没开的小芽苞，杖身下段也冒出几片小叶。芽苞说明一切还早，会长成什么，要等它亲自去试了才知道。",
+      "en": "Naiwa grips a wand wound with a thin gold vine, fresh leaves and one unopened bud at its tip, a few small leaves further down. A bud means it is early yet: what it becomes will only be known once it's been tried."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_vanguard",
+   "card": "wands_12",
+   "name": {
+    "zh": "先锋",
+    "en": "The Vanguard"
+   },
+   "drive": {
+    "zh": "先冲出去再说",
+    "en": "Charging ahead"
+   },
+   "light": {
+    "zh": [
+     "冲劲",
+     "果敢"
+    ],
+    "en": [
+     "Drive",
+     "Daring"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "鲁莽",
+     "急躁"
+    ],
+    "en": [
+     "Recklessness",
+     "Hot temper"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "事情明明该动了，却一直坐在马上不出发，等更多保证，等别人先冲。",
+     "en": "It's clearly time to move, yet you stay in the saddle, waiting for more guarantees, waiting for someone else to charge first."
+    },
+    "balance": {
+     "zh": "看准方向就出发，速度快但心里有数，遇到阻碍会勒一勒缰绳再调整。",
+     "en": "Once the direction is clear you go — fast, but aware — and when something blocks the way you rein in and adjust."
+    },
+    "excess": {
+     "zh": "一股劲冲出去，不看地形也不管同伴，尘土扬了一路，回头才发现方向偏了。",
+     "en": "You burst off without reading the ground or checking on companions, raising dust all the way, and only later notice you've gone off course."
+    },
+    "blocked": {
+     "zh": "马已经扬起前蹄，却被规定、预算或别人的反对拦在门口，越等越急，火气也越大。",
+     "en": "The horse is already rearing, but rules, budget or someone's objection keep you at the gate; the longer the wait, the hotter the temper."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火中之风",
+      "en": "Air of Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "骑士是「火中之风」：火遇到风，烧得又快又猛，也容易乱窜，就像这匹腾空的马。这是现代常用对应，不同流派说法不一，这里只取它的象征意味。",
+      "en": "The Knight is Air of Fire: fire fanned by wind burns fast and fierce, and spreads unpredictably — much like the rearing horse. This is a common modern attribution; schools differ, and it is used here only for its symbolism."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "骑士 · 行动",
+      "en": "Knight · Acting"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "骑士在本项目里是「行动」：把花色的力量带出去用。权杖骑士的行动最快最热，几乎不停；圣杯骑士捧着心意慢慢走，星币骑士稳扎稳打，宝剑骑士快，却多是冲着一个念头去。",
+      "en": "The Knight is Acting: taking the suit's force out into the world. The Knight of Wands acts fastest and hottest, barely stopping. The Knight of Cups rides slowly with an offering, the Knight of Pentacles steadily, the Knight of Swords fast but in pursuit of one idea."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "行动偏向",
+      "en": "Action bias"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "行动偏向指人在不确定时，常觉得「做点什么」比「先不动」更好，哪怕等待其实更有利。研究发现，守门员面对点球多半扑向两侧，而留在中间有时更有效。权杖骑士可以这样类比。",
+      "en": "Action bias is the tendency, under uncertainty, to feel that doing something beats holding still, even when waiting would serve better. Studies of penalty kicks found goalkeepers usually dive to a side, though staying in the centre can work better. The Knight of Wands resembles this."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "扬起的尘土",
+      "en": "Dust kicked up"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "栗色马前蹄腾空、后腿蹬地，向右飞奔，蹄后扬起大片尘土和碎石；奶蛙一手拉缰，一手高举发光的权杖。冲得越快，身后的尘土越大，也越难看清来路。",
+      "en": "The chestnut horse leaps to the right, forelegs high and hind legs pushing off, throwing up dust and gravel; Naiwa holds the reins in one hand and raises a glowing wand in the other. The faster the charge, the bigger the dust cloud behind — and the harder to see where you came from."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_inspirer",
+   "card": "wands_13",
+   "name": {
+    "zh": "激励者",
+    "en": "The Inspirer"
+   },
+   "drive": {
+    "zh": "用温暖带动别人",
+    "en": "Warming others into motion"
+   },
+   "light": {
+    "zh": [
+     "自信",
+     "感染力"
+    ],
+    "en": [
+     "Self-assurance",
+     "Infectious warmth"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "嫉妒",
+     "强势"
+    ],
+    "en": [
+     "Jealousy",
+     "Overbearingness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "不敢让人看见自己的光，把热情收起来，宁愿坐在角落替别人鼓掌。",
+     "en": "You keep your own light hidden, tuck the warmth away, and would rather sit in the corner applauding others."
+    },
+    "balance": {
+     "zh": "知道自己是谁，大方地把温暖分出去，别人靠近时会被鼓舞，也想动手做点什么。",
+     "en": "You know who you are and share your warmth freely; people who come near feel encouraged and want to start something themselves."
+    },
+    "excess": {
+     "zh": "总要当房间里最亮的那一个，别人一出彩就不舒服，热情变成了要人围着自己转。",
+     "en": "You need to be the brightest in the room; someone else shining makes you uneasy, and warmth turns into wanting everyone to orbit you."
+    },
+    "blocked": {
+     "zh": "心里有火，却待在冷淡、不欣赏人的环境里，说什么都没人接，只能先护住自己的温度。",
+     "en": "The fire is there, but the place is cold and unappreciative; nothing you offer is taken up, so for now you protect your own warmth."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火中之水",
+      "en": "Water of Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "王后是「火中之水」：火的热情被水的感受涵养，变成持久的温暖，而不是一时的火焰。这是现代常用对应，不同流派说法不一，这里只取它的象征意味。",
+      "en": "The Queen is Water of Fire: fire's passion held and softened by water's feeling, becoming lasting warmth rather than a flare. This is a common modern attribution; schools differ, and it is used here only for its symbolism."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王后 · 内化",
+      "en": "Queen · Inwardness"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "王后在本项目里是「内化」：把花色的力量收进自身，成为稳定的气质。在火元素里，内化后的火是自信和温度；圣杯王后内化的是共情，宝剑王后是清醒的判断，星币王后是照料。",
+      "en": "The Queen is Inwardness: the suit's force taken in and settled into character. Fire, taken inward, becomes confidence and warmth. The Queen of Cups internalizes empathy, the Queen of Swords clear judgement, the Queen of Pentacles care."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "皮格马利翁效应",
+      "en": "The Pygmalion effect"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "罗森塔尔与雅各布森1968年发表的课堂研究提出：老师对学生的期待，会通过关注和态度影响学生的表现（效应大小后来有争议）。权杖王后的激励可以这样类比：被人真心看好，就更愿意去试。",
+      "en": "In a classroom study published in 1968, Robert Rosenthal and Lenore Jacobson described how teachers' expectations, carried through attention and manner, can shape how students perform (how large the effect is has since been debated). The Queen of Wands inspires in a similar way: being believed in makes people more willing to try."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "台阶上的黑猫",
+      "en": "The black cat on the steps"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "王座台阶上坐着一只戴红项圈的黑猫，抬头望着上方。满殿是阳光、向日葵和金色斗篷，只有它是一团黑，像温暖的人也有安静、独立、不必向谁解释的一面。",
+      "en": "A black cat with a red collar sits on the throne steps, looking up. In a hall full of sunlight, sunflowers and golden brocade, it is the one patch of dark — a reminder that a warm presence can also have a quiet, independent side it needn't explain."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_wands_leader",
+   "card": "wands_14",
+   "name": {
+    "zh": "领袖",
+    "en": "The Leader"
+   },
+   "drive": {
+    "zh": "带着大家往前走",
+    "en": "Leading others forward"
+   },
+   "light": {
+    "zh": [
+     "号召力",
+     "魄力"
+    ],
+    "en": [
+     "Rallying power",
+     "Decisiveness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "独断",
+     "空有蓝图"
+    ],
+    "en": [
+     "High-handedness",
+     "Vision without follow-through"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "看得到方向却不愿出面，怕担责任，让大家在原地等一个人来拿主意。",
+     "en": "You can see the way but won't step forward, wary of the responsibility, leaving everyone waiting for someone to decide."
+    },
+    "balance": {
+     "zh": "讲清楚要去哪里、为什么，把合适的任务交出去，信任别人，也一起扛结果。",
+     "en": "You make clear where you're going and why, hand out the right tasks, trust people, and share responsibility for the outcome."
+    },
+    "excess": {
+     "zh": "一切都要自己说了算，听不进反对，节奏又太快，身后的人越来越跟不上。",
+     "en": "Everything must be your call; objections go unheard, the pace is too fast, and the people behind you fall further back."
+    },
+    "blocked": {
+     "zh": "手里有清楚的蓝图，却没有授权、人手或资源，坐在王座上也调不动一兵一卒。",
+     "en": "The blueprint is clear, but there's no authority, staff or resources; even on the throne, you can't move a single person."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "火中之火",
+      "en": "Fire of Fire"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "国王是「火中之火」：火上加火，意志、远见和号召力都最集中，也最需要分寸。这是现代常用对应，不同流派说法不一，这里只取它的象征意味。",
+      "en": "The King is Fire of Fire: fire doubled, with will, vision and the power to rally people at their most concentrated — and most in need of restraint. This is a common modern attribution; schools differ, and it is used here only for its symbolism."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "国王 · 掌控",
+      "en": "King · Mastery"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "国王在本项目里是「掌控」：把花色的力量向外运用，带动整个局面。权杖国王掌控方向和人心；宝剑国王掌控规则，圣杯国王掌控情绪，星币国王掌控资源。宫廷牌的四个阶段也是设计上的归类。",
+      "en": "The King is Mastery: wielding the suit's force outward to steer the whole situation. The King of Wands masters direction and morale; the King of Swords rules, the King of Cups emotion, the King of Pentacles resources. The four court stages are also a design grouping."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "变革型领导",
+      "en": "Transformational leadership"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "伯恩斯在1978年提出、巴斯后来发展的变革型领导，指领导者用愿景和感召，让人超越眼前得失、主动投入。权杖国王可以这样类比；只是愿景再好，也要有人一起落地。",
+      "en": "Transformational leadership, introduced by James MacGregor Burns in 1978 and developed by Bernard Bass, describes leaders who use vision and inspiration to move people beyond immediate self-interest. The King of Wands resembles it — though even the best vision needs people to build it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "开花的权杖",
+      "en": "The flowering wand"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙竖握的权杖由几股木藤扭缠而成，杖顶开着四朵白色小花。这一花色里，别的杖多是发芽长叶，侍从的杖顶还只有一个芽苞，到国王这里开了花，像这股火终于长成了能结果的样子。",
+      "en": "Naiwa holds upright a wand of twisted woody strands, topped with four small white blossoms. Elsewhere in this suit the wands sprout leaves, and the Page's has only a bud at its tip; here it flowers, as if the fire has finally grown into something that can bear fruit."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_feeler",
+   "card": "cups_01",
+   "name": {
+    "zh": "感受者",
+    "en": "The Feeler"
+   },
+   "drive": {
+    "zh": "让感受流进来",
+    "en": "Letting feeling flow in"
+   },
+   "light": {
+    "zh": [
+     "敞开",
+     "被打动"
+    ],
+    "en": [
+     "Openness",
+     "Being moved"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "来者不拒",
+     "心门紧闭"
+    ],
+    "en": [
+     "Taking in everything",
+     "A shut heart"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "感觉像隔着一层玻璃，好事坏事都淡淡的，别人递过来的心意也接不住。",
+     "en": "Life feels as if behind glass: good and bad both arrive muted, and the care others offer slips past."
+    },
+    "balance": {
+     "zh": "让新的感受进来，不急着命名或评判，先被它打动一会儿，再决定怎么回应。",
+     "en": "New feeling is let in without rushing to name or judge it — moved first, and only then deciding how to respond."
+    },
+    "excess": {
+     "zh": "每一次心动都当成命中注定，杯子满了还在往里倒，情绪一涨就漫过所有判断。",
+     "en": "Every flutter becomes destiny; the cup is full and still being poured, and each rising wave floods all judgement."
+    },
+    "blocked": {
+     "zh": "心里有话想说，环境却不容人流露：场合不对，或对方不在，满溢的东西只能先收着。",
+     "en": "There is something to say, but the setting won't allow it — wrong place, or the person isn't there — so the overflow has to be held back."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水元素之根",
+      "en": "Root of Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统里，王牌不分配到具体的旬，而是各元素之根；圣杯王牌称「水之力量之根」。水向下流、能容纳、随容器成形，象征情感与直觉的源头，还没分化成具体的关系或事件。",
+      "en": "In the Golden Dawn system the Aces are not assigned to decans; each is the root of its element, and the Ace of Cups is the Root of the Powers of Water — flowing down, holding, taking the shape of its vessel: the source of feeling and intuition before it settles into any particular bond or event."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王牌 · 起源",
+      "en": "Ace · Origin"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「起源」是一个花色的泉眼。在水的领域，它是一份感受刚刚涌出：还没有对象、没有名字，只是满溢。这里的数字阶段是本站的设计归类，不是严格的成长顺序。",
+      "en": "\"Origin\" is the spring a suit rises from. In Water's realm it is a feeling just welling up — no object yet, no name, only overflow. These number stages are this site's design grouping, not a strict sequence of growth."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "扩展-建构理论",
+      "en": "Broaden-and-build theory"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "弗雷德里克森在 1990 年代末提出：积极情绪会暂时拓宽人的注意和思路，久了还能积累社会与心理资源。圣杯王牌的满溢可以这样类比：被打动时，人更愿意向外敞开。",
+      "en": "Barbara Fredrickson proposed in the late 1990s that positive emotions briefly widen attention and thinking, and over time build social and psychological resources. The Ace's overflow can be read this way: when moved, people open outward more readily."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "五道水流",
+      "en": "Five streams"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "云中的手托着银杯，杯口满溢，五道弧形水流左右各两道、杯脚下一道，落进睡莲池激起涟漪。奶蛙坐在池边，望着水流的方向。它让人想到：感受一旦打开，会自己流向四周。",
+      "en": "A hand from the clouds holds a brimming silver cup; five arcs of water — two on each side, one beneath the stem — fall into the lily pond in rings of ripples. Naiwa sits at the edge, looking toward them. Once feeling opens, it finds its own way outward."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_connector",
+   "card": "cups_02",
+   "name": {
+    "zh": "联结者",
+    "en": "The Connector"
+   },
+   "drive": {
+    "zh": "与人对等相连",
+    "en": "Meeting another as an equal"
+   },
+   "light": {
+    "zh": [
+     "平等",
+     "互信"
+    ],
+    "en": [
+     "Equality",
+     "Mutual trust"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "迎合",
+     "一头热"
+    ],
+    "en": [
+     "People-pleasing",
+     "One-sided ardour"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "习惯一个人扛着，别人一靠近就先退半步，关系总停在客气的距离。",
+     "en": "Used to carrying things alone; when someone comes close, the first move is half a step back, and bonds stay politely distant."
+    },
+    "balance": {
+     "zh": "你来我往，彼此看见也彼此回应，谁都不必讨好，两只杯在中间轻轻相碰。",
+     "en": "Give and take: each sees the other and answers back, neither needs to please, and the two cups meet gently in the middle."
+    },
+    "excess": {
+     "zh": "急着把对方变成「另一半」，为了合拍一再让步，慢慢分不清哪些是自己想要的。",
+     "en": "In a hurry to make someone \"the other half\", giving way again and again to stay in tune, until it's hard to tell what you yourself want."
+    },
+    "blocked": {
+     "zh": "两边都有心意，却被距离、身份或时机隔开，杯子伸出去了，就是碰不到一起。",
+     "en": "The feeling is mutual, but distance, roles or timing stand between; both cups are held out and still can't touch."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "巨蟹座第一旬 · 金星",
+      "en": "Venus in Cancer · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把圣杯二配给巨蟹座第一旬，由金星主管，称「爱之主」。巨蟹是开创水象，关联守护与亲近；金星象征吸引与和谐。两者合起来，像两颗心刚刚靠近的样子。",
+      "en": "The Golden Dawn gives the Two of Cups to the first decan of Cancer under Venus, calling it the Lord of Love. Cancer, cardinal water, stands for shelter and closeness; Venus for attraction and harmony. Together they picture two hearts just drawing near."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "二 · 二元",
+      "en": "Two · Duality"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「二元」讲一与一相遇。落在水的领域，就是两份感受彼此回应：不是谁带着谁，而是两只杯同高相碰。同样是二，宝剑二更像两种念头的僵持，圣杯二则是情感上的结合。",
+      "en": "\"Duality\" is one meeting one. In Water it means two feelings answering each other — no one leading, two cups raised to the same height. Where the Two of Swords is a standoff between thoughts, the Two of Cups is a union of feeling."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "社会渗透理论",
+      "en": "Social penetration theory"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "奥尔特曼与泰勒在 1973 年提出：关系是在你来我往的自我表露中一层层加深的。圣杯二的举杯相对，像这种对等的交换：一方打开一点，另一方也回应一点。",
+      "en": "Altman and Taylor proposed in 1973 that relationships deepen layer by layer through reciprocal self-disclosure. The Two's raised cups resemble that even exchange: one opens a little, and the other answers in kind."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "带翼狮首与丝带",
+      "en": "Winged lion and ribbons"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "两只奶蛙各握一只杯的杯脚，两杯在中间几乎相碰；上方浮着一颗张开白翅的发光狮首，两条发光丝带从它下方交缠成螺旋，垂到杯上。像两份心意之间多了一股共同的力量。",
+      "en": "Two Naiwas each grip a cup by the stem, the cups almost touching between them. Above floats a glowing lion's head with white wings spread, and two shining ribbons twist down from it toward the cups — as if a shared force now binds the two."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_celebrant",
+   "card": "cups_03",
+   "name": {
+    "zh": "庆祝者",
+    "en": "The Celebrant"
+   },
+   "drive": {
+    "zh": "一起分享喜悦",
+    "en": "Sharing joy together"
+   },
+   "light": {
+    "zh": [
+     "分享",
+     "情谊"
+    ],
+    "en": [
+     "Sharing",
+     "Fellowship"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "沉溺热闹",
+     "小圈子"
+    ],
+    "en": [
+     "Living for the party",
+     "Cliquishness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "有好事也不说，觉得不值一提，或怕被当成炫耀，喜悦都自己悄悄消化掉了。",
+     "en": "Good news goes unmentioned — too small to bother with, or it might sound like bragging — so the joy is quietly swallowed alone."
+    },
+    "balance": {
+     "zh": "把小小的成功拿出来，和在乎的人一起举杯，也真心为别人的好事高兴。",
+     "en": "Small wins are brought to the table and toasted with people who matter, and others' good news is celebrated just as gladly."
+    },
+    "excess": {
+     "zh": "聚会一场接一场，热闹成了习惯；话题绕着别人的是非转，圈子越抱越紧，外人进不来。",
+     "en": "One gathering after another until the noise is a habit; talk circles around other people's business, and the circle closes so tight no one else gets in."
+    },
+    "blocked": {
+     "zh": "想庆祝却凑不齐人，大家各自忙、相隔太远，杯子举起来却没处去碰。",
+     "en": "There's something to celebrate but no one to gather — everyone busy, everyone far — and the raised cup has nothing to touch."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "巨蟹座第二旬 · 水星",
+      "en": "Mercury in Cancer · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯三对应巨蟹座第二旬与水星，黄金黎明称「丰盛之主」。水星管交流与往来，落在重家与照顾的巨蟹里，像一张热闹的餐桌：情感在交谈和分享里流动起来。",
+      "en": "The Three of Cups belongs to the second decan of Cancer under Mercury — the Golden Dawn's Lord of Abundance. Mercury rules talk and exchange; set in home-loving, nurturing Cancer it suggests a lively shared table where feeling moves through conversation."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "三 · 发展",
+      "en": "Three · Growth"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「发展」是在二之外多出第三方，让关系向外扩开。在水的领域，情感从两个人流向一群人：朋友、同伴一起分享成果。权杖三重在向外拓展，圣杯三更看重身边的人。",
+      "en": "\"Growth\" adds a third to the pair and widens the circle. In Water, feeling flows from two people out to a group — friends and companions sharing what they've gained. Where the Three of Wands is about reaching outward, the Three of Cups looks to the people close by."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "资本化（分享好消息）",
+      "en": "Capitalization"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "心理学用「资本化」指把好消息告诉别人。盖布尔等人在 2000 年代的研究发现，对方积极投入地回应时，喜悦和关系都会加强。圣杯三的举杯，就像一场彼此捧场的分享。",
+      "en": "Psychologists call telling others about good news \"capitalization\". Shelly Gable and colleagues found in the 2000s that when the listener responds with active enthusiasm, both the joy and the bond grow. The Three's toast is like that kind of mutual cheering."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "葡萄篮与南瓜",
+      "en": "Grape basket and pumpkins"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左下前景是一只装满紫葡萄和青葡萄的藤篮，旁边两只橙色南瓜，散着秋黄的葡萄叶，三只奶蛙在后面举杯相碰。这是收获后的场景：庆祝的是一起熬过、一起得到的东西。",
+      "en": "In the lower-left foreground sits a wicker basket of purple and green grapes beside two orange pumpkins and scattered autumn vine leaves, while three Naiwas clink cups behind. It's an after-harvest scene: what's celebrated is what was waited for and won together."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_contemplative",
+   "card": "cups_04",
+   "name": {
+    "zh": "沉思者",
+    "en": "The Contemplative"
+   },
+   "drive": {
+    "zh": "退回内心检视",
+    "en": "Withdrawing to take stock"
+   },
+   "light": {
+    "zh": [
+     "内省",
+     "暂停"
+    ],
+    "en": [
+     "Introspection",
+     "Pausing"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "倦怠",
+     "视而不见"
+    ],
+    "en": [
+     "Weariness",
+     "Looking past what's offered"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "从不停下来问自己还想不想要，一样接一样地接住，直到发现手里全是不想要的。",
+     "en": "Never stopping to ask whether you still want it; taking one thing after another until your hands are full of things you don't."
+    },
+    "balance": {
+     "zh": "对现成的东西提不起劲时，先坐下来歇一歇，弄清楚缺的到底是什么，再看新递来的。",
+     "en": "When what's at hand stops stirring you, sit down and rest, work out what's actually missing, and only then look at what's newly offered."
+    },
+    "excess": {
+     "zh": "抱着手臂坐得太久，什么都觉得没意思，连真正合适的机会递到身边也没抬眼。",
+     "en": "Arms folded for too long, finding nothing worth the trouble — even the right chance, held out right beside you, doesn't get a glance."
+    },
+    "blocked": {
+     "zh": "想停下来理一理，日程却不允许，只能带着倦意继续应付，心思早已不在这里。",
+     "en": "You'd like to stop and sort things out, but the schedule won't allow it; you keep going through the motions, tired, your mind long gone elsewhere."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "巨蟹座第三旬 · 月亮",
+      "en": "the Moon in Cancer · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯四对应巨蟹座第三旬与月亮，黄金黎明称「混杂欢愉之主」。月亮是巨蟹的守护星，象征情绪的潮起潮落；满足之后的一阵低潮，像月相转暗时人往里收。",
+      "en": "The Four of Cups is the third decan of Cancer under the Moon — the Golden Dawn's Lord of Blended Pleasure. The Moon rules Cancer and stands for the ebb and flow of mood; the low tide after contentment is like turning inward as the moon wanes."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "四 · 稳定",
+      "en": "Four · Stability"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「稳定」是四方站稳的结构。落在水里却容易变成停滞：情感有了着落，新鲜感退去，人开始往内收。星币四是把东西握紧，圣杯四则是对已有的东西提不起劲。",
+      "en": "\"Stability\" is a four-square structure. In Water it easily turns still: feeling has found a place, the freshness drains away, and attention turns inward. The Four of Pentacles grips what it has; the Four of Cups can't summon interest in it."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "享乐适应",
+      "en": "Hedonic adaptation"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "布里克曼与坎贝尔在 1971 年提出「享乐跑步机」：人对好事会逐渐习惯，满足感回落到原来的水平。圣杯四面前的三只杯可以这样类比：东西没有变差，只是不再新鲜。",
+      "en": "In 1971 Brickman and Campbell described the \"hedonic treadmill\": people grow used to good things and satisfaction drifts back to its usual level. The three cups before the Four can be read this way — nothing got worse, it just stopped being new."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "云中的第四只杯",
+      "en": "The fourth cup from the cloud"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左侧一团白云里伸出一只发金光的手，掌心托着第四只杯；奶蛙抱着手臂靠在老树下，眼睛望向前方，没有看那只手。它让人想到：新的东西也许已在身旁，只是此刻还没心思去看。",
+      "en": "From a white cloud on the left a gold-lit hand holds out a fourth cup on its palm; Naiwa sits against an old tree, arms folded, eyes straight ahead, not on the hand. Something new may already be close by — there's just no heart yet to look."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_mourner",
+   "card": "cups_05",
+   "name": {
+    "zh": "失落者",
+    "en": "The Mourner"
+   },
+   "drive": {
+    "zh": "为失去而哀悼",
+    "en": "Grieving what was lost"
+   },
+   "light": {
+    "zh": [
+     "承认失去",
+     "诚实的悲伤"
+    ],
+    "en": [
+     "Acknowledging loss",
+     "Honest sorrow"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "沉溺遗憾",
+     "自责"
+    ],
+    "en": [
+     "Dwelling in regret",
+     "Self-blame"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "失去了也说「没事」，急着翻篇，悲伤没被认领，换个时候又冒出来。",
+     "en": "Saying \"I'm fine\" after a loss and hurrying to move on; the sorrow goes unclaimed and resurfaces some other day."
+    },
+    "balance": {
+     "zh": "允许自己为倒掉的杯难过一阵，也知道哭完之后，可以回头看看还剩下什么。",
+     "en": "Letting yourself be sad over the spilled cups for a while, knowing that afterward you can turn and see what still stands."
+    },
+    "excess": {
+     "zh": "一遍遍回放那一刻，只盯着洒掉的部分，把还立着的两只杯也当成不存在。",
+     "en": "Replaying the moment over and over, eyes only on what spilled, as if the two cups still standing weren't there at all."
+    },
+    "blocked": {
+     "zh": "心里很痛，却没有时间和空间去难过，还得撑着照常上班、照顾别人、过日子。",
+     "en": "It hurts, but there's no time or room to grieve — work, caring for others and ordinary life all still need you upright."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天蝎座第一旬 · 火星",
+      "en": "Mars in Scorpio · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯五对应天蝎座第一旬与火星，黄金黎明称「欢愉中失落之主」。火星是天蝎的传统守护星，象征切割与冲击；落在深沉的固定水象里，像一次刺进情感深处的失去。",
+      "en": "The Five of Cups is the first decan of Scorpio under Mars — the Golden Dawn's Lord of Loss in Pleasure. Mars, Scorpio's traditional ruler, stands for cutting and impact; in deep, fixed water it reads like a loss that pierces far into feeling."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "五 · 冲突",
+      "en": "Five · Conflict"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「冲突」打破四的平稳。在水的领域，冲突多以失去的样子出现：一段关系、一个期待落空了。宝剑五的冲突发生在人与人之间，圣杯五的冲突更多在心里。",
+      "en": "\"Conflict\" breaks the calm of the Four. In Water it usually shows up as loss: a bond or a hope falls through. The Five of Swords' conflict plays out between people; the Five of Cups' plays out mostly within."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "反刍思维",
+      "en": "Rumination"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "诺伦-霍克西玛的研究把反刍描述为反复回想痛苦的原因和后果，却不走向解决。圣杯五只盯着倒掉的杯，有点像这种状态；这只是类比，不是诊断，悲伤本身也需要时间。",
+      "en": "Susan Nolen-Hoeksema described rumination as going over and over the causes and consequences of distress without moving toward solutions. The Five's fixed gaze on the spilled cups resembles it — as an analogy, not a diagnosis; grief itself also needs time."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "立着的两只杯",
+      "en": "The two standing cups"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "三只杯横倒在草地上，杯里的水流进河里；河边长苔的大石上，还有两只杯稳稳立着，远处一座石拱桥横跨河面。失去是真的，剩下的也是真的，它们同在一个画面里。",
+      "en": "Three cups lie on their sides in the grass, their water running into the river; on a mossy rock by the bank two more stand upright, and a stone bridge spans the water beyond. The loss is real, and so is what remains — both in the same frame."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_nostalgic",
+   "card": "cups_06",
+   "name": {
+    "zh": "怀旧者",
+    "en": "The Nostalgic"
+   },
+   "drive": {
+    "zh": "从过去汲取温暖",
+    "en": "Drawing warmth from the past"
+   },
+   "light": {
+    "zh": [
+     "纯真",
+     "善意"
+    ],
+    "en": [
+     "Innocence",
+     "Kindness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "沉溺过去",
+     "美化回忆"
+    ],
+    "en": [
+     "Living in the past",
+     "Gilding memories"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "很少回头看，把旧日当作翻过去的一页，也忘了曾经让自己高兴的那些小事。",
+     "en": "Rarely looking back; the past is a page already turned, and the small things that once made you glad are forgotten."
+    },
+    "balance": {
+     "zh": "回想旧时光，把其中的温暖和单纯的给予带回来，用它们照顾现在的生活。",
+     "en": "Revisiting old times and bringing back their warmth and simple giving, to tend the life you're living now."
+    },
+    "excess": {
+     "zh": "总觉得以前什么都更好，拿回忆去比较今天，人一直留在旧庭院里不肯出来。",
+     "en": "Everything was better before; today is always measured against memory, and you stay in the old courtyard, unwilling to come out."
+    },
+    "blocked": {
+     "zh": "想联系旧友、回到故地，却发现人已散、地方已改，能去的只剩记忆。",
+     "en": "You want to reach old friends or go back to a familiar place, but people have scattered and places have changed; only memory is left to visit."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天蝎座第二旬 · 太阳",
+      "en": "the Sun in Scorpio · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯六对应天蝎座第二旬与太阳，黄金黎明称「欢愉之主」。太阳象征光和生命力，照进天蝎所代表的深处与记忆，像把旧日的温暖从心底重新照亮。",
+      "en": "The Six of Cups is the second decan of Scorpio under the Sun — the Golden Dawn's Lord of Pleasure. The Sun's light and vitality shining into Scorpio's depths and memory is like warmth from the past lit up again from deep inside."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "六 · 调和",
+      "en": "Six · Harmony"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「调和」是五之后重新找回的平衡。在水的领域，它是情感上的修复：回到被善待的记忆，学会单纯地给予和接受。权杖六的调和来自被认可，圣杯六的调和来自旧日的温柔。",
+      "en": "\"Harmony\" is balance found again after the Five. In Water it is emotional repair: returning to memories of being treated kindly, relearning simple giving and receiving. The Six of Wands finds balance in recognition; the Six of Cups in old tenderness."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "怀旧",
+      "en": "Nostalgia"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "塞迪基德斯、维尔德许特等人的研究发现，怀旧常是苦乐参半的，能增强与他人相连的感觉和生活的意义感。圣杯六的旧庭院可以这样理解：回忆是一份资源，而不只是退路。",
+      "en": "Research by Sedikides, Wildschut and colleagues finds nostalgia is often bittersweet and can strengthen a sense of connection to others and of meaning in life. The Six's old courtyard can be read this way: memory as a resource, not only a retreat."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "递出的百合杯",
+      "en": "The offered lily cup"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "台阶顶上，体型只有一半大的小奶蛙把插满白百合的杯递向大奶蛙，大奶蛙摊开手，像要接过。小的递给大的，让人想到单纯的善意不分年纪，也像童年的自己把什么交给了现在。",
+      "en": "At the top of the steps a little Naiwa, half the size, holds out a cup full of white lilies to a larger Naiwa, whose open hand reaches to take it. The small giving to the big: kindness has no age — or a childhood self handing something to the present."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_dreamer",
+   "card": "cups_07",
+   "name": {
+    "zh": "幻想者",
+    "en": "The Dreamer of Dreams"
+   },
+   "drive": {
+    "zh": "想象种种可能",
+    "en": "Imagining every possibility"
+   },
+   "light": {
+    "zh": [
+     "想象力",
+     "憧憬"
+    ],
+    "en": [
+     "Imagination",
+     "Longing"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "空想",
+     "举棋不定"
+    ],
+    "en": [
+     "Idle fantasy",
+     "Indecision"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "不敢多想，觉得做梦是浪费时间，也不问自己还想要什么，眼前只剩现成的那一条路。",
+     "en": "Not daring to dream, as if it were a waste of time, so only the ready-made road is left in view."
+    },
+    "balance": {
+     "zh": "允许自己想出很多种可能，再一只只看清杯里装的是什么，挑出值得去做的那个。",
+     "en": "Letting many possibilities arise, then looking into each cup to see what it really holds, and picking the one worth acting on."
+    },
+    "excess": {
+     "zh": "每个选项都闪闪发光，在想象里过完了好几种人生，现实中一步也没迈出去。",
+     "en": "Every option glitters; several whole lives are lived in imagination while not a single step is taken in the real one."
+    },
+    "blocked": {
+     "zh": "想法很多，却缺少时间、资源或机会去试哪个可行，只能站在岸边仰头看着云上的杯。",
+     "en": "Plenty of ideas, but no time, means or opening to test which might work — so you stand on the shore, looking up at cups in the clouds."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天蝎座第三旬 · 金星",
+      "en": "Venus in Scorpio · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯七对应天蝎座第三旬与金星，黄金黎明称「虚幻成功之主」。金星象征渴望与美，在天蝎传统上为「入陷」，欲望沉入深水、形状变得朦胧，呼应杯中那些难辨真假的幻象。",
+      "en": "The Seven of Cups is the third decan of Scorpio under Venus — the Golden Dawn's Lord of Illusionary Success. Venus, desire and beauty, is traditionally in detriment in Scorpio; desire sinks into deep water and its shapes blur, like visions in cups that are hard to tell true from false."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "七 · 考验",
+      "en": "Seven · Trial"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「考验」让人面对不确定。水的考验是分辨：感受和想象交织在一起，哪些是真心想要，哪些只是投射。宝剑七考验的是策略，圣杯七考验的是能不能从幻象里挑出真实。",
+      "en": "\"Trial\" puts you up against uncertainty. Water's trial is discernment: feeling and fantasy tangle together, and you must sort true wants from projections. The Seven of Swords tests strategy; the Seven of Cups tests whether you can pick the real out of the illusory."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "选择过载",
+      "en": "Choice overload"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "艾扬格与莱珀在 2000 年的果酱实验发现，选项太多时，人反而更难下决定，真正去选的也更少；后来的研究显示这个效应因情境而异。圣杯七的七只杯，像同时摆在眼前、样样诱人的选项。",
+      "en": "In Sheena Iyengar and Mark Lepper's 2000 jam study, shoppers shown many choices were less likely to buy than those shown a few; later work finds the effect depends a lot on context. The Seven's cups are like a row of options all glittering at once."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "杯中的蛋",
+      "en": "The egg in the cup"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "七只浮在云上的杯里，最低的一只立着一颗发橙金光的蛋。别的杯里有宝石、城堡、桂冠、小龙和蛇，大多一眼认得出，它却还没孵开。它像一个未成形的可能：也许是真的，也许只是期待。",
+      "en": "Of the seven cups floating on cloud, the lowest holds an egg glowing orange-gold. Others show gems, a castle, a laurel, a small dragon, a snake — mostly easy to make out; this one hasn't hatched. It's a possibility without a shape yet: real, perhaps, or only hoped for."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_departing",
+   "card": "cups_08",
+   "name": {
+    "zh": "离去者",
+    "en": "The Departing"
+   },
+   "drive": {
+    "zh": "离开去寻找意义",
+    "en": "Leaving in search of meaning"
+   },
+   "light": {
+    "zh": [
+     "放下",
+     "寻找"
+    ],
+    "en": [
+     "Letting go",
+     "Seeking"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "逃离",
+     "一走了之"
+    ],
+    "en": [
+     "Escape",
+     "Walking out on everything"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明知这里已经不再滋养自己，却舍不得投入过的一切，日复一日地留着。",
+     "en": "Knowing this place no longer feeds you, yet unable to part with all that's been put into it, so you stay, day after day."
+    },
+    "balance": {
+     "zh": "承认眼前的东西没有错，只是不再是自己要的，于是好好收拾，安静地走开。",
+     "en": "Accepting that nothing here is wrong — it simply isn't what you need anymore — then packing up properly and quietly walking on."
+    },
+    "excess": {
+     "zh": "一觉得不对劲就离开，什么都不收尾，换了很多地方，带着的空缺却还是同一个。",
+     "en": "Leaving at the first unease without closing anything; many places later, the same emptiness is still in your pack."
+    },
+    "blocked": {
+     "zh": "心早已准备好离开，却被责任、经济或承诺绑着，只能在原地望着远处的山。",
+     "en": "The heart is ready to go, but duty, money or promises hold you in place, and the far mountains can only be watched."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双鱼座第一旬 · 土星",
+      "en": "Saturn in Pisces · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯八对应双鱼座第一旬与土星，黄金黎明称「放弃成功之主」。土星象征界限、时间与取舍，双鱼是变动水象，指向消融与超越。严肃的土星落进流动的水里，呼应主动放下、转身远行。",
+      "en": "The Eight of Cups is the first decan of Pisces under Saturn — the Golden Dawn's Lord of Abandoned Success. Saturn speaks of limits, time and hard choices; Pisces, mutable water, of dissolving and going beyond. Sober Saturn in moving water echoes a chosen release and a turning away."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "八 · 变化",
+      "en": "Eight · Change"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「变化」是打破既有格局、往前移动。在水的领域，变化往往是一次情感上的离开：东西还在，心已经不在了。权杖八的变化是迅速推进，圣杯八则是慢慢转身。",
+      "en": "\"Change\" breaks the existing pattern and moves on. In Water it is often an emotional departure: the things are still there, but the heart has left. The Eight of Wands changes by rushing forward; the Eight of Cups by slowly turning away."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "沉没成本效应",
+      "en": "The sunk cost effect"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "阿克斯与布卢默在 1985 年的研究描述了这种倾向：因为已经投入很多，就继续投入，即使前景已不值得。圣杯八的转身可以这样类比：不让已经付出的代价决定接下来的路。",
+      "en": "Arkes and Blumer's 1985 studies described the tendency to keep investing because so much has already gone in, even when the prospects no longer justify it. The Eight's turning away can be read as refusing to let what's been spent decide the road ahead."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两排八只杯",
+      "en": "Eight cups in two rows"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左下岩石上，八只银金杯排成整齐的两排，每排四只，看不出缺了什么。奶蛙拄着钩头木杖，背对它们沿湖边小路走开。离开不是因为这里不好，而是这里装不下想找的东西。",
+      "en": "On the rocks at lower left, eight silver-gold cups stand in two neat rows of four, nothing visibly missing. Naiwa, leaning on a hook-topped staff, walks away from them along the lakeside path. It isn't that this place is bad — it just can't hold what's being sought."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_contented",
+   "card": "cups_09",
+   "name": {
+    "zh": "满足者",
+    "en": "The Contented"
+   },
+   "drive": {
+    "zh": "享受已经拥有的",
+    "en": "Enjoying what you have"
+   },
+   "light": {
+    "zh": [
+     "知足",
+     "享受"
+    ],
+    "en": [
+     "Contentment",
+     "Enjoyment"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "自满",
+     "贪享"
+    ],
+    "en": [
+     "Complacency",
+     "Overindulgence"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "想要的大多已经到手，却总在数还差什么，坐不下来好好享受一会儿。",
+     "en": "Most of what you wanted has arrived, yet you keep counting what's missing and can't sit still long enough to enjoy it."
+    },
+    "balance": {
+     "zh": "看着桌上排开的杯，承认「够了」，放松地靠在椅背上，享受这得来不易的一刻。",
+     "en": "Looking at the cups lined up on the table, admitting \"this is enough\", leaning back and enjoying a moment that was hard to come by."
+    },
+    "excess": {
+     "zh": "满足变成停不下的享乐，或者陷在舒适里不想再动，把手里拥有的当成永远不变。",
+     "en": "Contentment turns into pleasure that won't stop, or into comfort too deep to move from, as if what you hold will never change."
+    },
+    "blocked": {
+     "zh": "该有的都有了，却因为忙碌、愧疚或在意别人的眼光，没法安心坐下来享用。",
+     "en": "Everything's in place, but busyness, guilt or worry about how it looks keeps you from sitting down to enjoy it in peace."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双鱼座第二旬 · 木星",
+      "en": "Jupiter in Pisces · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯九对应双鱼座第二旬与木星，黄金黎明称「物质幸福之主」。木星是双鱼的传统守护星，象征扩展、丰足与宽厚，在水象里化作情感上的满足和惬意。",
+      "en": "The Nine of Cups is the second decan of Pisces under Jupiter — the Golden Dawn's Lord of Material Happiness. Jupiter, Pisces' traditional ruler, stands for expansion, plenty and generosity; in water it becomes emotional contentment and ease."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "九 · 积累",
+      "en": "Nine · Accumulation"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「积累」讲九分已满的收获。在水的领域，积累的是满足感：被爱、被照顾，想要的大多得到了。星币九是靠自己经营出的富足，圣杯九更偏情感上的惬意。",
+      "en": "\"Accumulation\" is a harvest nearly full. In Water what accumulates is satisfaction — being loved, being cared for, most wishes granted. The Nine of Pentacles is abundance built by one's own work; the Nine of Cups leans toward emotional ease."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "满意即可",
+      "en": "Satisficing"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "西蒙提出「满意即可」：找到足够好的选项就停下。施瓦茨等人后来发现，总想找到最好的「最大化者」往往更不满足。圣杯九像满意即可的一端：够了，就好好享受。",
+      "en": "Herbert Simon coined \"satisficing\": stopping at an option that is good enough. Barry Schwartz and colleagues later found that \"maximizers\", always after the best, tend to be less satisfied. The Nine sits at the satisficing end — enough, so enjoy it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "交叠的双手",
+      "en": "Hands folded on the belly"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙靠在铺锦缎坐垫的雕花长椅上，两只短手上下交叠放在圆肚子上，双脚伸在坐垫上，身前的弧形长桌排着九只杯。手是收着的，不再伸向什么，像一种「已经够了」的姿态。",
+      "en": "Naiwa leans back on a carved bench with brocade cushions, two short hands stacked on its round belly, feet stretched out, nine cups lined along the curved table in front. The hands are at rest, reaching for nothing more — a posture that says \"this is enough\"."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_kindred",
+   "card": "cups_10",
+   "name": {
+    "zh": "归属者",
+    "en": "The Kindred"
+   },
+   "drive": {
+    "zh": "归属与共享圆满",
+    "en": "Belonging and shared fulfilment"
+   },
+   "light": {
+    "zh": [
+     "归属",
+     "和睦"
+    ],
+    "en": [
+     "Belonging",
+     "Harmony"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "粉饰太平",
+     "完美期待"
+    ],
+    "en": [
+     "Papering over cracks",
+     "Picture-perfect expectations"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "身边明明有人，却总觉得自己是外人，不敢把心放进一个家或一个群体里。",
+     "en": "There are people around, yet you always feel like the outsider, afraid to set your heart down in any family or group."
+    },
+    "balance": {
+     "zh": "和亲近的人各站各的位置，又一起庆祝；彼此不必黏在一起，也能感到同属一处。",
+     "en": "Each person keeps their own place among those close to them, and still they celebrate together — no need to cling to feel you belong to the same home."
+    },
+    "excess": {
+     "zh": "为了维持「圆满」的样子回避所有冲突，用一张全家福盖住没说开的事。",
+     "en": "Avoiding every conflict to keep up the look of a happy whole, covering what was never talked through with a family portrait."
+    },
+    "blocked": {
+     "zh": "渴望一个安稳的归处，却被距离、变故或家人之间的分歧拦着，团圆迟迟不来。",
+     "en": "Longing for a settled place to belong, but distance, upheaval or rifts within the family keep the reunion from coming."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双鱼座第三旬 · 火星",
+      "en": "Mars in Pisces · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯十对应双鱼座第三旬与火星，黄金黎明称「圆满成功之主」。火星的行动力落在柔软的双鱼末端，暗示圆满并不静止，要靠持续投入去维护；这也是水元素序列走到尽头、迎来转折的地方。",
+      "en": "The Ten of Cups is the third decan of Pisces under Mars — the Golden Dawn's Lord of Perfected Success. Mars's drive at the soft end of Pisces suggests fulfilment isn't static but takes ongoing effort to keep; it is also where Water's sequence ends and turns."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "十 · 极限",
+      "en": "Ten · Limit"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「极限」是一个循环走到尽头。水在这里最圆满：归属、和睦、共同的幸福。满到极点也意味着转折。和其他阶段一样，这是设计上的归类，不是人生必经的顺序。",
+      "en": "\"Limit\" is a cycle reaching its end. Water is at its fullest here: belonging, peace, shared happiness — and fullness at its peak also means a turn. Like the other stages, this is a design grouping, not a sequence every life must follow."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "社会支持",
+      "en": "Social support"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "社会支持指人从身边关系里得到的情感、实际和信息上的帮助。不少研究发现，觉得有人可以依靠，和更好的身心状况有关。圣杯十像这样一张支持网：各站各的位置，却在一起欢庆。",
+      "en": "Social support is the emotional, practical and informational help people draw from those around them; many studies link feeling that someone can be counted on with better physical and mental health. The Ten is like such a web: each in their own place, celebrating together."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "彩虹上的十只杯",
+      "en": "Ten cups on the rainbow"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "彩虹横过蓝天，十只发光的杯沿着弧线排成一道拱。四只奶蛙在河边举手、跳舞，都面朝前方，没有抬头去看。圆满像是罩在大家头顶的东西，人只是在底下好好过日子。",
+      "en": "A rainbow crosses the blue sky with ten glowing cups set along its arc. Below by the river four Naiwas raise their hands and dance, all facing forward, none looking up. Fulfilment seems to hang over everyone's heads while they simply live well beneath it."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_poet",
+   "card": "cups_11",
+   "name": {
+    "zh": "诗人",
+    "en": "The Poet"
+   },
+   "drive": {
+    "zh": "好奇地感受与表达",
+    "en": "Feeling and voicing with curiosity"
+   },
+   "light": {
+    "zh": [
+     "好奇",
+     "温柔"
+    ],
+    "en": [
+     "Curiosity",
+     "Tenderness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "情绪化",
+     "不敢表达"
+    ],
+    "en": [
+     "Moodiness",
+     "Holding back"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "心里冒出的小念头、小感动都被当成幼稚，没写下来也没说出口，就这样散了。",
+     "en": "Small thoughts and little stirrings of feeling get dismissed as childish; never written, never spoken, they simply drift away."
+    },
+    "balance": {
+     "zh": "对突然冒出来的灵感和心意保持好奇，敢把它写成一句话、一封信或一件小作品。",
+     "en": "Staying curious about sudden ideas and feelings, and daring to turn them into a line, a letter or a small piece of work."
+    },
+    "excess": {
+     "zh": "一点小情绪就放大成一首长诗，活在自己的感受里，分不清灵感和一时的心血来潮。",
+     "en": "Every passing mood becomes a long poem; living inside your own feelings, unable to tell inspiration from a passing whim."
+    },
+    "blocked": {
+     "zh": "有很多想表达的，却找不到认真倾听的人，或身边的人总当成孩子气。",
+     "en": "There's a lot to say, but no one who really listens — or the people around keep treating it as childish."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水中之土",
+      "en": "Earth of Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯侍从常被对应为「水中之土」：水的感受落进土的具体里，像心意第一次有了形状。这是现代常用对应，不同流派说法不一。",
+      "en": "The Page of Cups is commonly given Earth of Water: water's feeling settling into earth's concreteness, like a feeling taking shape for the first time. This is a common modern attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "侍从 · 探索",
+      "en": "Page · Exploring"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "宫廷牌的「探索」阶段，是刚接触一种元素的学徒。在水的领域，侍从对感受充满好奇：一点惊喜、一个灵感都值得捧起来看看。技巧还生涩，心意却很真。",
+      "en": "The court's \"Exploring\" stage is the apprentice newly meeting an element. In Water the Page is curious about feeling itself: a small surprise, a flash of an idea, all worth holding up to look at. The craft is raw, but the heart is sincere."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "表达性书写",
+      "en": "Expressive writing"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "彭尼贝克从 1980 年代起研究发现，把感受和经历写下来，在不少研究里与身心状况的改善有关，效果因人而异。圣杯侍从像一位诗人：心意先落到纸上，才不会一直憋在杯里。",
+      "en": "Starting in the 1980s, James Pennebaker found that writing about feelings and experiences is linked in many studies to modest gains in wellbeing, though effects vary. The Page is like a poet: put the feeling on paper, and it stops being bottled in the cup."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "跃出的银鱼",
+      "en": "The leaping silver fish"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙把杯举在肩旁，一条银色小鱼从杯里跃出半身，张着嘴，头朝着奶蛙，水花四溅；奶蛙却脸朝前方，没有转头看它。灵感常是这样：已经蹦出来了，还没被发现。",
+      "en": "Naiwa holds the cup up by its shoulder, and a small silver fish leaps halfway out, mouth open, head turned toward Naiwa, water splashing — but Naiwa faces forward and hasn't turned to see it. Inspiration is often like that: already out, not yet noticed."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_romantic",
+   "card": "cups_12",
+   "name": {
+    "zh": "浪漫主义者",
+    "en": "The Romantic"
+   },
+   "drive": {
+    "zh": "追随心意去靠近",
+    "en": "Following the heart toward someone"
+   },
+   "light": {
+    "zh": [
+     "真诚",
+     "理想"
+    ],
+    "en": [
+     "Sincerity",
+     "Idealism"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "空许诺",
+     "爱上想象"
+    ],
+    "en": [
+     "Empty promises",
+     "In love with an image"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "心动了也只放在心里，等对方先开口，不肯为想要的人或事走出一步。",
+     "en": "The heart is stirred but the feeling stays inside; you wait for the other to speak first and won't take a step toward what you want."
+    },
+    "balance": {
+     "zh": "带着心意慢慢靠近，把话说得真诚，也愿意看清对方和现实本来的样子。",
+     "en": "Approaching slowly with what you feel, speaking sincerely, and willing to see the other person and the situation as they really are."
+    },
+    "excess": {
+     "zh": "爱上的是自己想象中的那个人，说得多、做得少，热情来得快退得也快。",
+     "en": "Falling for the person you imagined; many words, little follow-through, a passion that comes fast and fades as fast."
+    },
+    "blocked": {
+     "zh": "想去表白、去追梦，却被现实条件拦着，心意只能捧在胸前，河还过不去。",
+     "en": "You want to confess, or chase a dream, but circumstances bar the way; the feeling stays cradled at your chest, the river not yet crossable."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水中之风",
+      "en": "Air of Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯骑士常被对应为「水中之风」：风让水流动、扬起波纹，像情感被想法和理想带着前行。这是现代常用对应，不同流派说法不一。",
+      "en": "The Knight of Cups is commonly given Air of Water: wind setting water moving and rippling, like feeling carried forward by ideas and ideals. This is a common modern attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "骑士 · 行动",
+      "en": "Knight · Acting"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「行动」阶段的骑士把元素带向外界。别的骑士多带着冲劲，圣杯骑士的行动是缓步靠近：带着心意出发，把感受变成邀请、提议或一次真诚的表白。",
+      "en": "In the \"Acting\" stage the Knight carries the element out into the world. Where other Knights tend to push hard, the Knight of Cups acts by slow approach — setting out with a feeling and turning it into an invitation, an offer or an honest confession."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "关系中的积极错觉",
+      "en": "Positive illusions in relationships"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "默里、霍姆斯与格里芬在 1990 年代的研究发现，人常把伴侣看得比伴侣自评更好，适度的理想化与关系满意度有关。圣杯骑士的浪漫可以这样类比；理想化过了头，就看不见真实的人。",
+      "en": "Murray, Holmes and Griffin found in the 1990s that people often see their partners more favourably than the partners see themselves, and that mild idealization goes with relationship satisfaction. The Knight's romance resembles this; too much, and the real person disappears."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "捧在胸前的杯",
+      "en": "The cup held at the chest"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙骑着白马缓步涉过浅河，双手把杯捧在胸前，没有向前伸出。这份心意是被护着、带着走的，不急着塞给谁，让人想到一种慢慢靠近、等对方愿意来接的追求。",
+      "en": "Naiwa rides a white horse slowly through a shallow river, the cup held in both hands at its chest rather than thrust forward. The feeling is carried and protected, not pushed on anyone — a courtship of slow approach, waiting for the other to want to take it."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_empath",
+   "card": "cups_13",
+   "name": {
+    "zh": "共情者",
+    "en": "The Empath"
+   },
+   "drive": {
+    "zh": "感受并容纳他人",
+    "en": "Feeling and holding others"
+   },
+   "light": {
+    "zh": [
+     "共情",
+     "细腻"
+    ],
+    "en": [
+     "Empathy",
+     "Attunement"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "失去边界",
+     "过度付出"
+    ],
+    "en": [
+     "Lost boundaries",
+     "Over-giving"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "别人倾诉时只想着给建议，感受不到对方的心情，关系里少了一份被懂的安心。",
+     "en": "When someone opens up, you jump to advice without sensing how they feel, and the relationship lacks the comfort of being understood."
+    },
+    "balance": {
+     "zh": "读得懂别人没说出口的情绪，也分得清哪些是自己的、哪些是对方的，照顾人也照顾自己。",
+     "en": "Reading what others leave unspoken while still telling your feelings from theirs — caring for them, and for yourself too."
+    },
+    "excess": {
+     "zh": "把别人的情绪全接过来，对方难过自己更难过，最后累得顾不上自己。",
+     "en": "Taking on everyone's feelings whole; when they're sad you're sadder, until you're too drained to look after yourself."
+    },
+    "blocked": {
+     "zh": "想去陪伴、照顾某个人，却被对方拒之门外，或自己也已耗尽，没有余力再给。",
+     "en": "You want to be there for someone, but they shut the door — or you're already spent and have nothing left to give."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水中之水",
+      "en": "Water of Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯王后常被对应为「水中之水」：元素最纯粹的状态，深、静、能容纳一切，呼应王后对情绪和直觉的接纳。这是现代常用对应，不同流派说法不一。",
+      "en": "The Queen of Cups is commonly given Water of Water: the element at its purest — deep, still, able to hold anything — echoing her openness to emotion and intuition. This is a common modern attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王后 · 内化",
+      "en": "Queen · Inwardness"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「内化」阶段的王后把元素化进自身。在水的领域，这意味着把情感读得很深：不仅懂自己的心，也接得住别人的。王后的力量不在外显的行动，而在容纳和理解。",
+      "en": "In the \"Inwardness\" stage the Queen takes the element into herself. In Water that means reading feeling deeply — knowing her own heart and able to hold others'. Her strength lies not in outward action but in holding and understanding."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "情绪传染",
+      "en": "Emotional contagion"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "哈特菲尔德等人在 1990 年代描述过：人会不自觉地模仿他人的表情和姿态，情绪随之传过来，这是共情的基础之一。圣杯王后像善于感受的一端；只有传染、没有分辨，就容易被带走。",
+      "en": "Elaine Hatfield and colleagues described in the 1990s how people unconsciously mirror others' expressions and postures and catch their emotions — one root of empathy. The Queen sits at the sensitive end; contagion without discernment is how one gets swept along."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "掀开的杯盖",
+      "en": "The lifted lid"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙手里是一只精致的带盖杯，一只手把杯盖掀开，杯里盛着发光的水；奶蛙的眼睛却直视前方，没有低头看杯。像是心门打开了，却不必盯着里面：能感受，也能保持清醒。",
+      "en": "Naiwa holds an ornate lidded cup and lifts the lid with the other hand, showing glowing water inside — yet Naiwa's eyes look straight ahead, not down into it. The heart is open without being stared into: feeling fully, staying clear."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_cups_mediator",
+   "card": "cups_14",
+   "name": {
+    "zh": "调停者",
+    "en": "The Mediator"
+   },
+   "drive": {
+    "zh": "在风浪中稳住情绪",
+    "en": "Holding steady in emotional storms"
+   },
+   "light": {
+    "zh": [
+     "沉稳",
+     "宽厚"
+    ],
+    "en": [
+     "Composure",
+     "Generosity"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "压抑",
+     "冷淡"
+    ],
+    "en": [
+     "Suppression",
+     "Detachment"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "情绪一来就被卷走，说出口的话自己都收不回，身边的人也跟着动荡。",
+     "en": "Swept off by every feeling that comes; words fly out that can't be taken back, and the people nearby are shaken too."
+    },
+    "balance": {
+     "zh": "什么都感受得到，却不被冲走；在争执里稳住自己，也帮别人找到说话的余地。",
+     "en": "Feeling everything without being carried off; steady in the middle of a quarrel, and making room for others to be heard."
+    },
+    "excess": {
+     "zh": "平静变成了面具，什么情绪都往下压，表面不动声色，底下暗流翻涌。",
+     "en": "Calm becomes a mask; every feeling is pushed down, the surface unmoved while currents churn beneath."
+    },
+    "blocked": {
+     "zh": "想居中调和，却没人愿意听，或者处境不允许表明立场，只能稳稳坐着，等浪过去。",
+     "en": "You'd like to mediate, but no one will listen, or your position won't let you take a side; all you can do is sit steady and wait for the waves to pass."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水中之火",
+      "en": "Fire of Water"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "圣杯国王常被对应为「水中之火」：火的意志落在水里，既有蒸腾的力量，也需要拿捏分寸，像在情感风浪中稳住方向。这是现代常用对应，不同流派说法不一。",
+      "en": "The King of Cups is commonly given Fire of Water: fiery will within water, with the power to make it surge and the need to keep it in measure — like holding a course through emotional storms. This is a common modern attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "国王 · 掌控",
+      "en": "King · Mastery"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「掌控」阶段的国王能在外界运用元素。水的掌控不是不起波澜，而是感受到风浪，仍能稳住自己并照顾他人。比起王后的向内容纳，国王更多是对外的调停与担当。",
+      "en": "In the \"Mastery\" stage the King wields the element in the world. Mastery of Water isn't the absence of waves but feeling them and still holding steady while caring for others. Where the Queen holds inwardly, the King mediates and takes responsibility outwardly."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "情绪智力",
+      "en": "Emotional intelligence"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "萨洛维与梅耶在 1990 年提出情绪智力：觉察、理解和管理自己与他人情绪的能力。圣杯国王可以借此理解：在风浪里稳坐，不是没有感觉，而是感觉到了，也处理得了。",
+      "en": "Salovey and Mayer proposed emotional intelligence in 1990: the ability to perceive, understand and manage emotions in oneself and others. It helps read the King: sitting steady in the storm isn't feeling nothing, but feeling it and being able to handle it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "浪中的王座",
+      "en": "The throne in the waves"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "扇贝靠背的石王座直接立在翻滚的海浪里，白浪拍打底座，远处帆船起伏，戴金冠的奶蛙平静地坐着。风浪并没有停，只是没能把奶蛙冲走，像情绪成熟时的样子。",
+      "en": "A scallop-backed stone throne stands right in the rolling sea, white surf beating at its base and a ship pitching in the distance, while Naiwa, crowned, sits calmly upon it. The storm hasn't stopped; it just isn't carrying Naiwa away — what emotional maturity looks like."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_seer",
+   "card": "swords_01",
+   "name": {
+    "zh": "洞察者",
+    "en": "The Seer"
+   },
+   "drive": {
+    "zh": "一下子看清本质",
+    "en": "Seeing straight to the core"
+   },
+   "light": {
+    "zh": [
+     "清晰",
+     "坦诚"
+    ],
+    "en": [
+     "Clarity",
+     "Candor"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "武断",
+     "非黑即白"
+    ],
+    "en": [
+     "Snap judgement",
+     "Black-and-white thinking"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "脑子里一团乱麻，信息越看越多却抓不住重点，迟迟说不出自己到底怎么想。",
+     "en": "Everything is a tangle; the more you read, the less you can find the point, and you still can't say what you actually think."
+    },
+    "balance": {
+     "zh": "混乱里忽然理出一条线，知道关键在哪里，能平静、清楚地把它说出来。",
+     "en": "A single thread pulls free from the mess: you know where the crux is and can say it calmly and plainly."
+    },
+    "excess": {
+     "zh": "什么都要一刀切开、立刻定论，刚想通一点就急着宣布，把复杂的事说得太简单。",
+     "en": "Every question gets cut in two on the spot; a half-formed insight is announced at once, and something complicated is made too simple."
+    },
+    "blocked": {
+     "zh": "心里已经看清了，却没有场合说出口，或者说了也没人愿意听，清楚只能自己留着。",
+     "en": "You see it clearly, but there's no room to say it, or no one willing to hear it, so the clarity stays with you alone."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风元素之根",
+      "en": "Root of Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统把各花色王牌看作元素之根，宝剑王牌称为「风之力量之根」。风在这套象征里对应思想、语言与判断：看不见，却能吹散雾气，呼应思路一下子清楚起来的时刻。",
+      "en": "In the Golden Dawn tradition each Ace is the root of its element; the Ace of Swords is called the Root of the Powers of Air. Air stands for thought, speech and judgement here: invisible, yet able to clear a fog — much like the moment a mind suddenly clears."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王牌 · 起源",
+      "en": "Ace · Origin"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "王牌在本项目里归为「起源」：一股力量刚出现，还没落进具体处境。落在风元素里，它是一个念头、一次看清，还不是已经做出的决定。同为起源，权杖王牌是一股冲劲，圣杯王牌是一份情感。",
+      "en": "In this project the Aces sit under Origin: a force that has just appeared and hasn't yet met a situation. In Air it is a thought, a moment of seeing — not yet a decision. The Ace of Wands is a surge of drive; the Ace of Cups, a welling of feeling."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "顿悟",
+      "en": "Insight (the \"aha\" moment)"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "格式塔心理学家苛勒在 1910 年代观察黑猩猩，发现它们有时会突然想出解法，而不是一步步试错，这被称为顿悟。可以类比这张牌：答案像从云里伸下来，一下子就清楚了。",
+      "en": "Observing chimpanzees in the 1910s, the Gestalt psychologist Wolfgang Köhler saw them sometimes reach a solution all at once rather than by trial and error — what came to be called insight. The card is like that: the answer reaches down from the cloud, and suddenly it's clear."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "桂叶环",
+      "en": "The laurel wreath"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "那只发光的大手握着长剑，拳头上方露出的一截尖刃，正穿过一圈张开的金色桂叶环。桂叶常和胜利、荣誉连在一起，套在剑尖上，像在说：把事情想清楚，本身就是一种赢。",
+      "en": "The glowing hand grips the longsword, and the short tip showing above the fist passes through an open ring of gold laurel. Laurel has long meant victory and honour; set on a blade, it suggests that thinking something through is itself a kind of win."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_hesitant",
+   "card": "swords_02",
+   "name": {
+    "zh": "犹豫者",
+    "en": "The Hesitant"
+   },
+   "drive": {
+    "zh": "暂时不做选择",
+    "en": "Holding off a choice"
+   },
+   "light": {
+    "zh": [
+     "克制",
+     "冷静"
+    ],
+    "en": [
+     "Restraint",
+     "Composure"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "回避",
+     "拖延"
+    ],
+    "en": [
+     "Avoidance",
+     "Stalling"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "一碰到选择就急着拍板，来不及听清两边的理由，事后又常常后悔当时太快。",
+     "en": "Every choice gets settled on the spot, before either side has been heard, and afterwards you often wish you had waited."
+    },
+    "balance": {
+     "zh": "知道自己还没准备好，就先停一停，让情绪平下来，给两边的理由都留出时间。",
+     "en": "Knowing you aren't ready yet, you pause, let the feelings settle, and give both sides time to make their case."
+    },
+    "excess": {
+     "zh": "闭着眼把选择一直挡在胸前，告诉自己再等等，等到别人替你选了，或者机会自己走了。",
+     "en": "Eyes shut, the choice is held off at chest height — \"just a little longer\" — until someone else decides for you, or the chance simply leaves."
+    },
+    "blocked": {
+     "zh": "心里已经有了倾向，却缺少关键信息，或者还在等别人表态，只能先把两把剑都握着。",
+     "en": "You already lean one way, but a key fact is missing or someone else hasn't spoken yet, so for now you keep hold of both swords."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天秤座第一旬 · 月亮",
+      "en": "the Moon in Libra · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑二配给天秤座第一旬的月亮，称为「和平重建之主」。天秤关乎平衡与权衡，月亮关乎情绪与起伏。两者叠在一起，像用一份暂时的平静，稳住左右摇摆的心。",
+      "en": "The Golden Dawn gives the Two of Swords to the Moon in the first decan of Libra and titles it the Lord of Peace Restored. Libra is balance and weighing; the Moon, moods that rise and fall. Together they suggest a temporary calm that steadies a mind swinging between two sides."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "二 · 二元",
+      "en": "Two · Duality"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "2 对应「二元」：第一次出现两个方向。落在风元素里，两个方向是两种想法、两种说法，难在不知道该信哪一个。同样是 2，圣杯二是两个人相遇，这里却是一个人心里的两边。",
+      "en": "Twos mean Duality: the first time there are two directions. In Air they are two ideas, two accounts, and the hard part is knowing which to trust. The Two of Cups is two people meeting; here, it is two sides inside one mind."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "信息回避",
+      "en": "Information avoidance"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "心理学和行为经济学发现，人有时会主动不去看可能让自己不安的信息，哪怕它有用，这叫信息回避；金融研究里也叫它「鸵鸟效应」。闭眼握剑的奶蛙可以这样类比：不看，就暂时不用选。",
+      "en": "Psychologists and behavioural economists have found that people sometimes steer clear of information that might upset them, even when it would help. This is information avoidance; finance researchers call it the ostrich effect. Naiwa, eyes closed and swords crossed, is like that: not looking means not choosing, for now."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "交叉的双剑",
+      "en": "The crossed swords"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙闭着眼坐在石凳上，两只手各握一把剑，剑在胸前交叉成 X 形，剑尖分别指向左上和右上。两个方向都握在手里，哪个也没放下，交叉的剑身也像在胸前挡出一道门。",
+      "en": "Naiwa sits on a stone bench with its eyes closed, a sword in each hand, the blades crossing in an X before its chest and pointing up to the left and right. Both directions are held and neither is set down; the crossed blades also form a gate across the heart."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_heartbroken",
+   "card": "swords_03",
+   "name": {
+    "zh": "心碎者",
+    "en": "The Heartbroken"
+   },
+   "drive": {
+    "zh": "让伤痛被感受到",
+    "en": "Letting the hurt be felt"
+   },
+   "light": {
+    "zh": [
+     "真实面对",
+     "释放"
+    ],
+    "en": [
+     "Emotional honesty",
+     "Release"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "沉溺",
+     "压抑"
+    ],
+    "en": [
+     "Wallowing",
+     "Bottling it up"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明明受了伤，却说「没事」，把眼泪往回咽，痛没有消失，只是换了个地方疼。",
+     "en": "Clearly hurt, you say \"I'm fine\" and swallow the tears; the pain doesn't leave, it just moves somewhere else."
+    },
+    "balance": {
+     "zh": "允许自己难过，哭一场、说出来，承认这件事确实伤人，然后慢慢让它过去。",
+     "en": "You let yourself be sad — cry, say it out loud, admit that it really did hurt — and then, slowly, let it pass."
+    },
+    "excess": {
+     "zh": "反复回到那个场景，一遍遍重读那些话，伤口一直不让它结痂，痛成了每天的日常。",
+     "en": "You keep going back to the scene and rereading the words; the wound never gets to close, and the ache becomes part of every day."
+    },
+    "blocked": {
+     "zh": "很想好好哭一场，可眼下的处境不允许，还得撑着工作、照顾别人，只能先把伤收起来。",
+     "en": "You badly need a good cry, but life won't allow it right now — there's work to do and people to look after — so the hurt gets packed away for later."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天秤座第二旬 · 土星",
+      "en": "Saturn in Libra · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑三配给天秤座第二旬的土星，称为「悲伤之主」。天秤讲关系与公平，土星象征限制、重量与时间，在天秤座被视为入旺。两者叠在一起，像关系里一份沉甸甸、要靠时间消化的痛。",
+      "en": "The Golden Dawn assigns the Three of Swords to Saturn in the second decan of Libra, titled the Lord of Sorrow. Libra concerns relationships and fairness; Saturn, exalted in Libra by tradition, stands for limits, weight and time — a heavy grief within a bond that only time can digest."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "三 · 发展",
+      "en": "Three · Growth"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "3 是「发展」：事情开始成形、有了结果。落在风元素里，被想清、被说出口的东西成了真，其中也包括伤人的话和不想看见的真相。同样是 3，圣杯三是相聚的欢喜，这里是痛的成形。",
+      "en": "Threes stand for Growth: things take shape and bear fruit. In Air, what has been thought and said becomes real — including words that wound and truths you'd rather not see. The Three of Cups is the joy of gathering; here, it is pain taking form."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "社会性疼痛",
+      "en": "Social pain"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "社会性疼痛指被拒绝、被排斥或失去关系时的痛。艾森伯格等人 2003 年让人在传球游戏里被冷落，发现这种痛和身体疼痛在大脑里的处理有部分重叠。可以类比这张牌：说「心碎」，不只是修辞。",
+      "en": "Social pain is the hurt of being rejected, left out or losing a bond. In a 2003 study Naomi Eisenberger and colleagues had people frozen out of a ball-tossing game and found that this hurt partly overlaps with how the brain handles physical pain. The card invites the comparison: \"heartbreak\" is more than a figure of speech."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "黑伞",
+      "en": "The black umbrella"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙站在湿岩上，撑着一把边缘带金色卷纹的黑伞，伞面挂满雨珠，抬眼望着被三把剑刺入的心。伞挡得住雨，挡不住它看见那颗心；它没有躲开，只是撑着伞站在那里看。",
+      "en": "Naiwa stands on wet rock under a black umbrella edged with gold scrollwork, beaded with rain, its eyes on the heart pierced by three swords. The umbrella keeps off the rain but not the sight of that heart; Naiwa doesn't turn away — it simply stands there and looks."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_resting",
+   "card": "swords_04",
+   "name": {
+    "zh": "休憩者",
+    "en": "The Resting"
+   },
+   "drive": {
+    "zh": "停下来恢复",
+    "en": "Stopping to recover"
+   },
+   "light": {
+    "zh": [
+     "自我照顾",
+     "沉淀"
+    ],
+    "en": [
+     "Self-care",
+     "Letting things settle"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "停滞",
+     "与外界隔绝"
+    ],
+    "en": [
+     "Stagnation",
+     "Shutting the world out"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "累到极限还在硬撑，休息时也在回消息、想事情，身体停了，脑子一直没下班。",
+     "en": "Running on empty and still pushing; even at rest you're answering messages and turning things over. The body stops, the mind never clocks off."
+    },
+    "balance": {
+     "zh": "知道这一仗已经打完，把剑挂回墙上，好好睡、少说话，等力气一点点回来。",
+     "en": "Knowing the fight is over, you hang the swords back on the wall, sleep properly, say little, and let your strength return bit by bit."
+    },
+    "excess": {
+     "zh": "休息慢慢变成了躲着，怕再受伤，就一直不肯回到外面，门关着，剑也一直挂着。",
+     "en": "Rest slowly turns into hiding; afraid of being hurt again, you won't go back out — the door stays shut and the swords stay on the wall."
+    },
+    "blocked": {
+     "zh": "很想停下来歇一歇，可手上的事没人接，责任一件接一件，只能带着疲惫继续走。",
+     "en": "You'd love to stop for a while, but no one can take over and the duties keep coming, so you carry the tiredness and keep going."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "天秤座第三旬 · 木星",
+      "en": "Jupiter in Libra · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑四配给天秤座第三旬的木星，称为「争斗后休憩之主」。天秤求平衡，木星象征扩展、宽厚与庇护。两者叠在一起，像争执过后给自己一段宽松的时间，把失衡的地方慢慢扶正。",
+      "en": "The Golden Dawn gives the Four of Swords to Jupiter in the third decan of Libra, titled the Lord of Rest from Strife. Libra seeks balance; Jupiter stands for expansiveness, generosity and shelter. Together they suggest giving yourself roomy time after a quarrel to set the scales right again."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "四 · 稳定",
+      "en": "Four · Stability"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "4 是「稳定」：有了一个能站住的结构。落在风元素里，稳定不是想得更多，而是让思绪停下来。同样是 4，星币四是牢牢守住手里的东西，这里则是主动把剑放下。",
+      "en": "Fours are Stability: a structure you can stand on. In Air, stability doesn't come from thinking more but from letting thought go still. The Four of Pentacles holds tight to what it has; here, the swords are put down on purpose."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "心理脱离",
+      "en": "Psychological detachment"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "职业健康心理学研究里，把下班后在心理上真正离开工作、不再想着它称为心理脱离，研究认为它和疲劳恢复密切相关。可以类比这张牌：剑挂上墙，心也要从战斗里离开。",
+      "en": "In occupational health psychology, psychological detachment means mentally leaving work behind once the day is done — not just stopping, but no longer thinking about it — and research links it closely to recovery. The card is like that: the swords go on the wall, and the mind leaves the battle too."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "窗里的光束",
+      "en": "The shaft of light"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左边一扇高大的尖拱窗，玻璃是透明的菱形格，天光从这里斜射进石室，成了一道明显的光束；奶蛙闭着眼躺在石凳上。屋里很静，光却一直在进来，像外面的世界并没有消失，只是先等着。",
+      "en": "Through a tall pointed window on the left, glazed in clear diamond panes, daylight slants into the stone chamber in a visible beam, while Naiwa lies on the bench with its eyes closed. The room is still, yet the light keeps coming in: the world outside hasn't gone anywhere; it's simply waiting."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_contender",
+   "card": "swords_05",
+   "name": {
+    "zh": "争胜者",
+    "en": "The Contender"
+   },
+   "drive": {
+    "zh": "赢下这一局",
+    "en": "Winning the round"
+   },
+   "light": {
+    "zh": [
+     "好胜",
+     "守住立场"
+    ],
+    "en": [
+     "Will to win",
+     "Standing your ground"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "好斗",
+     "得不偿失"
+    ],
+    "en": [
+     "Combativeness",
+     "Hollow wins"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明明有理也不敢争，一遇到冲突就先让，委屈攒在心里，对方并不知道你在意。",
+     "en": "Even when you're in the right you won't argue; at the first sign of conflict you give way, and the resentment builds while the other side never learns you cared."
+    },
+    "balance": {
+     "zh": "该争的地方据理力争，也看得见对方的处境，赢了不赶尽杀绝，给彼此留出余地。",
+     "en": "You argue your case where it matters, still see where the other person stands, and when you win you leave them room."
+    },
+    "excess": {
+     "zh": "非赢不可，抓住对方一个错就不放，吵赢了道理，转身发现身边的人都走了。",
+     "en": "Winning is all that counts; one slip from the other side and you won't let go. You win the argument, turn round, and find everyone has left."
+    },
+    "blocked": {
+     "zh": "想把事情争个明白，可规则、权力或场合不给你开口的机会，只能看着结果被别人定下。",
+     "en": "You want to argue it out, but the rules, the power structure or the setting give you no chance to speak, and you watch others settle the outcome."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水瓶座第一旬 · 金星",
+      "en": "Venus in Aquarius · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑五配给水瓶座第一旬的金星，称为「失败之主」。水瓶是固定风象，重观点与群体；金星象征和谐与关系。对和谐的渴望落进各执一词的观点之间，就像这张牌：争到了理，却伤了关系。",
+      "en": "The Golden Dawn assigns the Five of Swords to Venus in the first decan of Aquarius, titled the Lord of Defeat. Aquarius is fixed air, all opinions and groups; Venus is harmony and relationship. The wish for harmony caught among entrenched views is this card: the point is won, the bond is hurt."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "五 · 冲突",
+      "en": "Five · Conflict"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "5 是「冲突」：稳定被打破，摩擦出现。落在风元素里，冲突多半发生在言语和观点上，谁说得更狠，谁就好像赢了。同样是 5，权杖五更像一场热闹的混战，这里留下的是沉默和背影。",
+      "en": "Fives bring Conflict: stability breaks and friction starts. In Air the clash happens in words and opinions, where the harshest speaker seems to win. The Five of Wands is a rowdy scuffle; this one leaves silence and turned backs."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "零和思维",
+      "en": "Zero-sum thinking"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "零和思维是一种认知倾向：把局面看成「你多我就少」，即使实际上双方可以一起得益。可以类比这张牌：把关系当成比赛来打，赢下的剑越多，失去的可能也越多。",
+      "en": "Zero-sum thinking is the tendency to see a situation as \"your gain is my loss\", even when both sides could come out ahead. The card resembles it: treat a relationship as a contest, and the more swords you collect, the more you may lose."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "远去的背影",
+      "en": "The figures walking away"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左边两个披破旧兜帽斗篷的身影背对画面，赤脚沿着浪边往远处走，斗篷下摆被风吹起。奶蛙抱着三把剑，脸朝着他们，表情平淡。赢下的剑在怀里，人却在走远。",
+      "en": "Two figures in worn hooded cloaks walk barefoot along the surf with their backs to us, hems lifting in the wind. Naiwa holds three swords and faces them with a flat expression. The swords it won are in its arms; the people are walking away."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_crosser",
+   "card": "swords_06",
+   "name": {
+    "zh": "渡行者",
+    "en": "The Crosser"
+   },
+   "drive": {
+    "zh": "离开风暴往前渡",
+    "en": "Crossing toward calmer water"
+   },
+   "light": {
+    "zh": [
+     "向前走",
+     "护送同行者"
+    ],
+    "en": [
+     "Moving on",
+     "Carrying others through"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "带着旧包袱",
+     "一走了之"
+    ],
+    "en": [
+     "Hauling old baggage",
+     "Leaving instead of facing"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "明知这里待不下去了，却一直没有动身，在熟悉的困境里打转，觉得走了也一样。",
+     "en": "You know you can't stay, yet you never set off; you circle inside a familiar trouble, telling yourself leaving would change nothing."
+    },
+    "balance": {
+     "zh": "不再和风暴硬碰，收拾好真正要带的东西，一篙一篙撑向更平静的地方，不急也不停。",
+     "en": "No longer fighting the storm head-on, you pack only what you truly need and push, stroke by stroke, toward calmer water — unhurried, unstopping."
+    },
+    "excess": {
+     "zh": "一有不顺就想换个地方重来，船一直在走，旧问题也被装在船上，一起带走了。",
+     "en": "At every setback you want a fresh start somewhere else; the boat keeps moving, and the old problems ride along in it."
+    },
+    "blocked": {
+     "zh": "已经决定要离开，可条件还没备齐，船、钱或者时机都还差一点，只能先在岸边等。",
+     "en": "You've decided to go, but things aren't ready — the boat, the money or the timing is still a little short — so you wait at the shore."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水瓶座第二旬 · 水星",
+      "en": "Mercury in Aquarius · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑六配给水瓶座第二旬的水星，称为「应得成功之主」。水星掌管通行、信息与往来，放在水瓶冷静、抽离的视角里，更像一位渡船人：不带太多情绪，把人从一处送到另一处。",
+      "en": "The Golden Dawn gives the Six of Swords to Mercury in the second decan of Aquarius, titled the Lord of Earned Success. Mercury governs passage, messages and exchange; in cool, detached Aquarius it becomes a ferryman, carrying people from one shore to the next without much fuss."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "六 · 调和",
+      "en": "Six · Harmony"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "6 是「调和」：冲突之后重新找回平衡。落在风元素里，调和不等于问题已经解决，而是换一个位置、换一种看法，让心先安静下来。同样是 6，权杖六是凯旋，这里是安静的过渡。",
+      "en": "Sixes are Harmony: balance found again after conflict. In Air that doesn't mean the problem is solved; it means changing position and perspective so the mind can quiet down. The Six of Wands is a victory parade; this is a quiet crossing."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自我抽离",
+      "en": "Self-distancing"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "克罗斯与阿杜克等人的研究发现，从稍远的位置、像旁观者一样回看自己的经历，常能减少反复纠缠和情绪翻涌。可以类比这张牌：船驶离了风暴，才看得清来时的路。",
+      "en": "Research by Ethan Kross, Ozlem Ayduk and colleagues finds that looking back on your own experience from a little distance, as an observer would, often reduces rumination and emotional churn. The card is like that: only once the boat has left the storm can you see the way you came."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "长篙",
+      "en": "The long pole"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "在这张牌里撑船的是奶蛙自己：它站在船尾，双手握着一根长木篙，斜斜插进水里，平静的水面只有篙入水处一圈涟漪。离开困境不是被谁送走，是一篙一篙自己撑出来的。",
+      "en": "In this card the one poling the boat is Naiwa itself: it stands at the stern gripping a long wooden pole angled into the water, the calm surface broken only where the pole goes in. Leaving the trouble isn't being carried off — it's pushed out stroke by stroke."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_schemer",
+   "card": "swords_07",
+   "name": {
+    "zh": "策略家",
+    "en": "The Schemer"
+   },
+   "drive": {
+    "zh": "另辟蹊径达成目的",
+    "en": "Getting there by another route"
+   },
+   "light": {
+    "zh": [
+     "机智",
+     "灵活变通"
+    ],
+    "en": [
+     "Wit",
+     "Resourcefulness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "隐瞒",
+     "自作聪明"
+    ],
+    "en": [
+     "Concealment",
+     "Being too clever"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "什么都按明面上的规矩来，被人占了便宜也想不出别的办法，只会正面硬碰硬。",
+     "en": "You play everything by the visible rules; when someone takes advantage, you can't think of any move except meeting it head-on."
+    },
+    "balance": {
+     "zh": "看清局面后，不和人正面冲突，找一条更省力的路，必要时先一个人做，事后也说得清楚。",
+     "en": "Having read the situation, you skip the head-on clash and find an easier route, acting alone if needed — and you can account for it afterwards."
+    },
+    "excess": {
+     "zh": "习惯绕开别人做事，小秘密越攒越多，赢了一时，却要一直担心哪天被人发现。",
+     "en": "Working around people becomes a habit and the little secrets pile up; you win for now, but have to keep wondering when you'll be found out."
+    },
+    "blocked": {
+     "zh": "想换个方式解决，可处处有人盯着、规则卡得很死，只能把想法藏着，等一个空当。",
+     "en": "You want to solve it another way, but you're watched at every turn and the rules are tight, so the plan stays hidden while you wait for an opening."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "水瓶座第三旬 · 月亮",
+      "en": "the Moon in Aquarius · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑七配给水瓶座第三旬的月亮，称为「不稳努力之主」。月亮多变、隐微，水瓶独立、不按常理出牌。两者叠在一起，像一个想法在暗处成形，一个人悄悄去做，结果却难以预料。",
+      "en": "The Golden Dawn assigns the Seven of Swords to the Moon in the third decan of Aquarius, titled the Lord of Unstable Effort. The Moon is changeable and hidden; Aquarius independent and unconventional. Together: a plan formed in the shadows, carried out quietly alone, with no telling how it will land."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "七 · 考验",
+      "en": "Seven · Trial"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "7 是「考验」：事情走到中途，要面对诱惑和取舍。落在风元素里，考验的是心思：同一份聪明，可以用来脱身，也可以用来骗人。同样是 7，权杖七是正面守住，这里是绕开对手。",
+      "en": "Sevens are the Trial: midway, facing temptation and trade-offs. In Air the test is of the mind — the same cleverness can get you out of trouble or fool someone else. The Seven of Wands holds the line face-on; this card slips around the opponent."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "道德推脱",
+      "en": "Moral disengagement"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "班杜拉提出的道德推脱，指人用一些说法让自己做不太对的事时不觉得内疚，比如「大家都这样」「是他们先的」。可以类比这张牌：抱着剑走开时，心里给自己找了什么理由。",
+      "en": "Albert Bandura's moral disengagement describes the ways people let themselves do questionable things without feeling guilty — \"everyone does it\", \"they started it\". The card invites the comparison: walking off with the swords, what reasons is the mind supplying?"
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "树下的两把剑",
+      "en": "Two swords under the tree"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "左边老树下，两把银剑剑柄朝上，直直插在地里；奶蛙抱着另外五把，迈着大步往右走。带走的和留下的分得很清楚，像一次精打细算：拿走够用的，剩下的就不碰。",
+      "en": "Under the old tree on the left two silver swords stand upright in the ground, hilts up, while Naiwa strides off to the right with the other five. What's taken and what's left are clearly divided — a careful calculation: take what's enough, leave the rest untouched."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_captive",
+   "card": "swords_08",
+   "name": {
+    "zh": "受困者",
+    "en": "The Captive"
+   },
+   "drive": {
+    "zh": "守在已知的边界里",
+    "en": "Staying inside known limits"
+   },
+   "light": {
+    "zh": [
+     "谨慎",
+     "看清处境"
+    ],
+    "en": [
+     "Caution",
+     "Taking stock"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "自我设限",
+     "无力感"
+    ],
+    "en": [
+     "Self-limitation",
+     "Helplessness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "几乎没有边界感，哪里都想闯，也不看身边是不是真的立着剑，常常撞上了才知道疼。",
+     "en": "Hardly any sense of limits: you charge in anywhere without checking whether there really are swords around you, and only learn when it hurts."
+    },
+    "balance": {
+     "zh": "知道哪些限制是真的，先站稳不乱动，摸清两边剑的位置，再找出前面那条空着的路。",
+     "en": "You know which limits are real; you stand steady, feel out where the swords are on each side, then find the open way ahead."
+    },
+    "excess": {
+     "zh": "把松松的布带当成铁链，觉得哪条路都走不通，其实手是空着的，前面也没有剑。",
+     "en": "Loose bands feel like iron chains and every path seems closed — yet your hands are free, and there are no swords in front of you."
+    },
+    "blocked": {
+     "zh": "限制确实存在：合同、身体、家里的情况，一时挣不开，只能先在原地找能动的地方。",
+     "en": "The limits are real — a contract, your health, things at home — and can't be shaken off yet, so you look for what can move from where you stand."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双子座第一旬 · 木星",
+      "en": "Jupiter in Gemini · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑八配给双子座第一旬的木星，称为「受限力量之主」。木星象征扩展与机会，双子是变动风象，念头多、方向多。扩展的力量落进纷乱的念头，反而散成一圈圈顾虑，像这张牌的布带。",
+      "en": "The Golden Dawn gives the Eight of Swords to Jupiter in the first decan of Gemini, titled the Lord of Shortened Force. Jupiter is expansion and opportunity; Gemini, mutable air, all thoughts and directions. Expansion poured into scattered thinking frays into loops of doubt — like the bands on this card."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "八 · 变化",
+      "en": "Eight · Change"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "8 是「变化」：原有的局面开始松动。落在风元素里，变化先发生在想法上：外面的处境未必变了，但只要换一个看法，布带就松了。同样是 8，权杖八是飞快推进，这里是从原地开始。",
+      "en": "Eights are Change: the old situation starts to loosen. In Air change begins in the mind — the circumstances may be the same, but a new way of seeing loosens the bands. The Eight of Wands is swift momentum; this change starts from standing still."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "习得性无助",
+      "en": "Learned helplessness"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "塞利格曼等人在 1960 年代的实验中发现，反复经历无法控制的处境后，动物在可以逃开时也可能不再尝试，这被称为习得性无助。可以类比这张牌：布带松着，却以为自己被绑住了。",
+      "en": "In 1960s experiments Martin Seligman and colleagues found that after repeated uncontrollable situations, animals might stop trying to escape even when escape became possible — learned helplessness. The card resembles it: the bands are loose, yet it feels like being tied."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "松垮的布带",
+      "en": "The loose bands"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "一条半透明的银灰布带蒙住奶蛙的眼睛，同样的布带松松地绕在它的肩膀、肚子和腿上，双手却垂在身侧，没有被绑住。身上的束缚很轻，真正让它不动的，可能是蒙住眼睛的那一条。",
+      "en": "A translucent silver-grey band covers Naiwa's eyes, and the same band winds loosely round its shoulders, belly and legs — but its hands hang free at its sides. The bindings are light; what really keeps it still may be the one across its eyes."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_worrier",
+   "card": "swords_09",
+   "name": {
+    "zh": "忧虑者",
+    "en": "The Worrier"
+   },
+   "drive": {
+    "zh": "预想可能的危险",
+    "en": "Rehearsing what could go wrong"
+   },
+   "light": {
+    "zh": [
+     "细心",
+     "未雨绸缪"
+    ],
+    "en": [
+     "Carefulness",
+     "Preparedness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "反复担忧",
+     "自责"
+    ],
+    "en": [
+     "Endless worry",
+     "Self-blame"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "对风险几乎不去想，计划只看好的一面，该准备的没准备，出了事才开始慌。",
+     "en": "Risks barely cross your mind; plans only show the bright side, nothing is prepared, and panic starts once something goes wrong."
+    },
+    "balance": {
+     "zh": "把担心的事写下来，分清哪些能做点什么、哪些只是想象，做完能做的，然后去睡觉。",
+     "en": "You write the worries down, sort what you can act on from what's only imagined, do what can be done — and go to sleep."
+    },
+    "excess": {
+     "zh": "夜里一个念头接一个念头，把最坏的情况想了十遍，越想越清醒，天亮时比昨晚还累。",
+     "en": "At night one thought chains to the next; the worst case gets played out ten times, you grow more wakeful, and dawn finds you more tired than last night."
+    },
+    "blocked": {
+     "zh": "担心的事是真的，可眼下什么也做不了，只能等一个结果，夜里那些念头就一直悬着。",
+     "en": "The worry is real, but there's nothing you can do yet except wait for an outcome, so the thoughts hang over every night."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双子座第二旬 · 火星",
+      "en": "Mars in Gemini · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑九配给双子座第二旬的火星，称为「绝望与残酷之主」。双子是念头和言语，火星象征攻击与刺痛。火星的锋芒落进念头里，就像一个人在夜里拿自己的想法反复刺自己。",
+      "en": "The Golden Dawn assigns the Nine of Swords to Mars in the second decan of Gemini, titled the Lord of Despair and Cruelty. Gemini is thought and speech; Mars, attack and sting. Mars's edge turned inward on thought is like lying awake at night, stabbing yourself with your own ideas."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "九 · 积累",
+      "en": "Nine · Accumulation"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "9 是「积累」：一股力量攒到快要满出来。落在风元素里，攒下的是念头，一个担心叠上另一个。同样是 9，圣杯九是心满意足，这里是心事满满。这是设计上的分类，不是人生必经的顺序。",
+      "en": "In this scheme the Nines are Accumulation: a force built up almost to overflowing. In Air what piles up is thought, worry upon worry. The Nine of Cups is contentment; this is a mind full to the brim. It's a design grouping, not a sequence life must follow."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "灾难化",
+      "en": "Catastrophizing"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "认知疗法里常提到一种思维偏差叫灾难化：把一件还不确定的事自动推到最坏的结果，并且觉得它很可能发生。可以类比这张牌：恐惧在夜里被放大，墙上的剑比现实里的多。",
+      "en": "Cognitive therapy describes a thinking bias called catastrophizing: jumping from an uncertain situation straight to the worst outcome and treating it as likely. The card is like that: fear swells at night, and there are more swords on the wall than in real life."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "捂眼的双手",
+      "en": "Hands over the eyes"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙在床上坐起，双手捂住两只眼睛，只露出一条平直的嘴；右边尖拱窗外，云里挂着一轮满月，月光斜照进屋。它捂着眼，看不见那片月光，眼前只剩自己心里的那九把剑。",
+      "en": "Naiwa sits up in bed with both hands over its eyes, only its straight mouth showing; through the pointed window on the right a full moon hangs in the clouds and moonlight slants into the room. With its eyes covered it can't see that light — only the nine swords of its own mind."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_fallen",
+   "card": "swords_10",
+   "name": {
+    "zh": "崩溃者",
+    "en": "The Fallen"
+   },
+   "drive": {
+    "zh": "承认已经到底",
+    "en": "Accepting rock bottom"
+   },
+   "light": {
+    "zh": [
+     "接受",
+     "重新开始"
+    ],
+    "en": [
+     "Acceptance",
+     "Starting over"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "一蹶不振",
+     "不肯放手"
+    ],
+    "en": [
+     "Staying down",
+     "Refusing to let go"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "事情明明已经结束，还在想办法挽回，一次次爬起来再撞上去，迟迟不肯躺下来歇一歇。",
+     "en": "It's already over, yet you keep trying to rescue it, getting up only to crash again, never letting yourself lie down and rest."
+    },
+    "balance": {
+     "zh": "承认这一段走到头了，允许自己累，允许自己趴一会儿，等太阳升起来再起身。",
+     "en": "You admit this stretch has reached its end, let yourself be tired and lie still a while, and get up once the sun has risen."
+    },
+    "excess": {
+     "zh": "把一次失败当成全部，觉得自己彻底完了，趴在地上不想起来，连远处升起的光也不看。",
+     "en": "One failure becomes everything; you decide you're finished, stay face-down, and won't even look at the light rising in the distance."
+    },
+    "blocked": {
+     "zh": "已经准备好重新开始，可后果还在一件件落下来，债务、手续、别人的反应，一时起不了身。",
+     "en": "You're ready to start again, but the consequences keep landing — debts, paperwork, other people's reactions — and you can't get up just yet."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "双子座第三旬 · 太阳",
+      "en": "the Sun in Gemini · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明把宝剑十配给双子座第三旬的太阳，称为「毁灭之主」。双子的念头走到尽头，而太阳象征生命力与新的一天。最后一个念头落下时，地平线上也正有光：结束和重新开始挨在一起。",
+      "en": "The Golden Dawn gives the Ten of Swords to the Sun in the third decan of Gemini, titled the Lord of Ruin. Gemini's thinking has run out, while the Sun stands for vitality and a new day. As the last thought falls, light is already on the horizon: ending and beginning sit side by side."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "十 · 极限",
+      "en": "Ten · Limit"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "10 是「极限」：一轮走到尽头，下一轮还没开始。落在风元素里，极限是想法再也撑不下去、只能放手的时刻。同样是 10，星币十是一点点累积成的家业，这里则是清零。",
+      "en": "Tens mark the Limit: one cycle ends before the next begins. In Air it is the point where thinking can hold on no longer and has to let go. The Ten of Pentacles is a legacy built up over time; this is a reset to zero."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "创伤后成长",
+      "en": "Posttraumatic growth"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "特德斯基与卡尔霍恩在 1990 年代提出创伤后成长，指一部分人在重大困境之后，在人际关系、生活重心等方面出现积极变化。可以类比这张牌：触底之后仍有光，但这不是说痛苦值得。",
+      "en": "Richard Tedeschi and Lawrence Calhoun described posttraumatic growth in the 1990s: positive change some people report after a major crisis, in relationships or life priorities. The card can be read alongside it — there is light after rock bottom — without implying the suffering was worth it."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "贴着海面的太阳",
+      "en": "The sun on the horizon"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "乌云压住大半个天空，只有地平线上一轮金橙色的太阳贴着海面，照出一条金光。奶蛙趴在鹅卵石上，眼睛睁着，身上没有伤，身后的剑也没碰到它。最暗的天边，光已经在了。",
+      "en": "Storm clouds fill most of the sky; only at the horizon does a gold-orange sun sit on the sea, laying down a path of light. Naiwa lies on the pebbles, eyes open, unhurt, the swords behind it not touching it. At the darkest edge of the sky, the light is already there."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_investigator",
+   "card": "swords_11",
+   "name": {
+    "zh": "调查者",
+    "en": "The Investigator"
+   },
+   "drive": {
+    "zh": "追问到弄清楚",
+    "en": "Asking until it's clear"
+   },
+   "light": {
+    "zh": [
+     "好奇",
+     "敏锐"
+    ],
+    "en": [
+     "Curiosity",
+     "Sharpness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "爱打探",
+     "光说不做"
+    ],
+    "en": [
+     "Prying",
+     "All talk"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "听到什么就信什么，不追问来源，也不好意思问「为什么」，脑子里的问号很快就消失了。",
+     "en": "You believe whatever you hear, never ask where it came from or dare to ask \"why\", and the question marks fade almost at once."
+    },
+    "balance": {
+     "zh": "对不懂的事认真问、认真查，握着问题站稳，先听清楚、看清楚，再下结论。",
+     "en": "When you don't understand, you ask and look it up properly, stand firm with the question, and listen and look before concluding."
+    },
+    "excess": {
+     "zh": "什么都想打听，消息越收越多却很少核实，问题一个接一个，从来不落到行动上。",
+     "en": "You want to know everything; the news piles up but rarely gets checked, and question follows question without ever turning into action."
+    },
+    "blocked": {
+     "zh": "很想弄清楚，可资料拿不到、问了没人回，或者身份不方便开口，只能先把问题攒着。",
+     "en": "You want to get to the bottom of it, but the information is out of reach, no one answers, or your position makes asking awkward — so the questions wait."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风中之土",
+      "en": "Earth of Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "宫廷牌的元素配法是现代常用对应，不同流派说法不一。按这里采用的对应，宝剑侍从是「风中之土」：风的思考落进土的具体里。它关心的不是大道理，而是眼前这件事到底怎么回事。",
+      "en": "The elemental attributions of court cards are a common modern convention, and schools differ. In the scheme used here the Page of Swords is Earth of Air: airy thought landing in earthy particulars. It cares less about big ideas than about what's actually going on with this one thing."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "侍从 · 探索",
+      "en": "Page · Exploring"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "侍从归在「探索」：在一个花色里刚开始学着上手。落在风元素里，探索就是提问、查证、收集信息。同为侍从，圣杯侍从在试探感情，宝剑侍从在试探真相。",
+      "en": "Pages belong to Exploring: just starting to learn a suit's ways. In Air, exploring means asking, checking, gathering information. The Page of Cups tests the waters of feeling; the Page of Swords tests the ground of truth."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "好奇心的信息缺口理论",
+      "en": "The information-gap theory of curiosity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "洛温斯坦在 1994 年提出，好奇心来自察觉到「已经知道的」和「想知道的」之间有一道缺口，人会想把它补上。可以类比这张牌：站在风里握着剑，盯着一个还没有答案的问题。",
+      "en": "George Loewenstein proposed in 1994 that curiosity arises when we notice a gap between what we know and what we want to know, and feel driven to close it. The card is like that: standing in the wind, sword in hand, eyes fixed on a question still without an answer."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "飞过的鸟群",
+      "en": "The passing birds"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "右上方约七只灰鸟飞过，奶蛙却没有回头去看，圆眼睛望着前方，双手握着斜指右上的剑。消息在身边飞来飞去，它先盯住眼前要弄清的那一件。",
+      "en": "About seven grey birds pass at upper right, but Naiwa doesn't turn to watch; its round eyes look ahead, both hands on a sword angled up and to the right. News flies about all around, and it fixes first on the one thing in front of it that needs figuring out."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_debater",
+   "card": "swords_12",
+   "name": {
+    "zh": "辩论者",
+    "en": "The Debater"
+   },
+   "drive": {
+    "zh": "全速推进主张",
+    "en": "Pushing the case at full speed"
+   },
+   "light": {
+    "zh": [
+     "果断",
+     "直言"
+    ],
+    "en": [
+     "Decisiveness",
+     "Directness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "急躁",
+     "出口伤人"
+    ],
+    "en": [
+     "Impatience",
+     "Cutting words"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "看到问题也不说，总想等更好的时机，讨论里一直附和，事后才在心里把话说完。",
+     "en": "You see the problem but say nothing, always waiting for a better moment; in the meeting you nod along and finish the argument in your head afterwards."
+    },
+    "balance": {
+     "zh": "想清楚了就直接说，抓住要点往前推，不绕弯子，也愿意被更好的理由说服。",
+     "en": "Once you've thought it through you say it straight, drive at the key point without detours — and stay open to being persuaded by a better reason."
+    },
+    "excess": {
+     "zh": "一开口就停不下来，只顾冲向自己的结论，听不进别人的话，赢了辩论也没解决事情。",
+     "en": "Once started you can't stop, racing toward your own conclusion and deaf to anyone else; you win the debate and the problem is still there."
+    },
+    "blocked": {
+     "zh": "话已经准备好了，冲劲也有，却被流程、层级或场合拦着，只能看着问题一直拖下去。",
+     "en": "The words are ready and so is the momentum, but process, hierarchy or the setting holds you back, and you watch the problem drag on."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风中之风",
+      "en": "Air of Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "宫廷牌的元素配法是现代常用对应，不同流派说法不一。这里按「风中之风」理解宝剑骑士：风被加倍，思考、语速与行动都快到极致。纯粹的风没有东西拉住，所以既锋利，也容易一路吹过头。",
+      "en": "Court-card elements are a common modern attribution, and traditions arrange them differently. Read here as Air of Air, the Knight of Swords is air doubled: thought, speech and action at full speed. Pure air has nothing to anchor it, so it is sharp — and apt to blow straight past the mark."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "骑士 · 行动",
+      "en": "Knight · Acting"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "骑士对应「行动」：把花色的力量带出去做事。落在风元素里，行动是一场辩论、一次直言、一个当场拍板的决定。同为骑士，星币骑士一步一步走，宝剑骑士是全速冲锋。",
+      "en": "Knights stand for Acting: taking a suit's power out into the world. In Air, action is a debate, a blunt word, a decision made on the spot. The Knight of Pentacles goes step by step; the Knight of Swords charges at full gallop."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "确认偏误",
+      "en": "Confirmation bias"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "确认偏误指人倾向于寻找、记住支持自己已有看法的信息，而忽略或低估相反的证据。可以类比这张牌：认准方向全速冲锋时，路边那些不同的声音，很容易被马蹄声盖过去。",
+      "en": "Confirmation bias is the tendency to seek out and remember information that supports what we already believe, while overlooking or discounting evidence against it. The card resembles it: charging full tilt in a chosen direction, the dissenting voices by the roadside are easily drowned out by hoofbeats."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "马蹄下的尘土",
+      "en": "Dust under the hooves"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "白马前腿高抬，全速冲向右边，马蹄下扬起尘土和碎石；奶蛙一手高举银剑，一手握着缰绳。冲得越快，扬起的东西越多，这一路踩过了什么，它此刻顾不上回头看。",
+      "en": "The white horse rears into a full gallop to the right, kicking up dust and stones; Naiwa holds a silver sword high in one hand and the reins in the other. The faster the charge, the more gets kicked up — and right now there's no time to look back at what was trampled."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_discerner",
+   "card": "swords_13",
+   "name": {
+    "zh": "明辨者",
+    "en": "The Discerner"
+   },
+   "drive": {
+    "zh": "分清事实与感受",
+    "en": "Sorting fact from feeling"
+   },
+   "light": {
+    "zh": [
+     "明辨",
+     "有分寸"
+    ],
+    "en": [
+     "Discernment",
+     "A sense of measure"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "冷淡",
+     "刻薄"
+    ],
+    "en": [
+     "Aloofness",
+     "Bitterness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "分不清哪些是事实、哪些是别人的情绪，谁说得动情就跟着谁走，事后才觉得不对劲。",
+     "en": "You can't tell facts from other people's feelings, follow whoever speaks most movingly, and only later sense something was off."
+    },
+    "balance": {
+     "zh": "听完、看完，再把事实和感受分开放，说话直接但不伤人，该拒绝的地方清楚地拒绝。",
+     "en": "You hear it out and look it over, then set facts and feelings apart; you speak plainly without wounding, and say no clearly where no is needed."
+    },
+    "excess": {
+     "zh": "什么都要分析得一清二楚，连感受也当成待裁决的证据，别人靠近时先感到的是冷。",
+     "en": "Everything must be analysed to the bone, even feelings treated as evidence to rule on, until anyone who comes close feels the chill first."
+    },
+    "blocked": {
+     "zh": "看得很清楚，可身处的关系里不方便说破，只能把判断放在心里，表面上维持平静。",
+     "en": "You see it all clearly, but the relationship you're in won't allow you to name it, so the judgement stays inside while the surface stays calm."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风中之水",
+      "en": "Water of Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "宫廷牌的元素配法是现代常用对应，不同流派说法不一。按「风中之水」来读，宝剑王后是思考里的感受：水给风带来温度和记忆。这份清醒不是冷漠，而是经历过之后，仍能把感受和事实分开看。",
+      "en": "Court-card elements follow a common modern attribution that schools disagree on. Read as Water of Air, the Queen of Swords is feeling within thought: water lends air warmth and memory. This clarity isn't coldness but the ability, after living through things, to keep feelings and facts apart."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王后 · 内化",
+      "en": "Queen · Inwardness"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "王后对应「内化」：把花色的力量收进自己，变成看人看事的方式。落在风元素里，内化的是判断：不急着说出口，先在心里分辨清楚。同为王后，圣杯王后向内感受，宝剑王后向内分辨。",
+      "en": "Queens are Inwardness: a suit's power taken in and turned into a way of seeing. In Air, it is judgement made inward — not rushing to speak, but sorting it out within first. The Queen of Cups turns inward to feel; the Queen of Swords, to discern."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "情绪粒度",
+      "en": "Emotional granularity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "情绪心理学家巴瑞特等人用情绪粒度指一个人区分自身情绪的细致程度：能分清「失望」「委屈」「生气」，而不只是「难受」。可以类比这张牌：清醒来自分得够细，而不是感受得少。",
+      "en": "Lisa Feldman Barrett and others use emotional granularity for how finely a person distinguishes their own emotions — telling disappointment from hurt from anger, rather than just \"feeling bad\". The card is like that: clear sight comes from fine distinctions, not from feeling less."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "摊开的手掌",
+      "en": "The open palm"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙正面端坐，一只手竖握银剑，剑尖朝天；另一只手抬到肩旁，掌心朝上张开。一边是剑，一边是空着的手，像在说：判断我已经做了，但我仍然愿意听你说。",
+      "en": "Naiwa sits facing us, one hand holding a silver sword upright, point to the sky; the other raised to its shoulder, palm open and upturned. A sword on one side, an empty hand on the other — as if to say: I've made my judgement, and I'm still willing to listen."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_swords_strategist",
+   "card": "swords_14",
+   "name": {
+    "zh": "战略家",
+    "en": "The Strategist"
+   },
+   "drive": {
+    "zh": "以原则统筹全局",
+    "en": "Governing by clear principles"
+   },
+   "light": {
+    "zh": [
+     "公正",
+     "统筹全局"
+    ],
+    "en": [
+     "Fairness",
+     "Big-picture judgement"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "专断",
+     "以理压人"
+    ],
+    "en": [
+     "High-handedness",
+     "Bulldozing with logic"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "需要拍板的时候没有章法，今天这样定、明天那样改，身边的人不知道该照什么做。",
+     "en": "When a call is needed there's no method: one thing today, another tomorrow, and the people around you don't know what to go by."
+    },
+    "balance": {
+     "zh": "先定清楚规则和理由，再照着它做决定，对谁都一样，不满意的人也知道为什么。",
+     "en": "You set out the rules and reasons first, then decide by them, the same for everyone — so even those who disagree know why."
+    },
+    "excess": {
+     "zh": "规则大过一切，只讲道理不看人，用自己的逻辑压住所有不同意见，赢了也没人心服。",
+     "en": "The rules outrank everything; it's all argument and no people, every objection flattened by your logic — you prevail, and no one is convinced."
+    },
+    "blocked": {
+     "zh": "知道怎样做才公平，可上面还有人，制度也定得不合理，手里的剑竖着，却落不下去。",
+     "en": "You know what fairness would take, but there's someone above you and the system is badly set up; the sword stays raised and can't come down."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "风中之火",
+      "en": "Fire of Air"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "宫廷牌的元素配法是现代常用对应，不同流派说法不一。这里按「风中之火」读宝剑国王：火给思考带来方向和意志，让判断能落成决定。风提供清楚的道理，火推动执行，合起来是有原则的掌控。",
+      "en": "Court-card elements are a common modern attribution, and traditions vary. Here the King of Swords is read as Fire of Air: fire gives thought direction and will, so judgement turns into decision. Air supplies the clear reasoning, fire drives it through — mastery guided by principle."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "国王 · 掌控",
+      "en": "King · Mastery"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "国王对应「掌控」：花色的力量成熟，可以对外负责。落在风元素里，掌控意味着定规则、作裁决、为结果担当。同为国王，权杖国王靠愿景带人，宝剑国王靠道理服人。",
+      "en": "Kings are Mastery: a suit's power matured and answerable to others. In Air, mastery means setting rules, making rulings and owning the outcome. The King of Wands leads by vision; the King of Swords persuades by reason."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "程序正义",
+      "en": "Procedural justice"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "社会心理学对程序正义的研究指出，人们是否接受一个裁决，不只看结果，也看过程是否公平、自己有没有被听见。可以类比这张牌：国王的权威，来自让人看得懂的规则。",
+      "en": "Research on procedural justice in social psychology shows that whether people accept a ruling depends not only on the outcome but on whether the process was fair and they were heard. The card can be read through it: the king's authority rests on rules people can understand."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "两侧的柏树",
+      "en": "The cypress trees"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "王座两边各立着两棵细高的柏树，笔直地伸向蓝天，和奶蛙手里竖得笔直的剑是同一种线条。柏树长得直、四季常绿，让人想到一种稳定的标准：不管谁来问，答案都一样。",
+      "en": "Two slender cypresses stand on each side of the throne, rising straight into the blue, the same line as the sword Naiwa holds upright. Straight-growing and evergreen, they suggest a standard that holds steady: whoever asks, the answer is the same."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_sower",
+   "card": "pentacles_01",
+   "name": {
+    "zh": "播种者",
+    "en": "The Sower"
+   },
+   "drive": {
+    "zh": "让想法落地",
+    "en": "Making ideas real"
+   },
+   "light": {
+    "zh": [
+     "抓住机会",
+     "踏实起步"
+    ],
+    "en": [
+     "Seizing a chance",
+     "A grounded start"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "错失良机",
+     "用错力气"
+    ],
+    "en": [
+     "Missed chances",
+     "Misplaced effort"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "机会递到眼前也只是看着，总觉得还没准备好，迟迟不伸手，想法一直停在脑子里。",
+     "en": "The chance is held out right in front of it, but it only gets looked at; never quite ready, the hand stays down and the idea stays in the head."
+    },
+    "balance": {
+     "zh": "认出眼前这个实在的机会，伸手接住，从今天就能做的一件小事开始，让它慢慢扎根。",
+     "en": "Recognising a real opportunity, taking hold of it, and starting with one small thing that can be done today, so it can slowly take root."
+    },
+    "excess": {
+     "zh": "什么机会都想接，摊子铺得太开，钱和精力撒得到处都是，哪一颗种子都没顾上浇水。",
+     "en": "Grabbing at every opening and spreading too wide; money and energy get scattered until no single seed is watered."
+    },
+    "blocked": {
+     "zh": "机会是真的，手也伸出来了，却缺本钱、缺时间或缺许可，只能先把计划揣在怀里。",
+     "en": "The opportunity is real and the hand is out, but money, time or permission is missing, so the plan has to stay tucked away for now."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土元素之根",
+      "en": "Root of Earth"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明传统里，王牌是元素之根，星币王牌称为「土之力量之根」。土在象征上对应身体、物质、财富和摸得到的成果，稳、慢、能承载，呼应这张牌「把想法种进现实」的意思。",
+      "en": "In the Golden Dawn tradition each Ace is the root of its element, and the Ace of Pentacles is the Root of the Powers of Earth. Earth stands for body, matter, money and tangible results — slow, steady, able to bear weight — matching the card's sense of planting an idea in the real world."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王牌 · 起源",
+      "en": "Ace · Origin"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「起源」是本项目给王牌的阶段名，属于设计上的归类，不是严格的成长顺序。落在土元素里，它不是灵感一闪，而是摸得着的开头：一份工作、一笔钱。权杖王牌点的是火苗，星币王牌种的是种子。",
+      "en": "\"Origin\" is this project's stage name for the Aces — a design grouping, not a strict sequence of growth. In Earth it isn't a flash of inspiration but a beginning you can touch: a job, a sum of money. The Ace of Wands strikes a spark; the Ace of Pentacles plants a seed."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "执行意图",
+      "en": "Implementation intentions"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "戈尔维策在上世纪九十年代提出执行意图：把目标写成「如果遇到某情境，我就做某事」的具体计划，研究发现这样更容易真正行动。可以类比星币王牌：机会要落地，先得落到哪天、哪一步。",
+      "en": "Implementation intentions, described by Peter Gollwitzer in the 1990s, turn a goal into a concrete \"if this situation comes up, I will do that\" plan; studies find such plans make action more likely. It's a fair comparison for the Ace: to land, an opportunity first needs a day and a first step."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "石径与拱门",
+      "en": "The path and the arch"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙站在铺石小径上，几级石阶通向一座爬满常春藤和暗红玫瑰的哥特拱门，门外是葡萄园和远山。星币在云里发光，可要走到那片地上，还得自己一级一级往前走。",
+      "en": "Naiwa stands on a paved path where a few steps lead up to a gothic arch grown over with ivy and dark roses, opening onto vineyards and distant hills. The coin shines in the clouds, but reaching that land still means walking there, one step at a time."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_balancer",
+   "card": "pentacles_02",
+   "name": {
+    "zh": "协调者",
+    "en": "The Balancer"
+   },
+   "drive": {
+    "zh": "在变动中保持平衡",
+    "en": "Keeping balance amid change"
+   },
+   "light": {
+    "zh": [
+     "灵活",
+     "有节奏"
+    ],
+    "en": [
+     "Flexibility",
+     "Rhythm"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "手忙脚乱",
+     "拆东补西"
+    ],
+    "en": [
+     "Scrambling",
+     "Robbing Peter to pay Paul"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "一次只顾得了一件事，第二件一来就慌了，要么全停下，要么干脆放掉一头。",
+     "en": "Only able to hold one thing at a time; when a second arrives, everything stops or one side is simply dropped."
+    },
+    "balance": {
+     "zh": "两件事都在手上，轮流照看，跟着变化调整节奏，忙而不乱，还有余力踏几步舞。",
+     "en": "Two things in hand, tended in turns, the rhythm shifting with whatever changes — busy but not chaotic, with room left for a few dance steps."
+    },
+    "excess": {
+     "zh": "什么都同时抛在空中，靠不停换手撑场面，看上去游刃有余，其实每一头都只是勉强接住。",
+     "en": "Everything is kept in the air at once and held together by constant switching; it looks effortless, yet each thing is only barely caught."
+    },
+    "blocked": {
+     "zh": "很想两头都照顾好，可时间、钱或人手就那么多，浪一直打过来，节奏怎么都找不回来。",
+     "en": "Wanting to keep both sides going, but time, money or help is limited, and with the waves still coming the rhythm won't come back."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "摩羯座第一旬 · 木星",
+      "en": "Jupiter in Capricorn · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币二为「和谐变化之主」，对应摩羯座第一旬与木星。摩羯是基本土象，始于冬至，讲结构与务实；木星象征扩张和机遇，到了摩羯得守规矩。两者相遇，像在有限的框架里灵活周转。",
+      "en": "The Golden Dawn calls the Two of Pentacles the Lord of Harmonious Change, assigned to Jupiter in the first decan of Capricorn. Capricorn, cardinal earth beginning at the winter solstice, speaks of structure and practicality; here Jupiter's expansion has to keep to the rules. Together they suggest nimble movement inside firm limits."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "二 · 二元",
+      "en": "Two · Duality"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「二元」是两股力量第一次并存。在土元素里它很具体：两份工作、两笔账、工作和家。星币二不像宝剑二那样僵在选择前，而是边动边平衡，在两头之间来回周转。",
+      "en": "\"Duality\" is two forces first standing side by side. In Earth it's very concrete: two jobs, two accounts, work and home. Unlike the frozen choice of the Two of Swords, the Two of Pentacles balances while moving, shuttling between both ends."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "任务切换代价",
+      "en": "Task-switching cost"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "认知心理学发现，在几件事之间来回切换，每次都要额外花时间重新进入状态，出错也更多，这叫任务切换代价。星币二的抛接可以借它来理解：两头都能顾上，但每次换手都不是免费的。",
+      "en": "Cognitive psychology finds that moving back and forth between tasks costs extra time to get back on track and brings more errors — the task-switching cost. It helps read the Two's juggling: both ends can be kept up, but no hand-off is free."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "「8」字丝带",
+      "en": "The figure-eight ribbon"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "一条绣金色藤叶的绿丝带绕成横着的「8」，把空中两枚星币连在一起，一端垂到奶蛙手里。星币没被握住，靠这条循环的带子和它的舞步维持着，像一种流动中的平衡。",
+      "en": "A green ribbon embroidered with gold vines loops into a sideways eight, linking the two coins in midair, one end trailing into Naiwa's hand. Neither coin is gripped; they stay aloft through the looping band and the dance — balance as something that moves."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_craftsman",
+   "card": "pentacles_03",
+   "name": {
+    "zh": "工匠",
+    "en": "The Craftsman"
+   },
+   "drive": {
+    "zh": "合力做出好作品",
+    "en": "Making good work together"
+   },
+   "light": {
+    "zh": [
+     "专业",
+     "协作"
+    ],
+    "en": [
+     "Skill",
+     "Collaboration"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "闭门造车",
+     "各说各话"
+    ],
+    "en": [
+     "Working in isolation",
+     "Talking past each other"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "手艺是有的，却不愿把作品拿出来给人看，也不肯听别人的意见，一个人闷头做。",
+     "en": "The skill is there, but the work is kept out of sight and no one else's input is invited; everything is done alone, head down."
+    },
+    "balance": {
+     "zh": "各人做自己擅长的，图纸和凿子对得上，有分歧就摊开来商量，作品因此更扎实。",
+     "en": "Each does what they're good at; the drawing and the chisel line up, disagreements are laid on the table, and the work is sturdier for it."
+    },
+    "excess": {
+     "zh": "太在乎别人的认可，一处雕花改了又改，开会比动手还多，作品迟迟交不出去。",
+     "en": "Caring too much about approval: one carving is redone again and again, there are more meetings than chisel strokes, and the piece never gets handed over."
+    },
+    "blocked": {
+     "zh": "想好好合作、好好做，可分工不清、资源不到位，或者手艺根本没人看见。",
+     "en": "Ready to collaborate and do it well, but roles are unclear, resources don't arrive, or nobody is looking at the craft at all."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "摩羯座第二旬 · 火星",
+      "en": "Mars in Capricorn · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币三为「物质工作之主」，对应摩羯座第二旬与火星。传统上火星在摩羯入旺，冲劲被纪律收住，变成一凿一凿的持续用力，正像石匠站在脚手架上，把力气用在该用的地方。",
+      "en": "The Golden Dawn calls the Three of Pentacles the Lord of Material Works, assigned to Mars in the second decan of Capricorn. Mars is traditionally exalted in Capricorn: drive held by discipline becomes steady effort, stroke after stroke — like a mason on the scaffold putting force exactly where it's needed."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "三 · 发展",
+      "en": "Three · Growth"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「发展」是第一次有了成形的东西。在土元素里，它是一件看得见的作品，要靠手艺和分工一起推进。圣杯三在庆祝关系，星币三在一起干活，关系就落在共同完成的这道拱门上。",
+      "en": "\"Growth\" is when something first takes shape. In Earth it's a visible piece of work, carried forward by skill and shared labour together. The Three of Cups celebrates a bond; the Three of Pentacles works side by side, and the bond lives in the arch they finish."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "心理安全感",
+      "en": "Psychological safety"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "埃德蒙森在1999年的团队研究中提出心理安全感：成员相信在团队里提问、指出问题或承认失误不会受罚。星币三的合作可以类比这一点：图纸能被指出毛病，拱门才会越做越好。",
+      "en": "In her 1999 study of work teams, Amy Edmondson described psychological safety: members' shared belief that asking questions, raising problems or admitting mistakes won't be punished. The Three's collaboration can be compared to this — the arch gets better when the drawing can be questioned."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "摊开的图纸",
+      "en": "The unrolled plan"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "脚手架下，两只穿棕色兜帽长袍的小奶蛙一起展开一张羊皮纸，上面画着哥特双尖拱窗，右边那只正用手指着图。上面的奶蛙握着凿子，下面的拿着图纸，想法和手艺在这里碰头。",
+      "en": "Below the scaffold, two small hooded Naiwas unroll a parchment drawn with a gothic double-lancet window, the one on the right pointing at it. Above, Naiwa holds the chisel; below, the plan is held open — idea and craft meet here."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_keeper",
+   "card": "pentacles_04",
+   "name": {
+    "zh": "守财者",
+    "en": "The Keeper"
+   },
+   "drive": {
+    "zh": "守住已有的",
+    "en": "Holding on to what's there"
+   },
+   "light": {
+    "zh": [
+     "安全感",
+     "守护"
+    ],
+    "en": [
+     "Security",
+     "Safekeeping"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "抓得太紧",
+     "自我封闭"
+    ],
+    "en": [
+     "Gripping too tight",
+     "Closing off"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "钱和精力都留不住，来多少花多少，手里没有一点底，一遇到意外就慌。",
+     "en": "Money and energy slip away as fast as they come; there's no cushion at all, and any surprise brings panic."
+    },
+    "balance": {
+     "zh": "守住自己的储备和底线，清楚哪些要护着、哪些可以拿出来用，心里有底，也不紧绷。",
+     "en": "Keeping one's reserves and limits, clear about what to protect and what can be put to use — grounded without being tense."
+    },
+    "excess": {
+     "zh": "把每一枚都抱得死死的，头上顶着、脚下踩着，不花、不借、不分享，最后连自己也动不了。",
+     "en": "Every coin clutched — one on the head, two underfoot; nothing spent, lent or shared, until in the end even oneself can't move."
+    },
+    "blocked": {
+     "zh": "想存点底、守住一点东西，可收入不稳或开销太大，怎么护也护不住。",
+     "en": "Wanting to build a cushion and keep something safe, but income is unsteady or costs run too high, and nothing holds however it's guarded."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "摩羯座第三旬 · 太阳",
+      "en": "the Sun in Capricorn · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币四为「尘世力量之主」，对应摩羯座第三旬与太阳。太阳象征核心与自我，落在讲结构和责任的摩羯，像把自己的中心建进一层坚固的外壳里：安全感由此而来，封闭也由此而来。",
+      "en": "The Golden Dawn calls the Four of Pentacles the Lord of Earthly Power, assigned to the Sun in the third decan of Capricorn. The Sun, the core self, placed in structured, dutiful Capricorn is like building one's centre inside a solid shell — the source of both security and closedness."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "四 · 稳定",
+      "en": "Four · Stability"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「稳定」是四角站定、有了围墙。在土元素里，稳定就是存款、房子和手里攥着的东西。权杖四的稳定是回家庆祝，星币四的稳定是守住家当，更牢靠，也更容易僵住。",
+      "en": "\"Stability\" is four corners set and walls built. In Earth it means savings, a house, what's held in the hand. The Four of Wands celebrates coming home; the Four of Pentacles guards the household goods — sturdier, and quicker to freeze in place."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "损失厌恶",
+      "en": "Loss aversion"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "卡尼曼与特沃斯基在1979年的前景理论中指出，失去一样东西的痛，通常比得到同样东西的快乐更强烈，这叫损失厌恶。星币四像这种倾向：怕少一枚，于是哪一枚都不肯松手。",
+      "en": "In their 1979 prospect theory, Kahneman and Tversky showed that losing something usually hurts more than gaining the same thing pleases — loss aversion. The Four resembles that pull: afraid of losing one coin, it lets go of none."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "头顶与脚下的星币",
+      "en": "Coins on the head and underfoot"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙正面坐在石凳上，头顶竖着一枚星币，双手把一枚按在胸前，两只脚各踩着一枚。身后的集市人来人往，它却一动不动，像被这四枚从头到脚固定住了。",
+      "en": "Naiwa sits facing out on a stone bench, one coin balanced upright on its head, one pressed to its chest, a foot planted on each of two more. Behind it a market bustles; it stays perfectly still, as if pinned in place by four coins from head to toe."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_exile",
+   "card": "pentacles_05",
+   "name": {
+    "zh": "流亡者",
+    "en": "The Exile"
+   },
+   "drive": {
+    "zh": "在匮乏中撑下去",
+    "en": "Getting through scarcity"
+   },
+   "light": {
+    "zh": [
+     "韧性",
+     "相依"
+    ],
+    "en": [
+     "Endurance",
+     "Leaning on each other"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "只看见缺口",
+     "羞于求助"
+    ],
+    "en": [
+     "Seeing only what's missing",
+     "Too ashamed to ask"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "困难一来就觉得撑不住，好像什么都没有了，连身边还在的人和东西都看不见。",
+     "en": "At the first hardship it feels unbearable, as if everything is gone — even the people and things still close by drop out of sight."
+    },
+    "balance": {
+     "zh": "承认眼下确实难，和身边的人互相靠着，留意哪里有光、哪里有门，需要时就开口求助。",
+     "en": "Admitting things really are hard, leaning on whoever is alongside, watching for light and doors, and asking for help when it's needed."
+    },
+    "excess": {
+     "zh": "把苦撑当成本事，越难越不肯开口，站在亮着的窗下也不去敲门，硬扛成了习惯。",
+     "en": "Enduring becomes a point of pride: the harder it gets, the less one asks — standing beneath a lit window without knocking, until bearing it alone is a habit."
+    },
+    "blocked": {
+     "zh": "想找帮助，也愿意开口，可门是关着的，规定、距离或别人的冷淡把人挡在外面。",
+     "en": "Willing to look for help and to ask, but the door is shut — rules, distance or other people's coldness keep one outside."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "金牛座第一旬 · 水星",
+      "en": "Mercury in Taurus · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币五为「物质困境之主」，对应金牛座第一旬与水星。金牛是固定土象，看重拥有与安稳；水星管沟通与交换。安稳一旦动摇，难处常在于能不能开口、能不能交换，正是雪夜窗下的处境。",
+      "en": "The Golden Dawn calls the Five of Pentacles the Lord of Material Trouble, assigned to Mercury in the first decan of Taurus. Taurus, fixed earth, values having and security; Mercury governs speech and exchange. When security shakes, the hard part is often whether one can speak up and trade — the very situation beneath the snowy window."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "五 · 冲突",
+      "en": "Five · Conflict"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「冲突」在本项目里指原有的秩序被打破。落在土元素里，冲突不是吵架，而是身体和生计受到冲击：缺钱、生病、被关在门外。宝剑五的冲突在人与人之间，星币五的冲突在人与处境之间。",
+      "en": "\"Conflict\" here means an existing order breaking down. In Earth it isn't a quarrel but a blow to body and livelihood: no money, illness, being shut out. The Five of Swords fights between people; the Five of Pentacles struggles between people and their circumstances."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "稀缺心态",
+      "en": "The scarcity mindset"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "穆来纳森与沙菲尔在2013年的《稀缺》中提出，长期缺钱或缺时间，会让注意力收窄到眼前的缺口上，像隧道视野。星币五可以这样类比：困境占满视线时，近在身边的那扇窗就容易看不见。",
+      "en": "In Scarcity (2013), Sendhil Mullainathan and Eldar Shafir argue that an ongoing shortage of money or time narrows attention onto the immediate gap, like tunnel vision. The Five can be read this way: when hardship fills the view, the window close by is easy to miss."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "透光的花窗",
+      "en": "The glowing window"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "右上方一扇哥特尖拱花窗透出暖金色的光，彩色玻璃上画着五枚星币和白百合，光落在湿亮的石板和雪上。两只奶蛙就站在墙边，却都望着前方，让人想到帮助常比想象中近。",
+      "en": "At upper right a gothic lancet window glows warm gold, its stained glass showing five coins and white lilies, its light spilling onto wet stones and snow. The two Naiwas stand right by the wall, yet both look straight ahead — help is often nearer than it seems."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_giver",
+   "card": "pentacles_06",
+   "name": {
+    "zh": "施予者",
+    "en": "The Giver"
+   },
+   "drive": {
+    "zh": "让资源流动起来",
+    "en": "Letting resources flow"
+   },
+   "light": {
+    "zh": [
+     "慷慨",
+     "公平"
+    ],
+    "en": [
+     "Generosity",
+     "Fairness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "施恩图报",
+     "居高临下"
+    ],
+    "en": [
+     "Giving with strings",
+     "Looking down on others"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "手里有余力也不太舍得给，或者不知道怎么给；别人伸手帮忙时，自己也不好意思接。",
+     "en": "There's something to spare, but giving doesn't come easily or naturally — and when others offer help, it's hard to accept."
+    },
+    "balance": {
+     "zh": "有余就给，有需要就收，看清对方真正缺什么，给得恰当，也不让对方觉得矮一截。",
+     "en": "Giving when there's extra, receiving when in need; seeing what the other person actually lacks and giving to fit it, without making them feel small."
+    },
+    "excess": {
+     "zh": "给得太多太勤，把付出当成被需要的证明，或者借给予悄悄换来感激和话语权。",
+     "en": "Giving too much, too often — treating it as proof of being needed, or quietly trading it for gratitude and a bigger say."
+    },
+    "blocked": {
+     "zh": "真心想帮，手里却没有多余的，或者对方不愿接受，资源卡在半路，流不过去。",
+     "en": "Truly wanting to help but having nothing to spare, or the other side won't accept it, so the flow stalls halfway."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "金牛座第二旬 · 月亮",
+      "en": "the Moon in Taurus · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币六为「物质成功之主」，对应金牛座第二旬与月亮。传统上月亮在金牛入旺，象征照料与滋养，在讲拥有的金牛里变得安稳、有余可分。这呼应了奶蛙手里的天平和洒落的光点。",
+      "en": "The Golden Dawn calls the Six of Pentacles the Lord of Material Success, assigned to the Moon in the second decan of Taurus. The Moon is traditionally exalted in Taurus: care and nourishment settle here, with enough left to share — echoing the scales and falling light in Naiwa's hands."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "六 · 调和",
+      "en": "Six · Harmony"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「调和」是冲突之后重新找回平衡。在土元素里，它体现为资源的再分配：多的给出去，缺的人接住。和圣杯六的情感回流不同，星币六处理的是实在的东西，也就绕不开谁给、谁收的问题。",
+      "en": "\"Harmony\" is balance found again after conflict. In Earth it takes the form of redistribution: surplus given, need met. Unlike the emotional return of the Six of Cups, the Six of Pentacles deals in tangible things, so it can't avoid the question of who gives and who receives."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "互惠规范",
+      "en": "The norm of reciprocity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "社会学家古尔德纳在1960年提出互惠规范：许多社会都期待受了恩惠的人以某种方式回报。星币六可以借它来读：给予让关系流动起来，可一旦回报成了条件，给予就变了味。",
+      "en": "Sociologist Alvin Gouldner described the norm of reciprocity in 1960: many societies expect those who receive a favour to return it in some form. Through it, the Six shows how giving keeps relationships moving — and how it sours once a return becomes the condition."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "空秤盘的天平",
+      "en": "The empty scales"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙左手提着一架金色天平，两只秤盘都空着，左右持平；右手掌心朝下，洒下一串金色光点，手里并没有星币。空盘的平衡像在提醒：公平不只是称出来的数字，也是给的方式。",
+      "en": "Naiwa holds golden scales in its left hand, both pans empty and level; its right hand, palm down, lets fall a stream of golden light, with no coin in it. Balanced empty pans suggest fairness isn't only a weighed number — it's also a way of giving."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_cultivator",
+   "card": "pentacles_07",
+   "name": {
+    "zh": "耕耘者",
+    "en": "The Cultivator"
+   },
+   "drive": {
+    "zh": "耐心等待收成",
+    "en": "Waiting for the harvest"
+   },
+   "light": {
+    "zh": [
+     "耐心",
+     "长远眼光"
+    ],
+    "en": [
+     "Patience",
+     "The long view"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "急于求成",
+     "患得患失"
+    ],
+    "en": [
+     "Impatience",
+     "Endless second-guessing"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "刚种下就想看到结果，几天没动静就把土挖开看看，或者干脆换块地重来。",
+     "en": "Wanting results right after planting; after a few quiet days the soil gets dug up to check, or a new plot is started altogether."
+    },
+    "balance": {
+     "zh": "种下之后停一停，看看哪里长得好、哪里要调整，接受成长需要时间，再决定下一步。",
+     "en": "Pausing after planting to see what's growing well and what needs adjusting; accepting that growth takes time, then deciding the next step."
+    },
+    "excess": {
+     "zh": "一直拄着锄头看，等得太久、算得太多，明知方向不对也舍不得换，季节就这么过去了。",
+     "en": "Leaning on the hoe too long — waiting and weighing so much that even a wrong direction can't be abandoned, and the season slips by."
+    },
+    "blocked": {
+     "zh": "该做的都做了，也愿意等，可天气、市场或别人的进度不配合，收成就是迟迟不来。",
+     "en": "Everything that should be done is done and there's patience to wait, but weather, markets or others' pace won't cooperate, and the harvest keeps not coming."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "金牛座第三旬 · 土星",
+      "en": "Saturn in Taurus · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币七为「未竟成功之主」，对应金牛座第三旬与土星。金牛重视耕种与收获，土星象征时间、限制和慢慢成熟。两者放在一起，正是「已经种下，还没长成」：成果要拿时间来换。",
+      "en": "The Golden Dawn calls the Seven of Pentacles the Lord of Success Unfulfilled, assigned to Saturn in the third decan of Taurus. Taurus prizes sowing and harvest; Saturn stands for time, limits and slow ripening. Together they describe planted but not yet grown: results bought with time."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "七 · 考验",
+      "en": "Seven · Trial"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「考验」是走到半途、停下来检验的时刻。在土元素里，考验来自时间：投入已经下去，回报还看不清。权杖七的考验是守住阵地，星币七的考验是忍住不去拔苗。",
+      "en": "\"Trial\" is the halfway point where you stop and check. In Earth the test comes from time: the investment is in, the return still unclear. The Seven of Wands holds its ground; the Seven of Pentacles holds back from pulling up the seedlings."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "进步原则",
+      "en": "The progress principle"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "阿玛比尔与克雷默在2011年的《进步原则》中，根据员工工作日记指出：在有意义的事上取得进展，哪怕很小，也最能提振情绪和干劲。星币七可以类比：收成还远，先看看已经长出来的那一点。",
+      "en": "In The Progress Principle (2011), Teresa Amabile and Steven Kramer drew on thousands of employees' daily work diaries to argue that making progress in meaningful work, even in small steps, does more than anything else to lift mood and motivation. The Seven can be compared to this: the harvest is still far off, so look first at what has already grown."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "拄着的锄头",
+      "en": "The resting hoe"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙双手交叠搭在锄头柄顶上，铁刃插在翻过的土里，身体靠着它，望向右边挂着七枚星币的灌木。锄头没在用，也没放下，像干活和等待之间的一个停顿。",
+      "en": "Naiwa rests both hands on top of a long hoe whose blade is sunk in turned soil, leaning on it while looking toward the bush hung with seven coins. The hoe isn't working, yet hasn't been put down — a pause between labour and waiting."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_apprentice",
+   "card": "pentacles_08",
+   "name": {
+    "zh": "学徒",
+    "en": "The Apprentice"
+   },
+   "drive": {
+    "zh": "一遍遍练好手艺",
+    "en": "Practising until it's right"
+   },
+   "light": {
+    "zh": [
+     "专注",
+     "精进"
+    ],
+    "en": [
+     "Focus",
+     "Refinement"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "机械重复",
+     "敷衍了事"
+    ],
+    "en": [
+     "Mindless repetition",
+     "Cutting corners"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "刚学会一点就觉得够了，不愿意重复练，一碰到枯燥的部分就跳过去。",
+     "en": "Learning a little and calling it enough; repetition feels pointless and the dull parts get skipped."
+    },
+    "balance": {
+     "zh": "一枚接一枚地做，每一枚都比上一枚好一点，耐得住重复，也清楚自己为什么在练。",
+     "en": "One piece after another, each a little better than the last; patient with repetition and clear about why the practice matters."
+    },
+    "excess": {
+     "zh": "埋头做到停不下来，只顾数量和标准，忘了抬头，练习变成了躲开其他事的地方。",
+     "en": "Working head-down without stopping, chasing count and standards, never looking up — practice turns into a place to hide from everything else."
+    },
+    "blocked": {
+     "zh": "想好好练，可没有工具、没有时间，或者没人指点，只能在原地打转。",
+     "en": "Wanting to practise properly, but without tools, time or guidance, effort just circles in place."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "处女座第一旬 · 太阳",
+      "en": "the Sun in Virgo · 1st decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币八为「审慎之主」，对应处女座第一旬与太阳。处女是变动土象，讲细致、分辨与改进；太阳给它一个专注的核心和持续的力量。合起来，像把全部注意力放在手上这一枚的细节里。",
+      "en": "The Golden Dawn calls the Eight of Pentacles the Lord of Prudence, assigned to the Sun in the first decan of Virgo. Virgo, mutable earth, is about detail, discernment and improvement; the Sun gives it a focused centre and steady strength — like resting one's whole attention on the details of the coin in hand."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "八 · 变化",
+      "en": "Eight · Change"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「变化」在土元素里很慢，不是一夜翻转，而是练习带来的一点点改变。宝剑八困在念头里，星币八困不住，因为手一直在动；每一枚都和上一枚有些不同，变化就藏在重复里。",
+      "en": "In Earth, \"Change\" is slow — not an overnight reversal but the small shifts that practice brings. The Eight of Swords is trapped in thought; the Eight of Pentacles can't be, because its hands keep moving. Each coin differs a little from the last; change hides inside repetition."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "刻意练习",
+      "en": "Deliberate practice"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "艾利克森等人在1993年提出刻意练习：针对薄弱处、有明确目标、能得到反馈的练习，比单纯重复更能提升技能。星币八可以借它理解：要紧的不是刻了多少枚，而是每一枚有没有进步。",
+      "en": "K. Anders Ericsson and colleagues (1993) described deliberate practice: focused work on weak points, with clear goals and feedback, which builds skill better than mere repetition. The Eight can be read through it — what matters isn't how many coins, but whether each one improves."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "柱上的一串成品",
+      "en": "The finished coins on the post"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "右侧粗木柱上，五枚刻好的金星币用金链上下串挂着，桌上还平放着两枚，第八枚正抵在凿尖下。做完的一枚枚挂起来，看得见数量，也看得见手艺是怎样一点点攒出来的。",
+      "en": "On a rough wooden post at right, five finished coins hang one above another on a gold chain; two more lie flat on the table, and the eighth sits under the chisel. Hung up one by one, they show both the count and how a craft is built little by little."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_self_sufficient",
+   "card": "pentacles_09",
+   "name": {
+    "zh": "自足者",
+    "en": "The Self-Sufficient"
+   },
+   "drive": {
+    "zh": "靠自己过得好",
+    "en": "Living well on one's own"
+   },
+   "light": {
+    "zh": [
+     "独立",
+     "自在"
+    ],
+    "en": [
+     "Independence",
+     "Ease"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "孤立",
+     "外强中干"
+    ],
+    "en": [
+     "Isolation",
+     "A hollow show"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "总觉得要靠别人才过得下去，不敢相信自己撑得起一份好生活，花钱也心虚。",
+     "en": "Feeling unable to get by without others, not trusting oneself to build a good life, uneasy even when spending."
+    },
+    "balance": {
+     "zh": "靠自己的努力过上踏实的日子，享受得心安理得，也不需要别人来证明自己的价值。",
+     "en": "Living steadily from one's own effort, enjoying it with a clear conscience, needing no one else to prove one's worth."
+    },
+    "excess": {
+     "zh": "把独立当成谁也不需要，或者靠排场和收藏撑起自我价值，园子很大，身边却没有人。",
+     "en": "Treating independence as needing no one, or propping up self-worth with display and possessions — a large garden with no one else in it."
+    },
+    "blocked": {
+     "zh": "想自立、想过自己选的生活，可经济、身份或环境还把人拴在别人那里。",
+     "en": "Wanting to stand alone and live the life one chooses, but money, status or surroundings still tie one to others."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "处女座第二旬 · 金星",
+      "en": "Venus in Virgo · 2nd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币九为「物质收获之主」，对应处女座第二旬与金星。金星象征美、享受与价值感，传统上在讲克制和细节的处女座入弱，享受因此带着分寸。这像葡萄园里的自足：丰盛，但有节制。",
+      "en": "The Golden Dawn calls the Nine of Pentacles the Lord of Material Gain, assigned to Venus in the second decan of Virgo. Venus — beauty, pleasure, worth — is traditionally in her fall in Virgo, the sign of restraint and detail, so enjoyment comes measured. It suits the vineyard's self-sufficiency: abundant, yet disciplined."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "九 · 积累",
+      "en": "Nine · Accumulation"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「积累」是快到顶时，手里已经攒下不少。在土元素里，它是多年努力换来的家当和从容。圣杯九满足的是心愿，星币九满足的是生活：靠自己挣来、自己照料的那一份富足。",
+      "en": "\"Accumulation\" is the near-peak point where a good deal has been gathered. In Earth it's the goods and ease that years of effort bring. The Nine of Cups fulfils a wish; the Nine of Pentacles fulfils a life — abundance earned and tended by oneself."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自主需要",
+      "en": "The need for autonomy"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "德西与瑞安的自我决定理论认为，人有自主、胜任、关系三种基本心理需要。自主指觉得行动出于自己的意愿，并不等于不靠别人。星币九像自主和胜任都被满足的样子，关系也别落下。",
+      "en": "Deci and Ryan's self-determination theory names three basic psychological needs: autonomy, competence and relatedness. Autonomy is the sense that one's actions are self-endorsed — not the same as relying on no one. The Nine looks like autonomy and competence fulfilled; relatedness still counts."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "戴头罩的猎鹰",
+      "en": "The hooded falcon"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙左手举在肩旁，没戴护手，上面停着一只戴棕红皮头罩的猎鹰。猎鹰安安静静地停着，奶蛙也没去看它，像把自己的本事收在手边，不必时时拿出来证明。",
+      "en": "Naiwa's bare left hand is raised by its shoulder, a falcon in a red-brown leather hood perched on it. The bird sits calmly and Naiwa doesn't even glance at it — ability kept close at hand, with no need to keep proving it."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_heir",
+   "card": "pentacles_10",
+   "name": {
+    "zh": "继承者",
+    "en": "The Heir"
+   },
+   "drive": {
+    "zh": "把根基传下去",
+    "en": "Passing the foundation on"
+   },
+   "light": {
+    "zh": [
+     "传承",
+     "归属"
+    ],
+    "en": [
+     "Legacy",
+     "Belonging"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "被传统束缚",
+     "家族纷争"
+    ],
+    "en": [
+     "Bound by tradition",
+     "Family strife"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "只顾眼前这一代，不留积蓄也不留经验，或者对家里传下来的东西毫无兴趣。",
+     "en": "Living only for the present — no savings, no know-how passed on — or caring nothing for what was handed down."
+    },
+    "balance": {
+     "zh": "守住家里和自己攒下的根基，把有用的传下去，也给下一代留出改动它的空间。",
+     "en": "Keeping the foundation built by family and self, passing on what's useful, and leaving room for the next generation to change it."
+    },
+    "excess": {
+     "zh": "把家族、名声和规矩看得比人还重，什么都要照老样子来，继承变成了一种负担。",
+     "en": "Family, reputation and rules come to weigh more than the people; everything must stay the old way, and inheritance turns into a burden."
+    },
+    "blocked": {
+     "zh": "想把东西好好传下去，可产权、手续或家人之间的分歧卡在中间，根基一时交接不了。",
+     "en": "Wanting to hand things on well, but ownership, paperwork or disagreements within the family get in the way, and the foundation can't change hands yet."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "处女座第三旬 · 水星",
+      "en": "Mercury in Virgo · 3rd decan"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "黄金黎明称星币十为「财富之主」，对应处女座第三旬与水星。传统上水星在处女座既入庙又入旺，象征清点、记录与安排妥当。这正是长久富足的另一面：账目清楚、规矩明白，东西才传得下去。",
+      "en": "The Golden Dawn calls the Ten of Pentacles the Lord of Wealth, assigned to Mercury in the third decan of Virgo. Mercury is traditionally both at home and exalted in Virgo, standing for counting, recording and putting things in order — the other side of lasting wealth: clear accounts and clear rules let things be handed on."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "十 · 极限",
+      "en": "Ten · Limit"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "「极限」是一个循环走到尽头。在土元素里，尽头不是崩塌，而是积累到了可以传下去的程度，接下来要交给下一代或下一轮。宝剑十的极限是结束，星币十的极限是交接。",
+      "en": "\"Limit\" is a cycle reaching its end. In Earth, the end isn't collapse but accumulation reaching the point where it can be passed on — to the next generation or the next round. The Ten of Swords ends; the Ten of Pentacles hands over."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "繁衍感",
+      "en": "Generativity"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "埃里克森的人生阶段理论把中年的课题描述为「繁衍感对停滞」：关心、照顾下一代，留下能延续的东西。星币十可以类比这种关怀，传下去的不只有家产，也有照顾人的方式。",
+      "en": "Erik Erikson's theory of life stages describes the task of midlife as generativity versus stagnation: caring for the next generation and leaving something that lasts. The Ten can be compared to this — what's passed on is not only property, but a way of looking after people."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "门柱上的十枚星币",
+      "en": "Ten coins in the gateposts"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "哥特尖拱门的两根石柱上，各竖嵌着五枚金星币，一共十枚，门洞里是一家奶蛙和庭院。星币没有摆在桌上，而是砌进了门柱，成了撑起这道门的一部分，像财富变成了家的结构。",
+      "en": "Five gold coins are set one above another into each of the gothic arch's two stone posts — ten in all — framing the family of Naiwas and the courtyard within. The coins aren't laid out on a table but built into the posts that hold up the gate, as if wealth had become the structure of the home."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_scholar",
+   "card": "pentacles_11",
+   "name": {
+    "zh": "求学者",
+    "en": "The Scholar"
+   },
+   "drive": {
+    "zh": "认真学一件新事",
+    "en": "Learning something new, properly"
+   },
+   "light": {
+    "zh": [
+     "好学",
+     "踏实"
+    ],
+    "en": [
+     "Eagerness to learn",
+     "Steadiness"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "只想不做",
+     "浅尝辄止"
+    ],
+    "en": [
+     "All plan, no action",
+     "Dabbling"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "对新东西提不起兴趣，或者翻两页就放下，觉得学了也用不上，干脆不去碰。",
+     "en": "New things don't spark much interest, or the book is put down after two pages because it seems useless anyway."
+    },
+    "balance": {
+     "zh": "拿起一样东西仔细端详，弄明白它怎么回事，订个小计划，一点一点学下去。",
+     "en": "Picking something up and studying it closely, working out how it works, making a small plan and learning a little at a time."
+    },
+    "excess": {
+     "zh": "一直在查资料、记笔记、比较方案，迟迟不肯下地，学习成了不必开始的理由。",
+     "en": "Forever researching, note-taking and comparing options, never stepping into the field — study becomes the reason not to start."
+    },
+    "blocked": {
+     "zh": "想学，也有计划，但没有门路、没有学费或没有时间，种子拿在手里，还没有地方种。",
+     "en": "Eager to learn and with a plan, but no way in, no money for tuition or no time — seed in hand and nowhere yet to sow it."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土中之土",
+      "en": "Earth of Earth"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "星币侍从常被对应为「土中之土」，土的性质最纯：慢、实、贴近地面。这是现代常用的宫廷牌元素对应，不同流派说法不一。它呼应一个站在田边举着星币、从最实在处开始的学习者。",
+      "en": "The Page of Pentacles is often given as Earth of Earth — the element at its purest: slow, solid, close to the ground. This is a common modern court attribution, and schools differ. It suits a learner at the field's edge holding up a coin, beginning from the most concrete place."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "侍从 · 探索",
+      "en": "Page · Exploring"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "宫廷牌没有数字，本项目用四个阶段来分，侍从是「探索」。落在土元素里，探索不是到处跑，而是停下来认真看一样东西。权杖侍从带着热情冲出去，星币侍从先把手里这一枚研究透。",
+      "en": "Court cards have no number; this project sorts them into four stages, the Page's being \"Exploring\". In Earth, exploring isn't roaming far but stopping to look carefully at one thing. The Page of Wands rushes out with enthusiasm; the Page of Pentacles first gets to know the coin in hand."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "成长型思维",
+      "en": "Growth mindset"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "德韦克提出成长型思维：相信能力可以通过努力和学习改变，而不是天生固定的。星币侍从可以类比这种态度：愿意从不会开始，把一次次笨拙的尝试当成学习的一部分。",
+      "en": "Carol Dweck's growth mindset is the belief that abilities can change through effort and learning rather than being fixed from birth. The Page resembles that attitude — willing to start from not knowing, treating clumsy attempts as part of learning."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "洒出金粒的麻袋",
+      "en": "The spilled sack of grain"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "草地上一只敞口麻袋，洒出一堆金色颗粒，身后是刚犁过的田垄和一架旧木犁。地已经翻好，种子也在，奶蛙却还举着星币，双脚站定没有迈步，像学习和动手之间的那一步。",
+      "en": "An open sack on the grass spills a heap of golden grains; behind it lie freshly ploughed furrows and an old wooden plough. The ground is ready and the seed is there, yet Naiwa still stands with feet together, holding up the coin — the step between learning and doing."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_doer",
+   "card": "pentacles_12",
+   "name": {
+    "zh": "实干家",
+    "en": "The Doer"
+   },
+   "drive": {
+    "zh": "一步一个脚印",
+    "en": "One step at a time"
+   },
+   "light": {
+    "zh": [
+     "可靠",
+     "坚持"
+    ],
+    "en": [
+     "Reliability",
+     "Persistence"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "固执",
+     "迟缓"
+    ],
+    "en": [
+     "Stubbornness",
+     "Sluggishness"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "事情一开头就拖，今天的推到明天，没有固定的步调，答应的事常常落空。",
+     "en": "Things drag from the start; today's work slides to tomorrow, there's no steady pace, and promises often fall through."
+    },
+    "balance": {
+     "zh": "定好步骤，按部就班地做完，不求快也不偷懒，别人知道交给它就可以放心。",
+     "en": "Setting the steps and seeing them through in order — not rushing, not slacking — so others know a task left with it is safe."
+    },
+    "excess": {
+     "zh": "只认自己那套节奏，情况变了也不肯调整，稳过了头，时机已经从身边走过去。",
+     "en": "Trusting only its own pace and refusing to adjust when things change; steadiness tips into stiffness, and the moment passes by."
+    },
+    "blocked": {
+     "zh": "愿意一点点干下去，可工具、资金或许可总不到位，马站在田边，迈不开步。",
+     "en": "Ready to work steadily, but tools, funds or permission never quite arrive; the horse stands at the field's edge, unable to step forward."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土中之风",
+      "en": "Air of Earth"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "星币骑士常被对应为「土中之风」：风象征思考与移动，落进最沉稳的土里，行动就变得有计划、讲方法。这是现代常用的宫廷牌元素对应，不同流派说法不一。",
+      "en": "The Knight of Pentacles is often given as Air of Earth: air — thought and movement — settling into the steadiest element, so action becomes planned and methodical. This is a common modern court attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "骑士 · 行动",
+      "en": "Knight · Acting"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "骑士的阶段是「行动」。说起骑士，人们常想到冲锋，星币骑士却四蹄站定：它的行动不在冲刺，而在日复一日把田种完。土元素里的行动，看重的是持续和可靠。",
+      "en": "The Knight's stage is \"Acting\". Knights usually bring a charge to mind, yet the Knight of Pentacles stands with all four hooves planted. Its action isn't a charge but finishing the field day after day — in Earth, action means continuity and reliability."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "坚毅",
+      "en": "Grit"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "达克沃斯等人在2007年提出坚毅：对长期目标保持热情和毅力，遇到困难也不轻易放弃。星币骑士可以借它理解：它不快，但一直在；只是坚持的同时，也要留意方向对不对。",
+      "en": "Angela Duckworth and colleagues (2007) described grit as sustained passion and perseverance for long-term goals, not giving up easily when things get hard. The Knight can be read through it: not fast, but always there — though persistence still needs an eye on whether the direction is right."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "站定的黑色挽马",
+      "en": "The standing draught horse"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "奶蛙骑的是一匹黑色挽马，长鬃卷尾，四蹄长着白色长距毛，四只脚稳稳站定，头朝右。它不是跑得最快的马，却最能拉犁负重，像一种不靠速度、靠耐力的行动。",
+      "en": "Naiwa rides a black draught horse with a long curling mane and tail and white feathering over all four hooves, standing square, head turned right. Not the fastest horse, but the one built to pull a plough and carry weight — action powered by stamina rather than speed."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_nurturer",
+   "card": "pentacles_13",
+   "name": {
+    "zh": "滋养者",
+    "en": "The Nurturer"
+   },
+   "drive": {
+    "zh": "把日子照顾好",
+    "en": "Tending everyday life"
+   },
+   "light": {
+    "zh": [
+     "温暖",
+     "务实"
+    ],
+    "en": [
+     "Warmth",
+     "Practicality"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "过度操劳",
+     "被琐事淹没"
+    ],
+    "en": [
+     "Overwork",
+     "Buried in chores"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "顾不上自己和身边人的生活，吃饭睡觉、家里琐事都草草应付，日子过得很粗糙。",
+     "en": "No attention left for one's own daily life or anyone else's; meals, sleep and chores are rushed, and life feels rough around the edges."
+    },
+    "balance": {
+     "zh": "把吃穿住行打理得井井有条，照顾身边的人，也记得照顾自己，温暖但不委屈自己。",
+     "en": "Keeping food, home and routine in good order, caring for those nearby and remembering oneself too — warm, without self-neglect."
+    },
+    "excess": {
+     "zh": "什么都揽过来照顾，别人的事比自己的还上心，忙得停不下来，累了也不好意思说。",
+     "en": "Taking on all the caring, minding others' affairs more than one's own, too busy to stop and too shy to admit being tired."
+    },
+    "blocked": {
+     "zh": "想好好照顾家人和自己，可钱、时间或身体不允许，心里有那份温暖，手上却腾不出来。",
+     "en": "Wanting to care well for family and self, but money, time or health won't allow it — the warmth is there, the hands aren't free."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土中之水",
+      "en": "Water of Earth"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "星币王后常被对应为「土中之水」：水象征感受与滋养，渗进土里，土地才长得出东西。这是现代常用的宫廷牌元素对应，不同流派说法不一。它呼应王座上的果实和台阶旁的小兔，一种照料出来的富足。",
+      "en": "The Queen of Pentacles is often given as Water of Earth: water — feeling and nourishment — soaking into soil so the land can grow. This is a common modern court attribution, and schools differ. It echoes the fruit on the throne and the rabbit by its step: abundance that comes from care."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "王后 · 内化",
+      "en": "Queen · Inwardness"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "王后的阶段是「内化」：把元素的力量收进生活，变成日常的照料。在土元素里，内化就是把钱、时间和体力化成一桌饭、一个整洁的家。圣杯王后向内感受，星币王后向内经营。",
+      "en": "The Queen's stage is \"Inwardness\": drawing the element's power into life as everyday care. In Earth, that means turning money, time and strength into a meal on the table and a well-kept home. The Queen of Cups turns inward to feel; the Queen of Pentacles turns inward to tend."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "自我关怀",
+      "en": "Self-compassion"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "内夫在2003年提出自我关怀：在困难或失败时，用对待好朋友的善意对待自己，而不是一味苛责。星币王后可以借它理解：能长久照顾别人的人，往往也给自己留了一份照料。",
+      "en": "Kristin Neff (2003) described self-compassion: meeting one's own difficulties or failures with the kindness one would show a good friend, rather than harsh judgement. The Queen can be read through it — those who care for others over the long run often keep some care for themselves."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "仰望的小白兔",
+      "en": "The white rabbit looking up"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "王座台阶旁的花草里，坐着一只白色小兔，抬头望向奶蛙。奶蛙抱着星币直视前方，没有低头。小兔像生活里那些需要照料的小事，不声不响，却一直在等人留意。",
+      "en": "In the flowers by the throne's step a small white rabbit sits looking up at Naiwa, who holds the coin and gazes straight ahead. The rabbit is like the small things in life that need tending — quiet, but always waiting to be noticed."
+     }
+    }
+   }
+  },
+  {
+   "id": "arc_pentacles_steward",
+   "card": "pentacles_14",
+   "name": {
+    "zh": "管理者",
+    "en": "The Steward"
+   },
+   "drive": {
+    "zh": "稳稳掌管资源",
+    "en": "Managing resources well"
+   },
+   "light": {
+    "zh": [
+     "稳固",
+     "担当"
+    ],
+    "en": [
+     "Stability",
+     "Responsibility"
+    ]
+   },
+   "shadow": {
+    "zh": [
+     "贪婪",
+     "用钱衡量一切"
+    ],
+    "en": [
+     "Greed",
+     "Putting a price on everything"
+    ]
+   },
+   "states": {
+    "lack": {
+     "zh": "有资源却管不好，账目糊涂、决定一拖再拖，身边依靠它的人也跟着没底。",
+     "en": "The resources are there but poorly managed; accounts are muddled, decisions put off, and those nearby feel unsure too."
+    },
+    "balance": {
+     "zh": "把钱、人和事安排得稳稳当当，赚得来也守得住，还有余力照顾依靠自己的人。",
+     "en": "Money, people and tasks arranged steadily; able to earn and to keep, with enough left over to look after those who rely on it."
+    },
+    "excess": {
+     "zh": "什么都拿价格来衡量，越掌握越想掌握，把稳固变成控制，身边的人只剩下用处。",
+     "en": "Everything is measured by price; the more is held, the more is wanted, stability hardens into control, and people are valued only for their use."
+    },
+    "blocked": {
+     "zh": "有能力也有经验去管，可权限、资金或大环境不给机会，王座还在，手上却没有能调动的东西。",
+     "en": "There's the ability and experience to manage, but authority, capital or the wider climate leave no room — the throne is there, with nothing in hand to direct."
+    }
+   },
+   "domains": {
+    "astral": {
+     "title": {
+      "zh": "土中之火",
+      "en": "Fire of Earth"
+     },
+     "kind": "traditional",
+     "text": {
+      "zh": "星币国王常被对应为「土中之火」：火象征意志与行动力，在土里燃烧，就成了把资源建成事业的力量。这是现代常用的宫廷牌元素对应，不同流派说法不一。",
+      "en": "The King of Pentacles is often given as Fire of Earth: fire — will and drive — burning within earth becomes the power to build resources into an enterprise. This is a common modern court attribution; different schools vary."
+     }
+    },
+    "number": {
+     "title": {
+      "zh": "国王 · 掌控",
+      "en": "King · Mastery"
+     },
+     "kind": "structure",
+     "text": {
+      "zh": "国王的阶段是「掌控」：对这个元素收放自如。在土元素里，掌控意味着管得住钱、守得住业，也知道什么时候该拿出来用。宝剑国王掌控判断，星币国王掌控资源与秩序。",
+      "en": "The King's stage is \"Mastery\": full command of the element. In Earth, mastery means keeping hold of money and enterprise, and knowing when to put them to use. The King of Swords masters judgement; the King of Pentacles masters resources and order."
+     }
+    },
+    "psyche": {
+     "title": {
+      "zh": "资源保存理论",
+      "en": "Conservation of resources theory"
+     },
+     "kind": "analogy",
+     "text": {
+      "zh": "霍布福尔在1989年提出资源保存理论：人会努力获取、保有和保护自己看重的资源，资源充足时更能应对压力。星币国王像资源充足的一端，也提醒：守护资源不该变成目的本身。",
+      "en": "Stevan Hobfoll's conservation of resources theory (1989) holds that people strive to gain, keep and protect the resources they value, and that ample resources make stress easier to meet. The King resembles the well-resourced end — with the caution that guarding resources shouldn't become the goal in itself."
+     }
+    },
+    "symbol": {
+     "title": {
+      "zh": "靠在身侧的星币",
+      "en": "The coin at its side"
+     },
+     "kind": "image",
+     "text": {
+      "zh": "一枚大金星币竖靠在奶蛙右腿外侧，奶蛙右手只是按在币顶，左手握着镶绿宝石的金权杖。和星币四把币抱在胸前不同，这里的星币立在身边，像掌握着，却没被它占满。",
+      "en": "A large gold coin leans upright against Naiwa's right leg, its right hand simply resting on the rim, its left holding a golden sceptre set with an emerald. Unlike the Four, which clutches its coin to its chest, this coin stands beside it — held, without filling the whole self."
      }
     }
    }

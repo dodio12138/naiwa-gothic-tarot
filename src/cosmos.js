@@ -1,7 +1,8 @@
 // 天体仪 + 原型神殿（设计稿 docs/design-cosmos.md 第 4、6、8 节，V1）
 //   天体仪：外环 36 旬（小牌 2～10）、中环 12 星座、内环古典七曜、中心奶蛙；元素层可切换。
 //           对应采用黄金黎明体系，数据直接取自 data/cards.json 的 astro 字段，是象征性星图，不是天文观测。
-//   原型神殿：22 张大牌的原创原型（data/archetypes.json）：六个知识节点、光明面 / 阴影面、四种表达状态。
+//   原型神殿：78 张牌的原创原型（data/archetypes.json）：光明面 / 阴影面、四种表达状态；
+//           大牌六个知识节点，小牌四个（传统对应 / 数字阶段 / 心理类比 / 牌面意象）。
 //           原型描述处境里的行为模式，不是人格测评；类比节点标明是类比。
 import { gsap } from 'gsap';
 import CARDS_DATA from '../data/cards.json';
@@ -13,7 +14,12 @@ import './cosmos.css';
 
 const RAW = CARDS_DATA.cards;
 const BY_ID = Object.fromEntries(RAW.map((c) => [c.id, c]));
-const MAJORS = RAW.filter((c) => c.arcana === 'major');
+// 神殿里的翻页顺序与分组：大牌 → 权杖 → 圣杯 → 宝剑 → 星币
+const GROUPS = ['major', 'wands', 'cups', 'swords', 'pentacles'].map((key) => ({ key, cards: RAW.filter((c) => (key === 'major' ? c.arcana === 'major' : c.suit === key)) }));
+const ORDER = GROUPS.flatMap((g) => g.cards);
+const groupOf = (id) => GROUPS.find((g) => g.cards.some((c) => c.id === id));
+const RANK_SHORT = { 1: 'A', 11: 'P', 12: 'Kn', 13: 'Q', 14: 'K' };
+const shortNum = (c) => (c.arcana === 'major' ? c.num : RANK_SHORT[c.rank] || String(c.rank));
 const ARCH = Object.fromEntries(ARCH_DATA.archetypes.map((a) => [a.card, a]));
 const UI = (f) => `${import.meta.env.BASE_URL}ui/${f}`;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -63,13 +69,6 @@ const DECANS = RAW.filter((c) => c.arcana === 'minor' && c.rank >= 2 && c.rank <
 }).sort((a, b) => a.i - b.i);
 const DECAN = Object.fromEntries(DECANS.map((d) => [d.key, d]));
 
-// 小牌原型名（设计稿 5.1 / 5.2；只有名称，动力与光影面待 V2 补全）
-const MINOR_ARCH = {
-  wands: ['创始者|The Initiator', '规划者|The Planner', '开拓者|The Pioneer', '建设者|The Builder', '竞争者|The Competitor', '胜利者|The Victor', '捍卫者|The Defender', '奔赴者|The Swift', '守卫者|The Guardian', '负重者|The Burdened', '冒险家|The Adventurer', '先锋|The Vanguard', '激励者|The Inspirer', '领袖|The Leader'],
-  cups: ['感受者|The Feeler', '联结者|The Connector', '庆祝者|The Celebrant', '沉思者|The Contemplative', '失落者|The Mourner', '怀旧者|The Nostalgic', '幻想者|The Dreamer of Dreams', '离去者|The Departing', '满足者|The Contented', '归属者|The Kindred', '诗人|The Poet', '浪漫主义者|The Romantic', '共情者|The Empath', '调停者|The Mediator'],
-  swords: ['洞察者|The Seer', '犹豫者|The Hesitant', '心碎者|The Heartbroken', '休憩者|The Resting', '争胜者|The Contender', '渡行者|The Crosser', '策略家|The Schemer', '受困者|The Captive', '忧虑者|The Worrier', '崩溃者|The Fallen', '调查者|The Investigator', '辩论者|The Debater', '洞察者|The Discerner', '战略家|The Strategist'],
-  pentacles: ['播种者|The Sower', '协调者|The Balancer', '工匠|The Craftsman', '守财者|The Keeper', '流亡者|The Exile', '施予者|The Giver', '耕耘者|The Cultivator', '学徒|The Apprentice', '自足者|The Self-Sufficient', '继承者|The Heir', '求学者|The Scholar', '实干家|The Doer', '滋养者|The Nurturer', '管理者|The Steward'],
-};
 
 /* ════════ 文案 ════════ */
 const TXT = {
@@ -84,11 +83,11 @@ const TXT = {
     planets: '古典七曜', suit: { wands: '权杖', cups: '圣杯', swords: '宝剑', pentacles: '星币' },
     elSigns: '星座', elSuit: '花色', elCourt: '元素之根与宫廷牌', secondary: '（次要对应：世界的主要对应是土星）',
     majorOf: '对应大牌', toTemple: '进入原型神殿', viewCard: '查看牌义', archOf: '原型',
-    pickCard: '选择一张大牌', drive: '核心动力', light: '光明面', shadow: '阴影面',
+    pickCard: '选择一张牌', major: '大阿卡纳', drive: '核心动力', light: '光明面', shadow: '阴影面',
     states: '表达状态', stateKeys: { lack: '不足', balance: '适度', excess: '过度', blocked: '受阻' },
     templeNote: '原型名称与光影面是奶蛙项目的原创设计，描述处境里的行为模式，不是人格测评，也不以抽到的牌推断你是怎样的人。',
-    kinds: { traditional: '传统对应', analogy: '原创类比', image: '牌面意象' },
-    domains: { astral: '天体', mythos: '神话', psyche: '心理', logos: '哲学', genesis: '规律', symbol: '符号' },
+    kinds: { traditional: '传统对应', structure: '数字阶段', analogy: '原创类比', image: '牌面意象' },
+    domains: { astral: '天体', mythos: '神话', psyche: '心理', logos: '哲学', genesis: '规律', symbol: '符号', number: '数字', court: '宫廷' },
     toAstro: '在天体仪中看', prev: '上一张', next: '下一张', drawn: '本次抽到',
     houses: '本次的十二宫', housesHint: '第 n 宫对应第 n 个星座（白羊起）。点星座看这一宫抽到的牌。', houseOf: '本次在这一宫', rev: '逆位',
     gateSkip: '点击跳过',
@@ -104,11 +103,11 @@ const TXT = {
     planets: 'The seven classical planets', suit: { wands: 'Wands', cups: 'Cups', swords: 'Swords', pentacles: 'Pentacles' },
     elSigns: 'Signs', elSuit: 'Suit', elCourt: 'Root and court cards', secondary: '(secondary — the World is mainly Saturn)',
     majorOf: 'Major Arcana', toTemple: 'Enter the Temple', viewCard: 'Card meaning', archOf: 'Archetype',
-    pickCard: 'Choose a Major Arcana card', drive: 'Core drive', light: 'Light', shadow: 'Shadow',
+    pickCard: 'Choose a card', major: 'Major Arcana', drive: 'Core drive', light: 'Light', shadow: 'Shadow',
     states: 'Expression', stateKeys: { lack: 'Deficient', balance: 'Balanced', excess: 'Excessive', blocked: 'Blocked' },
     templeNote: "Archetype names and their light and shadow are Naiwa's own design. They describe patterns of behaviour in a situation — not a personality test, and a drawn card says nothing about who you are.",
-    kinds: { traditional: 'Traditional', analogy: 'Original analogy', image: 'Card imagery' },
-    domains: { astral: 'Astral', mythos: 'Mythos', psyche: 'Psyche', logos: 'Logos', genesis: 'Genesis', symbol: 'Symbol' },
+    kinds: { traditional: 'Traditional', structure: 'Number stage', analogy: 'Original analogy', image: 'Card imagery' },
+    domains: { astral: 'Astral', mythos: 'Mythos', psyche: 'Psyche', logos: 'Logos', genesis: 'Genesis', symbol: 'Symbol', number: 'Number', court: 'Court' },
     toAstro: 'View on the Astrolabe', prev: 'Previous', next: 'Next', drawn: 'Drawn this time',
     houses: 'Your twelve houses', housesHint: 'House n pairs with the n-th sign, starting from Aries. Tap a sign to see the card drawn for its house.', houseOf: 'Drawn for this house', rev: 'reversed',
     gateSkip: 'Tap to skip',
@@ -119,11 +118,7 @@ const tx = (k) => TXT[en() ? 'en' : 'zh'][k];
 const L = (o) => (o ? o[en() ? 'en' : 'zh'] : '');
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const cardName = (id) => { const c = BY_ID[id]; return en() ? titleCase(c.name.en) : c.name.zh; };
-const minorArch = (id) => {
-  const c = BY_ID[id]; const s = MINOR_ARCH[c.suit][c.rank - 1].split('|');
-  return en() ? s[1] : s[0];
-};
-const archName = (id) => (ARCH[id] ? L(ARCH[id].name) : (BY_ID[id].arcana === 'minor' ? minorArch(id) : ''));
+const archName = (id) => (ARCH[id] ? L(ARCH[id].name) : '');
 const nameOf = (o) => (en() ? o.en : o.zh);
 
 /* ════════ 天体仪几何 ════════ */
@@ -219,6 +214,7 @@ const ICON = {
   psyche: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r=".8"/>',
   logos: '<path d="M4 6.5h16M5.5 4h13l1.5 2.5M6.5 6.5v11M10 6.5v11M14 6.5v11M17.5 6.5v11M4.5 17.5h15l1 2.5h-17z"/>',
   genesis: '<ellipse cx="12" cy="12" rx="9.5" ry="3.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.6" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.3"/>',
+  number: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><circle cx="8" cy="8" r="1.2"/><circle cx="16" cy="8" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="8" cy="16" r="1.2"/><circle cx="16" cy="16" r="1.2"/>',
   symbol: '<circle cx="7.5" cy="12" r="4"/><circle cx="7.5" cy="12" r="1.4"/><path d="M11.5 12H21M17.5 12v3.5M20 12v2.5"/>',
   sun: '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
   moon: '<path d="M15.5 3.5A8.6 8.6 0 1 0 20.5 16 7 7 0 0 1 15.5 3.5z"/>',
@@ -392,8 +388,14 @@ function nodeOfCard(id) {
 
 /* ── 原型神殿 ── */
 const DOMAIN_KEYS = ['astral', 'mythos', 'psyche', 'logos', 'genesis', 'symbol'];
-// 六个节点在神殿里的位置（百分比，大屏）；小屏改成网格
+const MINOR_KEYS = ['astral', 'number', 'psyche', 'symbol'];
+const keysOf = (id) => (BY_ID[id].arcana === 'major' ? DOMAIN_KEYS : MINOR_KEYS);
+// 节点在神殿里的位置（百分比，大屏）；小屏改成网格。大牌六个，小牌四个（上下左右）
 const NODE_POS = { astral: [50, 7], mythos: [13, 31], psyche: [87, 31], logos: [13, 69], genesis: [87, 69], symbol: [50, 93] };
+const MINOR_POS = { astral: [50, 7], number: [13, 50], psyche: [87, 50], symbol: [50, 93] };
+const posOf = (id, k) => (BY_ID[id].arcana === 'major' ? NODE_POS : MINOR_POS)[k];
+// 小牌的「数字」节点在宫廷牌上叫「宫廷」
+const domLabel = (id, k) => TXT[en() ? 'en' : 'zh'].domains[k === 'number' && BY_ID[id].rank > 10 ? 'court' : k];
 const HALL = [900, 720];
 // 牌后的尖拱窗与星环
 function altarSVG() {
@@ -419,17 +421,21 @@ function altarSVG() {
 }
 function templeHTML() {
   const a = ARCH[state.card], c = BY_ID[state.card];
-  const i = MAJORS.indexOf(c);
+  const i = ORDER.indexOf(c), grp = groupOf(c.id), keys = keysOf(c.id);
+  if (!keys.includes(state.domain)) state.domain = 'astral';
   const T = TXT[en() ? 'en' : 'zh'];
   const [W, H] = HALL;
-  const lines = DOMAIN_KEYS.map((k) => {
-    const [x, y] = NODE_POS[k], X = (x / 100) * W, Y = (y / 100) * H, mx = X + (W / 2 - X) * 0.42, my = Y + (H / 2 - Y) * 0.42;
+  const lines = keys.map((k) => {
+    const [x, y] = posOf(c.id, k), X = (x / 100) * W, Y = (y / 100) * H, mx = X + (W / 2 - X) * 0.42, my = Y + (H / 2 - Y) * 0.42;
     return `<g class="cz-ray d-${k} ${state.domain === k ? 'on' : ''}" data-ray="${k}"><line x1="${f(X)}" y1="${f(Y)}" x2="${W / 2}" y2="${H / 2}"/>${star4(mx, my, 7)}</g>`;
   }).join('');
   return `
-    <div class="cz-temple">
+    <div class="cz-temple ${c.arcana}">
+      <nav class="cz-groups" aria-label="${tx('pickCard')}">
+        ${GROUPS.map((g) => `<button type="button" class="${g === grp ? 'on' : ''} ${g.cards.some((x) => state.focus.has(x.id)) ? 'focus' : ''}" data-group="${g.key}" aria-pressed="${g === grp}">${esc(g.key === 'major' ? T.major : T.suit[g.key])}</button>`).join('')}
+      </nav>
       <nav class="cz-strip" aria-label="${tx('pickCard')}">
-        ${MAJORS.map((m) => `<button type="button" class="cz-pick ${m.id === state.card ? 'on' : ''} ${state.focus.has(m.id) ? 'focus' : ''}" data-pick="${m.id}" aria-label="${esc(cardName(m.id))}" ${m.id === state.card ? 'aria-current="true"' : ''}>${thumb(m.id)}<small>${m.num}</small></button>`).join('')}
+        ${grp.cards.map((m) => `<button type="button" class="cz-pick ${m.id === state.card ? 'on' : ''} ${state.focus.has(m.id) ? 'focus' : ''}" data-pick="${m.id}" aria-label="${esc(cardName(m.id))}" ${m.id === state.card ? 'aria-current="true"' : ''}>${thumb(m.id)}<small>${shortNum(m)}</small></button>`).join('')}
       </nav>
       <div class="cz-hall">
         <svg class="cz-rays" viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs>${SVG_DEFS}</defs>${lines}</svg>
@@ -437,12 +443,12 @@ function templeHTML() {
           ${altarSVG()}
           <button type="button" class="cz-step prev" data-step="-1" aria-label="${tx('prev')}" ${i === 0 ? 'disabled' : ''}>‹</button>
           <button type="button" class="cz-big" data-card="${state.card}" aria-label="${tx('viewCard')}">${thumb(state.card)}</button>
-          <button type="button" class="cz-step next" data-step="1" aria-label="${tx('next')}" ${i === MAJORS.length - 1 ? 'disabled' : ''}>›</button>
+          <button type="button" class="cz-step next" data-step="1" aria-label="${tx('next')}" ${i === ORDER.length - 1 ? 'disabled' : ''}>›</button>
         </div>
-        ${DOMAIN_KEYS.map((k) => {
-          const d = a.domains[k], [x, y] = NODE_POS[k];
+        ${keys.map((k) => {
+          const d = a.domains[k], [x, y] = posOf(c.id, k);
           return `<button type="button" class="cz-dom d-${k} ${state.domain === k ? 'on' : ''}" style="--x:${x}%;--y:${y}%" data-domain="${k}" aria-pressed="${state.domain === k}">
-            <span class="cz-medal">${icon(k)}</span><span class="cz-dk">${T.domains[k]}</span><b>${esc(L(d.title))}</b></button>`;
+            <span class="cz-medal">${icon(k)}</span><span class="cz-dk">${domLabel(c.id, k)}</span><b>${esc(L(d.title))}</b></button>`;
         }).join('')}
       </div>
       <div class="cz-title">
@@ -494,8 +500,8 @@ function setCard(id, dir = 0) {
   }
 }
 function step(d) {
-  const i = MAJORS.findIndex((m) => m.id === state.card) + d;
-  if (i >= 0 && i < MAJORS.length) setCard(MAJORS[i].id, d);
+  const i = ORDER.findIndex((m) => m.id === state.card) + d;
+  if (i >= 0 && i < ORDER.length) setCard(ORDER[i].id, d);
 }
 
 function switchView(view, opts = {}) {
@@ -520,7 +526,14 @@ function onClick(e) {
   const n = t.closest('[data-type]'); if (n) return select(n.dataset.type, n.dataset.key);
   const go = t.closest('[data-temple]'); if (go) { deps?.audio?.click(); return switchView('temple', { card: go.dataset.temple }); }
   const ta = t.closest('[data-toastro]'); if (ta) { deps?.audio?.click(); return switchView('astro', { sel: nodeOfCard(ta.dataset.toastro) }); }
-  const pk = t.closest('[data-pick]'); if (pk) { const a = MAJORS.findIndex((m) => m.id === state.card), b = MAJORS.findIndex((m) => m.id === pk.dataset.pick); return setCard(pk.dataset.pick, Math.sign(b - a)); }
+  const pk = t.closest('[data-pick]'); if (pk) { const a = ORDER.findIndex((m) => m.id === state.card), b = ORDER.findIndex((m) => m.id === pk.dataset.pick); return setCard(pk.dataset.pick, Math.sign(b - a)); }
+  const gp = t.closest('[data-group]');
+  if (gp) {
+    const g = GROUPS.find((x) => x.key === gp.dataset.group);
+    if (g === groupOf(state.card)) return;
+    const to = g.cards.find((x) => state.focus.has(x.id)) || g.cards[0];
+    return setCard(to.id, Math.sign(ORDER.indexOf(to) - ORDER.findIndex((m) => m.id === state.card)));
+  }
   const sp = t.closest('[data-step]'); if (sp) return step(+sp.dataset.step);
   const dm = t.closest('[data-domain]');
   if (dm) {

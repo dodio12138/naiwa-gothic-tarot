@@ -119,11 +119,12 @@ export function makeGraph(ctx) {
     if (c.arcana === 'minor' && c.rank > 10) edge(c.id, `rank:${c.rank}`, 'structure', () => rl('rank'), () => rl('rankOf'));
   }
   for (let n = 1; n <= 10; n++) edge(majors[n].id, `num:${n}`, 'structure', () => rl('num'), () => rl('numOf'));
-  // 大牌的五个知识节点
-  for (const c of majors) {
+  // 知识节点：大牌五个（神话 / 心理 / 哲学 / 规律 / 符号），小牌两个（心理 / 符号）；
+  // 天体与数字节点已由传统对应、结构边表示，不再重复
+  for (const c of RAW) {
     const a = ARCH[c.id];
     if (!a) continue;
-    for (const k of DOMAINS) {
+    for (const k of c.arcana === 'major' ? DOMAINS : ['psyche', 'symbol']) {
       const d = a.domains[k];
       const id = `concept:${c.id}:${k}`;
       node({ id, type: 'concept', domain: k, kind: d.kind, owner: c.id, d, name: () => L(d.title), sort: 600 + DOMAINS.indexOf(k) });

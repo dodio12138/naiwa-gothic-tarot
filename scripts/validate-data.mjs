@@ -87,20 +87,23 @@ for (const need of ['daily', 'one', 'three', 'five']) if (!sIds.has(need)) err(`
 
 /* ── 原型神殿 ── */
 const { archetypes } = read('data/archetypes.json');
-const majors = cards.filter((c) => c.arcana === 'major').map((c) => c.id);
 const aCards = new Set(), aIds = new Set();
+const byId = Object.fromEntries(cards.map((c) => [c.id, c]));
 for (const a of archetypes) {
   const w = a.id || '(无 ID)';
   if (!/^arc_[a-z_]+$/.test(a.id || '')) err(`${w}：原型 ID 应为 arc_ 加小写英文`);
   if (aIds.has(a.id)) err(`${w}：原型 ID 重复`);
   aIds.add(a.id);
-  if (!majors.includes(a.card)) err(`${w}：card ${a.card} 不是大牌`);
+  if (!byId[a.card]) err(`${w}：card ${a.card} 不存在`);
   if (aCards.has(a.card)) err(`${w}：${a.card} 有两条原型`);
   aCards.add(a.card);
   zhen(a.name, `${w}.name`); zhen(a.drive, `${w}.drive`);
   for (const k of ['light', 'shadow']) if (!a[k]?.zh?.length || a[k].zh.length !== a[k].en?.length) err(`${w}.${k}：中英文数量不一致或为空`);
   for (const k of ['lack', 'balance', 'excess', 'blocked']) zhen(a.states?.[k], `${w}.states.${k}`);
-  const KIND = { astral: 'traditional', mythos: 'analogy', psyche: 'analogy', logos: 'analogy', genesis: 'analogy', symbol: 'image' };
+  const KIND = byId[a.card]?.arcana === 'minor'
+    ? { astral: 'traditional', number: 'structure', psyche: 'analogy', symbol: 'image' }
+    : { astral: 'traditional', mythos: 'analogy', psyche: 'analogy', logos: 'analogy', genesis: 'analogy', symbol: 'image' };
+  for (const k of Object.keys(a.domains || {})) if (!KIND[k]) err(`${w}.domains.${k}：多余的节点`);
   for (const [k, kind] of Object.entries(KIND)) {
     const d = a.domains?.[k];
     if (!d) { err(`${w}.domains.${k}：缺少`); continue; }
@@ -108,7 +111,7 @@ for (const a of archetypes) {
     zhen(d.title, `${w}.domains.${k}.title`); zhen(d.text, `${w}.domains.${k}.text`);
   }
 }
-for (const id of majors) if (!aCards.has(id)) err(`${id}：缺少原型`);
+for (const c of cards) if (!aCards.has(c.id)) err(`${c.id}：缺少原型`);
 const decans = new Set();
 for (const c of cards.filter((x) => x.arcana === 'minor' && x.rank >= 2 && x.rank <= 10)) {
   const m = c.astro?.zh?.match(/^(白羊|金牛|双子|巨蟹|狮子|处女|天秤|天蝎|射手|摩羯|水瓶|双鱼)座第([一二三])旬 · (太阳|月亮|水星|金星|火星|木星|土星)（/);
