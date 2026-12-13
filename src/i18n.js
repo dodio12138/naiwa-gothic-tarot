@@ -70,7 +70,7 @@ const UI = {
   en: {
     pageTitle: 'Naiwa · Night Tarot',
     titleSmall: 'Naiwa', titleBig: 'Night Tarot',
-    lede: 'A forever-expressionless, pear-shaped yellow creature<br />wanders a solemn, gloomy and ornate gothic tarot world.',
+    lede: 'A forever-expressionless, pear-shaped yellow creature <br />wanders a solemn, gloomy and ornate gothic tarot world.',
     question: 'Silently ask your question… (optional)',
     autoToggle: 'One-click reading · auto draw & reveal',
     revealAll: 'Reveal all', restart: 'Draw again', skip: 'Skip ››', again: 'Draw again',

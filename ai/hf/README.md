@@ -18,9 +18,50 @@ tags:
 
 # 奶蛙 · Naiwa — Qwen3-1.7B 塔罗解读小模型（v4-dpo2，GGUF Q8_0）
 
-「奶蛙」是网站 [奶蛙 · 暗夜塔罗](https://dodio12138.github.io/naiwa-gothic-tarot/) 里陪你看牌的角色：一只面无表情、温和、话不多的黄色梨形小生物。这个模型是在 [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) 上用 LoRA 做监督训练、再做两轮偏好训练（DPO）得到的，合并后导出为 GGUF（Q8_0，约 1.8 GB），能在普通笔记本上用 Ollama 或 llama.cpp 本地运行。
+![奶蛙 · 暗夜塔罗 首页](images/zh-home.jpg)
+
+> 一只始终面无表情的黄色梨形怪物，穿行于庄严、阴郁、华丽的哥特塔罗世界。
+
+这是 [奶蛙 · 暗夜塔罗](https://dodio12138.github.io/naiwa-gothic-tarot/) 的「奶蛙」说话用的小模型。你抽完牌，奶蛙按牌面上看得见的意象，克制、简短地陪你看一看：不预言，不说教，不替你做决定，偶尔留一句低语。
+
+- **底座**：[Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B)，LoRA 监督训练 + 两轮偏好训练（DPO），合并后导出 GGUF（Q8_0，约 1.8 GB）。
+- **能在哪跑**：普通笔记本上的 Ollama 或 llama.cpp，不联网。
+- **会做什么**：78 张牌的逐张解读、带一个问题的解读、只讲牌义、知识问答、寓言、低语、压缩成一句，以及多轮里的展开、换角度、被反驳时收回。
+- **只会简体中文。**
+- 网站上线的牌义和低语都是预先写好的，**网站目前没有接入这个模型**；它是给想在本地让奶蛙多聊几句的人准备的。
 
 > English summary at the bottom.
+
+## 奶蛙是谁
+
+鲜黄色、梨形、没有脖子，凸出的绿眼睛，一字嘴，三根手指，表情永远淡定。暗夜塔罗的 78 张牌，每一张的主角都是它：环境、服装、道具暗黑而庄严，它本身明亮、呆萌、沉静，整套视觉就靠这个反差。
+
+![78 张牌面](images/naiwa-78-cards.jpg)
+
+「奶蛙」本是网络迷因（Milky Frog，品牌方为北京奶蛙科技）。品牌方对非商业二创持开放态度；本项目是**免费、非商业的二创**，牌面与角色形象不随本模型的许可发布。
+
+## 网站截图
+
+| 抽三张牌 | 牌义详情 |
+|---|---|
+| ![三张牌解读](images/zh-reading.jpg) | ![愚者牌义](images/zh-card.jpg) |
+| **拨动牌河选牌** | **原型神殿** |
+| ![牌河](images/zh-river.jpg) | ![原型神殿](images/zh-temple.jpg) |
+| **真实天空：此刻日月五星落在哪一旬** | **手机** |
+| ![真实天空](images/zh-sky.jpg) | ![手机版](images/zh-mobile.jpg) |
+
+<details>
+<summary>English screenshots</summary>
+
+| Three-card reading | Card details |
+|---|---|
+| ![Three-card reading](images/en-reading.jpg) | ![Card details](images/en-card.jpg) |
+| **Temple of Archetypes** | **Real Sky** |
+| ![Temple of Archetypes](images/en-temple.jpg) | ![Real Sky](images/en-sky.jpg) |
+| **Mobile** | |
+| ![Mobile](images/en-mobile.jpg) | |
+
+</details>
 
 ## 先读这个：它不是通用聊天模型
 
@@ -114,20 +155,24 @@ python3 ai/runtime/cli.py three major_16:r:past major_17:u:present major_18:u:fu
 ## 许可
 
 - 模型权重以 **Apache-2.0** 发布，与底座 Qwen3-1.7B 一致。
-- 网站的牌面图像、角色形象不在本仓库，也不随本许可发布。
+- `images/` 里的截图和牌面只用于展示，牌面与角色形象**不**随 Apache-2.0 发布。
 
 ---
 
 ## English summary
 
-**Naiwa** is the deadpan, gentle, pear-shaped yellow companion of the [Naiwa Gothic Tarot](https://dodio12138.github.io/naiwa-gothic-tarot/) website. This is Qwen3-1.7B fine-tuned with LoRA SFT plus two rounds of DPO, merged and exported as a Q8_0 GGUF (~1.8 GB) for local use with Ollama or llama.cpp.
+![Naiwa Night Tarot](images/en-home.jpg)
+
+> A forever-expressionless, pear-shaped yellow creature wanders a solemn, gloomy and ornate gothic tarot world.
+
+**Naiwa** is the deadpan, gentle, pear-shaped yellow companion of the [Naiwa Gothic Tarot](https://dodio12138.github.io/naiwa-gothic-tarot/) website. It stars in all 78 cards of the deck. The website itself serves pre-written meanings and whispers and does not call this model; the model is for people who want Naiwa to talk through a reading locally. This is Qwen3-1.7B fine-tuned with LoRA SFT plus two rounds of DPO, merged and exported as a Q8_0 GGUF (~1.8 GB) for local use with Ollama or llama.cpp.
 
 - **Chinese only, and prompt-format dependent.** It was trained on prompts assembled by the project's runtime ([`ai/runtime/engine.py`](https://github.com/dodio12138/naiwa-gothic-tarot/blob/main/ai/runtime/engine.py)); free-form chat works poorly.
 - **Safety handling lives outside the model.** In the full runtime, crisis signals, grief and ending a session get fixed, program-written replies, and outputs are checked for banned phrasing. Used on its own, the model has none of that.
 - For entertainment and self-reflection only: no predictions, no diagnosis, no decisions for the user, no claims about what other people think.
 - **Quick start:** put `Modelfile` next to the GGUF, run `ollama create naiwa -f Modelfile`, and call it with thinking disabled (`"think": false`).
 - **Training data** was mostly written by Claude (Anthropic) from the project's knowledge base and rules, then reviewed by separate model passes and checked by rules. Card knowledge draws on the site's original meanings, Waite's 1911 *Pictorial Key to the Tarot* (public domain) and Golden Dawn correspondences.
-- **License:** weights under Apache-2.0, like the base model. The site's card art and character design are not included.
+- **License:** weights under Apache-2.0, like the base model. "Naiwa" (奶蛙, Milky Frog) began as an internet meme whose brand owner welcomes non-commercial fan work; this is a free, non-commercial fan project. The card art, character design and screenshots in `images/` are shown for illustration only and are not covered by the Apache-2.0 license.
 
 ## 文件 / Files
 
@@ -135,3 +180,4 @@ python3 ai/runtime/cli.py three major_16:r:past major_17:u:present major_18:u:fu
 |---|---|
 | `naiwa-qwen3-1.7b-v4-dpo2.q8_0.gguf` | 模型（Q8_0），SHA-256 `49bafcf2b3ef0637858f1c03f39235dbf8b4c858d2b3f500a93f4e46ac1b8c79` |
 | `Modelfile` | Ollama 配置：对话模板、系统提示词、参数 |
+| `images/` | 网站截图（中 / 英）与 78 张牌面拼图，仅作展示 |
