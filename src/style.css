@@ -353,6 +353,10 @@ body.is-intro .brand { opacity: 0; pointer-events: none; }   /* 首页已有标�
 .card.in-fan { cursor: pointer; }
 .card.hot .aura { opacity: .85; transition: opacity .25s; }   /* 高亮只改已模糊光晕的透明度，不重绘阴影 */
 body.picking { touch-action: none; }                       /* 选牌时手指滑动不触发页面手势 */
+/* 拨动牌河时，触控板横扫不触发浏览器的前进 / 后退 */
+html:has(body.picking), body.picking { overscroll-behavior-x: none; }
+body.picking .card.in-fan { cursor: grab; }
+body.picking .card.in-fan.hot { cursor: pointer; }
 .card.chosen .lift { transform: translateY(-18%); }
 .card.chosen .face { box-shadow: 0 26px 50px rgba(0,0,0,.6), 0 0 60px var(--glow); }
 .card.revealable { cursor: pointer; }

@@ -432,38 +432,36 @@ function deckScale() {
   return clamp(Math.min(W * 0.17, H * 0.16), 96, 170) / DECK;
 }
 
-function fanGeom(n) {
+// 牌河：所有牌排成一条比屏幕宽的长河，左右拨动时流过；正中那张抬起放大，点它就选中。
+// 不管桌上摆多少张，每张露出的宽度都一样（旧的扇形在 78 张时每张只剩一条边）。
+// d = 牌序号 - 当前偏移（RIV.off），d = 0 是正中那张
+function riverGeom() {
   const { W, H, mobile } = vp();
-  const fw = mobile ? clamp(W * 0.19, 60, 92) : clamp(Math.min(W * 0.075, H * 0.13), 52, 108);
+  const fw = mobile ? clamp(W * 0.19, 62, 88) : clamp(Math.min(W * 0.078, H * 0.14), 64, 116);
   const fh = fw * 1.5;
-  // 扇形总张角固定，每张牌的角度间隔按张数均分；牌多时桌面版张得更开一些
-  const full = mobile ? 76 : (n > 30 ? 82 : 63);
-  const step = full / Math.max(n - 1, 1);
-  const targetW = Math.min(W * (mobile ? 0.86 : 0.92) - fw, 1150);
-  const R = targetW / (2 * Math.sin(rad(full / 2)));
-  const sag = R * (1 - Math.cos(rad(full / 2)));
-  const pad = (mobile ? Math.max(48, H * 0.08) : 40) + INSET.b;
-  // 两端的牌斜着垂下来：横屏手机、矮窗口时要保证最外侧的牌角也留在屏幕里
-  const half = rad(full / 2);
-  const edgeExt = (fh / 2) * Math.cos(half) + (fw / 2) * Math.sin(half);
-  const centerY = Math.min(H - fh * 0.5 - pad - sag * 0.55, H - 10 - INSET.b - sag - edgeExt);
-  const cy = centerY + R;
-  const spread = step * (n - 1);
-  const angle = (i) => -spread / 2 + step * i;
-  const posAt = (aDeg, lift = 0, k = 1) => {
-    const a = rad(aDeg), r = R + lift;
-    return { x: W / 2 + r * Math.sin(a), y: cy - r * Math.cos(a), rotation: aDeg, scale: (fw / DECK) * k };
+  const sp = fw * (mobile ? 0.3 : 0.44);   // 相邻两张的中心距：电脑上每张露出约一半，手机上窄一些、多看到几张
+  const gap = fw * (mobile ? 0.8 : 0.9);    // 正中那张两侧额外让出的宽度（放大后不被邻牌压住）
+  const lift = fh * 0.26;
+  const sink = fh * 0.2;                    // 河的两端往下沉，像一道弧
+  // 两端的牌下沉又斜着，最低点也要留在屏幕里
+  const y0 = H - (mobile ? Math.max(30, H * 0.035) : 30) - INSET.b - fh / 2 - sink - fh * 0.06;
+  const half = W / 2;
+  const xAt = (d) => half + sp * d + gap * Math.tanh(d / 1.1);
+  const posAt = (d) => {
+    const x = xAt(d), u = (x - half) / half;   // 屏幕左右边缘为 ±1
+    const e = Math.exp((-d * d) / 0.8);        // 越靠近正中越接近 1
+    return {
+      x, y: y0 + u * u * sink - lift * e, rotation: u * 8,
+      scale: (fw / DECK) * (1 + 0.14 * e),
+      opacity: clamp((1.06 - Math.abs(u)) / 0.2, 0, 1),   // 两端淡出
+    };
   };
-  return {
-    top: centerY - fh * 0.5 - fh * 0.16,
-    cx: W / 2, cy, R, fw, fh, step, angle, posAt,
-    pos: (i) => posAt(angle(i)),
-  };
+  return { fw, fh, sp, top: y0 - fh / 2 - lift, bottom: H, posAt, xAt };
 }
 
 function pickSlotGeom(n) {
   const { W, mobile } = vp();
-  const f = fanGeom(22);
+  const f = riverGeom();
   const y0 = (mobile ? 62 : 80) + INSET.t;
   const y1 = f.top - (mobile ? 30 : 46);
   const availH = Math.max(80, y1 - y0);
@@ -585,7 +583,7 @@ async function autoPick() {
     const rest = S.cards.filter((c) => c.slot < 0);
     const idx = Math.floor(rand() * rest.length);
     setHot(idx);
-    await wait(CFG.calm ? 160 : 340);
+    await wait(CFG.calm ? 420 : 640);
     if (S.phase !== 'pick') break;
     pick(rest[idx]);
   }
@@ -722,13 +720,16 @@ function renderSlotLabel(slot) {
 function fanOut() {
   const cards = S.cards.slice().sort((a, b) => gsap.getProperty(a.el, 'zIndex') - gsap.getProperty(b.el, 'zIndex'));
   S.cards = cards;
-  const f = fanGeom(cards.length);
+  const f = riverGeom();
   const tl = gsap.timeline();
   tl.add(() => audio.fan(), 0);
+  // 从偏右几张的位置铺开，随后缓缓流回正中，让人一眼看出这条河是能拨动的
+  const mid = Math.floor((cards.length - 1) / 2);
+  RIV.off = S.auto || reduced ? mid : Math.min(cards.length - 1, mid + 5);
   cards.forEach((c, i) => {
     c.fan = i;
-    gsap.set(c.el, { zIndex: 10 + i });
-    tl.to(c.el, { ...f.pos(i), duration: 1.0, ease: 'expo.out' }, Math.abs(i - (cards.length - 1) / 2) * 0.02);
+    gsap.set(c.el, { zIndex: riverZ(i - RIV.off) });
+    tl.to(c.el, { ...f.posAt(i - RIV.off), duration: 1.0, ease: 'expo.out' }, Math.min(Math.abs(i - RIV.off), 14) * 0.03);
   });
   tl.fromTo(S.slots.map((s) => s.el), { opacity: 0, scale: 0.9 }, {
     opacity: 1, scale: 1, duration: 0.8, ease: 'expo.out', stagger: 0.08,
@@ -742,105 +743,155 @@ function fanOut() {
   return tl;
 }
 
-/* ════════ 磁吸选牌 ════════
-   按指针相对扇形圆心的角度直接算出最近的牌（不靠重叠的 DOM 命中，切换稳定），
-   高亮牌沿半径抬起放大、两侧像 Dock 一样让开；位置由 quickTo 实时跟随。 */
-const FAN = { hot: -1, ready: false, pressed: false, mx: -1, my: -1, mouse: false };
+/* ════════ 牌河选牌 ════════
+   拖动 / 滑动 / 滚轮 / ←→ 键让牌河流动，松手带惯性并停在整张上；正中那张抬起，
+   点它（或按回车）选中；点别的牌，那张会先流到正中。位置由 quickTo 实时跟随。 */
+const RIV = { off: 0, ready: false, drag: null, tw: null, wheelT: 0, mouse: false };
+const FAN = RIV;   // 旧名字：重新开始时会重置
 const fanRest = () => S.cards.filter((c) => c.slot < 0);
+const riverZ = (d) => 250 - Math.min(240, Math.round(Math.abs(d) * 3));   // 越靠近正中越在上；选中飞走的牌在 300 以上
+const riverHot = () => clamp(Math.round(RIV.off), 0, Math.max(0, fanRest().length - 1));
 
 function fanApply() {
   const rest = fanRest();
   if (!rest.length) return;
-  const f = fanGeom(rest.length);
-  const h = FAN.hot;
+  const f = riverGeom();
+  const hot = riverHot();
   rest.forEach((c, i) => {
     c.fan = i;
-    let a = f.angle(i), lift = 0, k = 1;
-    if (h >= 0) {
-      const d = i - h;
-      if (d === 0) { lift = f.fh * 0.36; k = 1.04; }
-      else a += Math.sign(d) * f.step * 0.22;   // 两侧只让出一小块
-    }
-    const p = f.posAt(a, lift, k);
-    if (c.q) { c.q.x(p.x); c.q.y(p.y); c.q.r(p.rotation); c.q.s(p.scale); }
+    const d = i - RIV.off;
+    const p = f.posAt(d);
+    if (c.q) { c.q.x(p.x); c.q.y(p.y); c.q.r(p.rotation); c.q.s(p.scale); c.q.o(p.opacity); }
     else gsap.to(c.el, { ...p, duration: 0.5, ease: 'power3.out', overwrite: 'auto' });
-    c.el.classList.toggle('hot', i === h);
-    c.el.style.zIndex = 10 + i;   // 叠放层级保持不变
+    c.el.classList.toggle('hot', RIV.ready && i === hot && Math.abs(d) < 0.35);
+    c.el.style.zIndex = riverZ(d);
+    c.el.style.pointerEvents = p.opacity < 0.05 ? 'none' : '';
   });
 }
-function setHot(i) {
-  if (i === FAN.hot) return;
-  FAN.hot = i;
-  if (i >= 0) audio.hover(i);
-  fanApply();
+// 流到第 i 张（带缓动）；没有选中动作，只是让它停在正中
+function riverTo(i, dur = 0.55) {
+  const n = fanRest().length;
+  if (!n) return;
+  const to = clamp(Math.round(i), 0, n - 1);
+  const prev = riverHot();
+  RIV.tw?.kill();
+  RIV.tw = gsap.to(RIV, {
+    off: to, duration: reduced ? Math.min(dur, 0.25) : dur, ease: 'power3.out', onUpdate: fanApply,
+    onComplete() { RIV.tw = null; fanApply(); },
+  });
+  if (to !== prev) audio.hover(to);
 }
+const setHot = (i) => riverTo(i);   // 一键抽牌用
 function fanReady(on) {
-  FAN.ready = on;
-  FAN.hot = -1;
-  FAN.pressed = false;
+  RIV.ready = on;
+  RIV.drag = null;
+  RIV.tw?.kill(); RIV.tw = null;
   document.body.classList.toggle('picking', on);
   for (const c of fanRest()) {
     if (on) {
-      const o = { duration: 0.38, ease: 'power3' };
-      c.q = { x: gsap.quickTo(c.el, 'x', o), y: gsap.quickTo(c.el, 'y', o), r: gsap.quickTo(c.el, 'rotation', o), s: gsap.quickTo(c.el, 'scale', o) };
+      const o = { duration: 0.32, ease: 'power3' };
+      c.q = { x: gsap.quickTo(c.el, 'x', o), y: gsap.quickTo(c.el, 'y', o), r: gsap.quickTo(c.el, 'rotation', o), s: gsap.quickTo(c.el, 'scale', o), o: gsap.quickTo(c.el, 'opacity', o) };
     } else if (c.q) {
-      gsap.killTweensOf(c.el, 'x,y,rotation,scale');
+      gsap.killTweensOf(c.el, 'x,y,rotation,scale,opacity');
       c.q = null;
       c.el.classList.remove('hot');
     }
   }
+  if (on) {
+    fanApply();
+    const mid = Math.floor((fanRest().length - 1) / 2);
+    if (!S.auto && Math.round(RIV.off) !== mid) riverTo(mid, 1.6);
+  }
 }
-// 指针 → 牌序号；带迟滞，避免在两张牌交界处来回跳
+// 指针下是哪张牌（按 x 找最近的一张；不在牌河那一带就返回 -1）
 function fanIndexAt(px, py) {
   const rest = fanRest();
   if (!rest.length) return -1;
-  const f = fanGeom(rest.length);
-  const dx = px - f.cx, dy = f.cy - py;
-  const r = Math.hypot(dx, dy);
-  if (r < f.R - f.fh * 0.8 || r > f.R + f.fh * 1.2) return -1;   // 上沿放宽，抬高后的牌顶部也算在内
-  const th = deg(Math.atan2(dx, dy));
-  const a0 = f.angle(0), a1 = f.angle(rest.length - 1);
-  if (th < a0 - f.step * 1.6 || th > a1 + f.step * 1.6) return -1;
-  if (FAN.hot >= 0 && FAN.hot < rest.length && Math.abs(th - f.angle(FAN.hot)) < f.step * 0.7) return FAN.hot;
-  return clamp(Math.round((th - a0) / f.step), 0, rest.length - 1);
+  const f = riverGeom();
+  if (py < f.top - 10) return -1;
+  let best = -1, bd = Infinity;
+  const lo = Math.max(0, Math.floor(RIV.off) - 30), hi = Math.min(rest.length - 1, Math.ceil(RIV.off) + 30);
+  for (let i = lo; i <= hi; i++) {
+    const dist = Math.abs(f.xAt(i - RIV.off) - px);
+    if (dist < bd) { bd = dist; best = i; }
+  }
+  return bd < f.fw * 0.75 ? best : -1;
 }
-const fanActive = () => S.phase === 'pick' && FAN.ready && !S.auto && S.picked.length < S.slots.length;
-addEventListener('pointermove', (e) => {
-  FAN.mx = e.clientX; FAN.my = e.clientY; FAN.mouse = e.pointerType === 'mouse';
-  if (!fanActive()) return;
-  if (e.pointerType === 'mouse' || FAN.pressed) setHot(fanIndexAt(e.clientX, e.clientY));
-}, { passive: true });
+const fanActive = () => S.phase === 'pick' && RIV.ready && !S.auto && S.picked.length < S.slots.length;
+const inRiverBand = (e) => e.clientY >= riverGeom().top - 24 && !e.target.closest?.('button, a, input, textarea, .reading, .modal, .settings, .naiwa');
+
 addEventListener('pointerdown', (e) => {
-  if (!fanActive() || e.button > 0) return;
-  const i = fanIndexAt(e.clientX, e.clientY);
-  if (i < 0) return;
-  FAN.pressed = true;
-  setHot(i);
+  if (!fanActive() || e.button > 0 || !inRiverBand(e)) return;
+  RIV.tw?.kill(); RIV.tw = null;
+  RIV.mouse = e.pointerType === 'mouse';
+  RIV.drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, off0: RIV.off, moved: false, hist: [[e.clientX, performance.now()]] };
 });
-addEventListener('pointerup', () => {
-  if (!FAN.pressed) return;
-  FAN.pressed = false;
-  if (fanActive() && FAN.hot >= 0) pick(fanRest()[FAN.hot]);
+addEventListener('pointermove', (e) => {
+  const g = RIV.drag;
+  if (!g || e.pointerId !== g.id || !fanActive()) return;
+  const dx = e.clientX - g.x0;
+  if (!g.moved && Math.abs(dx) < 7) return;
+  g.moved = true;
+  const n = fanRest().length;
+  const prev = riverHot();
+  // 拉过两头时有阻尼
+  let off = g.off0 - dx / riverGeom().sp;
+  if (off < 0) off *= 0.35; else if (off > n - 1) off = n - 1 + (off - (n - 1)) * 0.35;
+  RIV.off = off;
+  g.hist.push([e.clientX, performance.now()]);
+  if (g.hist.length > 6) g.hist.shift();
+  fanApply();
+  if (riverHot() !== prev) audio.hover(riverHot());
+}, { passive: true });
+addEventListener('pointerup', (e) => {
+  const g = RIV.drag;
+  if (!g || e.pointerId !== g.id) return;
+  RIV.drag = null;
+  if (!fanActive()) return;
+  if (!g.moved) {
+    // 轻点：点正中那张就选它，点别的就先让它流到正中
+    const i = fanIndexAt(e.clientX, e.clientY);
+    if (i < 0) return;
+    if (i === riverHot() && Math.abs(RIV.off - i) < 0.35) pick(fanRest()[i]);
+    else riverTo(i);
+    return;
+  }
+  // 松手：按最后几帧的速度带一点惯性，停在整张上
+  const [x1, t1] = g.hist[g.hist.length - 1], [x0, t0] = g.hist[0];
+  const v = t1 - t0 > 0 ? -((x1 - x0) / (t1 - t0)) * 1000 / riverGeom().sp : 0;   // 张 / 秒
+  const fling = clamp(v * 0.28, -18, 18);
+  riverTo(RIV.off + fling, clamp(0.45 + Math.abs(fling) * 0.06, 0.45, 1.3));
 });
-addEventListener('pointercancel', () => { FAN.pressed = false; });
-document.addEventListener('pointerleave', () => { if (fanActive() && !FAN.pressed) setHot(-1); });
+addEventListener('pointercancel', () => { if (RIV.drag) { RIV.drag = null; riverTo(RIV.off); } });
+addEventListener('wheel', (e) => {
+  if (!fanActive()) return;
+  const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+  if (!d) return;
+  RIV.tw?.kill(); RIV.tw = null;
+  const n = fanRest().length;
+  const prev = riverHot();
+  RIV.off = clamp(RIV.off + (d * (e.deltaMode === 1 ? 16 : 1)) / (riverGeom().sp * 2.2), 0, n - 1);
+  fanApply();
+  if (riverHot() !== prev) audio.hover(riverHot());
+  clearTimeout(RIV.wheelT);
+  RIV.wheelT = setTimeout(() => riverTo(RIV.off, 0.35), 140);
+}, { passive: true });
 addEventListener('keydown', (e) => {
   if (!fanActive()) return;
-  const n = fanRest().length;
   if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
     e.preventDefault();
-    const base = FAN.hot < 0 ? Math.floor(n / 2) : FAN.hot + (e.key === 'ArrowLeft' ? -1 : 1);
-    setHot(clamp(base, 0, n - 1));
-  } else if ((e.key === 'Enter' || e.key === ' ') && FAN.hot >= 0 && document.activeElement?.tagName !== 'INPUT') {
+    riverTo(riverHot() + (e.key === 'ArrowLeft' ? -1 : 1), 0.4);
+  } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement?.tagName !== 'INPUT') {
     e.preventDefault();
-    pick(fanRest()[FAN.hot]);
+    pick(fanRest()[riverHot()]);
   }
 });
 
 function updatePickHint() {
   hintBy(() => {
     const left = S.slots.length - S.picked.length;
-    return left > 0 ? t('hPick')(left, posName(S.picked.length)) : t('hPicked');
+    if (!left) return t('hPicked');
+    return S.auto ? t('hAutoPick') : t('hPick')(left, posName(S.picked.length));
   });
 }
 
@@ -861,7 +912,9 @@ function setFace(card, data) {
 function pick(c) {
   if (S.picked.length >= S.slots.length) return;
   c.el.classList.remove('in-fan', 'chosen', 'hot');   // 清掉高亮抬起，否则落位后整张牌会高出牌位
-  if (c.q) { gsap.killTweensOf(c.el, 'x,y,rotation,scale'); c.q = null; }
+  if (c.q) { gsap.killTweensOf(c.el, 'x,y,rotation,scale,opacity'); c.q = null; }
+  gsap.set(c.el, { opacity: 1 });
+  c.el.style.pointerEvents = '';
   c.slot = S.picked.length;
   S.picked.push(c);
   if (S.fate) {
@@ -879,9 +932,9 @@ function pick(c) {
   c.wi = Math.floor(rand() * 4);   // 低语也在此时定下，刷新恢复后保持同一句
   setFace(c, c.data);   // 牌面只给选中的牌生成：没选中的牌永远不会翻开，省掉它们的正面图层
 
-  // 余下的牌合拢；鼠标不动也立刻按当前位置找到下一张最近的牌
-  FAN.hot = -1;
-  if (FAN.mouse && fanActive()) FAN.hot = fanIndexAt(FAN.mx, FAN.my);
+  // 余下的牌合拢：后面的牌往前补一位，下一张正好流到正中
+  RIV.tw?.kill(); RIV.tw = null;
+  RIV.off = clamp(Math.round(RIV.off), 0, Math.max(0, fanRest().length - 1));
   fanApply();
 
   // 飞向牌位（x/y 不同缓动 → 弧线轨迹）
@@ -916,6 +969,7 @@ async function afterPick() {
   fanReady(false);
   const rest = S.cards.filter((c) => c.slot < 0);
   rest.forEach((c) => c.el.classList.remove('in-fan'));
+  gsap.to(rest.filter((c) => +gsap.getProperty(c.el, 'opacity') < 1).map((c) => c.el), { opacity: 1, duration: 0.3 });
   const { W, H } = vp();
   audio.gather();
   if (!S.replay) sayStage('gather');
@@ -1621,7 +1675,7 @@ async function restart() {
   clearSession();
   renderHomeExtras();
   setSkipping(false);
-  FAN.ready = false; FAN.hot = -1; FAN.pressed = false;
+  RIV.ready = false; RIV.drag = null; RIV.tw?.kill(); RIV.tw = null;
   document.body.classList.remove('picking');
   placeSigil(1);
   $('#question').value = '';

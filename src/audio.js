@@ -125,7 +125,7 @@ export function createAudio() {
     });
   }
 
-  /* ── 环境底噪：低沉的五度长音 + 风声 ── */
+  /* ── 环境底噪：柔和的五度长音（正弦，不叠跑调的锯齿波、不扫共振滤波，免得嗡嗡打架）+ 很轻的风声 ── */
   function startAmbient() {
     if (ambient) return;
     const t = now();
@@ -133,23 +133,26 @@ export function createAudio() {
     g.gain.setValueAtTime(0.0001, t);
     g.gain.exponentialRampToValueAtTime(ambientOn ? 0.025 : 0.0001, t + 6);
     const lp = ctx.createBiquadFilter();
-    lp.type = 'lowpass'; lp.frequency.value = 320; lp.Q.value = 2;
-    const lfo = ctx.createOscillator(); lfo.frequency.value = 0.045;
-    const lfoAmt = ctx.createGain(); lfoAmt.gain.value = 140;
-    lfo.connect(lfoAmt).connect(lp.frequency);
-    lp.connect(g);
-    const send = ctx.createGain(); send.gain.value = 0.5;
+    lp.type = 'lowpass'; lp.frequency.value = 520; lp.Q.value = 0.5;
+    // 很慢的呼吸：音量在 ±18% 之间起伏，大约 20 秒一轮
+    const breath = ctx.createGain(); breath.gain.value = 1;
+    const lfo = ctx.createOscillator(); lfo.frequency.value = 0.05;
+    const lfoAmt = ctx.createGain(); lfoAmt.gain.value = 0.18;
+    lfo.connect(lfoAmt).connect(breath.gain);
+    lp.connect(breath).connect(g);
+    // 低频进混响会糊成一片，只送一点点
+    const send = ctx.createGain(); send.gain.value = 0.12;
     g.connect(bus); g.connect(send).connect(verb);
-    const oscs = [[73.42, 'sawtooth', -6], [73.42, 'sawtooth', 7], [110, 'triangle', 0], [146.83, 'sine', 3]].map(([f, type, det]) => {
-      const o = ctx.createOscillator(); o.type = type; o.frequency.value = f; o.detune.value = det;
-      const og = ctx.createGain(); og.gain.value = type === 'sawtooth' ? 0.35 : 0.5;
+    const oscs = [[73.42, 'sine', 0.55], [110, 'sine', 0.3], [146.83, 'triangle', 0.1]].map(([f, type, amp]) => {
+      const o = ctx.createOscillator(); o.type = type; o.frequency.value = f;
+      const og = ctx.createGain(); og.gain.value = amp;
       o.connect(og).connect(lp); o.start(t);
       return o;
     });
     // 风
     const wind = ctx.createBufferSource(); wind.buffer = noiseBuf; wind.loop = true;
     const wf = ctx.createBiquadFilter(); wf.type = 'bandpass'; wf.frequency.value = 500; wf.Q.value = 0.7;
-    const wg = ctx.createGain(); wg.gain.value = 0.012;
+    const wg = ctx.createGain(); wg.gain.value = 0.008;
     const wl = ctx.createOscillator(); wl.frequency.value = 0.07;
     const wla = ctx.createGain(); wla.gain.value = 260;
     wl.connect(wla).connect(wf.frequency);
