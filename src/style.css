@@ -1087,6 +1087,11 @@ body.lang-en .g-name, body.lang-en .g-banner b { font-family: 'Cinzel', serif; }
 .slot.cross .label { display: none; }   /* 横放的牌压在下面那张上，标签会撞在一起；位置名看解读面板 */
 .r-pm { display: block; margin-top: 3px; font-size: 11.5px; letter-spacing: .04em; color: var(--muted); }
 .r-layer { margin-top: 6px; padding: 16px 0 4px; border-top: 1px solid var(--line); }
+.r-ai-text { margin: 0 0 10px; font-size: 14px; line-height: 1.9; color: #ddd0c4; }
+.r-ai-note { margin: 4px 0 0; font-size: 12px; line-height: 1.7; color: #8f8478; }
+.r-ai-wait { animation: r-ai-pulse 1.6s ease-in-out infinite; }
+@keyframes r-ai-pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .r-ai-wait { animation: none; } }
 .r-layer h3 { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .3em; color: var(--gold); }
 body.lang-en .r-layer h3 { font-family: var(--serif-en); letter-spacing: .14em; }
 .r-link { margin: 0 0 14px; }

@@ -19,9 +19,14 @@ function biliContent() {
   };
 }
 
+// 本地 AI 解读：/api 转给 ai/runtime/server.py（npm run ai），开发和 preview 都走同一个代理；B 站版不接
+const AI_TARGET = process.env.NAIWA_AI_URL || 'http://127.0.0.1:8788';
+const aiProxy = (mode) => (mode === 'bili' ? undefined : { '/api': { target: AI_TARGET, changeOrigin: true } });
+
 export default defineConfig(({ mode }) => ({
   base: './',
-  server: { host: true, port: 5188 },
+  server: { host: true, port: 5188, proxy: aiProxy(mode) },
+  preview: { proxy: aiProxy(mode) },
   plugins: mode === 'bili' ? [biliContent()] : [],
   build: { outDir: mode === 'bili' ? 'dist-bili' : 'dist' },
 }));

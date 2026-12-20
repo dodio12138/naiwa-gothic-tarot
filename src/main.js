@@ -13,6 +13,7 @@ import { t, getLang, setLang, titleCase } from './i18n.js';
 import { sayStage, hush, setEnabled as setNaiwa } from './naiwa.js';
 import { openGame, closeGame, isGameOpen, relabelGame } from './game.js';
 import { layers } from './reading.js';
+import { aiAvailable, aiReading } from './ai.js';
 
 /* ════════ 语言 ════════ */
 const isEn = () => getLang() === 'en';
@@ -124,6 +125,7 @@ const S = {
   picked: [],
   slots: [],
   readingOpen: false,
+  ai: null,          // 本地 AI 解读：{ sig, state: 'off' | 'loading' | 'done', text }，见 src/ai.js
   busy: false,
   modalCard: null,
   auto: false,       // 一键抽牌进行中
@@ -1138,6 +1140,7 @@ function readingHTML() {
         </div>
       </div>`;
     }).join('')}
+    <div class="r-ai-slot">${aiHTML()}</div>
     ${layersHTML()}
     ${chronicleHTML()}
     <div class="r-foot">
@@ -1178,6 +1181,40 @@ function layersHTML() {
   ].join('');
 }
 
+// 本地 AI 解读（可选）：本机跑着 npm run ai 时才出现；探测不到或失败就不显示，上面的静态牌义照常
+function aiHTML() {
+  if (isEn() || !S.ai || S.ai.state === 'off') return '';
+  const body = S.ai.state === 'loading'
+    ? `<p class="r-ai-text r-ai-wait">${t('aiWait')}</p>`
+    : S.ai.text.split(/\n+/).map((x) => `<p class="r-ai-text">${esc(x)}</p>`).join('');
+  return `<section class="r-layer r-ai"><h3>${t('rAi')}</h3>${body}<p class="r-ai-note">${t('aiNote')}</p></section>`;
+}
+
+function renderAI() {
+  const slot = S.readingOpen && readingInner.querySelector('.r-ai-slot');
+  if (slot) slot.innerHTML = aiHTML();
+}
+
+async function fillAI() {
+  if (isEn() || !S.readingOpen) return;   // 模型只用中文训练过
+  const ids = spreadText(S.key).ids;
+  const req = {
+    spread_id: S.key, question: S.question, lang: 'zh',
+    cards: S.picked.slice().sort((a, b) => a.slot - b.slot)
+      .map((c) => ({ card_id: c.data.id, orientation: c.reversed ? 'reversed' : 'upright', position_id: ids[c.slot] })),
+  };
+  const sig = JSON.stringify(req);
+  if (S.ai?.sig === sig) return renderAI();
+  const mine = S.ai = { sig, state: 'off' };
+  if (!(await aiAvailable()) || S.ai !== mine) return;
+  mine.state = 'loading';
+  renderAI();
+  const text = await aiReading(req);
+  if (S.ai !== mine) return;   // 期间重新抽牌了
+  Object.assign(mine, text ? { state: 'done', text } : { state: 'off' });
+  renderAI();
+}
+
 function openReading() {
   if (S.readingOpen) return;
   S.readingOpen = true;
@@ -1191,6 +1228,7 @@ function openReading() {
     .from(readingInner.children, { y: 24, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.08 }, 0.25);
   tl.add(layoutReveal(0.9), 0);
   placeSigil(0.9);
+  fillAI();
 }
 
 readingInner.addEventListener('click', (e) => {
@@ -1671,7 +1709,7 @@ async function restart() {
   reading.hidden = true;
   gsap.set(reading, { clearProps: 'transform' });
   stage.innerHTML = '';
-  Object.assign(S, { phase: 'intro', key: null, spread: null, cards: [], picked: [], slots: [], readingOpen: false, auto: false, fate: null, replay: false, chronicleId: null, note: '' });
+  Object.assign(S, { phase: 'intro', key: null, spread: null, cards: [], picked: [], slots: [], readingOpen: false, ai: null, auto: false, fate: null, replay: false, chronicleId: null, note: '' });
   clearSession();
   renderHomeExtras();
   setSkipping(false);
@@ -1837,7 +1875,7 @@ function applyLang(rerender = true) {
   renderHomeExtras();
   if (!codexEl.hidden) renderCodex();
   S.slots.forEach(renderSlotLabel);
-  if (S.readingOpen) readingInner.innerHTML = readingHTML();
+  if (S.readingOpen) { readingInner.innerHTML = readingHTML(); fillAI(); }
   if (S.modalCard) modalText.innerHTML = modalHTML(S.modalCard);
   if (hintFn) setHint(hintFn());
 }
