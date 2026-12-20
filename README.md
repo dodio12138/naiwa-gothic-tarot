@@ -20,6 +20,8 @@ npm run ai                                     # 本地接口 http://127.0.0.1:8
 npm run dev                                    # Vite 把 /api 代理到上面的接口；npm run preview 也一样
 ```
 
+**Mac 一键启动**：在 Finder 里双击 `start-naiwa.command`，它会依次拉起 Ollama、AI 接口和网站，再打开浏览器；关掉那个终端窗口就全部停止（本来就在运行的进程不受影响）。第一次如果提示「无法验证开发者」，右键 → 打开 即可。没装 Ollama 也能用，只是没有 AI 解读。
+
 - 接口：`GET /api/health`、`POST /api/reading`，说明见 `ai/runtime/server.py` 开头
 - 可调：`NAIWA_PORT`（接口端口，默认 8788）、`NAIWA_MODEL`（默认 naiwa-v4-dpo2:1.7b）、`NAIWA_AI_URL`（Vite 代理目标）
 - 只在中文界面出现（模型用中文训练）；接口没开、Ollama 没开、模型没导入或生成失败时，这一段不出现，其余静态解读照常
