@@ -10,6 +10,23 @@ npm run dev      # http://localhost:5188
 npm run build    # 输出到 dist/，相对路径，可直接丢到任意静态托管
 ```
 
+## 本地 AI 解读（可选）
+
+网页本身是纯静态的。本机装了 [Ollama](https://ollama.com) 并导入奶蛙小模型后，可以让解读面板多一段「奶蛙的 AI 解读」：
+
+```bash
+ollama serve                                   # 另开终端；模型导入见 ai/train/import_to_ollama.sh
+npm run ai                                     # 本地接口 http://127.0.0.1:8788（ai/runtime/server.py，只用 Python 标准库）
+npm run dev                                    # Vite 把 /api 代理到上面的接口；npm run preview 也一样
+```
+
+**Mac 一键启动**：在 Finder 里双击 `start-naiwa.command`，它会依次拉起 Ollama、AI 接口和网站，再打开浏览器；关掉那个终端窗口就全部停止（本来就在运行的进程不受影响）。第一次如果提示「无法验证开发者」，右键 → 打开 即可。没装 Ollama 也能用，只是没有 AI 解读。
+
+- 接口：`GET /api/health`、`POST /api/reading`，说明见 `ai/runtime/server.py` 开头
+- 可调：`NAIWA_PORT`（接口端口，默认 8788）、`NAIWA_MODEL`（默认 naiwa-v4-dpo2:1.7b）、`NAIWA_AI_URL`（Vite 代理目标）
+- 只在中文界面出现（模型用中文训练）；接口没开、Ollama 没开、模型没导入或生成失败时，这一段不出现，其余静态解读照常
+- GitHub Pages 线上版和 B 站 Toy 版不探测接口
+
 ## 功能
 
 - 牌组：完整 78 张（22 大阿卡纳 + 56 小阿卡纳）或仅大阿卡纳，设置里切换；牌义在 data/cards.json

@@ -10,7 +10,8 @@
     "dev:bili": "vite --mode bili",
     "build:bili": "npm run check && vite build --mode bili",
     "toy": "npm run check && vite build --mode bili && mkdir -p release && rm -f release/naiwa-tarot-toy.zip && cp assets-src/cover/toy-cover.jpg assets-src/cover/toy-icon.png release/ && cd dist-bili && zip -qr9 ../release/naiwa-tarot-toy.zip . -x '.*'",
-    "check": "node scripts/validate-data.mjs"
+    "check": "node scripts/validate-data.mjs",
+    "ai": "python3 ai/runtime/server.py"
   },
   "devDependencies": {
     "vite": "^6.0.0"
