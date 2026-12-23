@@ -1,0 +1,91 @@
+{
+ "id": "pentacles_02",
+ "name": {
+  "zh": "星币二",
+  "en": "TWO OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "平衡",
+   "灵活",
+   "多线并行"
+  ],
+  "en": [
+   "Balance",
+   "Adaptability",
+   "Juggling"
+  ]
+ },
+ "upright": {
+  "zh": "一边跳舞一边抛接两枚星币，身后船只在大浪里起伏。生活很忙，但你还应付得来，保持灵活和节奏。",
+  "en": "Dancing while juggling two coins as ships ride big waves behind. Life is busy, but you're keeping up — stay flexible and keep the rhythm."
+ },
+ "reversed": {
+  "zh": "事情太多手忙脚乱，或者财务和时间失去平衡。",
+  "en": "Too much at once, or money and time out of balance."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给每件事排个先后，抛接会更稳。",
+   "en": "Put things in order — the juggling gets steadier."
+  },
+  "reversed": {
+   "zh": "放下一个球，才能接住另一个。",
+   "en": "Drop one ball to catch another."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "在感情和其他事务之间找平衡，或者暧昧中保持轻松。",
+   "work": "兼顾多个项目、副业，或处理收支平衡。"
+  },
+  "reversed": {
+   "love": "忙到忽略了对方。",
+   "work": "精力分散、账目混乱，开始顾此失彼。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗正午的海边石露台上，奶蛙单脚站立、另一条腿踢起，像在跳舞，两手张开朝上；两枚金星币悬在它左右上方的空中，由一条绣金色藤叶的绿丝带绕成横着的「8」字连在一起。露台石栏外是翻着大浪的海，两艘多桅帆船在浪里起伏。",
+  "en": "On a stone terrace by the sea at sunny noon, Naiwa stands on one foot with the other leg kicked up as if dancing, both hands open and raised; two gold pentacles float in the air to its upper left and right, joined by a green ribbon with gold leaf embroidery looped into a sideways figure eight. Beyond the terrace balustrade, two multi-masted sailing ships ride big waves."
+ },
+ "symbols_zh": [
+  "奶蛙画面左侧那只脚平踩在石地上，画面右侧那条腿向侧前方踢起，两臂张开上举、手掌朝上（画面左的手举得更高），像在跳舞或抛接；头转向右边，眼睛望向画面右侧略偏上，嘴是一条平线",
+  "两枚金星币悬在空中，分在奶蛙左右上方，没有被握在手里",
+  "一条绣金色藤叶纹的绿丝带绕成横着的「8」字（无限符号），连着两枚星币，一端垂到奶蛙右侧手里",
+  "石栏外的海面翻着大浪，两艘白帆多桅帆船在浪里起伏",
+  "奶蛙身后一道带尖拱小柱的石栏，爬着藤蔓",
+  "左侧是爬满藤蔓的哥特尖拱石柱",
+  "左侧石柱上和左下角开着许多黑玫瑰",
+  "顶上垂下几串紫葡萄和葡萄叶",
+  "右上角有结红苹果的枝叶",
+  "右侧石栏边一只石瓮里堆着橙子（或柠檬）",
+  "左下一只藤篮里装满紫葡萄",
+  "右下角开着几朵白百合，左侧石柱旁石栏后也有几朵白花"
+ ],
+ "light": {
+  "zh": [
+   "灵活",
+   "有节奏"
+  ],
+  "en": [
+   "Flexibility",
+   "Rhythm"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "手忙脚乱",
+   "拆东补西"
+  ],
+  "en": [
+   "Scrambling",
+   "Robbing Peter to pay Paul"
+  ]
+ },
+ "states": {
+  "lack": "一次只顾得了一件事，第二件一来就慌了，要么全停下，要么干脆放掉一头。",
+  "balance": "两件事都在手上，轮流照看，跟着变化调整节奏，忙而不乱，还有余力踏几步舞。",
+  "excess": "什么都同时抛在空中，靠不停换手撑场面，看上去游刃有余，其实每一头都只是勉强接住。",
+  "blocked": "很想两头都照顾好，可时间、钱或人手就那么多，浪一直打过来，节奏怎么都找不回来。"
+ }
+}

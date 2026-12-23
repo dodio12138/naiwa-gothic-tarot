@@ -1,0 +1,90 @@
+{
+ "id": "wands_07",
+ "name": {
+  "zh": "权杖七",
+  "en": "SEVEN OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "坚守",
+   "捍卫",
+   "立场"
+  ],
+  "en": [
+   "Perseverance",
+   "Defence",
+   "Standing firm"
+  ]
+ },
+ "upright": {
+  "zh": "你站在高处，下面有六根权杖向你挑战。位置虽然有利但不轻松，坚持你的立场。",
+  "en": "You hold the high ground while six wands rise against you. The position is good but not easy — hold your stance."
+ },
+ "reversed": {
+  "zh": "感觉被围攻、精疲力尽，或者开始怀疑自己是否值得坚持。",
+  "en": "Feeling besieged and exhausted, or doubting whether it's worth holding on."
+ },
+ "advice": {
+  "upright": {
+   "zh": "选好值得守的东西，其他的放一放。",
+   "en": "Choose what's worth defending; let the rest go."
+  },
+  "reversed": {
+   "zh": "你可以休息，不等于认输。",
+   "en": "Resting isn't the same as surrendering."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "需要捍卫这段关系，或面对外界的质疑。",
+   "work": "竞争激烈但你占据优势，守住核心。"
+  },
+  "reversed": {
+   "love": "累了，不想再解释了。",
+   "work": "压力太大，开始让步或被挤出位置。"
+  }
+ },
+ "picture": {
+  "zh": "橙红色的落日晚霞下，奶蛙两脚叉开站在一块大岩石顶上，双手斜握一根发芽的权杖横在身前；岩石下方一排六根缠着藤蔓、杖头泛金光的权杖朝上竖起，围着岩顶。左上挂着两面破旧的红旗，远处山崖上是哥特城堡与拱廊废墟，前景开着暗红近黑的玫瑰。",
+  "en": "Under an orange-red sunset, Naiwa stands feet apart on top of a large rock, holding a sprouting wand diagonally across its body with both hands; below the rock a row of six vine-wrapped wands with glowing tips rise toward the summit. Two tattered red banners hang at upper left, gothic castles and arcade ruins line the distant cliffs, and dark, near-black red roses grow in the foreground."
+ },
+ "symbols_zh": [
+  "奶蛙两脚叉开稳稳站在岩石顶上，身体正对观者，没穿披风；眼睛直视观者，嘴是一条平线，表情平静、沉着",
+  "奶蛙双手斜握一根带疙瘩、缠细藤的木权杖横在胸腹前：画面左侧那只手（它的右手）在下、握在肚子旁，画面右侧那只手（它的左手）在上、靠近肩膀；杖头朝右上长着一簇绿叶，左下端泛金光",
+  "六根缠着扭曲藤蔓的木权杖在岩石下方排成一排朝上竖起，杖头尖而泛金色光，长着小绿叶，两侧的杖向中间倾、朝着岩顶",
+  "奶蛙脚下是一块高耸、粗糙的褐色大岩石",
+  "左上两根旗杆上挂着两面撕破的暗红色旗子，旗面有金色纹章，随风飘",
+  "左上角一棵树伸出枝干，挂着橙金色的叶子",
+  "远处山崖上是好几座哥特尖塔城堡和尖拱拱廊（引水拱桥样）废墟",
+  "右侧山崖上有两道细瀑布：一道在右上拱廊废墟下方，一道在右侧中部山崖",
+  "一轮大大的落日挂在右上，天空满是橙红色的云",
+  "左侧和前景右下开着暗红近黑的大玫瑰，底部缠着带刺的金褐色荆棘藤",
+  "几片红色花瓣在空中飘"
+ ],
+ "light": {
+  "zh": [
+   "坚定",
+   "胆识"
+  ],
+  "en": [
+   "Resolve",
+   "Nerve"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "固执",
+   "孤军硬撑"
+  ],
+  "en": [
+   "Stubbornness",
+   "Fighting alone"
+  ]
+ },
+ "states": {
+  "lack": "别人一质疑就让步，好不容易占住的位置拱手让出，事后又后悔没坚持。",
+  "balance": "清楚自己守的是什么，站稳脚，一根一根应对挑战，不必把每个人都当成敌人。",
+  "excess": "把所有不同意见都当成进攻，寸步不让，连该接受的建议也挡在岩石下面。",
+  "blocked": "想守住立场，却没有发言的机会，也没人支持，资源被一点点抽走，只能勉强撑着。"
+ }
+}

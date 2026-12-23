@@ -1,0 +1,90 @@
+{
+ "id": "swords_07",
+ "name": {
+  "zh": "宝剑七",
+  "en": "SEVEN OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "策略",
+   "隐瞒",
+   "独自行动"
+  ],
+  "en": [
+   "Strategy",
+   "Deception",
+   "Going it alone"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙抱着五把剑迈着大步溜走。也许是聪明的策略，也许是不太光彩的小动作——要看你是谁。",
+  "en": "Naiwa strides off with five swords. Clever strategy or a not-so-honest move — it depends on who you are."
+ },
+ "reversed": {
+  "zh": "秘密被揭穿、良心不安，或者决定坦白和归还。",
+  "en": "A secret exposed, a guilty conscience, or deciding to confess and give it back."
+ },
+ "advice": {
+  "upright": {
+   "zh": "想清楚：你在保护自己，还是在逃避？",
+   "en": "Ask: are you protecting yourself, or running away?"
+  },
+  "reversed": {
+   "zh": "把拿走的东西还回去，心会轻一些。",
+   "en": "Return what you took; your heart will feel lighter."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系里有隐瞒或不坦白的部分。",
+   "work": "需要策略和巧思，但小心别越界；也要防人之心。"
+  },
+  "reversed": {
+   "love": "谎言被拆穿，或终于选择坦诚。",
+   "work": "计谋失败，或良心过不去。"
+  }
+ },
+ "picture": {
+  "zh": "雾蒙蒙的灰色营地边，奶蛙迈着大步往画面右边走，双手把一捆五把银剑斜抱在胸前；左侧一棵老树下的地上竖插着两把剑，后面是红白条纹、绣金龙的帐篷，挂着彩旗和灯笼，一群人围在帐篷边；远处雾山上有哥特城堡。",
+  "en": "At the edge of a misty grey camp, Naiwa strides toward the right, clutching a bundle of five silver swords slanted across its chest; two swords stand stuck upright in the ground under an old tree at left, behind them red-and-cream striped tents embroidered with gold dragons, strung with bunting and lanterns, with a group of people gathered by the tents and a gothic castle on a misty hill in the distance."
+ },
+ "symbols_zh": [
+  "奶蛙双手把一捆五把银剑斜抱在胸前，剑柄朝右上，剑尖朝左下；五个圆头剑首和护手交叠在一起，剑尖只露出四个",
+  "奶蛙迈大步往右走，后脚抬起离地，像在快走；不是踮脚",
+  "奶蛙身体往右走，脸却朝画面左前方（营地那一侧），眼睛睁大，眼珠大致居中，嘴是一条平线；没有明显扭头往身后看",
+  "两把银剑剑柄朝上，竖直插在老树下的地里",
+  "左侧一顶红白条纹大帐篷，帐帘上绣着金色龙纹，后面还有几顶帐篷，挂着三角彩旗、红色旗帜和亮着的灯笼",
+  "帐篷边有一群人围在桌子和火光旁，背景里看不清面目",
+  "左侧一棵枝干扭曲的老树，挂着枯黄的叶子",
+  "远处雾气笼罩的山上有一座哥特城堡连着拱桥",
+  "几片黑色羽毛在空中飘",
+  "左下前景有黑玫瑰和带金边的叶子",
+  "泥泞的地面有积水，倒映着奶蛙的黄色"
+ ],
+ "light": {
+  "zh": [
+   "机智",
+   "灵活变通"
+  ],
+  "en": [
+   "Wit",
+   "Resourcefulness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "隐瞒",
+   "自作聪明"
+  ],
+  "en": [
+   "Concealment",
+   "Being too clever"
+  ]
+ },
+ "states": {
+  "lack": "什么都按明面上的规矩来，被人占了便宜也想不出别的办法，只会正面硬碰硬。",
+  "balance": "看清局面后，不和人正面冲突，找一条更省力的路，必要时先一个人做，事后也说得清楚。",
+  "excess": "习惯绕开别人做事，小秘密越攒越多，赢了一时，却要一直担心哪天被人发现。",
+  "blocked": "想换个方式解决，可处处有人盯着、规则卡得很死，只能把想法藏着，等一个空当。"
+ }
+}

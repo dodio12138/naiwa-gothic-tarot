@@ -1,0 +1,91 @@
+{
+ "id": "pentacles_10",
+ "name": {
+  "zh": "星币十",
+  "en": "TEN OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "传承",
+   "家族",
+   "长久富足"
+  ],
+  "en": [
+   "Legacy",
+   "Family",
+   "Lasting wealth"
+  ]
+ },
+ "upright": {
+  "zh": "拱门上嵌着十枚星币，门前坐着拄杖的奶蛙，两只白狗趴在两旁，院里一家奶蛙在说话。长久的富足、家族的传承与稳固的根基。",
+  "en": "Ten coins set into the archway; a Naiwa with a staff sits before it between two white dogs, and a family of Naiwas talks in the courtyard. Lasting wealth, family legacy and solid roots."
+ },
+ "reversed": {
+  "zh": "家族纠纷、遗产问题，或者被传统和责任束缚。",
+  "en": "Family disputes, inheritance issues, or feeling bound by tradition and duty."
+ },
+ "advice": {
+  "upright": {
+   "zh": "想想你想留给以后的是什么。",
+   "en": "Think about what you want to leave behind."
+  },
+  "reversed": {
+   "zh": "传承可以选择，不必全盘接收。",
+   "en": "You can choose what to inherit."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系稳定长久，得到家人支持，适合谈婚论嫁。",
+   "work": "家族企业、长期资产、稳定的职业根基。"
+  },
+  "reversed": {
+   "love": "家人意见左右关系，或门第观念造成压力。",
+   "work": "财产纠纷、家族期待太重。"
+  }
+ },
+ "picture": {
+  "zh": "爬满常春藤和黑玫瑰的哥特尖拱门下，两根门柱上各竖嵌五枚金星币；前景一只披毛领墨绿金纹长袍的奶蛙坐在雕花金椅上，右手拄着金顶长杖，左右各趴着一只白色长毛大狗；拱门内的庭院里，一只穿墨绿长袍的奶蛙抬手对着一只穿米金长裙的奶蛙说话，一只小奶蛙从长裙后探出头。远处是喷泉、哥特拱廊、柏树和大教堂尖塔。",
+  "en": "Beneath an ivy- and black-rose-covered gothic pointed archway, five gold pentacles are set down each of the two pillars; in the foreground a Naiwa in a fur-collared dark green gold-patterned robe sits on a carved gilded chair holding a gold-topped staff, a long-haired white dog lying on each side; in the courtyard beyond the arch, a Naiwa in a dark green robe gestures toward a Naiwa in a cream-and-gold gown, while a small Naiwa peeks out from behind the gown. A fountain, gothic arcades, cypresses and cathedral spires lie beyond."
+ },
+ "symbols_zh": [
+  "两根拱门石柱上各竖嵌 5 枚金星币，共 10 枚",
+  "雕花石柱撑起的哥特尖拱门，拱顶有镂空花饰，爬满常春藤和黑玫瑰",
+  "一只奶蛙坐在雕花金色扶手椅上，披墨绿天鹅绒长袍、绣金叶纹，领口一圈米色毛领，胸前一枚小金扣；右手拄一根金色雕花顶的长杖，左手搭在扶手上；眼睛望向前方，表情平静。外形看不出年长，只靠毛领长袍和长杖区分",
+  "两只白色长毛大狗，分别趴在长者椅子左右两侧，头都朝画面右边，表情温顺",
+  "拱门内两只奶蛙相对站着：左边的穿墨绿金纹长袍，侧身朝右，抬起一只手向对方比划；右边的穿米金色绣花长裙，双手交握在身前，脸朝左看着对方；两只嘴都是平线，表情平静",
+  "一只小奶蛙躲在米金长裙奶蛙身后探出头和上身，一只手搭在长裙上，眼睛望向画面左侧，嘴是一条短斜线",
+  "庭院里一座多层石喷泉",
+  "庭院四周是哥特尖拱拱廊和花窗，后面是尖塔林立的大教堂",
+  "拱门内几棵高耸的柏树",
+  "拱门内右侧一丛粉红玫瑰",
+  "石板路通向拱门内，中间有几级台阶",
+  "拱门上、两侧和画面四角开着黑玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "传承",
+   "归属"
+  ],
+  "en": [
+   "Legacy",
+   "Belonging"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "被传统束缚",
+   "家族纷争"
+  ],
+  "en": [
+   "Bound by tradition",
+   "Family strife"
+  ]
+ },
+ "states": {
+  "lack": "只顾眼前这一代，不留积蓄也不留经验，或者对家里传下来的东西毫无兴趣。",
+  "balance": "守住家里和自己攒下的根基，把有用的传下去，也给下一代留出改动它的空间。",
+  "excess": "把家族、名声和规矩看得比人还重，什么都要照老样子来，继承变成了一种负担。",
+  "blocked": "想把东西好好传下去，可产权、手续或家人之间的分歧卡在中间，根基一时交接不了。"
+ }
+}

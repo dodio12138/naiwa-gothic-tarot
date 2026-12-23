@@ -1,0 +1,251 @@
+{
+ "card": "cups_11",
+ "read": 76,
+ "verdict": "画面全部对得上，没有写成画变了；正位例子具体、有辨识度。主要问题在逆位：大约十七段都在说「有话没说出口」，关系三段几乎同义；逆位起源、意识、家与群体把猜测写成了事实，有几处带责备。",
+ "issues": [
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "你以为对方懂了，就按自己想的往下走",
+   "why": "全段没有余地，替用户编了一段往事，还把后来的问题归到用户没说清上。另外「起源／根基」用在凯尔特十字和宇宙神谕里，问的可能是工作或自己的事，凭空出现一个「对方」会套不进去。",
+   "fix": "改成留余地的猜测（也许一开始有个想法没讲清楚），不设定有「对方」，不写是谁的疏忽。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "话到嘴边又咽回去的那一下",
+   "why": "逆位约十七段落在「有话没说出口／藏着」：message、past、present、future、obstacle、advice、self、hopes、bond、cost、common、conflict、communication、origin、spirit、shared、calling，超过八段的上限一倍。情绪起伏、想得太飞落不了地、一时兴起这几层只分到 other、option、mind、gravity、daily、horizons 等少数几段。",
+   "fix": "藏着不说留六到八段（如 message、advice、communication、cost、shared），其余换成心血来潮、想象跑在前面、心情一天一变。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "共同的默契是谁也不戳破",
+   "why": "和 rev.bond「那句很简单的话，还没有谁先说出来」、rev.conflict「中间那段谁都不说话的时间」是同一个意思：两个人都不说。关系、共同基础、冲突遮住位置名后分不开；这段写的也更像摩擦，不像两人共有的底子。",
+   "fix": "common 改写两人共有的特质或爱好（都敏感、都爱幻想），「不说」只留给其中一段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "故意回得慢，故意说随便",
+   "why": "两句「故意」是对双方动机的断言，「在你看来」只管到下一句。对方是不是故意，用户并不知道。",
+   "fix": "去掉「故意」，或把「在你看来」提到前面，写成你感到的样子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "可每次一忍再忍，最后还是为一件小事红了眼",
+   "why": "替用户编了反复失败的经历，读来像在数落人爱哭；正在难过的人抽到会受伤。后半句也离开了「自己清楚在追求什么」。",
+   "fix": "只写目标和为什么在意它（想让话说得清楚、不被心情带跑），不写屡次没做到。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你反而容易闹脾气，关上门不说话",
+   "why": "家与根基说的是猜测，这里直接断言用户在家闹脾气，没有「也许」，口气带责备。",
+   "fix": "加余地，换成不带评判的说法，比如在熟悉的地方情绪更藏不住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你容易觉得自己多余",
+   "why": "群体这一项要求留余地。对本来就孤单的人直接说「觉得自己多余」，很容易刺到。",
+   "fix": "改成「也许不太知道怎么插话」一类的情形，去掉「多余」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在朋友里常是提怪主意的那个，有人笑，也有人真的跟着去",
+   "why": "把用户朋友间的情形写成既成事实，没有余地。",
+   "fix": "加「也许」「可能」，或改从你想要怎样的圈子写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没有目标，也没有期限",
+   "why": "起因、目标、期限全是断言，像在讲一件确有其事的往事。",
+   "fix": "加一处「也许」，写成底子的性质，不写成经过。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "柜子里没拆封的画具和本子",
+   "why": "直接认定用户柜子里有这些东西，读者一对就不符；前半句「你常为一时的心情花钱」也没有余地。up.resources「贝壳、旧票根、没用完的颜料」是同样的毛病。",
+   "fix": "改成「可能有」「比如」，让例子只是例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "对方那边看到的是一片空白",
+   "why": "阻碍用在问题解析、十字指引等通用牌阵里，问的可能是工作或学习，这里认定有一个等着回应的「对方」，只适用于感情。",
+   "fix": "把「对方」换成「别人」，心意换成也能指想法、请求的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "所以把那件小作品收在抽屉里",
+   "why": "因为怕被笑而藏起来是逆位的牌义（把心意藏着不敢表达），和 rev.spirit「怕人说幼稚，只敢偷偷喜欢」说的是同一件事，正逆位混了；「那件小作品」也是凭空认定。想有人看了说有意思，又和 up.self「先说哪里有趣」重复。",
+   "fix": "正位改从惊喜这一面写：盼着意外出现，又怕它打乱现有的安排，或怕新鲜劲过去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "这些只有两个人懂的东西，就是你们的底子",
+   "why": "和 up.bond「讲一个不好笑的笑话，亲近就是靠这些没用的小事添上去的」同一个意思，连例子都是路上看到的怪东西加玩笑。",
+   "fix": "bond 写此刻两人之间的新鲜感，common 换成共有的好奇或愿意陪对方试的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两样目前混在一起",
+   "why": "和 up.factor「你看到的只有它可爱的一面……暂时还不够判断」都落在「你现在了解得不全」，正逆位同一角色差别不明显。",
+   "fix": "其中一段换一件要掂量的事，比如正位掂量你愿意为它留多少时间。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "重新当一回学生：手生",
+   "why": "up.self「把自己当新手」、up.cost「当新手是要花面子的」、up.option 三段都靠「新手」立意；option 和 cost 又都落在手生、产出没章法。",
+   "fix": "option 换成好奇心带来的日子的样子，新手留给 self 和 cost。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "都可能让你蹲下来看很久",
+   "why": "收尾和 up.spirit「倒可以让你看上半天」相同；「留不住你」也在 up.spirit 和 up.calling 各用一次。",
+   "fix": "改掉其中一处收尾和一处「留不住你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "当新手是要花面子的",
+   "why": "「花面子」搭配不当，通常说「丢面子」「拉下脸」。",
+   "fix": "换成通行的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "you easily feel surplus",
+   "why": "surplus 不用来说人的感受，读着别扭。",
+   "fix": "改用 out of place 一类，并随中文一起去掉「多余」的意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "but nothing wouldn't have crossed your mind several times",
+   "why": "nothing 作主语再接否定，第一遍会读反，要倒回去才懂。",
+   "fix": "改成 if it really were nothing, it wouldn't keep coming back 一类的句子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "The bad attempts are often the funniest.",
+   "why": "漏译「也最尽兴」，中文的落点是玩得痛快，英文只剩好笑。",
+   "fix": "补上 and the most fun。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "后来认真了，手也紧了",
+   "why": "来路写成了既成事实，没有余地",
+   "fix": "加「大概」「也许」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不太愿意让人知道",
+   "why": "三张牌的阴影都用「不愿承认／不愿让人知道」点题（common_cups_11 第 2 条）",
+   "fix": "从一个具体情形写起",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "会为小事惊喜的你，和在人前端端正正的你",
+   "why": "三张牌的自性都是「A 的你和 B 的你」（common_cups_11 第 1 条）",
+   "fix": "从画面和日常小事写起；逆位同改",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "要是肯漏一点口风",
+   "why": "和 cups_14 逆位未来换掉名词就能互换（common_cups_11 第 5 条）",
+   "fix": "改写想象跑在前面这一层",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

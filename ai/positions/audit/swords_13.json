@@ -1,0 +1,217 @@
+{
+ "card": "swords_13",
+ "read": 76,
+ "verdict": "逐段读完。画面全部对得上，牌义方向没有写反，也没有预测。主要问题是母题太集中：正位十来段都在讲「有话直说」，逆位大半在讲「话伤人」和「把自己守紧」；另有几段把用户的家、说过的话写成了事实。",
+ "issues": [
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们之间可以有话直说，不用猜来猜去",
+   "why": "「说真话、不绕弯」这一层撑了十段以上：up.future、advice、conscious、bond、gain、common、origin、disturbance、spirit、roots、community。其中 bond 和 up.common「约定要讲清楚，不满也宁可摆到桌面上」是同一件事，成对角色分不开。牌义里的独立、用理性保护和帮助别人写得少。",
+   "fix": "压到八段以内；bond 留「各有一块自己的地方」，common 留「讲清楚」，gain、future 改写独立或明辨。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有些话出口时带了刺，也许比你的本意重",
+   "why": "「话说得伤人」这一层有十一段左右：rev.message、advice、other、bond、cost、common、conflict、communication、whole、disturbance、daily、community。communication 劝把讽刺换掉、advice 劝把扎人的字删掉、message 劝留意带刺的话，三段给的提醒几乎一样。",
+   "fix": "保留 message、conflict、communication 等几段，其余改写牌义里的冷淡、被旧事困住、判断失准。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你可能会守得很稳，没人能轻易伤到你",
+   "why": "「把自己守紧、关在门里」同样超过八段：rev.past、present、self、hopes、option、gain、origin、roots、shared，加上 conscious。hopes「把门关严」、gain「门关上以后」、shared「停在了门槛上」又连用同一扇门。",
+   "fix": "减到六段上下，门的意象只留 hopes 一处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "日子也许清静，只是玩笑会少一些",
+   "why": "和 up.option「身边清静一些……也许偶尔会嫌屋子太静」是同一个状态、同一个收尾：清静但有点冷清。正逆位同一角色没有分开；rev.gain 又写了一次「反倒清静」。",
+   "fix": "逆位写戒备带来的累或误判，不再落在清静上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也让人不敢把初稿拿给你看",
+   "why": "和 up.obstacle「别人渐渐只拿成品给你看，过程里的难处就不提了」是同一个情形，正逆位混用了。",
+   "fix": "其中一段换情形；逆位志业可写言辞盖过了判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "嘴上说就事论事，其实可能被那句话刺了一下",
+   "why": "和 up.hidden「你以为自己只是在客观分析，底下可能还藏着一点在乎」同一个骨架、同一层意思：讲道理底下藏着感受。up.mind「有一条你反复跳过，因为它没法用道理说完」、up.conflict「谁心里难过却始终没人提」也是它。",
+   "fix": "hidden 和 shadow 只留一段写这层，另一段换成独立或挑剔的另一面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "一部分来自从前的气",
+   "why": "和 rev.obstacle「旧日的失望还在替你做判断」、rev.message「往往掺着一点旧账」说的是同一件事；rev.hidden「还在等有人承认」和 rev.gravity「想等到那句道歉」也重合。",
+   "fix": "factor 换一件可掂量的事；hidden 与 gravity 只留一处等道歉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "往往坐久了站起来，才知道自己早该歇了",
+   "why": "和 rev.body「你像是整天端坐着没放松过」都落在坐太久、不知道歇，正逆位差别不大；「桌上不堆东西」又和 up.daily「你的桌面确实是空的」重复。",
+   "fix": "正位只写利落的节奏，把不肯放松留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "说话伤过人的你",
+   "why": "断定用户伤过人，没有余地，读来像指责；正为一句话后悔的人会被戳中。英文 The you whose words have cut 同样是断言。",
+   "fix": "改成倾向，比如「说话会带刺的那一面」，并加「有时」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "话还是短短的，坐一会儿就回自己房间",
+   "why": "把用户在家里的举动写成既成事实，还假设了有人同住；roots 要求是猜测、不假设家庭情况。",
+   "fix": "加「也许」，不写具体举动，改从住处能不能让人放松来说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "柜子里却还收着几样本来想送人的好东西",
+   "why": "替用户编了一件具体的事，没有余地；没有这回事的人读来完全对不上。",
+   "fix": "去掉柜子里的东西，或改成「也许有些好东西一直没送出去」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "原先那种客客气气的平静就回不去了",
+   "why": "扰动位说的是猜测，这里整段是已经发生、无法挽回的断言，没有「也许」「可能」。英文 couldn't be put back 同。",
+   "fix": "开头加余地，后果写轻一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "把原来的和气划开了",
+   "why": "同样没有余地，断定出过一次口角，还断定「碰到了你早就在意的地方」。句式和 up.disturbance 一样是「A，或者 B」。",
+   "fix": "加「也许」，换一种句式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友遇到拿不准的事，常会来问你",
+   "why": "群体位应留余地，这里断定了朋友会怎么做、为什么这么做。",
+   "fix": "加「也许」，或只写你在圈子里看重什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你不大愿意承认",
+   "why": "阴影位直接断定本人不愿承认，前半句没有余地；也是说明里点名别扎堆的开头。",
+   "fix": "换开头，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "防备先留着也行，等看准了人，还可以一点点放下",
+   "why": "问的是走这条路可能得到什么，后半段变成了怎么做的建议。",
+   "fix": "后半句改写成可能得到的东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "只是还在等有人承认，那时候确实不公平",
+   "why": "逗号断错了位置，「那时候确实不公平」读成了旁白的判断；英文 admit that it wasn't fair 才是原意。",
+   "fix": "去掉逗号，写成「等有人承认那时候确实不公平」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "示弱像是把把柄交到别人手里",
+   "why": "「把把柄」两个「把」连着，要读两遍。",
+   "fix": "改成「一示弱，就像有把柄落在别人手里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你待的地方像高处的云海上头",
+   "why": "「高处的云海上头」方位词叠着用，不顺。",
+   "fix": "改成「像在云海之上的高处」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "The circle around you might be small, but one where nobody needs to talk in circles",
+   "why": "circle 和 talk in circles 撞在一句里，像无意的双关；might be small, but one where 前后结构也接不上。",
+   "fix": "改成 a small circle, but one where you can say things straight 之类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "owe no favors",
+   "why": "美式拼写，rev.resources 也有 favors；同一张牌的 up.common 用英式 recognise，拼写不统一。",
+   "fix": "全站定一种拼写后统一。",
+   "resolution": "fixed"
+  }
+ ]
+}

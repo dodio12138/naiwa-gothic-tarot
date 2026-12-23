@@ -1,0 +1,90 @@
+{
+ "id": "cups_01",
+ "name": {
+  "zh": "圣杯王牌",
+  "en": "ACE OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "新的感情",
+   "满溢",
+   "接纳"
+  ],
+  "en": [
+   "New feelings",
+   "Overflow",
+   "Openness"
+  ]
+ },
+ "upright": {
+  "zh": "一只圣杯满溢而出，情感的源头被打开了。新的爱、新的友谊或一次深深的感动正在到来。",
+  "en": "A cup overflows — the wellspring of feeling opens. New love, friendship or a deep moment of being moved is arriving."
+ },
+ "reversed": {
+  "zh": "情感被压抑、心门紧闭，或者付出的爱没有被接住。",
+  "en": "Feelings held back, a closed heart, or love that wasn't received."
+ },
+ "advice": {
+  "upright": {
+   "zh": "允许自己被感动，不必急着解释。",
+   "en": "Let yourself be moved without rushing to explain it."
+  },
+  "reversed": {
+   "zh": "先把杯子里的水分给自己一点。",
+   "en": "Pour a little from the cup for yourself first."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "心动、表白、关系的新开始，或重新爱上对方。",
+   "work": "做喜欢的事、带着感情投入的工作会很顺。"
+  },
+  "reversed": {
+   "love": "想爱却不敢，或者情绪憋着没说。",
+   "work": "对工作失去热情，只剩机械完成。"
+  }
+ },
+ "picture": {
+  "zh": "粉紫色的霞光里，一只从右上方白金色衣袖和亮云中伸出的手托着一只银金圣杯，杯中溢出五道水流落进开满白睡莲的池塘；奶蛙坐在左侧池边长苔的石头上，眼睛望向右前方略偏上（水流和杯的方向）。两侧是哥特尖拱废墟，远处有瀑布和群山。",
+  "en": "In pink-violet glowing light, a hand reaching from a white-and-gold sleeve and bright clouds at upper right holds a silver-gold cup, from which five streams of water fall into a pond full of white water lilies; Naiwa sits on a mossy rock at the left edge of the pond, eyes turned right and slightly upward, toward the streams and the cup. Gothic arch ruins frame both sides, with waterfalls and mountains in the distance."
+ },
+ "symbols_zh": [
+  "一只白皙发光的手从右上方白金色刺绣的半透明衣袖里伸出，衣袖隐在亮云和阳光中，手指托着圣杯的杯沿",
+  "银色高脚圣杯，杯身有金色鸢尾纹与卷叶浮雕，杯口满溢发光的水",
+  "杯中流出五道弧形水流（左右各两道、中间杯脚下一道），落进池塘激起圈圈涟漪",
+  "池塘水面上开着七八朵白色睡莲，有圆形浮叶",
+  "奶蛙坐在池边长苔的大石上，双手搭在肚子和膝上，脚伸到水边；眼睛望向右侧略偏上（大致朝水流和杯的方向），嘴是一条平线，头没有明显仰起",
+  "左侧是爬满藤蔓的哥特尖拱石柱，右侧远处崖上有残拱废墟",
+  "远处崖壁上有几道瀑布流进湖面",
+  "远处淡紫色的群山",
+  "左侧和右下角开着多朵黑玫瑰，缠着金色荆棘藤",
+  "左侧和左下角开着白百合",
+  "手背后的太阳放出光芒，天空是粉紫色的云"
+ ],
+ "light": {
+  "zh": [
+   "敞开",
+   "被打动"
+  ],
+  "en": [
+   "Openness",
+   "Being moved"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "来者不拒",
+   "心门紧闭"
+  ],
+  "en": [
+   "Taking in everything",
+   "A shut heart"
+  ]
+ },
+ "states": {
+  "lack": "感觉像隔着一层玻璃，好事坏事都淡淡的，别人递过来的心意也接不住。",
+  "balance": "让新的感受进来，不急着命名或评判，先被它打动一会儿，再决定怎么回应。",
+  "excess": "每一次心动都当成命中注定，杯子满了还在往里倒，情绪一涨就漫过所有判断。",
+  "blocked": "心里有话想说，环境却不容人流露：场合不对，或对方不在，满溢的东西只能先收着。"
+ }
+}

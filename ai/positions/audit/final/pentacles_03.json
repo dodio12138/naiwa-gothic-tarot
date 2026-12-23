@@ -1,0 +1,167 @@
+{
+ "card": "pentacles_03",
+ "issues": [
+  {
+   "at": "rev.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "两边都没撒谎",
+   "why": "被伴侣否认说过的话、被骗过的人，会读成牌替对方作证「他没撒谎」。",
+   "zh": "一个说「早就讲过了」，一个说「从来没听过」，有时两边讲的都是实话。话是说过的，只是当时一个在讲大方向，一个在问今晚谁做。",
+   "en": "One says, “I told you ages ago,” the other says, “I never heard that,” and sometimes both are telling the truth. It was said, but one was talking about the big picture while the other was asking who was doing it tonight.",
+   "resolution": "fixed",
+   "note": "成立；改稿仍断言「话是说过的」，还是偏向一边，改成也许。"
+  },
+  {
+   "at": "up.persona",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "看过的人不太问资历，直接问你哪天能来。",
+   "why": "正在找工作、简历一再被退的人，读到「不问资历、直接来上班」，和现实正相反，很扎人。",
+   "zh": "你的工具会先替你说话：磨好的凿子，卷了边的图纸，口袋里总有一支铅笔。看过的人，也许会先跟你聊起手艺，再想起来问资历。",
+   "en": "Your tools speak for you first: sharpened chisels, dog-eared drawings, always a pencil in the pocket. People who've seen them may start talking about the work before they think to ask about your background.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的报酬有一部分不是钱",
+   "why": "没收入或被压低报酬的人，会读成「少拿点钱也算赚到了」；同时默认了用户有一份有报酬的工作。",
+   "zh": "手艺换来的不只有钱：有人肯教，有好工具可以借，名字能和一件像样的东西放在一起。它们抵不了工钱，算收成的时候，也值得另记一笔。",
+   "en": "A craft can bring in more than money: someone willing to teach you, good tools to borrow, your name beside a decent piece of work. They don't stand in for fair pay, but when you add up what you've gained, they deserve a line of their own.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你的工作有来有往",
+   "why": "没有工作的人会觉得说的不是自己；改成「手上的事」就都能用。",
+   "zh": "你手上的事有来有往，上一步是别人交来的，下一步又要交给别人。谁的手艺怎么样，彼此都看得出来，东西一到手，不用问就知道出自谁。",
+   "en": "What you do passes from hand to hand; one step comes to you, and the next goes on to someone else. You all know one another's craft, and when a piece reaches you there's no need to ask who made it.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你做的比头衔写的多",
+   "why": "默认用户有头衔、有职位；失业的人没有。",
+   "zh": "你会做的，比一个头衔写得下的多，别人介绍你时只说得出一半。想被当成什么样的人，也许得由你先说出来，光等作品开口太慢了。",
+   "en": "You can do more than any title would hold, and people introducing you get only half of it. You may have to say first how you'd like to be known, since waiting for the work to speak is slow.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "time to practice",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你待的地方看重真本事，也有人愿意教。标准定得不低，规矩讲得清楚，不懂的地方问得到人，手生一点也有时间慢慢练。",
+   "en": "You're somewhere that respects real ability, and there are people willing to teach. The bar is fairly high and the rules are clear; there's someone to ask when you're stuck, and time to practise if you're new to it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "up.origin",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "labor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "这件事大概是几个人一起起的头，有人出图，有人出力，一开始就说好了各做各的那份。底子打得正，是因为那时肯坐下来把话讲明。",
+   "en": "Several people probably began this together, some bringing the plan and some the labour, each with an agreed part. The groundwork is solid because back then everyone was willing to sit down and spell things out.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "can practice",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你的手艺是真的，有没有人夸都不会少一分。眼下看的人少，正好可以安静地练，把从前赶工留下的毛病补一补。",
+   "en": "Your skill is real and doesn't shrink for lack of praise. With fewer people watching just now, you can practise in peace and mend the faults that rushing left behind.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "defense",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你在心里反复打草稿替自己辩护：这一步是谁改的，那句话是谁说的。证据越理越齐，原本要做的那件事倒搁下了。",
+   "en": "In your head you keep drafting a defence: who changed this step, who said that line. The evidence gets neater and neater, while the thing you meant to do sits waiting.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "trash",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "撑起一个住处的活，多半是不出声的：换灯泡，倒垃圾，记得交水费。这些事很少有人夸，也许连你自己都忘了算，安稳就是这样一天天垫起来的。",
+   "en": "Much of the work that keeps a home going is silent: changing a bulb, taking out the rubbish, remembering the water bill. It's rarely praised, and you may forget to count it yourself, but that's how a settled place gets built up day by day.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "有「大概」，说的是分工，不涉及具体往事。"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "有「也许」，写的是做事习惯，可以留。"
+  },
+  {
+   "at": "rev.other",
+   "ok": true,
+   "note": "现在写成你的感受，还留了「做出来往往还不错」，不算给对方定罪。"
+  },
+  {
+   "at": "rev.cost",
+   "ok": true,
+   "note": "两样都是合作不顺的代价，有「可能」「也许」，读得顺。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "已有「也许」「可能」，余地够。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "落在「自己最受不了的人」上，有「也许」，不伤人。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "「眼下看的人少」不算轻慢，前一句先认了手艺是真的。"
+  }
+ ]
+}

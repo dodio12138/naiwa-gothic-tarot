@@ -1,0 +1,147 @@
+{
+ "card": "major_21",
+ "read": 76,
+ "verdict": "画面准确，四枚徽章、花环、丝带都对，逆位没有写成画变了，边界守得最稳，也没有吓人或指责的话。主要问题是意思不够分散：逆位约三分之一的段落在说「只差最后一步」，而且意识、引力、沟通三组正逆位说的是同一件事。",
+ "issues": [
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "离它还差几步，你数得清清楚楚",
+   "why": "正位是已经完成、已经抵达，「还差几步」是逆位的处境；和 rev.conscious「你知道还欠哪一步」几乎同义，正逆位分不开。",
+   "fix": "正位写已经拿到手的完整，和想好好享受、留住它的心愿。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "事情做到八九成，你就放不下了，吃饭也想，走路也想",
+   "why": "和 rev.gravity「有个缺口在拉着你，做着别的也会分神去想它」是同一股拉力：没做完的那一点让人惦记。正位也落在了未完成上。",
+   "fix": "正位改写完整本身的吸引力，如想把几处的人和事连到一起、想走到更大的地方；缺口留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "谁来做，做到哪里算完",
+   "why": "和 up.communication「快聊完时，用一句话重复一遍说定的事」是同一条建议：结尾要把约定说清。正逆位同一角色撞意思。",
+   "fix": "正位只留「先让人看见全貌再讲细节」，把结尾确认留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "留意那件「就差一点」的事",
+   "why": "逆位「只差最后一步、迟迟不收尾」撑了十二段左右：message、present、future、obstacle、advice、support、hidden、conscious、hopes、other、conflict、calling，超过八段的上限，连着看像一直在催同一件事。",
+   "fix": "留 message、obstacle、advice、hidden 四五段，其余换成零散不成整体、过分求整齐、外部条件没到位等侧面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你还停在修改里",
+   "why": "「总想改到没毛病才肯交」在 rev.obstacle「差一丝都不肯交」、rev.hopes「反复检查那件快做好的东西」、rev.conflict「一个总说再改改」、rev.joy「画要挑不出错」里都写过，calling 和 obstacle 尤其接近。",
+   "fix": "obstacle 和 hopes 保留，calling 换成想做的事太多还没连成一条线，或舍不得旧的完整身份。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "那些每天为它忙碌的日子也就跟着散了",
+   "why": "「做完之后会空」在正位出现五次：hopes、option「日子也许会空出一截」、disturbance「忙惯的手空了下来」、mind「这张图画完以后，接着该想什么」、future「歇一歇，还是再起一圈」；rev.hidden「怕那之后的空白」又是同一层，而牌义把害怕结束后的空白放在逆位。",
+   "fix": "正位留 disturbance 和 hopes，option、mind 换成眼界打开、各部分连通等内容。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "所以最初并不觉得少了什么",
+   "why": "这个位置问事情从哪里开始、最初是什么在推动它。这段只说起点平稳、什么都不缺，没有说出是什么推动了它，读完反而疑惑为什么会开始。",
+   "fix": "补上推动力，如上一圈走完后还想再走远一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "低",
+   "quote": "一件刚完就接上一件",
+   "why": "逆位的日常是收尾拖延、零碎堆积，或安排得太死；这段写事情一件件都做完了、忙得停不下来，更像别的牌。「好像停下来就会露出什么」也没说清露出什么。",
+   "fix": "改写开了头的小事越积越多，或流程定死了、稍有变动就难受。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "几个靠得住的熟人",
+   "why": "把熟人和积蓄并列成「你手里的东西」，又接一句「单看哪样都不稀奇」，等于说这些人不稀奇；英文 None is remarkable alone 更明显。断言有积蓄，手头紧的人读来也不合。",
+   "fix": "只列物和本领，或把人单独说；「一点积蓄」换成不预设有钱的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "留意一些首尾相接的小信号",
+   "why": "「首尾相接的小信号」搭配含混，要靠后面的例子倒推才懂。",
+   "fix": "先说例子，再点出这是走完一圈的迹象。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "两个人各自都很完整",
+   "why": "用「完整」形容人像翻译腔，后面「也就各有各的一套」的因果也不好懂；英文 complete in yourselves 同样生硬。",
+   "fix": "直接说两个人都有自己一套成熟的做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "排得严丝合缝的日子",
+   "why": "和 rev.past「你把日子排得严丝合缝」用了同一个说法、同一个情形。up.persona「见过世面」和 up.other「见过些世面」也重复了词。",
+   "fix": "各换一处说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a full set of tested experience",
+   "why": "逐字对译，英语不这样说；后面 life then was even and sufficient 也不自然。",
+   "fix": "改成 You began with experience you could rely on, and life was steady and comfortable enough。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "how well they suffice together",
+   "why": "suffice together 不是自然搭配。",
+   "fix": "改成 that together they are enough。",
+   "resolution": "fixed"
+  }
+ ]
+}

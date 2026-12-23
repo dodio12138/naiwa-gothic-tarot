@@ -1,0 +1,187 @@
+{
+ "card": "major_01",
+ "read": 76,
+ "verdict": "画面数目和位置都对，正逆位分得清，other、hopes、cost 写得好。主要毛病是两个方向各被一个母题撑满：正位几乎段段在「动手做出东西」，逆位在「摊子太散」和「怕露怯」之间来回；另有几段把用户的作为写成事实，沟通两段偏工作场景。",
+ "issues": [
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把原本没有的东西做出来，你会觉得这一天没白过",
+   "why": "正位约十四段都是「动手把东西做出来」：past、support、bond、conscious、gain、common、spirit、gravity、resources、roots、joy、calling、horizons、community。conscious 要「看得见、拿得到手里的东西」，spirit、calling 又各说一遍，遮住位置名分不开。",
+   "fix": "留六七段，其余改写专注、开口争取、把散的东西接起来、影响别人这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "十几个念头同时开着，每个都想到三成就换下一个",
+   "why": "逆位十一二段是「开太多、哪件都没做完」：message、past、future、conscious、option、gain、mind、gravity、resources、horizons、calling、daily。连着翻几个牌位像同一段话。",
+   "fix": "留四五段，其余分给「条件没到位」「话术代替真心」「技巧没有方向」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "怕哪天被人看出底子不够",
+   "why": "和 rev.hopes「你怕被人看穿，看出那些熟练底下也有心虚」同一句意思；self、persona、whole、roots 也都是撑着体面、怕露怯。",
+   "fix": "hopes 保留怕被看穿；hidden 换成说得好听时连自己也信了，或没察觉方向不见了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "场面从来不难看，问题也从来没摆上桌",
+   "why": "bond「真正想问的那一句还没有出口」、common 这句、conflict「要解决的那件事还原封不动」三段收在同一点：话漂亮，正题没碰。",
+   "fix": "common 只写两人都聪明、反应快、互相接得住这一共有的长处，把没说出口留给 bond。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有本事的你站在台前，没把握的你躲在桌布后面递东西",
+   "why": "正位和逆位（「能言善道的你，和说到一半忽然没了底气的你」）是同一骨架，内容也都是能干加没把握。",
+   "fix": "逆位换一种写法和另一对特质。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "该有的差不多都在你面前了",
+   "why": "和 up.message「手边那些已经齐了的东西」几乎是同一段，连「你没有发觉」的转折都一样。",
+   "fix": "present 写此刻的专注或跃跃欲试，message 保留清点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有时候也确实用上了",
+   "why": "shadow 是猜测，这里断言用户摆布过人，全段没有「也许」。",
+   "fix": "加「可能」，写成「话说得太顺时，可能也会有一点不自在」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "它不过是在说，劝人和摆布人之间有条线，你是在意的",
+   "why": "「它」指不自在，要读两遍才接得上；「不自在在说」也不通。",
+   "fix": "改成「会不自在，说明你在意劝人和摆布人之间的那条线」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你忽然发现，这件事自己其实办得到",
+   "why": "扰动要写成猜测，这里从头到尾是既成事实。遇到的是真正变故的人，会觉得完全对不上，后句「打发掉」还带一点责备。",
+   "fix": "加「也许」，写成一个新念头或一件新工具让人重新掂量。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "关系也会因此往实处走一步",
+   "why": "「会因此」是在预测关系的结果；前面「有一笔还没说清楚」也把用户的钱物关系写成事实。「往实处走」又含混。",
+   "fix": "前句加「也许」，末句删掉结果，只写说清楚本身。英文 would also bring 同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "工具买了不少，课也囤着，多数没拆封",
+   "why": "断言用户买了什么、有没有用，没有余地，读来像挨说。",
+   "fix": "改成「桌上可能多得多」，只举一样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友有事常先想到你",
+   "why": "community 要留余地，这里把朋友的想法写成事实。",
+   "fix": "写成「你可能是那个……的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "把已经在手里的条件写一栏，把「应该能弄到」的写另一栏",
+   "why": "考虑因素应只提出一件要掂量的事，这段是一条做表格的行动建议，挪到「建议」完全成立。",
+   "fix": "改成陈述：已在手里的和以为能弄到的，分量不同。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "换成数目、日期和由谁来做",
+   "why": "沟通也用在灵魂共鸣（两个人之间话可以怎么说）。对亲近的人用数目、日期、分工讲话，还「没有一处可以核对就别发」，套进去很别扭，只适合工作消息。",
+   "fix": "改成两边都通的说法，如少一句漂亮话，多一件真做过的小事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "开口前先想好这次要谈成什么",
+   "why": "一段里并列了四条做法（定目标、一句话、举例、分步骤），超出每段一条；「谈成」也像谈判，亲密关系里偏硬。",
+   "fix": "只留「先说一句重点，再给一个例子」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "you're both used to being the cook",
+   "why": "「掌勺」直译，英文读者会以为真在说做饭。",
+   "fix": "改成 used to being the one in charge。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "with more work for your tongue than for your hands",
+   "why": "「花在嘴上的功夫」直译，tongue 有别的联想，读来尴尬；前面 lively days with satisfaction arriving in scraps 也接得生硬。",
+   "fix": "改成 more talking than doing，前半句拆成完整句子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "还没真正落到地面",
+   "why": "「落到地面」是 touch the ground 的翻译腔。",
+   "fix": "改成「还没真正落地」或「还没做实」。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "card": "pentacles_02",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "奇怪的是那时并不太觉得苦，脚下踩着点，忙得有几分像跳舞。",
+   "why": "在医院和家之间两头跑过的陪护者、刚送走亲人的人，会读成「那时候其实没那么苦」，还被比成跳舞。",
+   "zh": "你也许有过一段两头都要顾的日子，时间掰成几块用，饭常在路上吃。有时真觉得累，也有些时候脚下踩着了点，一步接一步就过来了。",
+   "en": "You may have spent a while looking after two sides at once, splitting your hours and eating on the way. At times it was truly tiring, and at others your feet found the beat and one step simply led to the next.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "没到之前，另一头怎么响都先不转身。",
+   "why": "在陪护、在等医院电话的人不能「怎么响都不转身」。补一个急事的口子。",
+   "zh": "给手上的两头定一个固定的换手点，比如午饭，或者每天那趟车。没到这个点，另一头只要不是急事，响了也先不转身。",
+   "en": "Give the two things you're juggling a fixed point for changing over, such as lunch or your usual train. Until you get there, unless it's urgent, let the other one ring and don't turn round.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.self",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "临时加一件事，你也能笑着接下",
+   "why": "和 up.persona「有人递来第三件，你就抬抬腿……顶一会儿」是同一件事，都是笑着再接一件。改 self，留下对机动的需要。",
+   "zh": "日程一排死，你就浑身不自在；说个大概，留点机动，你才玩得转。你喜欢自己随时能改主意，也希望身边的人别把这当成不上心。",
+   "en": "A schedule fixed to the minute makes you restless; give you a rough plan and some slack, and you keep it all in the air. You like being able to change course, and you'd rather people didn't take that for not caring.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "这边先付一半，那边宽限几天，等下一笔到了再补上。转得开是本事",
+   "why": "断定用户在拆借周转，还夸这是本事，最后一句又像债主一起上门。欠债的人读来，前半是鼓励，后半是吓唬。",
+   "zh": "钱进来又出去，你心里大致有本账，哪边先给，哪边可以晚几天，眼下大概还排得开。偶尔把几处摊在一起看一眼，会比全记在脑子里踏实。",
+   "en": "Money comes in and goes out, and you keep a rough account of what to pay first and what can wait; for now you can probably make it fit. Laying it all side by side now and then may feel steadier than carrying it in your head.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，「多半排得开」对欠债的人仍偏轻松，收成「眼下大概还」。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "可能只是多了一样小东西：一个临时的会，一件要去取的包裹。",
+   "why": "这个位置问的是打破平衡的那件事。刚丧亲、刚分手、刚查出病的人抽到，会读成「不过多了一件小事」。去掉「只是」「小」，给大事留位置。",
+   "zh": "两样来回抛着正顺手，也许忽然飞进来第三样。它可能是一个临时的会，也可能是重得多的事，节奏一下子断了，眼睛要花些时间才跟得上。",
+   "en": "Two things were going round nicely, and then perhaps a third flew in. It could be a last-minute meeting or something far heavier; either way the rhythm broke, and it takes a while for your eyes to keep up again.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，「可大可小」读着仍偏轻，改成把两种情形直接说出来。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "今天迁就早起的，明天陪着晚睡的，碰撞因此少了许多。",
+   "why": "默认和几个人同住。独居的人对不上；在家里一直靠迁就换太平的人，会读成「你就该继续让着」。",
+   "zh": "让你安下心来的地方，不必样样整齐，能换着节奏过就好：忙的日子随便煮碗面，闲下来再慢慢包一顿饺子。一个人也好，几个人也好，合得上自己的拍子就算安稳。",
+   "en": "The place that settles you needn't be tidy in every way, so long as its pace can change: a quick bowl of noodles on busy days, an unhurried batch of dumplings on free ones. Alone or with others, a beat that suits you is steady enough.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，汤和 up.whole 重了，换成饺子；独居时「合拍」没有对象，补上「自己的」。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你的朋友大概散在好几个圈子里",
+   "why": "断定用户有好几圈朋友。没有朋友的人读到「这一桌和那一桌」，等于被提醒自己一桌都没有。",
+   "zh": "你也许不只属于一个圈子，在这边聊的和在那边聊的完全不同。哪怕眼下来往不多，你大概也盼着，不同地方认识的人有一天能坐到一起。",
+   "en": "You may not belong to just one circle, and what you talk about here is nothing like what you talk about there. Even if you aren't seeing many people now, you'd probably like those you've met in different places to sit down together someday.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你把「停下一件」当成失败，于是宁可样样做得勉强。",
+   "why": "打几份工还债、独自照顾病人的人，不是不肯停，是停不了。会读成「忙成这样是你自己逞强」。",
+   "zh": "有些事停不下来，另一些也许是你把「停下」当成了失败，才一直留着。手一直没空出来，真正要紧的事来了，也只能用两根手指去接。",
+   "en": "Some things can't be stopped; others you may be keeping only because stopping feels like failure. Your hands are never free, and when something that matters comes along, you can only reach for it with two fingers.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "挑一件事，明确告诉相关的人：这周先不做",
+   "why": "没限定是什么事，手忙脚乱的病人或陪护者最容易推掉的正是自己的复诊。加「等得起」三个字就够。",
+   "zh": "挑一件等得起的事，明确告诉相关的人：这周先不做，下周三再说。说出口才算放下，只在心里放下的，还会占着地方。",
+   "en": "Choose one thing that can safely wait and tell the people involved plainly that it's off this week and you'll come back to it next Wednesday. Saying it aloud is what sets it down; otherwise it goes on taking up room.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "把它们倒到纸上，数目多半比你以为的少。",
+   "why": "真的被许多事压着的人，会读成「其实没那么多，是你想多了」。",
+   "zh": "念头互相插队，刚想起一件，又被下一件挤掉，总觉得忘了什么。把它们倒到纸上，数目未必会少，但至少不用再全靠脑子记着。",
+   "en": "Your thoughts keep jumping the queue; one surfaces and is shoved aside by the next, and you always feel you've forgotten something. Tipped out onto paper they may be no fewer, but at least your head won't have to keep hold of them all.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，末句「拦着」不通，改成「记着」。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "也许有人正想接过去一样，只是你手太快，没给人留下空当。",
+   "why": "独自陪护、单亲、丧偶、和不搭手的伴侣一起过的人，最累的时候被告知没人帮忙是自己手太快。这是直接的「是你的错」，而且身边未必有这个人。",
+   "zh": "家里的事和外头的事，可能都挤在同一双手上，锅还在火上，电话又响了。能让你安下来的，也许是有一样可以先不管：碗泡在水里，人先坐下。",
+   "en": "Home and outside may both be crowded into one pair of hands, with a pot on the stove and the phone ringing again. What settles you could be having one thing that's allowed to wait: the dishes left to soak, and you sitting down first.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你不说，他们多半当你还有空",
+   "why": "和 rev.roots 同类：独自扛事的人会读成「没人体谅，是因为你没说」。",
+   "zh": "身边的人都觉得自己那件最急，同时伸手来要。没有人看得到你全部的单子，也许还当你有空。",
+   "en": "Everyone around you thinks their own matter is the most urgent, and they all ask at once. Nobody can see your whole list, and they may assume you still have time.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "有人来搭手时",
+   "why": "和 rev.roots 同类：身边未必有人帮忙，「有人来搭手时」改成假设。",
+   "zh": "乱归乱，你一直没有撒手不管，这股肯接的劲还在。你也最清楚哪几处常漏，要是有人来搭手，一句话就能说明白该从哪儿帮起。",
+   "en": "Muddle or not, you haven't walked away, and that readiness to catch things is still there. You also know best where the leaks are, so if someone offers a hand, you can tell them in a sentence where to start.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "每一样都给你一点别处没有的高兴",
+   "why": "两头跑着陪护、打几份工的人，忙的那几样不是舍不得，也不是样样都高兴。",
+   "zh": "忙归忙，要你把哪一样停掉，你也许又舍不得。总有那么一两样，给你一点别处没有的高兴，你就在它们中间来回走，像跟着几支不同的曲子。",
+   "en": "Busy as you are, you might not want to stop any of it. One or two of these things give you a small pleasure you don't get elsewhere, so you go back and forth among them as if following several different tunes.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "up.future",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "practiced",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "照这个节奏走下去，你或许会越来越懂得分轻重，忙碌慢慢变成一种熟练。事情未必变少，哪几件要一直留在手上，还可以边走边定。",
+   "en": "At this rhythm you may get better at telling what can wait, and being busy could slowly turn into being practised. There might not be fewer things to do, but which ones stay in your hands is still open.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "两个人合在一起的账和家务，可能有些乱了，谁垫了钱、谁该去办，说不太清。坐下来理一遍也许会有点尴尬，理清楚了，至少两边看的是同一本账。",
+   "en": "The accounts and chores you hold in common may have got muddled, and it isn't clear who paid or whose turn it is. Sorting them out could be awkward, but at least you'd both be looking at the same page afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "toward",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "群里的消息攒多了，你可能对谁都有点歉意，索性谁也没回。朋友们兴许也在各忙各的，那句「改天聚」还挂在那里，没有人说它作废。",
+   "en": "With so many group messages piled up, you may feel vaguely sorry towards everyone and end up answering no one. Your friends could well be busy too; that “let's meet up sometime” is still hanging there, and nobody has called it off.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "得意的意思已经没有了，末句落在想有个位置，对辛苦的人是体谅。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "现在用「好像」「大概」，不再说一次次磨合，刚认识的人也读得通。"
+  },
+  {
+   "at": "rev.joy",
+   "ok": true,
+   "note": "「砍掉两个」已经不在，不像建议了。"
+  }
+ ]
+}

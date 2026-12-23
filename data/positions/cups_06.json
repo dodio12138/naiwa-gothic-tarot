@@ -1,0 +1,311 @@
+{
+ "card": "cups_06",
+ "up": {
+  "message": {
+   "zh": "画里递花的是小的那一只，接花的反倒是大的。善意不看谁更有本事，对你好的那个人，也许正是你平时不太想到的。",
+   "en": "In the picture it's the small one who offers the flowers and the big one who receives them. Kindness doesn't go by who is more capable; it may be coming to you now from someone you don't often think of."
+  },
+  "past": {
+   "zh": "从前也许有人待你很好，好得没有理由，也没要你还。当时只觉得平常，隔远了再想，才知道那样的好并不多见。",
+   "en": "Someone may have been very good to you once, for no reason and with nothing asked in return. It seemed ordinary then; from a distance you can tell that kindness like that isn't common."
+  },
+  "present": {
+   "zh": "日子里多了些旧东西的影子，一张照片、一个老名字，都能让你停上一会儿。想起来也许是暖的，也许还掺着点别的；停过这一下，你对眼前的人倒多了几分耐心。",
+   "en": "Traces of old times keep turning up: a photo or an old name can stop you for a moment. The memory may be warm, or may have something else mixed in, and the pause leaves you with a little more patience for the people around you."
+  },
+  "future": {
+   "zh": "也许会有一位旧识重新出现在你的往来里，或是一个老爱好又被捡了起来。见了面，你可能会先找从前的样子，再慢慢认识现在这一个。",
+   "en": "An old acquaintance might come back into your life, or a past hobby might be picked up again. You may look for the way things used to be first, and only then get to know the one in front of you now."
+  },
+  "obstacle": {
+   "zh": "你习惯把人往好处想，也以为交情够老，话就不必说透。条件没有讲明，全凭旧日的情分撑着，真出了差错，谁也不好意思先拿出来算。",
+   "en": "You think the best of people and assume that an old bond makes plain speaking unnecessary. Terms go unstated and goodwill carries everything, so when something does go wrong, nobody likes to be the first to bring it up."
+  },
+  "advice": {
+   "zh": "给一位许久没联系的朋友寄点小东西，一张明信片、一包点心都好。附上两句近况，寄出去就行，不必等回礼。",
+   "en": "Send something small to a friend you haven't been in touch with for ages: a postcard, a packet of biscuits. Add a line or two of news, and don't wait for anything in return."
+  },
+  "support": {
+   "zh": "一点小小的善意，往往比长篇的道理好使：捎一份点心，记得谁爱坐窗边。这些事你做起来很自然，生疏的场面也就软了。",
+   "en": "A small kindness often does more than a long argument: bringing something sweet, remembering who likes the window seat. Such things come naturally to you, and stiff situations soften around them."
+  },
+  "hidden": {
+   "zh": "你眼下偏爱的东西，也许带着旧日的影子：某种气味，某种说话的方式，让你觉得安全。这份亲切可能正悄悄替你拿一些主意。",
+   "en": "What you're drawn to right now may carry a trace of the past: a certain scent, a certain way of talking that feels safe. That familiarity could be quietly making some of your choices."
+  },
+  "conscious": {
+   "zh": "你想把日子过得单纯一些：少几样排场，早点回家，和说得来的人吃顿饭。这样的步调你尝过，现在想把它找回来。",
+   "en": "You want a simpler way of living: less show, home a little earlier, supper with people you get on with. You've known that pace before, and you'd like to have it back."
+  },
+  "self": {
+   "zh": "你需要一处不用装大人的地方，能犯懒，也能说傻话。在你心里，自己仍是收到一束花就能高兴半天的那种人。",
+   "en": "You need somewhere you don't have to act grown-up, where you can be lazy and say silly things. In your own mind you're still someone who can be happy for hours over a bunch of flowers."
+  },
+  "other": {
+   "zh": "你看到的对方有种没被磨掉的天真，想给什么，伸手就递，不多解释。像画里石阶上那个小个子，递出的杯中插满了白百合。",
+   "en": "You see an unspoiled simplicity in this person, who holds out a gift without explaining it, much like the small figure on the stone steps offering a cup full of white lilies."
+  },
+  "bond": {
+   "zh": "你们在一起时容易变得孩子气，一点小事也能笑上半天。这段相处靠的是随手的照顾：多带一份早餐，顺路捎上一程。",
+   "en": "Together you turn a little childish and can laugh for ages over nothing much. What keeps it going is casual care: an extra breakfast brought along, a lift because it's on the way."
+  },
+  "environment": {
+   "zh": "你常走的那几条路，常去的那家店，也许都还认得你，不用开口就知道你要什么。这样的地方给人的照应很轻，刚好够你在忙乱的一天里缓一缓。",
+   "en": "The streets you usually walk and the shop you usually visit may still know you, and what you'll order, before you speak. It's a light sort of care, just enough for a breather in a hectic day."
+  },
+  "hopes": {
+   "zh": "想联系一个旧朋友，手却停在「最近怎么样」这几个字上。你惦记的是当年那种不用客气的热络，担心的是这一句问完，两边都接不下去。",
+   "en": "You'd like to write to an old friend, and you get stuck at “how have you been.” You miss the days when neither of you had to be polite, and you worry that after that one line, neither would know what to say."
+  },
+  "option": {
+   "zh": "走这一边，你可能像穿过那道爬满白花的石拱门，回到一种熟悉、温和的步调里。新鲜感也许少些，安心会多一些。",
+   "en": "Choosing this could be like stepping through the stone arch with its white-flowered vines, back to a gentle pace you know. There may be less novelty in it and more ease."
+  },
+  "factor": {
+   "zh": "有一点可以称一称：这个决定里，多少是眼前的条件，多少是旧日的情分。情分也算数，只是得知道它占了几成。",
+   "en": "One thing to weigh is how much of this decision rests on present conditions and how much on old affection. Affection counts too, as long as you know what share it has."
+  },
+  "gain": {
+   "zh": "你也许会重新尝到一种不设防的快乐，身边多一两位能说真话的人。以为早就丢掉的喜好，说不定也能一起找回来。",
+   "en": "You might taste an unguarded kind of happiness again, with one or two people around who can be honest with you. A liking you thought long gone could turn up as well."
+  },
+  "cost": {
+   "zh": "新认识的人可能会少。别处有人组了新的圈子，聊着你没听过的事，你从旧庭院里出来时，也许得站在边上听一会儿。",
+   "en": "You may meet fewer new people. Elsewhere a circle has formed, talking of things you haven't heard about, and when you come out of the old courtyard you might have to stand at the edge and listen for a while."
+  },
+  "common": {
+   "zh": "你们手里有同样的旧事，也许是一条常走的街，也许是一首歌。哪怕很久没见，随便从哪一样说起，都能接得上。",
+   "en": "You hold some of the same old stories, perhaps a street you often walked or a certain song. Even after a long gap, you can start from any of them and pick up the thread."
+  },
+  "conflict": {
+   "zh": "你们记得的是同一件事，版本却对不上。一个想起当时多开心，一个想起当时受了委屈，那份委屈不会因为另一个人记得开心就不算数。",
+   "en": "You remember the same event in versions that don't agree. One recalls how happy it was, the other recalls being hurt, and one person's happy memory doesn't cancel the other's hurt."
+  },
+  "communication": {
+   "zh": "教人或者解释一件事，试着用孩子也听得懂的词。话越简单，越藏不住含糊，自己哪一处还没弄明白，也会跟着露出来。",
+   "en": "When you teach or explain something, try words a child could follow. The simpler the language, the less room there is to be vague, and whatever you haven't quite understood yourself will show up too."
+  },
+  "body": {
+   "zh": "身体还记得那些简单的快活：在太阳底下走走，闻一闻花，午后打个盹。它们不费什么力气，倒很能让你缓过来。",
+   "en": "Your body remembers simple pleasures: a walk in the sun, the smell of flowers, an afternoon nap. They take hardly any effort and do a good deal to restore you."
+  },
+  "mind": {
+   "zh": "念头总往旧地方跑，某个人、某间屋子，细节清楚得出奇。新计划你也在想，只是习惯先查一查，从前是怎么做的。",
+   "en": "Your thoughts keep running back to old places, a person or a room recalled in surprising detail. You're planning new things as well, though you like to check first how it used to be done."
+  },
+  "spirit": {
+   "zh": "让你觉得日子有分量的，是记得和被记得：有人隔了很久，还提起你随口说过的一句话；你也替别人留着几件他们自己都忘了的小事。",
+   "en": "What gives life its weight for you is remembering and being remembered: someone brings up a passing remark you made long ago, and you keep for others a few small things they've forgotten themselves."
+  },
+  "persona": {
+   "zh": "你见人不会空着手，几块点心，一枝花，总能从口袋里摸出点什么。话要慢慢熟了才讲，先把手里的东西递过去，这一步你最拿手。",
+   "en": "You never arrive empty-handed. A few biscuits, a flower, there's always something in your pocket. Conversation can wait until you know each other better; holding out a small gift is the opening you do best."
+  },
+  "shadow": {
+   "zh": "你也许还留着几样孩子气：睡前要亮一盏小灯，好吃的总藏到最后。有人撞见时你解释得飞快，其实它们从来没碍着谁。",
+   "en": "You may still have a few childish habits: a small lamp left on at bedtime, the best bite saved for last. If someone catches you, you explain very fast, though they've never bothered anyone."
+  },
+  "whole": {
+   "zh": "你心里的年纪大概是会变的：早上像个操心的大人，走过喷泉又矮了下去，非要伸手碰一下水。一天里来回好几趟，也没耽误什么。",
+   "en": "Your age on the inside probably changes: a responsible adult in the morning, then a fountain goes by and you shrink, and simply have to touch the water. Back and forth all day, and nothing gets missed."
+  },
+  "origin": {
+   "zh": "底下也许埋着一份旧交情：帮过的一个忙，收到过的一点好，隔了很久，又长出新的枝叶。有这层来历在，许多话不用从头说起。",
+   "en": "There may be an old bond buried underneath: a favour done, a kindness received, putting out new leaves after a long gap. With that history there, a good deal doesn't need to be explained from the beginning."
+  },
+  "disturbance": {
+   "zh": "也许是一条忽然收到的问候，署着很久没见的名字。你回得很短，放下手机，却把那几年从头到尾想了一遍，窗外的天都暗了。",
+   "en": "Perhaps it was a message out of nowhere, signed with a name you hadn't seen in years. Your reply was short, but after putting the phone down you went through those years from start to finish, and it had grown dark outside."
+  },
+  "gravity": {
+   "zh": "谁给过你一碗热饭，谁替你说过一句话，你都记得很牢。拿主意的时候，你会先看看这些人站在哪边，再挪自己的步子。",
+   "en": "A hot meal someone gave you, a good word someone put in: you remember them all. When there's something to decide, you look to see where those people are standing before you move your own feet."
+  },
+  "resources": {
+   "zh": "你最舍不得的往往不值什么钱：旧信、手写的菜谱、朋友送的杯子。算家底的时候把它们也写上，那才是你看重的。",
+   "en": "The things you'd least like to lose are worth little money: old letters, a handwritten recipe, a mug from a friend. Put them on the list when you count what you own, since they're what you value."
+  },
+  "roots": {
+   "zh": "你的根也许扎在一些学来的小动作里：葱怎么切，被角怎么掖，道别时多说的那一句。有的记得是跟谁学的，有的说不清了，手却都记得。",
+   "en": "Your roots may lie in small things you picked up: how to slice an onion, how to tuck in a quilt, the extra word when saying goodbye. Some you can trace to a person, some you can't, but your hands remember them all."
+  },
+  "joy": {
+   "zh": "玩得最好的时候，你不在乎像不像样：踩水坑，折纸船，在厨房里跳舞。找个同样肯胡闹的伴儿，兴致来得更快。",
+   "en": "You have the most fun when you don't care how it looks: jumping in puddles, folding paper boats, dancing in the kitchen. Find someone equally willing to be silly and it comes even quicker."
+  },
+  "daily": {
+   "zh": "走熟的路、老办法、用顺手的锅，让你的一天过得稳当。那点人情味也要紧，买菜时跟摊主多说两句，这一趟就不一样。",
+   "en": "Familiar streets, old methods and a well-worn pan keep your day steady. The human side matters too; exchange a few extra words with the stallholder when you buy your vegetables, and the errand feels different."
+  },
+  "shared": {
+   "zh": "亲近到一定程度，人就肯把旧事交给对方保管，连不太光彩的也在内。每交出一件，你们之间共有的过去就厚了一点。",
+   "en": "At a certain closeness, people let each other keep their old stories, even the less flattering ones. With each one handed over, the past you hold in common grows a little thicker."
+  },
+  "horizons": {
+   "zh": "你想弄懂的道理，也许要回到最初喜欢的那门功课里去找。重读一本旧书，同样的字句，如今可能读出别的意思。",
+   "en": "What you want to understand may be waiting in the subject you first loved. Reread an old book, and the same sentences could mean something different to you now."
+  },
+  "calling": {
+   "zh": "你想做的事，和很早就喜欢的东西连着。真正说得出你好在哪里的，也许是共过事的老搭档，而不是一份漂亮的履历。",
+   "en": "The work you want to do is tied to something you've liked for a very long time. Old colleagues may be better able to say what you're good at than any impressive CV."
+  },
+  "community": {
+   "zh": "你也许不太在意圈子有多大，只盼着有几个能随时坐下来聊的人。谁做了好吃的，喊一声，来几个算几个，这样就很好。",
+   "en": "You may not care much how big your circle is, only that there are a few people you can sit down and talk with any time. Someone cooks, sends word round, and whoever turns up is enough."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "从前也许真有更好的地方，想念就好好想念。只是记忆留下的那张照片，有时会比当时亮一些，拿它来量眼前，眼前容易吃亏。",
+   "en": "Some things may really have been better before, and you're free to miss them. Still, the photo memory keeps can come out brighter than the day was, and the present tends to lose when it's measured against it."
+  },
+  "past": {
+   "zh": "有很长一段时间，你拿从前当标准，新来的人和事都显得差一点。那把旧尺子如今也许不常掏出来了，只是碰上新东西，你还是会先比一比。",
+   "en": "For a long while you measured everything against how it used to be, and whatever was new fell slightly short. That old ruler may come out less often now, though you still hold new things up to it first."
+  },
+  "present": {
+   "zh": "你人在这里，心思常留在旧庭院里。新的邀约回得慢，老照片倒翻得勤，手头的事做着做着，就走了神。",
+   "en": "You're here, but your mind is often in the old courtyard. New invitations wait for a reply while old photos get plenty of attention, and halfway through whatever you're doing, you drift off."
+  },
+  "future": {
+   "zh": "往后，旧日可能慢慢退到一个合适的距离，想起来仍是暖的，也不再拦着你做事。哪天又想回去看看，也没什么不可以。",
+   "en": "In time the past may settle at a comfortable distance, still warm to think of and no longer in your way. Some days you might want to go back for a look, and that could be perfectly all right."
+  },
+  "obstacle": {
+   "zh": "手里的办法曾经很灵，所以如今不管用了，你也舍不得换。一遇到新情况，你先想的是怎么让它变回原来的样子。",
+   "en": "Your methods once worked beautifully, so you're loath to change them even now that they don't. Faced with something new, your first thought is how to turn it back into what it was."
+  },
+  "advice": {
+   "zh": "给最近才喜欢上的一样东西找个看得见的位置，摆在旧物旁边就行。旧的不用收走，只是让这个架子上也有现在的你。",
+   "en": "Take one thing you've only recently come to like and give it a place where you can see it, right beside the old ones. Nothing has to be put away; the shelf simply gets to include you as you are now."
+  },
+  "support": {
+   "zh": "怀旧也有它的用处：你清楚地记得，怎样的相处让自己舒服。这份记忆可以拿来当样子，去挑现在的习惯和同伴。",
+   "en": "Nostalgia has its uses. You remember precisely what kind of company put you at ease, and that memory can be a pattern for choosing your habits and companions now."
+  },
+  "hidden": {
+   "zh": "你念念不忘那个地方，想念的也许不只是它，还有那时没什么担子的自己。两样混在一起，就容易一直回原处去找。",
+   "en": "When you can't forget a place, you may be missing more than the place: there's also who you were there, with so little to carry. If the two get mixed together, you could keep going back to the same spot to look."
+  },
+  "conscious": {
+   "zh": "你想给旧东西和新东西都留个位置。旧的放在哪里、隔多久看一次，由你慢慢定；近来才认识的人和事，也想分一点时间给他们。",
+   "en": "You'd like room for both old things and new. Where the old ones go, and how often you look at them, is yours to settle in your own time, and you also want to spare some hours for people and interests you've found lately."
+  },
+  "self": {
+   "zh": "「那时候多好」这句话，你对自己说过不少遍。可你也有点盼着，现在的你能被重新认识一次，连同后来才添的脾气和本事。",
+   "en": "You've told yourself “those were the days” a good many times. Yet part of you hopes the present you might be met afresh, along with the quirks and skills you've picked up since."
+  },
+  "other": {
+   "zh": "这个人在你眼里，老是停在从前的某个时刻。也可能是你一直拿旧照片认人，现在的样子和照片对得上几分，你还说不准。",
+   "en": "In your eyes, this person is always paused at some moment from before. It could be that you've been going by an old photograph, and you can't yet tell how closely the person now matches it."
+  },
+  "bond": {
+   "zh": "你们聊得最起劲的总是从前，一说到最近就冷了场。旧情分够你们坐到一张桌前，再往后，就缺一件新的事一起做。",
+   "en": "You two are liveliest when talking about the old days, and it goes quiet when you get to the present. The history is enough to bring you to one table; what's missing is something new to do together."
+  },
+  "environment": {
+   "zh": "周围的人还照老规矩办事，也还叫着你旧日的称呼。你想换个样子的时候，常有人好心来劝：「以前那样挺好。」",
+   "en": "People around you still go by the old rules and call you by an old nickname. When you'd like to change something, someone kindly tells you, “It was fine the way it was.”"
+  },
+  "hopes": {
+   "zh": "「和以前一样」这句话，你听见会安心，也会有点慌。安心的是好像什么都没丢，慌的是，中间走过的这些年仿佛就不算数了。",
+   "en": "“Just like it used to be” is a phrase that comforts you and unsettles you a little. It sounds as if nothing had been lost, and also as if the years in between didn't count."
+  },
+  "option": {
+   "zh": "手上学着新办法，心里还惦记从前顺手的那一套，这样半新半旧的日子可能要过上一段。比较也许免不了：这家不如那家，现在不如当时。",
+   "en": "Your hands would be learning the new way while part of you misses the old one, and that half-and-half stretch might last a while. Comparisons may creep in: this place against that one, now against then."
+  },
+  "factor": {
+   "zh": "从前那回之所以顺，还靠了当时的人、当时的年纪、当时的闲工夫。这些条件如今剩下几样，关系到老办法能不能照搬。",
+   "en": "If it went well back then, that also had to do with the people, your age and the spare time you had. How many of those conditions remain has a bearing on whether the old way can simply be repeated."
+  },
+  "gain": {
+   "zh": "你或许能给往事找到一个合适的架子，腾出一些心思给现在。没有了比较，眼前的人可能也显得可亲起来。",
+   "en": "You might find the past a shelf that suits it, and free up some attention for the present. Without the constant comparison, the people in front of you could seem more likeable."
+  },
+  "cost": {
+   "zh": "熟人之间许多话不用说，走这条路，你可能得重新介绍自己，重新摸清别人的脾气。头一阵子，会比从前更费神。",
+   "en": "Among people who know you, much goes without saying. This path may ask you to introduce yourself all over again and learn other people's tempers from scratch, and at first that could be more tiring than you're used to."
+  },
+  "common": {
+   "zh": "你们也许都存着一个旧模样，是早些时候留下的，觉得两个人就该那样。遇事照着它来，省去许多商量，也就很少提起要不要改。",
+   "en": "You may both be keeping an old picture, left from earlier days, of how the two of you ought to be. Going by it saves a lot of discussion, and so the question of changing it seldom comes up."
+  },
+  "conflict": {
+   "zh": "争着争着，就有人搬出一句「你以前不是这样的」。听的人像被钉在了旧日里，说的人觉得自己被丢下了，两头都委屈。",
+   "en": "Partway through an argument, someone says, “You never used to be like this.” The one who hears it feels pinned to the past, the one who says it feels left behind, and both are hurt."
+  },
+  "communication": {
+   "zh": "讲完「以前」，也可以接一句「这个星期」，让人知道你近来怎样。别人讲起旧事时，也不用急着纠正细节，先听听其中想念的是什么。",
+   "en": "After “back then,” you can add a line about “this week,” so people know how you've been lately. When others tell old stories, there's no need to correct the details; listen first for what it is they miss."
+  },
+  "body": {
+   "zh": "你还照着从前的作息过日子，身子早已换了节奏。哪个钟点最有精神，走多远正好，按这个月的感觉重新记一遍。",
+   "en": "You still keep your old hours, though your body has moved to a different rhythm. Make a fresh note, based on this month, of when you're most awake and how far a walk feels right."
+  },
+  "mind": {
+   "zh": "有些回忆，你也许反复擦拭，越擦越亮，连当时的不痛快也磨淡了。拿它来量眼前的日子，眼前自然显得粗糙，怎么想都少一点光。",
+   "en": "Some memories you may have polished so often that they shine, and the unpleasant parts have worn faint. Measured against them, the present naturally looks rough, and however you think about it, some light seems missing."
+  },
+  "spirit": {
+   "zh": "你信过一种很干净的好，后来觉得它只留在从前了。它也许没有那么挑日子，换了身衣服，还混在眼前这些寻常人里。",
+   "en": "You believed in a very clean kind of goodness, and came to feel it stayed behind in the past. Perhaps it isn't so particular about dates, and in different clothes it still moves among the ordinary people around you."
+  },
+  "persona": {
+   "zh": "介绍自己的时候，你往往从以前做过什么讲起，近来的事反而一带而过。要开始新的事，你也爱先找个认识的人搭伴，心里才踏实。",
+   "en": "When you introduce yourself, you tend to start with what you used to do and pass quickly over what you're doing now. Before beginning something new, you like to find a familiar face to go with you."
+  },
+  "shadow": {
+   "zh": "讲起从前，你可能会把吵架的那一段剪掉，只留下好天气。剪过的地方你自己是知道的，讲到那里，语速会快一点。",
+   "en": "When you talk about the old days, you may cut the quarrels and keep the good weather. You know where the cuts are, and you speak a little faster when you reach them."
+  },
+  "whole": {
+   "zh": "老歌你会唱，新歌你也在学，有时学着学着，把旧调子带了进去。听的人觉得有点怪，又觉得这样才是你唱的。",
+   "en": "You know the old songs and you're learning new ones, and sometimes an old tune finds its way in. People think it sounds a little odd, and also that no one else would sing it like that."
+  },
+  "origin": {
+   "zh": "这件事也许是照着一个旧样子搭起来的，当初觉得稳妥，没人细看合不合适。图纸还是那张，要住进来的人和要办的事，都已经换过了。",
+   "en": "This may have been built on an old pattern that seemed safe at the time, and nobody checked closely whether it fitted. The drawing is still the same one, while the people and the purpose have changed."
+  },
+  "disturbance": {
+   "zh": "也许是回去看了一眼，才发现熟悉的地方换了招牌，人也认不全了。一直当作退路的那个念头，忽然不太靠得住。",
+   "en": "Perhaps it was one look back that showed the familiar place under a new sign, with hardly a face you knew. The thought you'd kept as a way to retreat suddenly seemed less dependable."
+  },
+  "gravity": {
+   "zh": "一遇到难办的事，你就想起那时候多省心，人也想往回走。那时候也许真的好些，也许也有些难处看不清了；隔着这么远望过去，是一院子白花。",
+   "en": "Whenever something is difficult, you think how easy it was back then, and you want to turn back that way. Perhaps it truly was better, and perhaps some of its troubles are hard to make out now; from this distance, what shows is a courtyard of white flowers."
+  },
+  "resources": {
+   "zh": "你给东西估价，常带着日子的分量：别人看是一件旧外套，你看到的是那几年。这份价钱你自己知道就好，不用跟谁讲通，也不用急着做决定。",
+   "en": "You tend to price things by the days they hold: where others see an old coat, you see those years. It's enough that you know what it's worth. You needn't explain it to anyone or decide anything in a hurry."
+  },
+  "roots": {
+   "zh": "家里也许还留着你旧日的位置：最小的那个，听话的那个，或是总在张罗的那个。回到那里，也许安心，也许憋闷，待久了，总觉得现在的自己没处放。",
+   "en": "At home there may still be an old part kept for you: the youngest, the good one, the one who arranges everything. Slipping back into it may be comforting or stifling, and after a while there's no room for who you are now."
+  },
+  "joy": {
+   "zh": "从前一玩就是半天的东西，现在拿起来没了滋味，你有点失落。喜好也是会长大的，试一样完全不会的，笨手笨脚自有乐趣。",
+   "en": "What used to keep you happy for hours has lost its flavour, and that's a little sad. Tastes grow up too. Try something you can't do at all; being clumsy at it is its own kind of fun."
+  },
+  "daily": {
+   "zh": "做着手上的事，你常拿从前来比：从前这趟车十分钟一班，从前这家店不用排队。手没有停，只是心里那张旧日程，还压在新的上面。",
+   "en": "As you go about things you keep comparing them with before, when the bus came every ten minutes and that shop never had a queue. Your hands don't stop, but in your mind the old schedule still lies on top of the new one."
+  },
+  "shared": {
+   "zh": "亲近的两个人之间，旧账和旧情常常捆成一包。想处得更深，也许要一起打开看看，说说哪些还疼、哪些淡了，要不要翻过去，不必当场定。",
+   "en": "Between two people who are close, old grievances and old affection often get tied into one bundle. Going deeper may mean opening it together and saying what still hurts and what has faded; whether any of it is forgiven needn't be settled on the spot."
+  },
+  "horizons": {
+   "zh": "熟悉的答案用久了，你开始觉得它们解释不了眼前的事。去听听和你最不一样的那种说法，不必马上同意，听完就好。",
+   "en": "You've relied on familiar answers for so long, and now they don't quite explain what's in front of you. Go and hear the view furthest from your own; you needn't agree, only listen to the end."
+  },
+  "calling": {
+   "zh": "你还在用很早以前定下的志向要求自己，没回头看过它合不合身。那时见过的世面有限，现在的你有资格改上几笔。",
+   "en": "You're still holding yourself to an ambition set long ago, without checking whether it fits. You'd seen less of the world then, and you're entitled to make some alterations now."
+  },
+  "community": {
+   "zh": "到了新的圈子里，你可能总像个插班生：别人的玩笑都有来历，你的故事没人听过。可以先问一问，那个玩笑是怎么来的。",
+   "en": "In a new circle you may feel like someone who joined the class halfway through: their jokes all have a history, and nobody has heard your stories. You could begin by asking where one of the jokes came from."
+  }
+ }
+}

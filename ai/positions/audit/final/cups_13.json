@@ -1,0 +1,241 @@
+{
+ "card": "cups_13",
+ "issues": [
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "和这个人待着你觉得安全",
+   "why": "对方若是伤害过用户的伴侣或家人，这句是替用户断言「你觉得安全」。",
+   "zh": "在你眼里，对方很会听，你话没说完，那边已经点头了。和这个人说话，你也许会不自觉多讲几句，过后又纳闷，自己没说的那些，是不是也被听了去。",
+   "en": "To you, this person is a fine listener, nodding before you've finished. You may find yourself telling them more than you meant to, and wonder afterwards whether they've also heard the parts you didn't say.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "平静是被一种感觉打破的：没人说什么，可你就是觉得哪里变了。",
+   "why": "刚接到噩耗或诊断的人会读成「打破平静的只是你的感觉」；这一位本来也该写成猜测。",
+   "zh": "先动的也许是你的直觉：没人说什么，可你就是觉得哪里变了。可能是语气，可能是一次迟到的回复，平静就从那里开始晃。",
+   "en": "Your intuition may have moved first. Nobody said anything, yet you sensed a change; it could have been a tone of voice or a late reply, and that's where the calm began to sway.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "亲近的人大概不用开口，你从放下碗筷的声音里就听得出心情。",
+   "why": "在会发火的家人身边长大的人，正是靠听碗筷声保护自己；写成温情会戳到。丧亲独居的人也没有「屋里的人」。",
+   "zh": "能让你安心的地方，大概是不用时时留意谁脸色的。心情像潮水，在那里涨了退了都没关系，一盏灯，一杯热水，不必马上向谁解释。",
+   "en": "The place that settles you is probably one where you needn't keep watching anybody's face. Moods can come in and go out there like the tide; there's a lamp, something hot to drink, and no need to explain yourself right away.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "倾诉的消息留到第二天再回。先试一周，看看有几条其实等得起。",
+   "why": "深夜来倾诉的人里可能有正处在危险中的，照做会误事。留一个例外。",
+   "zh": "给自己定一条小规矩：晚上过了某个钟点，倾诉的消息留到第二天再回，真有急事的除外。先试一周，看看有几条其实等得起。",
+   "en": "Set one small rule: after a certain hour at night, messages full of troubles wait until morning, except for anything truly urgent. Try it for a week and see how many of them could wait after all.",
+   "resolution": "fixed",
+   "note": "成立；英文例外的说法对齐中文「真有急事」"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "q": 2,
+   "severity": "中",
+   "quote": "when you're being of no use to anyone",
+   "why": "「对谁都没用」是轻生念头里很典型的一句；中文「派不上任何用场」同样会戳到失业、生病的人。陪护的人也歇不了「几天」。",
+   "zh": "帮人原本让你觉得有意义，最近更像一份推不掉的差事。哪天空得出一两个钟头，什么忙也不帮，看看还有什么能让你安静地高兴。",
+   "en": "Helping used to feel meaningful; lately it's closer to a chore you can't refuse. When you can free an hour or two, help with nothing at all, and see what still makes you quietly glad.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "有人愿意跟你说心里话，你也接得住，一天下来心里装了不少，好在还算平静。",
+   "why": "独居没有朋友的人、正在崩溃边缘的人都对不上，尤其「还算平静」是替人下结论。",
+   "zh": "你这阵子感觉很灵，谁情绪不对，一进门就知道。旁人说出口的、没说出口的，你都收了一些进来，一天下来心里装了不少，要静一会儿才放得下。",
+   "en": "Your senses are sharp these days; if someone's out of sorts, you know as you walk in. You take in some of what people say and some of what they don't, and by evening you're carrying a fair amount and need a quiet while to put it down.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你待的地方对心情比较宽容，有人红了眼圈，不会马上被岔开。",
+   "why": "身边其实不安全的人（家里有人施暴、单位压人）被告知「在这里可以凭感觉说话」。加余地。",
+   "zh": "你待的地方里，也许有那么一处对心情比较宽容，有人红了眼圈，不会马上被岔开。在那里凭感觉说话不算丢分，你平时藏着的敏锐也就有了用处。",
+   "en": "Somewhere in the places you spend your time, there may be a corner that's fairly tolerant of feelings; if someone's eyes redden, nobody rushes to change the subject. Speaking from instinct costs you nothing there, and the sensitivity you usually hide comes in useful.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "你们都习惯从小处看一个人过得好不好：茶凉了没有喝，话比平时少了几句。",
+   "why": "和 up.bond（安静地照顾，一杯水放到手边，谁也不多问）几乎是同一件事，连道具都像。共同基础换成「嘴严」。",
+   "zh": "你们好像都替人守得住话，谁讲过的难处，不会在别的饭桌上再听见。这份嘴严从没特意约定过，在你看来，却是两个人之间很牢靠的一块地。",
+   "en": "You both seem able to keep a confidence; a trouble someone told you doesn't turn up again at another table. Nobody ever made it a rule, yet to you that discretion is very firm ground between the two of you.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你花钱常花在让人舒服的东西上：好一点的茶，软一点的毯子，朋友来时的一顿饭。",
+   "why": "手头紧或没有朋友来的人对不上。改成钱或心思都行。",
+   "zh": "钱也好，心思也好，你常花在让人舒服的小处：一杯热茶，一条软和的旧毯子，有人来时多添的一双筷子。你最看重的家当，是别人对你的信任。",
+   "en": "Your money or your care tends to go on small comforts: a hot cup of tea, a soft old blanket, an extra place at the table when someone comes. The possession you prize most is the trust people place in you.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "当时没分开，力气才去得那么快",
+   "why": "刚送走家人的陪护者会读成「你当时做法不对，才把自己耗成这样」。",
+   "zh": "从前别人一难过，你大概也跟着沉下去，觉得这样才算在乎。如今你也许看得出，陪着一个人和替一个人难过是两件事；那时候两样一起扛，难怪会那么累。",
+   "en": "When someone was sad you probably used to sink along with them, thinking that was what caring meant. Perhaps you can see now that keeping a person company and carrying their sorrow are separate things. You carried both; no wonder you were so tired.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "If you go on taking in everyone",
+   "why": "take in 有「欺骗」「收留」的意思，读者会愣一下；中文是谁的情绪都接。",
+   "zh": "如果继续谁来都接，你可能会在某个小地方忽然没了耐心，把自己也吓一跳。早一点说「这次帮不上」，后面或许能好好地帮很久。",
+   "en": "If you go on taking on everyone's troubles, you might suddenly lose patience over something small and startle yourself. Saying “I can't this time” a bit earlier could let you help well for longer.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "把手机放到另一个房间",
+   "why": "独居的病人、夜里等电话的家属照做会误事。",
+   "zh": "你像一间总开着门的屋子，谁的动静都传得进来，躺下了还在想别人的事。夜里让手机静下来，要紧的来电除外，灯也调暗，给这一天一个真正的结尾。",
+   "en": "You're like a house with the door always open, every noise coming in, still thinking of others once you've lain down. Let only the calls that matter ring at night and dim the lights, so the day gets a proper end.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "A “why me” may have risen in you, harsh to the ear but useful news.",
+   "why": "中文「凭什么」是不服气；英文 why me 是遭了难的人在问「为什么是我」，说它是 useful news 很伤重病的人。",
+   "zh": "也许有人提了个过线的要求，或者你累得接不住了，原来的安排晃了一下。你心里可能冒出一句「凭什么」，听着刺耳，倒是条有用的消息。",
+   "en": "Someone's request may have gone over the line, or you were too tired to catch what came, and the old arrangement wobbled. A “why should I” may have risen in you, harsh to the ear but useful news.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "内疚说话很响，未必和眼前真实的需要一样大",
+   "why": "真在照顾重病家人的人会读成「没那么需要你」。",
+   "zh": "拉住你的也许是内疚。刚想为自己留个周末，就会想起谁可能需要你，于是又折了回去。那些需要有的是真的，只是内疚说话太响，常把你自己的那份盖住。",
+   "en": "What holds you may be guilt. You're about to keep a weekend for yourself when you remember who might need you, and you turn back. Some of those needs are real, but guilt speaks so loudly that it often drowns out your own.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你对别人大方，对自己抠得很，给朋友挑礼物不看价，给自己换双鞋要想半个月。",
+   "why": "手头紧的人买双鞋想半个月是没办法，被说成「抠」；「不看价」也对不上。",
+   "zh": "好的那份你常先给别人，轮到自己，鞋总想着再撑一季。手头宽紧是一回事，时间和心力也是你的家当，给出去的那些，也该记在账上。",
+   "en": "The better share often goes to someone else first; when it comes to you, the shoes can always last another season. However much or little money there is, your time and care are assets too, and what you give away belongs in the accounts.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "画里的圣杯带着盖，敞开还是合上，由拿着它的人决定。你也有这样一个盖子可用：今晚不接电话，并不等于不关心。",
+   "why": "和 rev.advice、rev.body 同类：「今晚不接电话」照做，可能漏掉家里或正处在危险中的人的急电",
+   "zh": "画里的圣杯带着盖，敞开还是合上，由拿着它的人决定。你也有这样一个盖子可用：说一句「今晚先不聊了」，并不等于不关心。",
+   "en": "The cup in the card comes with a lid, and whoever holds it decides when it's open. You have a lid like that as well: saying “not tonight” doesn't mean you don't care.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你怕哪天松了手，就不再有人来找你。可你梦里的好日子，恰恰是电话整天没响，你一个人在海边坐到太阳落下去。",
+   "why": "「松了手」/let go 正陪护亲人的人会读到别处；说的只是少管一点",
+   "zh": "你怕哪天管得少了，就不再有人来找你。可你梦里的好日子，恰恰是电话整天没响，你一个人在海边坐到太阳落下去。",
+   "en": "You're afraid that if you did less, nobody would come to you any more. Yet the good day you dream of is precisely one when the phone stays silent and you sit by the sea until sunset.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Hear one person and they seem right; hear the next and so do they, and by evening you've changed sides three times. Which thought is your own only becomes recognizable once the room is quiet.",
+   "why": "英文直引号或美式拼写",
+   "zh": "听完这一个，觉得这边有理，听完那一个，又觉得那边也对，一天下来你换了三回立场。哪个念头是自己的，要等屋里安静了才认得出来。",
+   "en": "Hear one person and they seem right; hear the next and so do they, and by evening you've changed sides three times. Which thought is your own only becomes recognisable once the room is quiet.",
+   "resolution": "fixed",
+   "note": "只统一英式拼写和弯引号，意思没动",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "画面里海水漫过台阶、她坐在王座上，「座位还在高处」说得通。"
+  },
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "只提醒别漏掉别人心情的影响，不偏向哪个选择。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": false,
+   "note": "中文余地够了；英文 why me 读错，见 issues。"
+  }
+ ]
+}

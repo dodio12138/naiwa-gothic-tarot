@@ -1,0 +1,311 @@
+{
+ "card": "wands_02",
+ "up": {
+  "message": {
+   "zh": "你最近的目光有个常去的方向：地图、招聘页，或是另一座城市的天气。它也许已经替你说出了心里在考虑的事。",
+   "en": "Your eyes have had a favourite direction lately: maps, job pages, the weather in another city. It may already be telling you what you've been considering."
+  },
+  "past": {
+   "zh": "那段日子里，你大概把许多心思花在打算上：比较路线，攒条件，衡量走和留。画过的线有些走了，有些没有，没走的那几条，也让你知道了自己在向往什么。",
+   "en": "In those days much of your thought probably went into planning: comparing routes, saving up, weighing going against staying. Some of the lines you drew were followed and some weren't, and even those showed you what you longed for."
+  },
+  "present": {
+   "zh": "手里的底子或多或少，你的心思已经有一半在别的城市。像画里一手抱着地球仪、一手扶着权杖，搬还是不搬，你正在两头掂量。",
+   "en": "Whether you have much in hand or little, half your mind is already in some other town. Like the figure with a globe in one arm and a wand in the other hand, you're weighing whether to move or stay where you are."
+  },
+  "future": {
+   "zh": "往后，眼前的打算可能会慢慢变成具体的安排：一个日期，一笔预算，一个同行的人。要不要真的动身，到那时仍可以由你调整。",
+   "en": "In time, the plans before you may turn into actual arrangements: a date, a budget, someone to go with. Whether you set off could still be yours to adjust when that point comes."
+  },
+  "obstacle": {
+   "zh": "想搬去别的城市，这话一说出口，也许就有人问这边的工作怎么办，问你几时回来看看。哪些要答，哪些可以晚点再答，地图画得再细，这几句还没有地方写。",
+   "en": "Once you mention wanting to move to another city, somebody might ask what happens to your job here, or when you'd be back to visit. Which of those need an answer now and which can wait is something no map, however detailed, has a place for yet."
+  },
+  "advice": {
+   "zh": "拿张纸，把想去的地方写在最右边，把眼下写在最左边，中间画几个空格，然后只填离眼下最近的那一格。",
+   "en": "Take a sheet of paper and write where you'd like to be on the far right and where you are on the far left. Draw a few boxes between them, then fill in only the one nearest to now."
+  },
+  "support": {
+   "zh": "你手上也许已经有一小块站得稳的地方：积累下来的经验，信得过的名声，或者一份固定的节奏。可以先在这里把路看清楚，不用马上动身。",
+   "en": "You may already have a small patch of firm ground: experience you've built up, a name people trust, or a steady routine. You can stand on it and look over the roads first, with no need to set off at once."
+  },
+  "hidden": {
+   "zh": "你对「更大」的想象，也许有一部分是从别人那里借来的：哪座城市才算好，走多远才算数。它可能一直在替你画路线，你还没细看过那是谁的笔迹。",
+   "en": "Part of your idea of “bigger” may be borrowed: which city counts as good, how far counts as far enough. It could have been drawing your route all along, and you may not have looked closely at whose handwriting it is."
+  },
+  "conscious": {
+   "zh": "你想往外拓一步，备选的路已经有两三条，正一条条对着时间和开销核。你要的是一份走得出去、也经得起推敲的计划。",
+   "en": "You want to extend your reach, and there are two or three routes on the table, which you're checking against time and cost. What you're after is a plan that can leave the drawing board and stand up to questions."
+  },
+  "self": {
+   "zh": "你需要有选择的余地，也需要自己拿主意。被人安排好的路，再平坦你也走得不舒服；手里握着全局时，你才觉得踏实。",
+   "en": "You need room to choose, and you need the choosing to be yours. A road laid out by others feels wrong to you however smooth it is; you're at ease when the whole picture is in your hands."
+  },
+  "other": {
+   "zh": "你看见的是一个站在高处盘算的人，很有主见，说起以后条理分明。聊到远方，你们很投机；聊到晚饭谁做，你觉得对方像是没听见。",
+   "en": "You see someone surveying things from high ground, sure of their own mind and orderly about the future. On faraway places the two of you get on famously; on who's cooking dinner, you feel they haven't heard."
+  },
+  "bond": {
+   "zh": "话题可能慢慢转到以后：先做哪件事，要不要一起去一个陌生的地方，哪怕只是随口一提。聊到这些时，你们更像两个凑在一起看图纸的人。",
+   "en": "The talk may be turning gradually to later on: what to do first, whether to go somewhere unfamiliar together, even if it's only mentioned in passing. At such moments you resemble two people bent over the same blueprint."
+  },
+  "environment": {
+   "zh": "你周围的地界正在变宽，外地的消息、跨行的机会、认识新人的场合都比从前多。身边也还有一圈熟悉的墙，替你挡风，也限着视线。",
+   "en": "The territory around you is widening, with more news from elsewhere, openings in other fields, and chances to meet people. There's still a ring of familiar walls too, keeping off the wind and limiting the view."
+  },
+  "hopes": {
+   "zh": "怕的是走出去才发现，外面也不过如此，还丢了原来的好位置。可每次听说有船要开，你又忍不住算一算，自己几时能上去。",
+   "en": "You fear going out only to find it's nothing special, with your good place here lost as well. Yet whenever you hear of a ship about to sail, you can't help working out when you might be aboard."
+  },
+  "option": {
+   "zh": "墙上可能多出一张地图，桌上多出几份反复比较的单子。人还在原地，心已经走了很远，跟人聊天时，你也许常常说起明年。",
+   "en": "A map may appear on the wall and several much-compared lists on the desk. You'd still be where you were while your mind had gone a long way off, and next year might keep coming up in conversation."
+  },
+  "factor": {
+   "zh": "远处那个地方，平常的星期三是什么样子，值得打听清楚。地图上只看得见海岸线，买菜要走多远、晚上静不静，才是往后天天要过的部分。",
+   "en": "It's worth finding out what an ordinary Wednesday is like in that faraway place. A map shows only the coastline; how far you'd walk for groceries and how quiet the nights are is what you'd live with daily."
+  },
+  "gain": {
+   "zh": "站得高了，原来分开的几条路，也许能看出是怎么连着的。就算最后走得不远，亲手画过一次全图，心里装得下的地方可能也大了些。",
+   "en": "From higher up, you might see how several roads that looked separate are joined. Even if you don't go far in the end, having once drawn the whole map yourself may leave you with more room inside."
+  },
+  "cost": {
+   "zh": "想得长远，就得把眼前的一些热闹放下。聚会少去几次，零钱攒进一个还没影子的计划，有时还要独自担着「值不值」的疑问。",
+   "en": "Thinking long term means giving up some of the fun at hand: fewer evenings out, spare change saved for a plan with no shape yet, and at times carrying alone the question of whether it's worth it."
+  },
+  "common": {
+   "zh": "你们大概都不爱冲动行事，大事会先放一晚再说。商量的时候肯给彼此留余地，不急着要一个当场的答复，这是你们共同的底子。",
+   "en": "Neither of you seems much given to impulse; big matters get slept on. When you talk things over, you leave each other room and don't press for an answer on the spot. That's the ground you share."
+  },
+  "conflict": {
+   "zh": "一个说的是三年后，一个问的是这个月。地图摊在桌上，两个人指的却是不同的地方，谁都没错，只是比例尺没有对上。",
+   "en": "One is talking about three years from now, the other is asking about this month. The map lies open and you're pointing at different places. Neither is wrong; you're simply reading at different scales."
+  },
+  "communication": {
+   "zh": "谈计划的时候，把愿望和决定分开讲：哪些只是设想，哪些已经定了。两样混在一起说，听的人不知道该替你高兴，还是该去请假。",
+   "en": "When you talk about plans, keep wishes and decisions apart: say which are only ideas and which are settled. If you mix them, people can't tell whether to be happy for you or go and book the time off."
+  },
+  "body": {
+   "zh": "眼睛已经到了远处，身子还在原地，你最近多半是这样过的。看得太远的时候，近处的饿和困容易漏听，隔一阵低头问问自己，吃过没有，坐了多久。",
+   "en": "Your eyes are already in the distance while your body is still here; that's probably how you've been living lately. When you look that far off, hunger and sleepiness are easy to miss, so check now and then whether you've eaten and how long you've been sitting."
+  },
+  "mind": {
+   "zh": "你常对着远处出神，心里已经住过好几个地方，试过好几种日子。这些设想还很轻，换一个不费什么，所以你想得又大胆又痛快。",
+   "en": "You often gaze into the distance, and in your mind you've already lived in several places and tried several kinds of life. These plans are still light and cost little to swap, so your thinking is bold and enjoys itself."
+  },
+  "spirit": {
+   "zh": "世界比你知道的大，这件事本身就让你振奋。看海，看旧地图，看陌生城市的灯火，你会觉得自己的日子也连着更宽的地方。",
+   "en": "The world is larger than what you know of it, and that alone lifts you. Looking at the sea, at old maps, at the lights of a strange city, you feel your own days connect to somewhere wider."
+  },
+  "persona": {
+   "zh": "谈起计划，你会顺手拿手边的东西当地图：杯子是码头，盐瓶是那座小城。旁人看着桌面，觉得已经跟你去过一趟了。",
+   "en": "When you talk about a plan, whatever's to hand becomes the map: the cup is the harbour, the salt cellar the little town. People look at the table and feel they've already been there with you."
+  },
+  "shadow": {
+   "zh": "你可能喜欢「有得选」胜过真的去选。几条路都留着，感觉自己很自由；真要关上其中几扇门，也许会有点舍不得，又有点慌。",
+   "en": "You may like having options more than taking one. Keeping several roads open feels like freedom, and if you actually had to close a few of those doors, you might feel some regret and a little panic."
+  },
+  "whole": {
+   "zh": "画里的两根权杖，一根握在手里，一根固定在墙上，合起来才是「二」。你也一样，有跟着你走的部分，也有留在原处的部分，出门时还会记得带上钥匙。",
+   "en": "Of the two wands in the card, one is held in the hand and one is fixed to the wall, and together they make the two. You're similar: part of you travels, part of you stays put, and you remember your keys when you go out."
+  },
+  "origin": {
+   "zh": "最初的底子大概打得不错：有地方落脚，有事情可做，大小事都有数。正因为站稳了，才有余裕抬起头来，想外面还有什么。",
+   "en": "The groundwork was probably good: a place to stand, things to do, matters large and small accounted for. Because your footing was sure, you had the leisure to raise your head and wonder what else was out there."
+  },
+  "disturbance": {
+   "zh": "可能是一个来自远处的消息，你起初只是随便听听。后来买菜、等车的时候，心里会冒出一句「要是在那边」，想得多了，眼前这座城就小了一圈。",
+   "en": "It may have been news from far off that you only half listened to at first. Later, buying groceries or waiting for a bus, you'd catch yourself thinking “if I were over there,” and little by little the city in front of you shrank."
+  },
+  "gravity": {
+   "zh": "拉着你的，可能是一件眼下的地方装不下的事：想学的本事，想见识的做法，要到更大的场子里才碰得到。每多打听到一点，你的脚就往前挪半寸。",
+   "en": "What pulls you may be something too large for where you are now: a skill you'd like to learn, ways of working you'd like to see, found only on a bigger field. With each thing you hear about it, your feet edge half an inch forward."
+  },
+  "resources": {
+   "zh": "你清点家底时多半很仔细，哪怕能留的只有一点点，也想给以后存一份。你喜欢手头有余地，让现有的东西能换来更多去处。",
+   "en": "You're probably careful when you take stock, and even when there's very little to spare you'd like to put something by for later. You like to have some slack, so that what's in your hands can open up more places to go."
+  },
+  "roots": {
+   "zh": "让你踏实的地方，也会让你敢往远处想。你也许正在琢磨，根是要扎在原地，还是可以带着走，这两种想法都不算背弃。",
+   "en": "A place that steadies you also lets you dare to think far ahead. You may be wondering whether roots must stay in one spot or can be carried along; neither thought is a betrayal."
+  },
+  "joy": {
+   "zh": "计划本身就能让你高兴：排一趟旅行的路线，构思一部长篇的结构，和喜欢的人商量周末去哪。还没出发，你已经玩起来了。",
+   "en": "Planning is a pleasure in itself for you: plotting a trip, working out the structure of a long story, deciding with someone you like where to spend the weekend. You're having fun before you've even set out."
+  },
+  "daily": {
+   "zh": "你的一天适合先看全局再动手。早上花十分钟排好先后，把一件长远的事切一小块放进去，剩下的杂务自然各归各位。",
+   "en": "Your day goes best when you look over the whole of it first. Spend ten minutes each morning setting the order, slip in a small slice of something long term, and the chores tend to find their places."
+  },
+  "shared": {
+   "zh": "与人共有的，眼下是一份计划：各出多少，各管哪一段，做成之后成果怎么分。把这些摊开来谈，也是在学着把一个人的以后，改写成两个人的。",
+   "en": "What you share with someone at present is a plan: who puts in what, who looks after which part, how the results are divided once it's done. Laying this out openly is also practice in rewriting one person's future as two people's."
+  },
+  "horizons": {
+   "zh": "书上说的那些地方你想亲眼看看，而且想得很具体：几月去风小，住哪条街，带哪本词典。远方对你来说，已经是可以动手安排的事。",
+   "en": "You want to see for yourself the places you've read about, and you've thought about it in detail: which month has less wind, which street to stay on, which dictionary to pack. For you, far away is already something to be arranged."
+  },
+  "calling": {
+   "zh": "你在两张图纸之间比较：一张把眼前这摊守得漂亮，一张带着它去更大的地方。你偏爱第二张，也知道动身以前，还有几处尺寸要量。",
+   "en": "You're comparing two sets of plans: one keeps what you have in handsome order, the other takes it somewhere larger. You favour the second, and you know a few measurements are still needed before setting out."
+  },
+  "community": {
+   "zh": "和人聊到以后，你多半是那个问「接下来呢」的人。你希望认识的圈子能再大一点，有外面的人进来，也有里面的人出去，再带着见闻回来。",
+   "en": "When the talk turns to the future, you're probably the one asking “and then what.” You'd like your circle to grow, with people coming in from outside and people inside going out, then returning with things to tell."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "计划改到第几版了，不妨数一数。新加的那几行，是让事情更好走，还是只把出发的日子又往后挪了一点，你心里多半有数。",
+   "en": "It may be worth counting how many versions the plan has been through. Whether those newly added lines make things easier or merely push the departure date back a little, you probably know already."
+  },
+  "past": {
+   "zh": "有段时间，你也许守着熟悉的地方，没怎么往外走。别人说起远处，你听得很认真，也问得很细，问完又回去做手上的事，没提自己也想去。",
+   "en": "For a time you may have kept to familiar ground and seldom gone beyond it. When people spoke of faraway places you listened closely and asked detailed questions, then went back to work without saying you'd like to go too."
+  },
+  "present": {
+   "zh": "计划停在一半，文件夹还在，你每天点开看一眼，又关上。也可能是眼下的约定和开销把你拴着，想走，暂时抽不开身。",
+   "en": "The plan has stopped halfway. The folder is still there, and each day you open it, glance inside and close it. Or perhaps current commitments and expenses hold you, and you can't get away for the moment."
+  },
+  "future": {
+   "zh": "照这样下去，你也许会在原地越待越熟，也越待越不甘心。计划未必作废，它可能会缩成一个小得多的版本，反倒容易动起来。",
+   "en": "If things go on this way, you may grow more at home where you are and more restless about it. The plan isn't necessarily dead; it could shrink into a much smaller version that is easier to set in motion."
+  },
+  "obstacle": {
+   "zh": "熟悉的地方未必多好，可椅子的高度，邻桌的脾气，回家的路，你样样有数；一想到这些都要重新摸索，刚迈出去的脚就收了回来。",
+   "en": "The familiar place may not be especially good, but you know the height of the chair, the temper of the person at the next desk, the way home. At the thought of learning it all again, your foot draws back."
+  },
+  "advice": {
+   "zh": "给计划封版，不再往里加新的一行，只从现有的条目里挑最便宜、最省事的那件去做。比如去那个地方待上半天，看看街上的人。",
+   "en": "Freeze the plan and add no more lines. From what's already there, do the cheapest and easiest item, such as spending half a day in the place you have in mind and watching the people in the street."
+  },
+  "support": {
+   "zh": "背后有一道墙，其实是好事。你可以拿熟悉的地方当大本营，白天出去探一小段，晚上照旧回来睡，不必一口气搬走。",
+   "en": "Having a wall at your back is a good thing. The familiar place can be your base camp: explore a little by day, sleep in your own bed at night, with no need to move everything at once."
+  },
+  "hidden": {
+   "zh": "你迟疑的原因，也许和路远路近关系不大。可能是怕去了一阵又搬回来，让人觉得当初把话说大了。试过再回来，也算出过这趟门。",
+   "en": "Your hesitation may have little to do with the distance. Perhaps you're uneasy about going, then moving back, and looking as if you'd talked too big. Trying it and coming home would still count as having made the trip."
+  },
+  "conscious": {
+   "zh": "换个环境，又别把现有的安稳丢掉，你在找的就是这样一步。请个短假去看看，先租三个月，类似的法子你都在盘算。",
+   "en": "A change of scene without giving up the security you have: that's the step you're looking for. A few days off to go and see, a place for three months to begin with; you're weighing up ways like these."
+  },
+  "self": {
+   "zh": "你觉得自己的胆子好像变小了，又有点庆幸眼下够安全。两种心情你都不想被人笑话，也不想拿去和走得快的人比，慢慢挪，在你这里也算动。",
+   "en": "You suspect you've grown less daring, and you're also rather glad of the safety. You don't want to be teased for either feeling, or measured against people who move faster; by your own count, inching along is still moving."
+  },
+  "other": {
+   "zh": "在你看来，对方总在说「以后」，很少说到哪一天。你提起一个新地方，那边也说好，可挑来挑去，坐下来的还是那张老位子。",
+   "en": "To you, this person is always saying “later” and seldom naming a day. You suggest somewhere new and they agree, and after much choosing you're both sitting at the same old table."
+  },
+  "bond": {
+   "zh": "你们停在一个舒服的位置，很久没往前也没往后。下一步没人提，提了又岔开，日子照过，只是聊的话越来越像昨天的。",
+   "en": "You've settled into a comfortable spot and haven't moved forward or back in a long while. The next step goes unmentioned or gets sidestepped. Life goes on, though your talks sound more and more like yesterday's."
+  },
+  "environment": {
+   "zh": "你所在的地方安稳得很周到，合同、账单、排好的班，样样替你把日子安顿好了。外头的消息也传得进来，只是到你这里时，往往已经过了报名的日子。",
+   "en": "Where you are, security is very thorough: contracts, bills and rotas have your days arranged for you. News from outside does get in, but by the time it reaches you the sign-up date has often passed."
+  },
+  "hopes": {
+   "zh": "你常替自己算：再攒一点钱，再等一个季度，就可以动身。真算到差不多了，心里反而一慌，因为往后再说「还没准备好」，连自己也不太信。",
+   "en": "You often do the sums: a little more saved, one more season, and you can go. When the figures finally come close, you feel a flutter of panic, because the next time you say “I'm not ready,” even you won't quite believe it."
+  },
+  "option": {
+   "zh": "这一边可能让你继续待在熟悉的范围里，日常照旧，变动不大。安稳是真的，偶尔望着窗外发愣，或许也是真的。",
+   "en": "This side might keep you within familiar bounds, your routine intact and little changed. The security would be real, and so, perhaps, would the moments when you catch yourself staring out of the window."
+  },
+  "factor": {
+   "zh": "你嫌小的这个地方，平日里替你挡着些什么，做比较时容易忘。看惯了的好处也是好处，就像看惯了的不便，也还是不便。",
+   "en": "What this place you find too small shields you from day to day is easy to forget when you compare. An advantage you've grown used to is still an advantage, just as a familiar nuisance is still a nuisance."
+  },
+  "gain": {
+   "zh": "你可能保住一块难得的安稳，也有机会把搁了一半的计划重新理顺。没有出发的日子在后面催，或许更容易看出哪些部分真值得做，哪些可以划掉。",
+   "en": "You may keep a rare bit of stability and have a chance to put the half-finished plan in order. With no departure date pressing, it could be easier to see which parts are worth doing and which can be crossed out."
+  },
+  "cost": {
+   "zh": "时间会在原地悄悄过去。有个名额或合作找上门时，你可能还在对照表格，等到点头，机会也许已经给了别人；这种账平时看不见，想起来才觉得贵。",
+   "en": "Time slips by quietly while you stay put. An opening or a project may come up while you're still comparing columns, and by the time you nod, the place could have gone to someone else. Such costs stay invisible until you look back and feel them."
+  },
+  "common": {
+   "zh": "你们熟悉的大概是同一片地方：哪家店的汤好喝，哪条路晚上亮一些，不用说就知道。这份熟是两个人一起攒的，往后走不走，它都算数。",
+   "en": "You probably know the same patch of ground: which place does a good soup, which street is better lit at night, no explaining needed. You built up that familiarity together, and it counts whether or not you go anywhere."
+  },
+  "conflict": {
+   "zh": "「再看看吧」说过太多回，已经不像一个答复了。留在原地本来也能算个决定，只是没有谁这样讲明过，于是每提一次，就要重新僵一回。",
+   "en": "“Let's wait and see” has been said so often that it no longer sounds like an answer. Staying put could be a decision too, but nobody has ever called it one, so each time it comes up you're stuck all over again."
+  },
+  "communication": {
+   "zh": "说到计划时，少铺垫背景，多说卡在哪里。一句「有点怕」，比十条客观理由更容易让人听懂，也更容易换来有用的主意。",
+   "en": "When you talk about a plan, cut the background and say where you're stuck. “I'm a bit scared” is easier to understand than ten objective reasons, and more likely to bring you a useful suggestion."
+  },
+  "body": {
+   "zh": "日子的路线可能有点单一，看的总是那几样东西，走的总是那几步路。身体不算累，只是有点闷，像一间太久没开窗的屋子。",
+   "en": "Your days may be following the same route, with the same few things to look at and the same few steps to take. Your body isn't tired so much as stuffy, like a room whose window hasn't been opened for too long."
+  },
+  "mind": {
+   "zh": "你在「万一」里打转：万一不适应，万一回不来，万一比现在差。每个都有道理，堆在一起就把门挡住了；一次只挪开一个来看，会好走一些。",
+   "en": "You're circling among what-ifs: what if you don't adapt, what if you can't return, what if it's worse than now. Each is reasonable; piled together, they block the door. Take them one at a time, and it gets easier to pass."
+  },
+  "spirit": {
+   "zh": "原先让你向往的远处，近来看着有点平，可能是看了太久却没走近。向往也需要沾一点真实的泥土，哪怕只是去一趟邻近的小镇。",
+   "en": "The far places you used to long for have looked rather flat lately, perhaps because you've gazed at them so long from the same spot. Longing needs some real soil on its shoes, even from a trip to the next town."
+  },
+  "persona": {
+   "zh": "你对外总说「挺好的，没打算动」，语气稳当。碰上新的事，你先讲风险，别人便以为你不感兴趣，其实你可能回头就去查了半宿。",
+   "en": "To others you say, in a steady voice, that you're fine and have no plans to move. When something new comes up you list the risks first, and people assume you're not interested, though you may well read about it half the night."
+  },
+  "shadow": {
+   "zh": "那些「现实原因」可能多半是真的，合约、家务、钱，都得一样样解开。其中也许有一两条，是因为心里没底才留着的；它替你挡过一阵，不必急着赶它走。",
+   "en": "Most of those “practical reasons” may well be real: a contract, household duties, money, each to be untied in turn. One or two are perhaps kept because you feel unsure. They've sheltered you for a while, and there's no rush to send them off."
+  },
+  "whole": {
+   "zh": "你怕变动，也正因为这样，把手边的日子照看得很细：东西放在哪儿，谁爱吃什么，你都记得。那点不安和这份细心是一块布的两面，都算你的。",
+   "en": "Change makes you uneasy, and for the same reason you look after daily life closely: where things are kept, who likes to eat what. The unease and the attentiveness are two sides of one cloth, and both belong to you."
+  },
+  "origin": {
+   "zh": "一开始图的大概就是稳妥，规矩定得细，样样都留了后手。那时这样做有它的道理，后来你想要的多了，安排还是原来的尺寸。",
+   "en": "Safety was probably the aim from the start, so the rules were drawn up in detail and there was a fallback for everything. That made sense then. You've come to want more since, and the arrangements are still their original size."
+  },
+  "disturbance": {
+   "zh": "可能是同伴说了一句「要不明年再去」。你答应得很快，快得自己都有点吃惊，过后才发觉，松一口气的时候，心里也沉了一下。",
+   "en": "Perhaps someone you'd planned it with said, “Let's leave it till next year.” You agreed so quickly it surprised you, and only afterwards noticed that along with the relief, something in you had sunk."
+  },
+  "gravity": {
+   "zh": "往回拉你的是「已经习惯了」。它没有声音，也不讲道理，只在你打开订票页面时，让你想起家里的花还要浇。",
+   "en": "What draws you back is simply being used to things. It makes no sound and offers no argument; it only reminds you, just as you open the booking page, that the plants at home need watering."
+  },
+  "resources": {
+   "zh": "你把手里的东西看得紧，像画里那样把地球仪抱在胸前，也许是因为本来就不宽裕。守着它也有守着的花费，比如几次没去成的机会，可以一起算进去。",
+   "en": "You keep a tight hold on what you have, like the globe hugged to the chest in the card, perhaps because there was never much to spare. Holding on has its costs too, such as a few chances not taken up, and they can go into the sum as well."
+  },
+  "roots": {
+   "zh": "熟悉的屋檐让你安心，也让你迈不开步。画里左边墙上那根权杖被金色托架扣着，好看，牢靠，也离不开那面墙；你的牵挂有点像它。",
+   "en": "The familiar roof soothes you and also keeps you from striding out. The wand on the left of the card is held to the wall by a golden bracket, handsome, secure and unable to leave. Your attachments are a little like that."
+  },
+  "joy": {
+   "zh": "你喜欢的玩法可能很久没换过了，熟门熟路，也不会出错。有件事你有点想试，又觉得不像自己会做的，那里头说不定藏着一次痛快的胡闹。",
+   "en": "The ways you have fun may not have changed in a long while: familiar, with nothing to get wrong. Something you'd half like to try but think isn't quite you might hold an afternoon of glorious silliness."
+  },
+  "daily": {
+   "zh": "待办表排得很漂亮，颜色都分好了，做掉的没有几条。你花在整理上的工夫，有时比做事还长，整齐的页面容易让人觉得已经干完了。",
+   "en": "Your to-do list is beautiful, fully colour-coded, and few items are crossed off. Arranging it sometimes takes longer than the work, and a tidy page easily gives the feeling that everything is already done."
+  },
+  "shared": {
+   "zh": "两个人共用的东西，可能谁也不敢先动：一笔共同的存款，一个说好要改的安排。变动让人发怵，先各自说出最怕丢掉的是哪一样，往下谈会轻松一些。",
+   "en": "Perhaps neither of you dares be the first to touch what you hold in common: joint savings, an arrangement you agreed to change. Change is daunting, and talking gets easier once each of you has said what you'd most hate to lose."
+  },
+  "horizons": {
+   "zh": "你把远方安排在「以后」，以后里什么都有，就是没有日期。眼前的安稳是真的好，也真的容易让人忘了，自己还问过一些更大的问题。",
+   "en": "You've filed the faraway places under “later,” and later has everything in it except a date. The comfort you have now is truly good, and it also makes it easy to forget you once asked some larger questions."
+  },
+  "calling": {
+   "zh": "你的名片还合用，只是念出来有点没劲。想去更大的地方试试，又舍不得已经挣下的位置，眼下你可能更愿意先守住它，再慢慢往四周看。",
+   "en": "Your title still fits, though it sounds a little dull when you say it. You'd like to try somewhere larger and hate to give up the place you've earned, so for now you may prefer to hold on to it and look around slowly."
+  },
+  "community": {
+   "zh": "和老朋友在一起，你也许最省力，生人多的场合能推就推。你对以后的愿望里，可能有一两张还不认识的面孔，只差哪次聚会多坐十分钟。",
+   "en": "Old friends may be your easiest company, and you skip gatherings full of strangers when you can. Your hopes for later might include a face or two you don't know yet, if you stayed ten minutes longer somewhere."
+  }
+ }
+}

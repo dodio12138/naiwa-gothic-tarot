@@ -1,7 +1,7 @@
 // 分享结果图：在浏览器里用 Canvas 合成 1080×1920 竖版图，不需要服务器
 import QRCode from 'qrcode';
 
-const W = 1080, H = 1920;
+const W = 1080;
 const GOLD = ['#fff1cf', '#f2c77e', '#c88a45', '#7a4216'];
 const COL = { gold: '#c88a45', goldHi: '#ecc98a', text: '#efe3cf', muted: '#a99a8d', yellow: '#f6d94f', rev: '#d58aa0', iris: '#a9c77a' };
 const FONT_ZH = '"Noto Serif SC", "Songti SC", serif';
@@ -96,7 +96,7 @@ function drawCard(ctx, A, c, x, y, w, h) {
  * @param o.footer    { cta, url }
  * @param o.assets    { art(id), frame, plate, divider, starchart }
  */
-export async function renderShare(o) {
+export async function renderShare(o, H = 1920) {
   const en = o.lang === 'en';
   const FT = en ? FONT_EN : FONT_ZH;
   const allText = [o.head.small, o.head.big, o.head.spread, o.head.question, o.footer.cta,
@@ -175,6 +175,7 @@ export async function renderShare(o) {
   const contentBottom = footerTop - 48;   // 文字和页脚之间留出呼吸空间
   const textW = 860;
   const items = [];
+  let cardW = 0;
   if (o.layout === 'one') {
     const c = o.cards[0];
     const f1 = `400 ${en ? 29 : 32}px ${FONT_ZH}`, f2 = `400 ${en ? 26 : 28}px ${FONT_ZH}`;
@@ -187,14 +188,28 @@ export async function renderShare(o) {
     // 张数多：每张只列「位置 · 牌名 · 正逆」，两栏排
     for (let i = 0; i < o.cards.length; i += 2) items.push({ type: 'mini', cs: o.cards.slice(i, i + 2), h: 46 });
   } else {
+    // 每张牌的解读要放完整，不能断在半句：从大到小试「字号 · 带不带低语 · 牌的宽度」，用第一个放得下的；
+    // 都放不下时字不再缩（手机上会看不清），把图加高重画
     const five = o.layout === 'five';
-    const fT = `400 ${five ? 25 : 27}px ${FONT_ZH}`, fW = `400 ${five ? 22 : 24}px ${FONT_ZH}`;
-    o.cards.forEach((c) => {
-      ctx.font = fT; const lt = wrap(ctx, c.text, textW).slice(0, 2);
-      ctx.font = fW; const lw = five ? [] : wrap(ctx, c.whisper, textW).slice(0, 1);
-      const lhT = five ? 36 : 40, lhW = 36;
-      items.push({ type: 'card', c, lt, lw, lhT, lhW, fT, fW, h: 46 + lt.length * lhT + lw.length * lhW + 22 });
-    });
+    const room = (w) => contentBottom - headBottom - 60 - (w * 1.5 + 64 + (five ? 76 : 0));
+    const full = (W - 140 - 2 * 22) / 3;
+    const tries = five
+      ? [[25, 0, 232], [23, 0, 232], [23, 0, 204]]
+      : [[27, 1, full], [25, 1, full], [25, 0, full], [25, 0, 250]];
+    for (const [px, whisper, w] of tries) {
+      const fT = `400 ${px}px ${FONT_ZH}`, fW = `400 ${px - 3}px ${FONT_ZH}`;
+      const lhT = Math.round(px * 1.46), lhW = Math.round(px * 1.34);
+      items.length = 0;
+      o.cards.forEach((c) => {
+        ctx.font = fT; const lt = wrap(ctx, c.text, textW);
+        ctx.font = fW; const lw = whisper ? wrap(ctx, c.whisper, textW) : [];
+        items.push({ type: 'card', c, lt, lw, lhT, lhW, fT, fW, h: 46 + lt.length * lhT + lw.length * lhW + 22 });
+      });
+      cardW = w;
+      if (items.reduce((n, it) => n + it.h, 0) <= room(w)) break;
+    }
+    const over = items.reduce((n, it) => n + it.h, 0) - room(cardW);
+    if (over > 0) return renderShare(o, H + Math.ceil(over));
   }
   const textH = items.reduce((a, it) => a + it.h, 0);
 
@@ -202,7 +217,7 @@ export async function renderShare(o) {
   const labelH = o.layout === 'one' ? 0 : 64;
   let cw, ch, cols;
   if (o.layout === 'one') { cols = 1; ch = Math.min(820, contentBottom - headBottom - textH - 90); cw = ch / 1.5; }
-  else if (o.layout === 'three') { cols = 3; cw = (W - 140 - 2 * 22) / 3; ch = cw * 1.5; }
+  else if (o.layout === 'three') { cols = 3; cw = cardW; ch = cw * 1.5; }
   else if (o.layout === 'grid') {
     // 6 张 3 列、7～8 张 4 列、9～10 张 5 列；高度不够时整体缩小
     const n = o.cards.length;
@@ -212,7 +227,7 @@ export async function renderShare(o) {
     const byH = ((contentBottom - headBottom - textH - 80) - rows * labelH - (rows - 1) * 14) / rows / 1.5;
     cw = Math.min(byW, byH); ch = cw * 1.5;
   }
-  else { cols = 5; cw = 232; ch = cw * 1.5; }   // 五张：略微重叠的扇形，牌更大
+  else { cols = 5; cw = cardW; ch = cw * 1.5; }   // 五张：略微重叠的扇形，牌更大
   const fanDrop = 76;   // 扇形两端下沉 + 旋转后牌角伸出的高度
   const gridRows = o.layout === 'grid' ? Math.ceil(o.cards.length / cols) : 1;
   const cardsH = gridRows * (ch + labelH) + (gridRows - 1) * 14 + (o.layout === 'five' ? fanDrop : 0);

@@ -1,0 +1,182 @@
+[
+ {
+  "at": "up.present",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你大概已经在跟人打听，还有什么别的事可做。不想再接着做的是哪一件，你心里有数；下一件做什么还说不上来，这两样不必同时有答案。",
+  "new_zh": "眼前这些都摆得好好的，挑不出毛病，你却老忍不住往别处看。不想再接着做的是哪一件，你心里有数；下一件做什么还说不上来，这两样不必同时有答案。",
+  "old_en": "You've probably begun asking around about other things you could do. You know which piece of work you don't want to carry on with; what you'd take up next isn't clear yet, and you don't need both answers at once.",
+  "new_en": "Everything in front of you is neatly arranged and hard to fault, and still your eyes keep straying elsewhere. You know which piece of work you don't want to carry on with; what you'd take up next isn't clear yet, and you don't need both answers at once.",
+  "why": "原句断言用户在打听别的工作，也没有牌味；换成码好的杯子和望向别处的眼睛"
+ },
+ {
+  "at": "up.hidden",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "也许有个很久没碰的愿望，还在什么地方轻轻地响。它可能已经牵动过你好几回：路过某扇橱窗会慢下来，听人提起某个话题，会忽然安静。",
+  "new_zh": "也许有门很久没碰的手艺，还在什么地方轻轻地响。它可能已经牵动过你好几回：路过琴行会慢下来，看到别人的速写本，会多翻两页。",
+  "old_en": "A wish you haven't touched in a long while may still be humming somewhere. It could have tugged at you more than once: you slow down past a certain shop window, or fall silent when a certain subject comes up.",
+  "new_en": "Some craft you haven't touched in a long while may still be humming somewhere. It could have tugged at you more than once: you slow down outside a music shop, or turn a few extra pages of someone else's sketchbook.",
+  "why": "「很久没碰的愿望、橱窗前慢下来、听到某话题忽然安静」：戒瘾的人读成瘾头，求子和流产的人读成婴儿用品店"
+ },
+ {
+  "at": "up.bond",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "两个人照旧来往，你心里却好像开始望向更远的地方。想离开的未必是这个人，也许是一种样子：话题每次走到差不多的深度，就停了。",
+  "new_zh": "两个人照旧来往，你心里却好像开始望向更远的地方。觉得不够的是哪一处，也许说得出一两样，比如话题每次走到差不多的深度，就停了。",
+  "old_en": "You go on seeing each other as before, though part of you seems to be looking further off. It needn't be the person you want to leave; it may be a pattern, the way talk always stops at about the same depth.",
+  "new_en": "You go on seeing each other as before, though part of you seems to be looking further off. You may be able to name a thing or two that isn't enough, such as the way talk always stops at about the same depth.",
+  "why": "被伴侣伤害的人想离开时，读到「想离开的未必是这个人」像在劝留"
+ },
+ {
+  "at": "up.environment",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "周围的日子照旧，该忙的忙，该聊的聊，没什么人看出手上这件事你已经做腻了。真听说了，有人也许会愣一下，也可能有人坐下来，多问你一句。",
+  "new_zh": "周围的日子照旧，该忙的忙，该聊的聊。你也许在悄悄翻别处的课表和招人启事，还没什么人看出来。真听说了，有人可能会愣一下，也可能有人坐下来，多问你一句。",
+  "old_en": "Life around you goes on as usual, people busy, people chatting, and few have noticed that your work has gone stale for you. If they heard, some might look puzzled, and someone might sit down and ask you more.",
+  "new_en": "Life around you goes on as usual, people busy, people chatting. You may be quietly looking through courses and openings elsewhere, and few have noticed. If they heard, some might look puzzled, and someone might sit down and ask you more.",
+  "why": "「手上这件事做腻了」全牌反复出现，换成具体动作"
+ },
+ {
+  "at": "up.factor",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你想离开的究竟是哪一部分，值得单独说清楚：是事情本身，是眼下的做法，还是待在里面时的感受。这几样差得很远，后面的路也跟着不同。",
+  "new_zh": "你想换掉的究竟是哪一部分，值得单独说清楚：是事情本身，是眼下的做法，还是做的时候那份感受。这几样差得很远，后面的路也跟着不同。",
+  "old_en": "It's worth being clear which part you want to leave: the thing itself, the way it's done at present, or how you feel while you're in it. These are far apart, and each points to a different road.",
+  "new_en": "It's worth being clear which part you want to change: the thing itself, the way it's done at present, or how you feel while you're doing it. These are far apart, and each points to a different road.",
+  "why": "有轻生念头的人读到「你想离开的究竟是哪一部分」「待在里面时的感受」，会接到自己身上"
+ },
+ {
+  "at": "up.cost",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "到了新地方，得从头让人认识你。熟人、口碑、顺手的门路，都是你一只一只垒起来的，一时搬不过去，头一阵子难免事事要开口问。",
+  "new_zh": "到了新地方，得从头让人认识你。熟人、口碑、顺手的门路，都是你一点一点攒起来的，一时搬不过去，头一阵子难免事事要开口问。",
+  "old_en": "In a new place, people would have to get to know you from scratch. Familiar faces, a good name, knowing whom to ask: you stacked these up one by one, and they can't all move at once, so at first you may need to ask about everything.",
+  "new_en": "In a new place, people would have to get to know you from scratch. Familiar faces, a good name, knowing whom to ask: you gathered these little by little, and they can't all move at once, so at first you may need to ask about everything.",
+  "why": "垒杯子的比方全牌超过三处"
+ },
+ {
+  "at": "up.conflict",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你说想换件事做，听的人先想到的是往后怎么安排。一个还在讲为什么，一个已经在问什么时候、钱够不够，两边都觉得对方没在听。",
+  "new_zh": "你说想搬去别的城市住一阵，听的人先想到的是往后怎么安排。一个还在讲为什么，一个已经在问什么时候、钱够不够，两边都觉得对方没在听。",
+  "old_en": "You say you'd like to do something else, and the other person thinks first of how it would all be arranged. One is still on the why while the other is asking when, and whether the money stretches, and each feels the other isn't listening.",
+  "new_en": "You say you'd like to live in another city for a while, and the other person thinks first of how it would all be arranged. One is still on the why while the other is asking when, and whether the money stretches, and each feels the other isn't listening.",
+  "why": "「换件事做」太密，换成具体的一桩"
+ },
+ {
+  "at": "up.shared",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "和别人共有的，也许不只是东西，还有几条为从前定下的规矩、一个谁都没再提的计划。用不上的可以一起放下，腾出手来，才看得清如今想共有什么。",
+  "new_zh": "和别人共有的，也许不只是东西，还有几条从前定下的规矩，比如谁管账，周末归谁安排。不合用的可以一起改一改，改的时候，才看得清如今想共有什么。",
+  "old_en": "What you share with others may go beyond things: a few rules made for an earlier time, a plan nobody mentions now. You can put down together what no longer serves, and with free hands see what you'd like to share these days.",
+  "new_en": "What you share with others may go beyond things: a few rules made in earlier days, such as who keeps the accounts and who plans the weekend. You can change together what no longer fits, and in changing it see what you'd like to share these days.",
+  "why": "流产或停止求子的两个人读到「一个谁都没再提的计划」「用不上的可以一起放下，腾出手来」，等于叫他们放下孩子"
+ },
+ {
+  "at": "up.joy",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你的乐趣藏在没人要求的事情里：去一个陌生小镇闲逛半天，学一样暂时用不上的手艺。成品好不好不要紧，好玩的是还不知道会做成什么样。",
+  "new_zh": "你的乐趣像画里小路边的紫色野花，长在没人要求的地方：去陌生小镇闲逛半天，学一样暂时用不上的手艺。好玩的是，还不知道会做成什么样。",
+  "old_en": "Your fun is in things nobody asked of you: an afternoon wandering round a strange little town, a craft you have no use for yet. The result hardly matters; the pleasure is in not knowing how it might turn out.",
+  "new_en": "Your fun is like the purple wildflowers beside the path in the picture, growing where nobody asked for them: an afternoon wandering round a strange little town, a craft you have no use for yet. The pleasure is in not knowing how it might turn out.",
+  "why": "补回小路边的紫色野花"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "掌声的分量，在你这里也许正在变轻。你想成为的，是说不清自己算什么头衔、但知道每天为什么出门的那种人。",
+  "new_zh": "掌声的分量，在你这里也许正在变轻。你想成为的，是像画里那样，斗篷磨毛了边也不在意，却知道自己为什么出门的那种人。",
+  "old_en": "Applause may be losing some of its weight with you. The person you'd like to be may have no clear title, but knows why they leave the house each morning.",
+  "new_en": "Applause may be losing some of its weight with you. The person you'd like to be is a little like the one in the picture, not minding a cape that's frayed at the edges, and clear about why they set out.",
+  "why": "补回破边斗篷，去掉头衔的说法"
+ },
+ {
+  "at": "rev.message",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "话起了头又咽回去，包拎起来又放下，这类小动作最近可能多了些。想换件事做，和想接着做下去，也许在轮流冒头，看看它们各在什么时候出现。",
+  "new_zh": "话起了头又咽回去，包拎起来又放下，这类小动作最近可能多了些。想出门看看，和想待在熟悉的地方，也许在轮流冒头，看看它们各在什么时候出现。",
+  "old_en": "A sentence begun and swallowed, a bag picked up and put down: there may be more of these small gestures lately. Wanting to do something else and wanting to carry on with this could be taking turns; watch when each one shows up.",
+  "new_en": "A sentence begun and swallowed, a bag picked up and put down: there may be more of these small gestures lately. Wanting to go and look around and wanting to stay somewhere familiar could be taking turns; watch when each one shows up.",
+  "why": "「想换件事做」太密，改回和拎包相配的说法"
+ },
+ {
+  "at": "rev.environment",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "身边总有事等着你：一份没交接完的工作，一句「那这边谁来管」。说的人也许只是随口，你每听一次，就把申请换岗的事又往后推一推。",
+  "new_zh": "身边总有事等着你：一件做到一半的活，一句「那这边谁来管」。说的人也许只是随口，你每听一次，就把自己想试的那件事又往后推一推。",
+  "old_en": "There's always something nearby waiting on you: work not yet handed over, someone wondering who'd look after things here. It may be said lightly, but each time you hear it, you put off asking for a different post a little longer.",
+  "new_en": "There's always something nearby waiting on you: a job half done, someone wondering who'd look after things here. It may be said lightly, but each time you hear it, you put off the thing you'd like to try a little longer.",
+  "why": "断言用户在申请换岗；没有工作的人、在家陪护的人读到对不上"
+ },
+ {
+  "at": "rev.cost",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "老是悬着，可能要搭上不少来回的工夫。打听好的事，过一阵又得重新问；刚学会的几样，搁久了也得从头捡。",
+  "new_zh": "老是定不下来，可能要搭上不少来回的工夫。打听好的事，过一阵又得重新问；刚学会的几样，搁久了也得从头捡。",
+  "old_en": "Leaving it up in the air may cost you a good deal of repeated work. What you'd found out has to be asked all over again, and the few things you'd just learned need picking up from scratch after lying idle.",
+  "new_en": "Leaving it undecided may cost you a good deal of repeated work. What you'd found out has to be asked all over again, and the few things you'd just learned need picking up from scratch after lying idle.",
+  "why": "「悬着」和冲突那段重复，也避开悬吊的字眼"
+ },
+ {
+  "at": "rev.conflict",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "吵起来也许总绕回同一处：一个受不了一直悬着，一个受不了被人催。争的其实是几时给个准话，到底要换什么，反而没怎么谈。",
+  "new_zh": "吵起来也许总绕回同一处：一个受不了没有准话，一个受不了被人催。争的其实是什么时候定，到底要改什么，反而没怎么谈。",
+  "old_en": "Quarrels may keep circling back to the same spot: one can't bear being left hanging, the other can't bear being rushed. The real dispute is over when to give an answer, while the change itself hardly gets talked about.",
+  "new_en": "Quarrels may keep circling back to the same spot: one can't bear not knowing, the other can't bear being rushed. The real dispute is over when to decide, while the change itself hardly gets talked about.",
+  "why": "英文 left hanging、中文「一直悬着」带悬吊的字眼"
+ },
+ {
+  "at": "rev.spirit",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "你也许试过好几样寄托，每样热过一阵就搁下，转一圈又回到最早那一样。总忍不住捡回来的那件事，或许就有你在乎的东西，值得多花点时间。",
+  "new_zh": "让你有寄托的东西，也许换过好几样：读一阵诗，看一阵鸟，又跟人去爬了几回山。每样都留下一点什么，几句背得出的诗，几种叫得出名字的鸟，不必选出哪样才算数。",
+  "old_en": "You may have tried several things to believe in, each warm for a while and then set aside, only to circle back to the first. The pursuit you keep picking up again may hold what you care about, and could deserve more of your time.",
+  "new_en": "What gives you something to hold on to may have changed several times: poetry for a while, then birdwatching, then hill walks with other people. Each has left you something, a few lines by heart, a few birds you can name, and none has to be the real one.",
+  "why": "戒瘾的人读到「总忍不住捡回来的那件事……值得多花点时间」，等于鼓励复发；反复回到伤人关系里的人也一样"
+ },
+ {
+  "at": "rev.resources",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你舍不得的，是已经花进去的钱和年月。它们像那两排杯子，摆在眼前闪着光，让人很难说换就换。看重它们，和往后还要不要接着往里花，是两件事。",
+  "new_zh": "你舍不得的，是已经花进去的钱和年月。它们像斗篷上绣好的金线，一针一针都是自己的，拆起来心疼。看重它们，和往后还要不要接着往里花，是两件事。",
+  "old_en": "What you can't part with is the money and years already spent. Like those two rows of cups they gleam in front of you and make it hard to change course. Valuing them is one matter; whether to keep spending on them is another.",
+  "new_en": "What you can't part with is the money and years already spent. They're like gold thread stitched into a cloak, every stitch your own and painful to unpick. Valuing them is one matter; whether to keep spending on them is another.",
+  "why": "正逆位资源都用杯子，换成斗篷上的金线"
+ },
+ {
+  "at": "rev.future",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "这件事换还是不换，你可能还会来回几次。每来回一次，想要什么、缺什么，也许就更具体一点，不再只是一阵心情，也更容易拿出来跟人商量。",
+  "new_zh": "远处那几座山，去还是不去，你可能还会来回想几次。每想一次，想要什么、缺什么，也许就更具体一点，不再只是一阵心情，也更容易拿出来跟人商量。",
+  "old_en": "You may go back and forth a few more times over whether to make the change. With each round, what you want and what's missing might grow more specific than a passing mood, and easier to talk through with someone.",
+  "new_en": "You may go back and forth a few more times over whether to try for those far-off mountains. With each round, what you want and what's missing might grow more specific than a passing mood, and easier to talk through with someone.",
+  "why": "逆位「换还是不换」连着五段，拆开；补回远山"
+ },
+ {
+  "at": "rev.support",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "就算当初想换的那件事没有换成，也没有白忙。问过的人，学过的几招，弄明白的门道，都还在你手里，把眼下的事改一改，同样用得上。",
+  "new_zh": "当初打听过的那件事，就算没有成，也没有白忙。问过的人，学过的几招，弄明白的门道，都还在你手里，把眼下的事改一改，同样用得上。",
+  "old_en": "Even if the change you once looked into never happened, it wasn't wasted effort. The people you asked, the few skills you picked up, the ins and outs you learned are all still yours, and just as useful for improving what you do now.",
+  "new_en": "Even if the thing you once looked into never happened, it wasn't wasted effort. The people you asked, the few skills you picked up, the ins and outs you learned are all still yours, and just as useful for improving what you do now.",
+  "why": "同上，去掉一处「换」"
+ }
+]

@@ -1,0 +1,220 @@
+{
+ "card": "pentacles_02",
+ "read": 76,
+ "verdict": "画面的数量、位置、丝带和帆船都对，多数段落具体、认得出牌位。问题集中在两处：正位太多段都在写「临时改时间」，关系三段因此撞在一起；逆位太多段都收在「减到一件」。另有一段起源放进感情问题会读歪。",
+ "issues": [
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "这周你挪一挪，下周换对方挪",
+   "why": "正位约十一段都在写「计划临时变、随时挪」：support、self、bond、environment、option、common、conflict、persona、roots、origin、disturbance。其中 bond、common、conflict 三段全落在改时间上，common 说「临时改时间不用多解释」，conflict 又说「摩擦多半出在改时间上」，彼此撞意思。",
+   "fix": "bond 留改时间；common 改写两人都懂得分担或都不爱把日子排死，conflict 改写钱或精力往哪头多放；其余段落分一些给「轻快」「收支周转」「分轻重」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想弄懂的东西可以一次只挑一个",
+   "why": "逆位的出路几乎都是「减掉几样、只留一件」：future 主动放下一件、support 收到一件上、advice 挑一件不做、gain 推掉几件、joy 砍掉两个、horizons 一次挑一个、calling 看哪一样停了会心疼、community 先回一个人。换个位置也通。",
+   "fix": "advice、future 保留这层意思，其余几段停在描述这个位置的情形，或改写钱与时间失衡、账目混乱、忽略了身边人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "这件事一开始就是兼着做的",
+   "why": "origin 也会接感情类问题。放进一段关系里，「兼着做」「手上已经有一摊，又添了一样」会读成一开始就脚踏两头；而且整段没有「大概」「也许」，把来历写成了既成事实（逆位那段有「大概」）。英文 something done on the side 更容易读歪。",
+   "fix": "改成事情开始时你本来就不清闲，并加上留余地的词，中英文一起改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "也许还有一层是不好意思拒绝",
+   "why": "和 rev.conscious「答应得太多、留给自己的太少，这个毛病你打算改」是同一件事：那边说自己清楚知道，这边说还没看清。自我探索牌阵正是拿这两个角色对照。rev.gravity「怕让人失望」也是这一层。",
+   "fix": "conscious 只留理顺账目和日程；hidden 保留不好意思拒绝这一层，gravity 也换一个角度。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "你觉得自己也是其中的一件，只是说不准排在第几",
+   "why": "正位的感情牌义是在事务间找平衡、保持轻松，「被排在后面」是逆位「忙到忽略了对方」。结果和 rev.other「分不太清那份心不在焉是对你」一样，都落在「不确定自己重不重要」，正逆位混了。",
+   "fix": "正位写你眼中的对方忙而有余、愿意为见面调整；不确定的感觉留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "事情不大，跟着歪掉的倒有好几样",
+   "why": "扰动问的是变故。这里认定那件事是小事，up.disturbance 也说「它本身不大」。真正遇到丧亲、失业、分手的人读到，会觉得自己的事被说轻了。",
+   "fix": "不评价事情大小，只写它让哪些东西跟着挪了位置；正逆位都改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "两种说法都听一听",
+   "why": "前文没有提到任何两种说法，读者不知道指什么；英文 both accounts 同样没有着落。",
+   "fix": "说清是哪两种，如「书上说的和自己试出来的」，或删掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "把吃饭和睡觉也当成拍子，到点就停",
+   "why": "「停」没有宾语，紧跟着吃饭和睡觉，像是到点就停止吃饭睡觉。英文写的是到点停下手里的事。",
+   "fix": "补出停的是手上的活。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "忙的时候容易话只回一半",
+   "why": "语序不顺，「容易」不能直接接「话」。",
+   "fix": "改成「忙的时候，话容易只回一半」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "一周里有几天要两头跑",
+   "why": "默认这个决定会让人在两地之间跑，还要算路上的时间；很多决定（要不要开口、要不要继续）套不进去。",
+   "fix": "改成更通用的一件事：这个决定会让注意力分成几份、切换要花多少工夫。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "把它从五件事上收回来，放到一件上，分量就出来了",
+   "why": "后半句是一条行动建议，和 advice 的位置重叠；助力要说的是手边已有的力量。「分量就出来了」也有些含混。",
+   "fix": "写这股肯接的劲眼下能帮上什么，不教人怎么调配。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "低",
+   "quote": "忙乱慢慢变成一种熟练",
+   "why": "正位的现状是忙而有节奏，「忙乱」是逆位的起点；和前半句「照这个节奏走下去」也不接。英文 the scramble 同样。",
+   "fix": "把「忙乱」换成「忙碌」，英文改 busyness 一类的词。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那件你第三次说「回头再弄」的事",
+   "why": "次数写得太死，像在说一件确有其事的经历；每日一签常会翻到，对不上的人会觉得突兀。英文 for the third time 同样。",
+   "fix": "放宽成「那件一再说回头再弄的事」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "一闲下来就心虚",
+   "why": "rev.past「闲着也觉得落了什么」、up.hidden「你有点离不开这份忙」和这段都在说人依赖忙碌，正逆位的隐藏面分不太开。",
+   "fix": "shadow 留这一层，另外两段换一个角度。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也算回来了",
+   "why": "和 rev.spirit「也算没断」是同一个收尾方式，都是「先做一点点，也算……」；「回来」指回到哪里也要想一下。",
+   "fix": "换掉其中一个收尾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "理完往往比从前更亲近",
+   "why": "是对结果的打包票；正为钱闹得很僵的两个人读来会觉得轻巧。",
+   "fix": "收在「理清楚了，至少说得明白」一类的话上，或加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "This scramble doesn't have room for all of you",
+   "why": "all of you 会先读成「你们所有人」。",
+   "fix": "改成 the whole of you。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "closeness gets better at handling change",
+   "why": "英文里 closeness 不会「更擅长应付」什么，是照中文搭配直译。",
+   "fix": "改成亲近不那么容易被变化动摇的自然说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "时间改了又改",
+   "why": "up.bond 那条点名的「临时改时间」母题在这段也有，另有 option、roots 同类。",
+   "fix": "三段都换掉改时间的说法，roots 同时加余地、不写固定的家庭晚饭。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "让你害怕，也让你松了口气",
+   "why": "正在照顾病人或刚失去亲人的人读来，像在说东西掉了其实松了口气。",
+   "fix": "改写成想把钱和时间摊开看、又怕看见缺口。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "不妨每天空出一小段",
+   "why": "描述日常的位置写成了建议，和 advice 重叠（common_pentacles_02 第 1 条）。",
+   "fix": "停在描述日常怎样被临时的事挤乱。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

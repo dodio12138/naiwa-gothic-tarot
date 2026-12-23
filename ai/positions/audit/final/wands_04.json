@@ -1,0 +1,186 @@
+{
+ "card": "wands_04",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "花环搭在四根杖上，少一根就挂不平。",
+   "why": "每日一签最常见到；刚失去亲人的人读到的是「少了一个就再也平不了」",
+   "zh": "花环搭在四根杖上，不靠哪一根单独撑着。你这份安稳，大概也由几个人、几件小事一起托着，只是平时不会去数。",
+   "en": "The garland rests on four wands, and no single one carries it alone. Whatever steadiness you have now is probably held up by a few people and a few small things as well, though you don't usually count them.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "气氛松快下来，你也有了心思好好坐下吃顿饭",
+   "why": "刚办完丧事、刚离婚或陪护结束的人，会读成「你其实松了口气」",
+   "zh": "有一段已经落定，哪怕别的事还悬着，这一块可以打上勾了。心情未必马上跟着松快，不过手上少了一件事，能腾出工夫好好坐下来吃顿饭。",
+   "en": "One part of this is settled. Other things may still be up in the air, but this one can be ticked off. Your mood may not lighten at once, yet with one thing fewer to carry there's time to sit down to a proper meal.",
+   "resolution": "fixed",
+   "note": "成立；改稿「手上少了一件事」和 one thing fewer to carry，刚结束陪护或办完丧事的人仍会读成卸了包袱，再改",
+   "final": {
+    "zh": "有一段已经落定，哪怕别的事还悬着，这一块可以打上勾了。心情未必马上跟得上，这不要紧，饭可以坐下来慢慢吃了。",
+    "en": "One part of this is settled. Other things may still be up in the air, but this one can be ticked off. Your mood may take a while to catch up, and that's fine; dinner, at least, can be eaten sitting down and slowly."
+   }
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "眼下太舒服了，舒服得让人不想动。",
+   "why": "生病、欠债、在难堪关系里的人读到「你就是太舒服」，像在说他不肯努力",
+   "zh": "安稳成了习惯，人就不大想动。该谈的改动一提起来，就被「现在不是挺好」挡回去，下一步也就一直没有开头。",
+   "en": "Once steadiness turns into a habit, nobody much wants to move. Whenever a needed change comes up, “but it's fine as it is” sends it away, and the next step never gets started.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "彼此的习惯，你们已经摸得差不多，相处不用再试探，可以松一口气了。",
+   "why": "断言关系已经安稳到可以放心；刚被欺骗、刚分开或刚认识的人都对不上",
+   "zh": "彼此的习惯，你们也许已经摸熟了一些，相处时少了些试探。有些一直默认的事，似乎也到了可以坐下来正式说一说的时候。",
+   "en": "You may know each other's habits a little better by now, with less testing of the water. Things long taken for granted seem ready to be sat down with and talked over properly.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼下进账未必多，样样都在用，心里就稳。",
+   "why": "欠债、失业的人读到「进账不多但心里稳」，是把难处说没了；前半句买桌子修门也写成了事实。另外「修好的门」和 a door that closes properly 不完全一致",
+   "zh": "你愿意把钱花在看得见、摸得着的地方：一张结实的桌子，一扇关得严的门，一间收拾出来的屋子。数目大小在其次，天天用得上，对你来说才算值。",
+   "en": "You like money to go into things you can see and touch: a solid table, a door that closes properly, a room put in order. The amount comes second; being used every day is what makes a thing worth it to you.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "谁做什么都清楚，配合起来也顺手。到点了有人喊一声「走啦」",
+   "why": "默认有工作、有同事；失业或独自做事的人对不上",
+   "zh": "日子也许有了稳定的节拍，哪件事放在什么时候，你心里清楚，做起来也顺手。到点了说一声「收工」，关灯，锁门，这一天就有了收尾。",
+   "en": "Your days may have found a steady beat: you know what belongs at which hour, and it runs smoothly. When it's time you say “that's it for now,” turn off the lights and lock up, and the day has a proper ending.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "菜凉了两道，人也没到齐，这样的晚上照样能吃得开心。",
+   "why": "每日一签最常见到；桌边刚少了一个人的人，读到「人没到齐照样开心」会很疼",
+   "zh": "菜凉了两道，椅子也不成套，这样的一桌照样有它的好。眼下还不圆满的地方，未必挡得住已经在场的那一点高兴。",
+   "en": "Two dishes have gone cold and the chairs don't match, and a table like that still has its charm. Whatever is unfinished right now needn't stand in the way of the bit of gladness that has already arrived.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "为了这个，你愿意先让半步，也愿意多等一等。",
+   "why": "在关系里一直受伤的人，会读成继续退让、继续等是对的，而且是「你自己愿意」",
+   "zh": "你要的是把关系理顺：小事别再绊人，该高兴的时候能放心高兴。为了这个，你愿意先开口，把绊人的那几件摆到明处。",
+   "en": "You want things to run smoothly between people: no more tripping over trifles, and freedom to be glad when there's cause. For that you're ready to speak first and bring the few things that trip you up into the open.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "甜的部分还在，要多一点耐心才尝得到。",
+   "why": "被伴侣伤害或欺骗的人，会读成「他还是好的，再忍忍」；「你们还算和睦」也说得太实",
+   "zh": "你们常被小事绊一下：谁忘了说一声，谁的朋友先见。哪几件笑一笑就能过去，哪几件该坐下来好好说，你心里大概已经分得出来。",
+   "en": "The two of you keep tripping over small things: who forgot to mention something, whose friends to see first. You can probably tell by now which of them a laugh will settle, and which need sitting down and talking through.",
+   "resolution": "fixed",
+   "note": "成立；改稿「哪几件……哪几件……你大概分得出来」和同牌 rev.shared 的改稿撞句式，换了写法",
+   "final": {
+    "zh": "你们好像常被小事绊一下：谁忘了说一声，谁的朋友先见。有的笑一笑就过去了，有的笑过以后还硌着，在你看来，后一种该坐下来好好说一回。",
+    "en": "The two of you seem to keep tripping over small things: who forgot to mention something, whose friends to see first. Some are gone with a laugh, and some still chafe after the laugh; to you, those seem worth sitting down and talking through."
+   }
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "旧账先放着",
+   "why": "被欺骗过的人会读成「过去的事别再提」；英文 leave old scores alone 更重，像在说你爱翻旧账",
+   "zh": "有不满就挑个平常日子说，别攒到聚会上。一回只谈一件，别的另找时间，说清楚你希望下回怎么做。",
+   "en": "If something bothers you, bring it up on an ordinary day and don't save it for the party. Take one matter at a time, find another day for the rest, and say how you'd like it done next time.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你还有别处可以坐一坐，再慢慢回去。",
+   "why": "在家里受伤害的人，会读成躲一会儿还是要回去；英文 before going back 更实",
+   "zh": "你的家也许不止一个地方：一间屋子，一家常去的小店，一条走熟了的路。哪一处待着不舒服，你还有别处可以坐一坐，那里也算你的。",
+   "en": "Home may be more than one place for you: a room, a little café you always go to, a road you know by heart. When one of them isn't comfortable to be in, there's somewhere else to sit, and that counts as yours too.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "话说重了一句。扎一座花门，难免有几枝是歪的，人照样从底下走过去。",
+   "why": "被家人用话伤过的人，会读成「不过是说重了一句，别计较」；开头「聚到一起本来是高兴的事」也默认了有家可聚",
+   "zh": "能让人安心的地方，也免不了出小岔子：谁来晚了，菜咸了，灯泡又坏了一只。扎一座花门，难免有几枝是歪的，人照样从底下走过去。",
+   "en": "Even a place that settles you has its small mishaps: someone's late, the food's too salty, another bulb has gone. Any arch of flowers has a few crooked stems, and people walk under it all the same.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "先不忙着追究谁松了手，扶稳了再说",
+   "why": "被欺骗、被背叛的人，会读成「别追究了，先把关系保住」",
+   "zh": "一起搭起来的东西晃了一下，你才看出，哪一根是两个人共同扶着的。往后哪几根还想一起扶，哪几根各自拿回去，可以慢慢分清。",
+   "en": "Something you built together wobbles, and only then do you see which pole you were both holding up. Which ones you'd still like to hold together, and which each of you takes back, can be sorted out slowly.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.roots",
+   "ok": false,
+   "note": "写手担心只适合同住，确实；而且「话说重了」会把家人的伤害说轻，已列"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "招呼别人、自己饭凉，陪护的人读来是被看见，不是责备"
+  },
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "请客的情形写得具体，不会误伤"
+  }
+ ]
+}

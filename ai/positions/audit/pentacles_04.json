@@ -1,0 +1,263 @@
+{
+ "card": "pentacles_04",
+ "read": 76,
+ "verdict": "四枚星币、石凳、集市的位置都写对了，正位的助力、资源、快乐几段很有分寸。主要问题：逆位扰动把变故说轻；逆位几乎段段都是「手松开」；门、墙、钥匙的比方用得太多；正逆位的过去、考虑因素写得太像。",
+ "issues": [
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "原以为整面墙都会塌，结果只是有点透风",
+   "why": "扰动问的是变故。替读者宣布结果不严重，正在丧亲、失恋、丢了工作的人读来是把失去说轻，也是编了结果。英文 what you got was a bit of a draft 更轻佻。",
+   "fix": "停在「有一处松开了，别处也跟着要重新安放」，不说后果大小。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你有一阵子把东西抱得很紧",
+   "why": "up.past 写「攥紧的习惯还没完全跟上」，这段也写从前抱得紧、现在松一些，正逆位都是同一段来路，只差松到几成。",
+   "fix": "逆位改从另一层写：那时东西留不住、收放没有准头，留下了什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "一个把问清楚当成关心，一个听着像盘查",
+   "why": "和 up.bond「行程要报备，别的朋友提起来要小心」是同一件事：一方盯得紧、一方觉得闷。rev.bond 的「不再事事都要交代」、rev.conscious 的「少问一句「去哪了」」也在这条线上。",
+   "fix": "bond 换成稳而少变化、什么都先留着；查问这层只留在 conflict。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你感觉得到其中的在乎",
+   "why": "前面写的是报备行程、不敢提别的朋友，紧接着替读者解释成在乎。若读者正处在被管控的关系里，这话会帮着把管控说成爱。",
+   "fix": "只写守得牢、有点闷，不替这种做法找理由，也去掉报备这类具体管控。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "松开手，就可能有东西真的回不来",
+   "why": "逆位约十二段都靠手攥紧、松开说话：past、present、future、obstacle、option、gain、cost、common、hopes、disturbance、resources、daily。换个位置也通。",
+   "fix": "手的比方留三四段，其余直接写分享、花钱没准头、给对方空间、交出位置这些具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你往往多坐一会儿，再多坐一会儿",
+   "why": "正位约十一段是同一句话：守住了，安稳，可也动不了：past、present、future、obstacle、conscious、hopes、option、cost、origin、gravity、calling。底线、边界、舍不得投入这几层偏少。",
+   "fix": "留七八段，gravity、origin、hopes 换成责任、怕失去、想有自己的一份等别的层次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你身上有一道城门",
+   "why": "门、墙、钥匙的比方全牌出现在九段里：up.conflict、up.roots、up.whole、rev.other、rev.option、rev.shared、rev.roots、rev.disturbance、rev.community。口径是一张牌同一意象最多三次。",
+   "fix": "留 up.roots、rev.other 等三处，其余换成具体的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "两类分量不同，写在同一栏里容易看走眼",
+   "why": "和 up.factor「这两样常常混在一起，分量其实差得很远」骨架和收尾都一样：分成两类、别混、分量不同。rev.message「这两样感觉不同，值得分开看一看」也是。",
+   "fix": "逆位换个写法，只提一件事，如给出去之后自己还剩多少。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "并没有每一枚都抱着。你也可以有的留得紧，有的放得松",
+   "why": "把踩在脚下的两枚读成放得松。牌义资料写「头上顶着、脚下踩着，不花、不借、不分享」，踩着也是守着；up.obstacle 也拿脚下两枚说动不了，两段对同一画面解释相反。",
+   "fix": "换一个依据，如抱着星币的人背后就是热闹的集市；或不用画面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那一下的小气你自己也瞧见了，于是多解释了两句",
+   "why": "开头留了余地，后面却当成真发生过的事来写，还直接用「小气」称呼读者，带指责。英文 flicker of stinginess 同样。",
+   "fix": "写成舍不得和怕不够，不下评语，也不编找借口的过程。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你愿意分了，这件事本身就容易带来帮手",
+   "why": "「分」没有宾语，容易先读成愿意分手或分开。",
+   "fix": "改成「你愿意把东西分给别人了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "they won't know where to begin caring about you",
+   "why": "begin caring about you 成了「开始在乎你」，等于说朋友现在并不在乎；中文是不知道从哪里关心起。won't 也太满。",
+   "fix": "改成 they may not know what to ask or how to help 一类的意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别人就不知道该从哪里关心你",
+   "why": "把没人关心的原因算在读者身上，正难过、不想多说的人读来像被怪罪。",
+   "fix": "写成多说一句近况，朋友就多一个接话的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "不再像从前那样让你满足了",
+   "why": "对工作的不满写得很肯定，没有「也许」，容易被当成该离开的暗示。",
+   "fix": "加上留余地的词。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "刚送出的好意都快变成欠条了",
+   "why": "和 rev.hidden「大方底下，也许还藏着一点交换的意思」同一层：给了又计较回报。",
+   "fix": "mind 改成担心松开之后会不会不够用，或在两种做法间来回想。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "让人来坐坐，把空着的地方用起来",
+   "why": "整段是在建议怎么布置和待客，没有说家和安心的地方现在是什么样，像 advice。",
+   "fix": "先写家里现在的状态，建议最多留半句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你看到的对方很稳，也很紧",
+   "why": "形容人「很紧」意思不清，要看到下一句才猜出是嘴紧。",
+   "fix": "改成「很稳，嘴也很紧」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "后来的安稳是靠它，后来的不肯放也是",
+   "why": "「不肯放」直接当名词用，后半句省得太多，要读两遍；整段也没有留余地的词。",
+   "fix": "拆成完整的话，并加「大概」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "钥匙本来就在自己手上",
+   "why": "常见的励志说法，放在哪张牌都行。",
+   "fix": "删掉钥匙这句，停在想去集市逛逛的心思上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你有底子，也有底线，这两样眼下都靠得住",
+   "why": "手头正紧的人读来对不上，也像在说他不缺钱。",
+   "fix": "写成底子厚薄不论；up.resources 同样加「哪怕不多」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "话也许说得很轻",
+   "why": "和 rev.disturbance 同类：把变故限定成一句轻描淡写的话，遇到真的变故时像被说小。",
+   "fix": "改成到了要动一动的时候，不评价轻重。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "把一本你不同意的书读到最后",
+   "why": "描述信念的位置写成了建议（common_pentacles_02 第 1 条）；rev.body 的泡脚同类，一并改。",
+   "fix": "停在描述怎样看待新说法。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有的是没留神漏掉的",
+   "why": "刚失去亲人或关系的人读来，像在说是自己没留神才失去的；骨架也和两段 factor 相同。",
+   "fix": "改成留意东西离开手的那一刻。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一顿人到齐的饭",
+   "why": "接在「留不住的」后面，丧亲的人读来会刺一下。",
+   "fix": "换成不涉及人的例子。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "所以一开始就带着点摇摆",
+   "why": "rev.past 改写成留不住之后，两段成了同一层；也是「起头没弄好，后来的麻烦从这来」的骨架。",
+   "fix": "改从一份不计较的起头写。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

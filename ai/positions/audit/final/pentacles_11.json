@@ -1,0 +1,124 @@
+{
+ "card": "pentacles_11",
+ "issues": [
+  {
+   "at": "up.origin",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "没有大计划，也没跟谁宣布，只是顺手翻开了第一页。",
+   "why": "把猜测写成了具体往事；被逼着学、为生计转行的人会觉得说的不是自己。",
+   "zh": "起头的大概是一点单纯的好奇：想知道这东西是怎么回事。不必有大计划，也不必跟谁宣布，像顺手翻开一本书的第一页。",
+   "en": "It probably started with plain curiosity, a wish to know how the thing worked. It needed no grand plan and no announcement, much like opening a book to its first page.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "another says just get stuck in",
+   "why": "get stuck in 是英式俗语，很多读者会按字面读成「就卡在那里」，和中文「直接上手」相反。",
+   "zh": "能教你的人说法各不一样，这一位要你从头来，那一位说直接上手。也许谁都没有错，只是这里缺一个看得见你走到哪一步的人。",
+   "en": "Those who could teach you all say something different: one wants you to start from the beginning, another says to dive straight in. Perhaps none of them is wrong; what's missing is someone who can see how far you've got.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "q": 4,
+   "severity": "中",
+   "quote": "The thing you said you'd do has slipped by another day.",
+   "why": "中文「说好要去办的事」没说是谁答应的，英文成了「你答应的事你又拖了」，被指责惯了的人会读成是自己的错。",
+   "zh": "说好要去办的事，又往后挪了一天。催的话讲过几遍，已经像窗外的雨声，听见了也不动，真正让人泄气的，是开始拿不准说过的还作不作数。",
+   "en": "Something the two of you had agreed on has slipped by another day. The reminders have been repeated until they sound like rain outside the window. What really disheartens is no longer being sure that what's said still counts.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "真想弄懂那样的地方，总得挑个晴天走过去一次。",
+   "why": "生病、行动不便、要陪护或没有路费的人去不了，会读成「光看屏幕不算数」。",
+   "zh": "远方的事你知道得不少，多半是从屏幕上看来的。画里远处有树林和粉色的花树，想离它近一点，也许可以挑个晴天去走走，或者找个去过的人细细问一回。",
+   "en": "You know a fair amount about faraway things, most of it from a screen. There are woods and pink-blossoming trees in the distance in the card; to get a little closer to a place like that, you could pick a clear day and go, or ask someone who has been.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文补上中文里「也许可以」的余地。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "做完划一笔，月底再看，那一排划痕很能鼓舞人。",
+   "why": "「一排划痕」会被有自伤经历的人读成身上的痕迹，还说「鼓舞人」；英文 row of marks 同样。",
+   "zh": "每天留一小格学习的时间，放在同一个钟点，很合你的性子。活可以从最基础的做起，做完打个勾，月底再看，那一排勾很能鼓舞人。",
+   "en": "A small daily slot for learning, always at the same hour, suits your temperament. The tasks can be basic; tick each one off, and by the end of the month the row of ticks is encouraging to look at.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "也许能得到一个扎实的开头：基本功，一两位愿意教你的人，还有看得见的小进步。往后想朝哪边长，这一段可能都用得上。",
+   "en": "You could get a solid beginning: the basics, one or two people willing to teach you, and small progress you can see. Whichever way you choose to grow afterwards, this stretch might prove useful.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "up.joy",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favorite",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "让你眼睛发亮的是初学的乐趣：第一次烤成的面包，第一首弹完整的短曲。喜欢一个人也像学一门新课，你会认真记下对方爱吃什么。",
+   "en": "What lights you up is the fun of being new at something: the first loaf that rises, the first short piece played to the end. Liking someone resembles a new subject too, and you make careful note of their favourite foods.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "「习惯等人讲、等人点头」和好学的正位接得上，也没有责怪的口气。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "书签一句已经不在，现在是「可能被一次不如意的结果打断」，够泛。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "「也许」「可能」都在，还替自责懒的人松了一扣。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "只是换一种算时间的法子，不偏向哪个选择，生病的人按平常一周算也合适。"
+  },
+  {
+   "at": "rev.calling",
+   "ok": true,
+   "note": "「换过好几版」有「可能」，不伤人。"
+  },
+  {
+   "at": "up.spirit",
+   "ok": true,
+   "note": "「弄懂一件事的瞬间」和权杖侍从相近，只是雷同，没有伤人或误读。"
+  }
+ ]
+}

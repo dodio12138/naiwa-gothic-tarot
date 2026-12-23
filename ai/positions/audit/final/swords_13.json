@@ -1,0 +1,154 @@
+{
+ "card": "swords_13",
+ "issues": [
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许正因为放不下，你才看得那么细，又迟迟没说自己在意。",
+   "why": "刚分手或被伴侣伤害过的人，会读成「你其实还放不下他，只是没说」。给「在乎」留出别的对象。",
+   "zh": "你以为自己只是在客观分析，底下可能还藏着一点在乎，也许是在乎某个人，也许是在乎自己有没有被公平对待。看得那么细，兴许就为了这个。",
+   "en": "You think of this as detached analysis, but there may be some caring underneath, perhaps about a person, perhaps about whether you've been treated fairly. That could be why you look so closely.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，「多半」改成「兴许」，和英文 could 一样留余地。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "想好了才回去，待几天就走，话说得直，心里倒是记挂的。",
+   "why": "默认有个老家、家人还在、而且心里记挂。父母已不在的人回不去，被家人伤害过的人会读成「你其实还惦记他们」。",
+   "zh": "让你安心的家，也许留着一点距离：一个人待着不算冷落，话说得直也不伤和气。这样的地方不热闹，却很耐久。",
+   "en": "The home that settles you may be one with a little distance in it, where being left alone isn't a slight and blunt words do no harm. It isn't a lively sort of place, but it lasts.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你对朋友大概挑得严，来往的人不多，留下的都听得进真话。",
+   "why": "独居、没有朋友的人会读成「没人来往是因为你太挑」。",
+   "zh": "凑数的热闹你大概不太爱去，来往的人少一些不要紧，只要听得进真话。对将来你也不靠许愿，更像列一张单子，隔一阵划掉几条不再想要的。",
+   "en": "You probably don't care for company that only fills the room, and don't mind having fewer people around if they can hear the truth. You don't wish for the future so much as keep a list, crossing off now and then what you no longer want.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿「宁可……也要……」语病，理顺，英文跟着改。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "只是这习惯比当初的缘由活得更久。",
+   "why": "断定当初的危险已经过去，防备是多余的。还处在被伴侣或家人伤害里的人，会读成「早就没事了，是你自己放不下」。",
+   "zh": "有一阵子，你把自己守得很紧，别人的好意也要先验一验真假。那时候大概有它的道理，这习惯也一路跟到了现在，留多少，由你慢慢定。",
+   "en": "For a time you kept yourself closely guarded and tested even kindness to see if it was real. There were probably good reasons then. The habit has come with you this far; how much of it to keep is yours to decide, slowly.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "旧日的失望还在替你做判断。",
+   "why": "说得太死，刚被骗过的人会读成「问题出在你不肯再信人」。先承认这份小心有来由，再说它卡在哪里。",
+   "zh": "旧日的失望可能还在替你做判断，它的小心不是没有来由。只是新的人、新的事刚到跟前，就已经按从前的样子定了性，后面的话便听不进去了。",
+   "en": "Old disappointment may still be doing your judging for you, and its caution didn't come from nowhere. But someone or something new has barely arrived before it's filed under what went before, and after that you stop listening.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "于是来问的少了，你又以为是别人先走远的。",
+   "why": "孤单、没有朋友或刚被离开的人，会读成「不是别人走远，是你把人冷走的」。改成两边都可能误会。",
+   "zh": "你的话落到别人那里，也许比说出口时冷了几度。你觉得是简短，听的人可能当成不耐烦，便不太敢多问；两边都以为对方想清静，其实未必。",
+   "en": "Your words may arrive a few degrees colder than they left you. You mean to be brief; others could be hearing impatience, and hesitate to ask more. Each side may think the other wants to be left alone, which might not be so.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "走到后来四周很清静，灯也少了几盏。",
+   "why": "独居、情绪很低的人读来，越走越静、灯一盏盏灭，像在写人慢慢消失；英文 very peaceful all round, with a few less lights on 更像一种解脱。",
+   "zh": "「别再欠谁的」这个念头，推着你往人少的地方走。能自己搬的不叫人，能不回的就不回，走到后来四周很清静，想找个人说句话，倒要往回走一段。",
+   "en": "The thought of never again owing anyone keeps steering you to where there are fewer people. You carry what you can alone and leave messages unanswered, until it's very quiet all round, and finding someone to talk to means walking back a little way.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "杯子放歪了，话说错了一个字，两双眼睛马上都看得见，也都忍不住要说",
+   "why": "和 rev.bond「互相打分，谁有一点不周到，马上就被记下」几乎是同一件事，都是两个人互相挑错。改 common，写共同的另一面：好话都省着说。",
+   "zh": "你们也许都把好话省着说，心里觉得很好，嘴上只给一句「还行」。这两个字有多重，两个人大概都听得懂，只是谁也没告诉过谁。",
+   "en": "You may both be sparing with praise: you think a thing is very good, and all you say is “not bad.” You probably both know how much those two words weigh, and neither has ever mentioned it to the other.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favors",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "你打定主意不再让人占便宜，也不再轻易心软。规矩立得很明白：少解释，少欠人情，谁越界就跟谁疏远。",
+   "en": "You've made up your mind not to be taken advantage of again, nor to soften so easily. The rules are clear: explain less, owe no favours, and step back from anyone who crosses the line.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favors",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "你把人情算得很清，不欠，也不借，麻烦确实少了。也许有些好东西一直想送人，却没有送出去，那里面可能有你真正看重的。",
+   "en": "You keep strict accounts of favours, never owing and never lending, and it does save trouble. There may be some good things you've long meant to give away and haven't, and what you truly value could be among them.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "散伙那句已经不在，现在写的是别把感受当证据审，合适。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "吃过的亏划出了线，和正位「坐得高看得清」分得开；「也许」留了余地。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "话重，但说的是两个人，没有归罪一方，是逆位王后该说的难听真话，留。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": true,
+   "note": "怕变硬、又为脱口的好话高兴，两面都有，不伤人。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": false,
+   "note": "末句会让孤单的人以为是自己把人冷走的，已在 issues 给改法。"
+  }
+ ]
+}

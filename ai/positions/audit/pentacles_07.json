@@ -1,0 +1,271 @@
+{
+ "card": "pentacles_07",
+ "read": 76,
+ "verdict": "76 段中英文都逐段读过，并对照了牌面。锄头、目光、星币灌木、石墙和石塔都写对了，没有预测，具体例子多。主要问题是：正位大半在讲「慢慢长」，逆位大半在讲「换来换去、做一半」；正位的潜意识和阴影是同一段；正逆位有几对角色分不开；还有两处中文会读错或用错词。",
+ "issues": [
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "手上开着好几个头，每个都做到一半",
+   "why": "逆位约十三段都是「换来换去、半途而废」：past「半途放着的事」、future「又去刨另一处」、obstacle「来回摆」、cost「换来换去的次数多了」、common「开了头没做完的事」、persona「几周后就不太提起」、gravity「没做完的旧事」、resources「零零散散花在了好几处」、roots「就在想下一处」、daily 本句、horizons「书单换了一轮又一轮」、community「进得快，淡得也快」、mind「刚想好这个方案，又开始羡慕那一个」。连着读像在反复数落。牌义里「投入方向不对」「该做的都做了，外面不配合」几乎没写。",
+   "fix": "roots、community、persona、horizons、resources 里改掉五六段，换成方向不对、努力看不到回报的灰心、外部进度不配合。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "安稳也是这样一层层厚起来的",
+   "why": "正位约十二段都是「慢慢长起来」：option「每天做一点」、gain「来得不快」、cost「没有掌声的那一种」、common「慢慢长的事」、environment「节奏偏慢」、spirit「慢功夫」、origin「一天天照料出来」、resources「一点点攒起来」、roots 本句、joy「一点点成形」、horizons「急不得」、community「慢热」。resources、roots、joy 三段挨着，「一点点」「一层层」也重复。",
+   "fix": "resources、roots、horizons、community 里至少换三段，写停下来评估、挑选留什么、调整方向。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "其实也想早点尝到甜头",
+   "why": "与 up.hidden 是同一段：hidden「你嘴上说不急，心里也许已经在拿自己的进度和别人比」，shadow「看到别人先有了收成，你心里也许会酸一下……『慢工出细活』你讲得更响了些」。都是嘴上不急、心里和别人比。「和别人比」在 rev.environment、rev.disturbance、rev.calling 又各来一次。",
+   "fix": "shadow 保留；hidden 换成别的，如潜意识里已经知道哪一处该放弃，只是还没说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "争的是「到底还要等多久」",
+   "why": "与 up.conflict 撞：正位「一个想再等一等，一个现在就要个说法」，逆位争的仍是等多久，两段都是等和催的矛盾，结尾也都是「底下其实一样」。",
+   "fix": "逆位换成方向上的分歧：一个想换做法，一个觉得已经花了这么多不能换。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "换一块地，照样用得上",
+   "why": "与 up.support 撞：正位「就算要改种别的，土也是松的」，逆位「换一块地，照样用得上」，都是前面的功夫换了方向也不浪费。",
+   "fix": "正位去掉改种别的，写耐性和已经看得见的底子；逆位保留不耐烦的用处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "每晚一步都像落后",
+   "why": "「每晚一步」会先读成「每天晚上走一步」，要读第二遍才明白是「每次晚了一步」。英文「every late step」没有这个歧义。",
+   "fix": "改成「慢一点就觉得落后」或「只要晚了一步，就觉得落后」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "急用时未必拿得出手",
+   "why": "「拿得出手」是说东西体面、不寒碜，这里要说的是一时拿不出来。照字面读成了「你的东西不体面」，和英文「isn't always handy in a rush」也不符。",
+   "fix": "改成「急用时未必马上拿得出来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "还没住热，就在想下一处会不会更好",
+   "why": "断言用户的居住情况和心态，没有余地。刚被迫搬家、刚分开的人并不是心急，这句读来像责怪。",
+   "fix": "加「也许」，只写让人安心的地方需要时间变熟，不说用户想换地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "后来的费劲多半能追到那时候",
+   "why": "和 major_09「后来的别扭多半能追到这里」、major_10「后来的反复多半从那里来」、cups_06「多半能追到那张旧图纸上」是同一个骨架同一个收尾。同时把当前的吃力归到用户起步太急，断言且带责怪，后面又说「很少回头看」。",
+   "fix": "不写起头没做好，改写当初抱着什么期待或看中了哪里，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "着急的你和有耐心的你，一直在抢同一把锄头",
+   "why": "正逆位同一骨架：正位「埋头做事的你，和站在一旁挑毛病的你，常常互相嫌弃。其实两个都用得上」，逆位两个你争抢，「两种担心都有道理，也都是你」。都是两个你不和，再说两边都对。写作说明点名过这个句式。",
+   "fix": "留逆位，正位换掉「X 的你和 Y 的你」，可从画面里手搭锄头、眼睛望着灌木的样子写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "再问进度",
+   "why": "与 up.communication「别隔两小时问一次」都在教怎么问进度；rev.message「查看结果的次数」、rev.option「隔多久看一次进展」、up.daily「比天天盯着数字有用」也是同一件事。",
+   "fix": "正位保留先讲已有的、再讲还差的，去掉催问；或逆位改写怎么说自己的失望。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "到底划不划算",
+   "why": "「值不值」出现在 conscious「照这个做法继续下去值不值得」、mind「到底划不划算」、hopes「告诉你这些日子值不值」。conscious 和 mind 遮住位置名分不开。",
+   "fix": "mind 换成具体在转的计划，如哪几处要剪、哪几处要留。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "不拿它补觉",
+   "why": "前面刚说身体像没有歇过的地，后面却让人别补觉，和这个位置在问的休息相抵。真缺觉的人会觉得被拦了一道。",
+   "fix": "只说不拿它赶工，睡觉也算歇。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别人也不好意思问",
+   "why": "说了别人的想法，又断言「总要补一句」「几周后就不太提起」，读来像数落。英文「people feel awkward asking」同样。",
+   "fix": "改成「在别人看来可能是……」，留下开头热情这一面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "于是天气、时机都怪过一遍",
+   "why": "前半句有「也许」，后半句却当成做过的事来讲，变成指责用户找借口。",
+   "fix": "后半句也留余地，写成「理由找了别的」一类轻的说法，或停在怕被说半途而废。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "热情是真的，虎头蛇尾也是真的",
+   "why": "第一句有「也许」，第二句却下了断言，而且是对两个人的批评。放在「共同基础」上，刚分开的人读来像总结失败的原因。",
+   "fix": "末句落到共有的东西上，如「开头那份兴头，你们都还记得」，并留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "现在名声还小",
+   "why": "断言用户的名声和处境，有成绩的人套不上，没有的人听来泄气。英文「Your name is small for now」同样。",
+   "fix": "改成「眼下也许还没多少人知道」或去掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "见得不勤，却也没断过",
+   "why": "群体属于猜测类角色，这里断言用户和朋友的交往情况，没有余地。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两边都走不远",
+   "why": "与 rev.obstacle「来回摆，哪边都没使上全力」是同一个局面，又和 up.gravity「让你走不远」撞词。",
+   "fix": "只写「快点见效」这一股拉力，不写另一头的拉扯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "又开始羡慕那一个",
+   "why": "「羡慕」的对象是人或别人的处境，不能是一个方案；英文「than you envy another」也不自然。",
+   "fix": "改成「又觉得那一个更好」，英文用 another one looks better。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you're used to putting in first",
+   "why": "“putting in” 缺宾语，英文读者会等着后面的 effort 或 time。",
+   "fix": "补成 putting in the work first。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "With less asking about when",
+   "why": "「催问少一点」直译，“about when” 悬着，不成句。",
+   "fix": "改成 If you ask “when” a little less often, 一类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "先看看已经有的，再看还缺的",
+   "why": "和 up.communication「先讲已经有的，再讲还差的」是同一句；正逆位的启示又都以「留意」开头。",
+   "fix": "改结尾，两段都换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "是你们都熟悉的节奏",
+   "why": "断言两个人的相处习惯。",
+   "fix": "加「也许」，改成「可以是」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个念头打断了埋头干活的日子",
+   "why": "写成已经发生的事，没有余地。rev.disturbance 首句同样。",
+   "fix": "两段都加余地；逆位去掉和别人比，那层意思在 environment、calling 已有。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最早只是一个肯花时间的决定",
+   "why": "起因写成事实。",
+   "fix": "加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

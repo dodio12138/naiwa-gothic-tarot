@@ -1,0 +1,87 @@
+{
+ "id": "major_08",
+ "name": {
+  "zh": "力量",
+  "en": "STRENGTH"
+ },
+ "keywords": {
+  "zh": [
+   "温柔",
+   "勇气",
+   "自我掌控"
+  ],
+  "en": [
+   "Gentleness",
+   "Courage",
+   "Self-mastery"
+  ]
+ },
+ "upright": {
+  "zh": "真正的力量是温柔。以耐心和慈悲驯服内心的猛兽。",
+  "en": "True strength is gentleness. Tame the beast within through patience and compassion."
+ },
+ "reversed": {
+  "zh": "自我怀疑或情绪失控。别用蛮力，先安抚自己。",
+  "en": "Self-doubt or runaway emotions. Don't use force — soothe yourself first."
+ },
+ "advice": {
+  "upright": {
+   "zh": "温柔地对待自己的情绪，它就不会咬人。",
+   "en": "Treat your feelings gently and they won't bite."
+  },
+  "reversed": {
+   "zh": "先安抚心里那只狮子，再出门。",
+   "en": "Calm the lion inside before you head out."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "用耐心化解摩擦，包容让关系更牢。你比自己以为的更有安全感。",
+   "work": "面对难缠的人或事，柔和而坚定最有效。你能稳住局面。"
+  },
+  "reversed": {
+   "love": "情绪起伏大、不安全感重，可能会用冷战或发脾气来试探对方。",
+   "work": "压力之下容易自我怀疑，或者硬撑到崩溃。承认累了，也是一种力量。"
+  }
+ },
+ "picture": {
+  "zh": "满月下的玫瑰废园里，一头巨大的黑狮闭着眼、低头趴着，奶蛙伸手轻按在它的额头上；奶蛙头顶浮着发光的无限符号。",
+  "en": "In a moonlit ruined rose garden, a huge black lion lies with eyes closed and head lowered as Naiwa rests a hand on its forehead; a glowing infinity sign floats above Naiwa."
+ },
+ "symbols_zh": [
+  "鬃毛浓密的巨大黑狮闭眼低头，神态安详",
+  "奶蛙伸出一只手，整个手掌轻按在狮子额头",
+  "奶蛙头顶浮着发光的金色无限符号",
+  "暗红玫瑰与常春藤爬满四周",
+  "狮子颈上戴着镶红宝石的金饰项圈",
+  "一轮满月",
+  "哥特拱门、废墟和柏树",
+  "脚下是落着花瓣的石阶"
+ ],
+ "light": {
+  "zh": [
+   "勇气",
+   "自制"
+  ],
+  "en": [
+   "Courage",
+   "Self-control"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "压抑",
+   "强迫"
+  ],
+  "en": [
+   "Suppression",
+   "Coercion"
+  ]
+ },
+ "states": {
+  "lack": "本能的冲动直接主导了行动，来不及停一下，事后才发觉偏离了本意。",
+  "balance": "承认内在的冲动，用耐心与温和去引导它，力量与柔软同时在场。",
+  "excess": "把本能一味压下去，靠硬撑维持平静，看似克制，其实一直在较劲。",
+  "blocked": "想安抚内心的躁动，却一直处在紧张的处境里，找不到喘息的余地。"
+ }
+}

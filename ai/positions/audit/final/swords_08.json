@@ -1,0 +1,171 @@
+{
+ "card": "swords_08",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "有段日子，你觉得四面都是不能碰的东西，于是学会了站着不动。",
+   "why": "对过去的猜测写成了事实，没有余地。",
+   "zh": "也许有段日子，你觉得四面都是不能碰的东西，于是学会了站着不动。那样做当时很稳妥，留下来的习惯是，没人拦着，你也会先停一停。",
+   "en": "There may have been a time when everything around you seemed off limits, so you learned to stand still. It was the safe thing then, and the habit it left is that you pause even when no one is stopping you.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许你还没留意到，像画里那样，布带缠得很松，双手空着，正前方也没有剑。",
+   "why": "重病、欠债、离不开伤害自己的人的人读到，是「你其实没被困住，是你自己没看见」。先承认有些难处是真的。",
+   "zh": "你觉得自己动不了，往哪边看都是难处。有些难处是真的，也许另有一两处像画里的布带那样，缠得很松，只是眼下还没顾上去看。",
+   "en": "You feel unable to move, with difficulty whichever way you look. Some of it is real. There may also be a place or two like the ribbon in the picture, only loosely wound, that you haven't had a chance to look at yet.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "能动的地方比感觉上大一些",
+   "why": "身体或处境确实动不了的人读到，是被断言「没你想的那么难」。加上余地即可。",
+   "zh": "两边插着剑，正前方却空着。能动的地方也许比感觉上大一点，不用急着走，先挪半步试试脚下，试过的那一小块就是你的。",
+   "en": "There are swords on both sides, but the way in front is open. You may have a little more room than it feels like. There's no hurry to walk; shift half a step, test the ground, and the bit you've tested is yours.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "对方未必样样都介意，有些线，也许是你自己悄悄画上的。",
+   "why": "被伴侣或家人伤害、处处看脸色的人读到，等于「他没怎么样，是你自己想多了」。这正是他们最常听到、也最伤的一句。",
+   "zh": "在这段关系里，你好像处处先想到「不行」：这话不能说，那件事不能提。有些线也许是你自己悄悄画的，有些可能是碰过、疼过才有的，两种都要当真。",
+   "en": "In this relationship your first thought often seems to be “I can't”: can't say this, can't mention that. Some of those lines you may have quietly drawn yourself, and some may be there because crossing them once hurt. Take both kinds seriously.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "看着森严，中间其实空着",
+   "why": "受签证、病情、合同或家里控制的人读到，是把真实的限制说成了摆设。",
+   "zh": "周围的条条框框不少，有的写在纸上，有的只是大家都这么说。它们像画里分列两边的剑，有几把真碰不得，剑与剑之间也留着空。",
+   "en": "There are plenty of rules around you, some written down, some simply repeated by everyone. They're like the swords lined up on either side in the picture: a few really mustn't be touched, and there is open ground between them.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "可真有人伸出手，你又往后缩，因为解开之后，路就得自己走。",
+   "why": "求助过又退回去的人（尤其是离不开伤害自己的人的人）读到，是「有人帮你，是你自己不肯走」。原因也写得太死。",
+   "zh": "有人来替你解开就好了，这个念头你也许有过不止一次。可真有人伸出手，你可能又会迟疑：解开以后往哪里走，心里还没有数。",
+   "en": "More than once you may have wished someone would come and untie you. Yet if a hand were held out, you might hesitate, because you can't yet tell where you'd go once you were loose.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你可能忘了有些结是活的，当初也是两个人一起系上的",
+   "why": "被控制的人读到「结是两个人一起系的」，等于要分担一半责任；英文 tied up with someone、move your wrists 更像真的被绑住。",
+   "zh": "和人共担的事久了，容易以为样样都不能动。有些约定也许是活的，当初那样定，现在可以重新商量，先从最松的那一处问起。",
+   "en": "When you share things with someone for long enough, all of it can start to look fixed. Some of the arrangements may be open to change: they were settled one way then and can be discussed again now, beginning with whichever is loosest.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "把「不好意思」换成「不想」，你们可能都在练这件事。",
+   "why": "和 rev.conflict（从「都行」到「不想去」，两个人都不习惯）说的是同一件事：都在学着说不。换一层共同点。",
+   "zh": "你们可能都有过不太敢出声的时候，所以听见对方问「能不能换个做法」，不会嫌多余。肯等对方把话想好再说，这份耐心两个人都有。",
+   "en": "You may both have known times when you hardly dared speak up, so when one asks “could we do this differently,” the other doesn't find it a nuisance. Waiting while someone finds the words is a patience you share.",
+   "resolution": "fixed",
+   "note": "成立；补余地，不断言对方"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "刚松开手脚的时候，难免碰到旁边的人",
+   "why": "被伴侣或家人动过手的人读到，「难免碰到旁边的人」「may knock whoever is near」像在替伤人找理由。",
+   "zh": "从前总说「都行」，如今开始说「不想去」，你们大概都还不太习惯。话说得用力过了头，听的一时没接住，两边都愣了一下，本来要商量的事也停在那里。",
+   "en": "It used to be “anything's fine,” and now it's “I'd rather not,” and you're probably both unused to it. The words come out too forcefully, the listener is caught off guard, both of you fall silent, and what you meant to discuss is left there.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "「没办法」说得多了，听着就像「不愿意」",
+   "why": "和 up.bond 同类：真的动不了的人（重病、欠债、被控制）读到，是说他不愿意。把说的人和听的人分开写。",
+   "zh": "一句「没办法」，说的人可能真为难，听的人却容易听成「不愿意」。你们争的常是谁该先动一步，争完都站在原地等，越等越僵。",
+   "en": "When one says “there's nothing I can do,” it may be truly hard for them, while the other tends to hear “I don't want to.” You often argue over who should move first, then both stand and wait, and the longer you wait, the stiffer it gets.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "有些规矩早就没人管，你仍然替它守着",
+   "why": "和 up.bond 同类：还受着管束的人读到，是说早就没人拦你了。补余地。",
+   "zh": "能走的路你已经看见了，脚还照着旧的范围迈。有些规矩也许早就没人管，你仍然替它守着，每次想越过去，都像在犯错。",
+   "en": "You can see the way out, but your feet still keep to the old limits. Some of these rules perhaps nobody enforces any longer, yet you go on guarding them, and stepping over feels like doing wrong.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.hidden",
+   "ok": true,
+   "note": "已不提受困的好处，改讲听来的旧话，不怪罪"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "现在写的是急着说「没那么严重」，对受限的人是体谅"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "已有「也许有过那么一两回」"
+  },
+  {
+   "at": "up.present",
+   "ok": false,
+   "note": "不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "up.gravity",
+   "ok": true,
+   "note": "写熟悉的力量，没有说是用户不肯走"
+  },
+  {
+   "at": "up.daily",
+   "ok": true,
+   "note": "说的是工作流程，不会读成停药"
+  }
+ ]
+}

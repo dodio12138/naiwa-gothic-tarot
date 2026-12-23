@@ -1,0 +1,217 @@
+{
+ "card": "major_14",
+ "read": 76,
+ "verdict": "画面全部准确，正位好牌也写出了磨平棱角、处处当中间人的代价，生活例子最具体。逆位有几段把用户的日子、信念当事实编得过细，个别会让本来就吃紧的人觉得被轻看；正位「调比例、两边都过得去」、逆位「赶和满」各撑了一大半。",
+ "issues": [
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "乱主要乱在速度上，事情本身没有那么多",
+   "why": "断言用户事情不多、是自己太急。正在照顾病人、处理丧事或同时打几份工的人会觉得被轻看；也和 rev.environment「要求还互相打架」、rev.self 的「早就到了边沿」相反。",
+   "fix": "只写几头同时要扶的处境，把「也许和速度有关」写成可能，不评事情多少。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "前几天还聊到很晚，这几天又淡淡的",
+   "why": "编了具体的近况。对方可能是家人、同事，或已经不联系的人，多半对不上。",
+   "fix": "去掉「前几天、这几天」，只写留给你的印象时近时远。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "早上信这个，晚上又换了那个",
+   "why": "断言用户的信念一天一变，带嘲讽；有信仰或正在找寄托的人会被冒犯。",
+   "fix": "加「也许」，写成几种说法都听进去一点、还没哪一种沉下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "住处成了中转站，回来只是换件衣服、充个电",
+   "why": "把用户的家庭生活当事实写，家与根基位要求不假设；久病在家或独自照顾家人的人完全对不上。",
+   "fix": "加「也许」，从「能让你安下心的是什么」写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "有人多担了一些，有人没吭声",
+   "why": "起源位什么问题都会用到，这里假定事情由几个人一起开始；up.origin「各出一点、各让一点，没有谁占大头」同样。问个人的考试、换工作、习惯时读不通，两段也都没有余地。",
+   "fix": "写事情开头时几样东西的轻重（时间、心力、期待），一个人也成立，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你容易把自己整个交出去",
+   "why": "和 up.shared「不用一下子把自己全交出去」给的是同一句提醒，同一角色正逆位分不开。",
+   "fix": "正位只写找比例（开销、独处），逆位写一头给得多、一头接不住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想让各方都过得去的心愿",
+   "why": "正位过半数段落是「在两边之间慢慢调比例」，past、present、obstacle、advice、gain、cost、conflict、origin、disturbance、shared 直接写比例或对半分；另有一组是当和事佬：past（把每一边都摆平）、obstacle、environment、persona、gravity、calling、community。",
+   "fix": "和事佬留两三段；其余多写「刚好就停」「不急」「混搭出新东西」这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "玩也玩得赶",
+   "why": "逆位约十五段写「赶、排满、停不下来」：message、past、present、obstacle、advice、self、environment、hopes、option、mind、shadow、joy、daily、calling、community。逆位牌义里的「一边太多一边太少」「过度」分到的少，连着翻像同一份日程表。",
+   "fix": "留八段左右，joy、community、calling 换成失衡或用力过头的写法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你肯下重手",
+   "why": "「下重手」通常指打人或惩治得狠，放在助力里会读成你对人狠。",
+   "fix": "改成「你肯下大力气」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "days without a climax",
+   "why": "climax 这样用不自然，还容易想到别的意思；中文「没有什么高潮的日子」也有同样的歧义。",
+   "fix": "改成 days without big moments，中文改「没有什么大起伏的日子」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "书开了五本，课报了三门",
+   "why": "用确切数字编用户的经历。rev.joy「一个周末排了三场聚会、两部电影」、rev.community「你从这个局赶到那个局」是同一毛病，平日没什么聚会的人会觉得在说别人。",
+   "fix": "去掉数字，改成「可能」「容易」的倾向。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你有很偏的喜好，也有很冲的脾气",
+   "why": "阴影说的是猜测，这里开头直接断定脾气冲，「可能」要到后一句才出现。",
+   "fix": "把「也许」提到第一句，「很冲」换成「也有不肯让的时候」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "热起来几天不分开，冷下来几天没消息",
+   "why": "和 rev.other「忽冷忽热」同义，前半「一边给得太多」又和 rev.conflict「谁做得多、谁做得少」相近；一段里说了两件事。",
+   "fix": "bond 只写给与接的快慢不合，冷热留给 other。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "没调匀的，可能正是你不好意思承认的那点偏心",
+   "why": "「没调匀的」指什么不清楚，偏心也不能说「没调匀」。",
+   "fix": "改成「总也调不匀，可能就因为心里有一点偏」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也可以这样慢慢地通一通",
+   "why": "「两个你之间通一通」搭配不当，读不出是要做什么。",
+   "fix": "改成「也可以这样一点点接起来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也要让各个部分配得上",
+   "why": "「配得上」是够资格的意思，这里想说的是彼此合得来，和英文 fit 也不一致。",
+   "fix": "改成「配合得好」或「合得到一起」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "那时你做什么都收不住量",
+   "why": "「收不住量」不成搭配。",
+   "fix": "改成「那时你做什么都收不住」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "只是你也有不当中间人的时候，那天就好好玩",
+   "why": "「只是」接不上前一句，「那天」没有着落；英文写的是「可以放假不当中间人」，意思也不同。",
+   "fix": "照英文的意思改：「偶尔也可以不当这个中间人，只管去玩」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "out for days when resting",
+   "why": "out for days 会读成出门几天或昏睡几天，接在 flat out 后面更绕。",
+   "fix": "改成 working flat out, then resting far too long。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You do keep the same time",
+   "why": "中文是步调一致；keep the same time 听着像钟表或作息相同。",
+   "fix": "改成 You do move at the same pace。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Both feet are standing",
+   "why": "英文里站着的是人，不是脚。",
+   "fix": "改成 You're standing on both feet。",
+   "resolution": "fixed"
+  }
+ ]
+}

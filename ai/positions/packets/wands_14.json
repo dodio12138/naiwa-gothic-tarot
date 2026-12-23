@@ -1,0 +1,93 @@
+{
+ "id": "wands_14",
+ "name": {
+  "zh": "权杖国王",
+  "en": "KING OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "远见",
+   "领导",
+   "魄力"
+  ],
+  "en": [
+   "Vision",
+   "Leadership",
+   "Boldness"
+  ]
+ },
+ "upright": {
+  "zh": "有远见、有魄力的领导者。你看得到别人看不到的方向，并且能带着大家走过去。",
+  "en": "A visionary, bold leader. You see a direction others can't, and can lead them there."
+ },
+ "reversed": {
+  "zh": "独断专行、脾气暴躁，或空有愿景却不落地。",
+  "en": "Autocratic, hot-tempered, or full of vision with no follow-through."
+ },
+ "advice": {
+  "upright": {
+   "zh": "说出你的愿景，让别人知道往哪走。",
+   "en": "Speak your vision so others know where to go."
+  },
+  "reversed": {
+   "zh": "好的领导也会停下来听。",
+   "en": "Good leaders also stop and listen."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "成熟主动，愿意为两个人的未来做规划。",
+   "work": "适合创业、带团队、拍板做重大决定。"
+  },
+  "reversed": {
+   "love": "控制欲太强，或者不肯听对方的意见。",
+   "work": "独断、急躁，承诺太多而兑现太少。"
+  }
+ },
+ "picture": {
+  "zh": "夕阳从敞开的哥特拱门照进来，戴火焰形红宝石金冠、披金色火蜥蜴纹深红天鹅绒斗篷的奶蛙坐在高高的石王座上，一手竖握缠藤开白花的权杖，一手搭在狮头扶手上，直视前方；椅背顶上是火焰尖饰，椅背和底座都刻着火蜥蜴，门外是沙漠里的石拱废墟和落日。",
+  "en": "Sunset pours through an open gothic arch as Naiwa, in a flame-shaped ruby-set gold crown and a deep red velvet cape patterned with gold salamanders, sits on a tall stone throne, one hand holding upright a vine-wrapped wand blooming with white flowers, the other resting on a lion-head armrest, looking straight ahead; a flame finial tops the throne, salamanders are carved on its back and base, and beyond the door are stone arch ruins in the desert and the setting sun."
+ },
+ "symbols_zh": [
+  "一根由几股木藤扭缠成的权杖，竖握在手，杖顶开着 4 朵白色小花和十来片绿叶",
+  "奶蛙端坐在高石王座上，一手握杖，另一手搭在扶手狮头上，双脚踩在石台上",
+  "眼睛望向前方略偏右，嘴是一条平线，表情平静，不像在眺望远方",
+  "一顶尖角做成火焰形的金冠，正中镶一颗大红宝石，冠下没有帽子",
+  "深红天鹅绒斗篷，绣满金色火蜥蜴和卷叶，胸前一枚红宝石金扣垂两条流苏",
+  "王座两侧扶手各雕一只张嘴咆哮的石狮头",
+  "椅背和底座正面各浮雕一只火蜥蜴，周围是卷叶纹",
+  "椅背顶上一个金色火焰形尖饰，中间嵌红宝石",
+  "右边敞开的哥特尖拱门外是火红晚霞和正落下的太阳",
+  "门外沙漠里有几段石拱引水桥废墟",
+  "左上方垂着深红色绣金帷幔",
+  "斗篷下摆和深红锦缎铺满王座台阶，垂着金流苏",
+  "左下角和右侧开着暗红近黑的玫瑰",
+  "身后是哥特尖拱石柱和镂空花窗"
+ ],
+ "light": {
+  "zh": [
+   "号召力",
+   "魄力"
+  ],
+  "en": [
+   "Rallying power",
+   "Decisiveness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "独断",
+   "空有蓝图"
+  ],
+  "en": [
+   "High-handedness",
+   "Vision without follow-through"
+  ]
+ },
+ "states": {
+  "lack": "看得到方向却不愿出面，怕担责任，让大家在原地等一个人来拿主意。",
+  "balance": "讲清楚要去哪里、为什么，把合适的任务交出去，信任别人，也一起扛结果。",
+  "excess": "一切都要自己说了算，听不进反对，节奏又太快，身后的人越来越跟不上。",
+  "blocked": "手里有清楚的蓝图，却没有授权、人手或资源，坐在王座上也调不动一兵一卒。"
+ }
+}

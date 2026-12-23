@@ -1,0 +1,311 @@
+{
+ "card": "major_18",
+ "up": {
+  "message": {
+   "zh": "你可能正把猜测当成事实。哪些是亲眼看到的，哪些是夜里自己补上的，值得分开来看；光线不够的时候，影子的大小还作不得准。",
+   "en": "You may be taking guesses for facts. What you actually saw and what you filled in at night are worth looking at separately; in poor light, the size of a shadow doesn't tell you much either way."
+  },
+  "past": {
+   "zh": "你也许走过一段看不清的路，没人把话说明白，只能靠感觉摸索。有几次猜对了，有几次是自己吓自己，当时分不出来，这怪不得你。",
+   "en": "You may have come through a stretch where nobody spelled things out and you had to feel your way. Sometimes you guessed right and sometimes you scared yourself; you couldn't tell which at the time, and that wasn't your fault."
+  },
+  "present": {
+   "zh": "眼前的消息半真半假，你拿不准，也不太想承认自己拿不准。脚下其实有路，只是弯弯绕绕，一次只看得见几步。",
+   "en": "The information in front of you is half certain at best, and you're unsure, though you'd rather not say so. There is a path at your feet; it winds, and you can see only a few steps at a time."
+  },
+  "future": {
+   "zh": "接下来可能还要在朦胧里走一阵，答案或许一点一点露出来，不会一次给全。走得慢些，有些误会也许就不必发生。",
+   "en": "You may be walking in the half-dark a while longer, with answers showing bit by bit and seldom all at once. At a slower pace, some misunderstandings might never need to happen."
+  },
+  "obstacle": {
+   "zh": "你的想象力容易跑在消息前面。一个没回的电话，也许就能在心里长出三种结局，真正去问一声的力气倒用光了。",
+   "en": "Your imagination tends to run ahead of the facts. One unreturned call may grow three endings in your mind, and leave no strength to simply ask."
+  },
+  "advice": {
+   "zh": "把心里最怕的那个猜测写成一句话，再在下面写上什么可以证实它。然后只去核实这一件，别的先放着。",
+   "en": "Write the guess you fear most as a single sentence, and beneath it write what could confirm it. Then go and check that one thing, leaving the rest for now."
+  },
+  "support": {
+   "zh": "怀里有样东西可以抱着，夜路就没那么长。画里那只兔子玩偶不会指路，你手边大概也有这样一件旧物、一首歌，陪着走就好。",
+   "en": "With something to hold, a road at night feels shorter. The toy rabbit in the card can't point the way; you probably have an old object or a song like that too, and its company is enough."
+  },
+  "hidden": {
+   "zh": "水面下也许有什么正往上爬，像池边那只红色小龙虾，个头不大，却让你莫名不安。它可能只是一个你还没起名字的念头。",
+   "en": "Something may be climbing up from under the surface, like the small red crayfish at the pool, not large but oddly unsettling. It could simply be a thought you haven't named yet."
+  },
+  "conscious": {
+   "zh": "你想在雾里先找到下一步，落脚的地方踩实了，再谈全貌。在那之前，你不想被人催着表态，也不愿拿猜测当答案。",
+   "en": "You're trying to find just the next step in the fog, and to have firm ground under it before talking about the whole picture. Until then you'd rather not be pressed for a position, or pass off a guess as an answer."
+  },
+  "self": {
+   "zh": "你最近心思细，一点风吹草动都会往心里去，也常怀疑是不是自己多想了。你需要一样能让你安下心的东西，像怀里那只戴红领结的黑兔玩偶。",
+   "en": "You're sensitive lately, stirred by the slightest rustle, and you often wonder if you're overthinking. You need something that settles you, like the black rabbit plush with its red bow held close."
+  },
+  "other": {
+   "zh": "你看不太透这个人，今天觉得近，明天又觉得远。你读到的神秘，有一部分也许只是缺少消息，空白处是你自己画上去的。",
+   "en": "You can't quite make this person out: near one day, far the next. Part of the mystery you sense may be a lack of information, with the blanks drawn in by you."
+  },
+  "bond": {
+   "zh": "你们像在月光下并排走路，看得见彼此的轮廓，看不清表情。眼下看清了多少，就先认多少，没看清的地方，不用替对方补成好的，也不用补成坏的。",
+   "en": "It's as if you're walking side by side by moonlight, able to see each other's outline but not the expression. Count only what you can see for now; the parts you can't needn't be filled in, kindly or unkindly."
+  },
+  "environment": {
+   "zh": "周围传话的人多，拿得出准信的人少，同一件事能听到好几种讲法。你的不安有一部分是从这里来的，先别全算在自己头上。",
+   "en": "Plenty of people around you pass things on and few can confirm them, so one matter reaches you in several versions. Some of your unease comes from there; don't put it all down to yourself."
+  },
+  "hopes": {
+   "zh": "你想知道真相，手已经放在门把上，又停住了。门后面也许什么都没有，也许正是你猜的那样，你站在那里，把两种都想了好几遍。",
+   "en": "You want to know the truth, and your hand stops on the doorknob. There may be nothing behind it, or just what you guessed, and you stand there going over both again and again."
+  },
+  "option": {
+   "zh": "问十个人，可能有八个答「不好说」。你多半要带着一肚子没落定的猜测过日子，走几步，停一停，听见一点动静就竖起耳朵。",
+   "en": "Ask ten people and eight may say “hard to tell.” You'd probably live with a head full of unsettled guesses, walking a little, pausing a little, pricking up your ears at the slightest sound."
+  },
+  "factor": {
+   "zh": "有些条件现在就是看不清，硬填一个答案，只会让比较显得整齐。你能容下多少这样的空白，本身也是一个条件。",
+   "en": "Some conditions simply can't be seen yet, and forcing in an answer only makes the comparison look neat. How much of that blank space you can live with is itself one of the conditions."
+  },
+  "gain": {
+   "zh": "你可能会更熟悉自己的感觉，分得出哪种不安是提醒，哪种只是累了。摸黑走过一回，写东西、编故事的素材也许会多起来。",
+   "en": "You might get to know your own feelings better and tell which unease is a warning and which is only tiredness. A walk through the dark could also leave you with more to write and make up stories about."
+  },
+  "cost": {
+   "zh": "得忍受一阵没有准信的日子。你可能会多醒几个晚上，多绕几段冤枉路，也不太能向别人解释自己为什么还在犹豫。",
+   "en": "You'd have to bear a time without firm answers. It may mean a few more wakeful nights, some wrong turnings, and difficulty explaining to others why you're still hesitating."
+  },
+  "common": {
+   "zh": "屋里一静下来，两个人几乎同时察觉，你们对气氛大概都很敏感。也可能都习惯先看看脸色，再决定话说到几分。",
+   "en": "When a room goes quiet, the two of you notice almost together; you're probably both sensitive to mood. Perhaps you also share the habit of reading a face before deciding how much to say."
+  },
+  "conflict": {
+   "zh": "有些摩擦可能起于猜。一句「没事」被听成有事，一次晚回被读出别的意思，两个人像画里那对黑狗和白狼，对着同一个月亮各叫各的。",
+   "en": "Some of the friction may start with guessing. “I'm fine” is heard as not fine, a late reply is given a meaning, and you're like the black dog and white wolf, each howling separately at the same moon."
+  },
+  "communication": {
+   "zh": "感觉可以直接当感觉说：「听到那句话，心里紧了一下」，不必先证明它有道理。轮到你听时，也先别急着纠正，让那句话站一会儿。",
+   "en": "A feeling can be told simply as a feeling: “something tightened when I heard that,” with no need to prove it reasonable first. When it's your turn to listen, don't hurry to correct; let the words stand a moment."
+  },
+  "body": {
+   "zh": "入夜以后你反而精神，梦也多，白天倒总慢半拍。你的身体像跟着月亮过日子，亮一阵，暗一阵，哪天状态好，事先不大说得准。",
+   "en": "You liven up after nightfall and dream a great deal, while by day you run half a beat behind. Your body seems to keep the moon's calendar, bright for a while and then dim, and it's hard to say in advance which days are good."
+  },
+  "mind": {
+   "zh": "你脑子里的画面比句子多，一想到某件事，整部片子就自己放了起来。其中有灵感也有虚惊，眼下它们还混在一处，没贴标签。",
+   "en": "Your thoughts come more as pictures than sentences, and at one mention the whole film starts playing. There are good ideas in it and false alarms too, still mixed together without labels."
+  },
+  "spirit": {
+   "zh": "说不清的东西对你有吸引力：一个反复出现的梦，雨后的气味，一段听不懂歌词的歌。你不急着解释它们，觉得留一点谜也很好。",
+   "en": "You're drawn to what can't be explained: a recurring dream, the smell after rain, a song in a language you don't know. You're in no hurry to interpret them and think a little mystery is welcome."
+  },
+  "persona": {
+   "zh": "拍照时你也许常站在光不太够的那一角，问起来就笑笑，说站哪儿都行。这点朦胧替你省了许多解释，也让人把你想得比实际上更难懂。",
+   "en": "In photographs you may often be in the corner with too little light, and when asked you smile and say anywhere's fine. The blur saves you a lot of explaining, and makes you seem harder to read than you are."
+  },
+  "shadow": {
+   "zh": "夜里你也许会跟一样东西说说话：怀里的玩偶，窗台上的植物，关了屏的手机。到了白天，你又把它摆回原处，像一件普通的摆设。",
+   "en": "At night you may talk to something: a soft toy in your arms, the plant on the sill, a phone with its screen off. By day you put it back in its place, as if it were only an ornament."
+  },
+  "whole": {
+   "zh": "白天的你办事，夜里的你收着那些没办完的心情。两边交接时常常漏掉一点，早晨莫名想起的那句话，也许就是夜里留的字条。",
+   "en": "The daytime you gets things done, and the night-time you looks after the feelings left over. Something always slips at the handover. That odd line in your head at breakfast may be a note from the night shift."
+  },
+  "origin": {
+   "zh": "开头靠的也许是一种感觉，模糊，却很有吸引力。有些话那时没说全，也没人觉得需要说全，所以起点那里，到现在还蒙着一层雾。",
+   "en": "It may have begun with a feeling, vague but very attractive. Some things weren't fully said then, and nobody thought they needed to be, so the starting point is still wrapped in mist."
+  },
+  "disturbance": {
+   "zh": "语气不太对，或者少了一句平时会说的话：可能就是这样一个说不上来的细节，让原本安稳的事有了影子。它现在还只是细节，没有长成结论。",
+   "en": "An odd tone, or a usual phrase left out: it may have been some such detail, hard to place, that cast a shadow on something settled. For now it's only a detail and hasn't grown into a conclusion."
+  },
+  "gravity": {
+   "zh": "有样喜好你说不清好在哪里，却可能一再把你引过去，像潮水跟着月亮。白天你列得出十条不值得的理由，到了晚上灯一暗，又想把它拿出来摆弄一会儿。",
+   "en": "There may be a liking you can't quite explain that keeps drawing you back, as the tide follows the moon. By day you can list ten reasons it isn't worth the time; once the lights are low, you want to take it out and tinker a while."
+  },
+  "resources": {
+   "zh": "手头到底有多少、花到哪里去了，你也许只有个大概的印象，这份含糊本身就让人心慌。把数字抄到一张纸上，至少知道该从哪里看起。",
+   "en": "You may have only a rough idea of what you have and where it goes, and the vagueness is unsettling in itself. Copy the figures onto a sheet of paper; at least you'd know where to start looking."
+  },
+  "roots": {
+   "zh": "让你安心的东西往往很小：走廊里留着的灯，熟悉的枕头，锅里咕嘟的声音。家对你来说更像一种气味，闭着眼也认得。",
+   "en": "What comforts you tends to be small: a light left on in the hall, a familiar pillow, something simmering on the stove. Home, for you, is closer to a scent, one you'd know with your eyes closed."
+  },
+  "joy": {
+   "zh": "你在半明半暗的地方最会玩：编鬼故事，写没头没尾的诗，和喜欢的人在夜里乱走。白天说不通的念头，到了晚上都成了好材料。",
+   "en": "You play best in the half-light: inventing ghost stories, writing poems with no beginning or end, wandering at night with someone you like. Notions that make no sense by day turn into good material after dark."
+  },
+  "daily": {
+   "zh": "手上的活有几处还没定下来，心里难免悬着。先做那些怎么变都用得上的部分，收拾资料、理顺工具，等消息清楚了再往下接。",
+   "en": "Parts of your work are still undecided, and it's natural to feel unsettled. Begin with what will be useful either way, sorting materials, putting your tools in order, and carry on from there once things are clearer."
+  },
+  "shared": {
+   "zh": "越走近一个人，越会碰到彼此没点灯的房间。不用一次看完，先告诉对方哪几间你自己也还没进去过，亲密可以从这里长出来。",
+   "en": "The closer you come to someone, the more unlit rooms you both find. They needn't all be seen at once; saying which ones you haven't entered yourself is a place where intimacy can grow."
+  },
+  "horizons": {
+   "zh": "画里那条路蜿蜒伸向远山，一眼看不到头。你想弄懂的事也是这样，暂时没有地图，带着疑问上路，沿途记下看到的就好。",
+   "en": "The road in the card winds away towards distant hills with no end in sight. What you want to understand is like that: there's no map yet, so set out with the question and note down what you see along the way."
+  },
+  "calling": {
+   "zh": "你想成为什么样的人，眼下还只是一个轮廓，说给别人听时总差几个词。没有准话也能先做一件试试，做着做着，轮廓会实一些。",
+   "en": "The person you'd like to become is only an outline so far, and you're always a few words short when you describe it. You can try one piece of work without a firm answer; the outline tends to fill in as you go."
+  },
+  "community": {
+   "zh": "人多的时候，你可能很快就感觉到气氛变了，也因此比别人更容易累。坐在靠边的位置，待到想走就走，也算好好来过。",
+   "en": "In a group you may be quick to sense a change of mood, and so you tire sooner than others. Take a seat near the edge and leave when you feel like leaving; that still counts as having been there."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些事正在变清楚，也许只是一声小小的「原来如此」。那个不起眼的细节，可能比你反复想过的大道理更说明问题。",
+   "en": "Some things are becoming clear, perhaps with only a small “oh, so that's it.” One unremarkable detail may explain more than all the theories you've gone over."
+  },
+  "past": {
+   "zh": "曾经有些担心大得占满整个晚上，隔开一段再看，轮廓也许小了一些。它们教给你一个好习惯：听见怪声，先开灯。",
+   "en": "Some worries once filled whole nights; from a little further off, their outlines may look smaller. They taught you a useful habit: when you hear a strange noise, turn on the light first."
+  },
+  "present": {
+   "zh": "你正从一段糊涂里走出来，已经叫得出几样让你不安的东西的名字。还有点不习惯，像刚看完电影走到街上，眼睛要适应一会儿外面的光。",
+   "en": "You're coming out of a confused spell and can already name several of the things that troubled you. It feels strange still, like stepping out of a cinema, when your eyes need a moment for the light."
+  },
+  "future": {
+   "zh": "再过一段，几处误会或许会慢慢解开，有些担心也可能被证明是多余的。若真相不太好听，看清之后，路大概也会好走一点。",
+   "en": "Given time, a few misunderstandings may come undone and some worries could prove needless. If the truth turns out to be unwelcome, the way might still be easier once you can see it."
+  },
+  "obstacle": {
+   "zh": "你对自己的直觉不放心，每次它一开口，就被「别想多了」打断。真该留意的地方也跟着一起被划掉，事情便总在同一处绊你。",
+   "en": "You don't trust your intuition; each time it speaks, “stop overthinking” cuts it off. Things that really needed attention get struck out along with it, so you keep tripping in the same place."
+  },
+  "advice": {
+   "zh": "把你猜了很久的那件事交给白天：亲自去看一趟，或者把原件找出来再读一遍，别再靠回想。看见了什么，就先只认什么。",
+   "en": "Hand the thing you've been guessing about over to daylight: go and see for yourself, or dig out the original and read it again, without relying on memory. For now, count only what you find there."
+  },
+  "support": {
+   "zh": "心里压了很久的东西正在往外走，哭一场、说一通、写几页都行。它们出来以后，能腾出不少力气，夜里也没那么挤了。",
+   "en": "Things you've held in for a long time are finding their way out, whether by crying, talking or writing a few pages. That frees up a good deal of strength, and leaves the nights less crowded."
+  },
+  "hidden": {
+   "zh": "雾里猜出来的东西，也许还有几样没清走，比如一个误会，或者一句你自己补上的潜台词。路看清了，你绕开的可能还是它们留下的影子。",
+   "en": "A few of the guesses you made in the fog may not have been cleared away, such as a misunderstanding or a meaning you filled in yourself. The path is visible now, and what you steer around could still be the shadows they left."
+  },
+  "conscious": {
+   "zh": "你下了决心不再靠猜过日子，开始要白纸黑字，要准确的日期，要别人把话说完。哪怕显得较真，你也想把含糊的地方逐条对清楚。",
+   "en": "You've resolved to stop living by guesswork and now ask for things in writing, for exact dates, for whole sentences. Even if it looks fussy, you want to check the vague points off one by one."
+  },
+  "self": {
+   "zh": "你开始信得过自己的感觉了，也承认有几次是虚惊一场。现在的你需要一点时间，把夜里想的和白天看到的对一对。",
+   "en": "You're beginning to trust your own feelings, and you admit a few were false alarms. What you need now is time to set what you thought at night beside what you see by day."
+  },
+  "other": {
+   "zh": "你眼中的对方正变得清楚，有些先前让你费解的举动，现在连得上前因后果了。也许还不是全部，但你不再是对着一个影子说话了。",
+   "en": "In your eyes this person is coming into focus, and some puzzling behaviour now fits with what came before and after it. It may not be the whole picture, but you're no longer talking to a shadow."
+  },
+  "bond": {
+   "zh": "也许有一处误会正在解开，你们发现彼此气的可能不是同一件事。差在哪里看清楚了，之前绕的那些弯要不要一起走回来，可以慢慢想。",
+   "en": "Perhaps one misunderstanding is coming undone, and you find you may not have been upset about the same thing. Once you can see where you differed, whether to walk those detours back together is something you can take your time over."
+  },
+  "environment": {
+   "zh": "你可能会觉得，周围说话的声音放开了，原先压低嗓子讲的事，现在能在饭桌上提。听见别人那时也慌过，心里或许会松一些。",
+   "en": "You may feel that people around you are speaking more freely, and things once said in a low voice can now come up over dinner. Hearing that others were nervous too might ease your mind a little."
+  },
+  "hopes": {
+   "zh": "雾散了以后，该解释的、该道歉的、该重新认识的，可能会一起排到眼前。你还是想让它散，只希望它散得慢一点，好让你一件一件来。",
+   "en": "When the fog lifts, everything that needs explaining, apologising for or seeing afresh may line up at once. You still want it to lift, only slowly, so that you can take things one at a time."
+  },
+  "option": {
+   "zh": "原来压低声音说的事，可能会放到饭桌上来讲。头几天你也许不自在，眼睛不知道看哪里，再往后，说话就不必绕着什么走了。",
+   "en": "Things once spoken of in a low voice might be talked about over dinner. For the first few days you may not know where to look; after that, there could be nothing left to talk around."
+  },
+  "factor": {
+   "zh": "事情说开以后，有几条理由可能已经不成立了，只是还留在你的单子上。它们占着的分量，也许该挪给后来才知道的那些事。",
+   "en": "Now that things have come into the open, a few of your reasons may no longer hold, though they're still on your list. The weight they take up might belong to what you've learned since."
+  },
+  "gain": {
+   "zh": "你可能会睡得安稳些，因为不用再守着一个说不出口的猜测。真相未必合心意，但有机会让你把脚踩在实地上打算以后。",
+   "en": "You might sleep more soundly, no longer guarding a suspicion you couldn't voice. The truth may not be to your liking, but it could give you solid ground to plan from."
+  },
+  "cost": {
+   "zh": "有些好看的想象得跟着雾一起散掉。看清一个人、一件事，也包括看清平淡的那面，之后就不太能再假装不知道。",
+   "en": "Some lovely imaginings have to go when the mist does. Seeing a person or a situation clearly includes the plain side, and afterwards it's hard to pretend you don't know."
+  },
+  "common": {
+   "zh": "你们大概都过过说话要先掂量的日子，也都不太想再回去。现在宁可多问一句「你是这个意思吗」，嫌啰嗦也问，这一点两个人可能倒是一致的。",
+   "en": "You've probably both known days when every word had to be weighed first, and neither of you is keen to go back. These days you'd both sooner ask “is this what you mean” once too often; that may be one habit you share."
+  },
+  "conflict": {
+   "zh": "误会也许解开了，当时说过的重话还留在那里。你们好像都在等一句「错怪你了」，又都觉得该由另一头起头，话就一直停在半路。",
+   "en": "The misunderstanding may have cleared, but the harsh words it caused are still lying about. You both seem to be waiting for “I misjudged you,” each thinking the other should begin, and so it stays unsaid."
+  },
+  "communication": {
+   "zh": "解释误会时从自己那半边讲起：当时看见了什么，因此想成了什么。把猜的过程摊开，比反复说「没那个意思」容易让人听懂。",
+   "en": "When clearing up a misunderstanding, begin with your own half: what you saw, and what you took it to mean. Laying out how you guessed is easier to follow than repeating “I didn't mean that.”"
+  },
+  "body": {
+   "zh": "绷了一阵的劲可能正在松开，人会有点懒，话也不太想说。先别急着打起精神，洗个热水澡，哼几句歌，让它慢慢松完。",
+   "en": "The tension you've carried for a while may be letting go, leaving you a bit lazy and not much inclined to talk. Don't rush to perk up; take a hot shower, hum a tune, and let it loosen in its own time."
+  },
+  "mind": {
+   "zh": "乱成一团的念头开始各就各位：这是事实，那是担心，还有一些是听来的。你偶尔仍会绕回老路，不过认得路牌了，转身也快。",
+   "en": "The tangle of thoughts is sorting itself out: this is fact, that is worry, and some of it was hearsay. You still drift back down the old road at times, but you know the signs now and turn round sooner."
+  },
+  "spirit": {
+   "zh": "你渐渐不靠征兆来安慰自己了，更愿意相信亲手试过的东西。神秘感少了一点，踏实多了一点，路边一丛紫鸢尾就能让你高兴半天。",
+   "en": "You rely less on omens for comfort and more on what you've tried with your own hands. There's a little less mystery and a little more steadiness, and a clump of purple irises can please you for hours."
+  },
+  "persona": {
+   "zh": "「还不清楚」这几个字，你如今说得很坦然。从前要等雾散尽了才肯露面，现在雾里也走，只是走得慢，边走边问路。",
+   "en": "You can say “I'm not sure yet” quite calmly now. You used to stay in until the mist had cleared. These days you walk in it, only slowly, asking the way as you go."
+  },
+  "shadow": {
+   "zh": "想有人陪的时候，你也许会先问一句在不在忙，或者绕去聊天气。真正想说的那句，到了嘴边又换成别的，连自己都当是随口一问。",
+   "en": "When you'd like company, you may ask whether someone's busy, or drift into talking about the weather. The thing you really want to say changes on its way out, until even you take it for a casual question."
+  },
+  "whole": {
+   "zh": "你的直觉有猜错的，也有猜对的，两本账都留着，慢慢就知道它什么时候靠得住。认识自己，多半也是这样一次次对答案对出来的。",
+   "en": "Your intuition has its misses and its hits. Keep both records and you'll slowly learn when to trust it. Knowing yourself mostly works that way too, one checked answer after another."
+  },
+  "origin": {
+   "zh": "最早的几步可能是夜里走的，靠的是手边那一点亮光和自己的胆量。等天色亮一些再回头看，当初认作路标的，有的是树桩，有的真是路标。",
+   "en": "The first steps may have been taken at night, by what little light you had and your own nerve. Look back once it's a bit brighter, and some of what you took for signposts are tree stumps, while others really are signposts."
+  },
+  "disturbance": {
+   "zh": "也许是一句顺口的解释，把你琢磨了很久的事轻轻说破了。答案和你想过的那些都不太一样，之前攒下的担心，一时不知道该往哪里放。",
+   "en": "It may have been an offhand explanation that quietly answered what you'd puzzled over for ages. It wasn't quite like any of the answers you'd imagined, and for a while you didn't know where to put all that earlier worry."
+  },
+  "gravity": {
+   "zh": "你想知道个究竟，这股劲拉着你一路往亮处走。它能帮你走出糊涂，也会让你在无关紧要的细节上不肯罢休。",
+   "en": "The wish to get to the bottom of it draws you towards the light. It can bring you out of confusion, and it can also keep you from letting go of details that don't matter."
+  },
+  "resources": {
+   "zh": "从前含糊的几笔，现在也许看得清了：哪些是真要付的，哪些只是听人说的，哪些还得再问一声。数目没变，好在知道该先看哪一笔。",
+   "en": "A few sums that used to be hazy may have come clear: which really have to be paid, which were only hearsay, which still need asking about. The figures are the same, but at least you know which one to look at first."
+  },
+  "roots": {
+   "zh": "家里那些没人解释过的规矩，你现在也许明白了一些来历。可以挑着留：让人睡得安稳的留下，让人踮着脚走路的放掉。",
+   "en": "You may now understand where some of the unexplained rules at home came from. That lets you choose: keep the ones that let people sleep soundly, and drop the ones that make them walk on tiptoe."
+  },
+  "joy": {
+   "zh": "藏在抽屉里的稿子、没敢给人听的歌，现在可以拿一点出来见光。先给一个爱笑的人看，喜欢什么就坦白地喜欢。",
+   "en": "The pages in the drawer and the song you never dared play for anyone can see a little daylight now. Show them first to someone who laughs easily, and like what you like openly."
+  },
+  "daily": {
+   "zh": "一直绕开的那些活，没拆的邮件、没打的电话，现在看着也许没那么吓人了。真打开来，有的两三句话就能办完，办不完的，也至少知道是什么事了。",
+   "en": "The jobs you've been steering around, the unopened mail, the call not made, may look less frightening now. Once opened, some take two or three sentences; with the others, you at least know what they are."
+  },
+  "shared": {
+   "zh": "说出一个守了很久的秘密之后，两个人之间会有短暂的安静。那段安静不用赶紧填满，让它待一会儿，听的人和说的人，都需要一点时间。",
+   "en": "After a long-kept secret is told, there's a brief quiet between two people. Don't hurry to fill it. Let it stay a while; the one who listened and the one who spoke both need some time."
+  },
+  "horizons": {
+   "zh": "有个困住你很久的问题，换了一本书、换了个地方，忽然通了一截。远处的山还是远，好在你已经认得出哪边是山、哪边只是雾。",
+   "en": "A question that held you up for ages suddenly opened a little with a different book or a different place. The distant hills are still distant, but now you can tell which shapes are hills and which are only mist."
+  },
+  "calling": {
+   "zh": "有个想做的方向，你以前也许只敢含糊地提，怕被说不切实际。现在说起它，声音稳了些，可以当成正经的打算，好处和难处都摆上来看。",
+   "en": "There may be a direction you once mentioned only vaguely, afraid of being called unrealistic. Your voice is steadier now when you speak of it; you can treat it as a proper plan and lay out the good and the hard parts alike."
+  },
+  "community": {
+   "zh": "也许有几次，你拿不准自己算不算在被邀请的人里，就先站远了。往后可以少从座位和语气里找线索，直接说一句你也想来。",
+   "en": "There may have been times when you weren't sure you were included, and so you kept your distance. From now on, look less for clues in seating and tone, and just say you'd like to come."
+  }
+ }
+}

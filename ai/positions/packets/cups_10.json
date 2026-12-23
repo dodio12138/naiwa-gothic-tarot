@@ -1,0 +1,92 @@
+{
+ "id": "cups_10",
+ "name": {
+  "zh": "圣杯十",
+  "en": "TEN OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "圆满",
+   "家庭",
+   "和睦"
+  ],
+  "en": [
+   "Harmony",
+   "Family",
+   "Lasting happiness"
+  ]
+ },
+ "upright": {
+  "zh": "彩虹上挂着十只杯子，一家人在河边举手欢庆，两个小的在跳舞。情感上的圆满与长久的幸福。",
+  "en": "Ten cups arc across a rainbow while a family celebrates by the river, the little ones dancing. Emotional fulfilment and lasting happiness."
+ },
+ "reversed": {
+  "zh": "家庭不和、价值观冲突，或对「完美家庭」的期待太高。",
+  "en": "Family discord, clashing values, or too-high expectations of the perfect family."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天给家人或重要的人打个电话。",
+   "en": "Call your family or someone dear today."
+  },
+  "reversed": {
+   "zh": "幸福不需要完美的样子。",
+   "en": "Happiness doesn't need to look perfect."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系稳定幸福，适合组建家庭、长期承诺。",
+   "work": "工作与生活平衡，团队像家人一样。"
+  },
+  "reversed": {
+   "love": "家人反对，或两个人对未来的想象不一致。",
+   "work": "为了维持表面和谐而压抑真实感受。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗的白天，一道彩虹横跨蓝天，彩虹上排着十只发光的圣杯；河边草地上站着四只奶蛙：两只大的分站左右、高举双手，中间两只小的手拉手抬腿跳舞，四只都面朝前方。身后是小瀑布和河，右侧河岸上是冒着炊烟的石屋，远处是绿色丘陵和村庄。",
+  "en": "On a clear day a rainbow arches across a blue sky with ten glowing cups set along it; four Naiwa stand on a grassy riverbank: two large ones at left and right with both arms raised, and two small ones in the middle holding hands and lifting a leg in a dance, all facing forward. Behind them are a small waterfall and river, a stone cottage with chimney smoke on the right bank, and green hills with a village in the distance."
+ },
+ "symbols_zh": [
+  "一道彩虹横过天空，十只银金圣杯沿彩虹弧线排成一道拱，杯口发光",
+  "两只大奶蛙分站左右两边，彼此没有靠在一起，各自高高举起双手、手掌张开",
+  "两只大奶蛙脸朝画面前方，眼睛看向前方，嘴是平线，没有抬头望彩虹",
+  "两只小奶蛙手拉手，各抬起一条腿、另一只手举起，像在跳舞，也面朝前方",
+  "右侧河岸高处一座石墙瓦顶小屋，窗户透出暖光，烟囱冒烟，墙上爬着红玫瑰，有木栅栏",
+  "奶蛙身后是一片河面，前景也有一片水，水面泛光",
+  "河对面石滩上有一道小瀑布",
+  "远处是起伏的绿色丘陵、田地和小村庄",
+  "左侧枝条和左下前景开着暗红玫瑰",
+  "左下和右侧草地上开着白百合",
+  "前景水面漂着睡莲叶和白睡莲",
+  "前景水边有几块圆石",
+  "画面左上、右上有树枝垂下框住画面"
+ ],
+ "light": {
+  "zh": [
+   "归属",
+   "和睦"
+  ],
+  "en": [
+   "Belonging",
+   "Harmony"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "粉饰太平",
+   "完美期待"
+  ],
+  "en": [
+   "Papering over cracks",
+   "Picture-perfect expectations"
+  ]
+ },
+ "states": {
+  "lack": "身边明明有人，却总觉得自己是外人，不敢把心放进一个家或一个群体里。",
+  "balance": "和亲近的人各站各的位置，又一起庆祝；彼此不必黏在一起，也能感到同属一处。",
+  "excess": "为了维持「圆满」的样子回避所有冲突，用一张全家福盖住没说开的事。",
+  "blocked": "渴望一个安稳的归处，却被距离、变故或家人之间的分歧拦着，团圆迟迟不来。"
+ }
+}

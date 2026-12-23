@@ -1,0 +1,87 @@
+{
+ "id": "major_00",
+ "name": {
+  "zh": "愚者",
+  "en": "THE FOOL"
+ },
+ "keywords": {
+  "zh": [
+   "开始",
+   "纯真",
+   "未知"
+  ],
+  "en": [
+   "Beginnings",
+   "Innocence",
+   "The unknown"
+  ]
+ },
+ "upright": {
+  "zh": "新的旅程正在悬崖边等你。不必想清楚每一步，带上小包袱，先迈出那只短短的脚。",
+  "en": "A new journey waits at the cliff's edge. You don't need every step figured out — pick up your little bundle and take that first short step."
+ },
+ "reversed": {
+  "zh": "冲动或犹豫都在拖住你。看清脚下的路，再决定是跳还是等。",
+  "en": "Recklessness or hesitation is holding you back. Look at the ground beneath you, then decide whether to leap or wait."
+ },
+ "advice": {
+  "upright": {
+   "zh": "先迈出最小的一步，再边走边看。",
+   "en": "Take the smallest first step and figure out the rest on the way."
+  },
+  "reversed": {
+   "zh": "跳之前，先低头看一眼悬崖有多高。",
+   "en": "Before you leap, glance down to see how high the cliff is."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "适合放下顾虑去认识新的人，或给一段关系一个轻松的新开始。不必急着定义它。",
+   "work": "新项目、新方向、换个环境都值得一试。经验少不是缺点，好奇心就是你的本钱。"
+  },
+  "reversed": {
+   "love": "一时冲动或害怕受伤，都可能让你乱了方寸。慢一点，看清对方，也看清自己。",
+   "work": "计划太草率，或因为害怕失败迟迟不动。补上该做的功课，再出发。"
+  }
+ },
+ "picture": {
+  "zh": "满月下的悬崖石径上，奶蛙肩扛挂着布包袱的木棍站着，一只深色小狗在崖边仰头看它；远处山顶是亮着灯的哥特城堡和瀑布。",
+  "en": "On a cliff-top stone path under a full moon, Naiwa stands with a bindle on its shoulder while a small dark dog at the cliff edge looks up at it; a lit gothic castle and waterfalls rise in the distance."
+ },
+ "symbols_zh": [
+  "奶蛙脚下的石径通向断崖边缘",
+  "肩上扛着木棍，棍头挂着扎口的布包袱",
+  "一只深灰褐色小狗站在崖边，抬头望着奶蛙",
+  "路旁和画面下方开着几朵黑玫瑰",
+  "一轮巨大的满月",
+  "远处山顶的哥特城堡，窗里亮着灯，旁有拱桥",
+  "云雾中的悬崖上挂着几道瀑布",
+  "右侧一棵枝叶带金色的扭曲老树"
+ ],
+ "light": {
+  "zh": [
+   "自由",
+   "开放"
+  ],
+  "en": [
+   "Freedom",
+   "Openness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "鲁莽",
+   "逃避"
+  ],
+  "en": [
+   "Recklessness",
+   "Escape"
+  ]
+ },
+ "states": {
+  "lack": "停在熟悉的地方不肯动身，每一步都要先确认安全，新的可能还没开始就被放下。",
+  "balance": "带着好奇出发，不必知道终点，边走边看，随时愿意调整路线。",
+  "excess": "只顾往前跳，不看脚下，把出发本身当成目的，一路留下没收尾的事。",
+  "blocked": "想出发却被处境拦住，责任、条件或时机都不允许，包袱收好了却迈不出门。"
+ }
+}

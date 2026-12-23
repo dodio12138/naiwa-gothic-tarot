@@ -1,0 +1,211 @@
+{
+ "card": "cups_12",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "一个忽然想联系的人。心动来得很轻，道理一开口，它常常就被盖过去了。",
+   "why": "刚分手、刚被骗或刚离开伤害自己的人，单抽到这段，会读成「想联系他就联系，别听道理的」。换掉「人」就好。",
+   "zh": "留意那些让你心里一动的东西：一个邀约、一句话、一段忽然哼起来的旋律。心动来得很轻，道理一开口，它常常就被盖过去了。",
+   "en": "Notice what stirs you: an invitation, a remark, a tune you suddenly catch yourself humming. The feeling arrives quietly, and common sense often talks right over it.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "近来向你递话的人，语气多半是柔的",
+   "why": "认定最近有人来找；没有朋友、没人联系的人会被戳一下。",
+   "zh": "近来要是有人向你递话，语气也许是柔的，请你去看点什么、听点什么。邀请就停在门口，应不应，几时应，都还由你。",
+   "en": "If anyone approaches you lately, they may do it gently, inviting you to come and see something or hear something. The invitation waits at the door, and whether you answer, and when, is still up to you.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的精神头跟着心情走，高兴时不觉得累，没兴致时坐着也乏。",
+   "why": "长期生病、陪护累垮的人会读成「你累只是因为没心情」。",
+   "zh": "精神头有时跟着心情走，高兴时能多撑一会儿；也有时不讲道理，说没就没。这段日子适合慢一点的享受：散步、泡澡、听完一整张唱片。",
+   "en": "Your stamina sometimes follows your mood, and delight can carry you a little further; at other times it simply runs out for no reason. Slower pleasures suit you now, such as a walk, a long bath, or an album played to the end.",
+   "resolution": "fixed",
+   "note": "成立。英文 for no reason 对病人、陪护者不对（累是有原因的），中英文都改成「跟心情无关」。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你买票时不太看价钱，回来才算这个月怎么过。",
+   "why": "欠债、手头紧的人会读成在数落自己，而且写成了具体的事实。",
+   "zh": "为了见一个人、听一场演出，你可能舍得在别处省一省，把那张票买下来。浪漫归浪漫，路费总得有人出，这一点你心里也清楚。",
+   "en": "To see someone, or to hear a concert, you may gladly go without elsewhere to buy the ticket. Romance is all very well, but somebody has to pay the fare, and you do know it.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "那些动听的话，也许说的时候是当真的，热乎劲上来，谁都那样想。",
+   "why": "刚被欺骗的人读到，是在替骗人的一方开脱：「他当时是真心的，谁都会这样」。这张逆位本来就是「甜言蜜语不可靠」，被骗的人很可能抽到，也会让人再等下去。",
+   "zh": "那些动听的话，说的时候有几分当真，也许谁都讲不准。它们可能还在你心里替人说情，让你把后来没兑现的事，一件件看轻了。",
+   "en": "How much was meant when those lovely words were spoken, perhaps nobody can say. They may still be pleading someone's case inside you, so that each thing that never came true gets counted as less than it was.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "好听的话里有几分水分，你大致听得出来，还是会多听两句。",
+   "why": "刚被骗的人会读成「你明明听得出来，是你自己愿意上当」。",
+   "zh": "听见好听的话，你如今会先在心里掂一掂。防着的是上当，舍不得的，是被人这样放在心上的那几分钟，偏偏两样总是一起来。",
+   "en": "When you hear sweet words now, you weigh them first. You're on guard against being fooled, and reluctant to give up those few minutes of feeling cherished, and the trouble is that the two arrive together.",
+   "resolution": "fixed",
+   "note": "成立。改稿「被人放在心上」和同面 gravity 撞了，换掉；首句加余地。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "等细处对不上了，又疑心是自己看错。",
+   "why": "被欺骗过的人正停在「是不是我多疑」上，写到这里就收住，容易加重自我怀疑。补一句让那些细处算数。",
+   "zh": "你容易先信了那个最动人的版本，再回头替它找证据。等细处对不上了，又疑心是自己看错；其实那些对不上的地方，也该占一份分量。",
+   "en": "You tend to believe the most moving version first and look for evidence afterward. Then, when the details don't match, you suspect you misread it all, though the parts that don't match deserve some weight as well.",
+   "resolution": "fixed",
+   "note": "成立，照用；afterward 改英式 afterwards。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "事情本身很轻，你心里的天气却一下子变了。",
+   "why": "刚分手的人盯着一条迟迟不来的消息，会读成「这点小事你也往心里去」。",
+   "zh": "打破平静的可能是一件旁人看不出的事：一条回得慢的消息，一个没人接的玩笑。外面什么都没变，你心里的天气却一下子变了。",
+   "en": "The calm may have been broken by something others wouldn't notice: a slow reply, a joke that fell flat. Nothing outside looked any different, and yet the weather inside you changed at once.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "光线柔和，人人和气。眼前的住处和它对不上时，你就有些待不住，忘了安稳也可以是乱糟糟的。",
+   "why": "家里有人吼叫、动手的人，家正是「不和气」的。读到「你待不住，是你忘了安稳也可以乱糟糟」，等于把不安全说成他太理想化。",
+   "zh": "你心里也许有一个理想的家：光线柔和，样样摆得好看。眼前的住处未必像它，乱一点倒不要紧，能让你放松、不用提防，才称得上安稳。",
+   "en": "You may carry an ideal of home, softly lit, with everything nicely arranged. Where you live now may look nothing like it. A bit of mess doesn't matter; what makes a place restful is that you can relax there and needn't be on guard.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "画里隔在中间的，其实只是一条清浅的河。",
+   "why": "因为没钱、生病、要照顾人而走不开的人，会读成「拦着你的根本不算什么」。",
+   "zh": "远处总比脚下好看。你收藏了许多想去的地方、想学的课，真正动身的不多。隔在中间的，有些是真难处，有些也许像画里那条河，走近了才看出很浅。",
+   "en": "Far away always looks better than here. You've saved plenty of places to go and courses to take, and set out for few of them. Some of what lies between is truly hard; some may be like the river in this card, shallow once you're close.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "哪天有了第一个实际的动作，走向也会跟着不同。",
+   "why": "和逆位 hidden 同类：刚被骗、正在等对方兑现的人，会读成「再等等，他哪天会行动的」。",
+   "zh": "如果一直停在说和想，热情可能会慢慢变淡，事情也许就不了了之。往后往哪边走，看实际做成了几件，大概比看话说得多满更准。",
+   "en": "If it stays at talk and daydream, the warmth may thin out and the whole thing could simply trail off. What actually gets done is likely to be a better guide to where it goes than how much is promised.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "写回时补改。"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "You honor real feeling",
+   "why": "美式拼写，全站英文用英式。",
+   "zh": "你敬重真情，也因此最受不了假的，漂亮话听多了，连真的那几句也一起疑心起来。能让你重新信一回的，也许不太会说话，只是说几点来，就几点来。",
+   "en": "You honour real feeling, which is why you can't stand the false kind; after too many fine words you doubt the true ones as well. What could win you back may be someone not good with words who simply turns up when they said they would.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "写回时补改。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "only realize at home",
+   "why": "美式拼写，全站英文用英式。",
+   "zh": "大家聊得起劲时，你可能也跟着说喜欢，回到家才发觉自己没多大兴趣。你想有个归属，也许更想要的，是一个说「不太想去」也没关系的地方。",
+   "en": "When everyone is excited you may say you love the idea too, and only realise at home that it doesn't much interest you. You want to belong, and perhaps what you'd like most is a group where “I'd rather not” is a fine answer.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "写回时补改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "已改成只掂量心情，没有行动建议。"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "意思说得平，保留。"
+  },
+  {
+   "at": "rev.advice",
+   "ok": true,
+   "note": "「先做完最小的一件」具体，做得到。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "有「可能」「也许」，出路也留着。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": false,
+   "note": "「你大致听得出来」对刚被骗的人像在说自找的，已给改稿。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "写起因是一份喜欢，past 写当年的状态，分得开。"
+  },
+  {
+   "at": "rev.other",
+   "ok": true,
+   "note": "写的是「信里的人不像自己」，没有断言对方骗人。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": false,
+   "note": "末句停在「疑心是自己看错」，被骗过的人会更怀疑自己，已补一句。"
+  },
+  {
+   "at": "rev（整面）",
+   "ok": true,
+   "note": "「也许」仍不少，但多落在该留余地的位置，不碍读。"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "card": "wands_01",
+ "read": 76,
+ "verdict": "画面全对，单段多半具体好读。主要问题是正位靠「起头」、逆位靠「拖着没开始」撑了太多段，几对角色和正逆位撞意思。",
+ "issues": [
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你想成为起头的那种人",
+   "why": "正位「开头／起头」撑了太多段：past、present、obstacle、support、conscious、factor、gain、spirit、persona、origin、joy、daily、shared、calling、community 都落在「敢开始、刚开始」。其中 persona「有你在就能开工」、calling「第一个动手的」、community「总要有人先说动手吧，这个人常常是你」是同一句话说三遍；gain「敢起头的手感」又和 past「开头并不可怕」重合。",
+   "fix": "保留 present、obstacle、origin、calling 等最贴的几段，其余改用牌义里的另几层：勇气、被点燃的好奇、动手的手感、冲动的代价。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "东西究竟怎么从无到有",
+   "why": "和 up.spirit「从没有到有的那一刻，对你有特别的分量」是同一个意思；而且前半句说一门陌生的学问（语言、手艺）在招手，后半句忽然变成想弄懂「从无到有」，两半接不上。",
+   "fix": "顺着「陌生的学问」写下去，说清被它的哪一点吸引，把「从无到有」留给 spirit。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "让你放不下的，是「亲手做出来」这件事",
+   "why": "和 up.conscious「要一个亲手起头、算在自己名下的作品」同一个意思，意识到的目标和拉着人走的力量没有分开。",
+   "fix": "gravity 换成另一种拉力，例如别人也在等着看，或够不着时的那点不甘心。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有时不过是耐不住等",
+   "why": "阴影说的是猜测，这里直接拆穿：「你说……有时不过是……」口气像揭短，后面又断言「有一半是没耐心」，同一个毛病说了两遍，近于指责。英文 \"half of this drive is impatience\" 同样。",
+   "fix": "整段放软成「可能」，只说一次没耐心，并给它一个能理解的来由。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "累是累，人多半是醒着的",
+   "why": "紧跟在「睡前还在想第二天试什么」后面，「醒着」容易读成睡不着，本意是人有精神。英文 \"lying in bed … you'd likely feel wide awake\" 歧义更重。",
+   "fix": "直接说「人有精神」「日子有盼头」一类，别用醒着；英文换掉 wide awake。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "You're afraid it might catch and then go out",
+   "why": "开头两句的 it 没有指代，全段也没出现火或 spark，单独读不知道什么东西会 catch、go out、burn；到第三句才冒出 the idea。中文「怕的是点着了又灭」也要读到末句才明白，但中文尚可省略。",
+   "fix": "第一句就点明是那个想法像火一样点着又灭。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "still asking what you're going for",
+   "why": "中文是「问去干什么」，英文 what you're going for 通常读成「你想达到什么效果」，意思跑了。",
+   "fix": "改成 asking why you are going 一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "准备成了不用动手的理由",
+   "why": "逆位「拖着没开始」撑了过多段：message、present、future、obstacle、hidden、conscious、self、hopes、cost、gravity、resources、daily 都是它。obstacle「总说还没准备好」和 gravity「再等等会更好」尤其接近，message「等有空就开始」和 hidden「一直说没时间」用的是同一句托词。",
+   "fix": "把几段分给牌义的另几层：被泼冷水、方向不清、热情来去快、没有钱或许可只能先护着火苗。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也可能露出平平无奇的样子",
+   "why": "和 rev.hidden「怕真做出来，发现自己水平普通」是同一个底，两段都靠「没开始就不会露怯」；persona「免得做不成时难看」也是同一层。",
+   "fix": "hidden 保留这一层，hopes 另找期待与害怕重合的点，例如怕热情再来一次又走掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每个点子都想了个开头，没有一个想到中段",
+   "why": "和 up.mind「这个点子还没想完，下一个已经探出头来」意思相同，正逆位只差语气。",
+   "fix": "逆位改写成念头被一句否定卡住，或反复自问为什么要做，不再写点子太多。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "别人的想法刚冒头时，先别急着挑毛病",
+   "why": "和 up.communication「有人兴冲冲跟你讲新点子时，先听完，再提哪里行不通」给的是同一条建议。",
+   "fix": "逆位只留「找一个会好好听的人先说一点」这一半。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "本子买了，群也建了，然后就搁在那里",
+   "why": "rev.bond「刚说好的计划转眼没了下文」、rev.common、rev.community「热闹一晚就没了声响」、rev.shared「说好一起做的事，火候没跟上」四段都是「说好了没下文」，关系和共同基础分不开。",
+   "fix": "bond 写热度忽高忽低、想说没说；common 换成两人真正共有的东西，例如都还惦记着同一件事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许吸引你的是初次着迷的滋味",
+   "why": "和 up.factor「是那件事本身，还是开始一件新事的痛快」、up.obstacle 的喜新是同一个意思；「换了又换」又和 rev.calling「方向换过好几个」撞上。",
+   "fix": "horizons 保留停在第一章的情形，换一个原因；calling 去掉换方向。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "写了两页的本子，只上过一次的课",
+   "why": "过去说的是猜测，这里把两件具体往事写成既成事实，还说它给人留下「做不长久」的印象，没有余地，等于编经历。",
+   "fix": "改写成状态，并加「也许」「大概」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你渐渐也懒得接话",
+   "why": "群体说的是猜测，这里把群里的情形和用户的反应都当事实讲，没有「也许」。",
+   "fix": "加余地，写成可能的样子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "那份喜欢可能还留着一小截",
+   "why": "「一小截」配不上「喜欢」，像是省掉了蜡烛的比喻；英文 \"A short stub of that fondness\" 更怪。",
+   "fix": "换成「还留着一点」，或把比喻说全；英文同步改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你走在里面的步子已经不那么确定",
+   "why": "「走在（事情）里面的步子」不通顺，英文 \"your steps within it\" 也是照搬。",
+   "fix": "直说你做起来没有原先那么有把握。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "The place that settles you also makes you lazy",
+   "why": "中文是「人也容易懒下来」，英文成了断言「让你变懒」，口气重了，像责备。",
+   "fix": "用 it is easy to slow down there 一类较轻的说法。",
+   "resolution": "fixed"
+  }
+ ]
+}

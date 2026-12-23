@@ -1,0 +1,177 @@
+{
+ "card": "major_15",
+ "read": 76,
+ "verdict": "最容易写吓人的一张，这里没有吓人，也没提成瘾或诊断，镣铐张开、发箍弯角用得准。问题是正逆位几乎都假定用户有一个戒不掉的习惯，换成别的问题就不贴；对方、关系两段只适合热恋；另有几处指代不明，要读两遍。",
+ "issues": [
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "亮的是脚边一小块",
+   "why": "画面只说火把倒持、火焰朝下，没说照亮哪里；牌图里火把在石台旁，火焰离地还远，四周红蜡烛都亮着。英文 lights a small patch of floor 同样没有依据。",
+   "fix": "只写火焰朝下，把「照得到的地方有限」改成你自己的比方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "这个人连缺点都带着点迷人",
+   "why": "对方位也用于家人、朋友、同事，「迷人」「移不开眼」只适合热恋。放到一段控制或伤人的关系里，还等于替对方的缺点说好话。",
+   "fix": "改成在你眼里对方很有分量、你很难不在意，不提迷人的缺点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "连吵架也成了靠近的办法",
+   "why": "这个角色也用于第七宫的合作和朋友，「分开一会儿就想知道对方在做什么」只适合恋人；把争吵写成亲近，对关系里常被吵、被盯着的人不妥。",
+   "fix": "写彼此很难放手、分不清是喜欢还是习惯，合作关系也成立；删掉吵架这句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你说已经放下了，心里也许还留着一把备用钥匙",
+   "why": "替用户说了「已经放下」，再指出没放下；「特意不经过某条街」对刚失恋、丧亲的人是直接戳中。",
+   "fix": "去掉「你说」，写成有些小安排也许还在绕着旧习惯走，例子不用街道。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "那股拽人的劲已经小多了",
+   "why": "和 up.past「如今那股劲可能正一点点松开」几乎同一段：都是曾经离不开、有过好处、现在劲小了。同一角色正逆位分不开；这段还把「花了不少力气往外走」当事实写。",
+   "fix": "正位只写当时被抓得紧、留下了什么；逆位写往外走时养成的习惯或戒备，并加余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "几个小习惯牢牢占着你的一天",
+   "why": "正位约十四段是「一个小习惯，明知不该又回去」：message、past、present、future、obstacle、advice、hidden、option、cost、body、mind、origin、gravity、daily。用户若没有这样的习惯，多数段落都不贴。牌义里的占有、野心、喜欢还是依赖、看清代价，分到的少。",
+   "fix": "习惯留七八段，advice、hidden、origin、option 换到别的几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "旧念头还会来敲门",
+   "why": "逆位也有约十二段是「旧习惯还会叫你，偶尔回头」：past、present、future、obstacle、advice、hidden、self、environment、factor、mind、gravity、daily；「旧念头敲门」「旧习惯还会叫你」「叫得出你的小名」「它刚开口」是同一个拟人手法用了四次。",
+   "fix": "留五六段，其余写松开之后的轻快、自己说了算、重新定约。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "留意那件你说「最后一次」说过好几回的事",
+   "why": "「你说……说过好几回的事」两个「说」套在一起，要读两遍；每日一签会常见到这句。",
+   "fix": "改成「留意那件你讲过好几回『最后一次』的事」，或拆成两句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "可少了那样东西可怪",
+   "why": "前后两个「可」，会先读成「可怪」（奇怪），「那样东西」前面也没有提过。",
+   "fix": "改成「只是再没有什么可以怪了，往后过成什么样都算自己的」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "像画里那扇拱窗，外面还有很大一片天",
+   "why": "前一句讲怀疑大道理，这里拿拱窗作比，却看不出像窗的是道理还是你；牌图窗外大半是血月，「很大一片天」也对不上。",
+   "fix": "改成你像站在拱窗里面的人，想亲自去看看窗外，不说天有多大。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "they have a wide sky outside",
+   "why": "they 指前面的 principles，成了「原则外面有一片天」，不通。",
+   "fix": "改成 You're like someone at the arched window in the card, wanting to see for yourself what lies outside。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "底下垫着的，一直是那句「还想要」",
+   "why": "断言事情起于贪图甜头，没有余地；用来问家事、病后生活、失业时像在怪用户。",
+   "fix": "加「也许」，写成最初有一样很吸引人的东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你从一个总要陪到最后的圈子里慢慢退出来",
+   "why": "把退出朋友圈写成既成事实；up.community「有个圈子很热闹，进去了就不太想出来」也一样。群体位要求按猜测写。",
+   "fix": "两段都加「也许」，或只写向往怎样的朋友。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你供了很久的那样东西，如今从高处下来了",
+   "why": "「供」会让人想到信仰，等于断定用户的寄托已经倒了，没有余地。",
+   "fix": "换成「看得很重的那样东西」，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "每次忍不住去做那件事",
+   "why": "「那件事」前面没有交代，建议单独出现时不知道指什么。",
+   "fix": "补一句：「挑一件你总忍不住的事，记一个星期」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "算的时候，把反复也算进去",
+   "why": "一上来就说「算的时候」，不知道在算什么；「反复」指什么也要读到后面才懂。",
+   "fix": "改成「做这个决定时，把中途可能动摇也算进去」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "to count as improved",
+   "why": "英文不自然，像评语。",
+   "fix": "改成 to become a better person，或直接收在 needn't cut away your ardent half。",
+   "resolution": "fixed"
+  }
+ ]
+}

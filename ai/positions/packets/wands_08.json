@@ -1,0 +1,90 @@
+{
+ "id": "wands_08",
+ "name": {
+  "zh": "权杖八",
+  "en": "EIGHT OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "迅速",
+   "进展",
+   "消息"
+  ],
+  "en": [
+   "Speed",
+   "Momentum",
+   "News"
+  ]
+ },
+ "upright": {
+  "zh": "八根权杖划过晴空，事情突然快起来了：消息、行程和进展接踵而来。",
+  "en": "Eight wands streak across a clear sky — things suddenly speed up: news, travel and progress arrive in quick succession."
+ },
+ "reversed": {
+  "zh": "延误、误会或太着急。速度失控时，先停一下再出发。",
+  "en": "Delays, misunderstandings or haste. When speed runs away with you, pause before going again."
+ },
+ "advice": {
+  "upright": {
+   "zh": "趁势而行，但记得留一点缓冲。",
+   "en": "Ride the momentum, but leave a little buffer."
+  },
+  "reversed": {
+   "zh": "先确认方向，再加速。",
+   "en": "Confirm the direction before speeding up."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系进展飞快，或突然收到对方的消息。",
+   "work": "项目推进顺利，出差、沟通频繁。"
+  },
+  "reversed": {
+   "love": "节奏不一致：一个太急，一个太慢。",
+   "work": "计划延误、消息错乱、行程取消。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗蓝天下，八根发芽的木权杖分成上下两组、每组四根，平行地从左上斜向右下飞过天空，身后拖着金色光焰；披暗红金绣披风的奶蛙站在左侧哥特石栏杆上，望向右边。下方是开阔的河谷、绿色丘陵和远山，右侧山上有座哥特城堡，前景是黑玫瑰。",
+  "en": "Under a clear blue sky, eight sprouting wooden wands in two groups of four fly in parallel from upper left to lower right, trailing golden flame; Naiwa, in a dark red cape with gold embroidery, stands on a gothic stone balustrade at left, looking to the right. Below lie an open river valley, green hills and distant mountains, a gothic castle on a hill at right, and black roses in the foreground."
+ },
+ "symbols_zh": [
+  "八根发芽的木权杖分上下两组、每组四根平行斜飞，从左上往右下落，左上端拖着金橙色光焰尾迹",
+  "奶蛙站在哥特雕花石栏杆顶上，身体略朝右，双手垂在身侧；眼睛望向画面右侧，嘴是一条平线，表情平静，没有仰头看权杖",
+  "暗红色天鹅绒披风，绣着金色花纹，胸前一枚金色圆扣，下摆垂在栏杆上",
+  "奶蛙脚下是一段带哥特尖拱镂空的石栏杆，左侧是雕花哥特石柱",
+  "左侧石柱上挂着一面暗红色旗帜，上面绣着金色太阳",
+  "开阔的谷地，绿色田野、树林和丘陵，远处是山脉，最高峰顶有雪",
+  "一条河蜿蜒流过谷地",
+  "右侧山丘顶上一座尖塔哥特城堡",
+  "右下角河上有一座带尖塔的拱桥",
+  "左下和下方前景开着黑玫瑰，配着红色、金色叶子和带刺藤蔓",
+  "左侧石柱上爬着红色秋叶"
+ ],
+ "light": {
+  "zh": [
+   "效率",
+   "顺势"
+  ],
+  "en": [
+   "Speed",
+   "Going with the current"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "忙中出错",
+   "失控"
+  ],
+  "en": [
+   "Mistakes made in haste",
+   "Losing control"
+  ]
+ },
+ "states": {
+  "lack": "消息来了也压着不回，今天能推进的事拖到下周，好时机在犹豫里慢慢冷掉。",
+  "balance": "趁着势头一件件接住、发出去，回消息、订行程、拍板，动作快，方向也看得清。",
+  "excess": "同时开了太多条线，还没读完就回复，越快越乱，误会和返工跟在后面追。",
+  "blocked": "自己已经准备好全速前进，却卡在审批、物流或别人的回复上，杖悬在半空落不下来。"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "wands_12",
+ "name": {
+  "zh": "权杖骑士",
+  "en": "KNIGHT OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "冲劲",
+   "冒险",
+   "热烈"
+  ],
+  "en": [
+   "Energy",
+   "Adventure",
+   "Passion"
+  ]
+ },
+ "upright": {
+  "zh": "骑着前蹄扬起的骏马冲出去！行动力、热情和冒险精神正当时，适合大胆出击。",
+  "en": "Charge out on a rearing horse! Drive, passion and daring are at their peak — act boldly."
+ },
+ "reversed": {
+  "zh": "冲动鲁莽、半途而废，或者脾气急躁伤到了别人。",
+  "en": "Reckless, unfinished, or a short temper that hurts others."
+ },
+ "advice": {
+  "upright": {
+   "zh": "趁热出发，但先确认油箱是满的。",
+   "en": "Go while it's hot — but check the tank first."
+  },
+  "reversed": {
+   "zh": "慢三秒再开口，慢三天再决定。",
+   "en": "Wait three seconds before speaking, three days before deciding."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "热烈、主动、充满激情，但也可能来得快去得快。",
+   "work": "大胆开拓、出差、开始新挑战的好时机。"
+  },
+  "reversed": {
+   "love": "冲动的承诺，或对方忽冷忽热。",
+   "work": "急躁冒进、计划不周，事情做一半就丢下。"
+  }
+ },
+ "picture": {
+  "zh": "火红晚霞下的沙漠废墟中，穿铜色雕花胸甲、披绣金色火蜥蜴的深红斗篷的奶蛙，骑着一匹前蹄腾空、向右飞奔的栗色马，一手高举长着嫩叶、杖尖发光的权杖，一手拉着缰绳；马蹄扬起尘土，四周是石拱废墟，左上有哥特尖拱，角落开着暗红玫瑰。",
+  "en": "In desert ruins under a blazing red sunset, Naiwa in a copper engraved breastplate and a deep red cape embroidered with gold salamanders rides a chestnut horse leaping to the right with forelegs in the air, one hand raising a leafy wand with a glowing tip, the other holding the reins; dust flies from the hooves, stone arch ruins surround them, gothic arches at upper left, dark red roses in the corners."
+ },
+ "symbols_zh": [
+  "奶蛙高举一根扭曲的木权杖，杖身斜指右上，长着十来片嫩叶，杖尖发金光",
+  "一匹栗色马前蹄腾空、后腿蹬地，向右飞奔，张嘴，鬃毛飞扬，白色蹄毛",
+  "奶蛙跨坐在马鞍上，一手举杖、一手握缰绳，身子正对画面",
+  "眼睛望向前方（大致朝观者），嘴是一条平线，表情平静",
+  "铜色雕花胸甲和肩甲，胸前刻着一只火蜥蜴，手腕戴铜护腕",
+  "深红天鹅绒斗篷向后飘扬，绣着金色火蜥蜴和藤叶，胸前红宝石扣",
+  "马鞍下垂着深红鞍褥，绣金色火蜥蜴，下缘一排金流苏；马胸带镶红宝石",
+  "遍地黄沙碎石的沙漠，延伸到远处",
+  "马蹄后扬起大片尘土和碎石",
+  "沙漠里一排排残破的石拱废墟",
+  "远处是淡淡的沙丘和山影",
+  "左上是雕花的哥特尖拱石柱，缠着带刺的玫瑰藤",
+  "左上柱子和下方两角开着暗红近黑的玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "冲劲",
+   "果敢"
+  ],
+  "en": [
+   "Drive",
+   "Daring"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "鲁莽",
+   "急躁"
+  ],
+  "en": [
+   "Recklessness",
+   "Hot temper"
+  ]
+ },
+ "states": {
+  "lack": "事情明明该动了，却一直坐在马上不出发，等更多保证，等别人先冲。",
+  "balance": "看准方向就出发，速度快但心里有数，遇到阻碍会勒一勒缰绳再调整。",
+  "excess": "一股劲冲出去，不看地形也不管同伴，尘土扬了一路，回头才发现方向偏了。",
+  "blocked": "马已经扬起前蹄，却被规定、预算或别人的反对拦在门口，越等越急，火气也越大。"
+ }
+}

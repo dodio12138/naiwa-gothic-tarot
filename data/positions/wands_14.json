@@ -1,0 +1,311 @@
+{
+ "card": "wands_14",
+ "up": {
+  "message": {
+   "zh": "有一群人也许正等着谁先开口：会议里的那段沉默，群里没人接的话。缺的或许就是你心里已经想好的那个方向。",
+   "en": "A group of people may be waiting for someone to speak first: that silence in the meeting, that message nobody answers. What's missing might be the direction you've already worked out in your head."
+  },
+  "past": {
+   "zh": "敢拍板，说走就走，后面还跟着人，你也许有过这样的阶段。有些决定如今看来粗了点，路倒是走出来了，跟着走的人当时怎么想，你可能到后来才听说。",
+   "en": "Making the call and setting off with others behind you: you may have had a time like that. Some of those decisions look rough today, though they did open a road, and what the others thought you may only have heard later."
+  },
+  "present": {
+   "zh": "方向在你脑子里已经很清楚，别人也开始拿你的话当准。摊子正在变大，你一半时间在定往哪走，另一半时间在跟人解释为什么是这里。",
+   "en": "The direction is already clear in your head, and people have begun to take your word for it. The whole thing is growing; half your time goes to choosing the way and the other half to explaining why this way."
+  },
+  "future": {
+   "zh": "原本是你一个人的想法，也许会慢慢变成几个人一起做的事。走到中途，可能会听见别人用自己的话讲这个计划，和你当初说的有点出入，却也讲得通。",
+   "en": "What began as your own idea could slowly become something several people are doing together. Midway you might hear someone explain the plan in their own words, a little different from yours and still making sense."
+  },
+  "obstacle": {
+   "zh": "你拿主意又快又准，旁边的人渐渐就不拿了。大事小事都排着队等你点头，你想走远，偏偏被一堆琐碎的决定留在原地。",
+   "en": "You decide so quickly and so well that those around you have stopped deciding. Everything large and small queues up for your nod, and while you want to go far, a heap of trifling decisions keeps you where you are."
+  },
+  "advice": {
+   "zh": "把你想去的地方用三句话写下来：去哪儿，为什么，第一步谁来做。然后念给一个要同行的人听，看看对方能不能复述出来。",
+   "en": "Write down where you want to go in three sentences: where, why, and who takes the first step. Read it to someone who'd be going with you, and see whether they can say it back."
+  },
+  "support": {
+   "zh": "你有拍板的胆量。别人还在列第五种可能时，你已经能选定一条，并且愿意担着后果，这让周围的人心里有了着落。",
+   "en": "You have the nerve to make a decision. While others are listing a fifth possibility, you can settle on one and stand by the consequences, and that gives the people around you something solid to go on."
+  },
+  "hidden": {
+   "zh": "你说话的分量，也许比你以为的重：随口提一句，可能就有人连夜改了方案。在你是聊天，在听的人那里，说不定就成了方向。",
+   "en": "Your words may weigh more than you suppose: one passing remark, and someone could be up late redoing the plan. To you it was conversation; to whoever was listening, it might have become direction."
+  },
+  "conscious": {
+   "zh": "你要做一件有规模的事，而且想得很明白：几年后它该是什么样子，中间要过哪几道坎。小修小补满足不了你。",
+   "en": "You want to do something of real scale, and you've thought it out: what it should look like in a few years and which hurdles stand in between. Small repairs don't satisfy you."
+  },
+  "self": {
+   "zh": "你需要一块能自己做主的地盘，也需要别人信得过你。让你照着旁人的步子一点点挪，你会闷得发慌；给你一个目标，你就坐得住了。",
+   "en": "You need some ground where the decisions are yours, and you need to be trusted with it. Shuffling along at another person's pace makes you restless, but give you a goal and you can sit still."
+  },
+  "other": {
+   "zh": "你看到的是一个有主意的人，话不多，定了就做，把以后也排进了计划。跟这样的人在一起你觉得稳当，只是偶尔会想，定计划时有没有把你的意思也算进去。",
+   "en": "You see someone who knows their own mind, says little, acts once it's settled, and has the future pencilled in. You feel steady beside them, though you sometimes wonder whether your wishes were counted when the plan was made."
+  },
+  "bond": {
+   "zh": "说起往后的打算，两个人里往往有一个先画出大样：先做什么，先置办哪一样。另一个人想添的那几笔，也要趁早添上去。",
+   "en": "When it comes to plans, one of you tends to sketch the big outline first: what to do, what to get. Whatever the other wants to add is best drawn in early."
+  },
+  "environment": {
+   "zh": "你身边可能有个拿得定主意的人，或者一套讲究效率的规矩，推着大家往前走。跟着走有时省心，不过大事是怎么定的，有没有问过你，也值得看一眼。",
+   "en": "There may be someone decisive around you, or a set of brisk rules, moving everybody along. Following can be easy on the mind, though it's worth looking at how the big things get decided, and whether anyone asked you."
+  },
+  "hopes": {
+   "zh": "你把前面的样子讲得很动人，最怕哪天回头，大家只是因为答应过才跟着。你盼的不光是走到，还想他们到了那里，觉得这一趟值得。",
+   "en": "You describe what lies ahead so well that people follow, and you dread looking round one day to find them there only because they promised. You want more than arriving: you'd like them to feel it was worth the trip."
+  },
+  "option": {
+   "zh": "等你答复的事，可能从早上就排起了队。你看得远，说得响，别人多半也愿意跟；等人都走了，灯下还有几件，得你独自想。",
+   "en": "Matters awaiting your answer might be queuing from early morning. You'd see far and speak firmly, and others may be willing to follow; once they've gone, there could still be a few things to think through alone."
+  },
+  "factor": {
+   "zh": "等新鲜劲过了，你还愿不愿意为这件事负责，现在就可以想一想。眼下顺手的，到那时未必还想担着；眼下嫌麻烦的，也可能越担越舍不得放。",
+   "en": "Consider now whether you'd still want to answer for this once the newness has worn off. What's convenient today may not be something you'd care to carry then, and what seems a nuisance could become hard to put down."
+  },
+  "gain": {
+   "zh": "你也许能亲手把一个念头做成有模有样的东西，还有人愿意跟着一起干。像那根杖顶开着的几朵白花，志气也可能有看得见的结果。",
+   "en": "You might turn an idea into something with real shape, and have people willing to work on it with you. Like the few white flowers blooming at the top of the wand, ambition can have a result you can see."
+  },
+  "cost": {
+   "zh": "带头的人常常没有地方抱怨。你可能要替别人的差错担着，要做一些不讨好的决定，自己的小爱好也容易被一推再推，推到年底。",
+   "en": "Whoever leads often has nowhere to complain. You may have to answer for other people's mistakes, make some unpopular decisions, and watch your own small hobbies get put off again and again until the year is out."
+  },
+  "common": {
+   "zh": "你们大概都习惯先看大处，再看细节。碰到难办的事，两个人都倾向先定个方向，再边走边补，所以不太容易慌。",
+   "en": "You probably both look at the large shape of a thing before its details. Faced with something tricky, you each tend to pick a direction and patch things as you go, so you aren't easily flustered."
+  },
+  "conflict": {
+   "zh": "两个人都想掌舵，又都觉得自己看得更远。吵的是走哪条路，真正硌人的是「为什么不先跟人商量」，这一句往往到最后才说出来。",
+   "en": "You both want the helm, and each believes they can see further. The quarrel is about which road to take, but the sore point is “why didn't you ask me first”, and that usually comes out last."
+  },
+  "communication": {
+   "zh": "大方向你讲得动人，听的人却可能不知道第一步该做什么。说完远处，补一句最近的：谁去，先办哪样，话就落到了脚边。",
+   "en": "You paint the big direction well, but people may be left wondering what to do first. After the distant part, add the nearest one: who goes, what gets done first. Then your words have somewhere to stand."
+  },
+  "body": {
+   "zh": "你的劲头来得猛，一忙起来饭点都忘了。火要烧得久，得有人按时添柴，把三餐和睡觉也当成大计划里的正经事。",
+   "en": "Your drive comes in a rush, and mealtimes vanish when you're busy. A fire that's meant to last needs wood at regular hours, so count your meals and sleep as proper items in the grand plan."
+  },
+  "mind": {
+   "zh": "脑子里像挂着一张大地图，每件事都被你标上了先后。细枝末节你懒得想，可偶尔让你走神的，常常正是那几个没落实的小地方。",
+   "en": "It's as though a large map hangs in your head with everything numbered in order. You can't be bothered with details, yet when your mind wanders, it's often to those few small points nobody has pinned down."
+  },
+  "spirit": {
+   "zh": "你需要一件比自己大的事来撑着日子：留下一门手艺，带出几个人，把荒着的地方弄出生气。想到这些，累也累得甘心。",
+   "en": "You need something larger than yourself to give your days a purpose: passing on a craft, bringing a few people along, putting life into a neglected place. With that in mind, you don't resent being tired."
+  },
+  "persona": {
+   "zh": "你开口常是「跟着走就知道了」，手已经指了出去，那个方向暂时还只是一片空地。话没讲完，你就在分配谁去挖第一锹土了。",
+   "en": "“Follow me and you'll see” is how you often begin, already pointing, though for now there's only bare ground that way. Before you've finished talking you're deciding who'll dig the first spadeful."
+  },
+  "shadow": {
+   "zh": "你也许不太会跟在别人后面走。路线是人家定的，你也答应了，脚却老是快出半步，走着走着又到了前头。",
+   "en": "You may not be very good at walking behind someone. They've chosen the route and you've agreed to it, but your feet keep gaining half a step, and before long you're in front again."
+  },
+  "whole": {
+   "zh": "画好的大图之外，你大概还有些没用的小本事：会修椅子，会学人说话，记得住每个人爱喝什么。跟着你走的人，记住的常常是这些。",
+   "en": "Beyond the grand plans, you probably have a few useless talents: mending chairs, doing impressions, remembering what everyone drinks. The people who follow you often remember those best."
+  },
+  "origin": {
+   "zh": "起先大概只有一个大胆的想法，也许只有你自己看得见它成形的样子。眼下已经立起来的部分，都是照着那个样子一点点搭的。",
+   "en": "At first there was probably only a bold idea, and perhaps you alone could picture it finished. Whatever is standing now was built up, piece by piece, to match that picture."
+  },
+  "disturbance": {
+   "zh": "也许有人忽然对你说了一句「要不你来带」。原本各做各的日子被打断了，你得替不止一个人想下一步，心里有点沉，也有点跃跃欲试。",
+   "en": "Perhaps someone suddenly said to you, “why don't you lead this”. The days of everyone minding their own work were interrupted, and now you have to think ahead for more than one person, which feels heavy and a little thrilling."
+  },
+  "gravity": {
+   "zh": "远处那件还没做成的事一直在叫你。它让你推掉安稳的小差事，也让你在别人说「差不多了」的时候，还想再往前走一段。",
+   "en": "Something not yet built keeps calling you from a distance. It makes you turn down safe little jobs, and when others say “that'll do”, it makes you want to go on a bit further."
+  },
+  "resources": {
+   "zh": "钱、人手和时间，不管有多少，你都替它们排好了去处，为的是那件要做成的事。要是有人问哪样能先撤下来，你多半答不出，在你心里它们早就是一整套。",
+   "en": "Money, people and time, however much or little there is, already have their place, all for the one thing you mean to bring off. Asked which could be withdrawn first, you'd probably have no answer; in your mind they've long been a single set."
+  },
+  "roots": {
+   "zh": "你对住的地方也许有一套长远的打算：东西怎么摆，哪天请谁来，往后还想添什么。安心常常来得很小，是坐下来什么都不安排的一个晚上。",
+   "en": "You may have long-range plans for the place you live: how to arrange things, whom to invite, what to add later on. Feeling settled often comes in a smaller size, as one evening with nothing organised."
+  },
+  "joy": {
+   "zh": "你玩也要玩大的：组一支队，办一场演出，拉上几个人去没去过的地方。喜欢一个人时也不藏着，这次还没散，下次去哪儿已经想好了。",
+   "en": "Even your fun is on a grand scale: forming a team, putting on a show, dragging a few people somewhere new. When you like someone you don't hide it, and you've planned the next outing before this one ends."
+  },
+  "daily": {
+   "zh": "你的一天是从定轻重开始的，先把最要紧的那件推出去，其余的能托人就托人，能不做就不做。真要省力，就让托出去的事别再绕回你手里。",
+   "en": "Your day starts with sorting what matters most; you push that out first, hand on what can be handed on, and skip what needn't be done. The real saving comes when the things you've handed on don't find their way back to you."
+  },
+  "shared": {
+   "zh": "你看得远，跟你走得近的人，也许会慢慢被带得敢想一点。反过来，对方专心对付眼前这顿饭的本事，可能也正在悄悄教给你。",
+   "en": "You look far ahead, and someone close to you may gradually learn to think a little bigger. In the other direction, their gift for giving full attention to the meal in front of them could be quietly rubbing off on you."
+  },
+  "horizons": {
+   "zh": "你想去的地方都有点远，学东西也爱学能改变局面的那种。画里拱门外的沙漠和晚霞很壮阔，换作你，大概会先琢磨那里能建起些什么。",
+   "en": "The places you want to go are rather far, and you like to learn things that can change a situation. The desert and sunset beyond the arch are magnificent; you'd probably start by wondering what could be built there."
+  },
+  "calling": {
+   "zh": "你想要的位置，前面没有现成的路标，身后有一班信得过的人。你那份活，是把远处的样子讲到大家都看得见，然后第一个动身。",
+   "en": "The place you want has no signposts ahead of it and a crew you trust behind. Your part is to describe what's in the distance until everyone can see it, and then be the first to set off."
+  },
+  "community": {
+   "zh": "光聚在一起吃饭聊天，你也许总觉得还差一步，想大家一起办成点什么。你看得到几年后的样子，别人可能还停在这个周末，中间那段得慢慢讲。",
+   "en": "If it's only dinner and chat, you may always feel it's one step short; you'd like everyone to build something. You can see years ahead while others are still at this weekend, and the part in between needs telling slowly."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "你回头的次数，最近也许少了一点。走在最前面看得见远处的山，至于后面的队伍有没有断开，要转过身来才知道。",
+   "en": "You may have been looking back a little less often lately. From the front you can see the far hills, but whether the line behind you has broken off is something you only find out by turning round."
+  },
+  "past": {
+   "zh": "心里有方向，却没说出来，看着大家在原地等，这样的阶段你也许有过。如今你一着急就抢着拍板，可能有一部分是不想再那样等下去。",
+   "en": "There may have been a time when you could see the way but didn't say so, and watched everyone stand waiting. If you now rush to make the call, part of it might be not wanting to wait like that again."
+  },
+  "present": {
+   "zh": "你急着要结果，话说得越来越短，火气也来得比平时快。一个回复晚到半小时，在你这里就像已经耽误了一整天。",
+   "en": "You want results now; your sentences are getting shorter and your temper quicker than usual. A reply that comes half an hour late feels to you like a whole day lost."
+  },
+  "future": {
+   "zh": "揽下的活可能会挤在差不多的日子要交，几个人同时来问做到哪里了。那一阵也许有点忙乱，不过一件件对过去，留下来的大概就是你真做得到的几件。",
+   "en": "The jobs you took on may come due at about the same time, with several people asking how theirs is going. It could be a hectic spell, but once you've gone through them one by one, what's left might be the few you can really do."
+  },
+  "obstacle": {
+   "zh": "蓝图越画越大，落到手上的第一步却一直空着。每次有人问起进度，你就再讲一遍远景，讲得连自己都觉得它已经在动了。",
+   "en": "The blueprint keeps growing while the first actual step stays blank. Whenever someone asks how it's going, you describe the grand vision again, so well that even you feel it's already under way."
+  },
+  "advice": {
+   "zh": "把那张大蓝图先卷起来，亲手去做最不起眼的一步：搬箱子，对名单，打那通电话。自己做过一遍，再分派时话会说得准一些。",
+   "en": "Roll up the grand plan for now and do the humblest step with your own hands: carry the boxes, check the list, make that call. Having done it once yourself, you'll give clearer instructions afterwards."
+  },
+  "support": {
+   "zh": "事情一拖，你比谁都坐不住，这点急脾气有它的用处。收住嗓门，对准一个卡了很久的环节使劲，它很能推得动东西。",
+   "en": "You're the first to fidget when things drag on, and that impatience has its uses. Lower the volume, aim it at one spot that's been stuck for ages, and it can shift a great deal."
+  },
+  "hidden": {
+   "zh": "你抓着不放，可能是因为心里也没那么有把握。有人问得细一点，你就上火，那股火也许在替你挡住一句「还没想好」。",
+   "en": "You may be holding on so tightly because you aren't all that certain yourself. When someone asks for details you flare up, and perhaps the flare is there to cover the words “I haven't worked it out yet”."
+  },
+  "conscious": {
+   "zh": "看得见的结果，越快越好，这就是你现在要的。机会在你看来等不了太久，所以你希望大家先动起来，道理边做边说。",
+   "en": "Visible results, the sooner the better: that's what you're after now. As you see it, the opening won't last long, so you'd like everyone to get moving first and talk through the reasons on the way."
+  },
+  "self": {
+   "zh": "你急起来像在发号施令，心里那句话也许其实是「快来帮帮忙」。要是能照这个意思说出口，你会轻松不少，也不用一个人越想越窝火。",
+   "en": "When you're pressed, you sound as if you were giving orders, while the sentence inside may really be “please come and help.” If you could say it that way, you'd feel a good deal lighter, and less cross on your own."
+  },
+  "other": {
+   "zh": "你的话还没讲完，对方已经替你总结好了，这是你常有的感觉。在你眼里，这个人很能干，也很难让你插进一句「等一下」。",
+   "en": "You often feel that this person has summed you up before you've finished speaking. In your eyes they're very capable, and it's very hard to slip in a “hold on a moment.”"
+  },
+  "bond": {
+   "zh": "多半是一个人定、另一个人跟，省事是省事，商量的工夫也一起省掉了。你数一数，近来说的大多是安排，闲话倒少了。",
+   "en": "It's mostly one who decides and one who goes along, which saves trouble and does away with talking things over too. Count it up, and lately most of what you say to each other is arrangements, with very little idle chat."
+  },
+  "environment": {
+   "zh": "拿主意的人好像站得很靠前，说得响，走得快，后面的人未必都听清了。你手里那一小块在整张图上算哪里，可能一直没人讲过。",
+   "en": "Whoever makes the decisions seems to stand far out in front, talking loudly and walking fast, and those behind may not have caught it all. Where your own small piece fits on the whole map, perhaps nobody has said."
+  },
+  "hopes": {
+   "zh": "最怕的是说了话没人跟，所以你把嗓门抬高，把事情定死。你盼的也是有人跟，只不过想要的是心甘情愿的那种，偏偏那种喊不来。",
+   "en": "Your worst fear is speaking and having nobody follow, so you raise your voice and fix everything in place. Being followed is also your hope, only you want it freely given, and that sort can't be shouted into being."
+  },
+  "option": {
+   "zh": "走这一边，你可能要在一个权责不太分明的位置上做事：主意很多，人手很少。也许会常常着急，一个决定说出去，还得自己再跑一趟。",
+   "en": "On this side you might be working in a role where it isn't clear who's in charge of what: plenty of ideas, few hands. You could often feel impatient, and may have to chase up your own decisions in person."
+  },
+  "factor": {
+   "zh": "有一笔账值得算进来：你说出口的承诺，目前有几件已经兑现。把这个数目和蓝图放在一起看，轻重会有些不同。",
+   "en": "There's one tally worth including: of the promises you've made, how many have been kept so far. Set that number beside the blueprint, and the balance may look a little different."
+  },
+  "gain": {
+   "zh": "你可能有机会换一种带人的方法，从发号施令变成先听一圈。决定或许来得慢些，可动起手来不用再一个个去催，你肩上也能轻一点。",
+   "en": "You may get the chance to lead in another way, hearing everyone out before giving orders. Decisions might come more slowly, but you could stop chasing people one by one, and your own load would be a little lighter."
+  },
+  "cost": {
+   "zh": "赢下每一次争论，代价可能是没人再跟你争。你要多花时间补漏、返工，而能提前拦住差错的那句提醒，也许就听不到了。",
+   "en": "The price of winning every argument may be that nobody argues with you any more. You'd spend extra time patching and redoing, and the warning that could have stopped a mistake early might never reach you."
+  },
+  "common": {
+   "zh": "你们大概都见不得事情干放着，一有主意就想马上去办，谁也不爱等人点头。好在说起要去的地方，也许差得没有那么远。",
+   "en": "Neither of you, probably, can bear to see a thing left lying; an idea comes and you want to get on with it, and you're both too impatient to wait for a nod. Luckily, when it comes to where you're going, you might not be so far apart."
+  },
+  "conflict": {
+   "zh": "拍板拍得太快，常是你们吵起来的开头。事情确实要有人定，可「就这么办」落下来的时候，旁边那句「等一下」还没讲完，往后也就不太想讲了。",
+   "en": "Your quarrels often begin with a decision made too fast. Somebody does have to decide, but when “that's settled” comes down, someone was halfway through “hang on,” and next time they may not bother to say it."
+  },
+  "communication": {
+   "zh": "火气上来的时候，先别下结论，请对方说说哪里行不通。说完这句就停住，在心里数到十，让人把话讲到底。",
+   "en": "When your temper rises, hold the verdict and ask the other person to tell you what wouldn't work. Then stop there, count to ten in your head, and let them talk it all the way through."
+  },
+  "body": {
+   "zh": "你可能常把身体落在后面，计划已经排到下个月，人还没吃早饭。它小跑着能跟你一阵，也想你停下来等等它，先从好好吃一顿早饭等起。",
+   "en": "You may often leave your body behind: the plans have reached next month and you haven't had breakfast. It can trot after you for a while, and it would like you to stop and wait for it too, starting with one proper breakfast."
+  },
+  "mind": {
+   "zh": "事情该怎么做，你脑子里的样子太清楚了，所以看谁做都觉得差一点。念头里有一半是主意，另一半是对别人做法的批注。",
+   "en": "The way things ought to be done is so clear in your head that everyone's work seems slightly off. Half your thoughts are ideas, and the other half are notes in the margin of how other people do it."
+  },
+  "spirit": {
+   "zh": "那个曾让你热血沸腾的大目标，最近听上去像句口号。也许它离地太远了，去看看它具体帮到了哪一个人，意义可能会重新变得实在。",
+   "en": "The big goal that once stirred your blood has lately begun to sound like a slogan. It may be too far off the ground; look for one actual person it has helped, and the meaning might feel solid again."
+  },
+  "persona": {
+   "zh": "你进门时气势很足，像披着那件绣金的红斗篷，先把规矩立下来。别人只看得到声势，看不到你也在边走边想。",
+   "en": "You enter with great presence, as if wearing that red cape stitched with gold, and lay down the rules first. People see only the show of force and don't see that you, too, are working it out as you go."
+  },
+  "shadow": {
+   "zh": "把事情交出去之后，你可能反而坐不住，总要回头问两句。除了不放心，也许还有一点不服气：原来换个人来，也有他做得比你好的地方。",
+   "en": "Once you've handed something over, you may find you can't sit still and keep going back to ask about it. Besides not quite trusting it to go right, there might be a small sting in finding that someone else does parts of it better than you."
+  },
+  "whole": {
+   "zh": "你发起火来很响，可真到了要紧关头，你反而会把声音放低。跟你久了的人都知道，该听的是低下来的那一句。",
+   "en": "You're loud when you lose your temper, but when it really matters your voice drops. People who've been with you a long time know that the quiet sentence is the one to listen to."
+  },
+  "origin": {
+   "zh": "它起步那会儿也许正赶时间，没工夫一个个问，你便先替大家定了。当时是解围，日子一长，别人习惯了等你开口，你也习惯了不等别人。",
+   "en": "Time may have been short when this got going, with no chance to ask everyone, so you decided for them all. It was a rescue then; over time the others got used to waiting for your word, and you got used to not waiting for theirs."
+  },
+  "disturbance": {
+   "zh": "打乱局面的，也许是原先说好的支援没有来。计划还摊在桌上，能调动的人却忽然少了，你又急又没处使劲。",
+   "en": "What upset things may have been promised support that never came. The plan is still spread on the table, but suddenly there are fewer people to call on, and your impatience has nowhere to go."
+  },
+  "gravity": {
+   "zh": "你一着急就往前抢，抢着说，抢着定，好像慢一步就要散架。走出一段才发觉，推着你的是那份急，要去哪里，倒还没跟人讲清楚。",
+   "en": "When you're impatient you push ahead, first to speak and first to decide, as if a moment's delay would bring it all down. Some way on you notice that hurry has been driving you, and you haven't yet told anyone where you're going."
+  },
+  "resources": {
+   "zh": "你心里的打算不小，手边能动用的却有限，钱、人手、时间总差着一点。东西一紧，你最舍不得放下的是哪一样，倒也看得更清楚。",
+   "en": "Your plans are large and what you can draw on is limited; money, hands and hours always fall a little short. When things are tight, though, it's easier to see which one you'd least like to let go."
+  },
+  "roots": {
+   "zh": "家里的事，你容易用办公事的口气讲：几点、谁去、怎么还没好。让人安心的地方不需要主持，你也可以只当一个来吃饭的人。",
+   "en": "You tend to discuss home matters in an office voice: what time, who's going, why isn't it done. A restful place doesn't need a chairperson, and you're allowed to be simply someone who came to eat."
+  },
+  "joy": {
+   "zh": "玩着玩着你又当起了指挥，路线要改，菜要重新点，别人只好跟着。换一次由别人安排，你只管到场，说不定能尝到久违的轻松。",
+   "en": "Halfway through the fun you're in command again: change the route, reorder the dishes, and everyone falls in. Let someone else arrange it for once and just turn up; you may taste a lightness you haven't had in a while."
+  },
+  "daily": {
+   "zh": "你的一天可能排得像打仗，这件没完就催下一件，中间连喝口水的缝都没有。约的是十点，九点五十你已经在看表，嫌别人来得慢。",
+   "en": "Your day may be scheduled like a battle, one task hurried along by the next, with no gap even for a drink of water. You're meeting someone at ten, and by ten to you're checking the clock and finding them slow."
+  },
+  "shared": {
+   "zh": "你想把最好的方向给两个人，急起来嗓门先到了。屋里静下来的那一会儿，也许最值得听：对方没说出口的，可能是另一条也走得通的路。",
+   "en": "You want to find the best direction for you both, and when you're impatient your voice gets there first. The moment the room goes quiet may be the one to listen to: what went unsaid could be another road that also works."
+  },
+  "horizons": {
+   "zh": "你出门可能也赶，一天想跑完三个地方，学东西也爱直接翻到最后一章。拱门外那片晚霞不催人，挑一处多待一会儿，也许记得更牢。",
+   "en": "You may hurry even when you travel, fitting three places into a day, and when you study you like to skip to the last chapter. The sunset beyond the arch isn't rushing anyone; stay longer in one spot, and it might stick better."
+  },
+  "calling": {
+   "zh": "你想当带头的，可头衔、授权、人手总差一样，主意再多也使不上劲。这份憋闷未必说明你不合适，也许只是位子还没跟上人。",
+   "en": "You want to lead, but the title, the authority or the people are always one short, and all your ideas get no purchase. The frustration needn't mean you're unsuited; perhaps the position just hasn't caught up with the person."
+  },
+  "community": {
+   "zh": "朋友间的活动，也许多半是你在定时间、定地方，定着定着就有点像派活。你想带大家去更好的地方，他们这阵子想不想动，可以先听一听。",
+   "en": "Among friends, it may usually be you who sets the time and place, until it starts to feel a bit like handing out jobs. You want to take everyone somewhere better; you could find out first whether they feel like moving just now."
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "swords_13",
+ "name": {
+  "zh": "宝剑王后",
+  "en": "QUEEN OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "清醒",
+   "独立",
+   "坦率"
+  ],
+  "en": [
+   "Clear-sightedness",
+   "Independence",
+   "Honesty"
+  ]
+ },
+ "upright": {
+  "zh": "她坐在高处的石座上，一手握剑、一手抬起。清醒、独立、说话直接，用理性保护自己也帮助别人。",
+  "en": "She sits on a high stone throne, sword in one hand, the other raised. Clear-sighted, independent and direct — she uses reason to protect herself and help others."
+ },
+ "reversed": {
+  "zh": "过于冷淡、尖刻，或者被过去的伤痛困住，变得刻薄。",
+  "en": "Too cold or cutting, or embittered by old wounds."
+ },
+ "advice": {
+  "upright": {
+   "zh": "说真话，但保留温度。",
+   "en": "Speak the truth, but keep it warm."
+  },
+  "reversed": {
+   "zh": "放下一点防备，不是所有人都会伤你。",
+   "en": "Lower your guard a little — not everyone will hurt you."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "需要真诚直接的沟通，不必讨好。",
+   "work": "适合需要判断力的工作：分析、写作、法律、管理。"
+  },
+  "reversed": {
+   "love": "过于挑剔或冷漠，让对方难以靠近。",
+   "work": "言辞刻薄，或被情绪蒙蔽判断。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗明亮的高空白天，戴镶蓝宝石银冠、披金叶纹灰蓝斗篷的奶蛙正面端坐在高大的哥特石王座上，一手竖握银剑，另一手掌心朝上抬到肩旁；王座顶上和扶手上雕着蝴蝶，四周开着白玫瑰、缠着金色荆棘藤，白羽毛飘落，脚下是云海，两侧峭壁上有哥特拱门废墟。",
+  "en": "In bright, clear high-altitude daylight Naiwa, wearing a silver crown set with blue gems and a grey-blue cape with gold leaf embroidery, sits facing forward on a tall gothic stone throne, one hand holding a silver sword upright and the other raised palm-up beside its shoulder; butterflies are carved on the throne's crest and armrests, white roses and gold thorny vines grow around it, white feathers drift down, a sea of cloud lies below, and gothic arch ruins stand on cliffs to both sides."
+ },
+ "symbols_zh": [
+  "奶蛙一只手竖握银剑，剑尖朝天，剑柄末端停在扶手上方",
+  "另一只手抬到肩旁，手掌张开朝上",
+  "正面端坐，眼睛睁圆直视前方，嘴是一条平线，表情平静、没有严厉或哀伤",
+  "一顶尖齿银冠，镶几颗蓝宝石",
+  "灰蓝色斗篷绣满金色藤叶，胸前一枚蝴蝶圆扣，长长垂到王座台阶上",
+  "高大的灰色石王座，椅背顶部雕一只大蝴蝶，两边扶手正面也各雕一只蝴蝶和叶纹，椅背是哥特尖拱镂空",
+  "王座周围和脚下是翻涌的白色云海，在高处",
+  "王座顶上和前景台阶旁开着奶白色玫瑰",
+  "金色荆棘藤缠在王座、台阶和前景",
+  "几根白羽毛在空中飘落",
+  "两侧云海中的峭壁顶上有哥特拱门废墟"
+ ],
+ "light": {
+  "zh": [
+   "明辨",
+   "有分寸"
+  ],
+  "en": [
+   "Discernment",
+   "A sense of measure"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "冷淡",
+   "刻薄"
+  ],
+  "en": [
+   "Aloofness",
+   "Bitterness"
+  ]
+ },
+ "states": {
+  "lack": "分不清哪些是事实、哪些是别人的情绪，谁说得动情就跟着谁走，事后才觉得不对劲。",
+  "balance": "听完、看完，再把事实和感受分开放，说话直接但不伤人，该拒绝的地方清楚地拒绝。",
+  "excess": "什么都要分析得一清二楚，连感受也当成待裁决的证据，别人靠近时先感到的是冷。",
+  "blocked": "看得很清楚，可身处的关系里不方便说破，只能把判断放在心里，表面上维持平静。"
+ }
+}

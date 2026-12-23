@@ -1,0 +1,90 @@
+{
+ "id": "swords_14",
+ "name": {
+  "zh": "宝剑国王",
+  "en": "KING OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "理性",
+   "权威",
+   "公正"
+  ],
+  "en": [
+   "Intellect",
+   "Authority",
+   "Judgement"
+  ]
+ },
+ "upright": {
+  "zh": "他正面端坐，剑竖得笔直。理性、公正、有原则，用清晰的判断做出决定。",
+  "en": "He faces forward with his sword perfectly upright. Rational, fair and principled — he decides with clear judgement."
+ },
+ "reversed": {
+  "zh": "冷酷、专断，或用权力和道理压人。",
+  "en": "Cold, authoritarian, or using power and logic to dominate."
+ },
+ "advice": {
+  "upright": {
+   "zh": "用事实说话，用原则做决定。",
+   "en": "Let facts speak and principles decide."
+  },
+  "reversed": {
+   "zh": "道理之外，还有人心。",
+   "en": "Beyond reason, there are hearts."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "理性成熟的伴侣，或需要把规则和边界谈清楚。",
+   "work": "适合做决策、制定规则、处理法律与合同。"
+  },
+  "reversed": {
+   "love": "太讲道理而忽视感情，或控制欲强。",
+   "work": "独断专行，或者用规则压人。"
+  }
+ },
+ "picture": {
+  "zh": "蓝天白云的清爽白天，戴镶蓝宝石银冠、披金叶纹深蓝天鹅绒长袍的奶蛙正面端坐在高大的石王座上，一手竖握银剑，另一手搭在扶手上；王座刻着蝴蝶和新月，顶上缠着白玫瑰，两侧各有两棵高高的柏树，远处云中峭壁上有哥特拱门废墟。",
+  "en": "On a crisp day of blue sky and white cloud Naiwa, wearing a silver crown set with blue gems and a deep blue velvet robe with gold leaf embroidery, sits facing forward on a tall stone throne, one hand holding a silver sword upright and the other resting on the armrest; the throne is carved with butterflies and crescent moons and garlanded with white roses on top, two tall cypresses stand on each side, and gothic arch ruins top distant cliffs among the clouds."
+ },
+ "symbols_zh": [
+  "奶蛙一只手竖握出鞘的银剑，剑尖朝天",
+  "另一只手搭在右侧扶手上",
+  "正面端坐，眼睛睁圆直视前方，嘴是一条平线，神情平静端正",
+  "一顶尖齿银冠，正中镶蓝宝石",
+  "深蓝天鹅绒长袍绣满金色月桂叶纹，胸前一枚蝴蝶圆扣，铺满王座和台阶",
+  "高大的石王座，椅背顶上雕一只大蝴蝶，两侧各一弯新月，扶手上雕蝴蝶和叶纹，台阶正面雕一弯新月和月桂枝，椅背是哥特尖拱镂空",
+  "王座两边各有两棵细高的柏树",
+  "王座顶上缠着一圈白玫瑰，两侧下方也开着白玫瑰",
+  "蓝天上被风吹散的白云，远处云海",
+  "远处云中峭壁顶上有哥特拱门废墟",
+  "几根白羽毛飘在空中"
+ ],
+ "light": {
+  "zh": [
+   "公正",
+   "统筹全局"
+  ],
+  "en": [
+   "Fairness",
+   "Big-picture judgement"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "专断",
+   "以理压人"
+  ],
+  "en": [
+   "High-handedness",
+   "Bulldozing with logic"
+  ]
+ },
+ "states": {
+  "lack": "需要拍板的时候没有章法，今天这样定、明天那样改，身边的人不知道该照什么做。",
+  "balance": "先定清楚规则和理由，再照着它做决定，对谁都一样，不满意的人也知道为什么。",
+  "excess": "规则大过一切，只讲道理不看人，用自己的逻辑压住所有不同意见，赢了也没人心服。",
+  "blocked": "知道怎样做才公平，可上面还有人，制度也定得不合理，手里的剑竖着，却落不下去。"
+ }
+}

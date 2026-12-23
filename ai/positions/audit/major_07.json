@@ -1,0 +1,177 @@
+{
+ "card": "major_07",
+ "read": 76,
+ "verdict": "画面都对，两只狮身兽一朝前一侧望、横杆、星徽都没写错，逆位也没有写成画变了。最大的问题是正位二十多段都靠「赶路」打比方，逆位十来段都落在「停一停、慢下来」；另有一处英文把意思说反了。",
+ "issues": [
+  {
+   "at": "up.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "高",
+   "quote": "rest may need to be set aside on purpose",
+   "why": "中文是「歇脚的时间得专门去留」，set aside rest 会被读成「把休息放到一边」，意思正好相反。",
+   "fix": "改成 you may need to set aside time to rest on purpose。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你太会赶路了，一停下来就觉得是在落后",
+   "why": "赶路、上路、方向、终点这一套比喻在正位出现在二十段左右：past、present、obstacle、hidden、conscious、other、hopes、option、cost、common、conflict、spirit、disturbance、gravity、resources、roots、shared、horizons 等。连着看几个位置像同一段话。",
+   "fix": "只留四五段用路和车，其余写具体情形（竞争、自制、说服人、收拢两股相反的力量）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "车停下来，才有工夫检查哪里松了",
+   "why": "「停一停、慢一点」在逆位撑了十来段：future、obstacle、advice、support、self、hopes、option、gain、body、spirit、roots。advice 已经是「停一天」，support 和 gain 的收获也还是慢下来。",
+   "fix": "advice 保留，support、gain、body、roots 至少两段换成别的意思（如看清哪股力更真、学会让出一部分）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "会失控的你，和什么都要管的你，原来是同一个人",
+   "why": "正是说明里点名不要用的「X 的你和 Y 的你是同一个人」句式；「在害怕时的两种样子」也是没有余地的断言。",
+   "fix": "换句式，写两面怎样同在，不替用户断定那是害怕。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "就把它说成「为了大家好」",
+   "why": "直接断言用户拿好听的话掩饰私心，没有「也许」，读来像被揭穿。",
+   "fix": "加余地，去掉「不太光彩」和掩饰动机的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你有点想让一切都照你的意思来",
+   "why": "和 up.shadow「忍不住伸手接过来……怕事情脱了手」同是控制欲，rev.conscious、rev.resources、rev.whole 也在说掌控，正逆位阴影分不清。",
+   "fix": "逆位阴影改写另一面，如其实想有人替自己拿主意。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "争的是谁说了算",
+   "why": "up.conflict「两个都想握方向的人，最容易在怎么走上顶起来」同义，正逆位分不开；rev.bond「各拉各的，谁也不肯先松劲」又是同一场面。",
+   "fix": "正位冲突改写快慢不一或只顾目标忽略人，rev.bond 写想法不一致但还没吵。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "最怕两个人都攥着不放",
+   "why": "和 up.shared「你得让出一部分决定权」结论相同，都是松手让对方参与。",
+   "fix": "逆位改写共有的东西因方向不一而悬着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "只是大家都说该走了",
+   "why": "预设了一群人，后面还「重新吵一次」。这个角色也用在凯尔特十字「根基」和宇宙神谕「起源」，问个人的事时套不进去。",
+   "fix": "改成对单人也成立的说法：起步时没想清楚要去哪里。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "群里却越来越安静，来的人也少了",
+   "why": "把朋友疏远写成事实，还归因于用户替人做主，像指责；community 应留余地。",
+   "fix": "改成「也许你习惯替大家定方向……」，去掉人变少的断言。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "家里的事也得跟着你的钟点走",
+   "why": "断言用户在家里让别人围着自己转，没有余地，也假设了家中有别人。",
+   "fix": "加「也许」，只写自己进门后松不下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "忽然来了一个必须马上动身的机会",
+   "why": "整段当成已经发生的事来讲，没有余地。",
+   "fix": "开头加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "买就买能用上路的",
+   "why": "「能用上路的」断不开句，要读两遍才猜出是「路上用得着的」；英文 what will actually be used 也没有这层意思。",
+   "fix": "改成「买东西先看用不用得上」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "回头才发现车上只剩自己",
+   "why": "前面说别人在后面没跟上，后面又说他们本该在车上，画面接不上。",
+   "fix": "改成「回头才发现身后没有人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "是想亲手把一件事做成的那种渴",
+   "why": "「那种渴」当名词用，是英文 thirst 的直译腔。",
+   "fix": "改成「是想亲手把一件事做成的念头」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你会更像是住在那里",
+   "why": "断言用户平时只把家当补给站，末句略带责备；roots 应留余地。",
+   "fix": "开头加「也许」，末句改成对用户有好处的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "problems kept under it came to the surface",
+   "why": "it 指 speed，kept under speed 说不通，中文是「平时压着的问题」。",
+   "fix": "改成 problems the pace had been hiding came to the surface。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "card": "major_16",
+ "read": 76,
+ "verdict": "画面基本准确，没有吓人的话，多数段落具体可用。主要问题有两类：几段替受了损失的人下结论（要紧的都还在、结局不要紧了、早就该听见）；正位反复写「塌了之后还剩什么」，逆位反复写修补拆建和「大家都知道但不提」。",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "真正要紧的那几样，大多还在",
+   "why": "「可能」只管「没来得及注意」，后半句是断言。刚失去亲人、伴侣或健康的人抽到高塔，最要紧的恰恰没了，这句等于替人说损失不大。英文 most of what really matters is still there 同样是断言。",
+   "fix": "只写眼前一团乱、还分不清哪些受了影响，不判断要紧的东西还在不在。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "只是每次都用「最近太忙」盖了过去",
+   "why": "事后归责：受了变故的人会读成「你早听见了，是你自己没管」。补充口径要求不暗示用户没做好。前面有「也许」，所以标中。",
+   "fix": "去掉「每次都盖过去」，改写此刻没说出口的感觉，如慌张里混着别的情绪。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你也许早就听见过裂开的声音",
+   "why": "正位写成了逆位的「回避」。up.message（「晃了几下」「别急着替它圆过去」）、up.hidden（用「最近太忙」盖过去）、rev.message（用「先这样吧」打发）是同一个意思，正逆位分不开。",
+   "fix": "正位 hidden 改从「惊醒、松脱之后」取意，把装没听见留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那点痛快并不可耻，它只说明你忍了很久",
+   "why": "关系刚散、或长期照护后亲人刚走的人，会读成「你其实松了口气」，这是补充口径点名不能暗示的。「只说明」又把猜测说成定论。",
+   "fix": "换成不愿承认的另一面，如怕失控、怕被看见手忙脚乱；不写对垮掉感到痛快。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "希望别人先把这件事弄垮",
+   "why": "正逆位阴影撞意思：up.shadow 是看它垮掉暗自痛快、说明忍了很久，rev.shadow 是盼别人弄垮它、说明很累；up.hopes 的「最好来一道闪电把这一切都劈开」也是同一个念头。",
+   "fix": "三段只留一段写「盼它垮」，rev.shadow 保留的话就改另外两段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一个没有预兆的消息，几分钟内改掉了原来的安排",
+   "why": "补充口径要求 disturbance 是猜测、要留余地，这里整段当作已经发生的事实。英文 News came without warning 也一样。",
+   "fix": "加「也许是」，或写成「像是有个消息」，英文用 may have。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "写下这次变动之后仍然站得住的三样东西",
+   "why": "「塌了以后还剩什么、先保住哪几样」撑了十段：present、advice、common（能救的搬出来）、body（哪些事没有变）、spirit（可靠的朴素东西）、resources（先去护的）、roots（保住一张床）、daily（守住一两件）、calling（剩下的是）、community（还会问你的那几个），超过八段上限。",
+   "fix": "留四五段，其余改写惊醒、说开、解脱、旧看法松动这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们一起见过计划泡汤的场面，也一起收拾过残局",
+   "why": "把一段具体共同经历当事实，刚认识或关系尚浅的两个人套不进去。",
+   "fix": "改成倾向，如「出了岔子时，你们可能都习惯先动手」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "如果抽掉某个人一直以来的忍让",
+   "why": "factor 不能暗中偏向。这句预设现状靠某人忍让撑着，问法已经把人往「不该维持」推。",
+   "fix": "改成中性的一件事：现在这个安排靠什么撑着，那样东西还能撑多久。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You may have been tense throughout",
+   "why": "throughout 没有所指的时段，单独读不通；中文是「一直绷着」。",
+   "fix": "改成 tense for a while now 之类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "how far the secrets go",
+   "why": "中文是「秘密说到哪一步」（告诉对方多少），英文读成秘密牵连多深，意思变了。",
+   "fix": "改成 how much of your secrets you tell each other。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "english",
+   "severity": "低",
+   "quote": "把事做绝",
+   "why": "「做绝」是不留余地、下狠手，英文 finish the thing completely 只是做完，两边不一致。",
+   "fix": "中文改「把事一次了断」，或英文补出不留退路的意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "它最后怎样已经不那么要紧了",
+   "why": "替人判定结局不要紧。若那段关系、那家店或那个人最后没留住，这句把失去说轻了。",
+   "fix": "删掉对结局的评价，只写留下的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "你离那座塔还隔着一段石阶",
+   "why": "画里石阶在左前方，往画面近处走；人物与山顶的塔之间隔着雾、岩山和拱桥，石阶并不通向塔。英文 some stone steps away from the tower 同错。",
+   "fix": "改成「你站在石阶上，离塔还远」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "可以先搬贵重的，再拆墙",
+   "why": "后半段成了行动步骤，和 rev.advice 的「动手拆掉一小块」重合；助力该写手边有什么可借。",
+   "fix": "收在「手里还有时间」这份助力上，写它能让人从容在哪里。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你太擅长维修了",
+   "why": "修、补、拆、盖的房子母题撑了十来段：past（哪里漏补哪里）、future（一点点拆）、obstacle、advice（拆一小块）、support（拆墙）、option（边住边修）、gain（改建）、whole（砌墙拆墙修缮）、origin（盖在空当上）、resources（修了又修）。",
+   "fix": "留四段左右，其余换成余震未平、拖延、松口气后的戒备等具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "周围的人都知道哪里有问题，见了面又都不提",
+   "why": "「大家都知道、谁也不提」重复：other（压着没说、换话题）、bond（都绕着走）、environment、common（先压下来）、roots（都知道谁也不碰）、community（都装作忘了）、origin（谁都不去碰它）。bond、environment、roots、community 四段几乎可以互换。",
+   "fix": "bond 和 roots 选一段保留，environment 写外部余波，community 写别的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "周围的人都知道哪里有问题",
+   "why": "断言周围所有人知情且瞒着不说，容易疑心的人读了会更不安，也属于断言他人想法。",
+   "fix": "改成从「你」出发的感觉：「你可能觉得，周围的人都在绕开某件事」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一群人里有过不愉快，大家都装作忘了",
+   "why": "补充口径要求 community 留余地，这里把朋友间的事写成既成事实，还断言大家在装。",
+   "fix": "加「也许」，写成气氛有点客气，不断言大家装忘。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你站在一个已经不太想要的位置上",
+   "why": "断言用户不想要现在的职位，没有余地；重视这份工作的人会觉得被替着做了决定。",
+   "fix": "加「也许」，或改成「有时你会想，当初为什么要爬到这里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许该让它吹吹风",
+   "why": "和 up.horizons 的「让风灌进来一会儿」同一角色、同一收尾、同一意思（旧看法该透风），正逆位分不开。",
+   "fix": "逆位收在雾中拱桥和「不去的理由」上，删掉旧看法吹风。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "耳朵还在听哪里又响了一下",
+   "why": "「听动静」反复：past（一听到动静就去补）、cost、body（耳目还在巡逻）、disturbance（又响了一声、装作没听见），加上正位 hidden、body。cost 和 rev.body 都是「人在休息、耳朵没休息」。",
+   "fix": "cost 换一种代价，听动静只留 body。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "耳目还在巡逻",
+   "why": "「耳目」现在多指替人打探消息的人，和「巡逻」连用更像在说探子。",
+   "fix": "改成「耳朵还竖着」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有些信念你其实已经不太信了，还照旧挂在嘴边",
+   "why": "没说出口的事用「其实」断言，近于说人言不由衷。",
+   "fix": "「其实」换成「也许」。",
+   "resolution": "fixed"
+  }
+ ]
+}

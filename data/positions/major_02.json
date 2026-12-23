@@ -1,0 +1,311 @@
+{
+ "card": "major_02",
+ "up": {
+  "message": {
+   "zh": "一处停顿，一个被避开的话题，一句说到一半又收回去的话，都在说点什么。留意这些没出口的部分，有时它们比说出来的更要紧。",
+   "en": "A pause, a subject avoided, a sentence begun and taken back: each of them says something. Notice these unspoken parts; at times they may matter more than what was said."
+  },
+  "past": {
+   "zh": "那也许是一段话很少的日子，你看得多，问得少，许多事先放在心里转几圈。旁人只当你安静，其实你心里可能比外面热闹得多。",
+   "en": "It may have been a time of few words, when you watched more than you asked and turned things over privately first. People took you for quiet, while inside it was probably a good deal livelier than out."
+  },
+  "present": {
+   "zh": "事情还没到能看清全貌的时候，你手里只有几片线索。可能你还没发觉，自己心里已经有个大致的判断，只是还说不出依据。",
+   "en": "It isn't yet possible to see the whole of this; you have only a few clues in hand. You may not have noticed that you've already formed a rough judgement and simply can't give the grounds for it."
+  },
+  "future": {
+   "zh": "再等一阵，现在模糊的地方也许会显出轮廓，像画里那池水，静着才留得住月光。未必有什么大动静，先变的可能是你的看法。",
+   "en": "Given a while, what's blurry now may show its outline, much as the pool in the card holds the moonlight by being still. There might be no great stir, and your own view could be the first thing to shift."
+  },
+  "obstacle": {
+   "zh": "你看出来了，却一直没说，等着别人自己发现。话在心里放得越久，旁人越只能靠猜；等到终于讲出来，人家先问的多半是你怎么不早说。",
+   "en": "You've seen it and haven't said so, waiting for others to find out on their own. The longer you keep it in, the more they're left to guess, and when it does come out, the first thing they're likely to ask is why you didn't say so sooner."
+  },
+  "advice": {
+   "zh": "这件事放一个晚上再答复。睡前找十分钟，手机放远一点，写下第一个浮上来的念头，不修改，第二天早上再看。",
+   "en": "Let this wait one night before you answer. Take ten minutes before bed with your phone out of reach, write down the first thought that surfaces, leave it unedited, and read it in the morning."
+  },
+  "support": {
+   "zh": "不说话的时候，你收到的反而多：一个停顿，一个没回答的问题。先不拿出来，放在心里对一对，消息不全的地方，它们能补上一些。",
+   "en": "When you're silent you take in more: a pause, a question nobody answered. Keep them to yourself and compare them for a while, and they can fill in some of what the news leaves out."
+  },
+  "hidden": {
+   "zh": "想过什么样的日子，你也许早就有了答案，只是它来得太轻，没被你当成答案。那个反复冒出来的小愿望，可能就是它露出来的一角。",
+   "en": "About the sort of life you'd like, you may have had an answer for some time; it arrived so quietly that you didn't take it for one. The small wish that keeps coming back could be a corner of it showing."
+  },
+  "conscious": {
+   "zh": "你想先弄明白，再开口。眼下你追求的是看准，慢一点也可以，总好过为了合群，说一句自己并不认同的话。",
+   "en": "You want to understand first and speak afterwards. What you're aiming for is to see it accurately, even slowly; you'd rather that than say something you don't agree with just to fit in."
+  },
+  "self": {
+   "zh": "你知道自己心里比表面上多好几层，也不觉得非得全部解释给人听。被追问「在想什么」的时候，你会退得更远；给你一点安静，你反而愿意说。",
+   "en": "You know there are several more layers to you than show on the surface, and you don't feel obliged to explain them all. Pressed about what you're thinking, you retreat; left a little quiet, you're readier to talk."
+  },
+  "other": {
+   "zh": "你觉得对方话不多，像坐在帷幕前的人，后面还有一整间屋子没让你看见。这种安静吸引你，也让你常常拿不准自己猜得对不对。",
+   "en": "To you, this person says little, like someone seated before a curtain with a whole room behind it that you haven't been shown. The quiet draws you in, and often leaves you unsure of your guesses."
+  },
+  "bond": {
+   "zh": "你们之间有许多不用说的默契，一个眼神就够。也有几件事是绕着走的，暂时没人点破，默契和回避有时长得很像。",
+   "en": "There's a good deal of wordless understanding between you; a glance is enough. There are also a few things you both walk around and nobody has named yet, and understanding and avoidance can look much alike."
+  },
+  "environment": {
+   "zh": "周围有些情况还没公开，问起来，得到的多是「再等等看」。气氛不算坏，只是你得自己留心，从零碎的消息里拼出大概。",
+   "en": "Some of what's going on around you hasn't been made public, and when you ask, the usual reply is “let's wait and see.” The mood isn't bad, but you have to piece together the outline from scraps."
+  },
+  "hopes": {
+   "zh": "你信自己的感觉，又怕说出来被人要证据。于是你先收着，等后来的事替你作证，偶尔也会担心，后来的事证明的是别人。",
+   "en": "You trust your feeling, but you're afraid that if you say it, someone will ask for proof. So you keep it to yourself and wait for events to bear you out, worrying now and then that they'll bear out somebody else."
+  },
+  "option": {
+   "zh": "看得多，说得少，一个问题可能在心里放上好几个星期。别人以为你没在忙，你却也许正走到最有意思的那一段。",
+   "en": "You'd see much and say little, and one question might stay with you for weeks. Others could assume you're not busy just when you may have reached the most interesting part."
+  },
+  "factor": {
+   "zh": "弄清楚你手上的信息缺了哪一块，它是要等才有，还是问了就有。「不知道」和「还没去问」，权衡起来分量不一样。",
+   "en": "Work out which piece of information you're missing, and whether it comes with waiting or simply with asking. “I don't know” and “I haven't asked yet” carry different weight when you're deciding."
+  },
+  "gain": {
+   "zh": "书可能读得进去了，一个问题也追得到底。有些答案只在安静的时候上来，你也许会撞见一两个，先记在本子上，回头慢慢看。",
+   "en": "You might be able to read properly again and follow one question to the bottom. Some answers only surface when it's quiet; you could come upon one or two, and jot them down to look at later."
+  },
+  "cost": {
+   "zh": "别人问起来，你可能说不出进度，只能讲「还在想」。一个人待着的时候会多些，有几个晚上，安静也许会变成冷清。",
+   "en": "When people ask, you may have no progress to report beyond “still thinking.” You'd be alone more often, and on a few evenings the quiet might turn into loneliness."
+  },
+  "common": {
+   "zh": "你们都习惯先看后说，也都守得住别人托付的事。待在同一间屋里各看各的书，半天不说话也不尴尬，这样的场面在你们之间很平常。",
+   "en": "You both tend to watch before speaking, and you can both keep what's been entrusted to you. Reading separate books in one room, silent for hours without awkwardness, is quite an ordinary scene for you two."
+  },
+  "conflict": {
+   "zh": "一个不说，一个去猜，猜错了又没人纠正。摩擦多半出在一句「没什么」上：说的人也许只想缓一缓，听的人却像吃了闭门羹。",
+   "en": "One doesn't say, the other guesses, and a wrong guess goes uncorrected. The friction often starts with “it's nothing”: the speaker may only want a moment, while the listener feels a door has been closed."
+  },
+  "communication": {
+   "zh": "少说一点，多留些空白。对方停下来的时候先别急着接，等上几秒，真正想说的那句往往在后头。",
+   "en": "Say a little less and leave more space. When the other person pauses, don't rush in to fill it; give it a few seconds, because what someone really wants to say often comes after."
+  },
+  "body": {
+   "zh": "你的身体偏爱慢和安静：灯调暗一点，热水泡久一点，早些躺下。它累了会先给些小提示，比如哈欠一个接一个，看到就去歇着。",
+   "en": "Your body prefers things slow and quiet: dimmer light, a longer soak in hot water, an earlier night. When it's tired it gives small hints first, such as one yawn after another; take them and rest."
+  },
+  "mind": {
+   "zh": "你脑子里存了许多观察，一条条放着，还没连成线。别人听到的往往只有最后那句结论，中间想过些什么，只有你自己清楚。",
+   "en": "Your head is full of observations, filed one by one and not yet joined up. Others usually hear only the conclusion, and what you went through to reach it is known to you alone."
+  },
+  "spirit": {
+   "zh": "让你有寄托的是那些解释不完的东西：一本读了几遍还有余味的书，一个记了很久的梦，夜里水面上的光。你不急着把它们弄明白。",
+   "en": "What sustains you are things that can't be fully explained: a book that still has more to give on the third reading, a dream long remembered, light on water at night. You're in no hurry to work them out."
+  },
+  "persona": {
+   "zh": "你带进门的是一种安静，像斗篷的下摆，走到哪里拖到哪里。事情起头时你只听，不插话，要紧的几句都先收着，等想明白了再摊开。",
+   "en": "You bring a quiet in with you that trails wherever you go, like the hem of a cloak. When something begins you only listen, without breaking in, and put the key sentences away until you've worked them out."
+  },
+  "shadow": {
+   "zh": "有人来问你的看法，你答得很玄：「再等等就知道了。」其中也许有几回，你只是还没想好，又不想让人看出来。",
+   "en": "When people ask what you think, you say something mysterious, like “wait and you'll see”. Perhaps some of those times you simply hadn't made up your mind and didn't want it to show."
+  },
+  "whole": {
+   "zh": "一黑一白两根柱子立在两边，中间那把椅子是你的。愿意说的和只想留着的都算作你，不必为了显得坦荡，把后一半也交出去。",
+   "en": "A black pillar stands on one side, a white one on the other, and the seat between them is yours. What you'll share and what you keep are both you; you needn't hand over the second half to seem open."
+  },
+  "origin": {
+   "zh": "这件事大概始于一个说不清的感觉，当时没有证据，你只是隐约觉得该留心。垫在最底下的是一段时间的旁观，话是后来才慢慢有的。",
+   "en": "This probably began with a feeling you couldn't explain. There was no evidence, only a vague sense that you should pay attention; a period of watching lies at the bottom of it, and the words came later."
+  },
+  "disturbance": {
+   "zh": "也许有一句说漏的话，让你知道了一件原先不知道的事。表面上什么都没变，你却没法再用从前的眼光看它了。",
+   "en": "A slip of the tongue may have told you something you hadn't known. On the surface nothing changed, yet you could no longer look at it the way you used to."
+  },
+  "gravity": {
+   "zh": "有个问题一直在轻轻拽你，白天忙起来就忘了，一静下来又回来。你说不出为什么非弄懂它不可，只知道绕开它，心里就不踏实。",
+   "en": "A question keeps tugging at you, forgotten in the bustle of the day and back again once it's quiet. You can't say why you must understand it, only that walking around it leaves you uneasy."
+  },
+  "resources": {
+   "zh": "钱上的事，你知道的比说的多。条款多看一遍，听到价钱先不接话，手里有多少也不急着亮出来，这份沉得住气常能替你省下一些。",
+   "en": "About money you know more than you say. You read the terms again, let a price go unanswered for a moment, and don't rush to show how much you have; that patience often saves you something."
+  },
+  "roots": {
+   "zh": "家里的事，你知道的也许比说出来的多：谁和谁为什么不来往，哪张旧照片后面有故事。一直收着也有分量，想讲给信得过的人听，随时可以。",
+   "en": "You may know more about home than you say: why two people no longer speak, which old photograph has a story behind it. Keeping it all in weighs something, and you're free to tell someone you trust whenever you like."
+  },
+  "joy": {
+   "zh": "你的快乐偏私密：写了不给人看的句子，单曲循环的一首歌，对一个人悄悄的好感。它们不公开，照样让你走路都轻一些。",
+   "en": "Your pleasures are private ones: lines written for no one to read, a song on repeat, a quiet fondness for somebody. They aren't announced, and they put a lightness in your step all the same."
+  },
+  "daily": {
+   "zh": "你的日子适合留出整段的安静，读、查、核对、整理，一坐就是半天。最耗你的是随时被叫走，上午留出两小时不被打断，会顺手很多。",
+   "en": "Your days suit long quiet stretches: reading, looking things up, checking, sorting. Being called away at any moment wears you out most, and two uninterrupted hours in the morning make a real difference."
+  },
+  "shared": {
+   "zh": "你和人的亲近，常从互相保管一点秘密开始。再往里走一步，要交出来的可能是你自己那一份，说多说少，仍由你掌握。",
+   "en": "Closeness, for you, often begins with keeping a little of each other's secrets. A step further in, the part to be handed over may be your own, and how much you tell is still up to you."
+  },
+  "horizons": {
+   "zh": "你想弄懂的是表面底下那一层，像画里那卷绘着星盘和月相的古卷。学习对你来说急不得，一个问题可以陪你好几年。",
+   "en": "What you want to understand lies a layer below the surface, like the old scroll in the card with its star chart and moon phases. Learning can't be hurried for you; a single question may keep you company for years."
+  },
+  "calling": {
+   "zh": "众人说话的时候，你多半坐着听，轮到你开口，一两句就够大家想上半天。你看重的是在自己那一门里看得深一层，由谁出面，你不太在意。",
+   "en": "While others talk you mostly sit and listen, and when your turn comes, a sentence or two gives everyone plenty to think about. You care about seeing one layer deeper in your own field; who takes the stage hardly matters to you."
+  },
+  "community": {
+   "zh": "朋友托给你的话，也许比你说出去的多得多。对以后，你心里可能已有个大概的样子，没讲给谁听，是想等它再清楚一点。",
+   "en": "Friends may have confided far more to you than you've ever told them. You might already have a rough picture of the future you'd like, and be keeping it to yourself until the outline is clearer."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "「大概是想多了」，这句话你也许已经对自己说过好几回，每回都替那点感觉找好了理由。下一次再说的时候，留意一下找的是什么理由。",
+   "en": "“I'm probably overthinking it.” You may have told yourself this several times, each time with a reason ready to explain the feeling away. The next time you say it, notice which reason you reach for."
+  },
+  "past": {
+   "zh": "别人的说法，那时听起来总比自己的感觉更有分量，你也就照着办了。有几件事，你当时可能悄悄打过问号，那个问号后来没人擦掉，也没人回答。",
+   "en": "What others said used to weigh more than what you felt, and you went along with it. You may have put a quiet question mark beside a few things, and nobody has rubbed it out or answered it since."
+  },
+  "present": {
+   "zh": "表面一切照常，你却总觉得哪里少了一块。可能有件事还没被摆出来，你隐约感到了，只是暂时把它算在「最近太忙」头上。",
+   "en": "On the surface all is as usual, yet something seems to be missing. There may be a matter that hasn't been brought out; you half sense it, and for now you've put it down to being busy."
+  },
+  "future": {
+   "zh": "外面的说法或许还会再多一阵，你可能会先跟着摇摆几次。等听得差不多了，自己原来那点感觉也许又会浮上来，信它几分，仍由你决定。",
+   "en": "There may be even more opinions around you for a while, and you might sway with them a few times. Once you've heard enough, your own first feeling could surface again, and how far to trust it would still be up to you."
+  },
+  "obstacle": {
+   "zh": "有一块关键的信息，没人告诉你，你只好用猜的来补。猜着猜着就当了真，后面的判断都搭在上面，越推越偏。",
+   "en": "A key piece of information never reached you, so you've filled the gap by guessing. In time the guess began to pass for fact, and every judgement built on it leans a little further off."
+  },
+  "advice": {
+   "zh": "去问那句你一直绕开的话。挑一个你觉得安心的人、一个安心的场合，只问这一件，问完就停下来，听完回答再想下一步。",
+   "en": "Ask the question you've been walking around. Choose someone you feel safe asking, in a place where you feel at ease, ask only that one thing, then stop, hear the answer out, and think about the next step afterwards."
+  },
+  "support": {
+   "zh": "那点说不清的疑心，先别急着赶走。把它当一条线头捏在手里，对一对日期，问一问当时在场的人，对得上的留着，对不上的就放掉。",
+   "en": "Don't be too quick to chase off that vague suspicion. Hold it like a loose thread, check a date, ask someone who was there; keep what fits, and drop what doesn't."
+  },
+  "hidden": {
+   "zh": "可能有件事，你还没准备好细看。有时话题一靠近，你就忽然想起别的事要忙；那道绣着石榴的帷幕，也许暂时还得挂着。",
+   "en": "There may be something you aren't ready to look at closely. At times, when the subject comes near, you suddenly remember other things to do; perhaps the pomegranate curtain needs to stay up a little longer."
+  },
+  "conscious": {
+   "zh": "你要的是证据，是一个讲得出道理的答案，凭感觉的东西一概先放到旁边。这个要求很合理，你也一直拿它来劝自己，先别理会那点感觉。",
+   "en": "You want evidence, an answer with reasons behind it, and anything based on feeling gets set aside for now. It's a sensible demand, and it's also how you talk yourself into ignoring that faint feeling."
+  },
+  "self": {
+   "zh": "你把真实的感受压得很低，怕说出来显得小题大做。压久了，你对自己也有点信不过，最想找回来的，是那份「感觉不对，就先停一停」的底气。",
+   "en": "You keep your real feelings well down, afraid they'd seem like a fuss over nothing. After a while you've begun to doubt them yourself, and what you'd most like back is the nerve to say “this feels off” and pause."
+  },
+  "other": {
+   "zh": "问到某处，对方就换了话题，在你看来像是有话没说。这份感觉可以当真，原因却可能有很多种，问清楚之前，它还只是你的猜想。",
+   "en": "At a certain point the subject changes, and to you it looks as if this person is leaving something out. The feeling deserves to be taken seriously, but there could be many reasons, and until you ask it's still a guess."
+  },
+  "bond": {
+   "zh": "相处时你心里多了一点猜疑，一条回得慢的消息，也够你琢磨半天。面上还是客客气气的，累人的是背后那份反复核对。",
+   "en": "A little mistrust has crept in on your side, and one slow reply is enough to keep you wondering half the day. On the surface it's all polite; what tires you is the constant checking underneath."
+  },
+  "environment": {
+   "zh": "你待的地方太吵，消息一条接一条，人人都要你马上表态。心里刚有一点感觉，还没来得及成形，就被下一件事盖过去了。",
+   "en": "The place you're in is too loud, with one message after another and everyone wanting to know right away where you stand. A feeling barely begins to form before the next thing covers it over."
+  },
+  "hopes": {
+   "zh": "你怕那个感觉是对的，所以等着有人来说一句「别多想」。真有人说了，你又有点失望，因为你也希望自己没有看错。",
+   "en": "You're afraid the feeling is right, so you wait for someone to say you're imagining things. And when someone does, you're a little let down, because part of you also hoped you'd seen correctly."
+  },
+  "option": {
+   "zh": "也许会有一阵半明半暗的日子，手里的消息不全，判断要靠自己一点点摸。旁人的意见可能很多，想听清自己的，或许得特意腾出一点空。",
+   "en": "You might find yourself in a kind of half-light, with incomplete information and a judgement you have to feel your way towards. There could be plenty of opinions around, and hearing your own may take setting some time aside."
+  },
+  "factor": {
+   "zh": "有一件事你一想就不情愿，又说不上理由，每次都跳过去。它不必替你做主，不过也算一条，可以和那些说得清的理由放在一起掂量。",
+   "en": "There's one thing you feel reluctant about whenever you think of it, without knowing why, and you skip over it each time. It needn't decide for you, but it counts, and can be weighed alongside the reasons you're able to explain."
+  },
+  "gain": {
+   "zh": "也许能把一件含糊了很久的事弄清楚。答案未必好听，不过你可能因此不用再猜，省下来的心思可以放到别处。",
+   "en": "You might get to the bottom of something that has been vague for a long time. The answer may not be pleasant, but you could be spared the guessing and have that attention free for other things."
+  },
+  "cost": {
+   "zh": "为了让事情顺利，你可能得把一部分感觉先按下不提。一次两次不费什么，日子长了，连别人问你喜欢什么，都会答得犹豫。",
+   "en": "To keep things running smoothly, you may have to hold some of your feelings down. Once or twice costs little; over time, you could hesitate even when someone asks you what you like."
+  },
+  "common": {
+   "zh": "第一感觉，你们也许都不太当回事，总要找齐了证据才肯说。这样很少冤枉人，也常常要等到事后，才一起承认当初就觉得不对。",
+   "en": "Perhaps neither of you gives much credit to a first impression, and you wait for evidence before speaking. It means you rarely misjudge anyone, and that you often admit only afterwards that it felt wrong from the start."
+  },
+  "conflict": {
+   "zh": "觉得哪里不对，问了，得到一句「想多了」。这三个字比瞒着还让人不痛快：问的人显得多疑，答的人像平白受了审，那点不对劲仍旧没着落。",
+   "en": "Something feels off, you ask, and the answer is “you're imagining it.” That can sting more than a secret: the question looks like suspicion, the answer feels like being on trial, and the odd feeling is still there."
+  },
+  "communication": {
+   "zh": "暗示到此为止，把那句话用最普通的词讲一遍：什么让你不舒服，从什么时候开始。不用排练十遍，讲得磕绊一点，听着反而真。",
+   "en": "Let the hints stop here and say it in the plainest words: what bothers you, and since when. There's no need to rehearse it ten times; a few stumbles make it sound more genuine."
+  },
+  "body": {
+   "zh": "困了、饿了、想出去透口气，这些念头一冒出来，就先照办，别的事往后挪五分钟。次数多了，你也许更容易听清自己要什么。",
+   "en": "Sleepy, hungry, in want of fresh air: when one of these comes up, see to it first and let the rest wait five minutes. With practice you may find it easier to hear what you need."
+  },
+  "mind": {
+   "zh": "你把一句话拆了又拆，猜它还有没有别的意思。能用的线索早就用完了，剩下的都是推测，念头却还在往下钻。",
+   "en": "You've taken one sentence apart again and again, wondering whether it meant something else. The usable clues ran out long ago and the rest is speculation, yet your thoughts keep digging."
+  },
+  "spirit": {
+   "zh": "安静本来是能让你歇脚的地方，现在一静下来，你就想去拿手机。也许只是生疏了，从每天坐着发几分钟呆开始，慢慢再熟起来。",
+   "en": "Quiet used to be somewhere you could rest, and now, the moment it's quiet, you reach for your phone. Perhaps you're only out of practice; a few minutes of idle sitting each day could bring it back."
+  },
+  "persona": {
+   "zh": "你对外像披着一件厚斗篷，问起近况只给半句。新开了什么头，你也不太交代，别人看到的是结果，中间怎么回事得靠打听。",
+   "en": "To the outside you seem wrapped in a heavy mantle, giving half a sentence when asked how you are. You don't say much when you begin something either, so people see the result and have to ask around for the rest."
+  },
+  "shadow": {
+   "zh": "嘴上说「听大家的」，心里也许已经不同意了。事情要是真出了岔子，可能又会冒出一句「早就觉得不对」，多半只说给自己听。",
+   "en": "You say “whatever everyone thinks,” and inside you may already disagree. If something does go wrong, a thought might turn up, “I knew it felt off,” and mostly only you get to hear it."
+  },
+  "whole": {
+   "zh": "有些事你很早就感觉到了，隔了好久才找到词来讲。中间那段说不清的日子没有白过，它也是你想事情的一部分。",
+   "en": "Some things you sense early and only find words for much later. The vague stretch in between isn't wasted. It's part of how you think."
+  },
+  "origin": {
+   "zh": "有些缘由，当时可能有人知道，只是没讲，你也看出了几分，没有点破。事情就这样在半明半暗里立了起来，每个人手里的图纸，都缺着一角。",
+   "en": "Some of the reasons may have been known to someone who didn't mention them, and you half saw it and let it be. So this went up in half-light, and everyone's copy of the plans has a corner missing."
+  },
+  "disturbance": {
+   "zh": "一直压着的某种感觉，也许忽然压不住了，在一件不相干的小事上冒了出来。日子看着还是那样，你却需要一点时间，听清它在说什么。",
+   "en": "A feeling you've kept down may suddenly have refused to stay there, coming out over some unrelated little thing. The days look the same as before, but you need some time to hear what it's saying."
+  },
+  "gravity": {
+   "zh": "把你拉过去的，也许是别人说得很笃定的那句话。你自己的感觉还说不出理由，碰上这么肯定的口气，就不知不觉跟着走了。",
+   "en": "What draws you over may be something another person said with great certainty. Your own feeling can't yet give its reasons, and next to a tone so sure, you drift along without noticing."
+  },
+  "resources": {
+   "zh": "钱总花在哪一类事上，往往就看得出你在意什么。这一点你可能还说得含糊，回头看看最近几笔，答案也许和你平时说的不太一样。",
+   "en": "What your money keeps going to often shows what you care about. You may still be vague about this; look back over a few recent purchases, and the answer could differ from what you usually say."
+  },
+  "roots": {
+   "zh": "在最熟悉的地方，你也许反而会绷着一点，说话前先想一想合不合适。能让你松下来的，可能只是一小段没人留意你的时间。",
+   "en": "In the place you know best you may, oddly, be a little tense, checking whether a remark is suitable before you make it. What lets you loosen up could be just a short while when nobody is paying you any attention."
+  },
+  "joy": {
+   "zh": "你喜欢上了什么，却先装作没这回事，怕被人打趣。于是高兴也只能偷偷高兴，一首歌听到一半，有人进来就按了暂停。",
+   "en": "You've grown fond of something and act as if you haven't, for fear of being teased. So the enjoyment has to be secret as well: halfway through a song, someone walks in and you press pause."
+  },
+  "daily": {
+   "zh": "每天的事照着清单走，有一步总让你心里别扭一下，又说不上来为什么。你照样把它做完，只是每到那里，手会慢上半拍。",
+   "en": "You follow the list each day, and one step always feels slightly wrong, though you couldn't say why. You do it all the same, but your hands slow by half a beat whenever you get there."
+  },
+  "shared": {
+   "zh": "两个人共有的部分里，有一间是关着门的，你知道它在，也没敲过。亲近要往下走，先得承认有这扇门，开不开可以慢慢谈。",
+   "en": "Among the things you share with someone there's a room with its door shut; you know it's there and have never knocked. To grow closer, begin by admitting the door exists, and whether to open it can be talked over slowly."
+  },
+  "horizons": {
+   "zh": "书里和课上的说法你记得很熟，轮到讲自己的看法就含糊起来。光把那古卷抱在怀里还不够，得展开来，对着自己的日子读一读。",
+   "en": "You know well what the books and lectures say, and grow vague when it's time to give your own view. Holding the old scroll in your arms isn't enough; it has to be unrolled and read against your own days."
+  },
+  "calling": {
+   "zh": "别人替你描的样子很清楚，稳妥、体面，你也照着走了一段。你心里可能另有一个答案，只是还没跟谁提过。",
+   "en": "The picture others have drawn for you is clear, safe and respectable, and you've followed it for some way. You may have a different answer in mind, one you haven't mentioned to anyone yet."
+  },
+  "community": {
+   "zh": "别人对你的印象，也许停在「安静、不太好猜」上，因为你很少说自己要什么。把一个心愿讲给其中一个人听，圈子对你就有了一个入口。",
+   "en": "People may know you only as quiet and hard to read, since you rarely say what you want. Tell one wish to one of them, and the group has a way in to you."
+  }
+ }
+}

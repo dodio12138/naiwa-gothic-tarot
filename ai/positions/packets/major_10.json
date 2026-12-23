@@ -1,0 +1,87 @@
+{
+ "id": "major_10",
+ "name": {
+  "zh": "命运之轮",
+  "en": "WHEEL OF FORTUNE"
+ },
+ "keywords": {
+  "zh": [
+   "循环",
+   "变化",
+   "命运"
+  ],
+  "en": [
+   "Cycles",
+   "Change",
+   "Fate"
+  ]
+ },
+ "upright": {
+  "zh": "命运之轮正在转动，转机将至。顺势而为，抓住时机。",
+  "en": "The wheel of fortune is turning and a change of luck is near. Go with the flow and seize the moment."
+ },
+ "reversed": {
+  "zh": "暂时的低谷或抗拒变化。轮子总会再转上来。",
+  "en": "A temporary low, or resisting change. The wheel will come back up."
+ },
+ "advice": {
+  "upright": {
+   "zh": "留意那些「刚好」发生的事。",
+   "en": "Pay attention to things that happen \"just so\"."
+  },
+  "reversed": {
+   "zh": "轮子还在转，做好你能控制的那部分。",
+   "en": "The wheel keeps turning; handle the part you can control."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "缘分来得意外，一次偶遇可能改变很多。顺其自然。",
+   "work": "转机、机会、好运气。时机到了就抓住，别犹豫太久。"
+  },
+  "reversed": {
+   "love": "时机不对、反复错过。别强求，也别把一切都推给命运。",
+   "work": "遇到低潮或计划被打乱。这是周期的一部分，先稳住基本盘。"
+  }
+ },
+ "picture": {
+  "zh": "紫色星云中悬着一个满是齿轮和炼金符号的古金轮盘，顶上坐着带翼狮身兽，左侧一条蛇向下滑，右侧一个胡狼头人形向上攀；四角是天使、鹰、带翼狮和带翼牛，奶蛙站在下方废墟间的石台上。",
+  "en": "A gilded wheel full of gears and alchemical signs hangs in violet nebulae; a winged sphinx sits atop, a serpent slides down the left and a jackal-headed figure climbs the right; angel, eagle, winged lion and winged bull fill the corners while Naiwa stands on a stone platform among ruins below."
+ },
+ "symbols_zh": [
+  "巨大的古金轮盘，内有齿轮、中心八芒星，外圈刻日、月、沙漏与炼金三角符号",
+  "轮顶坐着一只戴埃及头巾、带翅膀的狮身兽",
+  "一条蛇沿轮盘左侧向下滑",
+  "一个胡狼头人形攀在轮盘右侧",
+  "左上捧书的天使、右上鹰、左下咆哮的带翼狮、右下带翼牛",
+  "奶蛙站在下方圆形石台上，正面朝外",
+  "紫色星云、旋涡星系与一颗行星",
+  "云雾中的古柱和哥特拱门废墟"
+ ],
+ "light": {
+  "zh": [
+   "适应",
+   "灵活"
+  ],
+  "en": [
+   "Adaptability",
+   "Flexibility"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "宿命",
+   "投机"
+  ],
+  "en": [
+   "Fatalism",
+   "Gambling on chance"
+  ]
+ },
+ "states": {
+  "lack": "把局面当成固定不变，计划一成不变，变化来了只觉得意外和措手不及。",
+  "balance": "看见事情的起落自有节奏，在变化中调整位置，顺势而行而不随波逐流。",
+  "excess": "把一切交给运气，不断押注下一次转机，只追逐时机，忽略手上的事。",
+  "blocked": "已经察觉局面在变，却被既有的安排绑住，看得见转向，自己却转不过去。"
+ }
+}

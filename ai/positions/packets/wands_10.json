@@ -1,0 +1,89 @@
+{
+ "id": "wands_10",
+ "name": {
+  "zh": "权杖十",
+  "en": "TEN OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "重担",
+   "责任",
+   "过度承担"
+  ],
+  "en": [
+   "Burden",
+   "Responsibility",
+   "Overload"
+  ]
+ },
+ "upright": {
+  "zh": "你抱着一大捆权杖一步步往前走，脸只能从权杖中间挤出来。终点不远，但这样走太辛苦。",
+  "en": "You trudge on hugging a huge bundle of wands, your face squeezed out between them. The end is near, but this is too heavy."
+ },
+ "reversed": {
+  "zh": "终于学会放下一些担子，或者已经被压垮。分工、拒绝和休息都是能力。",
+  "en": "Finally setting some burdens down — or already crushed. Delegating, saying no and resting are skills too."
+ },
+ "advice": {
+  "upright": {
+   "zh": "列出手上的事，划掉至少一件。",
+   "en": "List what you're carrying and cross off at least one."
+  },
+  "reversed": {
+   "zh": "放下不属于你的那几根。",
+   "en": "Put down the wands that aren't yours to carry."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一个人扛着关系里大部分的付出。",
+   "work": "工作量超负荷，事事亲力亲为。"
+  },
+  "reversed": {
+   "love": "终于说出「我需要你也一起分担」。",
+   "work": "开始分工或拒绝新的任务；也可能是撑不住了。"
+  }
+ },
+ "picture": {
+  "zh": "金橙色的太阳在背后放光，披破旧暗红金绣斗篷的奶蛙用双臂把一大捆用麻绳捆住的权杖抱在胸前，朝画面前方迈步走在岩石小路上；杖捆上端分成左右两把散开、顶上长满绿叶，奶蛙的脸夹在中间露出来。左边是哥特废墟，右后方山坡上是有尖塔的村镇，前景角落是暗红玫瑰与荆棘藤。",
+  "en": "With a golden-orange sun blazing behind it, Naiwa, in a tattered dark red cape with gold embroidery, hugs a large rope-bound bundle of wands to its chest and steps toward the viewer along a rocky path; the bundle fans out above into two leafy sprays with Naiwa's face showing between them. Gothic ruins stand at left, a spired town sits on the hillside behind to the right, and dark red roses and thorny vines fill the foreground corners."
+ },
+ "symbols_zh": [
+  "一大捆带疙瘩的木权杖用两道粗麻绳捆着，奶蛙抱在胸前；上端分成左右两把各 5 根散开，顶上长满嫩绿叶，下端截口朝下",
+  "奶蛙朝画面前方（观者方向）迈步，画面左边那只脚在前，身体直立、没有弯腰，双手扶着杖捆",
+  "奶蛙的脸夹在左右两把权杖中间露出来，眼睛直视观者，嘴是一条平线，表情平静",
+  "暗红色斗篷下摆破烂，绣金色藤叶纹，胸前左侧一枚金色太阳纹圆扣，斗篷往画面左后飘起",
+  "右后方山坡上一片石屋村镇，有几座尖塔",
+  "奶蛙脚下是一条岩石小路，两旁是碎石坡",
+  "太阳在右上方杖捆后面放出耀眼光芒，满天金橙色云",
+  "左侧是高大的哥特尖塔、尖拱废墟，左上角有枯树枝",
+  "右侧坡上一棵橙红色叶子的树",
+  "左下和右下开着暗红近黑的玫瑰，缠着带刺的荆棘藤和金色叶子"
+ ],
+ "light": {
+  "zh": [
+   "担当",
+   "毅力"
+  ],
+  "en": [
+   "Responsibility",
+   "Endurance"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "大包大揽",
+   "不会求助"
+  ],
+  "en": [
+   "Taking on everything",
+   "Never asking for help"
+  ]
+ },
+ "states": {
+  "lack": "该自己扛的那份也往外推，事情到最后没人接，答应过的事总差一截才完成。",
+  "balance": "知道哪几根杖是自己的，扛得动就扛，扛不动就分出去，一步一步走到门口。",
+  "excess": "什么都揽在怀里，怕放下一根就前功尽弃，人被杖捆挡住，看不见前面的路。",
+  "blocked": "想把担子分出去，身边却没人能接，或者规定必须一个人完成，只能继续抱着走。"
+ }
+}

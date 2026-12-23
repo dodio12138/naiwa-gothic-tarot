@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_01",
+ "up": {
+  "message": {
+   "zh": "手边也许有个小小的机会，样子很朴素：一份小差事，一句「要不要试试」，一笔刚好够开头的钱。要是看见了，先留意它具体要你做什么。",
+   "en": "There may be a small opening close at hand, and it could look quite ordinary: a small job, a casual “want to give it a try,” just enough money to begin. If you see one, notice what exactly it asks of you."
+  },
+  "past": {
+   "zh": "那时手上的东西也许不多，但样样是真的，每一样都知道来处。买一件要想上几天，用起来也格外爱惜，一点小进账就能高兴一晚上。",
+   "en": "You may not have had much in hand back then, but all of it was real, and you knew where each thing came from. A purchase took days of thought and was treated with care, and a little extra could brighten a whole evening."
+  },
+  "present": {
+   "zh": "眼前摆着一件可以动手的事，条件未必齐全，却是实实在在的。你也许正像画里那样站在石径上看着它，双手还垂在身侧。",
+   "en": "There's something in front of you that can actually be done; conditions may be incomplete, but it's real. You might be standing as in the card, on the stone path, looking at it with your hands still at your sides."
+  },
+  "future": {
+   "zh": "从现在的一点苗头往下长，可能会长出一份养得活自己的事，或一段靠得住的关系。头一阵大概看不出分别，每天都像在做些零碎，攒够了数目，样子才出来。",
+   "en": "From this small shoot, work that supports you or a relationship you can rely on might grow. For a while there may be little to see, each day just bits and pieces, and the shape could appear only once enough of them have added up."
+  },
+  "obstacle": {
+   "zh": "机会是真的，随它来的条件也不少：要垫一点钱，要占掉几个固定的晚上，要先签个字。你光顾着看那枚发亮的星币，底下的小字还没有细读。",
+   "en": "The opportunity is real, and it comes with conditions: a little money up front, a few evenings a week, a signature. With your eyes on the shining coin, you haven't yet read the small print underneath."
+  },
+  "advice": {
+   "zh": "从这个想法里切出一小块，小到一个下午能做完，做完就有东西摸得着。先别管全盘计划，把这一块放进这周的日程。",
+   "en": "Cut a small piece from the idea, small enough to finish in an afternoon and leave you with something you can touch. Forget the grand plan for now and put that one piece in this week's calendar."
+  },
+  "support": {
+   "zh": "你手里也许已经有一样能用来起步的东西：一门手艺，一点积蓄，或者一个愿意给你机会的人。不用样样都有，有一样就能开个头。",
+   "en": "You may already have one thing to start from: a skill, some savings, or someone willing to give you a chance. You don't need all of them; any one is enough for a beginning."
+  },
+  "hidden": {
+   "zh": "机会看着是一整块，里头也许还包着没人提的小东西，像要搭进去的周末，或是做成以后的照看。它们不坏事，只是可能还没写在纸上。",
+   "en": "The offer looks like one solid piece, but a few small things may be wrapped up inside it, like the weekends it takes or the upkeep once it's running. They needn't spoil it; they just may not be on paper yet."
+  },
+  "conscious": {
+   "zh": "你想要看得见、摸得着的成果，空谈已经听够了。目标很具体：有份稳当的进项，或者把那个点子真的做出来。",
+   "en": "You want results you can see and touch, and you've had enough of talk. The aim is concrete: a steady income, or that idea of yours actually made."
+  },
+  "self": {
+   "zh": "你需要脚下有块实地，才肯往远处想。你看自己像个刚领到一小片园子的人，有点手生，但愿意天天来看一眼。",
+   "en": "You need solid ground underfoot before you'll think about anything distant. You see yourself as someone just given a small plot of garden, a bit of a novice, yet happy to come by every day."
+  },
+  "other": {
+   "zh": "在你眼里，这个人实在，说帮忙就真的搬东西来，承诺也落在日子上。你跟对方打交道心里有底，只是话少的时候，也得靠猜。",
+   "en": "You see a down-to-earth person who turns up to carry boxes when they've said they'd help, and whose promises come with dates. You feel on firm ground with them, though when they go quiet you're left to guess."
+  },
+  "bond": {
+   "zh": "这段来往刚有了可以落脚的地方：除了聊得来，也开始有一件能一起做的事。根还浅，土却是好的，值得隔几天就去浇一浇。",
+   "en": "This connection has just found some ground to stand on: besides getting on well, you've begun to have something to do together. The roots are still shallow but the soil is good, and it's worth watering every few days."
+  },
+  "environment": {
+   "zh": "外面的条件可能正对路，比如有人肯先借你一样工具。周围像拱门外那片葡萄园，是有人经营过的地方，做事有现成的路数可循。",
+   "en": "Conditions around you may suit what you have in mind; someone might, for instance, lend you a tool. It's like the vineyard beyond the arch, a place others have already worked, with tested ways of doing things to follow."
+  },
+  "hopes": {
+   "zh": "机会真来了，你常常先看见它的缺口：钱少了点，时候早了点。这未必是挑剔，也许是盼得久了，怕又落空一回，于是「要」和「不要」，两样都迟迟没说出口。",
+   "en": "When an opening does turn up, you tend to see its gaps first: the money's a bit low, the timing's a bit early. That may not be pickiness. Perhaps you've hoped so long that you're afraid of another letdown, and so neither yes nor no gets said."
+  },
+  "option": {
+   "zh": "每天多半有具体的活等着：量尺寸，试样品，把昨天没弄好的再弄一遍。夜里躺下手有点酸，今天做了什么，也许一样样都指得出来。",
+   "en": "Most days would bring something definite to do: measure, test a sample, redo what didn't come right yesterday. You might go to bed with tired hands, able to point to each thing you did."
+  },
+  "factor": {
+   "zh": "开头这一阵由谁来打理，是这个机会附带的条件。它看着是一枚现成的星币，拿到手里，更像一只要天天添柴的炉子。",
+   "en": "Who would do the tending in the early days is a condition that comes attached to the opportunity. It looks like a finished coin, but once in your hand it's more like a stove that needs fresh wood every day."
+  },
+  "gain": {
+   "zh": "往后也许能指着一样东西说，这是自己一点点做出来的：一份收入，一间小铺，一套练熟的手艺。规模可能很小，但有地方可以往上加。",
+   "en": "One day you might point to something and say you made it yourself, bit by bit: an income, a little shop, a practised skill. It might be small, but there would be something to build on."
+  },
+  "cost": {
+   "zh": "头几个月可能都是琐碎的事：记账、跑腿、反复修改。另外几个同样诱人的念头先放下了，夜里也许还会想起来，觉得有点可惜。",
+   "en": "The first months may be all small chores: bookkeeping, errands, one revision after another. A few equally tempting ideas have been put down, and some nights you might remember them with a little regret."
+  },
+  "common": {
+   "zh": "你们都看重落到实处的东西，一顿做好的饭，一个一起存钱的罐子，比漂亮话更让人放心。过日子的尺子差不多，许多事就不用反复解释。",
+   "en": "You both value what's tangible; a cooked meal or a jar you both drop coins into reassures you more than fine words. With much the same measure for daily life, a good deal can go without explaining."
+  },
+  "conflict": {
+   "zh": "好事刚有个影子，怎么分工就先磕上了：钱谁来出，名字写谁的，周末归不归它。每一样都很小，可在动手之前，样样都得有个说法。",
+   "en": "A good thing has barely taken shape and you're already bumping over the details: who pays, whose name goes on it, whether it gets your weekends. Each point is tiny, and each needs settling before you start."
+  },
+  "communication": {
+   "zh": "把想法说成能照着做的样子：要几个人，花多少钱，什么时候给答复。学新东西也一样，记下一个马上用得上的例子，胜过抄满一页。",
+   "en": "Put your idea in a form people can act on: how many hands, how much money, when you need an answer. The same goes for learning, where one example you can use right away beats a page of copied notes."
+  },
+  "body": {
+   "zh": "你的身体喜欢实在的照顾：一顿热饭，一双合脚的鞋，晒到太阳的半小时。先把其中一样变成每天都有的，精神会跟着稳下来。",
+   "en": "Your body likes practical care: a hot meal, shoes that fit, half an hour in the sun. Make one of these a daily thing first, and your spirits tend to steady along with it."
+  },
+  "mind": {
+   "zh": "你脑子里装着一个点子，已经开始算材料、算日子、算够不够本。它越来越具体，光靠记性有点装不下了，很需要一张真的纸。",
+   "en": "There's an idea in your head, and you've begun counting materials, days, and whether it would pay for itself. It's grown too specific for memory alone and could do with a real sheet of paper."
+  },
+  "spirit": {
+   "zh": "亲手把一样东西从无到有做出来，会让你觉得活得有着落。不必多宏大，发好的一盆面、冒芽的一颗豆子，就够你高兴半天。",
+   "en": "Making something with your own hands where there was nothing before gives your life a footing. It needn't be grand: a bowl of risen dough or a sprouting bean can keep you happy for hours."
+  },
+  "persona": {
+   "zh": "你不爱先讲道理，袖子一挽，做一小份出来，搁在桌上让人看、让人摸。行不行，东西自己会说，你就站在旁边擦手。",
+   "en": "You don't care to argue the case first. You roll up your sleeves, make a small one and put it on the table to be looked at and handled. It can speak for itself while you stand by, wiping your hands."
+  },
+  "shadow": {
+   "zh": "想要钱、想过得宽裕，这话你也许说不太出口，提起来总要补一句「不是为了这个」。想要一份安稳的日子，不用道歉。",
+   "en": "You may be shy about admitting that you want money and a comfortable life, and always add “that's not why I'm doing it.” Wanting to live without worry needs no apology."
+  },
+  "whole": {
+   "zh": "你的梦想大概都带着尺寸和价签，别人听了觉得扫兴，你倒觉得这样才像真的。会盘算的人做起梦来，往往比谁都仔细。",
+   "en": "Your dreams probably come with measurements and a price tag. Others find that a let-down; to you it's what makes them real. Practical people are often the most careful dreamers."
+  },
+  "origin": {
+   "zh": "最早也许只是很实际的一件事：手边缺一样东西，于是自己动手做了。从用得上开始的事，底子往往比较结实。",
+   "en": "It may have begun with something very practical: a thing was needed, so you made it yourself. What starts out by being useful tends to have a sturdy base."
+  },
+  "disturbance": {
+   "zh": "也许是一份实实在在的邀约：有日期，有数目，等你点头。平时谈起打算，你能说得很远，这回东西就放在手心里，要想的变成了明早先做什么。",
+   "en": "Perhaps it was a solid offer, with a date and a figure, waiting for your nod. You can usually talk plans far into the distance; with this one lying in your palm, the question became what to do first thing tomorrow."
+  },
+  "gravity": {
+   "zh": "再好听的主意，你也要问问它落在哪里：几点开门，谁来做，第一步花多少。话说得再远，你最后还是会靠到摸得着的那一边来。",
+   "en": "However good an idea sounds, you want to know where it lands: when the doors open, who does the work, what the first step costs. However far the talk ranges, you come back in the end to what can be touched."
+  },
+  "resources": {
+   "zh": "能由你做主的钱也许不多，也许还没攒起来，你心里大概已经给它派好了用场。对你来说，钱的意思很朴素：让想做的事有地方落脚。",
+   "en": "The money that's truly yours to decide about may not be much, or may not be there yet, though you probably already know what it's for. Money means something simple to you: it gives the things you want to do a place to stand."
+  },
+  "roots": {
+   "zh": "说到安稳，你想的可能很实在：灯坏了找谁修，钥匙放在哪里，楼下哪家店开得最晚。把这些一样样弄明白，在你看来就是在扎根。",
+   "en": "Your idea of being settled may be a practical one: whom to call when a light goes, where the keys are kept, which shop nearby stays open latest. To you, getting these clear one by one is putting down roots."
+  },
+  "joy": {
+   "zh": "喜欢一样东西，你就想摸得着：泥是凉的，毛线是软的，新木头有股香味。约会也一样，一顿真的吃上了的饭，比十句甜话更让你高兴。",
+   "en": "When you like something you want to be able to touch it: cool clay, soft wool, the smell of new wood. Romance is the same, and one dinner that actually happens pleases you more than ten sweet lines."
+  },
+  "daily": {
+   "zh": "新的日常正在成形：固定的开工时间，一张列得不长的清单。头几周有点笨拙很平常，动作重复多了，会渐渐顺手。",
+   "en": "A new routine is taking shape: a set hour to begin, a list that isn't too long. Feeling clumsy for the first few weeks is normal, and with repetition the movements come more easily."
+  },
+  "shared": {
+   "zh": "和人合做一样东西，哪怕只是一锅汤，也能看出彼此的手法：一个下手重，一个爱先尝。有些了解也许就是从手上来的，比从话里来得早。",
+   "en": "Make something with another person, even a pot of soup, and you see how each of you works: one has a heavy hand, one likes to taste first. Some kinds of knowing may come through the hands before they come through talk."
+  },
+  "horizons": {
+   "zh": "你想学的是用得上的学问，最好学完当天就能试。远行也可以从脚边开始，穿过那道爬满玫瑰的石拱门，蓝色的山就在视野里了。",
+   "en": "You want knowledge you can use, ideally on the same day you learn it. Travel can begin at your feet as well: go through that rose-covered arch, and the blue mountains are already in view."
+  },
+  "calling": {
+   "zh": "你想做出能拿在手里、别人用得上的东西。志业未必从大志向开头，也可能是头一份付了钱的小活，让你知道这行可以做下去。",
+   "en": "You want to make things people can hold and use. A vocation needn't open with a grand ambition; it may be the first small paid job that tells you this is something you could keep doing."
+  },
+  "community": {
+   "zh": "你会的和朋友会的，也许正好能凑到一起，办成一件小事。比起坐着许愿，你们可能更适合合伙摆个摊，或者轮流教一样本事。",
+   "en": "What you can do and what your friends can do may fit together well enough for a small project. Rather than making wishes, you might do better to run a market stall together, or take turns teaching a skill."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "没抓住的那个机会，回头看总是特别亮。它若一直亮在那里，脚边别的东西就不大容易看见了。",
+   "en": "The chance that got away always looks brighter in hindsight. As long as it keeps shining back there, whatever is lying near your feet can be hard to see."
+  },
+  "past": {
+   "zh": "从前计划也许写了好几版，真正开工的很少，有几个就那样过了时候。当时的条件未必有现在记得的那么好，没赶上，未必是你手慢。",
+   "en": "The plans may once have gone through several drafts with very little begun, and a few simply passed their time. Conditions then may not have been as good as you remember, and missing them may not have been down to you being slow."
+  },
+  "present": {
+   "zh": "原本看好的那件事没能接上，手边剩下的计划又大多还在纸上。钱和时间花出去一些，落到实处的，暂时数不出几样。",
+   "en": "The one you had your eye on didn't come together, and most of the other plans are still on paper. Some money and time have gone out, and for now there isn't much solid to show for it."
+  },
+  "future": {
+   "zh": "计划可能会越写越厚，钱和时间却零零碎碎花到了别处。到月底一对，也许才看见真正花在它身上的只有一个下午，下个月怎么分，也就有了依据。",
+   "en": "The plan may keep getting thicker while money and time trickle off elsewhere. At the end of the month you might find it only ever got one afternoon, which could give you something solid to go on when you divide up the next."
+  },
+  "obstacle": {
+   "zh": "卡住的地方很实际：缺一笔钱、缺一个许可，或者缺整块的时间。你一直当成是自己不够努力，加倍用劲，却使在了推不动的门上。",
+   "en": "What's blocking you is practical: a sum of money, a permission, or an unbroken stretch of time. You've taken it for a lack of effort and doubled your push against a door that doesn't open that way."
+  },
+  "advice": {
+   "zh": "没怎么去的兴趣课，跟风攒起来的收藏，这类消遣里，也许有一样只是舍不得停才留着，这个月先停掉它。空出来的余地别急着填，留给手上已有的那一枚星币。",
+   "en": "Among pastimes like an evening class you hardly attend or a collection you began because others did, there may be one you keep only because stopping feels like a waste. Stop that one this month, and save the room for the coin you already hold."
+  },
+  "support": {
+   "zh": "你手上剩下的也许比你以为的多：半成品、旧工具、上次没用完的材料，还有试过一次的经验。从里头重新拼一个开头，成本很低。",
+   "en": "You may have more left than you think: half-finished pieces, old tools, leftover materials, and the experience of having tried once. Putting together a new start from these costs very little."
+  },
+  "hidden": {
+   "zh": "也许是条件还没到齐。你当成自己没抓住，可能只是那边的门当时没开；同一份计划，换个时候、换个地方递出去，未必还是这个结果。",
+   "en": "The conditions may not have been in place yet. You put it down to letting the chance slip, when that door may simply have been shut at the time; the same plan, offered at another time and place, might not end the same way."
+  },
+  "conscious": {
+   "zh": "亏掉的要补回来，错过的要赶上，日程和开销都围着这件事转。你给自己留的余地不多，能省的省，能多做的也多做一点。",
+   "en": "Make up what was lost, catch up with what was missed: your schedule and your spending both revolve around that now. You've left yourself little slack, cutting what can be cut and putting in extra where you can."
+  },
+  "self": {
+   "zh": "你觉得自己总慢半拍，看别人都起步了，心里发紧。比起再来一个机会，眼下更能让你安稳的，是手头的日子先不漏水。",
+   "en": "You feel forever half a beat behind, and it makes you tense to see others already under way. More than another opportunity, what would settle you just now is having the leaks in daily life stopped."
+  },
+  "other": {
+   "zh": "在你眼里，对方也想把日子过稳，手边却总差一点：时间、钱，或者一个合适的当口。约好的事改了又改，你看得出为难，也难免有点泄气。",
+   "en": "In your eyes, this person would like things to be stable too, but is always a little short: of time, of money, of the right moment. Plans get moved again and again; you can see the difficulty, and you still feel somewhat deflated."
+  },
+  "bond": {
+   "zh": "很实际的事常常绊住你们：钱不凑手，时间对不上，路又远。在你看来，心意也许不少，只是一直没找到机会，变成一件看得见的事。",
+   "en": "Practical matters keep tripping you up: money is short, your hours don't match, the distance is long. As you see it, there may be plenty of goodwill that simply hasn't had the chance to become something you can point to."
+  },
+  "environment": {
+   "zh": "原先看好的那一处，眼下可能还没松口：答复拖着，数目对不上。人家没拿定主意的时候，催得再勤也没用，别处的门路也许还开着。",
+   "en": "The place you had your eye on may not have budged yet: the answer is delayed, the figures don't match. While they're still making up their minds, chasing them won't help, and there might still be a way in somewhere else."
+  },
+  "hopes": {
+   "zh": "手上这枚星币你攥得很紧，怕它没了，紧到腾不出手来用。可你又一直想知道，真把它放到桌上，能换来什么。",
+   "en": "You hold this coin tightly for fear of losing it, so tightly that you've no hand free to use it. Yet you keep wondering what it might bring if you really did lay it on the table."
+  },
+  "option": {
+   "zh": "预算可能要重算，步子要放小，好几回刚起头又停下来。你也许会反复打开同一张表，改一个数，叹口气，再合上。",
+   "en": "The budget may need redoing and the steps made smaller, with several starts that stall. You might open the same spreadsheet again and again, change one figure, sigh, and close it."
+  },
+  "factor": {
+   "zh": "手头的本钱能撑多久，是个可以算出来的数字。钱是这样，时间和耐心也是这样，只是后两样常常忘了算。",
+   "en": "How long your present means would last is a figure that can be worked out. That goes for money, and for time and patience too, though those last two are often left out of the sum."
+  },
+  "gain": {
+   "zh": "你也许能用小一点的代价把路试一遍，哪里行不通，早早就知道。规模可能不大，留下来的每一样都是用得上的。",
+   "en": "You might get to test the road at a smaller price and find out early which parts don't work. It may not amount to much in size, but what remains could all be of use."
+  },
+  "cost": {
+   "zh": "你可能要为仓促的开头补课，重做一遍，或者多付一次钱。还有些力气花了就收不回来，只能记作学费。",
+   "en": "You may have to make up for a hasty start by doing it over or paying twice. Some of the effort can't be recovered either, and would have to be written off as the price of learning."
+  },
+  "common": {
+   "zh": "你们之间也许有些事一直说着「等有空」，说得多了，反倒不太好提。这些还没动的打算也是两个人共有的东西，未必就过期了。",
+   "en": "There may be things the two of you have long been meaning to do “when we have time,” mentioned so often that it's awkward to bring them up. Plans not yet begun are something you share as well, and they may not have expired."
+  },
+  "conflict": {
+   "zh": "一说到钱花在哪儿，气氛就紧起来，同一笔开销，浪费和必要能各讲一套。争到最后常扯到谁更上心，原来那笔账还是没算。",
+   "en": "The mood tightens whenever it comes to where the money goes, and the same expense can be argued as waste or as necessity. It usually ends in who cares more, and the original sum is still not worked out."
+  },
+  "communication": {
+   "zh": "少说「差不多了」，直接讲做到哪一步、还缺什么。说得实在，哪怕进度难看一点，旁人也好安排自己的事，不用陪着空等。",
+   "en": "Drop “it's nearly done” and say which stage you've reached and what's still missing. Even if the progress isn't pretty, a straight answer lets others plan their own work and spares them the empty waiting."
+  },
+  "body": {
+   "zh": "你给身体列过不少「以后」：以后换双合脚的鞋，以后多晒晒太阳，以后按时吃早饭。样样都想得很好，就差头一样真的到手。",
+   "en": "You've drawn up plenty of “laters” for your body: better shoes later, more sun later, breakfast on time later. They're all good ideas, and what's missing is for even one of them to actually arrive."
+  },
+  "mind": {
+   "zh": "你的脑子也许常倒回去算，当时要是接下那个机会，现在会是什么光景。算来算去都是旧题，手边那道新的，反倒还没动笔。",
+   "en": "Your mind may keep going back to work out how things would look if you'd taken that opportunity. It's the same old problem each time, while the new one in front of you hasn't been started."
+  },
+  "spirit": {
+   "zh": "忙来忙去都为了实用，你有些说不清图的是什么。也许生活里也该有几样东西像石径旁的白百合，开着就好，没有别的用处。",
+   "en": "Everything you do is for some practical end, and you can't quite say what it's all for. Perhaps life needs a few things like the white lilies by the path, which simply bloom and serve no other purpose."
+  },
+  "persona": {
+   "zh": "你向人介绍的总是下一个计划，说得有声有色，问到进度就换话题。起头时你很快，快得常常忘了看脚下有没有台阶。",
+   "en": "What you present to people is always the next plan, vividly told, and when they ask about progress you change the subject. You start fast, often too fast to check for steps underfoot."
+  },
+  "shadow": {
+   "zh": "要是有一笔钱花错了地方，你可能不太肯提那个数目。别人问起，你说「没多少」，回头又把账算了一遍，好像多算几遍它会变小。",
+   "en": "If some money went to the wrong place, you may not want to name the sum. You say “not much” when asked, then go over it again, as if it might shrink with counting."
+  },
+  "whole": {
+   "zh": "量错的尺寸，白跑的路，搁到一半的主意，也许都长成了你的手感。它们不好看，可你现在做事的分寸，有一部分就是这么来的。",
+   "en": "Measurements you got wrong, trips made for nothing, ideas set down halfway: they may all have become part of your touch. They're nothing to look at, but some of the judgement you work with now comes from them."
+  },
+  "origin": {
+   "zh": "当初的钱和心力，可能有一部分下在了不太对的地方，于是有的角落垫得很厚，有的角落几乎是空的。好在都是实实在在的料，挪一挪还能用。",
+   "en": "Some of the money and effort may have gone into the wrong spots at first, so one corner is thickly packed and another almost empty. At least the material is real, and it can still be moved and used."
+  },
+  "disturbance": {
+   "zh": "可能是一个本来看好的机会没接住，过后才听说别人接住了。表面上什么都没变，只是那句「早知道」时不时来敲一下，手上的事也做得不专心。",
+   "en": "Perhaps you missed a chance you'd had your eye on, then heard that someone else had caught it. On the surface nothing has changed, but “if only” keeps knocking, and it's hard to give your mind to what's in your hands."
+  },
+  "gravity": {
+   "zh": "「再不抓紧就没了」这句话一直在前头拽你。它把你引向一个又一个新机会，也让你离正在做的那件越来越远。",
+   "en": "“Hurry or it'll be gone” keeps tugging at you from up ahead. It leads you to one new opportunity after another, and farther and farther from the thing you're in the middle of."
+  },
+  "resources": {
+   "zh": "有些钱也许漏在小处，像没用上的会员、凑单买的东西；也可能本来就紧，哪一笔都不多余。先弄清哪一枚是你舍不得丢的，其余的才排得出先后。",
+   "en": "Some money may leak out in small places, like an unused membership or things bought to reach free delivery; or it may simply be tight, with nothing to spare anywhere. Once you know which coin you couldn't bear to lose, the others fall into order."
+  },
+  "roots": {
+   "zh": "眼下住的地方，也许还没让你觉得是自己的，心里总留着一句「先这样」。这不用急，踏实往往是住着住着，一样一样添出来的。",
+   "en": "Where you live now may not quite feel like yours yet; some part of you still thinks of it as “for the time being.” There's no hurry, since a settled feeling tends to come with living there, one thing added at a time."
+  },
+  "joy": {
+   "zh": "玩之前，你有时准备得比玩的还久，先查攻略，再比工具，兴致就耗掉了一半。让你高兴的也许根本不用花这么多：一支铅笔，一个没人催的晚上。",
+   "en": "You sometimes spend longer preparing for fun than having it, reading the guides, comparing the gear, until half the appetite is gone. What makes you happy may not cost nearly so much: one pencil and an evening with nobody hurrying you."
+  },
+  "daily": {
+   "zh": "一天常卡在一个「等」字上：等叫号，等回电，等说好上门的师傅。你可能又不敢走开，时间就这样零零碎碎地过去了。",
+   "en": "The day often sticks on waiting: for your number to be called, for someone to ring back, for the repair person who said they'd come. You may not dare to step away either, and so the time goes by in scraps."
+  },
+  "shared": {
+   "zh": "借出去的东西没回来，你也许没好意思问，心里却一直给它留着位置。提一句并不小气，说不定那边也正为这件事不自在。",
+   "en": "Something you lent hasn't come back; perhaps you didn't like to ask, though you've kept its place empty. Mentioning it isn't petty, and the other person might be feeling awkward about it too."
+  },
+  "horizons": {
+   "zh": "你想弄懂的道理，也许已经听了不少，都停在「说得对」那一步。拿一条到自己的日子里试试，哪怕在你这里行不通，也算出过一趟远门。",
+   "en": "You may have heard plenty of the ideas you want to understand, and left them all at “that's true.” Try one out in your own life; even if it doesn't work for you, you'll have been somewhere."
+  },
+  "calling": {
+   "zh": "你可能在一条不太合适的路上用了许多功夫，越用功越不敢停下来看方向。本事不会白学，换个地方还能用，名声也可以晚一点来。",
+   "en": "You may have put a lot of work into a road that doesn't quite suit you, and the harder you work the less you dare stop to check. The skills still count elsewhere, and a name can come a little later."
+  },
+  "community": {
+   "zh": "大家聚在一起出主意，热闹归热闹，散了以后没人领活。你也许最先领了一份，又发现只有自己在做，于是兴致凉了。",
+   "en": "Everyone gathers to toss ideas about, and it's lively, but afterwards nobody takes on the work. You may have picked up the first task, found you were the only one doing it, and lost heart."
+  }
+ }
+}

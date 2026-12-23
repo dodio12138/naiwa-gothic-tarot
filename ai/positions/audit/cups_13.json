@@ -1,0 +1,262 @@
+{
+ "card": "cups_13",
+ "read": 76,
+ "verdict": "画面全部准确，语言顺，几段希望与恐惧、代价写得很好。最大的问题是正逆位没拉开：正位也反复在说照顾别人、忘了自己，过去、环境、选择、日常、群体五对几乎同义；逆位有两处明显在责备。",
+ "issues": [
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "绳子是你自己递的",
+   "why": "把用户的内疚说成自找的，属于指责；正在照顾病人或家人的人读到会很难受。「那个人或许并没有开口」刚留了余地，下一句又下了断语。",
+   "fix": "停在内疚怎样拉着人、它的声音可能比真实的需要更大，不追究是谁造成的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "你的日程里因此夹着许多看不见的活儿",
+   "why": "和 rev.daily「你的待办里混进了许多别人的待办」是同一件事。被别人的事占满是逆位的过度付出，正位应是有分寸的照顾。",
+   "fix": "正位写细心怎样让日常顺手：察觉同事状态、把话说在前头，不写被占满。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "也有人一坐下就对你倒苦水",
+   "why": "和 rev.environment「身边的人把你当成树洞」同一情形，只差半句暖意，正逆位分不清。",
+   "fix": "正位写周围人情味怎样托着你，倒苦水留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "白天可能被别人的事填得很满",
+   "why": "和 rev.option「被人需要得很满」同一结论，两张牌各占一边时读不出正逆差别。",
+   "fix": "正位写凭感觉做事、关系真切的状态，「填满」留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "也让你习惯了把自己的那份排到后面",
+   "why": "忽略自己是逆位牌义，和 rev.past「力气给出去很多，自己剩得不多」相撞。",
+   "fix": "正位留下练出来的细心和别人的信任，去掉把自己排到后面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "朋友闹了别扭，两边都会来找你",
+   "why": "群体要写成猜测，这里是用户朋友间的既成事实，没有余地；后半「有没有人陪你走一段」又和 rev.community「忙着照看每个人」「一晚上没聊尽兴」同一个落点。",
+   "fix": "加余地，正位写你希望大家怎样在一起，把没人照顾你留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "别人没看出来的难处，你看出来了，于是搭了手",
+   "why": "整段没有余地，编了一次具体的帮忙。问的事如果和帮人无关，就完全套不上。",
+   "fix": "写成「也许起于一份体谅或一种感觉」，不写发生过什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没人分派，是你自己接过来的",
+   "why": "断言用户的来路，并把责任放到用户身上，结尾「连你也忘了当初可以商量」又补一次。",
+   "fix": "改成也许、可能，写照顾的位置是慢慢成了习惯，不写是谁揽的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "等不到时，就用沉默提醒别人",
+   "why": "前句有「也许」，这句直接断言动机，读来像在数落人用冷脸要回报。",
+   "fix": "保留没说的那句「总该轮到自己了吧」，去掉用沉默提醒别人，或加余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你就会包下那里所有的活儿",
+   "why": "把用户在家里的样子写成事实，没有「也许」；对正独自照顾家人的人，说成自己包下的也不合适。",
+   "fix": "加余地，重点放在那把可以坐下的椅子上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "回到家才发现自己一晚上没聊尽兴",
+   "why": "同样是对聚会情形的断言，没有余地，「谁杯子空了」等细节像在讲确有其事。",
+   "fix": "加「可能」「有时」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可你也需要一段不用懂事的时间",
+   "why": "正位约十四段都带「照顾别人的同时，自己的那份呢」：message、past、present、future、self、environment、hopes、option、factor、cost、gravity、roots、shared、community。每段末尾都提醒一次，直觉、读懂没说出口的话这两层被压薄了。",
+   "fix": "留 self、cost、present 等五六段，其余写直觉、倾听、共情本身。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "自己的那几条总在最底下",
+   "why": "和 rev.mind「自己的事只剩一行小字，夹在中间」几乎是同一句。把自己排在最后还出现在 rev.cost、resources、joy、horizons、roots、community；牌义里的情绪被带着走、判断失去客观、感受藏得太深写得少。",
+   "fix": "daily 与 mind 改掉一段，另挑两三段换到别的层次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "在你这边，委屈攒了不少",
+   "why": "和 rev.conflict「给了很多，心里悄悄记着账」、rev.shadow「在等回报」是同一个意思：给得多、暗自不平、不说。",
+   "fix": "记账留给 conflict，bond 写分工固定的样子就够，shadow 换另一面（如对总在照顾人这件事已经有些厌倦）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不太愿意承认",
+   "why": "和 rev.shadow「你不太愿意承认在等回报」同一句式，正是写作说明点名不要扎堆的开头。",
+   "fix": "至少一段从具体情形写起，不用「承认」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是哪一次你累得接不住了，也许是有人的要求过了线",
+   "why": "「也许是……也许是……」与 up.disturbance「也许是语气，也许是一次迟到的回复」同一句式，写作说明已点名。",
+   "fix": "改掉其中一段的列举方式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "a name as the one who's steadying to talk to",
+   "why": "a name as the one who 搭配不成立，steadying 这样用也不自然，中文引号里的口碑没译出来。",
+   "fix": "改成 a reputation as someone people feel calmer after talking to 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you quietly wonder how long you can hold",
+   "why": "hold 缺宾语，「撑得住」应为 hold up 或 bear it。",
+   "fix": "改为 how long you can hold up。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "slowly become homely",
+   "why": "homely 在美式英语里是「相貌平平」，美国读者会读错意思。",
+   "fix": "改用 start to feel like home。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "who needs messages",
+   "why": "中文是「要报平安」，英文只剩「需要消息」，意思丢了。",
+   "fix": "改成 who needs to hear you've arrived safely。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别人一难过，你就跟着沉下去",
+   "why": "来路写成了既成事实，没有余地",
+   "fix": "加「大概」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有一半是随叫随到换来的",
+   "why": "直接断言用户的名声怎么来的，照顾家人的人读来像被贬低",
+   "fix": "加「也许」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "会照顾人的你，和想关上门谁也不见的你",
+   "why": "三张牌的自性同一骨架（common_cups_11 第 1 条）",
+   "fix": "从一个具体情形写起",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "对方很少主动讲自己的难处",
+   "why": "和 cups_14 正位「对方」同一个收尾（common_cups_11 第 6 条）",
+   "fix": "改从直觉、被听懂这一层收尾",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意房间里没人说出口的那部分",
+   "why": "三张牌的启示多以「留意」开头",
+   "fix": "换开头；逆位同改",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

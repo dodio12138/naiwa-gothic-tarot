@@ -1,0 +1,217 @@
+{
+ "card": "major_11",
+ "read": 76,
+ "verdict": "画面准确，沟通、建议几段很好用。问题是正逆位拉得不够开，希望与恐惧、思想、冲突、沟通四个角色两面几乎同义；另有几段断言别人装作没看见、暗中找补，或直接派给用户一个过错。",
+ "issues": [
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "有人多做，有人装作没看见",
+   "why": "「装作」断言了别人的真实心思，现状位也没有留「在你看来」。",
+   "fix": "改成用户的感受：你觉得自己做的那部分没被看见。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "再用别的方式找补回来",
+   "why": "断言对方嘴上说没事、暗地里扳回来，等于替对方认定了动机，放进恋人或朋友关系里会挑起猜疑。",
+   "fix": "只写两人都习惯先说「没事」、都在意公平，去掉找补。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "看见的人不少，都没作声，你也没提",
+   "why": "只有第一句有「可能」，后面编出一件有人受冷落、用户袖手旁观的事，带指责。群体位点名要留余地。",
+   "fix": "改写成你希望圈子里谁被落下时有人开口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "留意一件你心里早有数、嘴上还没认的事",
+   "why": "单抽和每日一签都会用到，却先认定用户有错没认，还举了说过头、占功劳。意思也更接近逆位的逃避责任，和 rev.advice 的认错撞在一起。",
+   "fix": "改成留意一件事里哪些是事实、哪些是自己的解释，不预设过错。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "可你没法再装作不知道",
+   "why": "暗示用户之前一直在装，带指责；「有件事实浮了出来」也没有余地。",
+   "fix": "改成「可看见了就很难当没看见」，前面加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "其实要紧的那几样，手里大致都有了",
+   "why": "替用户判定证据够了，等于催着下结论。用户若真缺信息，这句会误导。",
+   "fix": "改成「可以看看要紧的那几样是不是已经在手里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你不太想承认这份苛刻，只说自己是认真",
+   "why": "没有余地，直接判定用户苛刻还不承认，用的又是写作说明点名要避开的「不太愿意承认」句式。",
+   "fix": "改成「也许」开头，写苛刻背后在意的是什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友闹别扭时常来找你评理",
+   "why": "编了用户在朋友里的角色和经历，没有余地。",
+   "fix": "改成「朋友闹别扭时，你可能是那个不随便站队的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你会看走眼，会偏心，事后也会难为情",
+   "why": "连列三个缺点且口气肯定，读着像批评。英文 You misjudge, you play favorites 更重。",
+   "fix": "改成「你也有看走眼、偏心的时候」，英文加 sometimes。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "开头是讲好了的：谁做什么，各得多少，什么不能碰",
+   "why": "起源位要能接任何问题。这段只适合几个人分工分利的事，问自己的学业、心情或一段暗恋就套不进去，还断定了有过约定。rev.origin「最初的分配就不太匀」同样。",
+   "fix": "改写成起点上的一个原则或一次较真，不限定多人分配。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "追到底多半还是这一块",
+   "why": "「后来的别扭多半追到这里」和 major_09、major_10 的 rev.origin 是同一个收尾，并且断言往事。",
+   "fix": "去掉归因句，写成可能。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你怕追究到底，会牵出自己不占理的那部分",
+   "why": "和 up.hopes「你那一份也得放上去……心里发怵的，也正是水落石出」是同一个意思，正逆位没有区别。",
+   "fix": "逆位换一面，比如盼有人主持公道，又怕真有人插手后关系回不去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "脑子里那场官司一直没结案，你替自己辩，也替对方辩",
+   "why": "和 up.mind「正方反方轮流发言……散了会你还在替双方补充材料」同一个比方、同一个结论。",
+   "fix": "正位写条理清楚的衡量，把停不下来的官司留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每人都带着证据来",
+   "why": "和 up.conflict「各人手里都有一套道理，单独听都成立」意思相同，都是各有证据争不出结果。",
+   "fix": "一个写标准不同，一个写有人不肯认自己那份。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "换成那一次具体发生了什么",
+   "why": "和 up.communication「先说发生了什么」是同一条建议，up.support「先把经过理一遍」也是。",
+   "fix": "逆位改写怎么听，或怎么接住对方的不满。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "规矩偏向自己的时候，你没有作声",
+   "why": "和 rev.hidden「遮着一点心虚」都是自己理亏没说。「你自己也有份」还出现在 message、advice、hopes、conflict、gain，逆位读下来像反复提醒用户有错。",
+   "fix": "hidden 换成别的，比如还没说清的期待。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "谁先道歉，谁多跑腿，谁记着日子",
+   "why": "「有人多担、没说破」撑了十段左右：present、future、self、bond、common、conflict、origin、roots、daily、body。bond 的每次说「没关系」又和 common 的先说「没事」重复。",
+   "fix": "偏见、标准不一、判断无处落地这几层牌义写得少，把 daily、common、origin 分过去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "一杆秤在别处可能有别的刻度",
+   "why": "天平、秤、歪斜的比方超过一张牌三次的上限：up.obstacle、up.hopes、up.whole、up.horizons，rev.message、rev.future、rev.bond、rev.whole。",
+   "fix": "留下 up.hopes、up.whole、rev.whole，其余直接说事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你开始怀疑做得正派到底有没有用",
+   "why": "和 rev.spirit「好像守规矩的人总吃亏」是同一个念头。",
+   "fix": "calling 只写想凭什么被认可。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "量不合就说人家不对",
+   "why": "「量不合」搭配不通。",
+   "fix": "改成「对不上就说人家不对」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "先把手弄脏再说",
+   "why": "照搬英文 get your hands dirty，中文里「弄脏手」容易读成干坏事。",
+   "fix": "改成「先动手做起来再说」。",
+   "resolution": "fixed"
+  }
+ ]
+}

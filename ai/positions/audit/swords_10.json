@@ -1,0 +1,446 @@
+{
+ "card": "swords_10",
+ "read": 76,
+ "verdict": "没有吓人的话，画面全部对得上（十把剑在身后、没有伤、太阳贴着海面）。主要问题是替读者认定「已经结束」，阴影、家、玩乐几段对正在丧亲或失恋的人会很重；逆位有十来段都落在「一点点来」。",
+ "issues": [
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "停在低处的时候没人再提要求，还能听到几句体谅。这点私心很常见",
+   "why": "等于说「你不起来，是因为倒下能得到体谅」，还定性为私心。刚失去亲人、失恋或生病的人读来是指责；「承认它并不丢人」又是写作说明已点名的阴影收尾。",
+   "fix": "换方向，从光影面「不肯放手」或 states.excess 里找，如不愿承认自己把这次失败看得比谁都重；不提得到体谅，不用「私心」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "它让你没法好好告别",
+   "why": "写作说明明令不要暗示「没好好告别」，这句是断定口气，丧亲的人会直接读成自己没送好。英文 It keeps you from saying a proper goodbye 同样。",
+   "fix": "去掉告别，只写不肯认输的那股劲怎样让人停不下来，前后都留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "事业上有一段已经画了句号，名片上的那个身份暂时空着",
+   "why": "当成事实说读者丢了工作或职位，全段没有「也许」。在职的人会被吓到，刚失业的人会被戳中。",
+   "fix": "改成条件或猜测，如「也许有一个做了很久的目标可以收尾了」，不写身份空着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "the title on the card is blank for now",
+   "why": "写作说明点名：card 会被读成塔罗牌，名片要写 business card。这里读者会以为牌面标题是空的。",
+   "fix": "随中文改写；仍提名片就写 business card。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "事情已经结束，你还在替它想办法",
+   "why": "替读者判定事情已经结束，等于替人决定；还没定下来的感情或项目抽到这张，会读成「别再努力了」。「每次爬起来都朝着同一堵墙」又带责怪。英文 It's over 更硬。",
+   "fix": "改成「如果这件事其实已经走到头」一类的条件句，写力气花在哪里，不判输赢。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "留着的旧号码、没退的群",
+   "why": "丧亲的人留着逝者的号码、留在从前的群里，会读成「你在拖延，不肯接受」。",
+   "fix": "换成不涉人的例子，如仍按旧计划排日程；不把留念的东西说成拖延。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一次只清一个抽屉，让屋子慢慢变回",
+   "why": "劝人清理家里的旧物。major_13 的 rev.roots 因同一写法改过一次，对留着逝者或旧爱东西的人会很重。",
+   "fix": "写回到熟悉的地方怎样让人缓过来，不劝动东西，不提旧物堆着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "慢慢变回现在的你住的地方",
+   "why": "「变回」指回到从前，「现在的你」又说的是如今，前后打架，要读两遍；英文 somewhere the present you lives 也不自然。",
+   "fix": "随上一条整句重写，中英一起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "把这阵子的倒霉事写成只给自己看的笑话",
+   "why": "这张牌常落在失去之后，把失去叫作「倒霉事」、劝人写成笑话，是把痛说轻。",
+   "fix": "只留不费劲的小玩法，去掉拿坏事开玩笑这一句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "它来得干脆，没留多少商量的余地，也免去了漫长的猜测",
+   "why": "把突然的坏消息说成有好处。若那件事是离世或突然被告知分开，这句很伤人。",
+   "fix": "只说消息来得突然、没有商量的余地，去掉「也免去了」那半句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "可惜要改的那一天已经过完了",
+   "why": "对反复想「如果当时」的丧亲者，这是带着玩笑口气提醒「来不及了」；前面「补救办公室」「专门研究」也有取笑的味道。",
+   "fix": "保留反复推演的画面，去掉打趣和「可惜」，收在念头可以歇一歇。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "新的坏消息已经有一阵子没来了",
+   "why": "对读者近况的具体断言，刚收到坏消息的人读来完全不对。「你可能没留意」又是跨牌已点名的 present 第二句骨架。",
+   "fix": "改写此刻的样子本身，如不想动、不想回话，不说坏消息来没来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你从一个圈子里淡出来了",
+   "why": "当成既成事实说读者的朋友关系，后面「身边的朋友看着少了些」同样；说明要求 community 留余地。",
+   "fix": "加「也许」，或只写愿意听你讲完的人为什么要紧。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们一起见过事情垮掉的样子，也一起待过那之后的安静",
+   "why": "替两个人编了一段共同往事，没有余地。没有这种经历的两人（新朋友、新搭档）套不进去。",
+   "fix": "写共有的习惯或态度，如都不爱说漂亮话、难的时候能安静待着，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一起守过的计划散场以后，聊天记录和没用完的材料还留着",
+   "why": "编了具体事件和物件；「你们都不太擅长说算了」也断言了对方。",
+   "fix": "留「舍不得放手」这层意思，加「在你看来」「也许」，去掉散场的计划。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "你可能还在等另一个说法",
+   "why": "正位是承认结束、触底，这段写的是不肯接受结果，属于逆位（逆位牌义「拒绝承认一件事已经结束」），和 rev.hidden、rev.communication 是同一件事。",
+   "fix": "写正位的那一层：允许自己累、先歇着，或留意天边已有的那点亮。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有时刚聊得轻松些，又会踩到一处还没干的地方",
+   "why": "和 rev.other「有时聊得很轻松，有时又绕回旧话题」几乎同一句，两段在关系牌阵里挨着出现。时好时坏这个意思还在 rev.present、rev.future、rev.option。",
+   "fix": "bond 只留收拾院子、进度不一；时好时坏留给 other 或 present 其中一段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一边嫌缓得太慢，一边嫌催得太紧",
+   "why": "和 up.conflict「摩擦常出在什么时候翻篇」是同一个摩擦：两人走出来的快慢不同，正逆位没有分开。",
+   "fix": "逆位改写另一层，如一个认为事情已了、一个还在补救，或后果由谁收拾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每天挪一点也是实实在在的前进",
+   "why": "逆位「慢慢来、从很小的一步开始」撑了十来段：message、advice、support、self、option、gain、body、resources、roots、daily、horizons、community，连着翻像同一句劝慰。",
+   "fix": "留六七段，其余改写 states 里的另几层：后果还在一件件落下来、一次次撞上去、还不肯承认。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你累了，需要一段没人打分、没人催你振作的时间",
+   "why": "正位靠「累、没力气」撑了十来段：past、support、self、other、bond、body、factor、mind、spirit、persona、whole、roots。self / persona / body 遮住位置名分不开。",
+   "fix": "留身体、自我等五六段，其余写触底后的清楚、空出来的地方、天边那点亮。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想往前的你和还想回头的你",
+   "why": "写作说明点名要避开的 whole 骨架「X 的你和 Y 的你」。",
+   "fix": "换成从一个动作或一个情形写起，不并排两个自己。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "english",
+   "severity": "中",
+   "quote": "说过的大话",
+   "why": "中英不符：「大话」是吹牛，带贬义，像在数落；英文是 the promises you made（许下的承诺）。",
+   "fix": "中文改成「许过的诺」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "you're quick to put it on your own account",
+   "why": "on your own account 不是「怪到自己头上」的意思，英文读者会读成「为自己着想」或记账。",
+   "fix": "改成 quick to take the blame for it 一类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "There could be a few relapses into it",
+   "why": "relapse 首先让人想到疾病复发，身体或精神上正难的人读来不好，也碰到不谈疾病的线。",
+   "fix": "改成 You may circle back to it a few times 一类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有个道理你信了很久，这次它没能撑住",
+   "why": "断言读者的信念垮了，没有余地。",
+   "fix": "加「也许」，或写成看法有了缺口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你原本习惯了咬牙撑着，把「还能忍」当成平稳",
+   "why": "把猜测的来路当成事实写，还替读者定了一个「撑不下去的那一刻」。",
+   "fix": "加「可能」，只写状态，不写那一刻。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你又开始查地图、翻课程目录了，手指却停在「报名」上",
+   "why": "编了读者最近的具体举动。",
+   "fix": "改成「也许又想……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "原以为已经了结的事，又有了一点动静",
+   "why": "写成已经发生的事实，没有余地。",
+   "fix": "句中加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "同一件旧事于是一次次谈崩",
+   "why": "和 up.bond「一场吵了很多遍的争执」同一个例子。",
+   "fix": "bond 改写约定走到头，或两人之间安静下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你对外总说「已经没事了」",
+   "why": "同一句「没事了」在 rev.conflict 又出现；rev.conscious 却说「不想为了让人放心就装作没事」，一张牌里说法相反。",
+   "fix": "persona 换一个对外的样子，如话题一碰就转开、动作比从前谨慎。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "后来的事就搭在上面，所以一碰到那里，还是会晃",
+   "why": "跨牌已点名的逆位起源骨架：开头有件事没说清，后来的都建在上面。",
+   "fix": "写最初是什么在推动，如一股不甘心，不收在后来的影响上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "留在你对类似的事格外谨慎的样子里",
+   "why": "定语太长，像从英文翻过来的，要读两遍。",
+   "fix": "拆开说：「如今碰到类似的事，你也许还会格外谨慎」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "in your own voice",
+   "why": "「亲口」译成 in your own voice 不自然，像在说嗓音或文风。",
+   "fix": "改成 tell a few people yourself。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "it can't take overdrawing yet",
+   "why": "overdrawing 单独当名词用在精力上不通顺。",
+   "fix": "改成 it won't stand being overspent yet 或 there isn't enough to overspend。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "也隐隐等着有人把它说出来",
+   "why": "正守着病人或等结果的人读来，像在说自己盼着那句「结束了」",
+   "fix": "换成又想重新开始、又觉得累，不提等人宣布结束",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "从一个不必再惦记它的早晨开始",
+   "why": "丧亲、失恋的人会读成该把人忘掉；「你心里有数，这一页该翻过去了」也替人下判断",
+   "fix": "只写想要一个明确的说法和一个新的早晨",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "在最没劲的时候还留着的那点东西，对你才是真要紧的",
+   "why": "等于说已经失去的不要紧，丧亲的人读来会受伤",
+   "fix": "写什么还能让人抬一下头，不和失去的作比较",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些东西也确实没了。剩下的反倒容易数清",
+   "why": "断言读者有所失去，又把失去说轻",
+   "fix": "加「也许」，只数还用得上的",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "哪些归你，哪些归对方，哪些就留在从前",
+   "why": "正经历关系结束或亲人离世的人读来像在催着分东西，「转变」二字也是跨牌已点名的收尾",
+   "fix": "写一起养成的习惯有些会留下来",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "能挽回是你想要的，再摔一次是你怕的",
+   "why": "失去亲人的人无从挽回，生病的人听到「还有机会」也很重；又落回不肯放手",
+   "fix": "换成既想又怕让人看出自己缓过来了",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你还在为一个已经不成立的目标加班",
+   "why": "替读者判定目标不成立",
+   "fix": "加「也许」，改成不太成立",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有段时间你没怎么露面",
+   "why": "把读者近况当事实写",
+   "fix": "加「也许」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个项目停了，一群人散了",
+   "why": "把周围的事当事实写",
+   "fix": "改成「像」「也许」",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

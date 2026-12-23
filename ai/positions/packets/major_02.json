@@ -1,0 +1,88 @@
+{
+ "id": "major_02",
+ "name": {
+  "zh": "女祭司",
+  "en": "THE HIGH PRIESTESS"
+ },
+ "keywords": {
+  "zh": [
+   "直觉",
+   "隐秘",
+   "潜意识"
+  ],
+  "en": [
+   "Intuition",
+   "Secrets",
+   "Subconscious"
+  ]
+ },
+ "upright": {
+  "zh": "答案不在喧嚣里。安静下来，倾听内心的低语，直觉会为你揭开帷幕。",
+  "en": "The answer isn't in the noise. Be still and listen to the whisper within; intuition will draw back the veil."
+ },
+ "reversed": {
+  "zh": "你在忽视自己的直觉，或有秘密尚未浮出水面。别急着下结论。",
+  "en": "You're ignoring your intuition, or a secret has yet to surface. Don't rush to conclusions."
+ },
+ "advice": {
+  "upright": {
+   "zh": "做决定之前，给自己一段安静的时间。",
+   "en": "Give yourself a stretch of quiet before deciding."
+  },
+  "reversed": {
+   "zh": "别只听外面的声音，也听听自己的。",
+   "en": "Don't only listen to voices outside; listen to your own."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "有些感觉不用说破。留意对方没说出口的部分，也相信你的第一印象。",
+   "work": "信息还不完整，先观察、收集、沉住气。学习和研究类的事情会很顺。"
+  },
+  "reversed": {
+   "love": "隐瞒、猜疑，或者你在压抑真实的感受。说出来会比憋着好。",
+   "work": "忽略了直觉发出的警告，或有内情没被摆上台面。多问一句。"
+  }
+ },
+ "picture": {
+  "zh": "黑白两根石柱之间，奶蛙披紫色斗篷、头戴银色新月冠，坐在哥特石座上抱着古卷；身后挂着石榴纹帷幕，座前有发光的新月和一池映着月光的水。",
+  "en": "Between a black and a white pillar, Naiwa in a purple mantle and silver crescent crown sits on a gothic stone throne holding a scroll; a pomegranate tapestry hangs behind, a glowing crescent rests before the seat above a moonlit pool."
+ },
+ "symbols_zh": [
+  "左黑柱刻新月，右白柱刻太阳，都缠着金色藤纹",
+  "怀抱一卷画着星盘与月相的古卷",
+  "身后紫红帷幕上绣着裂开的石榴",
+  "座基前一弯发光的银色新月",
+  "头戴镶紫宝石的银色新月头冠",
+  "座前一池水，漂着睡莲叶，倒映月光",
+  "披着绣金纹的深紫色长斗篷",
+  "两侧开着白百合与紫黑玫瑰",
+  "身后哥特尖窗外是满月和尖塔"
+ ],
+ "light": {
+  "zh": [
+   "直觉",
+   "洞察"
+  ],
+  "en": [
+   "Intuition",
+   "Insight"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "封闭",
+   "神秘化"
+  ],
+  "en": [
+   "Closing off",
+   "Mystification"
+  ]
+ },
+ "states": {
+  "lack": "只信摆在明处的信息，忽略细微的感受与迹象，答案出现了也认不出来。",
+  "balance": "安静地观察，允许未知暂时保持未知，到合适的时候才把看到的说出口。",
+  "excess": "把一切都藏在帷幕之后，话越说越少、越说越玄，让人无从靠近。",
+  "blocked": "隐约察觉到了什么，却缺少安静的空间或可以信任的对象，感受无法成形。"
+ }
+}

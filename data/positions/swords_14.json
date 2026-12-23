@@ -1,0 +1,311 @@
+{
+ "card": "swords_14",
+ "up": {
+  "message": {
+   "zh": "有件事正等着一个明确的说法。留意大家在哪个问题上反复绕圈，热心的意见已经够多了，缺的往往是一条讲得清的标准。",
+   "en": "Something is waiting for a definite answer. Notice which question everyone keeps circling; there's no shortage of eager opinions, and what's missing is often one clear standard."
+  },
+  "past": {
+   "zh": "从前遇事，你也许总先把心情放到一边，把该定的定下来。放到一边的那些，当时说好回头再看，事情一件接一件，有的可能至今还在原处。",
+   "en": "In the past you may have set your feelings aside each time and decided what had to be decided. You meant to come back to them, but one matter followed another, and a few may still be lying where you left them."
+  },
+  "present": {
+   "zh": "你坐在要拿主意的位置上，别人说完了，都看着你。几方的理由都有道理，你得找出一条对谁都讲得通的，再把为什么也交代清楚。",
+   "en": "You're in the seat where decisions get made; the others have finished and are looking at you. Each side has a point, and you need a line that holds for all of them, along with a clear account of why."
+  },
+  "future": {
+   "zh": "事情可能会渐渐有章法：谁负责什么、按什么标准来，都落到纸上。头几次照章办事，大家也许嫌麻烦，等碰上一件扯不清的事，那张纸才显出用处。",
+   "en": "Things may gradually take on some order, with who does what and by which standard put down on paper. People might find it a nuisance the first few times, until a tangled case comes along and the paper could prove its use."
+  },
+  "obstacle": {
+   "zh": "你要等证据齐全、条条说得通才肯动，有些事偏偏给不出这样的证明。原则像那把剑一样竖得笔直，机会却在台阶下面等得有点久了。",
+   "en": "You won't move until the evidence is complete, and some matters can never supply it. Your principles stand as straight as that sword, while the opportunity has been waiting rather a long time at the foot of the steps."
+  },
+  "advice": {
+   "zh": "先写下你做这个决定的三条标准，再拿眼前的选项一条条去对。写的时候先别看选项，免得标准跟着喜好走。",
+   "en": "Write down three standards for this decision, then hold each option up against them. Don't look at the options while you write, or your preferences may end up setting the standards."
+  },
+  "support": {
+   "zh": "你能在一片吵嚷里保持公平，这是别人肯听你说话的原因。每一边都问过再下结论，哪怕结果不如人意，也少有人觉得你偏心。",
+   "en": "You can stay fair in the middle of an uproar, and that's why people listen to you. You ask every side before concluding, so even those who dislike the outcome rarely think you played favourites."
+  },
+  "hidden": {
+   "zh": "你下判断之前，也许已经被次序影响了：先听到谁的，谁讲得更顺，谁的材料更整齐。想公平的心是真的，这些小地方可能也在悄悄加码。",
+   "en": "Your judgement may already have been shaped by order: whose account you heard first, who spoke more smoothly, whose papers were neater. Your wish to be fair is real, and these small things could still be adding weight."
+  },
+  "conscious": {
+   "zh": "你在追求一个站得住脚的决定，换了谁来看都挑不出偏心。你也清楚自己要负这个责，所以宁可慢一点，把理由理顺。",
+   "en": "You're after a decision that holds up, one in which nobody could find a bias. You know the responsibility is yours, so you'd rather take longer and get the reasoning straight."
+  },
+  "self": {
+   "zh": "你把自己当作该稳住局面的人，话要算数，事要有交代。有异议，你愿意坐下来听理由；让你没办法的是脸色和沉默，你看不出该改哪一条。",
+   "en": "You think of yourself as the one who keeps things steady, whose word counts and who sees matters through. Give you an objection with reasons and you'll sit down to hear it; sulks and silence defeat you, since they don't say what to change."
+  },
+  "other": {
+   "zh": "你眼里的这个人稳重、讲原则，答应的事有准数，情绪却很少露在脸上。你也许已经学会从别处去读：哪件事排在前面，哪句话一直记着。",
+   "en": "You see someone steady and principled, whose promises can be counted on and whose feelings rarely show. Perhaps you've learned to read them elsewhere: in what gets done first, and which remark is still remembered."
+  },
+  "bond": {
+   "zh": "在你看来，你们之间讲的是公道：谁多担了一回，下回就换过来，不用谁开口提醒。这样很省心，偶尔也可以不算，只为了高兴。",
+   "en": "As you see it, fairness is what holds between you: whoever carried more last time carries less the next, with no reminders needed. It saves a lot of trouble, and now and then you could stop counting purely for the fun of it."
+  },
+  "environment": {
+   "zh": "你身处的地方照章办事，流程、合同、审批样样都有。它不太讲情面，好处是标准写在明处，你知道该准备什么。",
+   "en": "You're in a place that goes by the book, with its procedures, contracts and approvals. It makes few allowances for anyone, but the standards are in plain view and you know what to prepare."
+  },
+  "hopes": {
+   "zh": "你想让每个人都觉得公道，心里也清楚，公道的决定常常两边都不太满意。最怕的是和你要好的那个人，也跟着转过脸去。",
+   "en": "You want everyone to feel it was fair, and you know that fair decisions often leave both sides a little dissatisfied. What you dread most is a good friend being among those who turn away."
+  },
+  "option": {
+   "zh": "可能常有人带着两种说法来找你，等你给一句公道话。理由要讲得明白，自己也得照着做，一时兴起的事，多半要先过一遍脑子。",
+   "en": "People might often bring you two versions of a story and wait for a fair word. You'd need to explain your reasons and live by them yourself, and passing whims may have to clear your better judgement first."
+  },
+  "factor": {
+   "zh": "这个决定有可能变成惯例，下回碰到同样的情形，别人会照着来要求你。一次的方便和长久的一致，各有各的分量。",
+   "en": "This decision may become a precedent, and the next time the same situation arises, people could hold you to it. Convenience now and consistency later each carry their own weight."
+  },
+  "gain": {
+   "zh": "一个经得起追问的结果，可能比一个人人叫好的结果更让你安心。理由写得明明白白，日后谁翻出来看，也许都挑不出偏心。",
+   "en": "A result that stands up to questions might sit better with you than one that everyone cheers. With the reasons set down plainly, anyone who looks back at it later may find no favouritism in it."
+  },
+  "cost": {
+   "zh": "拿主意的人很难让人人喜欢。你可能得先把私心放在一边，对亲近的人也说同样的「不行」，到了夜里再独自琢磨判得对不对。",
+   "en": "Whoever decides can hardly be liked by all. You may have to set your own wishes aside, give the people closest to you the same “no,” and lie awake wondering whether you judged it well."
+  },
+  "common": {
+   "zh": "碰到难题，你们也许都会先拿张纸，把知道的和不知道的分开写。结论可以不同，理由得说得出来，这条规矩两个人都认。",
+   "en": "Faced with a problem, you may both reach for a sheet of paper and write what's known apart from what isn't. The conclusions can differ as long as there are reasons for them, and that's a rule you both accept."
+  },
+  "conflict": {
+   "zh": "一个拿原则说话，一个拿情况说话，两边都有理。表面争的是这件事该怎么办，底下争的是往后由谁来定。",
+   "en": "One argues from principle and the other from circumstance, and both have a point. On the surface it's about how to handle this case; underneath, it's about who gets to decide from now on."
+  },
+  "communication": {
+   "zh": "两边说法不一样的时候，让每一边都讲同样长的时间，别只听声音大的。听完先列出双方都认的部分，剩下要断的，往往没有想的那么多。",
+   "en": "When there are two versions of a story, give each side the same number of minutes, and don't listen only to the louder one. Then list what both agree on; what's left to decide is often less than you'd thought."
+  },
+  "body": {
+   "zh": "固定的作息很适合你，几点起、几点歇，定下来反而轻松。只是端坐得太稳，累了也看不出来，常常要到站起身的那一下，你自己才知道。",
+   "en": "Fixed hours suit you; once waking and resting times are settled, you feel lighter for it. But you sit so steadily that tiredness doesn't show, and often you only find out yourself on standing up."
+  },
+  "mind": {
+   "zh": "你在心里画一张大图，先后、轻重、谁受影响，一格格摆好。想得周全是长处，只是图越画越大，当场能定的小事也跟着排起了队。",
+   "en": "You're drawing a large plan in your head, with order, priority and everyone affected set out square by square. Thoroughness is a strength, but as the plan grows, small things you could settle on the spot are queuing up too."
+  },
+  "spirit": {
+   "zh": "你愿意相信，世上有些尺子不看人下菜碟，量生人、量朋友、量自己，都是一样的长短。哪怕量到自己短了一截，你也认。",
+   "en": "You like to believe that some measures don't change with who is being measured: strangers, friends, yourself, all by the same length. Even when it's you who comes up short, you accept the reading."
+  },
+  "persona": {
+   "zh": "你总是最后一个发言，短短两句，做记录的人正好写满一行。这两句之前，你已经把每个人的话都在心里排过一遍次序。",
+   "en": "You always speak last, two short sentences that fill exactly one line of the minutes. Before those two, you've already put everyone else's points in order in your head."
+  },
+  "shadow": {
+   "zh": "大家都当你冷静公正，你便不太好意思说自己也有偏爱。你也许偏心过，又替它补了不少道理，承认这一点，判断反而会更准。",
+   "en": "Everyone takes you for calm and impartial, so it's awkward to admit you have favourites. Perhaps you've leaned one way and supplied the reasons afterwards; owning up to it would only sharpen your judgement."
+  },
+  "whole": {
+   "zh": "那张王座是硬石头做的，上面却雕着蝴蝶和弯月。你也是这样，讲规矩的骨架中间，一直给轻的、会变的东西留着位置。",
+   "en": "That throne is made of hard stone, and butterflies and crescent moons are carved into it. You're built the same way: in a frame of rules, there has always been a place for what is light and changeable."
+  },
+  "origin": {
+   "zh": "这件事大概立在几条写得明白的原则上，先有尺子，后有事情。做法可以换，参与的人也可以换，尺子还是那一把，它就不算走样。",
+   "en": "This probably stands on a few clearly written principles; the ruler came first and the work after. Methods can change and so can the people involved, and as long as the ruler is the same one, it hasn't lost its shape."
+  },
+  "disturbance": {
+   "zh": "一个必须表态的时刻打断了原来的平稳，可能是一份要签的文件，也可能是有人来请你评理。从那时起，含糊着过就行不通了。",
+   "en": "The calm was broken by a moment that demanded a position, perhaps a paper to sign, perhaps someone asking you to settle a dispute. After that, staying vague was no longer possible."
+  },
+  "gravity": {
+   "zh": "两个人争起来，迟早有谁会回头问你怎么看，你就又被拉回了桌边。本来可以不管，可听到有一处不公道，你就走不了了。",
+   "en": "When two people argue, sooner or later one of them turns to ask what you think, and you're drawn back to the table. You could stay out of it, but once you hear something unfair you can't leave."
+  },
+  "resources": {
+   "zh": "分东西的时候，大家愿意让你来分。你先讲规则再动手，谁多谁少都说得出理由；轮到自己那一份，也照同一条规矩拿，不多取。",
+   "en": "When something has to be divided, people are glad to let you do it. You state the rule before you begin and can account for every larger or smaller share, and your own portion goes by the same rule."
+  },
+  "roots": {
+   "zh": "家里若有几条大家都认的规矩，你就能安下心来：东西放回原处，有事提前说。它们像王座两旁的柏树，笔直地守在那里，不用多话。",
+   "en": "A few house rules that everyone accepts put you at ease: things go back where they belong, plans get mentioned ahead of time. They're like the cypresses beside the throne, standing guard without fuss."
+  },
+  "joy": {
+   "zh": "你会为一套漂亮的规则着迷：自己设计一个桌游，给故事里的王国编一部法典。喜欢上一个人时，你说得少，记得清，答应过的都算数。",
+   "en": "A handsome set of rules can enchant you: designing your own board game, writing a legal code for a kingdom in a story. When you like someone, you say little, remember everything, and keep each promise."
+  },
+  "daily": {
+   "zh": "你的一天是排好的：先办最要紧的，再回消息，桌上的单据按日期叠着。别人爱找你确认，因为你给的答复很少改口。",
+   "en": "Your day has its order: the most important thing first, then messages, with papers stacked by date. People like to check things with you because your answers rarely change."
+  },
+  "shared": {
+   "zh": "两个人意见不合时，你习惯站到中间去评理，哪怕其中一个就是你自己。亲近的人有时可能只想知道你心里怎么想，公道可以晚一点再讲。",
+   "en": "When the two of you disagree, you tend to step into the middle and judge the case, even though one of the parties is you. Someone close may sometimes just want to know how you feel; fairness can come a little later."
+  },
+  "horizons": {
+   "zh": "你想找到放在哪里都讲得通的道理，所以专挑例外来读：别国的判例，古代的悬案，吵了几百年还没定论的题目。",
+   "en": "You're looking for principles that hold wherever you put them, so you read the exceptions on purpose: rulings from other countries, unsolved cases from long ago, questions people have argued over for centuries without settling."
+  },
+  "calling": {
+   "zh": "你想坐的是这样一个位置：两边都有理的时候，大家会看过来。听得完两头的话，也下得了判断，之后的结果由自己担着。",
+   "en": "The seat you want is the one people look towards when both sides have a point. You'd hear each of them out, manage to give a judgement, and answer for whatever follows."
+  },
+  "community": {
+   "zh": "一群人里，你也许常管着那些没人爱管的事：看时间，分活儿，最后收尾。大家服你，多半因为规矩到了你自己头上，也一样算数。",
+   "en": "In a group you may often look after what nobody else wants to: keeping time, dividing the work, closing up. People accept it from you, most likely because the rules count just as much when they land on you."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "你讲赢了，却没人接话，这样的时刻值得停一停。屋子安静下来，可能是大家同意，也可能是有人觉得说了也没用。",
+   "en": "When you've won the point and nobody answers, it's worth pausing there. The quiet could mean agreement, or it could mean someone has decided there's no use in speaking."
+  },
+  "past": {
+   "zh": "从前也许有些事是靠讲理赢下来的，赢得很干净，也有点冷。当时谁对谁错可能已经没人再提，那点冷清或许还没完全散。",
+   "en": "Some things back then may have been won by argument, cleanly and a little coldly. Perhaps nobody mentions who was right any more, though a trace of that chill might linger."
+  },
+  "present": {
+   "zh": "眼下规矩多，商量少，决定总像是已经做好了才拿出来。也许你就是定规矩的那个，也许你在照着做，两种都不太舒服。",
+   "en": "Right now there are many rules and little discussion, and decisions seem to arrive already made. You may be the one making them or the one following; neither is very comfortable."
+  },
+  "future": {
+   "zh": "照这样硬推，表面上可能一切照办，底下的意见会慢慢攒起来。若有人肯先问一句「你们怎么看」，局面或许会松动。",
+   "en": "If things keep being pushed through, people may comply on the surface while objections pile up below. Should someone be willing to ask “what do you all think” first, the situation might loosen."
+  },
+  "obstacle": {
+   "zh": "道理都在你这边，事情却推不动，因为你把「讲通了」当成了「人愿意了」。越是没人响应，你越要再讲一遍，声音还高了些。",
+   "en": "The argument is on your side and still nothing moves, because you've taken “it makes sense” to mean “they're willing.” The less response you get, the more you repeat it, a little louder each time."
+  },
+  "advice": {
+   "zh": "找一个会受这决定影响的人，请人家先说五分钟，你只记不驳。听完以后，挑出说得对的一处，写进方案里。",
+   "en": "Find someone this decision affects and ask them to talk for five minutes while you take notes and don't rebut. Afterwards, pick one thing they got right and work it into the plan."
+  },
+  "support": {
+   "zh": "一件事卡在哪个环节、该由谁点头，你心里有一张图。平时照着它把关，这回照着它替人开门，也一样走得通。",
+   "en": "You carry a map of where a thing gets stuck and whose nod it needs. Usually you go by it to guard the gate; this time, use it to let someone through, and it works just as well."
+  },
+  "hidden": {
+   "zh": "管得那么紧，背后可能是怕乱。也许你心里觉得，只要松一次手，后面就全收不住，这个假设一直没有人去试过。",
+   "en": "Behind such tight control there may be a fear of disorder. Perhaps you feel that if you let go once, nothing could be gathered in again, and no one has ever tested whether that's so."
+  },
+  "conscious": {
+   "zh": "你要的是效率，不想再一遍遍解释。照你的意思，方案已经够好了，照做就行，再讨论下去只会把它拖垮。",
+   "en": "You want efficiency and you're tired of explaining. As far as you're concerned the plan is good enough, people should simply follow it, and more discussion would only drag it down."
+  },
+  "self": {
+   "zh": "你觉得自己非对不可，错一次，说话就不灵了。这样撑着很累；也许你早就想收回某一句，只差一个不丢脸的收法。",
+   "en": "You feel you have to be right, as though one mistake would cost you your authority. It's tiring to keep up. Perhaps there's a sentence you've long wanted to take back, and all that's missing is a way to do it without losing face."
+  },
+  "other": {
+   "zh": "这个人给你的印象是强硬的，凡事有一套说法，你还没开口就像输了半截。你觉得自己在被评判，很难分清那是规矩还是脾气。",
+   "en": "This person strikes you as hard and ready with an argument for everything, so you feel half beaten before you speak. You feel judged, and it's difficult to tell whether that's principle or temper."
+  },
+  "bond": {
+   "zh": "连约在几点、谁记错了话，都要分个对错，像开着一间小小的法庭。道理是讲清了，心里的不高兴还搁在那儿，没有人来受理。",
+   "en": "Even what time you'd agreed to meet, or who misremembered a remark, has to be ruled on, as if you ran a small courtroom. The reasoning gets cleared up, and the bad mood is left there with nobody to hear the case."
+  },
+  "environment": {
+   "zh": "你像站在王座的台阶下听吩咐，上面一句话，下面忙半天。道理好像总在说话的人那一边，你的难处要被听见，往往得先换成那边的词。",
+   "en": "It's like standing below the steps of a throne awaiting orders: one word from above, half a day's work below. Reason always seems to be on the speaker's side, and your difficulties often have to be put in their terms to be heard."
+  },
+  "hopes": {
+   "zh": "一直竖握着那把剑，你不肯松手，担心一放下就没人把你当回事。可累极了的时候，你又巴不得有谁能接过去，不必问你就办妥。",
+   "en": "You keep that sword upright and won't let go, worried that without it no one would take you seriously. Yet when you're worn out, you'd love somebody to take it from you and settle things without asking."
+  },
+  "option": {
+   "zh": "谁说了算，可能每天都要争上一遍。你也许一会儿压着别人，一会儿被条条框框压着，肩膀总是端着，要等人都散了才放得下来。",
+   "en": "Who has the final say might be fought over daily. You may press on others one moment and be pressed by the rules the next, your shoulders held stiff until everyone has gone home."
+  },
+  "factor": {
+   "zh": "如果这个决定还会落到别人身上，他们的看法你究竟知道多少，也该掂一掂。其中一些可能是亲耳听到的，另一些也许只是你替他们想的。",
+   "en": "If this decision touches anyone besides you, how much you know of their view belongs in the balance. Some of it you may have heard from them directly, and some you may only have assumed on their behalf."
+  },
+  "gain": {
+   "zh": "跟一堆条条框框硬碰过，也许才看得出哪条经得起问，哪条只是图省事。一个早就转不动的老办法，可能因此有了被改掉的由头。",
+   "en": "After knocking against a pile of rules, you might see which ones stand up to questions and which exist only for convenience. An old arrangement that hasn't worked in ages could finally have a reason to be changed."
+  },
+  "cost": {
+   "zh": "事情可能办成了，人心却落在后面。你得到的是照做，少掉的是主动，往后有人发现问题，也许只会等你自己看见。",
+   "en": "The thing may get done and leave people's goodwill behind. You'd have compliance and less initiative; when someone spots a problem later, they may just wait for you to notice it yourself."
+  },
+  "common": {
+   "zh": "你们也许都不爱认输，认定的理很难改口，连道歉都像在陈述事实。这一点要是两个人都看得见，僵住的时候，说不定还能一起笑一下。",
+   "en": "You may both dislike giving in and hold hard to your own reasoning, so that even an apology sounds like a statement of fact. If you can both see that, there might be room for a laugh in the middle of a standoff."
+  },
+  "conflict": {
+   "zh": "争执的时候，「按规矩来」这句话很容易被拿来收场。场面是压住了，可那条规矩本身合不合适，两个人也许还没谈过。",
+   "en": "When you argue, “those are the rules” is an easy way to end it. The scene settles down, but whether the rule itself is a fair one may be something the two of you haven't discussed."
+  },
+  "communication": {
+   "zh": "把「按道理你应该」收起来，直接说你担心什么。别人说完理由之前，先别在心里打分，也不急着替人总结。",
+   "en": "Put away “by rights you ought to” and say plainly what worries you. Until the other person has finished giving their reasons, hold off on scoring them in your head or summing up on their behalf."
+  },
+  "body": {
+   "zh": "你拿纪律管身体，困了要撑，饿了要等，休息也得做完事才批准。它不是你的下属，偶尔由它来定几点收工，你会轻松不少。",
+   "en": "You run your body by discipline: stay up when sleepy, wait when hungry, and approve rest only once the work is done. It isn't your subordinate, and letting it name the finishing hour now and then would be a relief."
+  },
+  "mind": {
+   "zh": "你的脑子已经下了结论，现在只在搜集支持它的理由。碰到对不上的事实，就归到「例外」里，那一栏近来越写越长。",
+   "en": "Your mind has already reached its verdict and is now only gathering support. Facts that don't fit go under “exceptions,” and that column has been getting longer lately."
+  },
+  "spirit": {
+   "zh": "你一向信奉的原则，近来喊起来有些空。规矩本来是为了护着人的，想起最初要护的是谁，它才重新有分量。",
+   "en": "Principles you've always held sound a little hollow lately. Rules were meant to protect people, and they regain their weight when you remember who it was they were first meant to protect."
+  },
+  "persona": {
+   "zh": "你开口就像在宣布，语气不留缝，事情才起头就已经定了调。也许你只想显得可靠，话传出去却像是「不必多说」。",
+   "en": "You speak as if making an announcement, with no gap in the tone, and a thing is settled before it has begun. Perhaps you only want to seem dependable, but it comes across as “no further comments.”"
+  },
+  "shadow": {
+   "zh": "有人在你面前掉眼泪时，你可能会先讲道理，因为不知道手该往哪儿放。那份笨拙，你大概宁可别人当成冷静。",
+   "en": "When someone cries in front of you, you may reach for an argument first, because you don't know what to do with your hands. You'd probably rather they took that clumsiness for composure."
+  },
+  "whole": {
+   "zh": "你也有拿不准的时候。有些话后来改了口，有些事凭当时知道的，只能那样定。肯承认这一点的人，说话不会因此变轻，剑在这样的手里反倒让人放心。",
+   "en": "You're not always certain either. Some things you've gone back and changed; others could only be decided that way, with what you knew then. Admitting it doesn't make your word count for less. People feel safer when the sword is in that kind of hand."
+  },
+  "origin": {
+   "zh": "起头的时候，话语权可能就没有摆平，一方定，一方跟，久了便当成理所当然。跟的那方未必服气，也许当时没法说，也许说了没被当回事。",
+   "en": "From the outset the say may not have been evenly shared: one side decided, the other followed, and in time it seemed natural. The one following wasn't necessarily convinced; perhaps it couldn't be said then, or was said and not taken seriously."
+  },
+  "disturbance": {
+   "zh": "可能是一条没商量过的新规矩，贴出来的时候字写得很大。照办的人还是照办，只是私下里开始有人问一句凭什么，问的人也可能就是你。",
+   "en": "It may have been a new rule nobody had discussed, posted in very large letters. People went on complying, but in private someone began to ask on what grounds, and that someone could have been you."
+  },
+  "gravity": {
+   "zh": "拽着你的，是「这样不公平」的念头：你看得出该怎么办，可能又不在能拍板的位置上。劲没处使，就容易在小事上较真。",
+   "en": "What pulls at you is the thought that this isn't fair: you can see what ought to be done, and you may not be in a position to decide it. With nowhere to go, that force tends to come out over small things."
+  },
+  "resources": {
+   "zh": "你可能把自己的钱和东西管得太死，每一笔都要有理由，想买个没用的小玩意，也得先说服自己。账目很清楚，只是没有一栏留给高兴。",
+   "en": "You may run your own money and belongings too strictly, with a reason required for every expense, so that even a useless little trinket has to be argued for. The accounts are in perfect order, with no column for pleasure."
+  },
+  "roots": {
+   "zh": "屋里要是连小事都得分出对错，输的那个也就不爱出房门了。鞋放歪了、菜咸了这一类，糊涂一点反而坐得近，真伤了人的事，才值得认真说清。",
+   "en": "If right and wrong get settled over every little thing at home, whoever loses stops coming out of their room. Crooked shoes or a salty dish can be left vague and everyone sits nearer; it's what really hurt someone that deserves to be talked through."
+  },
+  "joy": {
+   "zh": "聊一部电影，你能把对方驳得没话说，然后发现只剩自己还在兴头上。和喜欢的人在一起，道理赢了不算什么，笑到一块去才算。",
+   "en": "Talking about a film, you can argue the other person into silence, then notice you're the only one still enjoying it. With someone you like, winning the point counts for little; ending up laughing at the same thing counts."
+  },
+  "daily": {
+   "zh": "日常的小事都要合你的规矩，连毛巾怎么叠也要改，你忙得抬不起头，想搭手的人却插不进来。也有反过来的时候，规矩定得太细，你先懒得照办了。",
+   "en": "Every small thing has to follow your rules, down to how a towel is folded, so you never look up, and anyone who'd like to help can't find a way in. Or it's the reverse, and the rules are so detailed that you're the first to stop keeping them."
+  },
+  "shared": {
+   "zh": "共有的东西全由一个人说了算，另一个人就成了借住的。想再亲近一些，得先让出一块真正不过问的地方，哪怕只是一个抽屉。",
+   "en": "When one person has the say over everything shared, the other becomes a lodger. To grow closer, some space has to be given up with no questions asked, even if it's a single drawer."
+  },
+  "horizons": {
+   "zh": "你容易把自己那套道理当成到处通用的。换个地方，人家排队、议事、待客的规矩全不一样，日子也过得好好的，这很值得去看看。",
+   "en": "You tend to assume your logic applies everywhere. Somewhere else, people queue, debate and receive guests by quite different rules and live perfectly well, and that's worth going to see."
+  },
+  "calling": {
+   "zh": "头衔能让人听话，换不来人愿意跟着你干。你想成为的那个样子里，也许还少画了一笔：跟着你的人，也在长本事。",
+   "en": "A title can make people obey, but it can't make them want to work with you. The picture of who you'd like to become may be missing one stroke: the people beside you getting better at what they do."
+  },
+  "community": {
+   "zh": "朋友间约一件事，也许今天这样定，明天又那样改，最后没人记得原来是怎么说的。你想要的可能很简单：有句话说了就算数。",
+   "en": "Plans among your friends may be settled one way today and another way tomorrow, until nobody remembers what was first agreed. What you'd like could be quite simple: for somebody's word to stick."
+  }
+ }
+}

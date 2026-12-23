@@ -1,0 +1,89 @@
+{
+ "id": "major_05",
+ "name": {
+  "zh": "教皇",
+  "en": "THE HIEROPHANT"
+ },
+ "keywords": {
+  "zh": [
+   "传统",
+   "仪式",
+   "教导"
+  ],
+  "en": [
+   "Tradition",
+   "Ritual",
+   "Teaching"
+  ]
+ },
+ "upright": {
+  "zh": "向经验与传统求教。导师、制度或信仰能为你提供可靠的指引。",
+  "en": "Seek guidance from experience and tradition. A mentor, an institution or a faith can show you a reliable path."
+ },
+ "reversed": {
+  "zh": "旧规矩不再适用。是时候质疑教条，走出属于自己的路。",
+  "en": "The old rules no longer fit. Time to question dogma and walk your own road."
+ },
+ "advice": {
+  "upright": {
+   "zh": "找一个比你走得更远的人，问问路。",
+   "en": "Find someone who's walked further than you, and ask the way."
+  },
+  "reversed": {
+   "zh": "尊重传统，但别让它替你做决定。",
+   "en": "Respect tradition, but don't let it decide for you."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "适合认真、传统、被家人祝福的关系。见家长、定下约定都顺利。",
+   "work": "向前辈请教、走正规流程、考证进修都有帮助。别急着另辟蹊径。"
+  },
+  "reversed": {
+   "love": "被外界的期待绑住，或者两个人对「应该怎样」的看法不一样。",
+   "work": "墨守成规让你憋屈。旧方法不灵了，可以试试自己的方式。"
+  }
+ },
+ "picture": {
+  "zh": "哥特大教堂彩窗前，奶蛙戴三重冠、披深红绣金祭袍坐在石座上，举手祝福、手持三重十字杖；座前交叉两把金钥匙，两位戴兜帽的侍者跪在两侧。",
+  "en": "Before cathedral stained glass, Naiwa in a triple tiara and crimson gold-embroidered vestments sits on a stone throne, hand raised in blessing and holding a triple-cross staff; two golden keys cross before it and two hooded acolytes kneel at the sides."
+ },
+ "symbols_zh": [
+  "一只手竖起两指做祝福手势",
+  "座前台阶上交叉放着两把金钥匙",
+  "两位披米白兜帽袍、红色十字圣带的侍者低头跪着",
+  "戴着顶有十字的三重教冠",
+  "另一只手握金色三重十字杖",
+  "深红丝绒祭袍，圣带上绣金十字",
+  "两侧石柱壁龛里立着圣像",
+  "左侧金色香炉冒出缕缕烟雾",
+  "身后是紫红色哥特彩窗",
+  "两侧烛台点着蜡烛，座前铺着红地毯"
+ ],
+ "light": {
+  "zh": [
+   "教育",
+   "信念"
+  ],
+  "en": [
+   "Teaching",
+   "Conviction"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "教条",
+   "盲从"
+  ],
+  "en": [
+   "Dogma",
+   "Blind obedience"
+  ]
+ },
+ "states": {
+  "lack": "经验无人传下，也无处可学，每个人都从零开始摸索，共同的意义渐渐散了。",
+  "balance": "把可靠的经验和价值传给后来的人，同时留出提问和修正的余地。",
+  "excess": "规矩被当成不可动的真理，只求照做、不许发问，传承变成了服从。",
+  "blocked": "有值得传递的东西，却找不到愿意倾听的人，或没有可以依托的场合。"
+ }
+}

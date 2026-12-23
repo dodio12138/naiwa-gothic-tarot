@@ -1,0 +1,165 @@
+{
+ "card": "major_14",
+ "issues": [
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "起因可能只是一时兴起的一个决定。",
+   "why": "亲人病倒、出事、突然失业的人，「加塞的事」就是那件事，后半句会读成「是你一时冲动惹的」。",
+   "zh": "也许有件谁也没料到的事打乱了次序。一处改了，处处跟着改，原先调好的分量都不作数了，你到现在可能还在追。",
+   "en": "Something nobody had allowed for may have upset the order of things. One change led to another, the old proportions no longer hold, and you may still be trying to catch up.",
+   "resolution": "fixed",
+   "note": "成立。「加塞」对亲人出事的人太轻佻，一并换掉。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "手头紧就多出点力，忙起来就花钱请人。几样东西在你这里倒来倒去，很少有哪一样见底。",
+   "why": "欠债、失业的人正见底，「花钱请人」「很少见底」都不是他们的事实。",
+   "zh": "钱、时间和力气，你会换着用：这一样紧了，就从另一样里匀一点。也有样样都紧的时候，那就先顾最要紧的，别的慢慢补。",
+   "en": "You trade between money, time and effort: when one is short, you spare a little from another. There are also times when everything is short; then the most pressing thing comes first and the rest is filled in slowly.",
+   "resolution": "fixed",
+   "note": "成立。只把后半句理顺。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "花钱上你容易两头跑，省了一个月，一个晚上又全补回来。",
+   "why": "手头紧、欠债的人会读成「是你自己乱花」，而且当成事实说。",
+   "zh": "手头也许紧一阵松一阵，紧得久了，就特别想好好花一回。你想要的可能是那种宽裕的感觉，一顿热饭、一个不用赶的下午，也能给一点。",
+   "en": "Money may be tight for a while, then loose, and after a long tight spell you badly want to spend freely. What you're after may be a feeling of plenty; a hot meal or an unhurried afternoon can give you some.",
+   "resolution": "fixed",
+   "note": "成立。「钱上头」改成「手头」。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也留意那个总被挪到下回的人或事。",
+   "why": "刚失去亲人的人，最疼的常是「总说下次去看他」。去掉「人」，把它引回到用户自己。",
+   "zh": "哪一头太满，哪一头空着，不容易一眼看出来。留意那份只出不进的心意，也留意那件总被挪到下回的事，它说不定是你自己的。",
+   "en": "It isn't easy to see at a glance which side is overfull and which stands empty. Notice the kindness that only ever goes out, and the thing that keeps being moved to next time; it may be something of your own.",
+   "resolution": "fixed",
+   "note": "成立。末句英文说清是「你自己的事」。"
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "饭吃到八分……它很容易被当成还不够。",
+   "why": "正在节食、和吃饭较劲的人会读成「没吃饱才是刚刚好，觉得不够是错觉」。换成倒茶，意思不变。",
+   "zh": "话说到七分，茶斟到八分，工作停在还有余力的地方。这种「刚刚好」并不显眼，值得留意，因为它很容易被当成还不够。",
+   "en": "Words that stop in good time, a teacup not quite full, work set down while you still have something left. That point of “just right” is unremarkable and worth noticing, because it's so easily mistaken for not quite enough.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "急不得，也没有人在催，日子不快不慢，吃饭睡觉都还在点上。",
+   "why": "一边陪护一边上班、被催债、刚失去亲人的人，吃睡早乱了，这句等于没看见他们。",
+   "zh": "你正同时照看两件要紧的事，像把水从一只杯慢慢倒进另一只。这样的事急不得，每天只匀过去一点，也算在往前。",
+   "en": "You're looking after two important things at once, as if pouring water slowly from one cup into another. It can't be hurried, and moving just a little across each day still counts as getting on.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "挑一件做得过了头的事，减掉两成",
+   "why": "没说是哪类事，正在吃药或控制饮食的人可能套到药量、饭量上（英文 cut it by a fifth 更像减量）。限定成占时间的事。",
+   "zh": "挑一件占时间太多的事，比如刷手机，或者没必要的加班，减掉两成，把省下的时间给一直晾在旁边的那件。先照这个比例过一个星期。",
+   "en": "Choose something that eats up your hours, such as scrolling on your phone or needless overtime, trim it by a fifth, and give the time to whatever has been left on the side. Live with that ratio for a week.",
+   "resolution": "fixed",
+   "note": "成立。英文补 on your phone。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "高兴时一起熬夜，累了又一起不想说话。",
+   "why": "和 rev.conflict「兴头上什么都答应，累了又什么都想推」是同一个「高兴时满、累了就空」，连着翻会觉得说了两遍。这里只留「都不会喊停」。",
+   "zh": "你们可能都不太会说「够了」：东西买多了一起往柜子里塞，周末排满了一起硬扛。步调倒是一致，只是谁也不习惯先喊停。",
+   "en": "Neither of you may be much good at saying “enough”: you buy too much and cram it into the cupboard together, overbook the weekend and tough it out together. You do move at the same pace; it's just that neither is used to calling a halt.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "平时舍不得的，到时候说不定松手就松了 / easy to put down",
+   "why": "丧亲、刚分手的人会读成「该放下的松手就好」。限定成推不掉的差事。",
+   "zh": "跑得太满，也可能逼出一个好问题：哪桩差事减掉了，日子照样过得去。答案也许让你意外，一直以为推不掉的，说不定一推也就推了。",
+   "en": "Running too full could force a good question: which of these jobs could go without life falling apart. The answer might surprise you, and one you thought you couldn't refuse may turn out easy to hand back.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "全查清单外，写回时加改。"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "flavor",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "日子平稳，是你一直想要的。只是太稳的时候你会闷，想往里加点味道；手刚伸出去，又担心一重就把这碗水弄洒了。",
+   "en": "A steady life is what you've always wanted. When it gets too even, though, you grow bored and want to add some flavour; then, with your hand already out, you worry that one heavy move might spill the bowl.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "flavor",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "走这条路，也许能让两样从前搭不到一起的东西合成一样新的，比如一种只有你会用的做法。它可能出得慢，味道却是你自己的。",
+   "en": "This path might let two things that never used to go together turn into something new, perhaps a way of working that only you have. It could be slow to come, but the flavour would be your own.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "flavor",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "你容易把喜欢的东西一次用到底：新歌听到腻，新游戏玩到不想再打开。快乐也占地方，每回留一小口，味道才散得开。",
+   "en": "You tend to use up what you like in one go: a new song until you're sick of it, a new game until you never want to open it again. Enjoyment takes up room as well; leave a mouthful each time and the flavour can come out.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "没有硬翻：猛劲能用，前提是先说好在哪里收。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "只写念头多，不伤人。"
+  }
+ ]
+}

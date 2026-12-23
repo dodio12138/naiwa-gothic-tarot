@@ -1,0 +1,311 @@
+{
+ "card": "cups_12",
+ "up": {
+  "message": {
+   "zh": "留意那些让你心里一动的东西：一个邀约、一句话、一段忽然哼起来的旋律。心动来得很轻，道理一开口，它常常就被盖过去了。",
+   "en": "Notice what stirs you: an invitation, a remark, a tune you suddenly catch yourself humming. The feeling arrives quietly, and common sense often talks right over it."
+  },
+  "past": {
+   "zh": "从前你也许会为一句话跑很远的路，带着一样小礼物，到了才发现想说的全忘了。那时不觉得傻，或者觉得了，也照样高兴。",
+   "en": "There may have been a time when you'd travel a long way over a single sentence, a small present in hand, and forget your whole speech on arrival. You didn't feel silly, or you did and were happy all the same."
+  },
+  "present": {
+   "zh": "你正朝一个在意的人或一件喜欢的事慢慢靠近，像画里涉水的白马，走得不快，方向是清楚的。话还没正式说出口，心意已经带在身上了。",
+   "en": "You're moving slowly towards someone you care about or something you love, like the white horse wading the river: unhurried, but sure of its direction. Nothing has formally been said, though the feeling is already with you."
+  },
+  "future": {
+   "zh": "也许会有一次真诚的邀请，由你说出口，或者递到你面前。起初可能只是一顿饭、一趟短途、一件一起做的小东西，隆重的部分未必有，真心倒藏不太住。",
+   "en": "A sincere invitation may come about, spoken by you or offered to you. It could start as just a meal, a short trip or a small thing made together, with little ceremony and a feeling that might be hard to hide."
+  },
+  "obstacle": {
+   "zh": "你总想等感觉对了再动，感觉却没有准时候。订票、算账、列清单这类实际的小事，也就一直排在后面。",
+   "en": "You keep waiting until it feels right, and feelings keep no timetable. Meanwhile the practical bits, like booking, budgeting and making a list, stay at the bottom of the pile."
+  },
+  "advice": {
+   "zh": "挑一件你真心想做的事，把它变成一句具体的邀请：和谁、哪天、做什么。写好就发出去，不用再润色第三遍。",
+   "en": "Pick one thing you truly want to do and turn it into a specific invitation: who, which day, doing what. Once it's written, send it without polishing it a third time."
+  },
+  "support": {
+   "zh": "一句不带条件的实话，往往能打开局面，而你说得出这样的话。说完不催，对方有了余地，本来绷着的谈话也就松了。",
+   "en": "One honest sentence with no conditions attached often opens things up, and you're able to say it. When you don't press afterwards, there's room to answer, and a tense talk loosens."
+  },
+  "hidden": {
+   "zh": "你给出的理由听起来都很实际，底下也许还有一个更柔软的动机：你可能早就喜欢上了什么，只是没对自己承认。",
+   "en": "The reasons you give all sound practical, but there may be a softer motive underneath. Perhaps you grew fond of something a while ago and haven't admitted it to yourself."
+  },
+  "conscious": {
+   "zh": "一段认真的来往，或一件用心去做的事，才是你想要的，你不愿意将就。比起结果漂不漂亮，你更在意它是不是出自真心。",
+   "en": "What you're after is something heartfelt, whether it's a relationship or a piece of work, and you'd rather not settle. A handsome result matters less to you than whether it was sincerely meant."
+  },
+  "self": {
+   "zh": "你希望心意被好好接住，也希望没有人催你。你走得慢，是因为双手捧着要紧的东西，这份认真你自己是看重的。",
+   "en": "You want your feelings received with care, and you don't want to be rushed. You go slowly because what you hold in both hands matters, and you value that earnestness in yourself."
+  },
+  "other": {
+   "zh": "在你眼里，对方温柔、有诚意，带着几分浪漫。你看到的很像画中那位骑士：杯子捧在胸前，还没有向你递过来。",
+   "en": "To you, this person seems gentle and sincere, with a touch of the romantic. You see someone much like the knight in the card, holding the cup close and not yet offering it to you."
+  },
+  "bond": {
+   "zh": "你们像是正在互相靠近，有些话已经到了嘴边。这份好感温温的，不急，眼下最缺的是有人把「改天」换成一个具体的日子。",
+   "en": "The two of you seem to be drawing closer, and some things are on the verge of being said. The warmth feels gentle and unhurried; what's missing is for someone to swap “sometime” for an actual date."
+  },
+  "environment": {
+   "zh": "近来要是有人向你递话，语气也许是柔的，请你去看点什么、听点什么。邀请就停在门口，应不应，几时应，都还由你。",
+   "en": "If anyone approaches you lately, they may do it gently, inviting you to come and see something or hear something. The invitation waits at the door, and whether you answer, and when, is still up to you."
+  },
+  "hopes": {
+   "zh": "你想走过去，把心意直接交到人家手上。让你放慢脚步的，是怕对方为难：一句客客气气的「谢谢」，会叫两个人都不知道手该往哪儿放。",
+   "en": "You'd like to walk over and hand your feelings to someone directly. What slows you down is the thought of putting them on the spot: one polite “thank you,” and neither of you would know where to look."
+  },
+  "option": {
+   "zh": "你可能变得比平时肯说好话，也肯为一件喜欢的事多绕几条街。至于账单和截止日期，也许要贴在看得见的地方才记得住。",
+   "en": "You may grow freer with kind words and willing to walk several streets out of your way for something you love. Bills and deadlines might need pinning up where you can see them."
+  },
+  "factor": {
+   "zh": "把「想不想」也算进去。道理都列完之后，留意哪个念头仍让你心里发热，它和时间、成本一样，是该摆上桌面的条件。",
+   "en": "Count wanting as a factor too. After the sensible points are listed, notice which idea still warms you; it belongs on the table alongside time and cost."
+  },
+  "gain": {
+   "zh": "一直想说的话，也许终于能当面说出来。画里的骑士双手捧着杯子过河，你递出去的若也是这样一份真心，哪怕回应平平，可能也不觉得遗憾。",
+   "en": "What you've long wanted to say might finally be said face to face. The knight in the card carries the cup across in both hands; if what you offer is as sincere as that, even a lukewarm reply may leave you without regrets."
+  },
+  "cost": {
+   "zh": "话递出去以后，可能有一段没有答复的日子：手机看了又看，别的事只做得进去一半。真心先摆上桌的人，往往也先悬着心。",
+   "en": "Once the words are out, there may be a stretch with no reply: checking your phone again and again, only half able to do anything else. Whoever puts their heart on the table first is often first to be kept in suspense."
+  },
+  "common": {
+   "zh": "记得一句随口说过的话，挑一份合适的小礼物，约见面时多想一步。这样的用心，你们两边可能都有，也都会留意到对方的那一份。",
+   "en": "Remembering a passing remark, choosing the right small gift, planning a meeting with a little extra care: that kind of thoughtfulness may come from both sides, and each of you tends to notice the other's."
+  },
+  "conflict": {
+   "zh": "心意送得漂亮，时候未必合适。准备了一晚上的惊喜，撞上那边只想早点睡，没被好好接住的那点浪漫，隔天就成了闷在心里的埋怨。",
+   "en": "A lovely gesture can still pick the wrong moment. A surprise that took all evening to prepare meets someone who only wants an early night, and the romance that wasn't quite received turns into a silent grudge by morning."
+  },
+  "communication": {
+   "zh": "先说感受，再说请求，一次只说一件。听的时候也慢一点，让人把绕来绕去的话说完，真正的意思常在后半句。",
+   "en": "Say how you feel first, then what you're asking for, one thing at a time. Listen slowly too, and let people finish their roundabout sentences; the real point is often in the second half."
+  },
+  "body": {
+   "zh": "精神头有时跟着心情走，高兴时能多撑一会儿；也有时跟心情无关，说没就没。这段日子适合慢一点的享受：散步、泡澡、听完一整张唱片。",
+   "en": "Your stamina sometimes follows your mood, and delight can carry you a little further; at other times it just runs out, whatever your mood. Slower pleasures suit you now, such as a walk, a long bath, or an album played to the end."
+  },
+  "mind": {
+   "zh": "你在替一个想法挑词：太重了怕吓着人，太轻了又怕没人当真。对你来说，怎么说出口和说什么一样要紧，常常一句话就够你想一路。",
+   "en": "You're choosing words for an idea: too heavy and it might scare people, too light and nobody may take it seriously. How you say it matters to you as much as what you say, and one sentence can occupy you all the way home."
+  },
+  "spirit": {
+   "zh": "美和真情让你觉得日子有分量：一首诗，一段旋律，河岸上开着的白百合。你愿意为这些停下来，哪怕它们派不上什么用场。",
+   "en": "Beauty and real feeling give your days weight: a poem, a melody, white lilies along a riverbank. You're willing to stop for such things even when they serve no purpose."
+  },
+  "persona": {
+   "zh": "上门之前，你会先递张字条，问哪天方便。慢是慢了点，可门开的时候，对方已经洗好杯子，也想好了要跟你说什么。",
+   "en": "Before you call on anyone, you send a note asking which day would suit. It's slower, but by the time the door opens they've washed the cups and thought about what they want to tell you."
+  },
+  "shadow": {
+   "zh": "被人喜欢这件事，对你来说也许比你讲的要紧。有些体贴是真心的，有些是为了让人觉得你好，两样常常混在一起。",
+   "en": "Being liked may matter to you more than you let on. Some of your kindness is heartfelt and some is there to make a good impression, and the two are often mixed together."
+  },
+  "whole": {
+   "zh": "有些话会让你脸红，有些话会让你翻脸，碰到的多半是同一个地方。认得那个地方在哪儿，就认得了大半个你。",
+   "en": "Some words make you blush and some make you bristle, and they've usually touched the same spot. Know where that spot is, and you know the better part of yourself."
+  },
+  "origin": {
+   "zh": "这件事多半是凭着一份喜欢开始的，没有计划，也没谈过条件。那份喜欢到现在还垫在最底下，托着许多算不出回报的事。",
+   "en": "This probably began out of simple fondness, with no plan and no terms discussed. That fondness still lies at the bottom of it, holding up a good many things that would never pay off on paper."
+  },
+  "disturbance": {
+   "zh": "也许是有人把心意说明了，语气很轻，像递过来一杯水。你没有马上接，说要想一想；想的那几天，不管在忙什么，念头都会绕回那里。",
+   "en": "Perhaps someone told you how they felt, as lightly as handing over a glass of water. You didn't take it at once and said you'd think. While you were thinking, whatever you were busy with led back to it."
+  },
+  "gravity": {
+   "zh": "该走的路在这边，你却朝那边看了好几回。问你为什么，你讲不出几条道理，只是一提起它，语气不自觉就软了下来。",
+   "en": "The sensible road is over here, and you've looked the other way several times. Asked why, you couldn't give many reasons, only that your voice softens without your noticing whenever it comes up."
+  },
+  "resources": {
+   "zh": "为了见一个人、听一场演出，你可能舍得在别处省一省，把那张票买下来。浪漫归浪漫，路费总得有人出，这一点你心里也清楚。",
+   "en": "To see someone, or to hear a concert, you may gladly go without elsewhere to buy the ticket. Romance is all very well, but somebody has to pay the fare, and you do know it."
+  },
+  "roots": {
+   "zh": "让你安下心来的，也许是被人记得：有人知道你喝茶的口味，常去的小店不用开口就懂你要什么。哪里惦记着你，哪里就有几分像家。",
+   "en": "What settles you may be the sense of being remembered: someone who knows how you take your tea, a café where your order needs no explaining. Wherever you're kept in mind begins to feel a little like home."
+  },
+  "joy": {
+   "zh": "你最发光的时候，是为喜欢的人或作品花心思的时候：写一封信，挑一首歌，把普通的晚饭摆得好看。眼下正适合多几件这样的小事。",
+   "en": "You shine when you're taking trouble over someone or something you love: writing a letter, choosing a song, laying an ordinary supper beautifully. There's room for more of these small things now."
+  },
+  "daily": {
+   "zh": "有兴趣的事你做得又细又好，该换的灯泡、该缝的扣子则能拖就拖。有人问起，你笑着说马上，手里还在给那件喜欢的活添最后一笔。",
+   "en": "Whatever interests you gets done with real care, while the bulb to change and the button to sew on wait as long as they can. When someone asks, you smile and say “right away,” still adding one last touch to the piece you like."
+  },
+  "shared": {
+   "zh": "你乐意把喜欢的东西分给亲近的人，连同平时不轻易示人的那点心思。要改变的也许只是节奏：递得慢一些，让对方也有空把自己的拿出来。",
+   "en": "You gladly share what you love with someone close, along with thoughts you don't show to many. What may need to change is only the pace: offer a little at a time, and leave room for them to bring out something of their own."
+  },
+  "horizons": {
+   "zh": "你相信有些道理要亲自走一趟才懂。画里远处的山丘和雾气，对你来说也许是一门新的艺术，也许是一个只在书里读过的地方。",
+   "en": "You believe some things are only understood by going there yourself. For you, the misty hills in the distance of this card may stand for a new art to learn, or a place you've only read about."
+  },
+  "calling": {
+   "zh": "你想做一份打心底认同的事，名声倒在其次。让人记住你的，多半是作品里的诚意，还有你待人的分寸。",
+   "en": "You want work you truly believe in, with reputation a distant second. What people remember about you is likely to be the sincerity in what you make and the way you treat them."
+  },
+  "community": {
+   "zh": "有喜欢的事，你也许常是先开口约人的那一个。递出去的邀请总带着几分认真，对方去不去都好，至少知道有人想到了自己。",
+   "en": "When there's something you love, you may often be the one who asks others along. Your invitations are sincerely meant, and whether or not people can come, they know that somebody thought of them."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "好听的话听得正顺耳时，留意它落在哪件具体的事上。自己兴头上说出去的话，也值得用同样的眼光看一看。",
+   "en": "When kind words are going down easily, notice what actual thing they lead to. What you say in high spirits deserves the same look."
+  },
+  "past": {
+   "zh": "有一阵子，你也许习惯把事情往好处想，哪里不对劲，就先用一句好话盖过去，日子倒也过得去。这层柔光留了很久，如今可能正慢慢淡下来。",
+   "en": "For a while you may have been used to seeing things in their best light, smoothing over whatever felt off with a kind word, and life got along well enough. That soft glow lasted a long time and may now be fading."
+  },
+  "present": {
+   "zh": "话已经说得很动听，落到地上的却不多：约好要去的地方还没定日子，答应要写的东西只有一个开头。热乎劲还在，撑着它的多半是想象。",
+   "en": "There have been lovely words and not much on the ground yet: the trip you talked about has no date, the thing you promised to write has only an opening line. The warmth is still there, living mostly on imagination."
+  },
+  "future": {
+   "zh": "如果一直停在说和想，热情可能会慢慢变淡，事情也许就不了了之。往后往哪边走，看实际做成了几件，大概比看话说得多满更准。",
+   "en": "If it stays at talk and daydream, the warmth may thin out and the whole thing could simply trail off. What actually gets done is likely to be a better guide to where it goes than how much is promised."
+  },
+  "obstacle": {
+   "zh": "你爱的是远远看去的样子，像山丘上那座拱门，隔着雾气很美。走近了发现是废墟，你容易一下子泄了气，连原本还不错的部分也不想要了。",
+   "en": "You love how things look from a distance, like the arch on the hill, beautiful through the mist. Up close it turns out to be a ruin, and you tend to lose heart all at once, even about the parts that were good."
+  },
+  "advice": {
+   "zh": "翻一翻最近答应过别人的事，挑最小的一件，这两天把它做完。做完之前，先别再答应新的事。",
+   "en": "Look back at what you've promised people lately, choose the smallest item, and finish it in the next day or two. Until it's done, make no new promises."
+  },
+  "support": {
+   "zh": "心里那股热还在，一首歌、一个主意就能让你坐不住。拿它来起头很合适，写第一页，拨第一个电话；后面的进度，再找个稳当的人提醒。",
+   "en": "The warmth is still there; a song or an idea can still have you out of your chair. It's well suited to beginnings, the first page or the first call, and someone steadier can remind you about the rest."
+  },
+  "hidden": {
+   "zh": "那些动听的话，说的时候有几分当真，也许谁都讲不准。它们可能还在你心里替人说情：没兑现的事来了一件又一件，总有一句好听的挡在前头。",
+   "en": "How much was meant when those lovely words were spoken, perhaps nobody can say. They may still be pleading someone's case inside you: one thing after another never came true, and there was always a sweet line standing in front of it."
+  },
+  "conscious": {
+   "zh": "你说得出自己想要什么：像这幅画一样柔和的日子，有花，有雾，有银色的光。你也知道里面缺了柴米油盐，只是还舍不得改。",
+   "en": "You can say what you want: a life as soft as this picture, with lilies, mist and silver light. You also know it leaves out the groceries and the bills, and you aren't ready to redraw it."
+  },
+  "self": {
+   "zh": "你把心意捧在胸前没有递出去，又盼着有人能看懂，等久了难免闹情绪。你需要的其实很具体：一句准话，或者一次说到做到。",
+   "en": "You hold your feelings to your chest, hope someone will guess them, and grow touchy with the waiting. What you need is quite specific: a straight answer, or one promise kept."
+  },
+  "other": {
+   "zh": "说起两个人的将来，对方像在念一封很美的信，你看到的也是一片热心。只是信里写的那个人，你有时觉得不太像自己。",
+   "en": "When this person describes a future for the two of you, it's like hearing a beautiful letter read aloud, and you see real warmth in it. It's just that the person in the letter doesn't always strike you as being you."
+  },
+  "bond": {
+   "zh": "好听的话说过不少，落到日子里的不多。在你看来，两个人像是各自喜欢着想象中的对方，一商量具体的事，气氛就冷下来。",
+   "en": "From where you stand, plenty of sweet things have been said and few have made it into daily life. Each of you seems fond of an imagined version of the other, and the air cools once there are details to settle."
+  },
+  "environment": {
+   "zh": "周围许诺的人多，到兑现的时候人就少了。待在这样的气氛里，你容易跟着兴奋，又跟着失落，要紧的约定最好写下来。",
+   "en": "Plenty of people around you make promises, and fewer turn up to keep them. It's easy to be swept into the excitement and then the letdown, so get anything important in writing."
+  },
+  "hopes": {
+   "zh": "听见好听的话，你如今也许会先在心里掂一掂。防着的是上当，舍不得的，是有人这样跟你说话的那几分钟，偏偏两样总是一起来。",
+   "en": "When you hear sweet words now, you may weigh them first. You're on guard against being fooled, and reluctant to give up those few minutes of being spoken to like that, and the trouble is that the two arrive together."
+  },
+  "option": {
+   "zh": "选了这边，开头可能像一首很动听的歌，让人想一直听下去。等新鲜劲过了，你也许要重新认识一遍，自己选的究竟是什么。",
+   "en": "This way might open like a lovely song you'd want to keep playing. Once the novelty wears off, you may need to get to know all over again what it is you chose."
+  },
+  "factor": {
+   "zh": "看看自己是在什么心情下做这个决定的。若是刚被一句话感动，或者刚和人赌了气，条件还是那些条件，看上去的轻重却可能变了。",
+   "en": "Consider the mood you're deciding in. If someone's words have just moved you, or you've just had a falling-out, the terms are still the same terms, though how heavy each one looks may have changed."
+  },
+  "gain": {
+   "zh": "走这条路，你那些收不住的想象也许能派上用场，变成一篇文字、一个方案，或者一次大胆的尝试。感受多，素材可能也就多。",
+   "en": "Here, all that imagination you can't switch off might be put to use, as a piece of writing, a proposal, or a bold experiment. Feeling a lot could also mean having plenty to work with."
+  },
+  "cost": {
+   "zh": "情绪起伏可能是一笔不小的开销。你也许要为兴头上的决定收拾几次残局，还得接受有些热情来得快，去得也快。",
+   "en": "The ups and downs could be a real expense. You may have to tidy up after a few decisions made in high spirits, and accept that some enthusiasms go as quickly as they come."
+  },
+  "common": {
+   "zh": "你们也许都习惯把不满说成玩笑，把失望说成「没事」。两个人一起护着这份好气氛，也一起攒下了一些没说开的话。",
+   "en": "You may both have a habit of passing off annoyance as a joke and disappointment as “it's nothing.” Together you protect the pleasant mood, and together you've collected a few things unsaid."
+  },
+  "conflict": {
+   "zh": "摩擦多半起在说好的事没有兑现。一方说只是忘了，一方说是不上心，争来争去，那件小事本身反而没人去补。",
+   "en": "Friction mostly starts when something agreed on doesn't happen. One calls it forgetting, the other calls it not caring, and while you argue, nobody goes back to do the small thing itself."
+  },
+  "communication": {
+   "zh": "少用「改天」「到时候再说」，能做到的和做不到的都直接讲明。话少了几分好听，约定却结实了，下回你开口，人家也愿意当真。",
+   "en": "Use fewer phrases like “sometime” and “we'll see,” and say plainly what you can and can't do. It sounds a little less charming and makes for firmer plans, and next time people will be readier to take you at your word."
+  },
+  "body": {
+   "zh": "你给作息许过不少漂亮的愿：早起，跑步，睡前读几页书，头两天多半也真做到了。身体记得的，却是后来没睡够的那几晚。",
+   "en": "You've made your routine some lovely promises: early starts, running, a few pages before bed, and you probably kept them for a day or two. What your body remembers is the short nights that came after."
+  },
+  "mind": {
+   "zh": "你容易先信了那个最动人的版本，再回头替它找证据。等细处对不上了，又疑心是自己看错；其实那些对不上的地方，也该占一份分量。",
+   "en": "You tend to believe the most moving version first and look for evidence afterwards. Then, when the details don't match, you suspect you misread it all, though the parts that don't match deserve some weight as well."
+  },
+  "spirit": {
+   "zh": "你敬重真情，也因此最受不了假的，漂亮话听多了，连真的那几句也一起疑心起来。能让你重新信一回的，也许不太会说话，只是说几点来，就几点来。",
+   "en": "You honour real feeling, which is why you can't stand the false kind; after too many fine words you doubt the true ones as well. What could win you back may be someone not good with words who simply turns up when they said they would."
+  },
+  "persona": {
+   "zh": "你一出场就带着热乎劲，开始一件事也是先把气氛点起来。只是这样很费力气，热闹到一半，你可能会忽然安静下来，自己也有点意外。",
+   "en": "You arrive full of warmth, and you begin things by getting everyone's spirits up. That takes a lot out of you, and halfway through the fun you may suddenly go quiet, a little to your own surprise."
+  },
+  "shadow": {
+   "zh": "有些动听的话，你可能是说顺了嘴，说的时候并没有那么确定。事后想起来也许有点心虚，又觉得特意去更正太煞风景。",
+   "en": "Some of your lovelier lines may come out of habit, said before you were quite sure of them. Thinking back, you might feel a little sheepish, yet correcting them would seem to spoil the mood."
+  },
+  "whole": {
+   "zh": "爱做梦的你，和嫌自己不切实际的你，一直在互相数落。其实两个可以搭伙：爱做梦的负责选方向，挑剔的负责查地图。",
+   "en": "The dreamer in you and the part that calls the dreamer impractical keep scolding each other. They could work as a pair: one chooses the direction while the fussy one checks the map."
+  },
+  "origin": {
+   "zh": "最初的热情里也许掺了不少想象。先有了一个美好的印象，实际的条件没怎么说清，这件事的底子因此有点软，踩上去时高时低。",
+   "en": "There may have been a good deal of imagination in the first enthusiasm. A lovely impression came first and the practical terms were left vague, so the ground under this is a little soft and uneven to stand on."
+  },
+  "disturbance": {
+   "zh": "打破平静的可能是一件旁人看不出的事：一条回得慢的消息，一个没人接的玩笑。外面什么都没变，你心里的天气却一下子变了。",
+   "en": "The calm may have been broken by something others wouldn't notice: a slow reply, a joke that fell flat. Nothing outside looked any different, and yet the weather inside you changed at once."
+  },
+  "gravity": {
+   "zh": "有人说话暖一点，你就愿意多留一会儿，多信几分。牵着你的，是被人放在心上的感觉，它一来，别的考虑都得先等一等。",
+   "en": "When someone speaks warmly, you stay a little longer and believe a little more. What draws you is the feeling of mattering to someone, and while it lasts, other considerations have to wait."
+  },
+  "resources": {
+   "zh": "你对钱的态度跟着心情走：高兴时抢着请客，低落时又懊恼花多了。你更舍不得的其实是心意，最怕它被人随手收下、随手忘掉。",
+   "en": "Your attitude to money follows your mood: generous when happy, full of regret when low. What you guard more closely is your affection, and you hate to see it casually taken and casually forgotten."
+  },
+  "roots": {
+   "zh": "你心里也许有一个理想的家：光线柔和，样样摆得好看。眼前的住处未必像它，乱一点倒不要紧，能让你放松、不用提防，才称得上安稳。",
+   "en": "You may carry an ideal of home, softly lit, with everything nicely arranged. Where you live now may look nothing like it. A bit of mess doesn't matter; what makes a place restful is that you can relax there and needn't be on guard."
+  },
+  "joy": {
+   "zh": "你爱上的常是开头：新本子的第一页，刚认识时的聊天，刚买来的颜料。后面那段不新鲜的路也有它的乐趣，只是你很少走到那里。",
+   "en": "What you fall for is often the beginning: the first page of a notebook, the early conversations, the new box of paints. The less shiny stretch after it has pleasures too, though you rarely get that far."
+  },
+  "daily": {
+   "zh": "待办单上写了很多，真做哪一件要看当天的心情。几件没收尾的活儿散在各处，每一件都只差一点，加起来就成了心上的一团。",
+   "en": "The to-do list is long, but what gets done depends on the mood of the day. Several unfinished jobs lie about, each lacking only a little, and together they sit on your mind."
+  },
+  "shared": {
+   "zh": "两个人共有的东西，你希望一直浪漫，不愿谈谁出多少、谁做多少。不谈的部分不会消失，关系要往深处走，迟早得把它摆到中间。",
+   "en": "You'd like sharing to stay romantic and would rather not discuss who pays what or does what. The unspoken part doesn't go away, and for things to deepen it has to be laid between you sooner or later."
+  },
+  "horizons": {
+   "zh": "远处总比脚下好看。你收藏了许多想去的地方、想学的课，真正动身的不多。隔在中间的，有些是真难处，有些也许像画里那条河，走近了才看出很浅。",
+   "en": "Far away always looks better than here. You've saved plenty of places to go and courses to take, and set out for few of them. Some of what lies between is truly hard; some may be like the river in this card, shallow once you're close."
+  },
+  "calling": {
+   "zh": "真心想做的事，也许正被现实拦着：收入、时间，或者一份推不开的责任。你只好先把它收在心里，也不太跟人提起，怕被当成空想。",
+   "en": "The work you'd truly love to do may be held back for now by plain realities: income, time, a duty you can't set down. So you keep it to yourself and seldom mention it, in case people take it for a daydream."
+  },
+  "community": {
+   "zh": "大家聊得起劲时，你可能也跟着说喜欢，回到家才发觉自己没多大兴趣。你想有个归属，也许更想要的，是一个说「不太想去」也没关系的地方。",
+   "en": "When everyone is excited you may say you love the idea too, and only realise at home that it doesn't much interest you. You want to belong, and perhaps what you'd like most is a group where “I'd rather not” is a fine answer."
+  }
+ }
+}

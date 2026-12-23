@@ -1,0 +1,197 @@
+{
+ "card": "wands_14",
+ "read": 76,
+ "verdict": "画面准确，正位有分量，建议都做得到。逆位集中在两个意思上：蓝图大、落地少，和没人敢再说真话；有几段读着像数落用户，英文里有一处意思写反。",
+ "issues": [
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "高",
+   "quote": "sleeping late",
+   "why": "中文是「睡得晚」，sleeping late 在英文里是起得晚、睡懒觉，意思反了。",
+   "fix": "改成 going to bed late 或 staying up late",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "落到手上的第一步却一直空着",
+   "why": "「说得大、做完的少」撑了十二段：past、obstacle、advice、factor、gain、common、mind、shadow、daily、resources、horizons、calling。「蓝图」一词出现五次（past、obstacle、factor、gain、disturbance），advice、gain、daily 的出路又都是「先做完一件小的」。",
+   "fix": "留 obstacle、advice、factor、mind；其余改写急躁、有职无权、人手不够这几层",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "已经没什么人告诉你哪里有问题了",
+   "why": "「没人再开口提意见」用了六次：message（懒得再提）、present、future（出主意的人渐渐少下去）、bond（没说出来的不同意）、cost（没人再跟你争）、community（嘴上不说）。present、future、cost 连着看是一句话。",
+   "fix": "留 message 和 cost，present 写眼下的急，future 写节奏，bond、community 换角度",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "谁一说起旧计划，你就先发火",
+   "why": "和 rev.hidden「有人问得细一点，你就上火，那股火也许在替你挡住一句『还没想好』」是同一个机制：一被问到就发火，用来遮住没底。rev.whole「悄悄担心撑不起场面」也落在同一点。",
+   "fix": "hidden 留没把握，shadow 改写别的，比如享受说一不二、怕交出去就没人需要自己",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "先讲要去哪里，再讲为什么，最后才分派谁做什么",
+   "why": "和 up.advice「去哪儿，为什么，第一步谁来做」是同一条建议，三个要点和次序都一样，遮住位置名分不出来。「行动建议」和「沟通」又同在灵魂共鸣牌阵里。",
+   "fix": "communication 只留后半「听到反对先记下来」展开，或者 advice 换一件事",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你对远处的事讲得头头是道，脚还没出过门",
+   "why": "断定用户没出过门还爱空谈，带讥讽，刚旅行回来或正在外地的人会觉得莫名其妙。",
+   "fix": "去掉「没出过门」，写成也许说得比动身多",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "不赞成的人嘴上不说，来的次数却少了",
+   "why": "群体要留余地。这里把朋友的想法和疏远都写成事实，还算到用户头上，对本来就觉得孤单的人像责备。",
+   "fix": "加「也许」，不替朋友说原因",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "许多句「随便」里，攒着没说出来的不同意",
+   "why": "断言了跟着的那个人心里不同意。读者若是拿主意的一方，这就是替对方说了真实想法。",
+   "fix": "改成「也许」或「你隐约听得出」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你认定自己是对的，也认定再不快点就来不及了",
+   "why": "意识位该写用户在追求什么，这里一开口就是「你认定自己是对的」，像在指责，读者很难认领。",
+   "fix": "先写他要的结果和着急的理由，再写想让大家先照做",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "哪面墙要打通，谁来了住哪间，几年后再添什么",
+   "why": "假设用户有一套能拆墙、有客房的房子，没有余地。租房、住宿舍或正和家里闹僵的人对不上；角色要求不假设家庭情况。",
+   "fix": "换成任何住处都成立的打算，加「也许」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没多少人看好",
+   "why": "编了一段当初不被看好的往事。",
+   "fix": "改成「也许只有你自己看得见它成形的样子」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "菜要重点",
+   "why": "「重点」会先读成「重要的地方」，要停一下才明白是重新点菜。",
+   "fix": "改成「菜要重新点」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "眼前的顺手和长久的愿意，有时会量出不同的长短",
+   "why": "「长久的愿意」搭配生硬，「尺子放进来」再「量出长短」绕了两层，要读两遍。",
+   "fix": "直说现在顺手的事，五年后未必还愿意担着",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也许因为那时答应得太满，如今你许诺之前会先停一下，这份谨慎就是从那里来的",
+   "why": "原因说了两遍，前面「也许因为」，后面「就是从那里来的」，语气也对不上。",
+   "fix": "只留一处原因，保留「也许」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "那份计划问没问过你",
+   "why": "计划不会问人，省略太多，读着别扭。英文 that plan ever consulted you 也跟着怪。",
+   "fix": "改成「定计划时有没有问过你的意思」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "the weights look a little different",
+   "why": "照着「轻重」直译，英文读者不知道 weights 指什么。",
+   "fix": "改成 the balance may look a little different",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Words chase words",
+   "why": "「话赶话」的字面直译，英文没有这个说法。",
+   "fix": "改成 One remark leads to another",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "to hold your days up",
+   "why": "「撑着日子」直译，hold your days up 容易读成耽误你的日子。",
+   "fix": "改成 to give your days a purpose 一类",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你可能不太承认",
+   "why": "和 rev.shadow 的开头「也许你不太愿意提」同一个骨架，写作说明点名不要都这样起头。",
+   "fix": "其中一段从具体情形写起",
+   "resolution": "fixed"
+  }
+ ]
+}

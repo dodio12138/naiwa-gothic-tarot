@@ -1,0 +1,82 @@
+{
+ "card": "cups_11",
+ "issues": [
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围的气氛比较松，有人愿意听你讲还没成形的想法，也容得下你出点小错。",
+   "why": "独居、没有朋友或正被人挑剔的人对不上，说得很肯定。",
+   "zh": "周围也许有气氛比较松的角落，有人愿意听你讲还没成形的想法，也容得下你出点小错。消息和邀请来得零碎，有几条乍看不相干，其实可以细读。",
+   "en": "There may be a corner around you where the mood is relaxed, and people will hear half-formed ideas and forgive small mistakes. News and invitations come in scraps, and a few that look irrelevant deserve a closer read.",
+   "resolution": "fixed",
+   "note": "成立，照用；英文 will hear 像预测，改回 are willing to。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "脑子里演过好几遍的那场对话，对方其实一句都还没听见。你这边已经累了，那边可能什么都不知道。",
+   "why": "刚失去亲人的人常在心里跟逝者说话，读到「对方一句都没听见、什么都不知道」会很痛；这是每日一签会用到的一段。",
+   "zh": "有一场对话，你也许在脑子里演过好几遍了，演得自己都有点累。留意它每次停在哪一句，真正要紧的话，可能就在那里。",
+   "en": "There may be a conversation you've rehearsed so many times in your head that it has worn you out. Notice which line it stops at each time; what really matters may be right there.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你会缩成一团，窝在椅子里半天不动。起来洗把脸，走到楼下买点水果，晒几分钟太阳，人往往就松开了一些。",
+   "why": "病着起不来、难过到动不了的人，会读成「起来动动就好了」。",
+   "zh": "委屈的时候，你可能会缩成一团，窝在椅子里半天不动。先不急着起来，盖条毯子，喝口热的；等有了点力气，再去窗边晒几分钟太阳。",
+   "en": "When you're hurt you may curl up in a chair and not move for hours. There's no hurry to get up; pull a blanket over you and have something warm, and when a little strength returns, sit by the window in the sun for a few minutes.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "现实那头还停在第一集，人家只是问了你一句吃了没有。",
+   "why": "被伤害过的人察觉到不对劲，或在等检查结果的人心里发慌，会读成「是你自己想多了，根本没事」。",
+   "zh": "有些事刚开了头，你在脑中可能已经续写了很多集，有争吵，有和解，还有落泪的结局。现实那头还停在第一集，后面怎么演，谁都还不知道。",
+   "en": "Something may have only just begun, and in your head it has already run to many episodes, with a quarrel, a reconciliation and a tearful finale. Reality is still on episode one, and nobody knows yet how the rest will go.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "事情不大，你的兴致一下子缩了回去",
+   "why": "被人当众伤到的人会读成「这点事也至于」；真出了大事的人也对不上。",
+   "zh": "也许是一句玩笑开重了，或者一个小点子被当场否掉。旁人转头就忘，你的兴致却一下子缩了回去，后面几步也走得犹犹豫豫。",
+   "en": "Perhaps a joke landed too hard, or a small idea was turned down on the spot. Others forgot it a moment later, but your enthusiasm shrank back at once, and the next few steps have been hesitant.",
+   "resolution": "fixed",
+   "note": "成立。改稿「旁人转头就忘」还是在暗示只有你当真，换成「脸上没露出来」。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "只问兴致不在时还肯给多少时间，倾向很轻。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": true,
+   "note": "写草稿改来改去，自己站得住。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "「刚冒头就有人问有什么用」贴这张牌，保留。"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "card": "wands_08",
+ "up": {
+  "message": {
+   "zh": "几件事凑在同一时候动了起来，节奏忽然快了。知道自己要往哪里去，和只是被带着一起跑，看上去都是快，脚下的感觉不一样。",
+   "en": "Several things have started moving at the same moment, and the pace has suddenly picked up. Knowing where you're heading and simply being swept along both look like speed, but they feel different underfoot."
+  },
+  "past": {
+   "zh": "事情曾经来得飞快，一件接着一件，你也许人到了，心还在上一站。现在若有几处想不起细节，并不奇怪，当时本来就是一晃而过的。",
+   "en": "Things once came at you fast, one after another, and you may have arrived while your mind was still at the last stop. If some of the details escape you now, it's no wonder; they went by in a flash."
+  },
+  "present": {
+   "zh": "好几件事同时在动，比你预想的来得快，像画里并排飞过的八根权杖。难得的是它们大致朝着同一个方向，你不用来回掉头。",
+   "en": "Several things are moving at once, sooner than you expected, like the eight wands flying side by side in the card. The rare part is that they're all heading roughly the same way, so you needn't keep turning round."
+  },
+  "future": {
+   "zh": "顺着这股势头，等着的几样东西也许会前后脚到，日程可能一下子满起来。要是提前留出一两天空白，接起来大概会从容些。",
+   "en": "With this momentum, the things you've been waiting for might arrive close together, and your calendar could fill up quickly. A day or two left blank beforehand may make them easier to catch."
+  },
+  "obstacle": {
+   "zh": "事情顺得太快，你来不及检查就点了发送。一个写错的日期，一句没看完的话，都得回头去补，省下的时间又还了回去。",
+   "en": "It's all going so smoothly that you press send before checking. A wrong date here, a half-read sentence there, and you have to go back and fix them, returning the time you saved."
+  },
+  "advice": {
+   "zh": "挑一条压着没回的消息，从头读完，五分钟之内回掉，只写结论和时间。发出去之前，核对一遍日期就够了。",
+   "en": "Choose one message you've been sitting on, read it right through, and answer within five minutes, giving only your decision and a time. One check of the date before you send it is enough."
+  },
+  "support": {
+   "zh": "眼下风向是顺的，平时要绕几道弯的事，现在也许一趟就能办完。你手脚又快，这时候推一把，比平时省力。",
+   "en": "The wind is with you, and something that usually takes several detours might now be done in one trip. You're quick on your feet as well, so a push at this point takes less effort than usual."
+  },
+  "hidden": {
+   "zh": "这阵快风，也许不全是你吹起来的：前面可能有人铺过路，日子也刚好对上。它能刮多久，兴许没人跟你提过，你忙着接，也还没顾上想。",
+   "en": "This fast wind may not be all your doing: someone could have cleared the way earlier, and the dates happened to line up. How long it might blow is perhaps something no one has mentioned, and you've been too busy catching things to wonder."
+  },
+  "conscious": {
+   "zh": "你想趁现在把事情办成，一天也不愿多等。票怎么订、名单有谁、下一步找哪个人，你都说得出来，就差一声「可以」。",
+   "en": "You want to get this done while the time is right, and you don't care to wait another day. Tickets, names, whom to call next: you can list it all, and only the go-ahead is missing."
+  },
+  "self": {
+   "zh": "有进展的时候你最自在，干等会让你坐不住。旁边的人要是也跑得起来，不嫌你太快，你就高兴；老得停下来解释，你会闷。",
+   "en": "You're most at ease when things are moving, and waiting with nothing to do makes you restless. A companion who can run too, and doesn't mind your speed, makes you happy; having to keep stopping to explain dulls you."
+  },
+  "other": {
+   "zh": "说来就来，回话快，主意也变得快，这是你眼里的对方。你上一条还没回完，下一条又到了，有点喘，也觉得日子忽然热闹起来。",
+   "en": "In your eyes this is someone who turns up on a whim, quick to reply and quick to change plans. You haven't finished answering one message when the next arrives; you're a bit out of breath, and life feels suddenly lively."
+  },
+  "bond": {
+   "zh": "你们近来往来好像很密，一个话题没完又起一个，见面也约得勤。快是真的快，只是有些要慢慢说的事，在你看来一直没排上。",
+   "en": "You seem to have been in touch a great deal lately, one topic running into the next, with plenty of plans to meet. It's certainly moving fast; the things that need a slow conversation, as you see it, never quite get a slot."
+  },
+  "environment": {
+   "zh": "周围什么都在赶：通知、邀约、临时改的行程。跟着跑能办成不少事，只是大家都默认你随时找得到，很少问你方不方便。",
+   "en": "Everything around you is in a hurry: notices, invitations, last-minute changes. You can get a lot done by keeping up, though people take it for granted that you're always reachable and seldom ask if it suits you."
+  },
+  "hopes": {
+   "zh": "你喜欢事情一件接一件地成，走路都带着风。偶尔半夜醒来，会怕有哪一句答应得太快，自己已经不记得了，人家还记着。",
+   "en": "You love it when one thing after another comes through and you're almost running. Now and then you wake at night afraid that you agreed to something too fast, and that you've forgotten it while someone else hasn't."
+  },
+  "option": {
+   "zh": "箱子可能来不及收好，车票却已经买了。消息一条追着一条，你也许常常在路上才把计划想完，吃饭也挑最快的那一样。",
+   "en": "The bag may not be properly packed, yet the ticket is already bought. With messages chasing one another, you might often finish the plan on the way and order whatever comes quickest."
+  },
+  "factor": {
+   "zh": "快起来以后，还留不留得出改主意的空当，是个实际的条件。票买了，话传出去了，再想掉头，要惊动的人就不止你一个。",
+   "en": "Whether there'd still be a gap for changing your mind once things speed up is a practical condition. With the tickets bought and the word out, turning round would disturb more people than just you."
+  },
+  "gain": {
+   "zh": "你也许能赶上一个好时候，平常要磨几个月的事，几周就有了样子。结果看得早，哪里要改也可能知道得早。",
+   "en": "You might catch this at a good moment, and what usually takes months could take shape within weeks. Seeing results early may also mean finding out early what needs changing."
+  },
+  "cost": {
+   "zh": "检查的工夫可能会被省掉，睡前那点闲着的时间也是。消息一条接一条地亮，步子慢的朋友，也许还在等你回上礼拜那一句。",
+   "en": "The time for checking may be the first to go, along with that idle half hour before bed. Messages light up one after another, and a friend with a slower step might still be waiting for your reply to last week's."
+  },
+  "common": {
+   "zh": "你们之间也许传话很快，半句就懂，一张图就能笑上半天。凑到一起的时间不必长，楼下站五分钟，也能把要紧的都说完。",
+   "en": "Messages may travel fast between you: half a sentence is enough, and one picture keeps you laughing for ages. You don't need long together; five minutes on the doorstep covers everything important."
+  },
+  "conflict": {
+   "zh": "决定做得太快，一个人还没来得及开口，票已经订好了。订的那个觉得是替两个人省事，另一个觉得自己只是被通知了一声。",
+   "en": "Decisions get made so fast that the tickets are booked before one of you has had a chance to speak. The one who booked feels they've saved you both the trouble; the other feels they were merely informed."
+  },
+  "communication": {
+   "zh": "说短一点，要紧的放在第一句：什么事，什么时候，要人做什么。传得快的话最怕让人猜，写清一句，能省掉后面十句。",
+   "en": "Keep it short and lead with what matters: what it is, when, and what you need from them. Fast messages suffer most from guesswork, and one clear line saves ten later on."
+  },
+  "body": {
+   "zh": "要是这阵子身体像走在顺风里，起得快，走得快，连饿都来得快，歇脚这件事就得靠自己记着，因为顺风的时候不觉得费力。",
+   "en": "If your body seems to have the wind behind it lately, quick to rise, quick on your feet, even quick to get hungry, then stopping for a rest is something you have to remember yourself, because with a tailwind nothing feels like effort."
+  },
+  "mind": {
+   "zh": "念头一个接一个，上一个还没落地，下一个已经起飞。随手记几个字就好，隔了一夜还觉得新鲜的，才值得你花力气。",
+   "en": "Ideas follow one another so closely that the next takes off before the last has landed. Jot down a few words for each; the ones that still seem fresh after a night's sleep deserve your effort."
+  },
+  "spirit": {
+   "zh": "「正在发生」这几个字最让你觉得活得有滋味：车窗外往后退的田野，刚学会的一个词，忽然接通的想法。日子一动，就不像在重复。",
+   "en": "You feel most alive in what is happening right now: fields sliding past a train window, a word you've just learned, two ideas suddenly connecting. When the days are moving, they don't feel like repeats."
+  },
+  "persona": {
+   "zh": "和你打交道很省事，问什么当场就有答复。你做事几乎没有预告，别人还在讨论要不要开始，你的第一封信已经寄出去了。",
+   "en": "You're easy to deal with, since any question gets an answer on the spot. You give almost no notice before you begin; while others debate whether to start, your first letter is already in the post."
+  },
+  "shadow": {
+   "zh": "有些你称作效率的，可能其实是没耐心。别人话说到一半，你已经备好了答案，漏掉的东西也许就在那后半句里。",
+   "en": "Some of what you call efficiency may really be impatience. People are halfway through and you have your answer ready, and the thing you missed might be in the second half."
+  },
+  "whole": {
+   "zh": "你跑得起来，也许是因为心里有一处不怎么动。哪天慢下来，你还是你，只是那处安静的地方露出来多一点。",
+   "en": "Perhaps you can run as you do because there's a place in you that hardly moves. On a day when you slow down you're still yourself, with a little more of that quiet place showing."
+  },
+  "origin": {
+   "zh": "打底的也许是几件事正好赶到了一块：有人问，有时间，有顺路的车。少了哪一样都未必成行，它的根基有一大半是时机，快也快在这里。",
+   "en": "What it rests on may be several things falling together: someone asked, there was time, there was a ride going the same way. Without any one of them it might not have happened; most of its foundation is timing, and so is its speed."
+  },
+  "disturbance": {
+   "zh": "排在后头的事也许整个提前了，消息一条接一条，催着你动身。手里的茶还没凉，就得起身收行李，慌是有点慌，脚底下倒轻快。",
+   "en": "Something from further down the list may have been moved right up, with one message after another telling you to get going. Your tea hadn't cooled and it was time to pack; you were a bit flustered, and quite light on your feet."
+  },
+  "gravity": {
+   "zh": "拉你的是那股势头本身，已经动起来的东西总想继续动。前面还有几个兴冲冲的人在招手，停下来反倒比往前走更费力。",
+   "en": "Momentum itself is doing the pulling, since things in motion like to stay that way. A few eager people are waving from up ahead too, and stopping would take more effort than going on."
+  },
+  "resources": {
+   "zh": "东西到了你手里，很快就派上用场，少有压箱底的。你真正看重的是时间，一件事能早一个钟头办完，比多添一样东西更让你舒心。",
+   "en": "What comes into your hands is soon put to use and rarely stored away. Time is what you truly value, and getting something done an hour sooner pleases you more than owning one more thing."
+  },
+  "roots": {
+   "zh": "家的感觉有时来得很快：拐过一个熟悉的路口，听见一句乡音，闻到谁家在炒菜，一下子就到了。你的根未必在某间屋子里，也许就散在这些片刻里。",
+   "en": "The feeling of home can come very fast: a familiar street corner, a snatch of an accent you know, the smell of somebody's cooking, and you're there. Your roots may not be in any particular room, but scattered through moments like these."
+  },
+  "joy": {
+   "zh": "临时买的票，当天来回的短途，陌生车站外的一碗面，都能让你亮起来。你的作品也是这样，一口气做完，带着刚出炉的热。",
+   "en": "A last-minute ticket, a day trip, a bowl of noodles outside an unfamiliar station: these light you up. What you make is the same, finished in one go and still warm from the oven."
+  },
+  "daily": {
+   "zh": "你一上午能清掉一长串待办，一件接一件，中间几乎不停。一天里最要紧的其实是开头那十分钟，次序排好了，后面才快得起来。",
+   "en": "You can clear a long list in a morning, one item after another with hardly a pause. The ten minutes at the start matter most: once the order is set, the rest can go quickly."
+  },
+  "shared": {
+   "zh": "两个人的事一旦合到一处，跑得比一个人快，钥匙、日历、账单，几天里都成了共用的。东西合得快，习惯彼此还得按天来算。",
+   "en": "Once two lives are joined, things move faster than they would alone; keys, calendars and bills are all shared within days. Belongings merge quickly, but getting used to each other still happens a day at a time."
+  },
+  "horizons": {
+   "zh": "画里的谷地一直铺到远山脚下，你的好奇也铺得这么开：语言、地图、别处的新闻。真正弄懂的那几样，是你回头读过第二遍的。",
+   "en": "The valley in the card spreads all the way to the mountains, and your curiosity ranges as widely: languages, maps, news from elsewhere. The few things you truly understand are those you went back and read twice."
+  },
+  "calling": {
+   "zh": "你想让人记住的是快：消息发出去，很快就有下文。这个名声好用，也招来更多急件，你希望其中有几件是自己挑的。",
+   "en": "You'd like to be known for speed: people write to you and soon have an answer. It's a useful reputation that also attracts more rush jobs, and you'd like at least a few of them to be your own choice."
+  },
+  "community": {
+   "zh": "周末去哪，谁来开车，这类事也许常是你先起的头。你喜欢一声招呼就有人应的热闹，话音还没落，已经有人在问几点集合。",
+   "en": "Where to go this weekend, who's driving: you may often be the one who starts it. You like the bustle of a call that gets answered, when you've barely finished speaking and someone is asking what time to meet."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有个消息迟迟没到，或者到了，和你理解的不太一样。等的这段空当里，你可能已经替它编好了几种结局。",
+   "en": "Some news is late, or it has come and doesn't quite mean what you took it to mean. In the gap while you wait, you may already have written several endings for it."
+  },
+  "past": {
+   "zh": "约好的事一改再改，日程总也排不稳，有一阵子大概就是这样过的。那时养成的习惯也许还在：出门总要早一点，说定了的事，也要再问一遍才放心。",
+   "en": "Plans changed and changed again, and the calendar never held still: for a while that was probably how things went. The habits from then may have stayed, like setting out early, and asking once more about what's already been agreed."
+  },
+  "present": {
+   "zh": "你已经准备好出发，偏偏卡在一个别人说了算的环节上，催也催不快。手边倒还剩一件小事，现在就能做完。",
+   "en": "You're ready to go, but things are stuck at a step that somebody else controls, and chasing doesn't speed it up. There is one small task left beside you that could be finished right now."
+  },
+  "future": {
+   "zh": "堵住的地方也许会一处一处松开，不大可能一口气全通。空出来的时间若用来核对方向，再出发时或许能少绕一段路。",
+   "en": "The blockages may loosen one at a time, and probably not all at once. If you use the gap to check your direction, you could save yourself a detour when you set off again."
+  },
+  "obstacle": {
+   "zh": "一处堵住，你就把其余的也一起停下，非等到那个点头才肯动。本来能分开走的几件事，全绑在同一根绳上，于是哪样都没走成。",
+   "en": "When one thing is blocked you halt all the others too, and won't stir until that single nod arrives. Matters that could have gone ahead separately are tied to the same rope, so none of them gets anywhere."
+  },
+  "advice": {
+   "zh": "从催着你的几件事里，挑一件晚半天也不要紧的，先停下来，只确认一点：要去的还是不是原来那个地方。问准了，再往前走。",
+   "en": "Of the things pressing on you, pick one that can safely wait half a day, pause it, and check just one point: whether you're still going where you first meant to go. Once you're sure, move on."
+  },
+  "support": {
+   "zh": "延误替你挤出了一段没人催的时间。原先赶着略过去的名单、路线、措辞，现在都能从容看一遍，这时候改错还很便宜。",
+   "en": "The delay has given you a stretch when nobody is pressing. The names, the route, the wording you skimmed in a hurry can all be read properly now, while mistakes are still cheap to fix."
+  },
+  "hidden": {
+   "zh": "有一句「越快越好」可能还在后头推着你。说的人也许早就忘了，你却一直当成规矩守着，还没回头问过，它现在作不作数。",
+   "en": "An old “as soon as possible” may still be pushing you from behind. Whoever said it could have forgotten by now, while you've kept to it like a rule and haven't gone back to ask whether it still stands."
+  },
+  "conscious": {
+   "zh": "你最想弄清的是到底卡在谁那里、还要等几天。比起好消息，你现在更想要一个准信，哪怕答案是「不行」。",
+   "en": "What you most want to know is who is holding this up and how many more days it takes. A definite answer matters more to you now than a pleasant one, even if it's no."
+  },
+  "self": {
+   "zh": "你觉得自己像画里那些权杖，飞在半空，还没有落地。你需要把等的日子也当成日子来过，该吃饭吃饭，该出门出门，不必全耗在候车室里。",
+   "en": "You feel like the wands in the card, in mid-air and not yet landed. You need the days of waiting to count as days too, with proper meals and walks outside, and not all of them spent in a waiting room."
+  },
+  "other": {
+   "zh": "你看到的对方忽快忽慢，有时立刻就回，有时几天没有声音。你容易把它读成冷淡，可手里只有几条短消息，拼不出完整的样子。",
+   "en": "You see someone who runs fast and slow, answering at once and then silent for days. It's easy for you to read that as coldness, but a few short messages aren't enough to make a whole picture."
+  },
+  "bond": {
+   "zh": "你们的钟走得不一样快，这头已经在想明年，那头还在想这个周末。急的等不到回应，慢的大概也觉得在被人催。",
+   "en": "Your clocks run at different speeds: one of you is already thinking about next year, the other about this weekend. The quick one is left waiting for a response, and the slow one probably feels hurried."
+  },
+  "environment": {
+   "zh": "身边的安排老在变，通知一会儿一个样，问三个人有三种说法。你被弄得手忙脚乱，也不全是自己没安排好的缘故。",
+   "en": "Arrangements around you keep changing, each notice contradicts the last, and three people give you three answers. You're being kept on the hop, and that isn't all down to your own planning."
+  },
+  "hopes": {
+   "zh": "你天天催着要结果，真听说明天就有，手心又有点出汗。拖着让你心焦，可只要还没定下来，就还没有人能对你说「不」。",
+   "en": "You ask for the result every day, and when you hear it's due tomorrow your palms go damp. The delay frets you, but as long as nothing is settled, nobody can tell you no."
+  },
+  "option": {
+   "zh": "在候车室坐久了是什么心情，你可能会很熟悉：看一眼牌子，晚点，再看一眼，还是晚点。也许先急一阵，后来索性把手边的小事做了。",
+   "en": "You may come to know the mood of a long sit in a waiting room: glance at the board, delayed; glance again, still delayed. You might fret at first, then use the time to finish some small thing at hand."
+  },
+  "factor": {
+   "zh": "中间要经几道手，是这件事里容易低估的一项。每多一个人转达，多一处要等的回复，出岔子的机会就多一点，日期也得跟着放宽。",
+   "en": "How many hands this has to pass through is easily underestimated. Each extra person relaying a message, each extra reply to wait for, adds a chance of something slipping, and the dates need loosening to match."
+  },
+  "gain": {
+   "zh": "日期改了三回以后，你也许就不怕改期了。哪里爱出岔子，哪里要留余地，心里可能都有了图，连等人的时候也坐得住。",
+   "en": "After a date has moved three times, changes of date might stop frightening you. You could have a map in your head of where things slip and where to leave slack, and even waiting may find you sitting easily."
+  },
+  "cost": {
+   "zh": "你可能要把不少日子交给等待和返工。热情放久了会凉一点，原先说好同行的人，也许先去忙别的了。",
+   "en": "You may have to give up a good many days to waiting and doing things over. Enthusiasm cools when it stands too long, and those who meant to go with you might get busy with something else first."
+  },
+  "common": {
+   "zh": "临时改主意这件事，你们大概都干过，也都被对方改得措手不及过。所以日子要往后挪的时候，两个人多半都知道该怎么办：先道个歉，再给个新日子。",
+   "en": "You've probably both changed plans at the last minute, and both been caught out when the other did it. So when a date has to move, you both probably know what it calls for: an apology first, then a new day."
+  },
+  "conflict": {
+   "zh": "你们争的常是一条被看错的消息，语气读岔了，前一句又没看见。火气上来以后越打越快，每一句都在回答上上句。",
+   "en": "Your quarrels often begin with a misread message, the tone taken wrongly and the line before it missed. Once tempers rise you both type faster, and every reply is answering the one before last."
+  },
+  "communication": {
+   "zh": "要紧的话写完先放十分钟，回来把会让人猜的地方改掉。没等到回复时，先当成对方还没看见，别急着当成不想理你。",
+   "en": "When a message matters, leave it for ten minutes, then come back and fix whatever would make people guess. If no reply comes, assume it hasn't been seen yet before you assume you're being ignored."
+  },
+  "body": {
+   "zh": "你想停，日程还在跑，全靠咖啡把两头接起来。人像在两种速度之间换挡，哪一挡都挂不稳，该饿的时候不饿，该困的时候不困。",
+   "en": "You want to stop, the schedule runs on, and coffee is all that joins the two. It's like shifting between two gears with neither one catching: not hungry at mealtimes, not sleepy at bedtime."
+  },
+  "mind": {
+   "zh": "事情都卡在等回音上，你的念头就在几处来回巡：这边看看有没有动静，那边再看看。一圈走完什么都没变，只是又过去了半个钟头。",
+   "en": "Everything is stuck waiting for a reply, so your thoughts patrol from one spot to the next, checking for any sign of movement. At the end of the round nothing has changed, except that another half hour has gone."
+  },
+  "spirit": {
+   "zh": "有些让人觉得值得的事，本来就没有进度：看云，等一壶水开，陪一个人把话讲完。别的事都堵着的时候，它们倒照常营业。",
+   "en": "Some worthwhile things have no progress bar to begin with: watching clouds, waiting for a kettle, staying until someone has finished what they had to say. When everything else is jammed, they stay open for business."
+  },
+  "persona": {
+   "zh": "你常是喘着气进门的，先说抱歉，再说下一件事。带来的好主意夹在中间，一句就带过去了，你自己可能也觉得可惜。",
+   "en": "You tend to come in out of breath, saying sorry first and then moving to the next thing. The good idea you brought gets squeezed in between and passed over in a sentence, which you may find a pity yourself."
+  },
+  "shadow": {
+   "zh": "等别人回信，你一刻也坐不住。轮到自己欠着的那封，你也许会把它重新标成未读，往下压一压，装作还没看见。",
+   "en": "Waiting for a reply, you can't sit still for a minute. As for the one you owe, you may mark it unread again, let it sink down the list, and act as if you haven't seen it."
+  },
+  "whole": {
+   "zh": "画里那条河在谷地里绕来绕去，弯的地方也是河的一段。你走走停停的日子也一样，都算在路程里，不用扣掉。",
+   "en": "The river in the card winds back and forth across the valley, and the bends are as much river as the rest. Your stop-and-start days are the same: they count towards the distance and needn't be subtracted."
+  },
+  "origin": {
+   "zh": "这件事从根上大概就牵着好几个人、好几道关口，哪一处慢，整件事就跟着慢。它也许本来就不是一口气能跑完的那种。",
+   "en": "At its root this probably depended on several people and several checkpoints, so that when any one of them is slow, all of it is slow. It may never have been the kind of thing you can finish in a single dash."
+  },
+  "disturbance": {
+   "zh": "可能是一个小小的误会：地址写错了一位，日子看差了一天。人都在路上了，才发现要去的不是同一个地方，跑得越快，绕得越远。",
+   "en": "It may have been a small mix-up: one digit wrong in the address, the date misread by a day. Everyone was already on the way before it turned out you were headed for different places, and the faster you went, the longer the way back."
+  },
+  "gravity": {
+   "zh": "「得快点」这个念头牵着你走，它的力气比日程上写的日子还大。每次想停下来看看路，它就又扯一把。",
+   "en": "You're being towed along by the thought “hurry up,” which pulls harder than any date in the calendar. Each time you want to stop and look at the road, it gives another tug."
+  },
+  "resources": {
+   "zh": "款子也许还在路上，东西也在路上，眼下哪样都拿不到手。账面上有多少是一回事，手边能用多少是另一回事，等急了，又容易多付一份加急的钱。",
+   "en": "The payment may still be on its way and so may the goods, and for now you can lay hands on neither. What's on paper and what's in reach are two different things, and when the waiting gets to you it's easy to pay extra for rush service."
+  },
+  "roots": {
+   "zh": "家里的日子也许也过得有点赶：东西没放好就出门，饭没吃完就起身。让你安下心来的，可能是其中一件能慢慢做完的，比如把杯子一只只洗好，放回原处。",
+   "en": "Home life may be rather rushed as well: out of the door before things are put away, up from the table before the meal is done. What settles you could be one thing done slowly, like washing the cups and putting each back in its place."
+  },
+  "joy": {
+   "zh": "你把玩也排成了赶场，一晚上跑三个地方，哪个都没待够。画里那根石柱上爬着红叶，这种好看，只有走得慢的人才留意得到。",
+   "en": "You've turned fun into a tight schedule, three places in an evening and not enough time in any. Red leaves climb the stone pillar in the card, a kind of beauty noticed only by those going slowly."
+  },
+  "daily": {
+   "zh": "上午开的头，下午被别的事冲散，到晚上桌上全是半成品。提示音每响一次，手里的活就断一次，整段的时间剩不下多少。",
+   "en": "What you begin in the morning is scattered by the afternoon, and by evening the desk is full of half-finished work. Every alert breaks the thread again, and few unbroken stretches are left."
+  },
+  "shared": {
+   "zh": "合在一起办的事，容易卡在交接处，两边都以为这一件归对方管。日子合着过，「这件谁来做」就得明明白白说出口。",
+   "en": "Things done together tend to get stuck at the handover, with each side assuming the other has it covered. When life is shared, “who's doing this one” has to be said out loud."
+  },
+  "horizons": {
+   "zh": "想去的地方一再改期，想学的东西开了头又搁下。地图可以先摊着，出不了门的日子，也够你把一个小地方认真读懂。",
+   "en": "The place you want to visit keeps being postponed, and the subject you began has been set aside. Leave the map open; days when you can't go anywhere are long enough to study one small place well."
+  },
+  "calling": {
+   "zh": "想早点有个看得见的成绩，路线就容易一换再换，每次都重新起跑。远处山上那座城堡一直在原地，换来换去的是走过去的路。",
+   "en": "When you want a visible result soon, it's easy to change routes again and again, starting over each time. The castle on the far hill has stayed where it was; the road towards it is what keeps changing."
+  },
+  "community": {
+   "zh": "群里的消息一多，也许有句话被读岔了，隔了半天才有人解释，气氛已经有点怪。遇到这种时候，打一个电话，往往比再发十条都快。",
+   "en": "With so many messages flying about, one line may have been misread and only explained half a day later, when the mood was already odd. At times like that, one phone call is often quicker than ten more texts."
+  }
+ }
+}

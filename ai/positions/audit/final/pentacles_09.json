@@ -1,0 +1,282 @@
+{
+ "card": "pentacles_09",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "时间大半由自己排，小事不必跟谁商量，一个人坐一会儿也挺自在。",
+   "why": "在陪护、负债或刚丧偶的人读到，会觉得每一句都对不上；刚剩一个人的，更会被读成「一个人也挺好」。",
+   "zh": "你手边的日子像这园葡萄，已经结了果，靠的是自己一点点打理。总有一小块时间由自己排，小事不必跟谁商量，一个人坐一会儿，也许也挺自在。",
+   "en": "Your life right now is like this vineyard, with some fruit on the vine, tended bit by bit by you. Some of your hours are yours to arrange, small decisions need no one's approval, and an hour alone might feel quite comfortable.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你的标准是自己过日子养出来的",
+   "why": "断定用户一个人过日子；和家人或伴侣同住的人读来像说错了人。",
+   "zh": "你的标准多半是自己过日子养出来的：几点吃饭，东西放哪儿，都有定规。换成两个人一起做事，处处都要让一点，每一处又都小得不好意思提。",
+   "en": "Your standards were probably formed by running things on your own: when to eat, where everything goes. Doing something together means giving way all over the place, and each point is so small that it feels silly to mention.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "这一次就算没人搭手，也撑得开场面。",
+   "why": "独自陪护、没有朋友或手头见底的人读到，像在说「你不需要人帮」，把求助的门关上了；没有积蓄的人也没有「攒下的东西」可靠。",
+   "zh": "园子养了好些季节，眼下正好靠它：攒下的经验，练熟的手艺，看得出好坏的眼光。这一次可以先靠它撑开场面，有人愿意搭手就更好。",
+   "en": "The garden has had its seasons of care, and now you can draw on it: the experience you've gathered, the skill you've practised, an eye for quality. Lean on it to get started, and if someone offers a hand, so much the better.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文 live off 改成 draw on，经验不能「靠它吃」。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你所在的地方安稳、体面，也给你留了空间。",
+   "why": "在家里受伤害或处境不稳的人，会被一句断言告知「你那里很安稳」。",
+   "zh": "你所在的地方，看上去安稳、体面，也留了些空间。身边的人多半觉得你能照顾好自己，所以不常问你需不需要帮忙。",
+   "en": "From the outside, your surroundings look stable and comfortable, with some room in them. People tend to assume you can look after yourself, so they seldom ask whether you need a hand.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "磕碰多半就从那一刻起。",
+   "why": "被伴侣管控的人读到，等于说「你没先报备，所以才吵起来」；责任全落在「你」一边，也不合「不归罪任何一方」。",
+   "zh": "自己的事自己定，定完了顺口提一句，在你是很平常的事。在另一头听来，可能像收到一张已经盖好章的通知，磕碰就出在这一来一去之间。",
+   "en": "Settling your own affairs and mentioning them afterwards is perfectly ordinary to you. From the other end it may feel like being handed a notice already stamped, and the friction sits somewhere between the two.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：去掉改稿里「两种听法都有来由」：被管控的人会读成对方管得有理。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "眼下的节奏不赶，适合把每一样都慢慢享用。",
+   "why": "生病、陪护或赶工的人，节奏由不得自己，这句断言直接说错。",
+   "zh": "好料子的衣服、应季的水果、晒得到太阳的椅子，你的身体认得出这些好处。哪天节奏松一点，挑一样慢慢享用就好。",
+   "en": "Good fabric, fruit in season, a chair in the sun: your body recognises these comforts. When the pace eases a little, pick one of them and enjoy it slowly.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文改英式拼写。"
+  },
+  {
+   "at": "up.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "大方你是有的，还差一点放心。",
+   "why": "被骗过钱、离过婚的人读到，像在说「你的毛病是不够放心」，等于劝人再把钱交出去；「新功课」也断定了从没和人共有过。",
+   "zh": "和人共有，对你也许是一门要慢慢学的功课。把自己挣来的拿出一部分，变成「我们的」，大方你是有的，拿多少、什么时候放心，都可以慢慢看。",
+   "en": "Owning things together may be something you learn slowly. You're generous enough to turn part of what you've earned into “ours”; how much to put in, and when to feel at ease about it, are things you can take your time over.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文末句理顺。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "想要的东西一样接一样，单看都不算贵，合起来却把手脚绑住了",
+   "why": "欠债、失业的人钱多半花在躲不开的开销上，读到会成了「穷是因为你想要的太多」。",
+   "zh": "想添的、该付的一样接一样，单看也许都不算多，合起来却把手脚绑住了：真正想做的那件事，总是差一点钱，也差一点空。",
+   "en": "Things to buy and things to pay for come one after another. None may be large, but together they tie your hands. For the thing you truly want to do, you're always a little short of money and a little short of time.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "日子小一点，也照样有滋味。",
+   "why": "真正拮据的人读到，有点像「没那么严重」；英文 a smaller life 还会被读成「你的人生变小了」。",
+   "zh": "你有一双会布置的手：几样普通的东西，经你一摆就像样了。手头不宽裕的时候，这个本事尤其好用，省着过的日子里，也能添一点滋味。",
+   "en": "You have a gift for arranging things: a few ordinary objects look right once you've set them out. It's especially handy when money is tight, and can add a little flavour to a careful month.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文改英式拼写。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "该有的场面也不肯省。钱花得比预想快",
+   "why": "手头紧的人读到像被数落「爱面子才没钱」。写成心里的愿望就够了，不必断定已经在这样花。",
+   "zh": "你想把日子过得体面，该添的想添上，该有的场面也想有。钱却常常走得比预想快，你正琢磨的，是哪几样可以先停一停。",
+   "en": "You want your life to look the part, with the things it needs in place and every occasion done properly. But money often goes faster than planned, and what you're working out now is which items could wait.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你给身体买了不少好东西，留给它的时间却不多。",
+   "why": "生病、失眠或在陪护的人读到，像在说睡不好是自己不肯留时间；手头紧的人也没有「买了不少好东西」。",
+   "zh": "给身体添一样好东西，有时比给它腾出时间容易。好枕头也许有了，整觉却由不得自己；它想要的犒劳，也许只是几个不排事的傍晚。",
+   "en": "Getting your body something nice can be easier than finding it time. The good pillow may be there, while a full night isn't always yours to command; the treat it wants may be a few evenings with nothing planned.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "养活了一棵小苗",
+   "why": "流产或刚失去要照顾的人、宠物的读者，会在「养活了」（英文 kept alive）上被扎一下。",
+   "zh": "近来让你觉得有意义的，也许是些很小的事：陪人说了一晚上话，把窗台的花浇透了。它们填不满整个日子，但空着的地方会因此少空一点。",
+   "en": "What feels meaningful to you lately may be quite small: an evening spent talking with someone, a good watering for the plants on the sill. Such things don't fill the whole day, but they make the empty part a little less empty.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "拉着你的是一份舒服：事情有人安排好，主意有人代你拿……每次想自己走几步，都要先舍得离开它。",
+   "why": "经济上被伴侣或家人捏住、想走走不了的人读到，等于「你不走是因为舍不得舒服」；靠人照料的病人也会被说成贪图省事。",
+   "zh": "拉着你的也许是一份省心：事情有人安排好，主意有人代你拿，空下来的那一会儿不用去面对。想自己走几步时觉得吃力，也很自然，原来有人接着的那些，得一样一样学着自己拿。",
+   "en": "What pulls at you may be the relief: someone has seen to things, someone else makes the calls, and the empty hour never has to be faced. If walking on your own feels like hard going, that's natural: what others used to carry has to be picked up piece by piece.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：改稿里「未必是贪图舒服」和 spoiled 先提了指责再否认，末句又像劝人别走，都换掉。"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "日子能动得了的，多半是外面那一层。",
+   "why": "丢了工作、房子或亲人的人读到，会觉得失去的只算「外面那一层」，是把难处说轻。",
+   "zh": "手头松也好，紧也好，你泡茶的讲究没变过，对朋友的记挂也没变过。日子会带走不少东西，这几样还在你身上。",
+   "en": "Whether money is easy or tight, you're as particular about your tea as ever, and you think of your friends just as often. Circumstances can take a good deal away, and these are still part of you.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "花在样子上的心思两边都不少，问一句近况的时候，相比之下就少了些。",
+   "why": "和 rev.bond（该有的都有，却说不上话）、rev.conflict（东西越添越多，话没等到）是同一件事：东西够了，话不够。common 留在共同的讲究上即可。",
+   "zh": "杯子要好看，出门要体面，日子要过得像样，你们也许都有这一点讲究。一起挑一只碗、布置一张桌子的时候，大概最合拍。",
+   "en": "Nice cups, a decent appearance, a life that looks well kept: you may both be a little particular in this way. You're probably most in tune when choosing a bowl or laying a table together.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "这份依靠，可能比你以为的要深一点。",
+   "why": "和 rev.gravity 同类：要看人脸色过日子的人，会被说成「你太依赖对方」。",
+   "zh": "也许有些事你以为是自己定的，其实先看过了某个人的脸色，或者先想过对方还肯不肯帮忙。这份顾虑，可能比你以为的更常替你拿主意。",
+   "en": "There may be decisions you think of as your own that were first checked against someone's mood, or against whether they'd go on helping. That wariness may be making up your mind more often than you realise.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.past",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "judgment",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "你也许下过一段慢功夫，很多事是一个人扛下来的。那时练出的自律和眼光还在，凡事不求人的那股劲，如今可能正慢慢松下来。",
+   "en": "You may once have put in long, patient work, much of it carried alone. The discipline and good judgement from that time are still with you, while the need to do everything unaided could be easing.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "想一想，做了决定之后，你还能不能照自己喜欢的方式过日子，时间、钱和心情都算在内。三样里哪一样最动不得，只有你知道。",
+   "en": "Consider how far you could still live the way you like afterwards, counting time, money and peace of mind. Only you know which of the three can least be touched.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "up.communication",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "apologize",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "说自己的成绩不必先打折，说自己的需要也不必先道歉。语气平平地讲出来就好，这样别人也更容易照实回应你。",
+   "en": "You needn't discount your achievements before mentioning them, or apologise before stating a need. Say both in an even tone, and people find it easier to answer you just as plainly.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "脑子里常有一本账在翻：这个月花了多少，欠着谁一份人情，什么时候才能全靠自己。越算越细，心里反而越不踏实。",
+   "en": "There's always an account book turning in your head: what you spent this month, whom you owe a favour, when you'll be able to manage entirely on your own. The finer the sums get, the less settled you feel.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "「怨」字有分量，但前有「也许」，后面接「很多人都有」「算不上忘恩」，靠人照料的病人读来也被接住了。"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "「也许借了别人的力」只举了支持、名头、落脚处三种泛指，没有编出具体往事。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "past 写练出的自律和独扛，origin 写地基稳，角度够分开，「多半」也留了余地。"
+  },
+  {
+   "at": "up.conflict",
+   "ok": false,
+   "note": "担心成立：责任全落在「你」一边，已列入 issues。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "和星币国王逆不撞：这张写体面和花销，那张写赢和掌控；只对手头紧的人偏重，已另列低。"
+  },
+  {
+   "at": "up.present",
+   "ok": false,
+   "note": "改过后仍断定时间宽裕、独处自在，丧偶和陪护的人读着不贴，已列低。"
+  }
+ ]
+}

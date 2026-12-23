@@ -1,0 +1,415 @@
+{
+ "card": "swords_03",
+ "issues": [
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "你正在一点点缓过来，能照常吃饭、说笑，偶尔才被什么勾起来一下。",
+   "why": "「现在」是每个牌阵都有的位置。刚失去亲人、刚分手、正吃不下饭的人，会被告知「你已经照常说笑了、只是偶尔难过」：不是事实，也像在说没那么严重。",
+   "zh": "你也许正在一点点缓过来：有时能好好吃完一顿饭，也笑得出来，过一会儿又被什么勾起来。松一阵、疼一阵，都算在路上，用不着急着分清好了没有。",
+   "en": "You may be recovering bit by bit: sometimes you can finish a meal and even laugh, and a little later something catches you again. Easier spells and sore ones are both part of the way, and you needn't hurry to decide whether you're better yet.",
+   "resolution": "fixed",
+   "note": "成立；英文 over it 对丧亲的人偏硬，换掉"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "q": 1,
+   "severity": "高",
+   "quote": "You may both have been knocked about a little",
+   "why": "英式英语里 knock someone about 就是「动手打人」，再加 a little：被伴侣打过的人会读成「你们俩都挨过一点打」。另外这一段和 rev.bond（能说话、碰到痛处就放轻脚步）几乎是同一件事，一并换成「共同的记忆」。",
+   "zh": "那段不好过的日子，你们也许都还记得，只是记住的地方不太一样。能把两份记忆放在一起讲，谁也不说谁记错了，在你看来，就是眼下最踏实的共同点。",
+   "en": "You may both remember the hard stretch, though not the same parts of it. Being able to lay the two memories side by side, with neither told they've got it wrong, is to you the most solid thing you have in common now.",
+   "resolution": "fixed",
+   "note": "成立；改稿「不急着争哪份更准」会让受过伤害的人读成别争了，换掉"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "以前的失望可能也混在里面，一起疼起来，你才会觉得这次格外重。",
+   "why": "刚失去亲人或刚被欺骗的人会读成：这件事本身没那么重，是旧账让你放大了。",
+   "zh": "让你刺痛的，也许不止眼前这一件。这一件本来就够重了，以前的失望可能也混在里面，一起疼起来，你就更难分清哪一下是哪一下。",
+   "en": "What stings may be more than this one thing. This alone is heavy enough, and older disappointments could be mixed in with it, all aching together, which makes it harder to tell one hurt from another.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "你觉得自己还撑得住",
+   "why": "正撑不住的人被告知「你觉得自己撑得住」，既不是事实，也会让人更不敢开口求助。",
+   "zh": "撑不撑得住，也许每天都不太一样，你只是不想被人催着走出来。道理和笑话都可以先等一等，眼下对你更管用的，也许是一顿热饭，和一个不用回答问题的晚上。",
+   "en": "How well you can bear it may change from day to day; you just don't want to be hurried past it. Reasoning and jokes can wait. What helps you more for now may be a hot meal and an evening without questions.",
+   "resolution": "fixed",
+   "note": "成立；英文 the other side of it 对丧亲的人有歧义，换掉"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "不用再撑，也不用再替谁圆话",
+   "why": "「不用再撑」单独看就是轻生念头里常出现的那句话，又写在「可能得到什么」里、后面接「松一口气」。英文 brave face 没有这个问题，中文补上宾语即可。",
+   "zh": "不用再撑着笑脸，也不用再替谁圆话，这样的坦白可能会让你松一口气。哭过、说过之后，心里也许能腾出一小块地方，放点别的。",
+   "en": "No more brave face and no more covering for anyone: such honesty might come as a relief. After the crying and the talking, there may be a small space inside for something else.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "正学着原谅",
+   "why": "被伤害、被欺骗的人未必想原谅，这里写成了用户已经在追求的目标；丧亲的人还会读成「你有什么需要被原谅」。",
+   "zh": "你想让这件事慢慢安静下来，先从对自己少追问几句开始，原不原谅谁，可以以后再说。哪天想起来又难受，你也不把那算成退步。",
+   "en": "You'd like this to grow quiet in its own time, starting by questioning yourself a little less; whether to forgive anyone can wait. If it hurts again on some days, you don't mean to count that as going backwards.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个想讨回来的公道，可能都得由你自己划掉",
+   "why": "正在维权、申诉或被家暴过的人，会读成「想好起来就得放弃讨公道」。",
+   "zh": "有一句道歉也许还没等到，就得先过起自己的日子。这不容易，也急不来。不再天天想着它，既不等于那件事没什么，也不等于你不再要个说法。",
+   "en": "You may have to get on with your own days before an apology has come. It isn't easy, and it can't be hurried. Not thinking of it every day doesn't mean it was nothing, or that you've stopped wanting an answer for it.",
+   "resolution": "fixed",
+   "note": "成立；改稿前后接不上，也没护住还在讨说法的人，重写"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "原谅这件事可能要分好几次才做得完，前面那几次也都算数。",
+   "why": "默认用户说过原谅、并且该把它「做完」。被伤害过的人会读成：还介意就是没原谅干净。",
+   "zh": "嘴上说过去了，心里也许还有一两处介意，夜里想起来仍会较真。这份介意不算小气，它可能只是记得，那件事当时真的伤到了你。",
+   "en": "You may say it's behind you and still mind a point or two, arguing it over again late at night. Minding doesn't make you petty; it may simply be remembering that the thing truly hurt you at the time.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "一头是往前走的轻松，一头是回头再看一眼的习惯。近来前一头的力气大了些",
+   "why": "丧亲的人会读成：离开那个人让你轻松，想念只是个习惯。也断言了用户正在往前走。",
+   "zh": "你被两头牵着：一头是眼前要过的日子，一头是回头再看一眼的心思。近来前一头的力气也许大了些，不过想回头的时候，照样可以停下来看一会儿。",
+   "en": "You're tugged from two ends: the days in front of you, and the wish to look back once more. Lately the first may have grown a bit stronger, though whenever you want to look back, you can still stop and do so for a while.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "信任补起来比当初建的时候慢，缝过的地方看得出针脚，也可以是结实的。",
+   "why": "被伴侣或家人伤害过的人会读成「慢慢补，会好的」，等于劝人留下。补一句由你决定。",
+   "zh": "和人重新靠近时，你会先试探，再多给一点。信任补起来比当初建的时候慢，补不补、补到哪一步，都由你来定；愿意缝的地方，看得出针脚，也可以是结实的。",
+   "en": "When you move closer to someone again, you test first and then give a little more. Trust mends more slowly than it was made, and whether to mend it, and how far, is up to you. Where you choose to sew, the stitches show, and the seam can still be strong.",
+   "resolution": "fixed",
+   "note": "成立；英文补回「看得出针脚」"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你看事情宽了一点，不急着分谁对谁错。",
+   "why": "被欺骗、被伤害的人会读成「想开点，别计较对错了」，而且写成了用户已有的态度。",
+   "zh": "难受的时候，人往往只看得见眼前几步。近来你也许又愿意抬头望一望远处了，像望着画里雨中的那座拱桥；想去看什么、学什么，先记下一两样就好。",
+   "en": "When you're hurting, you often see only the next few steps. Lately you may feel like looking further off again, as if toward the arched bridge in the rain; for now it's enough to note down one or two things you'd like to see or learn.",
+   "resolution": "fixed",
+   "note": "成立；改稿「两边隔得那么开，怎样走过去」/find a way across，刚失去亲人的人会读成去找那个人，重写"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "把「你怎么能这样」换成「听到那句话，心里很不好受」，人会更容易听进去。",
+   "why": "被欺骗、被伤害的人会读成：先管好你自己的语气。加一个前提，把选择权还给用户。",
+   "zh": "想让对方听懂的时候，可以试试把「你怎么能这样」换成「听到那句话，心里很不好受」。别人向你诉苦时也一样，先陪着听完，主意晚点再出。",
+   "en": "When you want to be understood, you could try “that was painful to hear” in place of “how could you.” When others bring you their troubles, listen to the end first and save the suggestions.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "a book that could belong to either of you",
+   "why": "中文是「不知道该归谁的书」，丧亲和分手都读得通；英文写成 either of you，直接认定用户刚和另一个人分开。",
+   "zh": "伤心的时候，连东西怎么分也会疼：一把还回来的钥匙，一本不知道该归谁的书。它值多少钱是一回事，从手上经过的那一下，是另一回事。",
+   "en": "When you're hurt, even sorting out belongings can sting: a key handed back, a book that no longer has a clear owner. What it's worth is one matter, and the moment it passes through your hands is another.",
+   "resolution": "fixed",
+   "note": "成立；英文改稿不通顺，换说法"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "约会不必全都推掉，留一个能坐在一起不说话的朋友，也许正合适。",
+   "why": "独居、没有朋友的人会读到自己没有的东西；「约会」也容易读成恋爱约会，英文没有这层意思。",
+   "zh": "这段时间你可能不太想见人，热闹的场合反而让你觉得孤单。不必勉强自己合群，去一个有人在、又不用说话的地方坐坐，也许正合适。",
+   "en": "You may not feel much like seeing people these days, and lively places can make you lonelier. You needn't force yourself to join in; sitting somewhere with others around and no need to talk may be about right.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "旁人的进度比你快。",
+   "why": "把难过说成有「进度」，正在丧亲或失恋的人会读成自己落后了。后面几句很好，只换这一句。",
+   "zh": "旁人先回到了平常的日子。关心的话渐渐少了，大家照常说笑，你偶尔还会被某句话碰到一下，却不知道这时候再提，合不合适。",
+   "en": "The people around you have gone back to ordinary life first. The kind enquiries are fewer, everyone is laughing as usual, and now and then a remark still catches you, though you're not sure it's all right to bring it up any more.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "前一句已经说出口",
+   "why": "断言用户（或对方）已经原谅了；没有原谅的人会觉得被替自己做了主。加个假设就行。",
+   "zh": "「原谅了」和「不疼了」，也许是两回事。就算前一句说出了口，后一件还要些时候，偶尔的一下迟疑，就会让人怀疑先前那句算不算数。",
+   "en": "“It's forgiven” and “it no longer hurts” may be two different things. Even if the first has been said, the second needs more time, and one small hesitation can make it seem as if the words hadn't counted.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "前一阵花在安慰自己上的钱，近来也许慢慢省下来了。你重新舍得买的",
+   "why": "手头紧的人会读成在说自己乱花钱，还默认现在有余钱添东西。",
+   "zh": "伤心的时候，东西好不好用都无所谓；近来你也许又开始在意了：锅底该刷一刷，那双走得远的鞋还能再补一补。心思慢慢回到了过日子上。",
+   "en": "While you were hurting it hardly mattered whether things worked; lately you may have begun to care again. The pan could do with a scrub, the good walking shoes can be mended once more, and your thoughts are returning to everyday living.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "按时出门，照常收工",
+   "why": "失业或在家陪护的人没有「出门、收工」，而这一段把恢复全归功于它。",
+   "zh": "也许是一些规律的小事，把你一点点拉了回来：差不多的钟点起床，出门走一趟，下午换一杯热茶。只是别把日子塞得太满，满到连叹口气的空都没有。",
+   "en": "Small regular things may have been pulling you back bit by bit: getting up at about the same hour, going out once, a fresh cup of tea in the afternoon. Just don't pack the day so tightly that there's no room even for a sigh.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你正难过着，这份难过有它的来由，算不上想得太多。你已经能抬眼看着它了，像画里那道平静的视线，这一步比你自己以为的要难得。",
+   "why": "刚失去亲人、还没法面对的人被告知「你已经能抬眼看着它了」；「现在」位出现得最多，留出看不下去的余地",
+   "zh": "你正难过着，这份难过有它的来由，算不上想得太多。能像画里那样抬眼看它一会儿，已经很不容易；看不下去的时候，先移开眼也行。",
+   "en": "You're sad right now, and with reason; you aren't overthinking it. Being able to raise your eyes to it for a while, as in the card, is hard enough already, and when you can't bear to look, it's fine to look away.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你们中间也许横着一句话，或者一件伤人的事。你看得见这段距离，也还没想好要不要伸手；另一头是什么心情，眼下你只能猜。",
+   "why": "对方若已不在，英文 reach across、the far side 会读到别处；中文「另一头」一并改",
+   "zh": "你们中间也许横着一句话，或者一件伤人的事。你看得见这段距离，也还没想好要不要先开口；对方是什么心情，眼下你只能猜。",
+   "en": "There may be a remark lying between you, or something that was done and hurt. You can see the distance, and you haven't decided whether to speak first; how the other person feels, you can only guess for now.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "你总被拉回到疼的那一处，像是忍不住翻翻旧消息，或再走一遍从前常走的路。也许你是想从里面找到一句话，好让自己可以停下来。",
+   "why": "「好让自己可以停下来」/let you stop 单独看有歧义",
+   "zh": "你总被拉回到疼的那一处，像是忍不住翻翻旧消息，或再走一遍从前常走的路。也许你是想从里面找到一句话，找到了，就不用再翻了。",
+   "en": "You keep being drawn back to the sore spot, as if you couldn't help rereading old messages or walking a street you used to walk. Perhaps you're looking for one sentence in there, and once you had it you wouldn't need to search any more.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "亲近的人之间，伤心有时也是共有的。要走过这一段，可能得让对方看见你疼在哪里，也容对方用自己的方式难过。",
+   "why": "和 swords_02.up.shared 同类：被亲近的人伤害过的人，会读成得把伤处露给那个人看",
+   "zh": "亲近的人之间，伤心有时也是共有的。要是信得过，可以慢慢让对方看见你疼在哪里，也容对方用自己的方式难过。",
+   "en": "Between people who are close, sorrow is sometimes shared as well. If you trust them, you could let the other person see, a little at a time, where it hurts, and leave them room to be sad in their own way.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你已经从难受的日子里走过一段，知道自己什么时候会低落，也知道做些什么能缓过来。这套自己摸索出来的办法，现在就能用。",
+   "why": "刚失去的人被断言「知道做些什么能缓过来」",
+   "zh": "难受的日子你也走过一段了，大概摸到了一点门道：什么时候容易低落，做点什么能好过一会儿。这些小办法不起眼，眼下就用得上。",
+   "en": "You've come some way through hard days, and you've probably picked up a thing or two: when your mood tends to dip, and what makes it easier for a while. They're small methods, and you can use them now.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你可能会找回一些力气，愿意再信一次、再试一次，动作也许比从前小，步子比从前稳。受过的疼，或许还会让你更懂得别人的难处。",
+   "why": "「受过的疼会让你更懂别人」，丧亲的人会读成这场失去是有好处的",
+   "zh": "你可能会找回一些力气，愿意再信一次、再试一次，动作也许比从前小，步子比从前稳。遇到别人难过，你或许也知道怎么在旁边坐一会儿。",
+   "en": "You might get some strength back and be ready to trust or to try again, with smaller moves and a steadier step. When someone else is sad, you may also know how to sit beside them for a while.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "画里的心像石头雕成的，也挂着雨水，硬气和容易掉泪可以同时在你身上。疼过的痕迹留着就好，不必磨平，也不必总拿给人看。",
+   "why": "「也不必总拿给人看」会读成嫌人诉苦；「不必磨平」又和 rev.spirit 重复",
+   "zh": "画里的心像石头雕成的，也挂着雨水，硬气和容易掉泪可以同时在你身上。疼过的痕迹留着就好，给不给人看，都随你。",
+   "en": "The heart in the card looks carved from stone and is wet with rain; being tough and being easily moved to tears can both be true of you. The mark can stay, and whether you show it to anyone is up to you.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你也许正慢慢把住处变回自己的样子：换床单，挪桌子，让有些角落不再刺眼。能在自己屋里不知不觉哼起歌来，大概就是安心了。",
+   "why": "刚失去同住的人会读成：把那个人的东西收走，家才算变回你的",
+   "zh": "你也许正慢慢把住处收拾得能歇一歇：换床单，挪桌子，有些东西还舍不得动，就先放在那儿。哪天在屋里不知不觉哼起歌来，大概就是安心了。",
+   "en": "You may be gradually making your place somewhere you can rest: fresh sheets, a table moved, and whatever you can't bear to touch left where it is for now. If you catch yourself humming there one day, that's probably what feeling settled means.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "There may have been sorrows once that you put away so neatly the people around you didn't know. They've perhaps faded since, leaving a faint mark whose old shape you can still recognize when you brush against it.",
+   "why": "英文直引号或美式拼写",
+   "zh": "曾经有些难过，你也许收得很好，好到身边的人未必察觉。后来它可能自己淡了一些，留下一道浅浅的痕，偶尔碰到，还认得出当时的形状。",
+   "en": "There may have been sorrows once that you put away so neatly the people around you didn't know. They've perhaps faded since, leaving a faint mark whose old shape you can still recognise when you brush against it.",
+   "resolution": "fixed",
+   "note": "只统一英式拼写和弯引号，意思没动",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "「也许舍不得让它过去」有余地，也没有催人放下，丧亲的人读着是被理解。"
+  },
+  {
+   "at": "up.past",
+   "ok": true,
+   "note": "「也许有过」「大概」都在，只写状态，不算编经历。"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "「也许」「大概」留了余地，说的是你后来长出的分寸，没有说受伤是好事。"
+  },
+  {
+   "at": "up.calling",
+   "ok": true,
+   "note": "落在「评语说不尽你这个人」，是在护着人，不算说教。"
+  },
+  {
+   "at": "up.environment",
+   "ok": true,
+   "note": "末句明说难过不等于脆弱，可以。"
+  },
+  {
+   "at": "up.hidden",
+   "ok": false,
+   "note": "「你才会觉得这次格外重」会把眼前这件说轻，见 issues。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "两处余地都在，没有逼人哭。"
+  },
+  {
+   "at": "rev.message",
+   "ok": true,
+   "note": "「你没有丢下它」对丧亲的人很稳，不动。"
+  },
+  {
+   "at": "up.self",
+   "ok": false,
+   "note": "热饭和不用回答问题的晚上没问题，「你觉得自己还撑得住」有问题，见 issues。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "写成场景自己回来，不再怪人想太多。"
+  },
+  {
+   "at": "rev.obstacle",
+   "ok": false,
+   "note": "只剩「旁人的进度比你快」一句，见 issues。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "「也许还会想起」没有断言已经想得少了，迟到的反驳也允许说完。"
+  },
+  {
+   "at": "up.resources",
+   "ok": false,
+   "note": "中文可以，英文 either of you 认定了分手，见 issues。"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "「用不着先变得毫发无伤」稳。"
+  },
+  {
+   "at": "rev.whole",
+   "ok": true,
+   "note": "「也不必总拿给人看」略近嫌人诉苦，但前后都在护着人，可以留。"
+  }
+ ]
+}

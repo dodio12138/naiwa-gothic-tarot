@@ -1,0 +1,237 @@
+{
+ "card": "pentacles_13",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "当时以为日子本来就是这样",
+   "why": "刚失去父母或长辈的人，会读成「人在的时候你没珍惜」。",
+   "zh": "也许有过一段很有烟火气的日子，东西有人添，冷暖有人问，锅里总多留一份。后来轮到自己照看一摊事，那些做法多少还在手上，像是接过来的一点底子。",
+   "en": "There may have been a time when the cupboards were kept full, somebody asked if you were cold, and an extra portion was always saved. Now that you have things to look after, some of those ways are still in your hands, passed on to you.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼下还应付得来，也有余力看看别人缺什么。",
+   "why": "在陪护、重病或被债压着的人早已没有余力；读到像在说「你还行，再顾顾别人」。",
+   "zh": "身边总有几样是你理顺了的，该修的修了，该回的回了，桌上也腾得出一块空地。事情不算少，好在轻重你心里有数；还有力气时，也会看看别人缺什么。",
+   "en": "Some things around you are in order, thanks to you: something mended, messages answered, and there's clear space on the table. There's plenty to do, but you know what matters most, and when you have strength to spare you notice what others need.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：「先做哪样」和 up.support 重了，换成「轻重心里有数」。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "a plant that's hard to kill",
+   "why": "中文是「养得活的绿植」，英文用了 kill，刚失去亲人、宠物或孩子的人会被这个词硌到。",
+   "zh": "把你待得最久的那个角落收拾舒服：换一盏亮一点的灯，添一块垫子，放一盆养得活的绿植。收拾好了，先自己坐进去。",
+   "en": "Make the corner where you spend the most time comfortable: a brighter lamp, a cushion, an easy-going plant. When it's ready, be the first to sit down in it.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼前的难处，一大块能这样化开。",
+   "why": "丧亲、重病、欠债的人读到，等于说擦擦桌子难处就去了一大半，是「没那么严重」。",
+   "zh": "从手边最近的一圈理起，是你熟悉的路数：桌子擦干净，饭热上，哪样先做、哪样能等，也就有了眉目。难处未必因此变小，手上先有了一件做得动的事。",
+   "en": "Starting with whatever is nearest is a way you know well: wipe the table, warm the food, and it becomes clearer what comes first and what can wait. The difficulty may be no smaller, but there's one thing in hand that you can do.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 4,
+   "severity": "中",
+   "quote": "你们关心人，多半是动手：",
+   "why": "「动手」也是打人的意思；被伴侣打过的人读到「关心人多半是动手」，第一眼会非常刺。英文 by hand 没有这个问题。",
+   "zh": "你们关心人，多半落在做的事上：添件衣服，留一份饭。偏偏有时想要的只是一句「你怎么想」，汤是热的，话却没等到，两份心意在同一张桌上错了过去。",
+   "en": "Care between you usually comes by hand: an extra layer, a plate kept warm. Sometimes, though, all that's wanted is “what do you think.” The soup is hot, the question never comes, and two good intentions miss each other at one table.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许是园子里多了一张嘴要喂：一只跟着你回家的猫",
+   "why": "「多一张嘴」（one more mouth to feed）惯指添了孩子，流产的人会被扎到；刚失去宠物的人读到「跟你回家的猫」也难受。",
+   "zh": "也许是手上多了一样要照看的：替邻居浇几天的花，一件临时接过来的事。你可能是乐意的，只是一天里的钟点没有跟着变多。",
+   "en": "Perhaps there was one more thing to look after: a neighbour's plants to water for a few days, a task you took on at short notice. You may have been glad to do it; it's just that the day didn't grow any extra hours.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文改英式拼写。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "拉着你的，是那些被你养着、种着、惦记着的，它们望着你",
+   "why": "刚失去宠物或孩子的人，会想到再也不会抬头望着自己的那一个。",
+   "zh": "拉着你的，也许是手边那些等着浇水、等着收拾、放心不下的事，像台阶旁那只抬头的白兔，叫人迈不开步。你嘴上说要走，总要先回去看一眼。",
+   "en": "What pulls at you may be the things waiting to be watered, tidied or checked on, like the white rabbit looking up by the steps, and it's hard to walk past. You say you're leaving, and first you go back to check.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Not wanting to seem mean",
+   "why": "mean 在美式英语里是「刻薄、凶」，中文说的是「小气」。",
+   "zh": "你其实很会算，一斤苹果差几毛都知道。怕显得小气，你也许就装作没留意，把话转到今年的苹果甜不甜上。",
+   "en": "You're good with numbers and know to the penny what the apples cost elsewhere. Not wanting to seem stingy, you may pretend not to notice and talk about how sweet they are this year.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你能把工作和生活一起端稳……同事来你桌边坐一会儿",
+   "why": "断定有工作、有同事，失业或全职在家照顾人的读者落空。",
+   "zh": "你能把几头的事一起端稳，午饭前回完消息，出门时顺路把零碎的事办了。有人来你桌边坐一会儿，事情也就顺便谈妥了。",
+   "en": "You can carry several things on one tray: messages answered before lunch, small errands done while you're out. Someone sits at your table for a while, and the matter gets settled along the way.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文 by your table 改成 at。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "愿意帮忙的人越来越少，你手上的越堆越高。",
+   "why": "独自陪护、没人搭手的人读到，成了「没人帮是因为你挑剔」。",
+   "zh": "你手上堆的未必都该归你，只是交出去也不容易放心：叠好的衣服想再叠一遍，托给人的活儿又想拿回来。能歇的那一会儿，就这样被占掉了。",
+   "en": "Not everything in your pile need be yours, but handing it over doesn't come easily either: you want to refold the folded laundry and take back the job you gave away. There goes the little rest you might have had.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：洗碗和 rev.shadow 重了，换成叠衣服；英文首句理顺。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "选一件你一直替别人做的小事，这周把它交还给本人。",
+   "why": "照顾重病家人的人没法「交还给本人」，读到会觉得自己连这条也做不到。加一个「做得来」就避开了。",
+   "zh": "选一件你一直替别人做、其实对方也做得来的小事，这周把它交还给本人。说好了就不去补，做得马虎一点也先别接手。",
+   "en": "Choose one small thing you always do for someone who could manage it, and hand it back to them this week. Once that's agreed, don't fix it afterwards, even if it's done a little carelessly.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "把自己也写到那张单子上，人才算到齐。",
+   "why": "刚失去家人的人读到「人才算到齐」（then everybody's there），会立刻想到再也到不齐的那一个。",
+   "zh": "每个人爱吃什么你都记得，偏偏要想一会儿，才说得出自己那一份。那张单子上，也该有你自己的一行。",
+   "en": "You know what everyone likes to eat, and yet you have to think for a moment before you can name your own favourite. That list should have a line for you as well.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "一把空着的椅子，上面什么也没放，也许是眼下最缺的一件家具。",
+   "why": "刚失去亲人的人，家里正有一把空椅子和一屋子没收拾的遗物；读到「最缺一把空椅子」（An empty chair… you're missing）是直接戳在伤口上。",
+   "zh": "住处可能堆了太多等着收拾的东西，待在里面也歇不下来。不用一次理完，先清出一个角落，够你安安静静坐一会儿，就很好。",
+   "en": "The place where you live may hold too many things waiting to be sorted, so that even being there isn't restful. There's no need to sort it all at once; one cleared corner, big enough to sit quietly in, is plenty.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：去掉灯，免得和 up.advice「角落换一盏灯」撞上。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "只是名单上漏写了一个人。",
+   "why": "和 rev.whole「人才算到齐」同类：刚失去家人的人会想到名单上少掉的那一个。",
+   "zh": "你知道每一盆花几天浇一次水，却说不上来自己上回睡够是什么时候。这份细心本来就有，分几滴给自己也好。",
+   "en": "You know how often each plant needs watering, but couldn't say when you last had enough sleep. The care is there already, and a few drops of it could go to you.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favors",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "这段来往落在实处：谁忙不过来，另一个就搭把手；手边的东西，也常互相借着用。话不必说得很深，做过的这些小事已经替你们说了不少。",
+   "en": "This bond lives in practical things: when one is swamped the other pitches in, and belongings go back and forth between you. You needn't say anything profound; all these small favours say a good deal for you.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "labor",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "琐事多到装不下的时候，反而有机会把分工重新摆上桌面。这条路也许会让你练出一句很有用的话：「这个，得换个人来做。」",
+   "en": "When the chores no longer fit, there's a chance to put the division of labour back on the table. This path might teach you a very useful sentence: “Someone else needs to do this one.”",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已加「大概」，写的是逛市场、挪沙发，不再断言。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "整张的母题「照顾别人忘了自己」仍多，但琐事、物质、条件不足、放不下手分得开，这一段还给了能用的东西。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "已改成清琐事、想歇一天，不再惦记存款，和牌义贴住了。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": true,
+   "note": "现在写休假交代清单，和 hidden 的没写进清单的活分开了。"
+  },
+  {
+   "at": "up.roots",
+   "ok": true,
+   "note": "「亲近的人」配了「大概」，写的是记得别人口味，丧亲的人读来是温的。"
+  },
+  {
+   "at": "rev.message",
+   "ok": true,
+   "note": "和皇后逆位拆开后仍说最后才顾自己，「也许」在，不责怪。"
+  },
+  {
+   "at": "rev.obstacle",
+   "ok": false,
+   "note": "不再和皇后逆撞，但对独自陪护的人成了责怪，已列中。"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "card": "wands_03",
+ "read": 76,
+ "verdict": "画面和牌义没有错，沟通、建议、引力写得好。逆位「家与根基」编了用户家里的事，必须改；等消息和船的意象过密。",
+ "issues": [
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "家里的灯泡坏了几天也没换",
+   "why": "把用户家里的事写成既成事实，还暗示顾不上家。写作说明点名「家里角落很久没动过」这类写法越界，这句是同一种。",
+   "fix": "改成留余地的说法，例如心思在外头久了，近处的小事可能容易被放过。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "热心的慢慢也不张罗了",
+   "why": "群体说的是猜测，这里把朋友聚不齐、热心的人撒手、用户语气变虚都当事实讲。",
+   "fix": "加「也许」，少断言朋友的状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "第一批回音来了，比预想的远",
+   "why": "扰动要留余地，这段通篇当成已经发生的事来说，没有一个「也许」，又只给了一种情形；没在等回音的人读来对不上。",
+   "fix": "加「可能」，或换成能对上更多处境的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最难受的倒不是损失",
+   "why": "前一句有「也许」，这一句直接断言用户的感受，还把损失说轻了。",
+   "fix": "改成可能的口气，不拿损失作比较。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "说着「不着急」的时候，你可能已经在心里怪别人慢了",
+   "why": "和 up.hidden「你嘴上说不急，也许每天都在暗暗数日子」开头、结构、意思都一样，阴影和潜意识分不开。",
+   "fix": "hidden 只留「想被远处的人认可」那一层，去掉嘴上说不急。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "隔一会儿就想看看有没有消息",
+   "why": "正位「等消息」撑了太多段：message、present、future、obstacle、advice、hidden、hopes、option、factor、cost、bond、common、conflict、daily。查看消息的动作在 present、advice、hopes 和逆位 message、body 里反复出现。",
+   "fix": "留六七段，其余写扩展、放手、格局、往来流通这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "心却总有一半在海上",
+   "why": "船和航海的意象两面都用得太密。正位有 past「掌舵」、present、obstacle「远处那几条船」、bond「靠岸」、cost、mind「航程表」、whole「放船」、roots「码头」、shared「水路」、calling；逆位有 self「岸边」、support「船还没回港」、bond「船班」、hopes「那条船」、mind「掌舵的人」、calling「航线」。上限是三次。",
+   "fix": "每个方向留三段左右，其余改成实际情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "真正扯着你们的是那段空等",
+   "why": "和 up.conflict「摩擦就从「怎么还没消息」这句话里生出来」同一个意思，正逆位分不开；正位那段「等得没个头」本来就更像逆位。",
+   "fix": "逆位保留追究责任；正位改写成铺得多大、放手多少上的分歧。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "借出的没还，垫付的没结",
+   "why": "和 up.resources「借出去的书，垫下去的款子」用同一组例子；末句「少一点排场，多一点准时」里的排场前面没有铺垫，来得突兀。",
+   "fix": "逆位换一组例子，例如预算比预计多花、手头要留余地，末句顺着写。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "越说明那条船上装着你看重的东西",
+   "why": "和 rev.message「改口说其实也没多想要，每一样都在透露，这件事对你有多重」意思一样；「压低预期」还出现在 rev.past 和 rev.conscious。",
+   "fix": "hopes 换一对期待与害怕，例如想要一个准话，又怕准话是不成。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你手上的一部分，眼下在外面流转",
+   "why": "缺了中心语，「你手上的一部分」会读成手的一部分，要看到冒号后面才明白。",
+   "fix": "改成「你的东西有一部分眼下在外面流转」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一个转介绍来的人",
+   "why": "「转介绍」是销售行话，放在这里突兀。",
+   "fix": "改成「经人介绍找来的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你才不必只用成绩来认自己",
+   "why": "前面说急躁和远见，忽然跳到「用成绩认自己」，两个「认」意思不同，要读两遍，还带点说教。",
+   "fix": "末句落回急躁和远见本身。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Nobody necessarily comes back the same",
+   "why": "Nobody necessarily 搭配不通；中文说的是未必还是原来的样子。",
+   "fix": "改成 you may not come back quite the same。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you're whole when generosity and concern stand together",
+   "why": "\"Able to trust … and still think of them, you're whole when …\" 句子接得生硬，直译味重。",
+   "fix": "拆成两句，直接说两样都是你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "how much room it would still have in your heart is worth thinking about beforehand",
+   "why": "长从句作主语，又接在 Suppose 后面，读着绊；in your heart 用在时间和回报的估算上也偏抒情。",
+   "fix": "改成 would it still matter as much 意思的陈述句，放短。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "may be a size smaller",
+   "why": "a size smaller 是说衣服鞋子，用在 reply 上不自然。",
+   "fix": "改成 smaller than you hoped。",
+   "resolution": "fixed"
+  }
+ ]
+}

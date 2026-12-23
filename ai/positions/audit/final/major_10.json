@@ -1,0 +1,145 @@
+{
+ "card": "major_10",
+ "issues": [
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "把眼前这点得失放进更长的来回里看，它就回到了本来的大小。",
+   "why": "刚失去亲人、流产或重病的人会读成「你失去的不过这么点大」。英文 the losses of the moment return to their real size 更直白。",
+   "zh": "想到四季会轮换、潮水有涨落，你的心里会宽一些。季节从不催人，你在哪一季里多待一阵，也不算落在后头。",
+   "en": "Thinking of seasons that rotate and tides that rise and fall makes more room in you. Seasons never hurry anyone, and staying longer in one of them doesn't mean you've fallen behind.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "你觉得最近的变化是碰巧，其中也许有一部分是自己早先埋下的",
+   "why": "最近的变化若是亲人去世、生病、失业或被骗，就成了「这是你自己种下的」；英文 planted… coming back to you 是标准的报应说法。",
+   "zh": "最近若有人伸手帮了你一把，也许不全是碰巧，可能是你从前顺手帮过的忙，绕了一圈又转回来。至于不好的那些，不必也这样往自己身上找来由。",
+   "en": "If someone has lent you a hand lately, it may not be pure chance; a favor you once did without thinking could have come back round. As for the bad things, there's no need to trace those to yourself in the same way.",
+   "resolution": "fixed",
+   "note": "成立。用改稿，favor 改成英式 favour。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "还有一部分，只是那封信还没回、那个电话还没打。",
+   "why": "失业、欠债、病着的人会读成「你说运气不好，其实是你没去做」。",
+   "zh": "留意自己把哪些事归给了「运气不好」。里面有一部分确实由不得人，不必往身上揽；也许另有一两件，回一封信、打一个电话，就能挪动一点。",
+   "en": "Notice what you've been filing under “bad luck.” Some of it really is out of anyone's hands and isn't yours to take the blame for; perhaps one or two other things would shift a little with a letter answered or a call made.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "绊住你的是不肯改，好像一改就等于承认当初想错了。",
+   "why": "刚丧亲、离婚或查出重病的人，「原来那版计划」是原本要过的日子，会读成「你怎么还不肯放下」。",
+   "zh": "局面已经变了，你手里还攥着原来那版计划，逐条去对，越对越恼。绊住你的也许是舍不得，那一版里放过你许多心思，要改它，总得先难受一阵。",
+   "en": "The situation has changed and you're still clutching the original plan, checking it line by line and getting more upset. What holds you may be reluctance: a lot of care went into that version, and changing it takes some time to be sad about it first.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "低处也许正悄悄替你省着力气，没有人催，旧东西也有空修一修。",
+   "why": "被催债的、陪护的、刚丧亲的人正耗着力气，会觉得在替低谷说好话；「没有人催」对欠债的人正好说反。",
+   "zh": "低处也许不全是停摆。有些磨损的地方，平时转得太快顾不上看，这阵子可能一点点露了出来，不用马上修，知道在哪里就行。",
+   "en": "The low stretch may not be only a standstill. Worn places you moved too fast to notice could be showing themselves bit by bit; they needn't be mended right away, and knowing where they are will do.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "至于已经挪走的那些，你还没打算认。",
+   "why": "刚失去谁的人会读出「你怎么还不认」的意思。",
+   "zh": "你想让事情停一停，别再变了。作息照旧，约好的事照旧，能守住的你都在守；至于已经挪走的那些，你还没法认，也不急着认。",
+   "en": "You want things to stop changing for a while. The same hours, the same arrangements: whatever can be held, you're holding. As for what has already shifted, you can't accept it yet, and there's no hurry to.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "是不是那天不该出门，是不是换个人就成了。",
+   "why": "亲人意外去世或流产的人，反复想的往往就是「那天要是没出门」，这个例子正戳在上面；末句的宽慰又说得太绕。",
+   "zh": "接连不顺的时候，你的脑子会到处找原因：是不是起头的日子没挑好，是不是哪句话说错了。找来找去，有些答案只是碰巧站在旁边，算不到你头上。",
+   "en": "When one thing after another goes wrong, your mind hunts for causes: perhaps it started on the wrong day, perhaps something you said was off. Some of the answers it finds only happen to be standing nearby, and can't be laid at your door.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "比如先笑出来的那个人换成你。",
+   "why": "被伴侣伤害或欺骗过的人，会读成「下次该你先赔笑脸」。",
+   "zh": "两个人之间，有些事隔一阵就会转回来，同一句话，同一种沉默。也许这一轮可以有一点点不同，哪怕只是有人多停了半拍，没照老样子接下去。",
+   "en": "Between two people, some things come round again every so often: the same remark, the same silence. This turn might go a tiny bit differently, if only because one of you waits half a beat and doesn't answer in the old way.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "紧的时候，就少点两个菜。",
+   "why": "真欠着债、交不上房租的人，紧不是少点两个菜的事，读着太轻。",
+   "zh": "钱来得也许有一阵没一阵，你学会了不按最好的那个月过日子。宽裕时把拖着的几样办了，紧的时候，先顾要紧的，别的能缓就缓。",
+   "en": "Money may come in fits and starts, and you've learned not to live by the best month. In a good spell you see to the things you'd put off, and in a lean one the essentials come first and the rest waits if it can.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "写的是把凑合的地方补结实，不是「看清了」。"
+  },
+  {
+   "at": "up.whole / rev.whole",
+   "ok": true,
+   "note": "正位落在懂别人的处境，逆位落在吃早饭这类小事，都够具体。"
+  },
+  {
+   "at": "rev.joy",
+   "ok": true,
+   "note": "有「也许」，例子轻，读着不伤人。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": false,
+   "note": "「那天不该出门」这个例子会戳到意外丧亲的人，已列为低。"
+  },
+  {
+   "at": "rev.past",
+   "ok": true,
+   "note": "没有说低潮已经过去，只说那套办法是照坏天气做的。"
+  },
+  {
+   "at": "up.resources",
+   "ok": false,
+   "note": "「有一阵没一阵」已留余地，但「少点两个菜」对真缺钱的人太轻，已列为低。"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "card": "major_02",
+ "read": 76,
+ "verdict": "画面用得克制，左右柱、帷幕、水池都对，正位 whole、conflict、obstacle 写得好。最突出的是正逆位撞意思：message、gravity、disturbance 三对几乎可以互换；逆位还有一段会伤到生病或刚知道坏消息的人，几段把用户被隐瞒、被冷落写成事实。",
+ "issues": [
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "麻烦的是发现得晚",
+   "why": "扰动就是「变故、新消息」。家里刚查出病、或刚发现被骗的人读到「藏着的事露了出来……麻烦的是发现得晚」，等于被说一句晚了；「正好印证了先前的感觉」又像怪他当时没理会。整件事也写成已经发生。",
+   "fix": "不评早晚，加「也许」，写消息来了以后需要一点时间重新看清，不提先前有没有察觉。英文 The trouble is finding out late 同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "从前的许多片段又得重新看一遍",
+   "why": "和 up.disturbance「没法再用从前的眼光看它了」同一件事、同一个结果：偶然得知一件原先不知道的事，旧事要重看。正逆位没分开。",
+   "fix": "逆位改写成自己压着的感觉忽然压不住，或外面的说法太多把判断搅乱。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把你往回拉的，是一个没有得到解释的地方",
+   "why": "和 up.gravity「有个问题一直在轻轻拽你……绕开它，心里就不踏实」意思相同，都是没弄懂的事拽着人。",
+   "fix": "逆位改写被别人的说法或「快给个结论」的压力拉着走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你嘴上说过去了，路过时还是会停一下",
+   "why": "替用户说话再拆穿，刚失恋或丧亲的人会读成「你根本没放下」。",
+   "fix": "去掉「嘴上说过去了」，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "那点不对劲先别急着打发走，也别急着当真",
+   "why": "和 up.message「那一下轻微的不对劲。先不下判断，知道它在那里就好」是同一条提醒。每日一签最常用，正逆位会给同样的话。",
+   "fix": "up 写没说出口的部分，rev 只写「又替它找了理由」这个动作，不再说先别下判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们各自收着一点东西没讲",
+   "why": "逆位约十段是「有话没说」：future、other、bond、common、conflict、option、shadow、origin、roots、shared，加上 hidden 对自己没说。bond 与 common「两个人知道的都只是对方的一半」分不开，up.bond「有几件事是绕着走的」也已说过。",
+   "fix": "common 写都替对方着想，bond 写猜疑的感受；其余几段改写不敢信自己的感觉、外面太吵、缺信息。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你给人的第一印象是安静、有分寸",
+   "why": "正位「安静」一词出现在十段（past、obstacle、other、bond、option、body、persona、origin、daily、community），「层」出现在六段（past、obstacle、self、origin、horizons、calling）。",
+   "fix": "各留三四处，其余换成具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "心里觉得不对，也照着做了",
+   "why": "写成一件具体做过的事，并带「你明知不对」的意思；曾被迫顺从的人读来很重。",
+   "fix": "写状态：有一阵子，别人的说法听起来总比自己的感觉更有分量。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也有几句话是大家都绕着走的",
+   "why": "把家里有避讳写成既成事实，说明里点名不可以；全段没有余地。",
+   "fix": "加「也许」，只写自己在那里会绷着一点，不说大家怎样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "圈子里有些消息总是最后才传到你这儿",
+   "why": "断言朋友有事不先告诉用户，正觉得被冷落的人会当真；community 要求留余地。",
+   "fix": "改成你自己坐得远、开口少的感受，加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你连对自己都没说实话",
+   "why": "「没说实话」是指责；后面「每次话题一靠近，你就忽然想起别的事要忙」又当事实写。不敢面对病情或失去的人会被直接点名。",
+   "fix": "改成「可能有件事，你还没准备好细看」，后句加「有时」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你的身体其实早就表过态",
+   "why": "正在生病的人会读成「身体早提醒过你，是你没理」，带归咎。",
+   "fix": "从眼下写起：困了、饿了先照办，不说早就、不说都被推掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你原本习惯的平衡，靠的是少问、少说",
+   "why": "这是系统演化里「初始状态」（归 past）的说法。放进宇宙神谕的「起源：从哪里开始，最初是什么在推动它」没有回答；作根基也只说了平衡。",
+   "fix": "写事情从哪里起头，如始于一个当时没当回事的感觉，或一句没追问的话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "一笔笔写到纸上看，也许会看出你真正舍不得的，是钱以外的东西",
+   "why": "逐笔记花销，怎么会看出舍不得的是钱以外的东西，中间缺一环，读两遍仍不通。",
+   "fix": "补上那一环（钱总花在哪类事上，就看得出在意什么），或换结尾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你也一直拿它来说服自己",
+   "why": "说服自己什么没有交代，句子是悬空的；英文 to persuade yourself 同样缺宾语。",
+   "fix": "写全，如「拿它来劝自己先别理会那点感觉」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "有一处抗拒，你说不上理由",
+   "why": "「一处抗拒」是 a point of resistance 的翻译腔，下句「想到那里」也跟着含混。",
+   "fix": "改成「有一件事你一想就不情愿，又说不上理由」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "如今这层习惯正一点点变薄",
+   "why": "习惯不论「层」，也不「变薄」，是照英文 wearing thin 搭的。",
+   "fix": "改成「如今这个习惯正慢慢松动」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "关键的一块信息没有给到你",
+   "why": "「给到你」是职场套话，和全篇语气不合。",
+   "fix": "改成「有一块关键的信息，没人告诉你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "像画里那卷绘着星盘和月相的古书",
+   "why": "画面是一卷古卷，不是书；rev.horizons「那卷古书」同错。英文 old scroll 是对的。",
+   "fix": "两处都改「古卷」，rev 的「翻开来」也改「展开来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "everyone wanting your position at once",
+   "why": "会读成人人想抢你的职位；中文是要你表态。",
+   "fix": "改成 everyone wanting to know where you stand。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "be missed after parting",
+   "why": "「散了之后还会惦记」的硬译，和 a circle can talk deeply 连在一起不自然。",
+   "fix": "拆成人作主语：people you can talk with deeply, sit quietly with, and think of afterwards。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a spell of being unable to explain yourself",
+   "why": "explain yourself 是「为自己辩解」，中文是状态还说不清。",
+   "fix": "改成 a stretch when things are hard to put into words。",
+   "resolution": "fixed"
+  }
+ ]
+}

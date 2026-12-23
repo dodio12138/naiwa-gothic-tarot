@@ -1,0 +1,311 @@
+{
+ "card": "cups_10",
+ "up": {
+  "message": {
+   "zh": "圆满常常是很轻的样子：走路时步子碰巧一致，进门时前面的人替你扶了一下门。这样的片刻稍一分心就错过，值得多看两眼。",
+   "en": "Happiness among people often looks like very little: footsteps falling into time on a walk, someone ahead of you holding the door. Moments like these slip by if your mind wanders, and they deserve a second look."
+  },
+  "past": {
+   "zh": "也许曾有一群人，让你不用想自己该站哪儿，坐下就有一副碗筷。被人算在里面的滋味你尝过，往后到了生疏的地方，也知道自己并非天生不合群。",
+   "en": "There may have been people among whom you never wondered where to stand; you sat down and a place was laid. You know what being counted in is like, so in unfamiliar company you know you weren't born an outsider."
+  },
+  "present": {
+   "zh": "也许有一处关系眼下是暖的，不一定在家里，哪怕只是一个见了面会点头的人。没什么大事发生，各忙各的，也觉得自在。",
+   "en": "There may be a warm spot somewhere in your life just now, not necessarily at home; it could be no more than someone who nods when you meet. Nothing much happens, each of you gets on with things, and you feel at ease."
+  },
+  "future": {
+   "zh": "往后也许会有一段能安心相处的时光，和几个谈得来的人，不赶时间。它可能来得断断续续，要靠谁多问一句、多留一个晚上。",
+   "en": "There may be a time ahead when you can simply be at ease with a few people you get on with, in no hurry. It could come in patches, and depend on someone asking once more or staying another evening."
+  },
+  "obstacle": {
+   "zh": "大家难得这样和睦，你就舍不得提那件不合适的事。「别扫兴」三个字压在上头，真正要商量的，便一次次让给了下一回。",
+   "en": "Everyone is getting along so nicely that you can't bring yourself to mention the thing that isn't right. Nobody wants to spoil the mood, you least of all, so the conversation you need keeps getting put off."
+  },
+  "advice": {
+   "zh": "约亲近的人一起做件手上的活：包一顿饺子，修一把椅子，或者收拾一个柜子。不用专门谈心，忙着忙着，话自己就出来了。",
+   "en": "Invite someone close to do a job with their hands alongside you: folding dumplings, mending a chair, or clearing out a cupboard. There's no need for a heart-to-heart; talk tends to turn up while you're busy."
+  },
+  "support": {
+   "zh": "能搭把手的人，也许就在不远处：肯替你收个包裹的邻居，顺路捎你一程的同事。交情不必多深，一个小忙开得了口，这份力就借得到。",
+   "en": "People who could lend a hand may be quite near: a neighbour who'd take in a parcel, a colleague who'd give you a lift. You needn't know them well; if you can ask for one small favour, the help is there to borrow."
+  },
+  "hidden": {
+   "zh": "归属感在你身上留下的，也许比看得见的多。某句口头禅，某种过节的办法，可能都是从一群人那里带来的，你一直当成是自己天生的样子。",
+   "en": "Belonging may have left more on you than shows. A pet phrase, a way of spending holidays: these could have come from some group of people, though you've always taken them for your own nature."
+  },
+  "conscious": {
+   "zh": "你想要一份长久的安稳：和在意的人住得不远，吵了架也能坐回同一张桌子。为了这个，别的事让一让，你是愿意的。",
+   "en": "You want something steady and lasting: to live not far from the people you care about, and to come back to the same table after a quarrel. For that, you're willing to let other things give way."
+  },
+  "self": {
+   "zh": "你需要归属，也需要一点自己的地方。最让你舒服的站位，就像画里左右两边的那两个，离得不算近，过的是同一个节日。",
+   "en": "You need to belong, and you need some room of your own. The position that suits you is like that of the two large figures at either side of the picture: not very close, yet keeping the same holiday."
+  },
+  "other": {
+   "zh": "你看到的对方很重感情，身边的人都放在心上，谁的生日也不会忘。待在旁边你心里踏实，也觉得自己被算在了「大家」里。",
+   "en": "You see someone with deep attachments who keeps everyone in mind and never forgets a birthday. Being with a person like that feels solid to you, and you feel counted in when they say “all of us.”"
+  },
+  "bond": {
+   "zh": "你们眼下也许正合拍，各忙各的，到了要紧处又能站到一起。开心的事有人接着，难办的事有人分，谁也不必时时贴着谁。",
+   "en": "You two may be well in step at the moment, each busy with your own things and side by side when it matters. Good news gets a welcome, hard things get shared, and neither has to cling to the other."
+  },
+  "environment": {
+   "zh": "你周围也许有几个能互相照应的人，喊一声，多半就有回应。热心的多，出主意的也多，你的事常常不只是你一个人的事。",
+   "en": "There may be a few people around you who look out for one another, and a call usually gets an answer. Warm hearts are plentiful and so is advice, and your affairs are often not yours alone."
+  },
+  "hopes": {
+   "zh": "和人亲近到不用客气，听着就让人向往。让你迟疑的也是这一点：在意的人多了，往后要惦记、要担心的，也会跟着多出来。",
+   "en": "Being close enough to drop all politeness sounds wonderful. That same closeness is what makes you hesitate: the more people you care about, the more there is to keep in mind and worry over."
+  },
+  "option": {
+   "zh": "饭桌上可能总有人抢着说话，电视的声音得开大一格。你多半会更常说「我们」，拿主意之前，也习惯先问一声大家。",
+   "en": "There may always be someone talking over someone else at dinner, and the television turned up a notch. You'd likely say “we” more often, and get used to asking everyone before making up your mind."
+  },
+  "factor": {
+   "zh": "把会被这个决定牵动的人想一遍，各自要跟着改动些什么。这不等于要每个人都点头，只是把他们的处境也放进你的考虑里。",
+   "en": "Go through the people this decision would touch and what each would have to change. That doesn't mean everyone must agree; it only means their situations are part of what you're considering."
+  },
+  "gain": {
+   "zh": "好消息有地方说，下雨天有屋檐躲，这种底气也许比成绩耐用。桌边可能还会多几张脸，是真心替你高兴的那种。",
+   "en": "There might be somewhere to take good news and a roof to stand under when it rains, which could wear better than any achievement. A few more faces may turn up at the table too, the kind that are glad when you are."
+  },
+  "cost": {
+   "zh": "和大家靠得近，走动就没那么随意了。你可能要为一顿团圆饭推掉别的安排，也可能要在众人的主意里，花些工夫才找得到自己的。",
+   "en": "Close ties may make it harder to come and go as you please. You might have to drop other plans for a reunion dinner, and it could take some effort to find your own view among everybody else's."
+  },
+  "common": {
+   "zh": "你们大概都把「在一起」看得很重，肯为它调时间、让一步。平常攒下的也许是些小规矩：到家报个平安，好吃的分一半，生气不过夜。",
+   "en": "You probably both set great store by being together, and will shift plans or give ground for it. What you've built up may be a set of small rules: say when you're home safe, halve the good food, never go to bed angry."
+  },
+  "conflict": {
+   "zh": "日子过得和气，吵架反倒成了大事。一点小小的不同意，都像要弄坏这片好天气，话便咽了回去，攒到哪天为一把椅子认真起来。",
+   "en": "When life together is this pleasant, a quarrel seems like a serious matter. The smallest objection feels as if it would spoil the fine weather, so it gets swallowed, until one day you're both in earnest over a chair."
+  },
+  "communication": {
+   "zh": "谢人要挑具体的说：哪一天、哪件事，帮你省了多少心。一句「有你真好」听过就散了，带着细节的那句，往往会被记很久。",
+   "en": "When you thank someone, be specific: which day, what they did, how much worry it saved you. “So glad to have you” drifts off once heard, while the sentence with details in it is often remembered for years."
+  },
+  "body": {
+   "zh": "饭菜的香气，门口换鞋的声音，楼道里有人打招呼，这些家常的响动容易让你松下来。你的身体不求多安静，要的是一点人气。",
+   "en": "The smell of cooking, shoes coming off by a door, neighbours greeting each other on the stairs: homely sounds like these help you loosen. Your body doesn't need much silence, only some sign of people about."
+  },
+  "mind": {
+   "zh": "你脑子里可能装着别人的不少事，谁几点到，谁最近话少。这些惦记让你踏实，也很占地方，自己的那件事常被排在最后一行。",
+   "en": "Your head may hold a good deal of other people's business: who arrives when, who's been quiet lately. Keeping track of it steadies you and also takes up space, and your own item often ends up on the bottom line."
+  },
+  "spirit": {
+   "zh": "人和人之间那些小小的记得，最让你觉得有寄托：谁不吃辣，谁爱坐窗边。冒着炊烟的石屋，几个人各做各的事，这样的场面你看着就安心。",
+   "en": "What gives you something to hold on to is the small remembering between people: who can't take spicy food, who likes the window seat. A stone cottage with smoke rising, a few people each busy with something: the sight of it settles you."
+  },
+  "persona": {
+   "zh": "你做什么都先想到叫人。地方还没定，已经在数谁来谁不来；也有一个人先动手的时候，只是做着做着，又抬头找谁可以搭个伴。",
+   "en": "Whatever it is, you think first of whom to invite. There's no venue yet and you're already counting who's in. Now and then you begin alone, but before long you look up to see who might join you."
+  },
+  "shadow": {
+   "zh": "人都到齐的时候，你可能会想躲进厨房，自己待十分钟。水龙头开着，好让外面以为你在忙；等缓过来了，再端着水果笑着出去。",
+   "en": "With everyone gathered, you may want to slip into the kitchen for ten minutes alone, tap running so they'll think you're busy. Once you've recovered, you come back out smiling with a plate of fruit."
+  },
+  "whole": {
+   "zh": "热闹到一半，你会想起那间安静的石屋；一个人待久了，又想听听外面的笑声。来回走动的都是你，用不着选定一处长住。",
+   "en": "Halfway through the fun you think of the quiet stone cottage; after long enough alone, you want to hear laughter again. It's you going back and forth each time, and there's no need to settle in only one."
+  },
+  "origin": {
+   "zh": "垫在最底下的可能都是小事：一顿顿一起吃的饭，一回回等人到齐了才开始。日子叠得久了，就成了一层很厚的地基，谁也说不清是哪天打好的。",
+   "en": "What lies underneath may all be small: meals eaten together, the many times you waited until everyone had arrived. Layered over the years, they made a thick foundation, and nobody could say which day it was finished."
+  },
+  "disturbance": {
+   "zh": "也许是有人提议往后换个法子聚，热热闹闹的，多半都说好。真换起来，各人的老习惯碰到了一起，连几点开饭都成了话题。",
+   "en": "Perhaps somebody suggested a new way of getting together, and most people cheerfully agreed. Once the change began, all the old habits bumped into one another, and even what time to eat became a matter for discussion."
+  },
+  "gravity": {
+   "zh": "挑住处，换差事，排假期，你算来算去，最后看的都是离谁近一点。路远些，钱少些，都能商量，就这一条你不大肯让。",
+   "en": "Choosing where to live, changing jobs, planning time off: whatever you weigh, it comes down to who you'd be near. Distance and money are open to discussion; on this one point you hardly budge."
+  },
+  "resources": {
+   "zh": "你看重的东西很难标价：一屋子人的笑声，一个随时能回去的地方。钱到了你手里，多半也变成了车票、饭菜和捎给谁的一份礼。",
+   "en": "What you value is hard to price: a roomful of laughter, a place you can return to at any time. Money, once in your hands, mostly turns into train tickets, meals, and a present for somebody."
+  },
+  "roots": {
+   "zh": "你对家的想象很暖：窗里有光，门前有水，回来的人不用先敲门。它不必是哪个固定的地址，和谁在一起觉得踏实，根就往哪里长。",
+   "en": "You imagine home warmly: light in the window, water by the door, and no need to knock when you come back. It doesn't have to be one fixed address; roots grow towards the people you feel safe with."
+  },
+  "joy": {
+   "zh": "谁唱走调了大家一起笑，谁想到新玩法就马上改规则，你最爱的是这种老老少少都能插一脚的玩。一个人先通了关，对你没什么意思。",
+   "en": "Someone sings off-key and everyone laughs; someone has an idea and the rules change on the spot. You love the kind of play anyone of any age can join. Finishing first on your own holds little charm."
+  },
+  "daily": {
+   "zh": "和人一起做事，你大概看重活儿分得匀，有谁忙不过来就搭一把。要是处得久了，一个眼神就知道该递什么，能省下不少口舌。",
+   "en": "When you work with others, you probably care that the load is evenly split and that anyone swamped gets a hand. Given enough time side by side, a glance can be enough to know what to pass across, which saves a good deal of talk."
+  },
+  "shared": {
+   "zh": "和人共用的部分，也许比平时留意到的多：一把备用钥匙，一笔公账，几个约好的周末。如果要变，可能是从各自带来的老样子，长成一起商量出来的新样子。",
+   "en": "You may hold more in common with others than you usually notice: a spare key, a shared kitty, a few weekends set aside. If something changes, it could be the old ways each of you brought along growing into one worked out together."
+  },
+  "horizons": {
+   "zh": "你走到哪里都留意人家怎么相处：饭桌上谁先动筷，拌了嘴谁去敲门。书里的理想村落，小镇的老规矩，看到有意思的，你就想带一点回来试试。",
+   "en": "Wherever you go, you notice how people get along: who starts eating first, who knocks on the door after a tiff. Ideal villages in books, old customs in small towns: when something appeals, you want to bring a little back to try."
+  },
+  "calling": {
+   "zh": "你心里的好工作有个下班的钟点，过了那个点，人就回到自己的生活里去。做出的成绩，你希望讲给在意的人听时，他们听得懂，也替你高兴。",
+   "en": "Good work, to you, has a closing time, after which people go back to their own lives. When you tell those you care about what you've done, you'd like them to understand it and be glad for you."
+  },
+  "community": {
+   "zh": "你也许有这么几个人，一有好消息就想跑去跟他们讲。再往后的愿望也不复杂：大家住得近一点，头发白了还一起玩。",
+   "en": "There may be a few people you want to run to whenever there's good news. Your wishes beyond that aren't complicated: that everyone lives a little nearer and you still play together when your hair is white."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "合照里人人都在笑，值得留意的是快门按下前后的那几分钟。谁勉强了一下，谁松了口气，那里有照片没拍到的事。",
+   "en": "Everyone's smiling in the group photo; what deserves notice is the few minutes on either side of the shutter. Someone had to force it, someone let out a breath, and the camera didn't catch it."
+  },
+  "past": {
+   "zh": "有段日子，和气也许总摆在第一位，碰到分歧就绕着走。桌上的菜照样丰盛，笑话也照样有人讲，只有几个话题，谁都没有去碰。",
+   "en": "For a time, keeping the peace may have come before everything, and disagreements were walked around. The table was as full as ever and someone still told the jokes; there were just a few subjects nobody touched."
+  },
+  "present": {
+   "zh": "明明有人在身边，你还是觉得自己站在画框外头。那句「其实不太好」，可能一直没找到时候讲，也可能讲过了，没有人接住。",
+   "en": "There are people around you, and still you feel you're standing outside the frame. Perhaps the right time to say “actually, I'm not doing so well” never came, or perhaps you did say it and nobody took it up."
+  },
+  "future": {
+   "zh": "往后相处的方式也许会变：人少一些，次数少一些，话倒可能说得更实在。不照老样子来也算数，哪种舒服，可以慢慢试出来。",
+   "en": "The way you spend time together may change: fewer people, fewer occasions, and perhaps plainer talk. It still counts if it isn't done the old way, and you could find out little by little what feels comfortable."
+  },
+  "obstacle": {
+   "zh": "你心里有一张「应该」的清单：亲近的人应该这样，好日子应该那样。现实总差一两处，你忙着补那一两处，别的就都没顾上看。",
+   "en": "You carry a list of shoulds: how close people should behave, what a good life should look like. Reality always falls short in a spot or two, and you're so busy patching those that the rest goes unseen."
+  },
+  "advice": {
+   "zh": "下一次聚会，挑一样不求完美：菜叫外卖，或者屋子不收拾。省下来的那点力气，拿去跟其中一个人好好说上话。",
+   "en": "At the next gathering, let one thing be imperfect: order the food in, or leave the room untidied. Spend the effort you've saved on a proper conversation with one of the people there."
+  },
+  "support": {
+   "zh": "要是在谁面前，你不用装作没事，说了不同意也照样自在，这个人就是实在的依靠。你们不必像画里站得那么齐整，能说上真话就够了。",
+   "en": "If there's someone you needn't pretend with, someone you can disagree with and still feel at ease, that's something solid to lean on. You don't have to line up as neatly as the figures in the picture; being able to speak plainly is enough."
+  },
+  "hidden": {
+   "zh": "也许你一直拿别人的热闹当标准，屏幕里的，朋友口中的，露出来的都是最好看的一面。你本来就有的那份失望，可能因此又重了一点。",
+   "en": "Perhaps you've been taking other people's happy scenes as the standard, on screens or in friends' stories, where only the prettiest side shows. The disappointment you already had may feel a little heavier because of it."
+  },
+  "conscious": {
+   "zh": "你想把大家拢到一起，也真的在出力：传话，调停，挑一个人人都行的日子。你要的就是和睦，也看得见近来越拢越散。",
+   "en": "You want to bring everyone together and you do work at it, passing messages, smoothing things over, finding a date that suits all. Harmony is your aim, and you can see that lately the more you gather, the more it scatters."
+  },
+  "self": {
+   "zh": "你常把自己垫在中间，两头的硬话都由你软一软再传过去。哪天你只说自己那一句，不替谁圆场，也照样被听见，你会轻得多。",
+   "en": "You often put yourself in the middle like padding, softening the hard words from both sides before passing them on. If one day you said only your own piece, smoothed nothing over and were still heard, you'd feel a good deal lighter."
+  },
+  "other": {
+   "zh": "你们用着同样的词，「以后」「家」「安稳」，可在你听来，对方说的和你想的不是同一幅画。差在哪里，你目前只看得出一个轮廓。",
+   "en": "You both use the same words, “later,” “home,” “settled,” yet you sense that the picture they describe isn't the one you have in mind. So far you can make out only the outline of the difference."
+  },
+  "bond": {
+   "zh": "你们在外人面前也许配合得很好，只剩两个人时，话就短了。看不到争吵，那几件想法不同的事，可能还从没摆到一张桌子上谈过。",
+   "en": "You may make a good team in front of others, and when it's just the two of you, the sentences get short. There's no fighting to be seen; the few things you differ on have perhaps never been laid on one table."
+  },
+  "environment": {
+   "zh": "你和身边的人之间也许隔着点什么，是路程，或者是看事情的角度。你这边的大事，到了那边可能只换来一个「哦」，慢慢地，你就挑着说了。",
+   "en": "Something may lie between you and the people around you, whether miles or a way of seeing things. What's big news on your side might get only an “oh” on theirs, and little by little you've begun choosing what to tell."
+  },
+  "hopes": {
+   "zh": "聚会之前，你会在心里排一遍：哪些话题不能碰，谁和谁别坐在一起。排得这么细，是因为你还惦记着，大家能把一顿饭和和气气地从头吃到尾。",
+   "en": "Before a gathering you run through it in your head: which subjects to avoid, who shouldn't sit beside whom. You plan so carefully because you still hope for one meal that stays friendly from start to finish."
+  },
+  "option": {
+   "zh": "拌嘴可能会比客套话多。今天为怎么过节争两句，明天照样坐一张桌子吃饭，要过些时候，你也许才分得清哪些只是拌嘴，哪些得认真谈。",
+   "en": "There might be more bickering than politeness: a few sharp words over the holidays one day, the same dinner table the next. It could take a while to tell which disagreements are only bickering and which need a proper talk."
+  },
+  "factor": {
+   "zh": "看看你和相关的人，对「过得好」的理解差了多少：有人要稳，有人要近，有人要自在。差别不是坏事，只是往后天天都要碰到，得先估进去。",
+   "en": "Look at how far you and the others involved differ on what living well means: some want stability, some closeness, some freedom. Differences aren't bad, but you'd meet them daily, so include them in the reckoning."
+  },
+  "gain": {
+   "zh": "走这条路，你可能得到一种不用撑场面的亲近。菜烧糊了，有人拌了两句嘴，桌子照样坐得满；这样的日子不上相，也许过起来更省力。",
+   "en": "This road may give you a closeness that needs no staging. The food gets burnt, two people bicker, and the table is still full; days like that don't photograph well, but they might be less effort to live."
+  },
+  "cost": {
+   "zh": "把不同意摆出来的头一阵子，气氛可能会僵，有些事你也许要一个人拿主意。习惯了你好说话的人，说不定也要一段时间才适应。",
+   "en": "In the first weeks of disagreeing openly, the mood may be stiff, and you might have to settle some things on your own. People used to your being easy to deal with could need some time to adjust as well."
+  },
+  "common": {
+   "zh": "你们共有的，可能是同一种失望：都以为够亲近了，不用多解释对方就会懂。这份期待两边都有，摊开来看，倒可以一起把它放低一点。",
+   "en": "What you share may be the same disappointment: each of you thought that, being this close, you'd be understood without much explaining. The hope sits on both sides, and once it's in the open, you could lower it a little together."
+  },
+  "conflict": {
+   "zh": "一个说「别人都行」，一个说「那是别人」。吵的是过节去哪里、和谁住得近，底下是两幅不一样的将来，谁也没有画错。",
+   "en": "“It works for other people,” says one; “we're not other people,” says the other. You argue over where to spend the holidays and whom to live near, but underneath are two different futures, neither drawn wrong."
+  },
+  "communication": {
+   "zh": "人都在场的时候，先别急着说开心结，人一多，话就容易变成表态。单独找那个人，从「有件小事一直没跟你讲」说起，会容易一些。",
+   "en": "Don't try to clear up a sore point with everyone present; in a crowd, words turn into declarations. Find that one person alone and start with “there's a small thing I never told you.” It's usually easier."
+  },
+  "body": {
+   "zh": "一场聚会下来，你比忙了一整天还累，脸笑得发酸，肩膀也一直端着。回到住处先别收拾，坐着发会儿呆，等肩膀自己放下来。",
+   "en": "One gathering leaves you more tired than a full day's work, your face sore from smiling, your shoulders held up throughout. When you get in, leave the tidying, sit and stare for a bit, and wait for the shoulders to drop."
+  },
+  "mind": {
+   "zh": "一句话你能琢磨好几天：那是随口说的，还是在怪你。答案也许问一声就有，你却宁可自己把各种意思都猜一遍。",
+   "en": "You can turn one remark over for days, wondering if it was said in passing or meant as blame. Asking might settle it at once, yet you'd rather guess your way through every possible meaning."
+  },
+  "spirit": {
+   "zh": "彩虹那么大的圆满，你近来不太敢信了。你真正信的也许要小得多：难过的时候不用先收拾表情，也有人肯在旁边坐着。",
+   "en": "Lately you find it hard to believe in happiness on the scale of a rainbow. What you do believe in may be much smaller: not having to fix your face when you're sad, and someone willing to sit beside you anyway."
+  },
+  "persona": {
+   "zh": "你对外总说「大家都挺好」，别人问细了，就换个轻松的话题。加入一个新地方，你先忙着让别人舒服，自己舒不舒服，回去的路上才想起来。",
+   "en": "To the outside you always say everyone's fine, and if pressed for details you move to a lighter subject. Joining somewhere new, you see to other people's comfort first and only think of your own on the way back."
+  },
+  "shadow": {
+   "zh": "你可能存着一本小账：谁的话刺了人，谁从没说过谢谢，哪次又是你先低的头。平时你笑着把它合上，遇到新的不痛快，又忍不住翻两页。",
+   "en": "You may be keeping a little ledger: whose remark stung, who never says thank you, which time you were the one to give in first. Mostly you close it with a smile, but a fresh annoyance has you turning a page or two."
+  },
+  "whole": {
+   "zh": "你是那种边吵边给人添饭的人。话说得再冲，手里的勺子也没停，这股又硬又热的脾气，大概就是你和人相处时最本来的样子。",
+   "en": "You're the sort who argues and refills someone's bowl at the same time. However sharp the words, the spoon keeps moving, and that stubborn warmth is probably you at your most natural."
+  },
+  "origin": {
+   "zh": "最早把大家聚起来的，也许是一份很高的期待：这一回要处得比谁都好。期待是真心的，只是有了它垫底，每次拌嘴都像考砸了一场试。",
+   "en": "What first brought you together may have been a very high hope: this time you'd get along better than anyone. The hope was sincere, but with that as the foundation, each squabble feels like a failed exam."
+  },
+  "disturbance": {
+   "zh": "平时绕开的分歧，也许被一件非得一起商量的事翻了出来。谁出力，谁做主，从前一直含糊着，这一回含糊不过去了。",
+   "en": "The differences you usually step around may have been dug up by something that had to be settled together. Who does the work and who decides had always been left vague, and this time vague won't do."
+  },
+  "gravity": {
+   "zh": "你被「别让大家失望」牵着走。有时是真有人开口要求，有时只是想到某张失落的脸，你就先把自己的打算收起来，往别人希望的方向挪。",
+   "en": "What leads you is “don't let everyone down.” Sometimes someone does ask it of you; sometimes you only have to imagine one crestfallen face, and you put your own plans away and edge towards where others would like you to be."
+  },
+  "resources": {
+   "zh": "同一笔钱，各人想的用处不一样：有人想修屋顶，有人想出趟门，有人只想先存着。谈的是开销，碰到的其实是各自心里「好日子」的样子。",
+   "en": "The same money means different things to different people: one would mend the roof, one would take a trip, one would simply save it. You're talking about spending, and what you keep bumping into is each person's picture of a good life."
+  },
+  "roots": {
+   "zh": "家也许离得远，也许人都在，心不太齐。根基未必要人人合得来，有一两个真正说得上话的，也就有了落脚处。",
+   "en": "Home may be far away, or everyone may be there with hearts not quite aligned. Roots don't require that everybody get along; one or two people you can truly talk to are enough to stand on."
+  },
+  "joy": {
+   "zh": "玩之前你常把场面想得太好，天气、人数、气氛，差一样就像打了折扣。试一次没有计划的：去河边扔扔石子，几点回来都行。",
+   "en": "Before any outing you tend to picture it too perfectly, and if the weather, the numbers or the mood falls short, it feels marked down. Try one with no plan: toss pebbles into a river and come home whenever you like."
+  },
+  "daily": {
+   "zh": "商量事情时人人都说「没意见」，过后才各自嘀咕。你为了保住一团和气，多揽了几样，这份累没人知道，因为你说的也是「没意见」。",
+   "en": "When something is being decided everyone says “no objections,” and the muttering starts afterwards. To keep things pleasant you've taken on a few extra jobs, and nobody knows how tired you are, because you said “no objections” as well."
+  },
+  "shared": {
+   "zh": "和人共用的东西，可能有几处接缝还没对齐：谁的习惯算数，花销怎么摊，各自留多少余地。对缝难免磨人，哪一处对不上，可以直说，不必硬贴。",
+   "en": "What you share with others may have seams that don't line up yet: whose habits count, how costs are split, how much room each keeps. Fitting them is wearing work, and where a seam won't meet, you can say so and needn't force it."
+  },
+  "horizons": {
+   "zh": "身边的人各信各的道理，坐到一起，谁也说服不了谁。你想弄懂的，也许是信的不一样的人，怎么还能好好吃完一顿饭。",
+   "en": "The people around you each hold to their own beliefs, and put together, nobody convinces anybody. What you'd like to understand may be how those who believe different things can still finish a meal in peace."
+  },
+  "calling": {
+   "zh": "你想做的事，和身边人觉得体面的事，也许不太重合。不必先说服所有人，把手上这件做到自己看得过去，名声可以晚一点再谈。",
+   "en": "What you want to do and what those around you consider respectable may not overlap much. You needn't persuade everybody first; get the work in hand to where you can stand by it, and let reputation come up later."
+  },
+  "community": {
+   "zh": "这个圈子也许常说自己像一家人，你听着，却不太好意思说有几件事其实不同意。像一家人，也可以包括有人投反对票。",
+   "en": "This circle may like to call itself a family, and you nod along, a little shy of saying that you disagree about a few things. Being like a family can include somebody voting against."
+  }
+ }
+}

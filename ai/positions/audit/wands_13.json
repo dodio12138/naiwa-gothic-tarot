@@ -1,0 +1,207 @@
+{
+ "card": "wands_13",
+ "read": 76,
+ "verdict": "画面全部对得上，正位温暖具体，没有吓人或替人决定的话。主要问题在逆位：十来段都在「跟别人比」，解法又反复是「没观众时也做」；正逆位的阴影写成了同一件事。",
+ "issues": [
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "心思都花在比较上",
+   "why": "逆位靠「跟别人比、怕输」一个母题撑了十二段：message、present、future（压过别人）、obstacle、conscious（别输）、bond、common（较劲）、cost、shadow、disturbance、gravity（不能输）、resources。牌义里的「底气动摇、不敢露面」和「环境冷淡、说什么都没人接」只分到几段。",
+   "fix": "obstacle、cost、shadow 留着「比」，其余几段改从收起热情、不敢露面、被冷落后护住兴致去写",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你被「不能输」三个字牵着走",
+   "why": "和 rev.conscious「你给自己定的目标是别输」是同一句话。一个是自己说得出口的目标，一个是把人往某处拉的力量，现在分不开。",
+   "fix": "gravity 换成别的拉力，比如总往有人夸的地方去，或被某个人的认可牵着",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它多半是在提醒你，那件事你自己也很想做",
+   "why": "和 rev.shadow「嫉妒……只是想要的东西暂时在别人手里」是同一件事、同一个开解；rev.present「你夸得真心，也确实有点不是滋味」又写了一遍「嘴上夸、心里酸」。正逆位同一角色没有分开。",
+   "fix": "嫉妒留给逆位；正位阴影改写这张牌自信背后的另一面，比如离了掌声会没底、不肯让人看见没兴致的时候",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "没人围着看的时候，手艺往往长进得快",
+   "why": "「没有观众也做得下去」用了五次：self（不给人看也觉得做得好的事）、option（学着给自己打分）、gain、spirit（没有观众时仍愿意碰一碰）、joy（挑个没人的晚上，先玩给自己看）。逆位的出路几乎只有这一条。",
+   "fix": "留 gain 和 joy，self 改写需要怎样的对待，spirit、option 换别的落点",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "都想先得到认可，又都不肯先开口夸人",
+   "why": "和 rev.bond「要的也许只是一句普通的肯定」、rev.common「都不太会说『这次你比较行』」是同一个意思：两人较劲，都想被夸又都不肯夸。common 和 conflict 会在同一个牌阵里，三个角色没有分开。",
+   "fix": "conflict 保留这层；bond 写冷热或占有心，common 写两人都有的热情或都怕冷场",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也可能刚好相反，你把一件得意的事悄悄咽了回去",
+   "why": "「要么太响、要么太静」两头都写的结构用了四次：message、calling（也有些日子完全反过来）、community（要么抢着……要么坐到角落）、whole（太响和太静之间来回换）。写作说明也要求每段只说一个卡点。",
+   "fix": "whole 保留两头，message、calling、community 各选一头写实",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可能有人正悄悄拿你当参照",
+   "why": "和 up.present「也有人不声不响地待在你近旁，你可能还没注意到」是同一层意思：有人在旁边、你没发觉。遮住位置名分不出现状和潜在影响。",
+   "fix": "present 改写此刻的处境本身，把「没发觉」留给 hidden",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可能得留一段关上门的时间",
+   "why": "「热闹之外给自己留点安静」作收尾用了八段：future、obstacle、cost、body、whole、roots、daily、shared。意思不错，次数到了上限，roots 和 whole 尤其像。",
+   "fix": "daily、future 换收尾",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "等有人点名要看你的，那一声让你心跳",
+   "why": "「点名要看你的」话没说完，看你的什么要读者自己补，后面「那一声」也接不稳。「一直化着妆等在台下」又写得像真有其事，要读两遍才知道是比方。",
+   "fix": "改成完整的句子，如「等有人喊你上场」，并点明是打比方",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "平静也许是被一次注意打破的",
+   "why": "「一次注意」搭配不当，像从英文 a moment of attention 直译来的。",
+   "fix": "改成「也许是忽然有人注意到你，平静就此打破」一类的说法",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "自己已经不想再坐回后排了",
+   "why": "前半有「也许」，这句直接断定用户原来坐在后排、现在变了心思，扰动应当留余地。",
+   "fix": "给后半句也加一点余地",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你要么抢着把气氛撑起来，要么坐到角落一声不吭",
+   "why": "群体要留余地。这里把用户在朋友中的表现写成只有两种、都不对，没有「也许」，读着像被数落。",
+   "fix": "加余地，只写一种情形",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友聚会常由你起头，谁和谁该认识一下，你心里也有数",
+   "why": "群体这一位写成既成事实，抽到的人若很少聚会就对不上。",
+   "fix": "加「也许」或写成你乐意做的事",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一起张罗过的那些饭局和小计划",
+   "why": "替两个人编了具体往事，刚认识或异地的人对不上；「第一反应是叫上对方」也替对方说了反应。",
+   "fix": "写成两人相处的倾向，加「大概」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "画里那朵向日葵握在自己手上",
+   "why": "「自己」没有着落，不知道是画里的王后还是读者。英文写明了 the queen。",
+   "fix": "点明是画里的王后握着",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "先不想着穿过去",
+   "why": "别扭，像陈述又像劝告；意思应是「先别想着穿过去」。",
+   "fix": "改成「先别想着穿过它」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "letting them see you on a plain, flat day",
+   "why": "plain, flat day 不是自然的说法，中文「没打扮、没兴致的样子」没有传到。",
+   "fix": "改成 letting them see you when you haven't dressed up and aren't in the mood 一类",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "getting in first",
+   "why": "中文是「抢话」，英文单看不知道抢在谁前面做什么。",
+   "fix": "改成 talking over people 一类",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "go back to the last row",
+   "why": "习惯说 the back row，last row 像直译；rev.whole 用的就是 back row。",
+   "fix": "改成 the back row",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "There's a liking there you can't hide",
+   "why": "a liking there 生硬。",
+   "fix": "改成 a fondness 或直接说 you clearly love it",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_09",
+ "name": {
+  "zh": "星币九",
+  "en": "NINE OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "独立",
+   "富足",
+   "自我价值"
+  ],
+  "en": [
+   "Independence",
+   "Abundance",
+   "Self-worth"
+  ]
+ },
+ "upright": {
+  "zh": "穿着华服站在葡萄园里，手上停着一只猎鹰。靠自己的努力获得了富足与自在，可以好好享受。",
+  "en": "In fine robes in a vineyard, a falcon on your hand. Abundance and ease earned through your own work — enjoy it."
+ },
+ "reversed": {
+  "zh": "表面风光内心空虚，或过度依赖他人、花钱失度。",
+  "en": "Fine on the outside, empty inside, or overdependent and overspending."
+ },
+ "advice": {
+  "upright": {
+   "zh": "奖励自己一样好东西，你值得。",
+   "en": "Treat yourself to something good — you've earned it."
+  },
+  "reversed": {
+   "zh": "真正的富足包括心里的那一份。",
+   "en": "True abundance includes the kind inside."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "享受独处，或在关系中保持独立和自我价值。",
+   "work": "经济独立、事业有成，生活品质提升。"
+  },
+  "reversed": {
+   "love": "用物质填补情感空缺。",
+   "work": "财务依赖他人，或消费失控。"
+  }
+ },
+ "picture": {
+  "zh": "金色阳光下的葡萄园平台上，头戴金色月桂冠、披墨绿天鹅绒金葡萄叶纹斗篷的奶蛙站着，左手举在肩旁，上面停着一只戴棕色皮头罩的猎鹰；四周葡萄藤挂满紫、青葡萄，左右两侧各挂三枚、底部一排三枚金星币。背景是哥特尖拱石柱、废墟拱廊、柏树和山顶城堡，四角开着黑玫瑰、缠着带刺藤。",
+  "en": "On a sunlit vineyard terrace, Naiwa in a gold laurel wreath and a dark green velvet cloak patterned with gold grape leaves stands with its left hand raised beside its shoulder, a falcon in a brown leather hood perched on it; grapevines heavy with purple and green grapes surround it, with three gold pentacles hanging on each side and a row of three along the bottom. Behind are gothic pointed-arch columns, a ruined arcade, cypresses and a hilltop castle, with black roses and thorny vines in the corners."
+ },
+ "symbols_zh": [
+  "奶蛙站在石平台上，披墨绿天鹅绒长斗篷，绣满金色葡萄叶和葡萄串，米金色内衬，胸前一枚花瓣纹金圆扣；右手垂在身侧",
+  "头戴一顶金色月桂叶冠",
+  "奶蛙眼睛直视前方，没看猎鹰，嘴是一条平线，表情平静",
+  "奶蛙左手举在肩旁、没戴护手，上面停着一只褐白斑纹的猎鹰，头戴棕红色皮头罩，顶上有一小簇饰结，系着皮绳；头罩上看得到一只眼睛；猎鹰头朝画面左边",
+  "九枚金星币挂在葡萄藤上：左右两侧各 3 枚竖排，底部 3 枚横排",
+  "四周葡萄藤茂盛，挂满紫红和青绿的葡萄串",
+  "远处山顶上一座有尖塔的城堡",
+  "左上是哥特尖拱花窗样式的石柱拱",
+  "右侧中景和背景有残缺的哥特尖拱拱廊",
+  "山坡上的柏树和树林",
+  "四角和两侧开着黑玫瑰，缠着带尖刺的褐色藤"
+ ],
+ "light": {
+  "zh": [
+   "独立",
+   "自在"
+  ],
+  "en": [
+   "Independence",
+   "Ease"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "孤立",
+   "外强中干"
+  ],
+  "en": [
+   "Isolation",
+   "A hollow show"
+  ]
+ },
+ "states": {
+  "lack": "总觉得要靠别人才过得下去，不敢相信自己撑得起一份好生活，花钱也心虚。",
+  "balance": "靠自己的努力过上踏实的日子，享受得心安理得，也不需要别人来证明自己的价值。",
+  "excess": "把独立当成谁也不需要，或者靠排场和收藏撑起自我价值，园子很大，身边却没有人。",
+  "blocked": "想自立、想过自己选的生活，可经济、身份或环境还把人拴在别人那里。"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "wands_04",
+ "name": {
+  "zh": "权杖四",
+  "en": "FOUR OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "庆祝",
+   "安定",
+   "归属"
+  ],
+  "en": [
+   "Celebration",
+   "Stability",
+   "Homecoming"
+  ]
+ },
+ "upright": {
+  "zh": "四根权杖搭成花门，到了值得庆祝的时刻：一段稳定、一次团聚，或一个阶段的圆满落成。",
+  "en": "Four wands form a garlanded gate — a time to celebrate: stability, a reunion, or a stage completed."
+ },
+ "reversed": {
+  "zh": "庆祝被打断，或者家里有些小摩擦。快乐还在，只是需要多一点包容。",
+  "en": "A celebration interrupted, or small frictions at home. The joy is still there; it needs a little patience."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给自己办一个小小的庆祝，哪怕只是一顿好饭。",
+   "en": "Throw yourself a small celebration, even if it's just a good meal."
+  },
+  "reversed": {
+   "zh": "别等完美再庆祝，先感谢已经拥有的。",
+   "en": "Don't wait for perfect to celebrate; be grateful for what's here."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "适合确定关系、见家人、筹备婚礼或同居。",
+   "work": "项目落地、团队庆功，工作环境稳定和谐。"
+  },
+  "reversed": {
+   "love": "家人意见不合，或对「安定下来」有不同期待。",
+   "work": "成果被忽视，或团队里有点不和。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗暖阳下，四根缠着暗红金纹丝带的发芽权杖立在石座上，顶上横挂着玫瑰、白花和丝带编成的花环，搭成一座花门；奶蛙站在门下的石板路上，双手各举一束花，直视前方。身后是带尖塔的哥特大教堂式庄园，两旁有红白条纹帐篷和一群模糊的小奶蛙身影。",
+  "en": "In warm sunlight, four sprouting wands wrapped in dark red gold-patterned ribbons stand on stone bases, a garland of roses, white flowers and ribbons strung across their tops to form a floral gate; Naiwa stands beneath it on the paving, raising a bouquet in each hand and looking straight ahead. Behind is a spired gothic cathedral-like manor, with red-and-white striped tents and a crowd of blurred little Naiwa figures on either side."
+ },
+ "symbols_zh": [
+  "四根缠暗红金纹丝带的发芽木权杖立在石座上，左右各两根，搭成花门",
+  "四根杖顶之间横挂着花环：暗红玫瑰、白色小花和白百合，夹着暗红丝带和一段白纱",
+  "奶蛙站在花门下，两只手臂向两侧举起，各握一束花（白百合、红玫瑰、橙黄小花），花束系着红丝带",
+  "奶蛙直视观者，嘴是一条平线，表情平静",
+  "身后是一座带尖塔、尖拱彩窗、窗里透暖光的哥特大教堂式建筑，墙上挂着红色旗幡",
+  "两侧背景里有约十个模糊的黄色小奶蛙身影，周围是摆着花果的桌子和木桶",
+  "两侧有红白条纹的集市帐篷",
+  "石板路上散落着红色花瓣",
+  "左下角两朵暗红近黑的大玫瑰，右下也有红玫瑰丛",
+  "左上角垂着红黄秋叶"
+ ],
+ "light": {
+  "zh": [
+   "安定",
+   "归属"
+  ],
+  "en": [
+   "Steadiness",
+   "Belonging"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "安于现状",
+   "粉饰太平"
+  ],
+  "en": [
+   "Settling in too deep",
+   "Papering over cracks"
+  ]
+ },
+ "states": {
+  "lack": "事情做成了却不停下来，没留时间庆祝，也没给人歇脚的地方，成果像一直没落地。",
+  "balance": "给一个阶段立个门、办个小聚，请身边的人进来，承认这一段真的完成了。",
+  "excess": "舍不得离开这座花门，把一次完成当成永远，害怕任何变动打扰现在的安稳。",
+  "blocked": "想办一场团聚、搬进一个家，却被距离、手续或家人的分歧卡住，庆祝只好延后。"
+ }
+}

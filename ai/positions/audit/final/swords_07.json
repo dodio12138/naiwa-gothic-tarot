@@ -1,0 +1,105 @@
+{
+ "card": "swords_07",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "只是有几件是怎么办成的，你到现在也没跟人讲过",
+   "why": "过去的隐瞒写成了确定的事实，没有「也许」；从没这样做过的人会觉得被冤枉。",
+   "zh": "绕开麻烦的人，挑没人注意的时候把事办了，有一阵子你也许习惯这样想办法。可能四周真不好说话，有几件是怎么办成的，也就一直没跟人细讲。",
+   "en": "Avoiding the difficult people, getting it done while no one was looking: for a time that may have been your way around things. Perhaps it really was hard to talk to anyone, and how some of it was managed never got explained.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "你手里有个没公开的打算，正一个人往前推。",
+   "why": "英文 You have a plan you haven't announced, and you're carrying it forward alone，正在想轻生的人会直接对上号；同时把「你有秘密」写成了事实。改成手上的一件事，并留余地。",
+   "zh": "你手上可能有件事还没跟人提，正一个人慢慢做着。像画里抱走了五把剑、地上还插着两把，能顾的你先顾上了，剩下的，也可以找人搭把手。",
+   "en": "There may be something you're working on that you haven't mentioned, doing it bit by bit by yourself. As in the picture, five swords in arm and two still in the ground, you've managed what you could, and someone could help with the rest.",
+   "resolution": "fixed",
+   "note": "成立；「有件事」再落实成「有件活」"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "那滋味不好受，不过总算不用再猜。",
+   "why": "刚发现被欺骗的人读到，「至少不用猜了」是在替这件事找好处，等于「你其实松了口气」。",
+   "zh": "也许有过一阵子，话都只说一半，有些事你是后来才知道的。知道以后，前面好些对不上的地方忽然对上了，那滋味不好受，也难怪你后来听人说话会多留个心。",
+   "en": "There may have been a time when things were only half said, and some of them you learned later. Then a lot that hadn't added up suddenly did. It wasn't a pleasant feeling, and it's no wonder if you've listened more carefully since.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "开口的代价或许也没那么大",
+   "why": "有事不敢说、说了确实会有危险的人（被控制、怕家人知道）读到，会低估风险。把决定权留给用户。",
+   "zh": "也许有人早就看出了几分，只是没说破，留着等你自己来讲。你花力气遮着的那一块，可能没有你以为的那么严实，要不要讲、先跟谁讲，仍然由你挑。",
+   "en": "Someone may have half guessed already and said nothing, leaving it for you to bring up. What you've been working to cover might not be as well hidden as you think, though whether to speak, and to whom first, is still yours to choose.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "真说出来，场面可能会僵一阵，不过往后再进那扇门，就不用先想好说法了。",
+   "why": "被家人伤害过、或不敢告诉家里的人读到，是在催他坦白，还把后果说成只是「僵一阵」。",
+   "zh": "你也许有件事还没跟家里或老朋友交底，每次聊起近况就绕过去。不说可能有不说的道理；要是哪天想说，可以先挑一个听了不会为难你的人。",
+   "en": "There may be something you haven't told family or an old friend, and you steer round it whenever you catch up. You may have good reason not to; if you ever want to, you could start with whoever won't make it hard for you.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "可能是你看见了一条没人走的近路",
+   "why": "「没人走的近路」「不好跟人讲」「话到嘴边又换了说法」，点明是办事的近路就没有歧义。",
+   "zh": "可能是你看见了一条办事的近路，省事，也不太好跟人讲。要不要用还没定，说话倒先小心了起来，有两句到了嘴边，又换了个说法。",
+   "en": "Perhaps you spotted a quicker way to get a job done, handy and a little hard to explain. You hadn't decided whether to use it, yet you'd already grown careful, and once or twice you changed a sentence just before it came out.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.past",
+   "ok": false,
+   "note": "编经历的问题已解决，剩「总算不用再猜」替受骗的人找好处，不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "「小小的亏欠」已不在，现在是先说小事、留着大事，不指责"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "「同伙」已改成「搭档」，合适"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "有「可能」，场面寻常，不像在说用户的往事"
+  },
+  {
+   "at": "up.future",
+   "ok": true,
+   "note": "和 rev.hidden 相近，但正逆位不会同时出现"
+  }
+ ]
+}

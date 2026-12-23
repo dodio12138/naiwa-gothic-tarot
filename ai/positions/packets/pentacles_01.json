@@ -1,0 +1,91 @@
+{
+ "id": "pentacles_01",
+ "name": {
+  "zh": "星币王牌",
+  "en": "ACE OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "新机会",
+   "物质基础",
+   "落地"
+  ],
+  "en": [
+   "New opportunity",
+   "Material foundation",
+   "Manifestation"
+  ]
+ },
+ "upright": {
+  "zh": "一枚金色星币从云中递来，下方是盛开的花园。一个实实在在的机会：新工作、新收入或一个可以落地的计划。",
+  "en": "A golden coin is offered from the clouds above a blooming garden. A tangible opportunity: a new job, new income, or a plan you can make real."
+ },
+ "reversed": {
+  "zh": "机会错过、计划不落地，或者把钱和精力花在了不对的地方。",
+  "en": "A missed chance, plans that never land, or money and energy spent in the wrong place."
+ },
+ "advice": {
+  "upright": {
+   "zh": "从一件具体可执行的小事做起。",
+   "en": "Start with one concrete, doable thing."
+  },
+  "reversed": {
+   "zh": "先管好手上的这一枚。",
+   "en": "Take care of the coin you already hold."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段踏实、可以长久的关系开始了。",
+   "work": "新工作、加薪、投资机会，或者一个能赚钱的点子。"
+  },
+  "reversed": {
+   "love": "想要稳定却缺乏行动，或物质条件成了阻碍。",
+   "work": "错失机会、预算超支，计划只停留在纸上。"
+  }
+ },
+ "picture": {
+  "zh": "阳光灿烂的花园里，一只发着白金光的手从右上方的白云里伸出，掌心向上托着一枚刻五角星和葡萄藤纹的大金星币；奶蛙站在左侧爬满藤蔓和暗红玫瑰的哥特石拱门前的石径上，眼睛望向右侧略偏上。拱门外是葡萄园、柏树和远处的蓝色群山与山上城堡。",
+  "en": "In a sunlit garden, a glowing pale-gold hand reaches from white clouds at upper right, palm up, holding a large gold pentacle engraved with a five-pointed star and grapevine patterns; Naiwa stands on a stone path before an ivy- and dark-rose-covered gothic stone arch, eyes turned right and slightly upward. Beyond the arch lie vineyards, cypresses, blue mountains and a castle on a hill."
+ },
+ "symbols_zh": [
+  "一只发白金光的大手从右侧翻涌的白云里伸出，掌心朝上托着星币",
+  "一枚大金星币，刻实心五角星和葡萄叶、葡萄串纹样，背后放射大片金色光芒",
+  "奶蛙站在石径上，双手垂在身侧，头没有仰起、微微侧向右边，瞳孔偏在眼眶上半部，视线朝画面右侧略偏上，嘴是一条平线",
+  "一座带尖拱镂空花饰的哥特石拱门，石柱上爬满常春藤和暗红近黑的玫瑰，拱门洞通向远景",
+  "左侧拱柱上和左下、右下前景开着许多暗红近黑的大玫瑰",
+  "左下角和石径中段两侧开着白百合",
+  "一条铺石小径和几级石阶从前景通向拱门",
+  "拱门外远处是层叠的蓝色群山",
+  "远处山丘上有带尖塔的城堡，右侧山脊上还有一座",
+  "右侧远处是成排的葡萄园和几棵细高柏树",
+  "右侧垂下挂满紫葡萄的葡萄藤，下面一棵苹果树结着红苹果",
+  "右侧一段雕着哥特四叶镂空的石栏，上面开着一丛白色小花"
+ ],
+ "light": {
+  "zh": [
+   "抓住机会",
+   "踏实起步"
+  ],
+  "en": [
+   "Seizing a chance",
+   "A grounded start"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "错失良机",
+   "用错力气"
+  ],
+  "en": [
+   "Missed chances",
+   "Misplaced effort"
+  ]
+ },
+ "states": {
+  "lack": "机会递到眼前也只是看着，总觉得还没准备好，迟迟不伸手，想法一直停在脑子里。",
+  "balance": "认出眼前这个实在的机会，伸手接住，从今天就能做的一件小事开始，让它慢慢扎根。",
+  "excess": "什么机会都想接，摊子铺得太开，钱和精力撒得到处都是，哪一颗种子都没顾上浇水。",
+  "blocked": "机会是真的，手也伸出来了，却缺本钱、缺时间或缺许可，只能先把计划揣在怀里。"
+ }
+}

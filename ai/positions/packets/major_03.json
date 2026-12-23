@@ -1,0 +1,89 @@
+{
+ "id": "major_03",
+ "name": {
+  "zh": "皇后",
+  "en": "THE EMPRESS"
+ },
+ "keywords": {
+  "zh": [
+   "丰饶",
+   "养育",
+   "生命"
+  ],
+  "en": [
+   "Abundance",
+   "Nurture",
+   "Life"
+  ]
+ },
+ "upright": {
+  "zh": "丰盛正在生长。照顾好自己与身边的人，创造力和美好会自然结果。",
+  "en": "Abundance is growing. Care for yourself and those around you, and creativity and beauty will bear fruit."
+ },
+ "reversed": {
+  "zh": "付出过度或疏于自我照顾，生长被卡住了。先给自己一点养分。",
+  "en": "Giving too much or neglecting yourself has stalled your growth. Nourish yourself first."
+ },
+ "advice": {
+  "upright": {
+   "zh": "对自己好一点，丰盛会从那里开始。",
+   "en": "Be kind to yourself — abundance starts there."
+  },
+  "reversed": {
+   "zh": "先把自己喂饱，再去照顾别人。",
+   "en": "Feed yourself first, then tend to others."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "温柔、被照顾、被珍惜的阶段。适合一起过日子的小事：做饭、散步、养一盆花。",
+   "work": "创作、设计、照护类工作会有好收获。慢慢养成的东西，正在开花。"
+  },
+  "reversed": {
+   "love": "付出太多、控制太多，或者把自己弄丢了。关系需要两个人一起浇水。",
+   "work": "灵感枯竭、成果迟迟不来。可能只是太累了，先休息再播种。"
+  }
+ },
+ "picture": {
+  "zh": "常春藤与暗红玫瑰包围的花园里，奶蛙头戴缀星金冠，披米白绣金斗篷，靠坐在红丝绒金框宝座上，手持百合权杖；身旁是金星符号盾牌、石榴和金色麦穗。",
+  "en": "In a garden of ivy and dark red roses, Naiwa in a star-studded gold crown and cream embroidered mantle reclines on a red velvet gilded throne holding a lily sceptre; a Venus-symbol shield, pomegranates and golden wheat surround it."
+ },
+ "symbols_zh": [
+  "金冠上方环绕着一圈金色星星",
+  "宝座旁立着刻金星符号♀与月桂的盾牌",
+  "右下方一丛金色麦穗",
+  "完整和剖开的石榴散在花丛中",
+  "手持顶端开着白百合的金权杖",
+  "红丝绒金框的宽大宝座",
+  "四周满是暗红近黑的玫瑰",
+  "一束暖阳从右上方斜射下来",
+  "爬满藤蔓的哥特拱廊废墟",
+  "披着米白色绣金花纹斗篷，胸前红宝石扣"
+ ],
+ "light": {
+  "zh": [
+   "包容",
+   "丰饶"
+  ],
+  "en": [
+   "Embrace",
+   "Abundance"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "溺爱",
+   "占有"
+  ],
+  "en": [
+   "Smothering",
+   "Possessiveness"
+  ]
+ },
+ "states": {
+  "lack": "照顾总是顾不上，自己和身边的人都缺少养分，生长停在了半途。",
+  "balance": "给出足够的温暖与空间，让人和事按照自己的节奏慢慢长出来。",
+  "excess": "给得太多太满，把对方留在身边、替对方做决定，关怀变成了包围。",
+  "blocked": "心里想要照顾，却缺少时间、资源或被接受的机会，暖意找不到去处。"
+ }
+}

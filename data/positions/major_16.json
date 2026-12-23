@@ -1,0 +1,311 @@
+{
+ "card": "major_16",
+ "up": {
+  "message": {
+   "zh": "有一件你以为很稳的事，可能没有看上去那么牢。对不上的地方往往很小：一笔数目、一个日期、一句前后不一的话，看见了就先记住它。",
+   "en": "Something you took to be solid may be less so than it looks. What doesn't add up is often small: a figure, a date, a story that changed. When you see it, keep it in mind."
+  },
+  "past": {
+   "zh": "有段日子乱得很，原本笃定的事说变就变。也许就是从那时起，你一听到「绝对没问题」，便会先多看一眼地基。",
+   "en": "There was a spell when everything was in disarray and things you'd been sure of changed overnight. It may be since then that the words “absolutely no problem” make you check the foundations first."
+  },
+  "present": {
+   "zh": "计划刚被打乱，几件没料到的事同时落到手上，你正一件一件地接。哪些受了影响、哪些没有，一时看不清也很正常。",
+   "en": "The plan has just been upset, and several unexpected things have landed at once; you're taking them one by one. It's normal not to know yet what has been affected and what hasn't."
+  },
+  "future": {
+   "zh": "往后的日子可能和原先想的不太一样，哪里不一样，现在还说不准。声响过后，或许有一阵特别静，要过些时候，你才分得清哪些得重来，哪些还好好的。",
+   "en": "The days ahead may not be quite as you'd pictured, and where they'll differ can't be said yet. After the noise there could be a strangely quiet spell, and it might take a while to tell what has to be rebuilt from what is still sound."
+  },
+  "obstacle": {
+   "zh": "事情变得太快，上一个消息还没消化，下一个又到了。你忙着到处救火，抽不出半小时坐下来，给手上这些事排个先后。",
+   "en": "Things are changing too fast; one piece of news hasn't sunk in before the next arrives. You're so busy putting out fires that you can't find half an hour to sit down and decide which comes first."
+  },
+  "advice": {
+   "zh": "变动刚过，先别急着重建，挑一件还稳当的事照常做下去：按时吃饭，去上那节课，走每天走的那段路。塌了的部分，先放着就好。",
+   "en": "Don't rush to rebuild straight after the upheaval. Choose one thing that's still steady and keep it going: meals on time, that class you attend, your usual walk. The part that fell can be left as it is for now."
+  },
+  "support": {
+   "zh": "这件事摊开以后，有些客套就可以省了。从前要绕着说的话，想说的时候可以直说，旁人也更容易看出该往哪里搭把手。",
+   "en": "Now that it's out in the open, some of the politeness can be dropped. What you used to talk around can be said plainly whenever you choose, and people can see more easily where to lend a hand."
+  },
+  "hidden": {
+   "zh": "慌张底下，也许还有一种清醒：像半夜被雷声叫起来，屋里每样东西忽然都有了轮廓。你可能已经看见了什么，只是还顾不上细想。",
+   "en": "Under the alarm there may be a kind of wakefulness, as when thunder gets you up at night and everything in the room suddenly has an outline. Perhaps you've already seen something and haven't had time to think about it."
+  },
+  "conscious": {
+   "zh": "你要的是实话，哪怕不好听。比起再听一套安抚人的说法，你宁可知道问题到底有多大，然后从那里重新打算。",
+   "en": "You want the truth, even if it's unpleasant. Rather than hear another soothing version, you'd sooner know how big the problem is and plan again from there."
+  },
+  "self": {
+   "zh": "你刚经历一阵摇晃，对自己的判断也跟着起了疑心。眼下需要的是一块踏实的地方站稳，不必马上证明自己应付得来。",
+   "en": "You've just been shaken, and you've begun to doubt your own judgement as well. What you need for now is firm ground to stand on, and you don't have to prove right away that you're coping."
+  },
+  "other": {
+   "zh": "你看到的对方像变了天一样，情绪来得急，说话也比平时冲。有几句你听着很重，那份重是真的；背后到底怎么了，从你这边还看不清。",
+   "en": "The person you see seems to have changed like the weather, quick to flare and sharper than usual. A few remarks land heavily on you, and that weight is real; what lies behind them you can't make out from where you are."
+  },
+  "bond": {
+   "zh": "有件事好像被说破了，两个人之间那层客气也跟着掉了。场面不太好看，可你们总算在谈同一个问题，不用再各猜各的。",
+   "en": "Something seems to have been said out loud, and the politeness between you fell away with it. It isn't pretty, but at least you're both talking about the same problem and no longer guessing separately."
+  },
+  "environment": {
+   "zh": "周围像是刚有过一阵大动静，大家说话都快，问题比答案多。这种时候听到的消息，隔一天往往还有更正，不必每一条都马上当真。",
+   "en": "There seems to have been a great commotion around you; everyone talks fast, and there are more questions than answers. News heard at such times often gets corrected a day later, so not every item needs believing at once."
+  },
+  "hopes": {
+   "zh": "你巴望着这阵乱快点停。可想到真正静下来的那一刻，你又有些发怵，因为那时就得好好看一眼，事情到底变成了什么样子。",
+   "en": "You long for the commotion to stop. The first quiet moment worries you too, because that's when you'd have to take a proper look at what things have become."
+  },
+  "option": {
+   "zh": "原来的步骤用不上，早上醒来可能得先想想今天从哪里开始。东西也许还堆在地上，你一边找一边搭，先有一把能坐的椅子，别的往后放。",
+   "en": "The old steps wouldn't apply, and you may wake up having to work out where the day begins. Things might still be piled on the floor while you search and build, starting with one chair to sit on."
+  },
+  "factor": {
+   "zh": "眼前的安排靠什么撑着，是约定、习惯，还是一直往里添的力气。看清是哪一样，才好比较换一种安排时，得拿什么来接上。",
+   "en": "Consider what is holding the present arrangement up: an agreement, a habit, or effort that keeps being added. Once you can see which it is, you can weigh what a different arrangement would need in its place."
+  },
+  "gain": {
+   "zh": "这条路也许能让你甩开一些早已名存实亡的规矩，腾出整块的地方。重来很费事，但这一次的图纸有机会由你自己来画。",
+   "en": "This path might rid you of rules that existed in name only and leave a whole plot of open ground. Starting over is a lot of work, but this time you could be the one to draw the plans."
+  },
+  "cost": {
+   "zh": "熟门熟路的做法可能会失灵，花进去的工夫有一部分也收不回来。有一阵子，你也许连「明天做什么」都答不上，周围的人也得跟着适应。",
+   "en": "Familiar methods may stop working, and some of the effort already spent can't be recovered. For a while you might have no answer when someone asks what you're doing tomorrow, and the people around you would have to adjust as well."
+  },
+  "common": {
+   "zh": "出了岔子时，你们可能都不爱多话，一个去找手电，一个去看电闸。两个人也都不大受得了粉饰，难听的宁可当场讲完，也不想隔几天从别处听到。",
+   "en": "When something goes wrong, you may both skip the talk: one looks for the torch, the other checks the fuse box. Neither of you seems to have much patience for a cover-up; better to hear the hard part on the spot than from elsewhere days later."
+  },
+  "conflict": {
+   "zh": "火气上来得太快，一件小事能牵出一整串旧账。吵到最后，起头那件事早没人提了，说重了的话却还留在屋里。",
+   "en": "Tempers rise so fast that one small thing drags out a whole string of old grievances. By the end nobody mentions what started it, but the harsh words are still in the room."
+  },
+  "communication": {
+   "zh": "事情正乱的时候，话要短，一次报一样：现在怎样了，还缺什么，先做哪一步。为什么会这样，等烟散了再谈也不迟。",
+   "en": "While everything is in disorder, keep it short and report one thing at a time: how it stands, what's needed, which step comes first. Why it happened can wait until the smoke clears."
+  },
+  "body": {
+   "zh": "你可能绷了好一阵了，肩膀抬着，饭也吃得潦草，坐下来也坐不踏实。找个没人的地方，对着枕头喊两声，让那股劲有个去处。",
+   "en": "You may have been tense for a while now, shoulders up, meals rushed, unable to sit still. Find a spot to yourself, shout into a pillow once or twice, and give all that tension somewhere to go."
+  },
+  "mind": {
+   "zh": "脑子里像石块乱飞，一个念头没落地，另一个又砸过来。有几条从前当作常识的想法也松动了，你正在重新问它们凭什么成立。",
+   "en": "Your mind is like a sky full of flying stones, one thought striking before the last has landed. A few ideas you took for common sense have come loose too, and you're asking what they ever rested on."
+  },
+  "spirit": {
+   "zh": "一个你信了很久的说法，可能忽然站不住了，心里空落很正常。往后你也许会慢慢认出自己敬重什么：话可以朴素，但要经得起追问。",
+   "en": "Something you believed for a long time may suddenly no longer hold, and feeling at a loss is only natural. In time you might come to see what you respect: an idea can be plain, so long as it stands up to questions."
+  },
+  "persona": {
+   "zh": "你开口常是「先拆了再说」，旧方案推到一边，纸上只留几根还能用的线。胆小的往后退，也有人就等着谁来说这一句。",
+   "en": "“Take it apart first” is how you tend to open. The old plan goes to one side and only a few usable lines stay on the page. Timid people step back, and some have been waiting for someone to say it."
+  },
+  "shadow": {
+   "zh": "事情一不由你做主，你也许就会挑一件小事管得死死的：桌面要齐，碗要马上洗。真正让你没底的那件，反倒一个字没提。",
+   "en": "When things slip out of your control, you may clamp down on something small: the desk must be straight, the dishes done at once. The thing that really frightens you goes unmentioned."
+  },
+  "whole": {
+   "zh": "画里有被闪电劈中的塔，也有站在石阶上看着的身影。慌的那个是你，还能看清一点什么的也是你，两样不必挑一个。",
+   "en": "The card has a tower struck by lightning and a figure watching from the stone steps. The one who's shaken is you, and so is the one who can still make a few things out; you needn't choose between them."
+  },
+  "origin": {
+   "zh": "这件事的最底下，也许放着一个大家都当真的前提。当时看不出有什么不对，后来一层接一层往上加，它才慢慢显出吃力。",
+   "en": "At the very bottom of this there may be an assumption that everyone took to be true. Nothing looked wrong with it at the time; only as one floor after another was added did it begin to show the strain."
+  },
+  "disturbance": {
+   "zh": "可能是一个没有预兆的消息，像画里那道橙色闪电。来得太快的事，头几天多半只剩一片响声；后面怎么办，可以等响声小一些再想。",
+   "en": "It may have been news without any warning, like the orange lightning in the card. When something comes that fast, the first days are mostly noise; what to do next can wait until the noise has died down a little."
+  },
+  "gravity": {
+   "zh": "有些话一直顶在嘴边，别人越说「没事」，它顶得越厉害。它要的是有人好好听一次，力气很大，只是不太会挑时候。",
+   "en": "Some words keep pressing at your lips, and the more people say “it's fine,” the harder they press. What they want is for someone to listen properly, once; they're strong, only not very good at choosing the moment."
+  },
+  "resources": {
+   "zh": "变动一来，哪些东西真正值钱就看得很清楚了。那顶飞到半空的金冠很亮眼，可要紧时你先去护的，多半是别的。",
+   "en": "When things are shaken up, it becomes plain what is really worth something. The gold crown flung into the air catches the eye, but what you'd rush to protect first is probably something else."
+  },
+  "roots": {
+   "zh": "家里的秩序可能正被打乱：搬动、翻修，或者一句憋了很久的话终于说开。暂时没法讲究，先保住一张能安稳睡觉的床。",
+   "en": "Order at home may be upset just now: a move, repairs, or something finally said after a long silence. It can't be tidy for the moment, so first keep one bed where you can sleep in peace."
+  },
+  "joy": {
+   "zh": "最好玩的部分，也许是把做了一半的东西整个拆掉重来。写坏的开头、搭歪的积木，推倒时哗啦一声，新点子常跟在后面。",
+   "en": "The best fun may be in taking apart something half-finished and starting again. A bad opening page, a crooked tower of blocks: down it goes with a clatter, and a new idea often follows."
+  },
+  "daily": {
+   "zh": "日程表最近形同虚设，早上排好的事，中午就要改。可以只排上半天，下午空出来，专门接那些临时冒出来的事。",
+   "en": "Your schedule hardly counts lately; what you set in the morning has to change by noon. You could plan only the first half of the day and leave the afternoon open for whatever turns up."
+  },
+  "shared": {
+   "zh": "原以为两个人想得一样，忽然有一条对不上了，彼此都愣了一下。先不急着补，看清剩下的哪些还撑得住，往后走多近，再从那里想起。",
+   "en": "You thought the two of you agreed, and suddenly one point doesn't match, which leaves you both blinking. No rush to patch it; see what still holds, and work out from there how close you want to be."
+  },
+  "horizons": {
+   "zh": "一本书、一趟远门，或一个跟你想法完全相反的人，都可能把你原来的看法掀掉一层。先别急着补上，让风灌进来一会儿。",
+   "en": "A book, a distant trip or someone who thinks the very opposite may lift a layer off your old opinions. Don't rush to patch it; let the wind blow in for a while."
+  },
+  "calling": {
+   "zh": "你对「有出息」的旧定义也许正在松动，单靠一个头衔，好像说不清你是谁了。以前没敢想的几种活法，哪天有心情了可以看一看，哪怕说出来不太响亮。",
+   "en": "Your old definition of success may be coming loose, and a title alone no longer seems enough to say who you are. Ways of living you never let yourself consider can be looked at when you're in the mood, even if they don't sound impressive."
+  },
+  "community": {
+   "zh": "圈子里可能刮过一阵大风，有人离开，有人说了重话。风停以后，如果有人来问你一声，哪怕只有一个，哪怕平时不熟，也值得回一句。",
+   "en": "A strong wind may have gone through your circle, with some leaving and some speaking harshly. Once it drops, if someone asks after you, even just one person you hardly know, they're worth a reply."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有件事你也许一直绕着走：岔开一句话，把某封信往下压一压。绕路也费力气，留意它每次用掉你多少。那封信，也可以找个人陪着一起拆。",
+   "en": "There may be something you keep walking around: changing the subject, sliding a certain letter to the bottom of the pile. Detours take strength too, so notice how much this one costs you. That letter could also be opened with someone beside you."
+  },
+  "past": {
+   "zh": "那阵子，有些难办的事也许只能先放一放，眼前已经够忙了。它们没有走远，像楼上有扇窗没关好，风一大就听见响。",
+   "en": "For a time, some difficult things may simply have had to wait, because there was enough to deal with already. They never went far, like an upstairs window left unlatched that rattles whenever the wind gets up."
+  },
+  "present": {
+   "zh": "最大的那阵震动好像过去了，日子表面上照旧，你走路还是放轻了脚步。有几处也许还没补好，像画里那道爬满红藤的残破拱门，等有了力气再看也行。",
+   "en": "The biggest shock seems to have passed and life looks normal, though you still tread lightly. A few places may not be mended yet, like the broken arch under its red vines, and they can be looked at when you have the strength."
+  },
+  "future": {
+   "zh": "如果继续往后推，要处理的也许会越积越多；肯趁早碰一碰，动静可能会小得多。两种走法都还开着，快慢也可以由你来调。",
+   "en": "If it keeps being put off, there may be more and more to deal with; looked at early, it could pass off far more quietly. Both ways are still open, and the pace can be yours to set."
+  },
+  "obstacle": {
+   "zh": "你太擅长维修了。每次快要撑不住，你都能找到办法再顶一阵，于是那个真正该换掉的部分，始终没轮到被换。",
+   "en": "You're too good at repairs. Each time things are about to give, you find a way to prop them up a while longer, so the part that really needs replacing never gets its turn."
+  },
+  "advice": {
+   "zh": "挑出最不牢靠的一小块，这个星期自己动手拆掉它：退掉一个从没用过的会员，或承认一个算错的数。只拆这一块。",
+   "en": "Choose the one shakiest piece and take it down yourself this week: cancel a membership you never use, or own up to a miscalculation. Just that one piece."
+  },
+  "support": {
+   "zh": "经过上一回，你多半已经知道哪里容易漏，出了事先关哪个阀，该打哪个电话。这些都是现成的，碰上难办的事，早一点就能用上。",
+   "en": "After the last time, you probably know where things tend to leak, which tap to turn off first and which number to ring. All of that is ready to hand, and when something difficult comes up it can be put to use early."
+  },
+  "hidden": {
+   "zh": "你最近若常为小事烦躁，也许跟那些小事关系不大。可能有股火气你一直按着没说，像画里那座塔，火光还是从窗口透了出来。",
+   "en": "If small things have been irritating you lately, they may not be the real cause. Perhaps there's an anger you've been keeping down, and it shows all the same, like the fire glowing in the tower's windows."
+  },
+  "conscious": {
+   "zh": "你现在一心求稳，能不动就不动，谁提大改你都先摇头。刚缓过来的日子经不起折腾，先把这个月平平安安过完，再说别的。",
+   "en": "Stability comes first with you now: leave alone whatever can be left, and shake your head at any talk of big changes. You've only just caught your breath; get through this month in one piece, and the rest can be discussed later."
+  },
+  "self": {
+   "zh": "你觉得自己必须是撑住全场的那个人，一松手就会塌。也许你更需要有人替你扶一会儿，好让你看看它是不是真有那么脆。",
+   "en": "You see yourself as the one holding everything up, sure it falls if you let go. Perhaps what you need is for someone to hold it a while, so you can see whether it's really that fragile."
+  },
+  "other": {
+   "zh": "你感觉对方有话压着没说，一谈到要紧处就笑一笑换个话题。你也跟着笑，跟着换，心里却像听见楼上掉了一只鞋，一直在等另一只。",
+   "en": "You sense that this person is holding something back, smiling and changing the subject whenever it gets serious. You smile and change it too, but inside you've heard one shoe drop upstairs and are waiting for the other."
+  },
+  "bond": {
+   "zh": "有个话题，两个人都绕着走，绕得很默契。表面风平浪静，聊天的范围却一点点窄了，在你这边，能放心说的只剩天气和吃什么。",
+   "en": "There's a topic you both steer around, and you do it in perfect step. The surface is calm, but the range of conversation keeps narrowing, until only the weather and dinner feel safe."
+  },
+  "environment": {
+   "zh": "外面那阵乱像是停了，又没停透，你可能觉得周围人人都在观望，说话留着半句。待在这样的气氛里，很容易跟着一起悬着。",
+   "en": "The commotion outside seems to have stopped, though not entirely. You may feel that everyone around you is waiting to see, leaving sentences half finished, and in that air it's easy to be left hanging too."
+  },
+  "hopes": {
+   "zh": "「什么都没发生」这句话，你听着安心，也听着发毛。你希望风暴绕开，心底又知道它要是真绕开了，那些别扭也会原样留下。",
+   "en": "“Nothing happened” sounds both soothing and unsettling to you. You'd like the storm to pass by, and you also know that if it does, everything uncomfortable stays just as it was."
+  },
+  "option": {
+   "zh": "像边住边修一栋房子，先换一根梁，过些天再换一根。嫌它不痛快的时候可能会有，好在动静小，每晚都还有屋顶。",
+   "en": "It might be like repairing a house while living in it, one beam now and another some days later. There could be moments when it feels unsatisfying, though the upheaval would be small and there'd be a roof every night."
+  },
+  "factor": {
+   "zh": "维持和改动都要花力气，只是维持的那份不显眼，没人开账单。它每个月用掉多少时间和耐心，比较的时候也值得算进去。",
+   "en": "Keeping things as they are and changing them both take effort, though the first is easy to miss because nobody sends a bill. The hours and patience it uses each month belong in the comparison too."
+  },
+  "gain": {
+   "zh": "你可能会换来一次不太惊动人的调整。有些误会和错账，也许能趁还小的时候理清，日后就省得闹到人仰马翻。",
+   "en": "You might get to make the change without alarming everyone. Some misunderstandings and muddled accounts could be sorted out while they're still small, sparing you a great upheaval later."
+  },
+  "cost": {
+   "zh": "假期可能不敢先订，答应人的话也得加一句「到时候再看」。日子照常过，可心里也许总留着一角，听见一点响声就要起身看一眼。",
+   "en": "You might hesitate to book a holiday, and every promise may come with “we'll see.” Life goes on as usual, but a corner of your mind could stay on watch, getting up to look at every small noise."
+  },
+  "common": {
+   "zh": "你们可能都怕再来一次大动静，所以格外看重说话算数：约好几点就几点，有变化提前讲。这份默契很小，却让日常有个着落。",
+   "en": "You may both dread another big upheaval, and so you set great store by keeping your word: on time when a time is agreed, notice given when plans change. It's a small understanding, yet it steadies the everyday."
+  },
+  "conflict": {
+   "zh": "明面上没有吵，只是抽屉关得比平时响，回话短了几个字。那件事算不算过去了，两个人的日历可能不一样，摩擦就藏在这些小动静里。",
+   "en": "There's no open quarrel, only drawers closing louder than usual and replies a few words shorter. You may be on different calendars about whether the matter is over, and the friction hides in these small sounds."
+  },
+  "communication": {
+   "zh": "别等攒够了一起说。把那件难讲的事切成小块，先说最小的一块，看看彼此的反应，再决定下一次说到哪里。",
+   "en": "Don't save it all up for one go. Cut the hard subject into pieces, say the smallest first, see how you both take it, and then decide how far to go next time."
+  },
+  "body": {
+   "zh": "忙乱过去了，身体可能还没收到通知，人坐着，耳朵还竖着。找件费手不费脑的活，揉面、擦鞋、叠衣服都行，让劲顺着手慢慢卸掉。",
+   "en": "The commotion is over, but your body may not have got the message: you sit down with your ears still pricked. Find something for the hands and not the head, kneading dough, polishing shoes, folding clothes, and let the tension drain out that way."
+  },
+  "mind": {
+   "zh": "你大概已经看见裂缝了，所以想的都是怎么补：这里垫一下，那里先别碰。补的主意一个比一个巧，偶尔也冒出一句更省事的，干脆重砌。",
+   "en": "You've probably seen the crack by now, so your thoughts are all about patching: prop this up, don't touch that yet. Each fix is cleverer than the last, and now and then a simpler idea appears, to build it over again."
+  },
+  "spirit": {
+   "zh": "有些信念你也许已经不太信了，还照旧挂在嘴边，因为一时没有别的可以替换。允许那个位置先空着，也是一种诚实。",
+   "en": "There may be convictions you no longer quite hold but still repeat, for lack of anything to put in their place. Letting that place stand empty for now is honest too."
+  },
+  "persona": {
+   "zh": "你像画里站在石阶上的那位，四周再乱，脸上也看不出什么。别人夸你镇得住场，你开始一件事却很小心，先拿脚尖试试这一级稳不稳。",
+   "en": "Like the figure on the stone steps in the card, you keep a calm face whatever is going on around you. People admire your composure; when you begin something, though, you're careful, testing each step with a toe first."
+  },
+  "shadow": {
+   "zh": "你也许有点怕做那个先开口的人，好像话一说出来，事情就成了你弄坏的。可那道裂缝，在你开口之前就有了。",
+   "en": "You may be a little afraid of being the one who speaks first, as if saying it aloud would make you the one who broke things. But the crack was there before you opened your mouth."
+  },
+  "whole": {
+   "zh": "画里那道拱门是残破的，红藤照样爬了满身。你会拖，会嘴硬，也确实撑过不少事，这些摆在一起才像你，不必先收拾齐整。",
+   "en": "The arch in the card is broken, and the red vines cover it all the same. You put things off, you won't admit it, and you've also held out through a good deal. Together these look like you, with no need to tidy up first."
+  },
+  "origin": {
+   "zh": "底下也许是一套临时搭的办法：当时人手不够，时间也紧，先凑合用着。谁都没料到会用这么久，它就这样成了地基。",
+   "en": "Underneath there may be a makeshift arrangement, put together when time and hands were short and meant only to tide things over. Nobody expected it to last this long, and so it became the foundation."
+  },
+  "disturbance": {
+   "zh": "打破平静的也许算不上大事：一句随口的追问，一封迟来的回信，把压下去的旧问题又翻了出来。它个头很小，你却很难再把它放回原处。",
+   "en": "What broke the calm may hardly count as an event: a casual question or a late reply that turned up the buried problem again. It's a small thing, yet hard to put back where it was."
+  },
+  "gravity": {
+   "zh": "你被「再等等」三个字拉住了。这股力很柔和，每次只要你多留一天，理由也都说得通，所以不太容易察觉自己停了多久。",
+   "en": "Two words are holding you back: “not yet.” The pull is gentle, asks for just one more day each time, and always has a fair reason, so it's hard to tell how long you've been standing still."
+  },
+  "resources": {
+   "zh": "有一部分钱和力气，也许正花在维持门面上，修了又修，东西还是那样。真正珍惜的几样，可以先挪到淋不着雨的地方。",
+   "en": "Some of your money and effort may be going into keeping up a front, mended over and over without getting better. The few things you truly treasure could be moved in out of the rain first."
+  },
+  "roots": {
+   "zh": "能让你放下心的，也许是一个可以说「还没过去」的地方。家人也好，老朋友的沙发也好，有人听完点点头，你或许就不用那么绷着。",
+   "en": "What puts you at ease may be a place where you can say “it isn't over yet.” With family or on an old friend's sofa, if someone listens and nods, you might not have to hold yourself so tightly."
+  },
+  "joy": {
+   "zh": "你怕弄坏，所以新颜料没拆封，在喜欢的人面前也只说安全的话。给自己留一块可以弄得一团糟的桌面，好玩的事多半从那里开始。",
+   "en": "You're afraid of spoiling things, so the new paints stay sealed and you say only safe things around someone you like. Keep one table that's allowed to be a mess; that's often where the fun begins."
+  },
+  "daily": {
+   "zh": "有台机器要拍两下才肯转，有张表总得填两遍，大家都习惯了，没人再说它坏。花半天把它弄好，后面的日子能松快不少。",
+   "en": "There's a machine that only starts when you thump it, or a form that always has to be filled in twice, and everyone's so used to it that nobody calls it broken now. Half a day spent fixing it would make the days after noticeably lighter."
+  },
+  "shared": {
+   "zh": "走近一个人时，你像是还在门边留着一只装好的箱子，随时能退。知道它在那里，你才坐得安稳，这没什么不好；要不要打开，由你来定。",
+   "en": "When you draw near someone, it's as if you keep a packed suitcase by the door, ready to retreat. Knowing it's there is what lets you sit down at ease, and there's nothing wrong with that. Whether to unpack is up to you."
+  },
+  "horizons": {
+   "zh": "有本书也许在架上放了很久，你隐约知道它会让你改主意，每次都只摸摸书脊。先翻开语气最温和的那一章就好，看看它到底说了什么。",
+   "en": "There may be a book that has sat on your shelf for ages; you half know it would change your mind, and each time you only touch the spine. Open the gentlest chapter first and see what it really says."
+  },
+  "calling": {
+   "zh": "有时你也许会想，当初为什么一心要做这个。想一想，不等于马上要拆；像检查老房子，先敲敲看，哪面墙是你自己要砌的，哪面是照着别人的图纸砌的。",
+   "en": "At times you may wonder why you were once so set on doing this. Wondering doesn't mean pulling it down; it's like looking over an old house, tapping to find which walls were your own idea and which followed someone else's drawings."
+  },
+  "community": {
+   "zh": "圈子里的气氛也许有点客气，聚会散得比从前早，你拿不准是不是还为着之前的事。不用由你来调和，先约其中一个人单独坐坐就行。",
+   "en": "The mood in your circle may be a little polite, with get-togethers ending earlier than they used to, and you're not sure if it's still about what happened before. You don't have to mend it; just meet one of them on your own."
+  }
+ }
+}

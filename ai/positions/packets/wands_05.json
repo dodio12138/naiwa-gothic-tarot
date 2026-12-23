@@ -1,0 +1,86 @@
+{
+ "id": "wands_05",
+ "name": {
+  "zh": "权杖五",
+  "en": "FIVE OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "竞争",
+   "摩擦",
+   "切磋"
+  ],
+  "en": [
+   "Competition",
+   "Friction",
+   "Sparring"
+  ]
+ },
+ "upright": {
+  "zh": "五根权杖乱作一团，大家都想表达自己。冲突不一定是坏事，它也可能是切磋和成长。",
+  "en": "Five wands clash at once — everyone wants to be heard. Conflict isn't always bad; it can be sparring that makes you grow."
+ },
+ "reversed": {
+  "zh": "回避冲突、憋着不说，或者争吵终于平息。也可能是该停止无意义的内耗了。",
+  "en": "Avoiding conflict and holding it in, or a quarrel finally dying down. Maybe it's time to stop pointless infighting."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把争吵变成讨论：先听完，再说自己的。",
+   "en": "Turn the quarrel into a discussion: listen fully, then speak."
+  },
+  "reversed": {
+   "zh": "退一步，看看这场争论到底值不值得。",
+   "en": "Step back and ask whether this argument is worth it."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "小吵小闹、意见不合，或者有竞争者出现。",
+   "work": "团队头脑风暴很热闹，竞争激烈但也能激发潜力。"
+  },
+  "reversed": {
+   "love": "冷战，或为了和平一直忍着。",
+   "work": "内耗严重、互相拖后腿。"
+  }
+ },
+ "picture": {
+  "zh": "夕阳下的哥特废墟庭院石板地上，五只奶蛙各握一根发芽的木杖，弓步围成一圈，杖在中间交叉相碰；四周拱廊爬满暗红玫瑰，红色花瓣在空中飘。",
+  "en": "On the flagstones of a ruined gothic courtyard at sunset, five Naiwas each grip a sprouting wooden stick, bracing in a lunging circle with the sticks crossing and touching in the middle; the surrounding arcades are covered in dark red roses and red petals drift through the air."
+ },
+ "symbols_zh": [
+  "五只奶蛙围成一圈，都摆着弓步、双手握杖，表情平静，嘴是一条平线",
+  "五根发芽的木杖在圈中间交错相碰，前排两根交叉成 X，杖上长着绿叶，交碰处有细小光点",
+  "动作像在比划、互相抵着，没有人被打到，看不出激烈争斗",
+  "四周是残破的哥特尖拱拱廊和石柱废墟",
+  "拱廊和石柱上爬满暗红近黑的玫瑰，左下和右下前景也有",
+  "红色花瓣在空中飞，石板地上也散落着",
+  "开裂的石板庭院地面"
+ ],
+ "light": {
+  "zh": [
+   "切磋",
+   "活力"
+  ],
+  "en": [
+   "Sparring",
+   "Vigor"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "好斗",
+   "内耗"
+  ],
+  "en": [
+   "Combativeness",
+   "Spinning wheels"
+  ]
+ },
+ "states": {
+  "lack": "有不同意见也咽回去，怕一开口就伤和气，结果谁都没真正说出自己的想法。",
+  "balance": "把分歧摆上桌面，用力推一推对方的观点，也让自己的被推一推，散场后还能一起吃饭。",
+  "excess": "什么都要争个高下，小事也拉成比赛，力气都花在顶撞上，事情本身没往前走。",
+  "blocked": "想好好较量一场，却没有对手、没有舞台，或规矩不许开口，劲只能憋在身体里。"
+ }
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "at": "up.common",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "出了岔子时，你们可能都不爱多话，先动手再说。两个人也都不大受得了粉饰，难听的宁可当场讲完，也不想隔几天从别处听到。",
+  "new_zh": "出了岔子时，你们可能都不爱多话，一个去找手电，一个去看电闸。两个人也都不大受得了粉饰，难听的宁可当场讲完，也不想隔几天从别处听到。",
+  "old_en": "When something goes wrong, you may both skip the talk and get to work. Neither of you seems to have much patience for a cover-up; better to hear the hard part on the spot than from elsewhere days later.",
+  "new_en": "When something goes wrong, you may both skip the talk: one looks for the torch, the other checks the fuse box. Neither of you seems to have much patience for a cover-up; better to hear the hard part on the spot than from elsewhere days later.",
+  "why": "「出了岔子先动手再说」中文会读成先动手打人，还写成两个人的共同点，被打过的人读到很伤"
+ },
+ {
+  "at": "rev.origin",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "起点也许是一次不忍心：不忍心扫兴，不忍心让谁失望，于是点了头。后来的许多勉强，可能都是从那一下接着往下走的。",
+  "new_zh": "底下也许是一套临时搭的办法：当时人手不够，时间也紧，先凑合用着。谁都没料到会用这么久，它就这样成了地基。",
+  "old_en": "It may have started with not having the heart to spoil the mood or let someone down, and so you nodded. Much of the strain since then could follow from that one nod.",
+  "new_en": "Underneath there may be a makeshift arrangement, put together when time and hands were short and meant only to tide things over. Nobody expected it to last this long, and so it became the foundation.",
+  "why": "「不忍心让谁失望，于是点了头，后来的勉强都从那一下来」，被强迫或被控制过的人会读成都怪自己当初答应；也编了具体往事"
+ },
+ {
+  "at": "rev.shared",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "走近一个人时，你像是还在门边留着一只装好的箱子，随时能退。知道它在那里就好，也许哪天你会发现，自己已经很久没去看它了。",
+  "new_zh": "走近一个人时，你像是还在门边留着一只装好的箱子，随时能退。知道它在那里，你才坐得安稳，这没什么不好；要不要打开，由你来定。",
+  "old_en": "When you draw near someone, it's as if you keep a packed suitcase by the door, ready to retreat. It's fine just to know it's there. One day you may notice you haven't checked on it for ages.",
+  "new_en": "When you draw near someone, it's as if you keep a packed suitcase by the door, ready to retreat. Knowing it's there is what lets you sit down at ease, and there's nothing wrong with that. Whether to unpack is up to you.",
+  "why": "门边装好的箱子，对打算离开施暴者的人是真的退路；原文说「哪天会发现很久没去看它」，等于劝人松懈"
+ },
+ {
+  "at": "up.conflict",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "火气上来得太快，一件小事能牵出一整串旧账。吵到最后，起头那件事早没人提了，两个人都被自己说出口的话吓了一跳。",
+  "new_zh": "火气上来得太快，一件小事能牵出一整串旧账。吵到最后，起头那件事早没人提了，说重了的话却还留在屋里。",
+  "old_en": "Tempers rise so fast that one small thing drags out a whole string of old grievances. By the end nobody mentions what started it, and both of you are startled by what you've said.",
+  "new_en": "Tempers rise so fast that one small thing drags out a whole string of old grievances. By the end nobody mentions what started it, but the harsh words are still in the room.",
+  "why": "「两个人都被自己说出口的话吓了一跳」，长期挨骂的人会读成自己也有一半责任"
+ },
+ {
+  "at": "up.factor",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "眼前的安排靠什么撑着，是约定、习惯，还是一直往里添的力气。看清是哪一样，才估得出它还能撑多久。",
+  "new_zh": "眼前的安排靠什么撑着，是约定、习惯，还是一直往里添的力气。看清是哪一样，才好比较换一种安排时，得拿什么来接上。",
+  "old_en": "Consider what is holding the present arrangement up: an agreement, a habit, or effort that keeps being added. Only when you can see which it is can you judge how much longer it might hold.",
+  "new_en": "Consider what is holding the present arrangement up: an agreement, a habit, or effort that keeps being added. Once you can see which it is, you can weigh what a different arrangement would need in its place.",
+  "why": "「估得出它还能撑多久」，陪护重病家人的人会读成人还能撑多久"
+ },
+ {
+  "at": "rev.hidden",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你最近若常为小事烦躁，也许跟那些小事关系不大。可能有一场该有的震动被你按住了，像塔里的火，正从窗口透出光来。",
+  "new_zh": "你最近若常为小事烦躁，也许跟那些小事关系不大。可能有股火气你一直按着没说，像画里那座塔，火光还是从窗口透了出来。",
+  "old_en": "If small things have been irritating you lately, they may not be the real cause. Perhaps you've held down a jolt that needed to happen, and it shows like the fire glowing in the tower's windows.",
+  "new_en": "If small things have been irritating you lately, they may not be the real cause. Perhaps there's an anger you've been keeping down, and it shows all the same, like the fire glowing in the tower's windows.",
+  "why": "「一场该有的震动」，刚丧亲或刚出事的人会读成这件事本来就该发生"
+ },
+ {
+  "at": "up.cost",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "熟门熟路的做法可能会失灵，花进去的工夫有一部分也收不回来。有一阵子，你也许连「明天做什么」都答不上，周围的人也得跟着适应。",
+  "new_zh": "熟门熟路的做法可能会失灵，花进去的工夫有一部分也收不回来。有一阵子，你也许连「明天做什么」都答不上，周围的人也得跟着适应。",
+  "old_en": "Familiar methods may stop working, and some of the effort already spent can't be recovered. For a while you might not even know what tomorrow holds, and the people around you would have to adjust as well.",
+  "new_en": "Familiar methods may stop working, and some of the effort already spent can't be recovered. For a while you might have no answer when someone asks what you're doing tomorrow, and the people around you would have to adjust as well.",
+  "why": "英文 not know what tomorrow holds 是「前途未卜」，比中文重，等检查结果的人会被吓到；中文只说答不上明天做什么"
+ },
+ {
+  "at": "up.shared",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "原以为两个人想得一样，忽然有一条对不上了，彼此都愣了一下。先不急着补，看清剩下的哪些还撑得住，往后的亲近也许就从那些上面接着来。",
+  "new_zh": "原以为两个人想得一样，忽然有一条对不上了，彼此都愣了一下。先不急着补，看清剩下的哪些还撑得住，往后走多近，再从那里想起。",
+  "old_en": "You thought the two of you agreed, and suddenly one point doesn't match, which leaves you both blinking. No rush to patch it; see what still holds, and closeness may carry on from there.",
+  "new_en": "You thought the two of you agreed, and suddenly one point doesn't match, which leaves you both blinking. No rush to patch it; see what still holds, and work out from there how close you want to be.",
+  "why": "刚发现被骗的人会读成要接着亲近下去，改成由自己决定"
+ },
+ {
+  "at": "up.community",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "圈子里可能有过一次大变动，有人离开，有人说了重话。热闹散去以后，如果有人来问你一声，哪怕只有一个，哪怕平时不熟，也值得多走动。",
+  "new_zh": "圈子里可能刮过一阵大风，有人离开，有人说了重话。风停以后，如果有人来问你一声，哪怕只有一个，哪怕平时不熟，也值得回一句。",
+  "old_en": "There may have been a big shake-up in your circle, with some leaving and some speaking harshly. Once the noise dies down, if someone asks after you, even just one person you hardly know, they're worth seeing more often.",
+  "new_en": "A strong wind may have gone through your circle, with some leaving and some speaking harshly. Once it drops, if someone asks after you, even just one person you hardly know, they're worth a reply.",
+  "why": "劝人和「平时不熟」、出事后找上门的人多来往，独居的人容易吃亏；改成回一句。顺手用风的说法补牌味"
+ },
+ {
+  "at": "rev.persona",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你进门先看出口，落座后笑着说一切都好。桌上的水杯你挪了三回，别人没有多想，只当你讲究。",
+  "new_zh": "你像画里站在石阶上的那位，四周再乱，脸上也看不出什么。别人夸你镇得住场，你开始一件事却很小心，先拿脚尖试试这一级稳不稳。",
+  "old_en": "You note the exits as you come in, then sit down, smile and say that everything's fine. You move the water glass three times, and people think nothing of it except that you're particular.",
+  "new_en": "Like the figure on the stone steps in the card, you keep a calm face whatever is going on around you. People admire your composure; when you begin something, though, you're careful, testing each step with a toe first.",
+  "why": "「进门先看出口」把警觉写成事实，受过伤的人会觉得被看穿；换成画里石阶上神情平静的身影"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "有时你也许会想，当初为什么一心要做这个。想一想，不等于马上要改；弄清哪一段是你自己愿意走的，哪一段是顺着别人走的，心里会踏实些。",
+  "new_zh": "有时你也许会想，当初为什么一心要做这个。想一想，不等于马上要拆；像检查老房子，先敲敲看，哪面墙是你自己要砌的，哪面是照着别人的图纸砌的。",
+  "old_en": "At times you may wonder why you were once so set on doing this. Wondering doesn't mean changing course at once; knowing which part was your own wish and which was going along with others can leave you feeling steadier.",
+  "new_en": "At times you may wonder why you were once so set on doing this. Wondering doesn't mean pulling it down; it's like looking over an old house, tapping to find which walls were your own idea and which followed someone else's drawings.",
+  "why": "原文放哪张牌都通，换成高塔自己的墙和图纸"
+ },
+ {
+  "at": "rev.daily",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "有个流程早就不好用了，你靠临时的办法绕着它干活，绕久了，绕路也成了流程。花半天把它改掉，后面的日子能松快不少。",
+  "new_zh": "有台机器要拍两下才肯转，有张表总得填两遍，大家都习惯了，没人再说它坏。花半天把它弄好，后面的日子能松快不少。",
+  "old_en": "One routine stopped working long ago and you get by with workarounds, until the workaround became the routine. Half a day spent fixing it would make the days after noticeably lighter.",
+  "new_en": "There's a machine that only starts when you thump it, or a form that always has to be filled in twice, and everyone's so used to it that nobody calls it broken now. Half a day spent fixing it would make the days after noticeably lighter.",
+  "why": "「绕着走」逆位四处（启示、关系、日常、远方），拆掉两处；这里换成具体场景"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "也许有本书你总绕着走，因为隐约知道它会让你改主意。不必一口气读完，先翻开语气最温和的那一章，看看它到底说了什么。",
+  "new_zh": "有本书也许在架上放了很久，你隐约知道它会让你改主意，每次都只摸摸书脊。先翻开语气最温和的那一章就好，看看它到底说了什么。",
+  "old_en": "There may be a book you keep walking around, because you half know it would change your mind. You needn't read it in one go. Open the gentlest chapter first and see what it really says.",
+  "new_en": "There may be a book that has sat on your shelf for ages; you half know it would change your mind, and each time you only touch the spine. Open the gentlest chapter first and see what it really says.",
+  "why": "同上，「绕着走」换成摸书脊"
+ },
+ {
+  "at": "rev.cost",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "假期先不敢订，答应人的话也得加一句「到时候再看」。裂缝补着用，日子照常过，可心里那只耳朵，也许一直竖着听动静。",
+  "new_zh": "假期可能不敢先订，答应人的话也得加一句「到时候再看」。日子照常过，可心里也许总留着一角，听见一点响声就要起身看一眼。",
+  "old_en": "You hesitate to book a holiday, and every promise comes with “we'll see.” Life goes on with the crack patched over, but some part of you may always be listening for a noise.",
+  "new_en": "You might hesitate to book a holiday, and every promise may come with “we'll see.” Life goes on as usual, but a corner of your mind could stay on watch, getting up to look at every small noise.",
+  "why": "「裂缝」逆位三处、竖着耳朵两处，这里都换掉"
+ }
+]

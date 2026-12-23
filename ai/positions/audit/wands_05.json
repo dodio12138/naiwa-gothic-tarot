@@ -1,0 +1,354 @@
+{
+ "card": "wands_05",
+ "read": 76,
+ "verdict": "正位写得活，争抢、切磋、七嘴八舌分得清，画面也守住了「没有谁被打到」。逆位的毛病很明显：一半以上的段落都在写憋着不说、绕着走，争吵平息、停止内耗、没有对手这几层很薄。",
+ "issues": [
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都怕把场面弄僵，吵到一半会同时刹车，改聊天气",
+   "why": "「怕」是在断言对方的心思，吵到一半改聊天气也是编的相处经过，全段没有余地。",
+   "fix": "改成「你们也许都不爱把场面弄僵」，只写共有的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "当面和气，散了才说真话",
+   "why": "把朋友当面一套背后一套写成事实，又断定用户聚会去得少了。群体位应当留余地，读完容易猜疑朋友。",
+   "fix": "加「也许」，写你想念可以当面争的那种热闹。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你的力气大半用在回嘴上：别人说一句，你顶一句",
+   "why": "口气很重，像在数落用户。阻碍也可能在外面，这里只归到用户爱顶嘴。",
+   "fix": "换成处境：几方来回顶，每一轮都要应付，要做的事就停着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "能有一把椅子、一个钟头，让你不看脸色地待着，心就有了落脚处",
+   "why": "前句说在家怕碰到谁的脾气，后句说一把椅子一个钟头就能安心。真在家里提心吊胆的人读来是把难处说轻了，英文 would be enough for you to feel settled 更明显。",
+   "fix": "去掉「就够了」的意思，写你想要一处不用看脸色的地方；前句别落到谁的脾气上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "这么大的火气，也许不全是冲着眼前这件事来的",
+   "why": "先认定用户火气很大，再去猜原因。抽到的人可能根本没发火。",
+   "fix": "把「可能」放到火气前面，或直接写想被听见这层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "偶尔有一回关门的声音重了些，也没有人提",
+   "why": "编了一个同住的具体场面，关系位也给朋友和合作者用。",
+   "fix": "改成不限同住的说法，如回话短了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "面上配合，底下互相拖后腿",
+   "why": "把身边人暗地里使绊写成事实。牌义里有内耗，但说的是别人时要留「在你看来」。",
+   "fix": "改成「在你看来，几件事推得很慢，大家的劲没往一处使」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "还有人拿你当对手来比",
+   "why": "断言别人心里把用户当对手。",
+   "fix": "改成「你有时觉得自己被拿来比」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都不爱说违心话，有意见就摆出来，不肯装作同意",
+   "why": "替对方下了性格判断，没有余地。",
+   "fix": "加「看起来」，或写你们相处时有话直说的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你的胆量也是那时练出来的",
+   "why": "「座位、先后次序」像在讲小时候和人争，接着断定胆量由此而来，偏向编经历。",
+   "fix": "改成「也许还留下一点敢开口的底子」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "跑一段、打场球、搬搬重东西",
+   "why": "先断定用户劲头足，再叫人搬重东西。身体不舒服或生病的人抽到会难受，也不稳妥。",
+   "fix": "写成「如果坐不住」，例子换成轻一点的，去掉搬重物。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "这场争执已经用掉了多少个晚上",
+   "why": "考虑因素要能配任何选择，这里默认正有一场争执；只提耗掉的时间，也暗中偏向放手。",
+   "fix": "改成掂量这件事里有多少力气花在事情上、多少花在和人僵着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "这件事是从一场七嘴八舌里开始的",
+   "why": "默认起头时有一群人。用户问自己的心情或一个人的事就套不进去。",
+   "fix": "补一层「也可能是你自己心里几个主意在抢」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "像两根抵着的木杖少了一根",
+   "why": "画里是五根木杖都在，这里借画打比方却让木杖少了一根，等于给画加变化。英文没有这层，中英也不一致。",
+   "fix": "把动作归给用户：像抵着一股力，对面忽然松了手。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "两边都使着劲，也就都不会倒，这样站着的才是你",
+   "why": "画里的木杖是握在手里的，不是靠互相抵住才不倒，比方不成立；「这样站着的才是你」也要读两遍。英文 that standing shape is you 不通。",
+   "fix": "直接说爱争的一面和想好好相处的一面都是你，比方只取交叉相碰。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你太会避开正面冲突了：话题一热就去倒水",
+   "why": "逆位「憋着不说、绕着走」撑了二十段上下：message、past、support、hidden、self、other、bond、environment、hopes、common、conflict、body、persona、shadow、whole、origin、roots、daily、shared、community，再加本段，远超八段。",
+   "fix": "留六七段写回避，其余分给争吵真的平息、停掉无谓的较劲、想较量却没有对手或场地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "最早的平衡，是靠不提某些话题维持的",
+   "why": "和 rev.past「大家都很客气……绕着走的习惯留了下来」是同一件事、同一个「绕」的比方，也和 swords_02 up.origin、major_08 rev.origin 很近。",
+   "fix": "origin 改写起点是一场没争出结果的较量，或一次先放下输赢的决定。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你的「不计较」里，也许藏着一本账",
+   "why": "和 rev.hidden「和气底下，压着没服气的那一部分」都是表面和气、心里不平。记账的比方和 major_06 rev.shadow「心里有一本没给人看过的账」相同。",
+   "fix": "hidden 留不服气；shadow 换成怕争输、所以先说不争。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "别人常常到了后面才发现你另有想法",
+   "why": "和 rev.self「你也知道自己并非没有主张，只是最近没拿出来」同义。",
+   "fix": "self 只写需要一段不用防备的时间，把有主张没说留给 persona。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "摩擦转到了暗处：一个不说，一个等着对方先说",
+   "why": "bond（各自忍着没人提）、common（吵到一半刹车，旧事没下文）和本段说的都是两人都不开口，三个关系位抽到哪个都一样。",
+   "fix": "bond 写吵完之后的安静，common 写都看重和气，conflict 留现在这层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有几次争到底，图的只是赢的那一下",
+   "why": "up.conscious 已经写「你想赢一次，也不避讳说出来」，阴影又说不想承认想赢，两段互相打架。up.factor「有多少是为了不输给谁」也是这层。",
+   "fix": "阴影改写争赢之后的空，或其实怕别人不把自己当回事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你在心里开着一场没有别人参加的辩论，正方反方都是你",
+   "why": "和 up.mind「刚定下一个，另一个就站起来反对」同一个比方。major_11 up.mind「正方反方轮流发言」、rev.mind「都是同一批证据」、major_05 rev.mind、wands_07 up.mind 也都是脑内辩论会。",
+   "fix": "逆位换成反复掂量该不该说，或终于不想再想，不用辩论的比方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "吃晚饭时还在想白天那句没说好的话",
+   "why": "和 up.mind「洗澡的时候，你还在补白天没讲赢的那几句」是同一个例子。",
+   "fix": "代价改写花在解释上的时间，去掉回想白天的话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "旧想法被顶几下还站得住，才算真是你的",
+   "why": "「想法经人反对会更结实」已在 up.support、up.gain、up.spirit 写过。",
+   "fix": "horizons 改写看到同一件事在别处另有做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "找一样没有名次的事来做，笨手笨脚也没人计分",
+   "why": "和 wands_06、major_07、pentacles_11、swords_14、wands_12 的 rev.joy 是同一条：玩成了比赛，换个不计分的。",
+   "fix": "改写想玩却找不到对手、或终于能和旧对手玩到一起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "不少力气和钱漏在了互相较劲的地方",
+   "why": "三张牌的 rev.resources 同一骨架：钱花在某处不值，你真正看重的是另一样。",
+   "fix": "换个开头，先写看重的，或只写时间。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the evening will feel looser",
+   "why": "「松快」直译，evening 不能说 looser；will 也说得太满。",
+   "fix": "改成 you may feel more at ease by evening。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "谁洗碗、走哪条路都能来回好几句",
+   "why": "编了同住的具体场面，朋友和合作者对不上，也没留余地。",
+   "fix": "写成「好像常有些小抬杠」，去掉洗碗。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这个圈子很能吵",
+   "why": "把朋友间的情形写成事实，没有余地。",
+   "fix": "加「可能」「在你看来」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "大家都很客气",
+   "why": "把当时众人的状态说死。",
+   "fix": "加「好像」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意一下，几个人抢着说话时",
+   "why": "启示开头「留意……」全套扎堆。",
+   "fix": "换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "一次只让一个人讲，讲完再换",
+   "why": "一段塞了四条建议。",
+   "fix": "只留对着纸争这一条。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "遇到沉默也别忙着填满",
+   "why": "一段塞了三条建议。",
+   "fix": "只留先谈一件小的。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你里头有一个早就想拍桌子",
+   "why": "自性把人拆成两个再合起来，全套扎堆，也是回避母题的一段。",
+   "fix": "从气头上和过后的两种反应写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

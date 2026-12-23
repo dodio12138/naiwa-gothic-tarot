@@ -1,0 +1,194 @@
+{
+ "card": "wands_02",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "手里已经有了一些底子，日子也还安稳",
+   "why": "欠债、失业、家里有病人的人，被断言日子安稳。",
+   "zh": "手里的底子或多或少，你的心思已经有一半在别的城市。像画里一手抱着地球仪、一手扶着权杖，搬还是不搬，你正在两头掂量。",
+   "en": "Whether you have much in hand or little, half your mind is already in some other town. Like the figure with a globe in one arm and a wand in the other hand, you're weighing whether to move or stay where you are.",
+   "resolution": "fixed",
+   "note": "成立。另把「走与不走之间」写明是搬不搬，免得读成想离开人世。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "想走的是你，受影响的不止你一个。",
+   "why": "正打算离开伤害自己的伴侣或家人的人，会读成「你走了别人怎么办」，被要求交代几时回来；独居的人也被默认有人在问。",
+   "zh": "想换个地方的打算，你可能还没跟谁说过。也许会有人问这边怎么办，问你几时回来，哪些要答，哪些可以不答，地图画得再细，这几句还没有地方写。",
+   "en": "You may not have told anyone yet about your plan to move somewhere new. Somebody might ask what happens to things here, or when you'd be back. Which of those you owe an answer and which you don't is something no map, however detailed, has a place for yet.",
+   "resolution": "fixed",
+   "note": "成立。原改稿「想走，还没跟谁说过」（you want to go）会被读成轻生，写明是换个地方。"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你手上已经有一块站得稳的地方：积累下来的经验，信得过的名声，或者一份固定的节奏。站在这样的高处选路，用不着慌张。",
+   "why": "失业、欠债的人被断言站得稳、不该慌。",
+   "zh": "你手上也许已经有一小块站得稳的地方：积累下来的经验，信得过的名声，或者一份固定的节奏。可以先在这里把路看清楚，不用马上动身。",
+   "en": "You may already have a small patch of firm ground: experience you've built up, a name people trust, or a steady routine. You can stand on it and look over the roads first, with no need to set off at once.",
+   "resolution": "fixed",
+   "note": "成立，末句中文理顺。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "你们开始认真谈以后：住在哪里，先做哪件事，要不要一起去一个陌生的地方。",
+   "why": "断言两人已经在谈住哪里。刚分开、单身或刚失去伴侣的人读来扎心。",
+   "zh": "话题可能慢慢转到以后：先做哪件事，要不要一起去一个陌生的地方，哪怕只是随口一提。聊到这些时，你们更像两个凑在一起看图纸的人。",
+   "en": "The talk may be turning gradually to later on: what to do first, whether to go somewhere unfamiliar together, even if it's only mentioned in passing. At such moments you resemble two people bent over the same blueprint.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "钱怎么用、留多少，都会给以后留出一份。",
+   "why": "欠债、手头紧的人留不出，读来像没做到。英文 you always set something aside 更满。",
+   "zh": "你清点家底时多半很仔细，哪怕能留的只有一点点，也想给以后存一份。你喜欢手头有余地，让现有的东西能换来更多去处。",
+   "en": "You're probably careful when you take stock, and even when there's very little to spare you'd like to put something by for later. You like to have some slack, so that what's in your hands can open up more places to go.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "家让你踏实，也让你敢往远处想。",
+   "why": "被家人伤害过的人，家并不让他踏实。换成「让你踏实的地方」。",
+   "zh": "让你踏实的地方，也会让你敢往远处想。你也许正在琢磨，根是要扎在原地，还是可以带着走，这两种想法都不算背弃。",
+   "en": "A place that steadies you also lets you dare to think far ahead. You may be wondering whether roots must stay in one spot or can be carried along; neither thought is a betrayal.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你在朋友里常是那个问「接下来呢」的人。",
+   "why": "默认用户有一圈朋友。",
+   "zh": "和人聊到以后，你多半是那个问「接下来呢」的人。你希望认识的圈子能再大一点，有外面的人进来，也有里面的人出去，再带着见闻回来。",
+   "en": "When the talk turns to the future, you're probably the one asking “and then what.” You'd like your circle to grow, with people coming in from outside and people inside going out, then returning with things to tell.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "熟悉的地方太好待了。",
+   "why": "困在伤害自己的家或关系里走不开的人，会读成「是你贪舒服才不走」。",
+   "zh": "熟悉的地方未必多好，可椅子的高度，邻桌的脾气，回家的路，你样样有数；一想到这些都要重新摸索，刚迈出去的脚就收了回来。",
+   "en": "The familiar place may not be especially good, but you know the height of the chair, the temper of the person at the next desk, the way home. At the thought of learning it all again, your foot draws back.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "可能是怕走了以后，原来的位置被人填上，而大家的日子照样过得很好。",
+   "why": "「我不在了大家也照样过」正是轻生的人常有的想法；英文 once you'd gone, someone would fill your place and everyone would carry on perfectly well 几乎是原话。独居、没有朋友的人读到也很伤。",
+   "zh": "你迟疑的原因，也许和路远路近关系不大。可能是怕去了一阵又搬回来，让人觉得当初把话说大了。试过再回来，也算出过这趟门。",
+   "en": "Your hesitation may have little to do with the distance. Perhaps you're uneasy about going, then moving back, and looking as if you'd talked too big. Trying it and coming home would still count as having made the trip.",
+   "resolution": "fixed",
+   "note": "成立。原改稿「样样从头认起」和 rev.obstacle 同义，换成怕去了又回来丢面子。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "那个说了很多次的远门，你们也许都查过路线，也都没提哪天动身。",
+   "why": "和 rev.bond（下一步没人提，提了又岔开）几乎同义，rev.conflict、rev.other 也在说没人定日期。共同基础换成两人共有的熟悉。",
+   "zh": "你们熟悉的大概是同一片地方：哪家店的汤好喝，哪条路晚上亮一些，不用说就知道。这份熟是两个人一起攒的，往后走不走，它都算数。",
+   "en": "You probably know the same patch of ground: which place does a good soup, which street is better lit at night, no explaining needed. You built up that familiarity together, and it counts whether or not you go anywhere.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "合在一起就成了一间没有门的屋子。",
+   "why": "停在「没有出口」上，被困住或有轻生念头的人读来是死路。给最后一句留一个口。",
+   "zh": "你在「万一」里打转：万一不适应，万一回不来，万一比现在差。每个都有道理，堆在一起就把门挡住了；一次只挪开一个来看，会好走一些。",
+   "en": "You're circling among what-ifs: what if you don't adapt, what if you can't return, what if it's worse than now. Each is reasonable; piled together, they block the door. Take them one at a time, and it gets easier to pass.",
+   "resolution": "fixed",
+   "note": "成立，用改稿，英文理顺。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你把手里的东西看得紧，像画里那样把地球仪抱在胸前。安稳也是要付钱的",
+   "why": "手头紧的人看得紧是不得已，这里像在怪他因为抠才错过机会。",
+   "zh": "你把手里的东西看得紧，像画里那样把地球仪抱在胸前，也许是因为本来就不宽裕。守着它也有守着的花费，比如几次没去成的机会，可以一起算进去。",
+   "en": "You keep a tight hold on what you have, like the globe hugged to the chest in the card, perhaps because there was never much to spare. Holding on has its costs too, such as a few chances not taken up, and they can go into the sum as well.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "眼睛已经到了远处，身子还在原地，你最近多半是这样过的。看得太远的时候，近处的饿和困会显得很小，要凑近一点才听得见。",
+   "why": "把饿和困写成很小、听不见，进食有困难的人会当成常态；和 wands_01 的忘了吃饭同类。",
+   "zh": "眼睛已经到了远处，身子还在原地，你最近多半是这样过的。看得太远的时候，近处的饿和困容易漏听，隔一阵低头问问自己，吃过没有，坐了多久。",
+   "en": "Your eyes are already in the distance while your body is still here; that's probably how you've been living lately. When you look that far off, hunger and sleepiness are easy to miss, so check now and then whether you've eaten and how long you've been sitting.",
+   "resolution": "fixed",
+   "note": "落在记得吃饭上。",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.whole",
+   "ok": true,
+   "note": "现在写不安和细心是一块布的两面，不俏皮了。"
+  },
+  {
+   "at": "up.daily",
+   "ok": true,
+   "note": "略像建议，但没有坏处，可以留。"
+  },
+  {
+   "at": "rev.persona",
+   "ok": true,
+   "note": "查了半宿前有「可能」，可以留。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": false,
+   "note": "「有人问这边怎么办」对想离开伤害关系的人是压力，已给改法。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "有「可能」，先说最怕丢掉什么，稳妥。"
+  },
+  {
+   "at": "rev.cost",
+   "ok": true,
+   "note": "名额给了别人写得直，但属于代价该说的话，可以留。"
+  }
+ ]
+}

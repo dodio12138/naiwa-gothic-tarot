@@ -1,0 +1,144 @@
+{
+ "card": "swords_05",
+ "issues": [
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "说到对方点头为止",
+   "why": "被伴侣或家人伤害的人读到，像是要先顺着对方、哄到对方满意才能开口。限定成具体小事，去掉「到点头为止」。",
+   "zh": "下回为一件具体的小事争到第三个来回时停一停，先用自己的话把对方在意的那一点说一遍，再讲你的理由。",
+   "en": "Next time a disagreement over some small, specific thing reaches its third round, pause and put the point the other person cares about in your own words. Then give your reasons.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "东西是要回来了",
+   "why": "被欠薪、被骗钱而没要回来的人读到，是把没发生的事当成事实；英文 You do get it back 更肯定。",
+   "zh": "属于你的那一份，你看得很清，少一点都要问个明白。东西就算要得回来，花在讨要上的时间和心情，往往没有记进账里。",
+   "en": "You know exactly what's yours and you ask questions if any of it is missing. Even if you do get it back, the hours and good moods spent on claiming it often never make it into the accounts.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "挑一件你确实做得不妥的小事，单独为它道个歉",
+   "why": "习惯替人揽错、或正被伤害的人读到，等于被告知「你有错，去道歉，还不许说但是」。改成有才道歉。",
+   "zh": "要是有一件小事，你自己也觉得当时做得不妥，就单独为它道个歉。一句话就够，后面不要接「但是」；不是你的那份，不用一起认。",
+   "en": "If there's one small thing you yourself feel you handled badly, apologize for that alone. One sentence is enough, with no \"but\" after it, and nothing added that wasn't yours.",
+   "resolution": "fixed",
+   "note": "成立；末句改短，避免和 rev.whole 说成同一句"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你也许在想，当时自己那几句，是不是也说重了。",
+   "why": "被骗或被伤害过的人，在对方示好的阶段读到，会听成「你也有错」；意思又和 rev.mind 几乎一样。",
+   "zh": "气氛缓下来了，和好的样子还有点笨拙：多倒一杯水，推过去，没说什么。你也许还拿不准，这杯水算不算一句道歉。",
+   "en": "The air has eased, and making up still looks a little clumsy: an extra glass of water poured and pushed across, nothing said. You may not be sure yet whether that glass counts as an apology.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "越走越觉得有几句可能说重了",
+   "why": "刚被欺骗或被伤害的人读到，像在说「站在对方那边想想，是你话说重了」，而且直接当成事实。给「该说的」留一半位置。",
+   "zh": "你也许正把争过的事重走一遍，连对方的位置也站了站，有几句可能说重了，有几句你仍然觉得该说。现在担心的，是这时候再提会不会显得太迟。",
+   "en": "You may be retracing the quarrel, even standing for a moment where the other person stood. A few of your words might have been too harsh, and others you'd still say. Now you worry that it's too late to bring it up.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "原谅别人和被别人原谅，都让你觉得日子宽了一点。",
+   "why": "还不能原谅对方的人（被出轨、被家人伤害）读到，是在替自己宣布已经原谅了。",
+   "zh": "比起站在对的一边，你近来也许更看重能不能好好待人。能原谅的时候就原谅，还做不到的，也不勉强自己，这样日子会宽一点。",
+   "en": "Being on the right side may matter less to you lately than treating people well. Forgiving where you can, and not forcing it where you can't yet, leaves life a little roomier.",
+   "resolution": "fixed",
+   "note": "成立；改稿像在劝人，改回写状态的口气"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "屋檐下若有过硬话，多半是被一些小事盖过去的",
+   "why": "在家里挨过骂、受过伤的人读到，像是说一盘水果就算过去了，别再提。",
+   "zh": "吵过之后，有的家不说对不起，只端来一盘切好的水果，或者留一盏灯。这份心意收不收由你，有些话仍值得当面说一次。",
+   "en": "After a quarrel, some homes never say sorry; a plate of cut fruit appears, or a light is left on. Whether you accept the gesture is up to you, and some things still deserve saying once, face to face.",
+   "resolution": "fixed",
+   "note": "成立；「有些话值得说」会被听成要受伤的人去开口，点明是那句对不起"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "错的那一半你认了",
+   "why": "被伤害过的人读到，是替他认定了一半的错。改成「那一份」，不分配比例。",
+   "zh": "错的那一份你认了，对的那一份也还在，道歉的时候不用把它一起交出去。分得清这两份，你站着的地方就比输赢宽一些。",
+   "en": "You've owned the part you got wrong, and the part you got right is still there. An apology needn't hand that over as well. Tell the two apart, and you have more ground to stand on than winning or losing.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.past",
+   "ok": true,
+   "note": "有「也许」「大概」，写的是一场争执的状态，没编具体的人和事"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「也许都还记得」留了余地，老笑话只是个例子"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "「一小会儿」「多半」够轻，得意是这张牌本来的牌义"
+  },
+  {
+   "at": "up.shared",
+   "ok": true,
+   "note": "讲分东西时怎么相处，略像建议但不伤人"
+  },
+  {
+   "at": "up.past",
+   "ok": true,
+   "note": "刚失去关系的人读会重，但有「也许有过几次」，没说是对方离开的原因"
+  },
+  {
+   "at": "up.advice",
+   "ok": false,
+   "note": "不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "rev.advice",
+   "ok": false,
+   "note": "不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "「可能」「也许」都在，没有断言对方怎么想"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "cups_03",
+ "name": {
+  "zh": "圣杯三",
+  "en": "THREE OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "友谊",
+   "庆祝",
+   "相聚"
+  ],
+  "en": [
+   "Friendship",
+   "Celebration",
+   "Community"
+  ]
+ },
+ "upright": {
+  "zh": "朋友们举杯欢庆，丰收与喜悦一起分享。适合聚会、团聚和庆祝小小的成功。",
+  "en": "Friends raise their cups together, sharing harvest and joy. A time for gatherings, reunions and celebrating small wins."
+ },
+ "reversed": {
+  "zh": "聚会过度、八卦是非，或者在人群中感到孤单。",
+  "en": "Overindulgence, gossip, or feeling lonely in a crowd."
+ },
+ "advice": {
+  "upright": {
+   "zh": "约上朋友，好好吃一顿。",
+   "en": "Gather your friends and share a good meal."
+  },
+  "reversed": {
+   "zh": "分清楚谁是真正在乎你的人。",
+   "en": "Notice who truly cares for you."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "和朋友一起时更容易遇到喜欢的人；感情里充满轻松快乐。",
+   "work": "团队气氛好，适合庆功、社交和合作。"
+  },
+  "reversed": {
+   "love": "第三者、八卦，或者朋友关系里有隔阂。",
+   "work": "只顾热闹，正事被耽误。"
+  }
+ },
+ "picture": {
+  "zh": "夕阳下的花园里，三只奶蛙站在石板地上举杯：中间靠后的一只把杯高高举起，左右两只把杯伸到中间相碰，杯间溅出光点。左上是挂满葡萄的藤，右侧有一座三层喷泉，左下是一篮葡萄和两只南瓜，四周开着白百合，背景是湖、哥特拱廊废墟和山后落下的太阳。",
+  "en": "In a garden at sunset, three Naiwas stand on stone paving raising cups: the one in the middle back lifts its cup high, while the left and right ones clink theirs together in the middle with sparkles. Grape-laden vines hang at upper left, a three-tier fountain stands at right, a basket of grapes and two pumpkins sit at lower left, white lilies surround them, and behind lie a lake, gothic arcade ruins and the sun setting behind mountains."
+ },
+ "symbols_zh": [
+  "三只奶蛙：左右两只在前，中间一只站在后面稍高处；左边的望向右、右边的望向左、中间的望向前方，嘴都是平线",
+  "中间奶蛙把杯高举过头，左右两只的杯在中间相碰，杯间飞溅发光的水花",
+  "一只藤篮装满紫葡萄和青葡萄",
+  "藤篮旁边两只橙色南瓜，旁边散落紫葡萄和秋黄葡萄叶",
+  "左上石柱上爬着葡萄藤，挂着几串紫葡萄，叶子金黄",
+  "一座三层石喷泉，水从各层往下流",
+  "背景是开着睡莲的湖，右下前景是一小片池水，也漂着睡莲",
+  "两侧和下方开着白百合",
+  "右上是哥特尖拱窗廊废墟，远处湖边也有残拱",
+  "太阳正落在远山之间，天空粉紫，远处有柏树"
+ ],
+ "light": {
+  "zh": [
+   "分享",
+   "情谊"
+  ],
+  "en": [
+   "Sharing",
+   "Fellowship"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "沉溺热闹",
+   "小圈子"
+  ],
+  "en": [
+   "Living for the party",
+   "Cliquishness"
+  ]
+ },
+ "states": {
+  "lack": "有好事也不说，觉得不值一提，或怕被当成炫耀，喜悦都自己悄悄消化掉了。",
+  "balance": "把小小的成功拿出来，和在乎的人一起举杯，也真心为别人的好事高兴。",
+  "excess": "聚会一场接一场，热闹成了习惯；话题绕着别人的是非转，圈子越抱越紧，外人进不来。",
+  "blocked": "想庆祝却凑不齐人，大家各自忙、相隔太远，杯子举起来却没处去碰。"
+ }
+}

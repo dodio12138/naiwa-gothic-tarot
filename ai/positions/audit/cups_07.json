@@ -1,0 +1,187 @@
+{
+ "card": "cups_07",
+ "read": 76,
+ "verdict": "七只杯和人物姿势全部对得上，正位比方新鲜，几乎没有越界的话。最大的毛病是逆位十几段都在说「从一堆里挑了一样」，正位十来段都在说「想得多没动手」；共享、群体两个角色正逆位说成了同一件事。",
+ "issues": [
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你从一堆想玩的里面挑了一样",
+   "why": "「减到一两样」撑了逆位十四段左右：message「剩下的这一个」、past「放掉了大半」、present「只剩一两件」、future「选定一样」、advice「留下的那件」、conscious「一件选定的事」、gain「把一件事从头做到尾」、spirit「把一件小事做扎实」、resources「少数几样」、joy、daily「砍到了三件」、horizons「挑了一门」、calling「把一件作品」、community「留下一两处」。黄道十二宫的几段连「不再……挑了……」的句式都一样。",
+   "fix": "先列出逆位的几层意思：看清真相、梦打了折、清醒后的失落、清醒后不敢动、谈实际条件；挑一样最多留六段，resources、joy、daily、horizons、community 至少改三段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一落到哪天动身，话题就又换了新的",
+   "why": "「想得多、没动手」撑了正位十段左右：past「没有一种真正开了头」、obstacle、bond、cost「真正动手的那天则一再往后挪」、common「哪怕一处也没去」、mind「没有一件走到收银台」、persona「同时开上三四个头」、daily、shadow「不用接受检验」、horizons。bond 和 common 在讲同一种「一起空想」。",
+   "fix": "bond、cost、mind 保留，其余往迷惑、投射、被外面的热闹牵走、想象力带来的乐趣上分。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "真正的靠近，常常从发现彼此也有无趣的时候开始",
+   "why": "和 rev.shared「你们看见了彼此真实的习惯……还愿意靠近，亲密才有了底」同一个意思，正逆位分不开；前半句「先爱上自己想出来的那个版本」又和 up.other「有的可能是你自己补上的」重复。",
+   "fix": "正位停在两个人共有的是一堆想象、还没碰到实际的东西；看见真实仍靠近留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "肯留下来约好下次几点见的那两三个人",
+   "why": "和 rev.community「留下一两处真能一起做事的……谁带工具、几点到」、rev.environment「没了下文，留下的人讲话都实在」是同一件事。",
+   "fix": "正位写热闹的愿景怎样让人兴奋又分不清哪个跟自己有关，留下的人归逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "也让它们始终见不了人",
+   "why": "「见不了人」在中文里是丢脸、不光彩的意思，成了说用户的梦可耻；英文是没人有机会看到。",
+   "fix": "改成「也就没人见过它们」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "起点是一次幻想的落地",
+   "why": "「落地」通常是实现、办成了，和这段要说的幻想破了正相反，要读到下半句才转过来。",
+   "fix": "改成「起点是一次从幻想里回过神」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "真做成了，就再也不能拿它来做梦了",
+   "why": "开头的「它」没有着落，不知道做成了什么，要读到第二句才明白；英文 Once it's done 同样。",
+   "fix": "先点出「最想要的那一个」，再说做成了会怎样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也是你一直没敢伸手去碰的那一个",
+   "why": "和 up.shadow「有些梦你舍不得动」、up.hidden「只要没选，就什么都还算你的」、up.obstacle「哪个都舍不得划掉」都是不碰就不会失去。hopes 和 shadow 几乎同义。",
+   "fix": "shadow 换成别的侧面，如借幻想躲开眼前的麻烦。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你想成为的样子有好几个",
+   "why": "和 up.self「你觉得自己可以成为好几种人」同一句。",
+   "fix": "self 改写需要什么样的陪伴，或志业直接从「平常的星期二」写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "看着就不够亮了",
+   "why": "「发光」在正位用了六次：message「发着光」、obstacle「添光彩」、environment「又多又亮」、other「发着光」、persona「眼睛发亮」、disturbance；逆位 future「光亮」、other「那层光淡了一些」、calling「闪光的那层褪去」接着用。",
+   "fix": "留 other 和 message，其余换别的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "可夜里让你睡得安稳的，是眼前这一处",
+   "why": "家与根基要留余地，这里断定用户现在的住处安稳；住得不安心的人读来不对。",
+   "fix": "加「也许」，或只写眼前这一处有哪些已经顺手的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你退出了几个只剩热闹的群",
+   "why": "把一件具体的事当成用户做过的写出来，群体位要求留余地。",
+   "fix": "改成「你可能不太想待在只剩热闹的群里了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "哪一份麻烦你想过之后仍不讨厌，也算得上一个条件",
+   "why": "句子绕，「也算得上一个条件」不知道是什么的条件。",
+   "fix": "直说「想想哪一份麻烦你受得了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Which of those troubles you still don't mind after thinking it over is a condition in its own right",
+   "why": "主语从句太长，句子不顺，condition 也不清楚。",
+   "fix": "It's worth knowing which of those troubles you wouldn't mind。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "并没有让你变得狭窄",
+   "why": "人不说「变得狭窄」；英文 hasn't made you any narrower 一样别扭，还会读成变瘦。",
+   "fix": "改成「并没有让你的日子变窄」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "清醒的你和爱幻想的你也不用赶走谁",
+   "why": "主语和「赶走谁」接不上；「X 的你和 Y 的你」又是写作说明点名要避开的句式。",
+   "fix": "去掉这半句，直接从画面接到「站得稳和看得远可以是一个姿势」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "good for it once you have",
+   "why": "good for it 一般指还得起钱，这里指说话算数，容易误解。",
+   "fix": "and once you agree, you follow through。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "into a name whose trains and fares you've looked up",
+   "why": "逐字翻，name 有车次和票价不通；前面 plod through 也偏贬，中文是肯下笨功夫。",
+   "fix": "into a real place: you've looked up the trains and the fares。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "major_15",
+ "name": {
+  "zh": "恶魔",
+  "en": "THE DEVIL"
+ },
+ "keywords": {
+  "zh": [
+   "诱惑",
+   "执念",
+   "束缚"
+  ],
+  "en": [
+   "Temptation",
+   "Attachment",
+   "Bondage"
+  ]
+ },
+ "upright": {
+  "zh": "你被某种欲望或执念束缚。看清它——锁链其实是松的。",
+  "en": "A desire or obsession has you bound. Look closely — the chains are actually loose."
+ },
+ "reversed": {
+  "zh": "正在挣脱束缚，重获自由。觉察就是解放的开始。",
+  "en": "You're breaking free and regaining your freedom. Awareness is where liberation begins."
+ },
+ "advice": {
+  "upright": {
+   "zh": "看看是什么在拴着你——也许你自己就能解开。",
+   "en": "Look at what's holding you — you might be able to untie it yourself."
+  },
+  "reversed": {
+   "zh": "锁链已经松了，你只需要走出去。",
+   "en": "The chains are loose already. You only need to walk away."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "强烈的吸引、占有欲，或者难以戒掉的关系。分清楚是喜欢还是依赖。",
+   "work": "被金钱、欲望或某个习惯绑住手脚。看清代价，再决定要不要继续。"
+  },
+  "reversed": {
+   "love": "正在从一段消耗你的关系里抽身，重新找回自己。",
+   "work": "戒掉坏习惯、摆脱不健康的处境。觉察已经是解放的开始。"
+  }
+ },
+ "picture": {
+  "zh": "血月下的哥特礼拜堂里，奶蛙戴着发箍式的小角、背着红色蝠翼、披深红斗篷，坐在刻五芒星和山羊头骨的黑石台上，手里倒持火炬；台下两个黑色小人影戴着项圈和锁链跪着，地上是打开的镣铐。",
+  "en": "In a gothic chapel under a blood moon, Naiwa wears headband horns, red bat wings and a crimson cape, sitting on a black stone pedestal carved with a pentagram and goat skull, holding a torch upside down; below, two small dark figures kneel in collars and chains beside open shackles."
+ },
+ "symbols_zh": [
+  "台下两个低头跪着的黑色小人影，颈上戴金项圈连着锁链",
+  "锁链末端的镣铐在地上张开着",
+  "一手倒持火炬，火焰朝下",
+  "头上戴着一个带弯角的发箍",
+  "背后一对暗红色蝠翼",
+  "黑石台正面刻着五芒星和山羊头骨",
+  "拱窗外一轮血红色月亮",
+  "两侧点着淌蜡的红蜡烛",
+  "暗红玫瑰和散落的花瓣",
+  "斗篷扣是五芒星，胸前挂着金链"
+ ],
+ "light": {
+  "zh": [
+   "本能觉察"
+  ],
+  "en": [
+   "Awareness of instinct"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "成瘾",
+   "束缚"
+  ],
+  "en": [
+   "Addiction",
+   "Bondage"
+  ]
+ },
+ "states": {
+  "lack": "察觉不到或不敢承认自己想要什么，欲望被压在底下，反而在暗中牵引。",
+  "balance": "认得清欲望从哪里来、有多重，能够享受，也知道哪一刻该松手。",
+  "excess": "一种满足接着下一种，越抓越紧，被想要的东西反过来牵着走。",
+  "blocked": "欲望清楚而真实，却被处境、规矩或代价卡住，只能悬在原处。"
+ }
+}

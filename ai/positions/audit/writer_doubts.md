@@ -1,0 +1,20 @@
+# 写手自报没把握的段落（不给审计看，审完后用来对照有没有漏）
+- cups_12.rev.factor 偏行动建议；pentacles_09.rev.shadow 话偏重；major_13.up.shadow 对有丧失的读者可能敏感；pentacles_09.rev.origin 接近替读者编经历；major_13.rev.gain 贴合度稍弱。三张逆位「也许」偏多。
+- major_10.rev.gain 近「看清了」；major_10.up/rev.whole 偏抽象；major_09.rev.disturbance、major_11.rev.community、major_11.rev.shadow 贴近替用户编经历；major_09.up.common、major_11.up.common 直说「你们都……」。
+- major_00.rev.origin / rev.disturbance 接近写具体事件；major_00.rev.factor 略带倾向；major_01.rev.other 偏重；major_02.up.bond 与 rev.bond 意思近；major_02.rev.gain 近「看清了」。撞句：major_04/major_07.up.communication、cups_12/major_04.up.shadow。
+- major_03.up.hidden 离牌义稍远；major_03.rev.gain 盾牌含义是引申；major_04.rev.other 两种印象不集中；major_04.rev.disturbance 末句偏虚；major_05.up.support 衔接硬；皇后浇水 / 园子比喻偏密。
+- major_06.rev.gravity 绕；major_06.rev.bond、major_08.rev.bond 贴近猜对方；major_07.up.common 像编经历；major_08.rev.roots 偏重；major_08.rev.factor「底气偏低」没留余地。「在你眼里」「你们之间」开头扎堆。
+- major_12.rev.gain 偏弱；major_12.rev.spirit 离牌面远；major_14.rev.support 可能硬翻；major_15.up.support 励志味；major_15.up.roots 不直白；major_15.rev.body 近戒断联想。
+- wands_02.rev.whole 太俏皮；wands_01.rev.obstacle/hidden 意思近；wands_03.rev.persona/shadow 近；wands_01/02.up.daily 像建议；wands_02.rev.persona 近编经历。
+- major_16.up.disturbance/up.common、major_18.rev.community 像具体事件；major_18.up.body、major_17.up.present 近身体状况；major_16.up.factor 偏一边；major_16.rev.origin 与 major_18.up.origin 意思近；major_16.rev.hidden、major_17.rev.spirit 比喻绕。
+- major_20.rev.shadow 对难受的人偏重；major_20.rev.hidden 猜得深；major_21.rev.origin/rev.shared 离牌义稍远；major_19.rev.obstacle/factor/daily 意思近；major_21.up.disturbance 要转弯。
+- wands_06.rev.past/up.common、wands_05.rev.common 近编经历；wands_05.up.bond、wands_04.rev.roots、wands_06.rev.common 只适合同住或断言实；wands_06.up.factor、wands_05.rev.factor 带倾向；wands_05.rev.body 近症状；wands_05.up.whole/rev.disturbance 比喻绕；wands_06「掌声」密。
+- cups_05.rev.origin 与 cups_07.rev.origin 思路近；cups_05.up.shadow 偏重；cups_06.rev.disturbance、cups_06.up.common、cups_07.up.bond 近具体事件；cups_07.rev.other「迟到、嘴硬」未必贴合。
+- wands_13.rev.origin、wands_14.rev.past/up.common、cups_01.rev.past 近替读者说经历；cups_01.rev.community、wands_14.rev.horizons/rev.community 偏建议；wands_13.rev.shared 偏重；wands_13.rev.hidden 与 wands_14.rev.hidden 近；cups_01.rev「门」偏多。
+- cups_04.rev.common/up.calling、cups_03.rev.bond 近断言；cups_02.up.shared 说得满；cups_02.rev.bond 与 rev.conflict 近；cups_03.rev.shadow 偏重；cups_02.up.hidden 与 pentacles_03.up.hidden 撞 12 字。
+- swords_03.up.shadow 对丧亲失恋敏感；swords_03.up.past/rev.origin 近编经历；swords_03.up.calling/up.environment 说教；swords_02.up.shadow、swords_01.rev.shadow 像指责；swords_02.rev.roots/rev.calling 具体情节、偏一边。三张「也许/可能」偏多。
+- wands_09.up.origin、wands_07.rev.origin、wands_08.rev.origin 近编经历；wands_07/09.up.common 断言；wands_09 正逆 obstacle 近、「守门栅栏」密；wands_08/09.rev.body、wands_07.rev.horizons 像建议；wands_08/09.rev.shadow 偏重。
+- swords_05.rev.past、swords_04.rev.origin、swords_06.up.common、swords_05.rev.common 近编经历或断言；swords_06.rev.shadow、swords_05.up.shadow 偏重；swords_06.up/rev.roots、swords_05.up.shared 像建议。
+- cups_14.rev.spirit 稍重；cups_13.rev.shared「座位还在高处」画面没明说；cups_11/13.up.factor 带倾向；cups_14.rev.common 对对方断言；cups_11.rev.hopes 与 cups_14.rev.hopes 思路近。
+- wands_10.up.gain 偏虚；wands_11.up.bond 对刚认识的人不贴；wands_11.rev.factor 与 rev.past 近；wands_12.rev.hidden/rev.shadow 偏重像指责。三张英文没有单独通读。
+- cups_08 逆位「想走又想留」、cups_10 逆位「话没摊开说」母题重；cups_08.rev.past/rev.origin、cups_10.rev.shadow、cups_09.up.shadow 近编经历；cups_10.up.present/up.support/rev.future 对独居或丧亲者刺痛；cups_08.up.factor 暗示答案。

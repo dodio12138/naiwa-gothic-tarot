@@ -1,0 +1,88 @@
+{
+ "id": "major_18",
+ "name": {
+  "zh": "月亮",
+  "en": "THE MOON"
+ },
+ "keywords": {
+  "zh": [
+   "潜意识",
+   "迷惘",
+   "直觉"
+  ],
+  "en": [
+   "Subconscious",
+   "Illusion",
+   "Intuition"
+  ]
+ },
+ "upright": {
+  "zh": "前路朦胧，幻象与恐惧交织。相信直觉，慢慢走过月下小径。",
+  "en": "The road is hazy; illusion and fear intertwine. Trust your intuition and walk the moonlit path slowly."
+ },
+ "reversed": {
+  "zh": "迷雾渐散，真相浮现。被压抑的情绪正在释放。",
+  "en": "The fog is lifting and the truth emerging. Repressed feelings are being released."
+ },
+ "advice": {
+  "upright": {
+   "zh": "害怕的时候，抱紧一件让你安心的东西，慢慢走。",
+   "en": "When you're scared, hold something comforting and walk slowly."
+  },
+  "reversed": {
+   "zh": "天快亮了，看清以后再迈步。",
+   "en": "Dawn is near — step forward once you can see."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系里有不确定或误会，别凭想象下结论。多确认，少猜测。",
+   "work": "信息模糊、局势不明，小心被误导。重要的决定先缓一缓。"
+  },
+  "reversed": {
+   "love": "误会解开、真相浮现，压在心里的话终于说出了口。",
+   "work": "迷雾散去，看清了真实状况，可以重新规划了。"
+  }
+ },
+ "picture": {
+  "zh": "紫色雾气中，巨大的苍白满月挂在两座崖顶古塔之间，奶蛙站在蜿蜒小路上抱着戴红领结的黑兔玩偶；左边黑狗、右边白狼都仰头对月嚎叫，池里爬出一只小龙虾。",
+  "en": "In violet mist, an enormous pale full moon hangs between two clifftop towers; Naiwa stands on a winding path hugging a black rabbit plush with a red bow, a black dog on the left and a white wolf on the right howl at the moon, and a crayfish crawls from the pool."
+ },
+ "symbols_zh": [
+  "巨大的苍白满月",
+  "左边黑狗、右边白狼，都仰头对月嚎叫",
+  "一只红色小龙虾从池里爬出",
+  "两侧崖顶各有一座亮着窗灯的哥特古塔",
+  "一条小路从脚下蜿蜒伸向远山",
+  "倒映月亮的池塘，漂着睡莲",
+  "怀里抱着一只戴红领结的黑兔玩偶",
+  "紫色鸢尾花",
+  "紫色云雾"
+ ],
+ "light": {
+  "zh": [
+   "想象",
+   "觉察"
+  ],
+  "en": [
+   "Imagination",
+   "Awareness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "恐惧",
+   "幻觉"
+  ],
+  "en": [
+   "Fear",
+   "Illusion"
+  ]
+ },
+ "states": {
+  "lack": "只信看得见的东西，不肯在模糊处多停一下，直觉与梦被当作噪音略过。",
+  "balance": "在看不清的路上慢慢走，留意浮上来的感受与想象，不急着下定论。",
+  "excess": "想象一路扩大，每个影子都像危险，猜测叠着猜测，难分真假。",
+  "blocked": "察觉到有东西藏在暗处，却找不到语言或时机去看清，只能绕着走。"
+ }
+}

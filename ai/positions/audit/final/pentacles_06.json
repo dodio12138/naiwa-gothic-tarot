@@ -1,0 +1,237 @@
+{
+ "card": "pentacles_06",
+ "issues": [
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "手里的东西够用，还能匀出一些",
+   "why": "欠债、没收入的人抽到，牌直接说他够用还有剩；后半句又像在鼓励把钱花在别人身上。",
+   "zh": "手头宽也好，紧也好，你看重的是东西流到哪里去。用在人身上的一份，常常比买给自己的更让你觉得值，只是这些人里，也该算上你自己。",
+   "en": "Whether you have plenty or very little, what you care about is where it goes. A share spent on people often feels better used to you than one spent on yourself, though you belong among those people too.",
+   "resolution": "fixed",
+   "note": "成立；中文照改，英文理顺。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你手里有一点余裕，也有人正用得着它",
+   "why": "手头紧、陪护到没有力气的人没有余裕，读来像在催他再给一点。",
+   "zh": "你手里也许有一点匀得出来的东西，一点经验或一句介绍都算，有人正用得着。要是眼下匀不出，轮到你来接别人的好意，也是往来的一半。",
+   "en": "You may have something small to spare, a bit of experience or a word of introduction, that someone could use. If there's nothing to spare just now, being the one who receives kindness is half of the exchange as well.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "都想要公平，才会争得这么认真",
+   "why": "断言对方也想要公平；在关系里被占便宜、被控制的人，会读成牌在替对方说好话。",
+   "zh": "谁出得多，怎么才算公平，两个人的算法不一样：按数目算是一种，按各人的余力算又是一种。没先说清用的是哪一种，争的就不是同一件事。",
+   "en": "Who puts in more, and what counts as fair, comes out differently depending on how you reckon it: by the amount, or by what each can spare. Until you've said which one you're using, you aren't arguing about the same thing.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许这只是相处里的一面",
+   "why": "被家人或伴侣用钱和人情控制的人，会读成「没那么严重，他也有好的一面」。",
+   "zh": "在你眼里，对方给的东西总连着一根线，帮了忙，就要你听一点话。这根线未必次次都看得见，你还是会先掂量一下，再决定接不接。",
+   "en": "In your eyes, whatever this person gives has a string tied to it: they help, and you're expected to listen a little. The string isn't always in plain sight, but you still stop to think before deciding whether to accept.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围有东西在流动：有人愿意出资",
+   "why": "到处借不到钱、找不到门路的人，读到「有人愿意出资」是落空的断言。",
+   "zh": "周围可能有东西在流动：有人愿意出一份，有人肯教，也有人等着你搭把手。这样的地方好说话，你开口或伸手，都不会显得突兀。",
+   "en": "Things may be moving around you: some people are ready to put in a share, some to teach, and some are waiting for you to lend a hand. In a place like that, neither asking nor offering seems out of place.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "谁常常替你留一份",
+   "why": "独居、没有朋友的人，答案是「没有谁」；松一点就都接得住。",
+   "zh": "东西正往哪边流，值得看一眼：有没有谁替你留过一份，你又顺手帮了谁。往来平不平，多半藏在这些没人记账的小事里。",
+   "en": "It's worth a look at which way things are flowing: whether anyone has saved a share for you, and whom you help without thinking. Whether the exchange is balanced tends to show in small things nobody writes down.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "那边的路还没看清，脚步已经过去了，心里想的是早点两清",
+   "why": "背着债、有轻生念头的人，「觉得欠着」「脚已经踏上那条路」「终于两清」连起来会读歪，英文 being even at last 更明显。",
+   "zh": "拉着你走的，也许是觉得自己欠着什么。事情还没问清楚，你已经先答应下来，心里想的是把这份人情早点还上。",
+   "en": "What pulls you may be a sense that you owe something. Before you've asked what's involved, you've already said yes, hoping to return the favor as soon as you can.",
+   "resolution": "fixed",
+   "note": "成立；照改，英文改英式拼写。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你的本事被人用着",
+   "why": "没有工作的人，本事正没人用；加个余地。",
+   "zh": "你的本事可能帮着别人成了事，名字却不常被提起。你想要的也许不只是多一点报酬，还有让人知道，这件事是谁做成的。",
+   "en": "Your skills may have helped others get things done, but your name doesn't come up much. You may want more than better pay; you'd like it known who actually did the work.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "polish a résumé",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "挑一件你做来轻松、别人做来吃力的事，帮到底：改一页简历，修一只水龙头，陪人填完一张表。帮完就走，不提下回。",
+   "en": "Pick one thing that's easy for you and hard for someone else, and see it through: polish a CV, fix a tap, sit with them until a form is done. Then leave it there, with no mention of next time.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "leveled",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "这样一直斜下去，给的人可能渐渐没了力气，拿的人也未必自在。若是有谁先把条件说开，往来也许还能重新调平。",
+   "en": "If it keeps leaning this way, the one giving may gradually run out of strength, and the one taking might not be at ease either. Should someone put the terms on the table first, it could still be levelled.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "keep joining the line",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你很难开口说「不」，于是别人的请求一件件排进来，自己的事挤到了角落。你答应得越快，旁人就越容易以为你还有富余。",
+   "en": "“No” is hard for you to say, so other people's requests keep joining the queue and your own affairs get pushed into a corner. The faster you agree, the easier it is to assume you have plenty left.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "机会和帮助看得见，却像画里悬在头顶的六枚星币，隔着一段距离。要拿到手，常常得先表态、先欠下人情，你因此处处小心。",
+   "en": "Help and openings are in sight, yet like the six pentacles overhead in the card, they hang some way off. Getting them often means taking sides or owing a favour first, so you tread carefully.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "有些条件没写在纸上：谁说了算，帮过的忙拿什么还，中途退出要不要紧。隐在后面的那部分，也算在价钱里。",
+   "en": "Some terms never make it onto paper: who has the final say, how a favour is to be repaid, what happens if you leave partway. The part that stays hidden belongs in the price too.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "有条件就说在前面，别等到事后才拿出来。听到「随便给点就行」，也追问一句具体多少，含糊的话往后最容易变成埋怨。",
+   "en": "If there are conditions, say so at the start and not afterwards. When you hear “whatever you like is fine,” ask for an actual figure; vague words are the ones that most easily turn into grudges.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "做来送人的东西越来越多，做给自己的越来越少。喜欢的事一变成人情，味道就淡了；留一件只为自己高兴的，谁也不送。",
+   "en": "You make more and more things to give away and fewer for yourself. A pleasure loses its flavour once it becomes a favour, so keep one that's purely for your own delight and give it to nobody.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "分内的活做完，又接了分外的，功劳簿上却没有这一行。哪些是帮忙，哪些已经默认归你，值得拿笔划一划。",
+   "en": "You finish your own work and take on what isn't yours, and no record shows it. It's worth taking a pen and marking which parts are favours and which have quietly become your job.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "现在写的是来开口的人多、手会酸，和画面里的天平对得上，不再靠目光引申。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "改成「有几位可以理直气壮去开口」，不功利，手头紧的人也用得上。"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「好像都习惯」余地够。"
+  },
+  {
+   "at": "rev.cost",
+   "ok": true,
+   "note": "两种情形都落在「说话的分量」上，是一件事。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "只说决定权要分，没有叫人忍，也没有替人决定。"
+  },
+  {
+   "at": "rev.spirit",
+   "ok": true,
+   "note": "落在扶门、捡手套上，和别的牌分得开。"
+  }
+ ]
+}

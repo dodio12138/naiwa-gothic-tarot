@@ -1,0 +1,311 @@
+{
+ "card": "wands_04",
+ "up": {
+  "message": {
+   "zh": "花环搭在四根杖上，不靠哪一根单独撑着。你这份安稳，大概也由几个人、几件小事一起托着，只是平时不会去数。",
+   "en": "The garland rests on four wands, and no single one carries it alone. Whatever steadiness you have now is probably held up by a few people and a few small things as well, though you don't usually count them."
+  },
+  "past": {
+   "zh": "大概有过一段不用赶的日子，东西放在固定的位置，明天和昨天差不多。那种踏实也许已经淡了，你心里的「安稳」，多半还是照着它的样子量的。",
+   "en": "There was probably a stretch when nothing had to be chased: things had their places, and one day looked much like the next. That steadiness may have faded, but it's likely still the pattern you measure calm against."
+  },
+  "present": {
+   "zh": "有一段已经落定，哪怕别的事还悬着，这一块可以打上勾了。心情未必马上跟得上，这不要紧，饭可以坐下来慢慢吃了。",
+   "en": "One part of this is settled. Other things may still be up in the air, but this one can be ticked off. Your mood may take a while to catch up, and that's fine; dinner, at least, can be eaten sitting down and slowly."
+  },
+  "future": {
+   "zh": "忙乱的部分也许会慢慢少下去，手上的事一件件站稳。可能会有几个没有安排的周末，你先是不知道做什么好，后来就学会了坐着。",
+   "en": "The scramble may gradually ease, with one thing after another finding its feet. There might be a few weekends with nothing planned, when you don't know what to do with yourself at first and could then learn simply to sit."
+  },
+  "obstacle": {
+   "zh": "安稳成了习惯，人就不大想动。该谈的改动一提起来，就被「现在不是挺好」挡回去，下一步也就一直没有开头。",
+   "en": "Once steadiness turns into a habit, nobody much wants to move. Whenever a needed change comes up, “but it's fine as it is” sends it away, and the next step never gets started."
+  },
+  "advice": {
+   "zh": "为最近完成的那件事办一顿像样的饭，叫上出过力的人。菜不必多，席间把「这一段做完了」说出口就行。",
+   "en": "Choose something you've recently finished and hold a proper meal for it, with the people who helped. It needn't be lavish; just say aloud at the table that this part is done."
+  },
+  "support": {
+   "zh": "也许有那么一两个人，听到你的好消息会真心高兴。不必等有了大事才去找，做成一件小的，发句话过去，这份力就接上了。",
+   "en": "There may be one or two people who would be honestly glad to hear good news from you. It needn't wait for something big; finish a small thing, send them a line, and there's support to lean on."
+  },
+  "hidden": {
+   "zh": "安顿下来的念头，可能比你以为的更重。它也许藏在小地方：挑一样东西，先想能不能用上很多年；听说要变动，心里先往后缩一下。",
+   "en": "The wish to settle may weigh more than you suppose. It could be hiding in small things: choosing an object by whether it would last for years, or shrinking back a little when change is mentioned."
+  },
+  "conscious": {
+   "zh": "你想把这件事办成、办稳，有个看得见的结果，不再变来变去。别人问起你要什么，你答得上来：一个可以写上日期的「完成」。",
+   "en": "You want something finished that people can see, done properly and no longer shifting about. If anyone asks what you're after, you have the answer ready: the word “completed,” with a date beside it."
+  },
+  "self": {
+   "zh": "你需要有个地方把你算作自己人，进门不用解释为什么来。有人惦记着给你留一副碗筷，对你来说比听到夸奖更受用。",
+   "en": "You need a place that counts you as one of its own, where you can walk in without giving a reason. Having a plate kept for you means more to you than praise."
+  },
+  "other": {
+   "zh": "你看到的是一个让人安心的人，像站在花门下的那位，手里举着花，神情平平静静。在你眼里，对方看重安稳，也懂得待客。",
+   "en": "You see someone reassuring, like the figure under the floral gate, flowers raised and face perfectly calm. To you, this person seems to value stability and to know how to make others welcome."
+  },
+  "bond": {
+   "zh": "彼此的习惯，你们也许已经摸熟了一些，相处时少了些试探。有些一直默认的事，似乎也到了可以坐下来正式说一说的时候。",
+   "en": "You may know each other's habits a little better by now, with less testing of the water. Things long taken for granted seem ready to be sat down with and talked over properly."
+  },
+  "environment": {
+   "zh": "你正待在一个肯停下来庆祝的地方，做完一段，会有人提议歇一歇，吃点好的。这样的环境给人一种落脚的感觉，走得再远，也知道往哪边回。",
+   "en": "You're in a place that is willing to stop and celebrate; when a stretch of work is done, someone suggests a rest and something good to eat. It gives you a sense of footing, so that however far you go, you know which way is back."
+  },
+  "hopes": {
+   "zh": "样样都摆稳之后，再想走开就没那么轻便，你迟疑的多半是这个。可一路催着你往前的，也正是那个样样摆稳的样子。",
+   "en": "Once everything is firmly in place, leaving is no longer so simple, and that's probably what makes you hesitate. Yet that same settled picture is what has kept you moving forward."
+  },
+  "option": {
+   "zh": "什么时候忙、什么时候歇，可能慢慢有了固定的钟点。东西都有了位置，朋友来了知道杯子在哪儿，你也许会开始买不容易搬走的家具。",
+   "en": "Work and rest may gradually find their regular hours. Things would have their places, friends might know where the cups are kept, and you could find yourself buying furniture that isn't easy to move."
+  },
+  "factor": {
+   "zh": "这件事定下来之后，你想让它稳上多久，可以先掂一掂。有的安排只要撑过一季，有的要放好几年，该花的心思不一样。",
+   "en": "How long you'd want this to hold, once settled, deserves some thought. Some arrangements only need to last a season and others have to stand for years, and they ask for different amounts of care."
+  },
+  "gain": {
+   "zh": "做成的东西可能留得住，下一件事直接搭在它上面就行。也许还会有个像样的日子，几个出过力的人聚在一起，把这一段好好说完。",
+   "en": "What you finish might stay finished, so the next thing can be built right on top. There could also be a proper day for it, when the few who helped get together and give this chapter its ending."
+  },
+  "cost": {
+   "zh": "谁带菜，谁接人，哪把椅子坏了要修，周末可能就这样过去。一时兴起想去看海，也许得先问过三个人，等问完，兴致已经淡了。",
+   "en": "Who brings a dish, who needs collecting, which chair wants mending: weekends may go by like that. On an impulse to see the sea, you might have to ask three people first, and by then the impulse has faded."
+  },
+  "common": {
+   "zh": "你们相处里可能有些不成文的小规矩：要紧的日子会记着，忙完一段会一起停一停再走。次数多了，就成了两个人都认得的底子。",
+   "en": "There may be small unwritten rules between you: the important dates get remembered, and after a busy stretch you both pause before moving on. Repeated often enough, they become ground you both recognise."
+  },
+  "conflict": {
+   "zh": "一件高兴的事该办多大，容易把你们难住。请谁，摆几桌，要不要拍照，每添一样都是好意，添到后来，本该高兴的人倒想躲到门外透口气。",
+   "en": "How big to make a happy occasion can trip you up. Whom to ask, how many tables, whether to take photos: each addition is kindly meant, until the very people it's for would like to slip outside for some air."
+  },
+  "communication": {
+   "zh": "请人来，就把话说定：哪天，几点，要不要带东西。只说一句「有空来坐」，听的人多半不敢当真，那份热情也就停在了门口。",
+   "en": "When you invite people, make it definite: which day, what time, whether to bring anything. “Drop in whenever you're free” is seldom taken seriously, and your warm welcome gets no further than the door."
+  },
+  "body": {
+   "zh": "忙到一个段落，困意来得理直气壮，挨着椅子就想闭眼。这种乏是舒服的，像走完一段路坐在门槛上，不用马上接着起来。",
+   "en": "With one stretch of work done, sleepiness arrives with a clear conscience, and any chair makes you want to close your eyes. It's a pleasant tiredness, like sitting on a doorstep after a walk with no need to get up yet."
+  },
+  "mind": {
+   "zh": "你脑子里在盘算怎么把日子过稳：哪件事先定，哪个习惯值得留，哪些可以不再变。想着这些时心是静的，偶尔也闪过一丝担心，怕这样的安稳留不久。",
+   "en": "You're working out how to keep life steady: what to settle first, which habits to keep, what can stop changing. The planning calms you, though now and then you worry that this steadiness may not last."
+  },
+  "spirit": {
+   "zh": "一件事有头有尾，你会觉得日子是有分量的。给走过的一段留个记号，就像从画里那样的花门底下走过，前面的辛苦便有了去处。",
+   "en": "When a thing has a beginning and an end, your days seem to carry weight. Mark the stretch you've covered, as if walking under a floral gate like the one in the card, and the effort behind you has somewhere to belong."
+  },
+  "persona": {
+   "zh": "你来的时候手里总拎着东西，还没放下，就开始挪桌子。主人和客人你分得不太清，哪怕头一回去的地方，也会先找到开关，把灯点上。",
+   "en": "You always arrive carrying something, and you're moving tables before you've put it down. Host or guest, it's all much the same to you. Even somewhere new, you find the switch and get the lights on."
+  },
+  "shadow": {
+   "zh": "一团和气的时候，你可能会悄悄把不对劲的地方盖过去，怕扫了大家的兴。花环编得再密，底下哪里有缝，你心里多半有数。",
+   "en": "When everyone is getting along, you may quietly cover what's off so as not to spoil the mood. However thickly the garland is woven, you probably know where the cracks are beneath it."
+  },
+  "whole": {
+   "zh": "东西归置好了，坐不了多久，你又想出去走走。这不矛盾：那座花门立得稳，中间却是通的，安稳的日子也容得下想往外走的你。",
+   "en": "Once everything's been put in order, it isn't long before you feel like going out again. There's no contradiction: the floral gate stands firm and is open all the way through, and a settled life has room for your wish to roam."
+  },
+  "origin": {
+   "zh": "最底下大概是几样撑得住的东西，像那四根立在石座上的权杖：一个守得住的约定，一门做熟了的手艺，一处待惯的地方。有它们在四角，你才敢往上添。",
+   "en": "At the bottom there are probably a few things that can bear weight, like the four wands on their stone bases: a promise that holds, a well-practised skill, a place you know. With those at the corners, you dared to build upward."
+  },
+  "disturbance": {
+   "zh": "说不定是一件喜事：房子落成，喜宴办完，搬进了新的地方。热闹的时候人人都站对了位置，等花环收起来，才轮到商量钥匙放在谁那里。",
+   "en": "It might have been something happy: a building finished, a wedding held, a move to a new place. During the party everyone knew where to stand; only once the garlands came down was there the question of who keeps the key."
+  },
+  "gravity": {
+   "zh": "你想要一个东西放下了就不必收走的地方。看住处也好，看一份工作也好，你会先找那个能挂外套的钩子，找到了，心就留下一半。",
+   "en": "You want a place where things you put down can stay put. Whether you're looking at a home or a job, you look first for the hook where your coat could hang, and when you find it, half of you has already moved in."
+  },
+  "resources": {
+   "zh": "你愿意把钱花在看得见、摸得着的地方：一张结实的桌子，一扇关得严的门，一间收拾出来的屋子。数目大小在其次，天天用得上，对你来说才算值。",
+   "en": "You like money to go into things you can see and touch: a solid table, a door that closes properly, a room put in order. The amount comes second; being used every day is what makes a thing worth it to you."
+  },
+  "roots": {
+   "zh": "有些日子本身就像家：生日，收工的晚上，说好要聚一聚的那天。人从各处过来，坐下，吃饭，说些没用的话，你心里就有了底。",
+   "en": "Certain days can feel like home in themselves: a birthday, the evening the work is done, a date set for getting together. People arrive from all over, sit down, eat and talk about nothing much, and you feel your feet on the ground."
+  },
+  "joy": {
+   "zh": "收工之后的那顿最香。一件事做成了，你喜欢正经庆祝一下：挂点彩带，放首歌，把喜欢的人也叫来，大家在门口笑闹到很晚。",
+   "en": "Food tastes best to you when the work is done. You like to mark a finished thing properly: a few streamers, some music, the person you like invited too, and everyone laughing by the door until late."
+  },
+  "daily": {
+   "zh": "日子也许有了稳定的节拍，哪件事放在什么时候，你心里清楚，做起来也顺手。到点了说一声「收工」，关灯，锁门，这一天就有了收尾。",
+   "en": "Your days may have found a steady beat: you know what belongs at which hour, and it runs smoothly. When it's time you say “that's it for now,” turn off the lights and lock up, and the day has a proper ending."
+  },
+  "shared": {
+   "zh": "安顿下来以后，两边的习惯也许会慢慢长成同一套：进门先说什么，灯留到几点。没有谁宣布过，它就已经是一起的了。",
+   "en": "Once things have settled, two sets of habits may slowly grow into one: what you say on coming in, how late a light is left on. Nobody ever announced it, and it's already something you share."
+  },
+  "horizons": {
+   "zh": "走得再远，你琢磨的道理常常落回同一处：人需要一个能回去的地方。看看别处的人怎样过节、怎样留客，你可能会想得更透。",
+   "en": "However far you go, your thinking tends to come back to one point: people need somewhere to return to. Seeing how others elsewhere keep their festivals and treat their guests may help you think it through."
+  },
+  "calling": {
+   "zh": "你想做出一个让人待得住的地方，可以是一个小班子，也可以是一间铺子。忙完一天，看见有人还坐在里面不想走，这就是你要的招牌。",
+   "en": "You want to make a place people like to stay in, perhaps a small team, perhaps a shop. At the end of the day, someone still sitting there and in no mood to leave is all the signboard you need."
+  },
+  "community": {
+   "zh": "你想要的，是一群肯为彼此的好事到场的人，像画里帐篷旁那些小小的身影，看不清谁是谁，但都在。设想以后的日子，你也许会给这样的人留着座位。",
+   "en": "What you want is a group that turns up for one another's good news, like the small figures by the tents, too blurred to tell apart but there all the same. When you imagine later years, you may keep seats for such people."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "菜凉了两道，椅子也不成套，这样的一桌照样有它的好。眼下还不圆满的地方，未必挡得住已经在场的那一点高兴。",
+   "en": "Two dishes have gone cold and the chairs don't match, and a table like that still has its charm. Whatever is unfinished right now needn't stand in the way of the bit of gladness that has already arrived."
+  },
+  "past": {
+   "zh": "高兴的事，从前也许常被往后放，总有更急的排在前头。做完一件便接着下一件，没尽的兴零零散散留在身后，像石板路上的花瓣。",
+   "en": "Happy occasions may often have been put off, with something more urgent always ahead of them. One thing done, you went on to the next, and the unspent gladness lay scattered behind you like petals on the paving stones."
+  },
+  "present": {
+   "zh": "该有的差不多都有了，气氛还差一点。可能有件小事没说开，你一边笑着招呼，一边留神别碰到它。",
+   "en": "Nearly everything is in place, but the mood isn't quite right. There may be some small matter nobody has talked through, and you smile and play host while taking care not to brush against it."
+  },
+  "future": {
+   "zh": "僵着的气氛也许会慢慢松一点，先从一两句家常话开始。想庆祝的事，可能不照原先设想的样子发生，小一些、安静一些，也还算数。",
+   "en": "The stiffness in the air may gradually ease, starting with a remark or two about ordinary things. What you'd like to celebrate might not happen as first pictured; smaller and quieter, it could still count."
+  },
+  "obstacle": {
+   "zh": "卡住的多半是外头的事：一道手续没办完，路太远，或者有人还没点头。每样都不大，凑在一起，「安顿下来」就一直停在口头上。",
+   "en": "What's stuck is probably outside you: paperwork unfinished, a distance too great, somebody who hasn't agreed yet. None of it is large, but together it keeps “settling down” at the level of talk."
+  },
+  "advice": {
+   "zh": "想聚又一直没约，就往小里约：两三个人，几样家常菜，这周定下来。来不了的人不用硬等，回头再单独见。",
+   "en": "If you've been meaning to get together and never have, make it small: two or three people, plain home cooking, a day fixed this week. Don't hold it for those who can't come; see them separately another time."
+  },
+  "support": {
+   "zh": "小摩擦里也有能用的东西：拌嘴时说漏的那句「希望这样」，往往比客气话更准。先记下来，等气消了再商量，就有了现成的起头。",
+   "en": "Small frictions hold something useful. The “I wish it were like this” that slips out in a squabble is often more accurate than politeness. Make a note of it, and once tempers cool you have a ready place to begin."
+  },
+  "hidden": {
+   "zh": "你可能一直觉得自己在这里像个客人，像远处帐篷边那些模糊的身影。没有谁赶你，你的东西却始终没敢摊开放。",
+   "en": "You may have felt like a guest here all along, like the blurred figures by the distant tents. Nobody is asking you to leave, yet you've never quite dared to unpack your things."
+  },
+  "conscious": {
+   "zh": "你要的是把关系理顺：小事别再绊人，该高兴的时候能放心高兴。为了这个，你愿意先开口，把绊人的那几件摆到明处。",
+   "en": "You want things to run smoothly between people: no more tripping over trifles, and freedom to be glad when there's cause. For that you're ready to speak first and bring the few things that trip you up into the open."
+  },
+  "self": {
+   "zh": "你总觉得自己差一点才算数，有人说做得不错，你就忙着指出哪里还没弄好。屋子没收拾完，也能坐下来喝口茶，这件事你还在练习。",
+   "en": "You always feel one step short of good enough; told you did well, you hurry to point out what's unfinished. Sitting down to a cup of tea while the room is still half tidied is something you're still practising."
+  },
+  "other": {
+   "zh": "说到以后的安排，你觉得对方有些犹豫，答应得不太干脆。你读成了推托，也可能只是累了，这两种样子从外面看很像。",
+   "en": "When it comes to plans for later, you sense some hesitation, a yes that isn't quite firm. You read it as avoidance, though it might be plain tiredness; from the outside the two look much alike."
+  },
+  "bond": {
+   "zh": "你们好像常被小事绊一下：谁忘了说一声，谁的朋友先见。有的笑一笑就过去了，有的笑过以后还硌着，在你看来，后一种该坐下来好好说一回。",
+   "en": "The two of you seem to keep tripping over small things: who forgot to mention something, whose friends to see first. Some are gone with a laugh, and some still chafe after the laugh; to you, those seem worth sitting down and talking through."
+  },
+  "environment": {
+   "zh": "也许正赶上大家各有各的烦心，你的好消息到得不太是时候，得到的只是匆匆一句「不错」。这份冷清多半和事情本身的分量无关。",
+   "en": "Your good news may have arrived at an awkward time, with everyone caught up in worries of their own, and all it got was a hurried “nice”. The lukewarm welcome probably has little to do with how much the thing is worth."
+  },
+  "hopes": {
+   "zh": "张罗一件高兴的事，忙了半天没人接话，这一幕你想想就泄气。会这么在意，是因为你等的正是有人接话：大家都满意，你的心意也没落空。",
+   "en": "Arranging something happy and getting no response: the mere thought deflates you. It matters this much because a response is exactly what you're hoping for, with everyone content and your goodwill landing somewhere."
+  },
+  "option": {
+   "zh": "选这一边，你可能会先过一段没安顿好的日子，箱子没拆完，规矩也还在磨合。高兴的事或许照样有，只是得在忙乱里自己找。",
+   "en": "This side may begin with an unsettled stretch, boxes half unpacked and house rules still being worked out. There could be happy moments all the same, though you might have to look for them in the muddle."
+  },
+  "factor": {
+   "zh": "各人说的「安定」可能不是同一回事：有人指住在一起，有人指收入稳当，有人指彼此放心。这个词在这件事里到底是什么意思，很要紧。",
+   "en": "People may mean different things by “settled”: living together, a steady income, being sure of each other. What the word stands for in this particular matter counts for a good deal."
+  },
+  "gain": {
+   "zh": "这条路没什么排场，应酬可能也少一些。省下来的时间，或许能用在真正想见的一两个人身上，慢慢处得更自在。",
+   "en": "There's little ceremony on this path, and perhaps fewer obligations too. The time saved might go to the one or two people you really want to see, and being with them could slowly become easier."
+  },
+  "cost": {
+   "zh": "你可能要放弃一个体面的收场。没有仪式，也没有掌声，出过的力就这样悄悄翻篇，有人问起时还得多解释几句。",
+   "en": "You may have to give up a graceful ending. With no ceremony and no applause, the effort you put in simply slips into the past, and you'd have some explaining to do when people ask."
+  },
+  "common": {
+   "zh": "气氛一沉，就想赶紧找句话岔开，扫兴的场面你们大概都不太会应付。能一起承认这一点，也算有了商量的地方。",
+   "en": "When the air turns heavy you both reach for another subject; neither of you is probably very good with a spoiled mood. Admitting that together would already give you somewhere to start."
+  },
+  "conflict": {
+   "zh": "一点小事，被端上了本该高兴的桌子。一边嫌这时候提太煞风景，一边说平时提了没人听，两种委屈都有来由。",
+   "en": "A small grievance got served at what should have been a happy table. One side says this was no time to raise it; the other says nobody listens at any other time. Both have cause to feel hurt."
+  },
+  "communication": {
+   "zh": "有不满就挑个平常日子说，别攒到聚会上。一回只谈一件，别的另找时间，说清楚你希望下回怎么做。",
+   "en": "If something bothers you, bring it up on an ordinary day and don't save it for the party. Take one matter at a time, find another day for the rest, and say how you'd like it done next time."
+  },
+  "body": {
+   "zh": "忙着招呼别人，你自己那碗饭常常是凉的，坐也坐不踏实。人坐在桌边，弦却没松，听见椅子一响，就以为谁又缺了什么。",
+   "en": "You're so busy looking after others that your own dinner is often cold and you barely sit through it. Even at the table you haven't let go; a chair scrapes and you assume somebody needs something."
+  },
+  "mind": {
+   "zh": "你反复想的是还差哪一点：这里不够好，那里怕出岔子，改来改去，哪样都不敢说定。最放不下的，可能是怕别人看出来还没弄好。",
+   "en": "You keep going over what's still lacking: this isn't good enough, that might go wrong, and after all the changes nothing feels final. What nags most may be the thought of others noticing it isn't ready."
+  },
+  "spirit": {
+   "zh": "从前很看重的那些仪式，近来也许有点走过场，步骤都在，心没跟上。可以换个小得多的做法，只要它让你真的觉得这一天有些不同。",
+   "en": "Rituals you used to care about may have become a bit of a formality lately; every step is there, but your heart hasn't kept up. Something much smaller would do, so long as it makes the day feel different."
+  },
+  "persona": {
+   "zh": "「都挺好的」，你说完就把话头递给别人，脸上也看不出什么。有了变动，大家总要等到尘埃落定，才从你这里听到一句。",
+   "en": "“All fine here,” you say, and pass the conversation on, your face giving nothing away. When something has changed, people don't hear a word of it from you until the dust has settled."
+  },
+  "shadow": {
+   "zh": "去热闹的场合之前，你也许会先想好走的理由：明天要早起，末班车快没了。理由都不假，只是备得比礼物还早。",
+   "en": "Before a big gathering, you may prepare your reasons for leaving: an early start, the last train. They're all true. It's just that you had them ready before the present."
+  },
+  "whole": {
+   "zh": "你的家也许不止一个地方：一间屋子，一家常去的小店，一条走熟了的路。哪一处待着不舒服，你还有别处可以坐一坐，那里也算你的。",
+   "en": "Home may be more than one place for you: a room, a little café you always go to, a road you know by heart. When one of them isn't comfortable to be in, there's somewhere else to sit, and that counts as yours too."
+  },
+  "origin": {
+   "zh": "一开始，这里可能就不全是你挑的：有人先选了地方，有人先立了规矩，你是随后加进来的。归属感没跟着一起到，也就不奇怪。",
+   "en": "This may not have been entirely your choosing at the start: someone picked the place, someone set the rules, and you joined afterwards. No wonder the sense of belonging didn't arrive along with the rest."
+  },
+  "disturbance": {
+   "zh": "打乱节奏的，可能是一句随口说出的打算：有人想换个地方，有人以为会一直这样。话说得不重，各人心里的「以后」差了多远，也就看出来了。",
+   "en": "What broke the rhythm may have been a plan mentioned in passing: one person thinking of moving on, another assuming things would stay as they were. It was said lightly, and it showed how far apart everyone's idea of “later” was."
+  },
+  "gravity": {
+   "zh": "一份「应该」在拉着你：应该回去，应该到场，应该让大家都满意。里头有牵挂，也有怕人说闲话，两股劲拧成了一根绳。",
+   "en": "A sense of “should” is pulling you: you should go back, should show up, should keep everyone happy. There's affection in it and also fear of gossip, the two twisted into a single rope."
+  },
+  "resources": {
+   "zh": "你花出去的，可能有不少没人看见：添给大家用的东西，跑腿的时间，替人想在前头的那点心思。它们没有账单，你自己可以先认下来。",
+   "en": "Much of what you spend may go unseen: things bought for everyone's use, time on errands, the bit of thinking ahead you do for others. No bill ever comes for it, so you can be the first to count it."
+  },
+  "roots": {
+   "zh": "能让人安心的地方，也免不了出小岔子：谁来晚了，菜咸了，灯泡又坏了一只。扎一座花门，难免有几枝是歪的，人照样从底下走过去。",
+   "en": "Even a place that settles you has its small mishaps: someone's late, the food's too salty, another bulb has gone. Any arch of flowers has a few crooked stems, and people walk under it all the same."
+  },
+  "joy": {
+   "zh": "玩兴常被打断，刚起了头，正事就找上门来。画到一半的画、只学会前奏的曲子，也可以拿出来给人看，没做完的东西照样有乐趣。",
+   "en": "Your fun keeps getting interrupted; you've barely started when duty comes knocking. A half-done drawing or a tune you only know the opening of can be shared as well. Pleasure doesn't have to wait until it's complete."
+  },
+  "daily": {
+   "zh": "活干完了没人吭声，下一件已经压上来，日子连成了一长条。给自己留个看得见的记号，哪怕只是在单子上重重画一道勾。",
+   "en": "A job is finished, nobody says a word, and the next one is already on top of you, so the days run into one long strip. Leave yourself a visible mark, even just a heavy tick on the list."
+  },
+  "shared": {
+   "zh": "一起搭起来的东西晃了一下，你才看出，哪一根是两个人共同扶着的。往后哪几根还想一起扶，哪几根各自拿回去，可以慢慢分清。",
+   "en": "Something you built together wobbles, and only then do you see which pole you were both holding up. Which ones you'd still like to hold together, and which each of you takes back, can be sorted out slowly."
+  },
+  "horizons": {
+   "zh": "你可能正处在两头不着的阶段，外面还没待熟，回去又觉得生分。一路学到的东西暂时没处安放，先记下来，不急着得出结论。",
+   "en": "You may be between two places, not yet at ease out there and a bit of a stranger back here. What you've learned on the way has nowhere to go for now; write it down and leave the conclusions for later."
+  },
+  "calling": {
+   "zh": "你的成果也许被轻轻带过了，该鼓掌的时候，大家正忙着别的。不痛快很正常；东西还立在那里，经过的人用得上，说不定也会问起是谁做的。",
+   "en": "Your work may have been passed over lightly, with everyone busy elsewhere when the applause was due. It's natural to mind. The thing itself still stands, people passing by can use it, and someone may well ask who made it."
+  },
+  "community": {
+   "zh": "圈子里也许有点小别扭，热闹的时候看不出来，静下来才觉得。你还珍惜这群人，希望往后见面能轻松些，也不用每次都由你去打圆场。",
+   "en": "There may be a little awkwardness in the group, hidden while things are lively and felt when they go quiet. You still treasure these people, and you'd like meeting them to be easier, without always having to be the peacemaker."
+  }
+ }
+}

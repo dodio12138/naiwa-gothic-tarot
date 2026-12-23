@@ -1,0 +1,311 @@
+{
+ "card": "swords_13",
+ "up": {
+  "message": {
+   "zh": "有些话听着顺耳，细想又对不上。事实和情绪常常混在同一句话里，你最近分得比平时清楚，碰上了可以多停一会儿。",
+   "en": "Some remarks sound pleasant and don't quite add up. Fact and feeling often arrive in the same sentence, and lately you can tell them apart better than usual, so it's fine to pause over one a little longer."
+  },
+  "past": {
+   "zh": "凡事自己判断、自己担着，你这样过了很久，也许是因为那会儿能商量的人不多。你因此少受了些糊弄，也少了些不用动脑子的快乐。",
+   "en": "You went a long time judging things for yourself and carrying them yourself, perhaps because there weren't many people to talk to. It meant being fooled less often, and also missing out on some of the sillier pleasures."
+  },
+  "present": {
+   "zh": "你处在一个看得很清楚的位置，像坐在高出云海的石座上，吵闹都隔在下面。该说的话你照直说，该推的事也推得掉，清净是有了，偶尔也觉得上头有点静。",
+   "en": "You have a clear view at the moment, as if seated on that stone throne above the clouds with the noise far below. You say what needs saying and turn down what needs turning down. It's peaceful, and now and then a little too quiet."
+  },
+  "future": {
+   "zh": "顺着现在的样子走，你可能会慢慢分得清哪些忙该帮、哪些该回绝，回绝时也不必再编理由。别人或许也会明白，你点头的事是真的答应。",
+   "en": "Carry on like this and you may get better at telling which requests to take on and which to turn down, without inventing excuses. People might also come to see that when you say yes, you mean it."
+  },
+  "obstacle": {
+   "zh": "你太习惯先看出哪里不对，人家话没说完，漏洞已经挑好了。判断多半没错，可别人渐渐只拿成品给你看，过程里的难处就不提了。",
+   "en": "You're so quick to spot what's wrong that the flaw is picked out before the other person finishes. You're usually right, but people start showing you only finished work and stop mentioning what was hard."
+  },
+  "advice": {
+   "zh": "挑一句你斟酌了很久的实话，当面说给该听的人。不用铺垫，也不用先道歉，语气放平，像在告诉人家外面下雨了。",
+   "en": "Choose one honest thing you've been weighing for a while and say it in person to whoever needs to hear it. No long preamble and no apology in advance; keep your voice level, as if mentioning that it's raining."
+  },
+  "support": {
+   "zh": "坐得高一点，杂音就远了，事情的轮廓也清楚。画里那只抬起的手可以借来用：先示意停一停，问明白了，再请人往下说。",
+   "en": "From a little higher up, the noise is farther off and the outline is clear. The raised hand in the card is worth borrowing: signal a pause, get the facts straight, then ask them to go on."
+  },
+  "hidden": {
+   "zh": "你以为自己只是在客观分析，底下可能还藏着一点在乎，也许是在乎某个人，也许是在乎自己有没有被公平对待。看得那么细，兴许就为了这个。",
+   "en": "You think of this as detached analysis, but there may be some caring underneath, perhaps about a person, perhaps about whether you've been treated fairly. That could be why you look so closely."
+  },
+  "conscious": {
+   "zh": "你想把来往理得清爽一些：答应的就做到，做不到的当面说，别拿客气话垫着。这个标准你先用在自己身上，也希望别人照着来。",
+   "en": "You want dealings with people to be clean: what's promised gets done, what can't be done is said face to face, with no padding of polite phrases. You hold yourself to that first, and hope others might do the same."
+  },
+  "self": {
+   "zh": "被人替你做主，你会立刻退开一步。你看重自己讲道理、靠得住，也希望别人别因此就忘了，你偶尔也想被惦记一下。",
+   "en": "When someone decides for you, you step back at once. You value being sensible and dependable, and you'd like people not to forget, on that account, that now and then you want a little looking after too."
+  },
+  "other": {
+   "zh": "你看到的是一个说话直接、边界分明的人，一手握着剑，另一只手是张开的。在你眼里，对方不好糊弄，但愿意听你把话讲清楚。",
+   "en": "You see someone direct, with clear boundaries: one hand on the sword, the other held open. To you they seem hard to fool, yet willing to hear you out."
+  },
+  "bond": {
+   "zh": "你们各有一块自己的地方，各忙各的也不用报备。正因为这样，在你看来，靠近的时候是真想靠近，没有客套的成分。",
+   "en": "Each of you keeps some ground of your own and can go about the day without reporting in. So when you do come close, as you see it, it's because you want to, never out of politeness."
+  },
+  "environment": {
+   "zh": "周围的人讲究事实，问你要的是理由和依据，客套话不太管用。在这样的地方你可以说得干脆，也会被人同样干脆地追问。",
+   "en": "The people around you care about facts; they ask for reasons and evidence, and pleasantries don't get far. You can be blunt here, and you can expect equally blunt questions back."
+  },
+  "hopes": {
+   "zh": "话说得这么直，你不怕人不高兴，怕的是人家从此只拿客气话回你。你一直想遇到这样一个人，听完不躲，也肯照样直直地说回来。",
+   "en": "Speaking this plainly, you don't mind annoying people; you mind their answering you with nothing but politeness ever after. You've long wanted to meet someone who doesn't flinch and is just as plain in return."
+  },
+  "option": {
+   "zh": "拿主意不用先看谁的脸色，话说出口，多半也不再绕弯。来往的人或许少了几个，留下的那几个，彼此都用不着客套。",
+   "en": "You wouldn't have to read anyone's face before deciding, and your words would likely take the straight road. There might be fewer people around, and with those who remain, no need for ceremony on either side."
+  },
+  "factor": {
+   "zh": "这个决定要你说出多少次「不行」，又是对谁说，都在它的价钱里。你说得出口，不等于每次说都不费力。",
+   "en": "How many times this decision would have you say no, and to whom, is all part of its price. Being able to say it doesn't mean that it costs you nothing each time."
+  },
+  "gain": {
+   "zh": "清静也许会替你做很多事。没有人在旁边催着表态，你可能看得更准，要紧关头，还能用一句实话替身边的人挡掉麻烦。",
+   "en": "Quiet might do a lot of the work for you. With nobody beside you pressing for a verdict, you could see more accurately, and when it counts, one honest sentence may spare someone close to you some trouble."
+  },
+  "cost": {
+   "zh": "话说得清楚，有些场面就维持不住了。你可能得接受一部分人觉得你不好亲近，也得习惯在别人热闹的时候独自拿主意。",
+   "en": "Once things are said clearly, some pleasant appearances can't be kept up. You may have to accept that certain people find you hard to approach, and get used to deciding alone while others are out having fun."
+  },
+  "common": {
+   "zh": "各有各的主意，各有各的一扇门，你们也许都觉得这样才舒服。进门先敲，不方便就直说，两个人的亲近，是隔着这点距离长出来的。",
+   "en": "Separate opinions and a door each: you may both find that the comfortable way. You knock before entering and say so when it isn't convenient, and the closeness between you has grown across that small distance."
+  },
+  "conflict": {
+   "zh": "两个人都有主见，争起来像在核对证词，谁说过什么、哪天说的，一条条摆出来。道理越理越清，谁心里难过却始终没人提。",
+   "en": "You both have firm views, and an argument turns into checking testimony: who said what, and on which day. The logic gets cleaner and cleaner while nobody mentions being hurt."
+  },
+  "communication": {
+   "zh": "把「你总是」换成具体的那一次：哪天，哪件事，当时怎么样。说得准，话就不必说得重，对方也清楚该从哪里改起。",
+   "en": "Swap “you always” for the particular time you mean: which day, what happened, how it went. When you're precise you needn't be harsh, and the other person can see where to start putting it right."
+  },
+  "body": {
+   "zh": "你的身体喜欢干脆的节奏：该吃饭就吃饭，该出门就出门，中间少些拖拉。天气好的时候开窗透透气，脑子也会跟着清爽。",
+   "en": "Your body likes a brisk rhythm: eat when it's time to eat, go out when it's time to go out, with little dawdling in between. On a fine day open a window, and your head may clear along with the room."
+  },
+  "mind": {
+   "zh": "你在脑子里做归类：哪些确定，哪些是推测，哪些只是别人的情绪。清单越列越细，有一条你反复跳过，因为它没法用道理说完。",
+   "en": "Your mind is busy sorting: what's certain, what's a guess, what's merely someone else's mood. The list grows finer, and there's one item you keep skipping because reasoning can't finish it."
+  },
+  "spirit": {
+   "zh": "诚实在你这里近乎一种信念。读到一句说得准确的话，或者看见有人在难堪的场合讲了真话，你会觉得这个世界还是站得住的。",
+   "en": "For you, honesty comes close to a creed. A sentence that gets something exactly right, or a person telling the truth in an awkward room, makes the world feel solid to you."
+  },
+  "persona": {
+   "zh": "你把分寸穿得像一件剪裁很准的外套，不多一寸，也不少一寸。夸人只夸一句，拒绝也只用一句，剩下的时间，你宁可用来听。",
+   "en": "You wear your sense of measure like a well-cut coat, not an inch too much or too little. You praise in one sentence and refuse in one sentence, and would sooner spend the rest of the time listening."
+  },
+  "shadow": {
+   "zh": "什么都自己来，有时也许是不想让人看见，你也有需要的时候。有人伸手帮忙，你可能先注意到的，是人家哪里做得不对。",
+   "en": "Doing everything yourself may sometimes be a way of not letting anyone see that you need things too. When someone lends a hand, the first thing you notice might be what they're doing wrong."
+  },
+  "whole": {
+   "zh": "你回绝人时很稳，回家路上又会琢磨，刚才那句或许可以说得轻一点。琢磨过的「不」比随口的「好」靠得住，也更像你。",
+   "en": "You're steady when you turn someone down, and on the way home you wonder whether it could have been said more gently. A “no” that's been thought over is worth more than an easy “yes”, and it's more like you."
+  },
+  "origin": {
+   "zh": "底下也许有一句当面说清的话，不太客气，也没有含糊。后来的信任是从那里长起来的：你说行就是行，说不行，也不是在赌气。",
+   "en": "Underneath there may be something said plainly, face to face, not very politely and without any blur. The trust grew from there: when you say yes it means yes, and when you say no, it isn't out of pique."
+  },
+  "disturbance": {
+   "zh": "可能有个一直没对上的细节，忽然被你看懂了。知道以后，原先客客气气的相处也许会有点不自在，得花些时间重新找分寸。",
+   "en": "A detail that had never quite fitted may suddenly have made sense to you. Knowing it, you might find the old courteous footing a little awkward, and it could take time to judge the right distance again."
+  },
+  "gravity": {
+   "zh": "说得清楚的人、讲得通的道理，对你最有吸引力。人多嘴杂的场合你待不长，绕来绕去，总会坐到那个肯说实话的人旁边。",
+   "en": "People who speak clearly and arguments that hold up are what attract you most. You don't last long where everyone talks at once, and by some route or other you end up beside whoever is willing to be honest."
+  },
+  "resources": {
+   "zh": "你最值钱的是判断力，和说「不」的底气。花钱上你也偏爱少而好，一把用得住的椅子，胜过一屋子凑合的东西。",
+   "en": "Your most valuable assets are your judgement and the confidence to say no. You spend the same way, preferring few and good: one chair that lasts over a roomful of things that merely do."
+  },
+  "roots": {
+   "zh": "让你安心的家，也许留着一点距离：一个人待着不算冷落，话说得直也不伤和气。这样的地方不热闹，却很耐久。",
+   "en": "The home that settles you may be one with a little distance in it, where being left alone isn't a slight and blunt words do no harm. It isn't a lively sort of place, but it lasts."
+  },
+  "joy": {
+   "zh": "你的快乐带点锋利：一场旗鼓相当的辩论，一句接得漂亮的玩笑，一篇改到没有废字的文章。跟得上你思路的人，最容易让你动心。",
+   "en": "Your pleasures have an edge: an evenly matched debate, a neatly returned joke, a page edited down to no wasted words. The people who can keep pace with your mind are the ones who charm you."
+  },
+  "daily": {
+   "zh": "你做事是先删后做：用不上的先拿掉，含糊的话当场问清楚，剩下的一件件办完。有人嫌你太利落，可到了傍晚，你的单子确实是空的。",
+   "en": "You pare things down before you begin: take out what isn't needed, clear up anything vague on the spot, then finish what's left one by one. Some find you too brisk, but by evening your list really is empty."
+  },
+  "shared": {
+   "zh": "你亲近人的方式是说真话，好听的、不好听的都照实讲。有人一开始会被刺一下，时间长了，也许才明白，你说「挺好」就是真的挺好。",
+   "en": "Your way of being close is to tell the truth, welcome or not. It may prick people at first; in time they might see that when you say something is good, you really mean it."
+  },
+  "horizons": {
+   "zh": "历史、法律、别人的回忆录，你读的时候总在问：换了自己坐在那个位子上，会不会判得更公道。越往下读，你越不急着下结论。",
+   "en": "History, law, other people's memoirs: as you read, you keep asking whether you'd have judged more fairly in that seat. The further you read, the less you hurry to a conclusion."
+  },
+  "calling": {
+   "zh": "你愿意做那个说「这里不对」的人，哪怕全场都在点头。编辑、审稿、替人把关，靠的是眼力，也靠这份不怕冷场的胆子。",
+   "en": "You're willing to be the one who says “this isn't right” while the whole room is nodding. Editing, reviewing, checking other people's work: they take a good eye, and also the nerve to sit through an awkward silence."
+  },
+  "community": {
+   "zh": "凑数的热闹你大概不太爱去，来往的人少一些不要紧，只要听得进真话。对将来你也不靠许愿，更像列一张单子，隔一阵划掉几条不再想要的。",
+   "en": "You probably don't care for company that only fills the room, and don't mind having fewer people around if they can hear the truth. You don't wish for the future so much as keep a list, crossing off now and then what you no longer want."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些话出口时带了刺，也许比你的本意重。留意自己回话的速度，答得又快又漂亮的那句，里头往往掺着一点旧账。",
+   "en": "Some of what you say comes out with thorns, perhaps sharper than you meant. Notice how fast you reply; the quick, brilliant answer often has an old grievance mixed in."
+  },
+  "past": {
+   "zh": "有一阵子，你把自己守得很紧，别人的好意也要先验一验真假。那时候大概有它的道理，这习惯也一路跟到了现在，留多少，由你慢慢定。",
+   "en": "For a time you kept yourself closely guarded and tested even kindness to see if it was real. There were probably good reasons then. The habit has come with you this far; how much of it to keep is yours to decide, slowly."
+  },
+  "present": {
+   "zh": "你和周围隔着一段距离，话少，回得也短。你知道自己在防着什么，可能没注意到的是，几个没有恶意的人也一起被挡在了外面。",
+   "en": "You're keeping some distance from everyone, saying little and answering briefly. You know what you're guarding against; you may not have noticed that a few harmless people have been shut out too."
+  },
+  "future": {
+   "zh": "话可能还是少，语气也还硬，先变的也许是听的那一边：别人讲到难处时，你没有马上指出哪里不对。这样的停顿多几次，来往的温度或许就不同了。",
+   "en": "You may still say little, and say it stiffly; the listening could be what changes first. Someone tells you about a difficulty and you don't point out the flaw at once, and a few pauses like that might alter the temperature between you."
+  },
+  "obstacle": {
+   "zh": "旧日的失望可能还在替你做判断，它的小心不是没有来由。只是新的人、新的事刚到跟前，就已经按从前的样子定了性，后面的话便听不进去了。",
+   "en": "Old disappointment may still be doing your judging for you, and its caution didn't come from nowhere. But someone or something new has barely arrived before it's filed under what went before, and after that you stop listening."
+  },
+  "advice": {
+   "zh": "每指出一处不对，就也说出一处做得好的，要具体，也要是真的。先拿你最熟的那个人试一天，看看屋里的温度有没有变。",
+   "en": "For every fault you point out, name one thing done well, something specific and true. Try it for a day with the person you know best, and see whether the room gets any warmer."
+  },
+  "support": {
+   "zh": "从前吃过的亏，也许已经替你划好了几条线，哪些话听到一半就该留神，你有数。线以内的人，倒可以放心招呼进来。",
+   "en": "Past knocks may have drawn a few lines for you, and you know which kinds of talk call for care halfway through. The people inside those lines can be let in without worry."
+  },
+  "hidden": {
+   "zh": "你的话落到别人那里，也许比说出口时冷了几度。你觉得是简短，听的人可能当成不耐烦，便不太敢多问；两边都以为对方想清静，其实未必。",
+   "en": "Your words may arrive a few degrees colder than they left you. You mean to be brief; others could be hearing impatience, and hesitate to ask more. Each side may think the other wants to be left alone, which might not be so."
+  },
+  "conscious": {
+   "zh": "你打定主意不再让人占便宜，也不再轻易心软。规矩立得很明白：少解释，少欠人情，谁越界就跟谁疏远。",
+   "en": "You've made up your mind not to be taken advantage of again, nor to soften so easily. The rules are clear: explain less, owe no favours, and step back from anyone who crosses the line."
+  },
+  "self": {
+   "zh": "你觉得自己得先硬起来才安全，一示弱，就像有把柄落在别人手里。其实你需要的不复杂：有个人听你把话讲完，不反驳，也不急着劝。",
+   "en": "You feel you have to be hard to be safe, as if showing weakness handed someone a weapon. What you need is quite simple: a person who hears you to the end without arguing or rushing to advise."
+  },
+  "other": {
+   "zh": "在你看来，对方近来客气得有些生分，句句在理，就是没有一句闲话。你讲个笑话，等来的可能是一处更正，下一个就不太想讲了。",
+   "en": "To you, this person has seemed polite in a distant way lately, right in every sentence and never idly chatting. Tell a joke and you may get a correction, and then you don't much feel like telling the next one."
+  },
+  "bond": {
+   "zh": "你们说话越来越像互相打分，谁有一点不周到，马上就被记下。也许那些挑出来的毛病里藏着关心，可听的时候，先到的总是那根刺。",
+   "en": "Your conversations have begun to feel like marking each other's work, with every small lapse written down. There may be care inside the criticism, but it's always the sting that arrives first."
+  },
+  "environment": {
+   "zh": "你待的地方像在云海之上的高处，看得清楚，也有点冷。评语多，夸奖少，一点小错都会被拿出来说，人不自觉就把自己裹严实了。",
+   "en": "Where you are is like that high place above the clouds: the view is clear and the air is chilly. There's much criticism and little praise, every slip gets mentioned, and one wraps up tight without meaning to."
+  },
+  "hopes": {
+   "zh": "你怕自己越来越硬，硬到好话也不会好好说了。偶尔脱口夸了谁一句，你自己都会愣一下，过后想起来，倒有点高兴。",
+   "en": "You're afraid of growing so hard that you'll forget how to say a kind thing kindly. Now and then a compliment slips out and startles even you, and later, thinking back on it, you're rather pleased."
+  },
+  "option": {
+   "zh": "别人夸你一句，你可能先想对方图什么。这样过日子，吃亏的次数多半不多，只是门一直半掩着，来的人坐不久，你也歇不踏实。",
+   "en": "When someone pays you a compliment, you may first wonder what they're after. You probably wouldn't be taken in often, but with the door always half shut, guests might not stay long and you may not rest easily either."
+  },
+  "factor": {
+   "zh": "有些理由讲得很动情，有些只被淡淡提了一句。声音的轻重和事情的轻重未必一致，值得分开来量。",
+   "en": "Some of the reasons come with great feeling, and others get mentioned only in passing. How loudly a thing is said and how much it counts may not match, and they're worth weighing apart."
+  },
+  "gain": {
+   "zh": "你也许能把拖了很久的往来理出头绪：哪些值得留，哪些只是碍于情面。不用再陪着笑脸，可能会省下不少力气。",
+   "en": "You might finally sort out which ties are worth keeping and which have gone on only for the sake of appearances. Not having to smile along could save you a fair amount of strength."
+  },
+  "cost": {
+   "zh": "有些事你看得明白，可为了场面过得去，可能只好一直放在心里。表面的平静要靠你来维持，这份力气别人也许看不见。",
+   "en": "You may see certain things quite plainly and still have to keep them to yourself so that everyone can get along. The calm on the surface would be yours to hold up, and others might never notice the effort."
+  },
+  "common": {
+   "zh": "你们也许都把好话省着说，心里觉得很好，嘴上只给一句「还行」。这两个字有多重，两个人大概都听得懂，只是谁也没告诉过谁。",
+   "en": "You may both be sparing with praise: you think a thing is very good, and all you say is “not bad.” You probably both know how much those two words weigh, and neither has ever mentioned it to the other."
+  },
+  "conflict": {
+   "zh": "吵到后来，比的是谁的话更狠、更准，专挑最在意的地方下手。原本要谈的那件小事，早就没人记得了。",
+   "en": "Later in the quarrel it becomes a contest of who can aim better, each going for the spot that matters most. The small thing you'd meant to discuss has long been forgotten."
+  },
+  "communication": {
+   "zh": "把讽刺换成直说：想让人早点到，就讲几点，不用夸人家「真会挑时间」。话里少一根刺，意思反而到得快。",
+   "en": "Trade sarcasm for plain words: if you want someone there earlier, name the hour and leave out “what perfect timing.” With one barb fewer, the meaning gets there sooner."
+  },
+  "body": {
+   "zh": "你像是整天端坐着没放松过，躺下了脑子还在跟人争辩。热水、厚毯子、一个不用说话的晚上，都能让你软和一点。",
+   "en": "It's as if you've been sitting bolt upright all day, and even lying down you go on arguing with someone in your head. Hot water, a thick blanket and an evening without talking can all help you unbend."
+  },
+  "mind": {
+   "zh": "旁人说的话，你总先听出哪里不严密，心里已经回了一句更狠的。话没出口，劲却用掉了，剩下一股说不清冲着谁的气。",
+   "en": "When people talk, you hear the weak spot first and have a sharper reply ready in your mind. It never gets said, but the effort is spent, and what's left is an irritation that isn't clearly aimed at anyone."
+  },
+  "spirit": {
+   "zh": "你对漂亮话有点免疫，听见谁说得动情，先想找出破绽。挑得这么仔细，也许正因为你还在等，等一样经得起挑的东西。",
+   "en": "Fine words don't work on you much; when someone speaks with feeling, you look for the flaw first. Perhaps you're so careful because you're still waiting for something that can stand being picked over."
+  },
+  "persona": {
+   "zh": "你把丑话排得整整齐齐，放在桌面上，像一排竖起来的剑。留下的人都知道会碰到什么，走掉的那些，你也不去追。",
+   "en": "You lay out the hard truths in a neat row on the table, like a line of upright swords. Those who stay know what they'll be dealing with, and you don't go after the ones who leave."
+  },
+  "shadow": {
+   "zh": "说完一句刻薄话，你也许会在心里回放一遍，觉得挺准，也觉得有点凉。准的那部分你肯认，凉的那部分，你多半推给了天气。",
+   "en": "After a cutting remark, you may play it back and find it accurate, and a little cold. You'll take credit for the accuracy, and tend to blame the cold on the weather."
+  },
+  "whole": {
+   "zh": "答应过别人的小事，你会记很久，久到对方都忘了。金色荆棘旁边开着白玫瑰，路过的人碰到前一样，坐得久的才闻得到后一样。",
+   "en": "You remember a small promise long after the other person has forgotten it. White roses bloom beside the golden thorns: people passing by meet the first, and only those who sit a while notice the scent."
+  },
+  "origin": {
+   "zh": "这件事的底子，可能是一份分得很细的约定：各出多少，各管哪一段。清楚是清楚，人情味也许从一开始就放得少了些。",
+   "en": "This may rest on a very exact arrangement: who puts in how much, who looks after which part. It was clear enough, though perhaps not much warmth went into it at the start."
+  },
+  "disturbance": {
+   "zh": "你可能从别人口中，听到了一件原以为会直接告诉你的事。心里那点防备，也许就是从那时起重新竖起来的，看什么都多了一层疑问。",
+   "en": "You may have heard from someone else a thing you'd expected to be told directly. Perhaps that was when your guard went back up, and everything since has carried an extra question."
+  },
+  "gravity": {
+   "zh": "「别再欠谁的」这个念头，推着你往人少的地方走。能自己搬的不叫人，能不回的就不回，走到后来四周很清静，想找个人说句话，倒要往回走一段。",
+   "en": "The thought of never again owing anyone keeps steering you to where there are fewer people. You carry what you can alone and leave messages unanswered, until it's very quiet all round, and finding someone to talk to means walking back a little way."
+  },
+  "resources": {
+   "zh": "你把人情算得很清，不欠，也不借，麻烦确实少了。也许有些好东西一直想送人，却没有送出去，那里面可能有你真正看重的。",
+   "en": "You keep strict accounts of favours, never owing and never lending, and it does save trouble. There may be some good things you've long meant to give away and haven't, and what you truly value could be among them."
+  },
+  "roots": {
+   "zh": "让你安心的地方，也许得容得下你不讲道理的时候：生一场没来由的闷气，或者一整晚不想开口，也没有谁来追问。",
+   "en": "A place that sets you at ease may need room for you at your least reasonable: a sulk over nothing, or a whole evening of not wanting to speak, with nobody pressing you for reasons."
+  },
+  "joy": {
+   "zh": "你看什么都先看出毛病，电影的漏洞、画里的比例，乐趣就这么漏掉了。碰到一样能让你傻笑的东西，先别急着给它写评语。",
+   "en": "You see the faults first, the hole in the plot, the proportions in the drawing, and the fun leaks away. When something makes you grin like a fool, hold off on the review."
+  },
+  "daily": {
+   "zh": "你回的消息越来越短，字句越来越尖，一天下来事都办了，心里却不痛快。收到的人往往只记得语气，忘了你其实帮了忙。",
+   "en": "Your replies get shorter and their wording sharper, and at the end of the day it's all done and you're still out of sorts. People tend to remember the tone and forget that you helped."
+  },
+  "shared": {
+   "zh": "真要跟人交底时，你可能会把感受也当成证据来审：为什么难过，凭什么难过。亲近里有些东西，不必先说服你也可以成立。",
+   "en": "When it comes to opening up with someone, you may put feelings on the stand like evidence: why this sadness, on what grounds. In closeness, some things are allowed to be true before you've been convinced."
+  },
+  "horizons": {
+   "zh": "读得越多，你越容易用一句「不过如此」把一门学问打发掉。有些道理像峭壁上那些拱门，远看只是残石，走近了才知道通向哪里。",
+   "en": "The more you read, the easier it gets to dismiss a whole subject with “is that all.” Some ideas are like the arches on those cliffs: broken stone from afar, and only up close can you tell where they lead."
+  },
+  "calling": {
+   "zh": "你想让人记住的是看得准。只是心里有气的时候，评判一件事容易先看是谁做的，名声靠的那份公道，也许就打了折扣。",
+   "en": "You'd like to be known for seeing accurately. When you're annoyed, though, it's easy to look first at who did the work and only then at the work, and the fairness your name rests on may suffer a little."
+  },
+  "community": {
+   "zh": "大家聊得热闹的时候，你也许只在一旁看着，觉得话题没什么意思。可能是真的想退出，也可能是在等谁点名问问你的看法。",
+   "en": "While the others chat away you may just watch, finding the topic rather thin. Perhaps you really do want out, or perhaps you're waiting for someone to ask for you by name."
+  }
+ }
+}

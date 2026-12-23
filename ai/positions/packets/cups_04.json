@@ -1,0 +1,89 @@
+{
+ "id": "cups_04",
+ "name": {
+  "zh": "圣杯四",
+  "en": "FOUR OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "倦怠",
+   "冷淡",
+   "忽视的机会"
+  ],
+  "en": [
+   "Apathy",
+   "Contemplation",
+   "Missed offer"
+  ]
+ },
+ "upright": {
+  "zh": "面前摆着三只杯子你都提不起兴趣，旁边递来的第四只也没注意到。也许不是没有好东西，而是你需要先休息。",
+  "en": "Three cups before you and none appeal; you don't even notice the fourth being offered. Perhaps good things exist — you just need rest first."
+ },
+ "reversed": {
+  "zh": "从低落中走出来，重新对生活产生兴趣，开始接住新的机会。",
+  "en": "Coming out of a slump, curious again, ready to accept new chances."
+ },
+ "advice": {
+  "upright": {
+   "zh": "抬头看一眼旁边，也许有东西正递过来。",
+   "en": "Glance to the side — something may be being offered."
+  },
+  "reversed": {
+   "zh": "接住那只杯子，先尝一口再说。",
+   "en": "Take the cup and taste it before deciding."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "对现有关系有些倦怠，或对新的追求者提不起兴趣。",
+   "work": "工作缺乏动力，可能忽略了身边的新机会。"
+  },
+  "reversed": {
+   "love": "重新打开心扉，愿意再试一次。",
+   "work": "走出倦怠期，开始接新任务。"
+  }
+ },
+ "picture": {
+  "zh": "阳光穿过树叶的森林里，奶蛙背靠一棵长苔的大树坐在草地上，双臂抱在胸前，眼睛望向前方；面前草地上一排摆着三只银金圣杯，左侧一团白云里伸出一只发光的手，掌心托着第四只杯。背景是林中的哥特废墟和瀑布，前景有小溪、白百合，树上缠着黑玫瑰和金色荆棘藤。",
+  "en": "In a forest with sunlight streaming through the leaves, Naiwa sits on the grass leaning against a mossy great tree, arms folded across its chest, eyes looking ahead; three silver-gold cups stand in a row on the grass before it, and a glowing hand reaching from a white cloud at left holds a fourth cup on its palm. Gothic ruins and a waterfall stand in the forest behind, a brook and white lilies lie in front, and black roses with gold thorny vines climb the tree."
+ },
+ "symbols_zh": [
+  "奶蛙背靠大树坐在草地上，双腿向前伸，双臂抱在胸前；眼睛望向前方（朝观者），没有看向云中的手，嘴是一条平线",
+  "三只银金浮雕高脚杯在草地上排成一横排，杯口发着微光",
+  "左侧一团白云里伸出一只发金光的半透明手，掌心托着第四只圣杯",
+  "一棵长满青苔的粗大老树，树根盘在地上，枝叶伸满画面上方",
+  "树干上、右下和左下角有黑玫瑰，缠着金色荆棘藤；画面中部奶蛙左边的百合丛里也有两朵黑玫瑰",
+  "前景一条小溪从左侧流过石头，形成小水瀑",
+  "林中远处有一道瀑布",
+  "林中有几座爬满藤的哥特尖拱废墟",
+  "左下和右下开着白百合，草地上散着几片白花瓣",
+  "阳光从树叶间成束照下"
+ ],
+ "light": {
+  "zh": [
+   "内省",
+   "暂停"
+  ],
+  "en": [
+   "Introspection",
+   "Pausing"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "倦怠",
+   "视而不见"
+  ],
+  "en": [
+   "Weariness",
+   "Looking past what's offered"
+  ]
+ },
+ "states": {
+  "lack": "从不停下来问自己还想不想要，一样接一样地接住，直到发现手里全是不想要的。",
+  "balance": "对现成的东西提不起劲时，先坐下来歇一歇，弄清楚缺的到底是什么，再看新递来的。",
+  "excess": "抱着手臂坐得太久，什么都觉得没意思，连真正合适的机会递到身边也没抬眼。",
+  "blocked": "想停下来理一理，日程却不允许，只能带着倦意继续应付，心思早已不在这里。"
+ }
+}

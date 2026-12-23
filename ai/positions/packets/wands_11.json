@@ -1,0 +1,91 @@
+{
+ "id": "wands_11",
+ "name": {
+  "zh": "权杖侍从",
+  "en": "PAGE OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "好奇",
+   "探索",
+   "新消息"
+  ],
+  "en": [
+   "Curiosity",
+   "Exploration",
+   "Fresh news"
+  ]
+ },
+ "upright": {
+  "zh": "一个充满好奇心的开始。新的兴趣、新的消息或一次说走就走的冒险正在召唤你。",
+  "en": "A curious beginning. A new interest, fresh news, or a spontaneous adventure is calling."
+ },
+ "reversed": {
+  "zh": "三分钟热度，或者有想法却不敢迈出第一步。",
+  "en": "Enthusiasm that fizzles fast, or ideas without the nerve to take the first step."
+ },
+ "advice": {
+  "upright": {
+   "zh": "对感兴趣的东西，先玩起来再说。",
+   "en": "With what excites you, start playing before you plan."
+  },
+  "reversed": {
+   "zh": "挑一件事，坚持做到第七天。",
+   "en": "Pick one thing and keep at it until day seven."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段刚刚开始、充满新鲜感的暧昧。",
+   "work": "学新技能、尝试新方向，或收到令人兴奋的消息。"
+  },
+  "reversed": {
+   "love": "热情来得快去得快。",
+   "work": "计划太多却没一件坚持下去。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗炎热的沙漠废墟中，戴插着红白羽毛的深红小帽、披金叶刺绣深红短斗篷的奶蛙站在石阶上，双手握着一根缠着金藤、长出嫩叶的权杖，杖底拄地；左侧是哥特尖拱石柱和垂挂的红旗，远处是沙漠、山和拱形废墟，前景开着暗红玫瑰。",
+  "en": "In sunny, hot desert ruins, Naiwa in a dark red cap with a red-and-white feather and a short dark red cape embroidered with gold leaves stands on stone steps, holding with both hands a wand wrapped in a gold vine and sprouting new leaves, its foot on the ground; gothic pointed columns and a hanging red banner stand at left, desert, mountains and arched ruins in the distance, dark red roses in the foreground."
+ },
+ "symbols_zh": [
+  "一根扭曲的木权杖，缠着金色细藤，杖顶长着嫩绿叶子和一个小芽苞，杖身中下段也冒出几片小叶，杖底拄在石阶上",
+  "奶蛙站在石阶上，一只手高举握住杖的上部，另一只手在腰前握住杖身",
+  "眼睛大致望向前方略偏右，嘴是一条平线，看不出在端详叶子",
+  "一顶深红色小圆帽，帽檐有金色纹饰，前面一颗红宝石扣着一根红白相间的大羽毛",
+  "深红天鹅绒短斗篷，绣满金色叶子藤蔓，胸前一枚镶红宝石的金扣，下垂两条金流苏",
+  "远处是金黄色沙漠和红褐色山峦，蓝天白云",
+  "沙漠里散落着几段石拱废墟和残柱",
+  "左侧和头顶是雕花的哥特尖拱石柱廊",
+  "左上方垂挂着一面带金色花纹的深红长旗，下端破碎",
+  "左侧石柱上缠着带刺藤蔓，左右前景开着暗红近黑的玫瑰",
+  "奶蛙脚下是破旧的石阶和石块",
+  "右下石墙边有几丛干枯带刺的灌木"
+ ],
+ "light": {
+  "zh": [
+   "好奇",
+   "热忱"
+  ],
+  "en": [
+   "Curiosity",
+   "Eagerness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "三分钟热度",
+   "浮躁"
+  ],
+  "en": [
+   "Fizzling out",
+   "Scatteredness"
+  ]
+ },
+ "states": {
+  "lack": "对什么都提不起兴趣，新消息刷过去就算了，总觉得没必要亲自去试一次。",
+  "balance": "遇到有意思的东西就去试一下，边学边问，不急着证明自己已经懂了。",
+  "excess": "新鲜劲一过就换下一个，收藏了一堆入门教程，没有一样学到第二步。",
+  "blocked": "很想去看看，却被预算、时间或身边人的不放心拦住，只能隔着石柱望向沙漠。"
+ }
+}

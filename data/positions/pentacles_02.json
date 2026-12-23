@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_02",
+ "up": {
+  "message": {
+   "zh": "留意手上同时转着的那几件事里，哪一件你看得最少。忙得顺手的时候，最容易漏掉的往往是不出声的那一头。",
+   "en": "Of the several things you're keeping in motion, notice which one you glance at least. When busyness is going smoothly, the quiet one is the easiest to miss."
+  },
+  "past": {
+   "zh": "你也许有过一段两头都要顾的日子，时间掰成几块用，饭常在路上吃。有时真觉得累，也有些时候脚下踩着了点，一步接一步就过来了。",
+   "en": "You may have spent a while looking after two sides at once, splitting your hours and eating on the way. At times it was truly tiring, and at others your feet found the beat and one step simply led to the next."
+  },
+  "present": {
+   "zh": "两件事都在你手上，今天这边重一点，明天那边重一点，你边走边调，还应付得来。只是像画里那样单脚站着，站久了，也会想把另一只脚放下来。",
+   "en": "Two things are in your hands, and you adjust as you go, leaning to one side and then the other. You're coping. Still, standing on one foot like the figure in the card, you may begin to want the other one down."
+  },
+  "future": {
+   "zh": "照这个节奏走下去，你或许会越来越懂得分轻重，忙碌慢慢变成一种熟练。事情未必变少，哪几件要一直留在手上，还可以边走边定。",
+   "en": "At this rhythm you may get better at telling what can wait, and being busy could slowly turn into being practised. There might not be fewer things to do, but which ones stay in your hands is still open."
+  },
+  "obstacle": {
+   "zh": "正因为你样样应付得来，该在哪一头多放点分量，就一直没有定。每件事都在动，每件又都停在半路。",
+   "en": "Because you can manage it all, the question of where to put more weight keeps going unanswered. Everything is in motion, and everything is stuck halfway."
+  },
+  "advice": {
+   "zh": "给手上的两头定一个固定的换手点，比如午饭，或者每天那趟车。没到这个点，另一头只要不是急事，响了也先不转身。",
+   "en": "Give the two things you're juggling a fixed point for changing over, such as lunch or your usual train. Until you get there, unless it's urgent, let the other one ring and don't turn round."
+  },
+  "support": {
+   "zh": "两头的事你都还接得住，说明节奏还在。照着它走：哪一枚落得近就先接哪一枚，中间那一拍空档，正好喘一口气。",
+   "en": "You're still catching both sides, so the rhythm is there. Go by it: take whichever coin is falling nearer first, and use the empty beat in between to breathe."
+  },
+  "hidden": {
+   "zh": "两件事之间，也许有一条你还没看见的线，像画里那条绕过两枚星币的丝带。这边练熟的手法，那边可能正用得上，它们未必是在抢你的时间。",
+   "en": "There may be a thread between the two that you haven't seen, like the ribbon looping round both coins in the card. A knack picked up on one side could be just what the other needs, so they might not be competing for your time."
+  },
+  "conscious": {
+   "zh": "两边你都要，哪一边都不想放掉。眼下你在琢磨的，是怎么让它们同时转下去：先后、时间、花费，一样样都在试着排。",
+   "en": "You want both sides and don't mean to let go of either. What you're working on now is how to keep them turning together, trying out the order, the hours and the costs one by one."
+  },
+  "self": {
+   "zh": "日程一排死，你就浑身不自在；说个大概，留点机动，你才玩得转。你喜欢自己随时能改主意，也希望身边的人别把这当成不上心。",
+   "en": "A schedule fixed to the minute makes you restless; give you a rough plan and some slack, and you keep it all in the air. You like being able to change course, and you'd rather people didn't take that for not caring."
+  },
+  "other": {
+   "zh": "在你眼里，对方手里好几件事，却忙得不狼狈，说起话来还是轻轻松松。轮到和你有关的事，你感觉这人也愿意匀出工夫，把别的往旁边挪一挪。",
+   "en": "This person has several things on the go, yet in your eyes carries them without fluster and still talks lightly. When something concerns you, you sense a willingness to make time and move other things aside."
+  },
+  "bond": {
+   "zh": "两个人在各自的忙碌里找空当见面，这周你挪一挪，下周换对方挪。轻松是因为有来有往，只是见面的时间总要现凑。",
+   "en": "The two of you meet in the gaps of busy lives; one week you shift your plans, the next week it's their turn. It's easy because the giving goes both ways, though the time always has to be scraped together."
+  },
+  "environment": {
+   "zh": "外头的事一阵接一阵，像石栏外那片翻着大浪的海：这边刚问完，那边又来找你。你站的地方还算稳，只是很难图个清静。",
+   "en": "Things keep rolling in around you like the big waves beyond the terrace: one person has barely finished asking when the next one turns up. Where you stand is fairly steady, just seldom quiet."
+  },
+  "hopes": {
+   "zh": "累一点你不怕，怕的是哪天手一慢，掉了一样，过了好久才想起来。你盼的是每一样都要紧，每一样也都接得住。",
+   "en": "Being tired doesn't scare you. What does is being a beat too slow one day, dropping something, and not noticing for weeks. You'd like every one of them to matter, and to catch every one."
+  },
+  "option": {
+   "zh": "上午这一样，下午那一样，中间还插进来一通电话，一天可能就这样轮着转。你也许忙得挺有滋味，像踩着拍子，前提是受得了没有整块的时间。",
+   "en": "One thing in the morning, another in the afternoon, a phone call wedged between: your days might go round like that. You may enjoy it, as if keeping to a beat, provided you can live without long unbroken hours."
+  },
+  "factor": {
+   "zh": "这个决定会把你的心思分成几份，值得先想一想。在几件事之间来回切换，每换一次都要重新找回状态，这份工夫很少有人记账，花掉的可是实打实的。",
+   "en": "Consider how many ways this decision would split your attention. Every switch from one thing to another means finding your place again, and that effort is real even though hardly anyone writes it down."
+  },
+  "gain": {
+   "zh": "两枚星币都还在空中，哪一枚都不用急着放。这样来回一阵，你也许会摸出自己的节拍，也可能看清，究竟哪一头让你更愿意伸手去接。",
+   "en": "With both coins still in the air, neither has to be dropped yet. After some back and forth you might find your own rhythm, and you could also notice which of the two you're gladder to reach for."
+  },
+  "cost": {
+   "zh": "两头兼顾，每一头可能都只分到半个你。专心做完一件事的那种痛快会少一些，朋友约你，也常常要等你先翻日程。",
+   "en": "With two sides to look after, each may get only half of you. The satisfaction of giving one thing your full attention comes less often, and friends may have to wait while you check your calendar."
+  },
+  "common": {
+   "zh": "你们好像都不爱苦着脸做事，再忙也能说句笑话。哪一头重了，就有人过去搭把手，分担这件事，在你们中间大概不用讲太多。",
+   "en": "Neither of you seems to like working with a long face; however busy it gets, there's room for a joke. When one side grows heavy, someone goes over to help, and that probably takes little discussion."
+  },
+  "conflict": {
+   "zh": "同一笔余钱，同一个周末，想放进去的东西总比装得下的多。先顾正事还是先去玩，两种打算都说得通，磨人的是每回都得重新商量谁先落地。",
+   "en": "The same spare cash, the same weekend, and always more to put into them than they can hold. Seeing to business first or having fun first both make sense; the wearing part is having to work out all over again which lands first."
+  },
+  "communication": {
+   "zh": "忙的时候，话容易只回一半。先说一声「看到了，晚上细讲」，比拖着不回要好；到了晚上，就真的坐下来讲完。",
+   "en": "When you're busy, replies tend to come out half finished. A quick “Saw this, more tonight” is better than silence, as long as you do sit down that night and finish the thought."
+  },
+  "body": {
+   "zh": "你的精神靠节奏撑着，忙而有序时反倒轻快。吃饭和睡觉也是拍子的一部分，到点放下手上的活，后半天脚步就轻；漏掉一拍，身上最先知道。",
+   "en": "Rhythm keeps you going, and you feel lighter when busy days have some order. Meals and sleep are beats in it too. Put your work down when they come round and the rest of the day goes easier; skip one, and your body is the first to know."
+  },
+  "mind": {
+   "zh": "两件事在你脑子里轮流起落，这件抛上去，才顾得上接那件。哪天该交活，哪天有空当，你算得很准，连路上那二十分钟也派好了用场。",
+   "en": "Two matters rise and fall by turns in your head: one goes up, and only then can you catch the other. You're exact about what's due when and where the gaps are, and even twenty minutes in transit has been given a use."
+  },
+  "spirit": {
+   "zh": "日子晃得厉害时，你还想保住一点轻快。画里的海翻着大浪，露台上照样有人踢起一条腿，像在跳舞，你向往的大概就是这份兴致。",
+   "en": "When life is rocking hard, you still want to keep a light step. In the card the sea is rough, and on the terrace someone kicks up a leg as if dancing; that spirit is probably what you're drawn to."
+  },
+  "persona": {
+   "zh": "你走路都像在接东西，左手一件，右手一件，嘴里还哼着歌。有人递来第三件，你就抬抬腿，看看能不能用膝盖顶一会儿。",
+   "en": "You even walk as if you were juggling, one thing in each hand and a tune on your lips. When someone hands you a third, you lift a leg to see if your knee can hold it for a while."
+  },
+  "shadow": {
+   "zh": "有些平衡，也许是拆东墙补西墙撑出来的：这边借一点时间，那边挪一点钱。别人夸你能干时，你多半笑笑，没提后头那几个还没补上的洞。",
+   "en": "Some of this balance may come from borrowing here to cover there, a little time from one side, a little money from another. When people call you capable, you probably smile and leave out the gaps still waiting to be filled."
+  },
+  "whole": {
+   "zh": "你是那种煮着汤还能回电话的人，偶尔汤溢出来，你一边擦一边接着讲。这副手忙脚乱又乐在其中的样子，已经很完整了。",
+   "en": "You're someone who can take a call while the soup is on. Now and then it boils over, and you wipe it up without losing your thread. Flustered and enjoying it: that's already the whole picture."
+  },
+  "origin": {
+   "zh": "事情开始的时候，你大概正忙着过自己的日子，它是在空档里一点点长起来的。没有隆重的开场，底下垫着的是一份轻松：能做就多做一点，累了就歇一歇。",
+   "en": "When this began you were probably busy with your own life, and it grew little by little in the gaps. There was no grand opening. What lies underneath is a certain lightness: do more when you can, rest when you're tired."
+  },
+  "disturbance": {
+   "zh": "两样来回抛着正顺手，也许忽然飞进来第三样。它可能是一个临时的会，也可能是重得多的事，节奏一下子断了，眼睛要花些时间才跟得上。",
+   "en": "Two things were going round nicely, and then perhaps a third flew in. It could be a last-minute meeting or something far heavier; either way the rhythm broke, and it takes a while for your eyes to keep up again."
+  },
+  "gravity": {
+   "zh": "忙归忙，要你把哪一样停掉，你也许又舍不得。总有那么一两样，给你一点别处没有的高兴，你就在它们中间来回走，像跟着几支不同的曲子。",
+   "en": "Busy as you are, you might not want to stop any of it. One or two of these things give you a small pleasure you don't get elsewhere, so you go back and forth among them as if following several different tunes."
+  },
+  "resources": {
+   "zh": "钱进来又出去，你心里大致有本账，哪边先给，哪边可以晚几天，眼下大概还排得开。偶尔把几处摊在一起看一眼，会比全记在脑子里踏实。",
+   "en": "Money comes in and goes out, and you keep a rough account of what to pay first and what can wait; for now you can probably make it fit. Laying it all side by side now and then may feel steadier than carrying it in your head."
+  },
+  "roots": {
+   "zh": "让你安下心来的地方，不必样样整齐，能换着节奏过就好：忙的日子随便煮碗面，闲下来再慢慢包一顿饺子。一个人也好，几个人也好，合得上自己的拍子就算安稳。",
+   "en": "The place that settles you needn't be tidy in every way, so long as its pace can change: a quick bowl of noodles on busy days, an unhurried batch of dumplings on free ones. Alone or with others, a beat that suits you is steady enough."
+  },
+  "joy": {
+   "zh": "你喜欢玩法多一点：跳舞、抛球、一样学到一半又去试另一样。不必样样精通，换着玩的那种新鲜，本来就是你的乐趣。",
+   "en": "You like variety in your fun: dancing, juggling, leaving one thing half learned to try another. You needn't master any of it, since the freshness of changing over is a pleasure in its own right."
+  },
+  "daily": {
+   "zh": "你一天里要换好几顶帽子，上午一摊，下午一摊，中间还插着零碎的消息。换得顺的时候有点像跳舞，只是偶尔会对着这边的人，说出那边的话。",
+   "en": "You wear several hats in a day, one lot of work in the morning, another in the afternoon, with stray messages in between. When the changes go well it's a bit like dancing, though now and then you tell one lot of people something meant for the other."
+  },
+  "shared": {
+   "zh": "和人共用的钱和时间，值得常常拿出来一起看一眼，这个月谁宽裕，谁就多担一点。这样来回调整着，亲近也更经得起变化。",
+   "en": "Shared money and time are worth looking at together often, with whoever has more to spare that month taking on a bit more. With that kind of give and take, closeness isn't so easily shaken by change."
+  },
+  "horizons": {
+   "zh": "你边走边弄懂道理，书上读来的和自己试出来的，两样都算数。那两艘在浪里起伏的帆船很合你的心思：不必等风平浪静，才去看看别处。",
+   "en": "You come to understand things on the move, and what you've read counts alongside what you've tried for yourself. The two ships riding the waves suit you: you don't need a calm sea before going to look at somewhere else."
+  },
+  "calling": {
+   "zh": "你的事业不太像一条直线，更像两条路并着走，也许一条养活自己，一条是心头好。你想成为的，是能把不同本事接到一起用的人。",
+   "en": "Your working life looks less like one straight line than two roads side by side, perhaps one that pays the bills and one you love. You'd like to be someone who can put different skills to use together."
+  },
+  "community": {
+   "zh": "你也许不只属于一个圈子，在这边聊的和在那边聊的完全不同。哪怕眼下来往不多，你大概也盼着，不同地方认识的人有一天能坐到一起。",
+   "en": "You may not belong to just one circle, and what you talk about here is nothing like what you talk about there. Even if you aren't seeing many people now, you'd probably like those you've met in different places to sit down together someday."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "出门又折回来拿东西，同一件事问了两遍：这类小岔子若接连冒出来，值得留意。它们也许在说，手上的东西已经超过接得住的数目。",
+   "en": "Going back for something you left behind, asking the same question twice: if small slips like these keep turning up, take note. They may be saying there's more in your hands than you can catch."
+  },
+  "past": {
+   "zh": "有一段日子，你同时应付的事太多，常常是哪头叫得响就先顾哪头。不出声的那几头只好一直等着，里头也许就有你自己。",
+   "en": "For a time you had too much to deal with, and whichever side shouted loudest got seen to first. The ones that made no noise had to go on waiting, and you may have been among them."
+  },
+  "present": {
+   "zh": "要接的东西比手多，补上这头，那头又漏了。按这个数目，换谁来都得掉几样，未必是你动作不够快。",
+   "en": "There are more things to catch than you have hands, and as soon as one side is patched the other starts to leak. With this many, anyone would drop a few, so it may not be that you're too slow."
+  },
+  "future": {
+   "zh": "如果一样都不减，往后可能是最急的那件事在替你安排日子。主动放下一件，节奏也许就能慢慢找回来，放哪件还由你挑。",
+   "en": "If nothing comes off the list, the most urgent item may end up running your days. Set one thing down by choice, and the rhythm could slowly return; which one is still yours to pick."
+  },
+  "obstacle": {
+   "zh": "有些事停不下来，另一些也许是你把「停下」当成了失败，才一直留着。手一直没空出来，真正要紧的事来了，也只能用两根手指去接。",
+   "en": "Some things can't be stopped; others you may be keeping only because stopping feels like failure. Your hands are never free, and when something that matters comes along, you can only reach for it with two fingers."
+  },
+  "advice": {
+   "zh": "挑一件等得起的事，明确告诉相关的人：这周先不做，下周三再说。说出口才算放下，只在心里放下的，还会占着地方。",
+   "en": "Choose one thing that can safely wait and tell the people involved plainly that it's off this week and you'll come back to it next Wednesday. Saying it aloud is what sets it down; otherwise it goes on taking up room."
+  },
+  "support": {
+   "zh": "乱归乱，你一直没有撒手不管，这股肯接的劲还在。你也最清楚哪几处常漏，要是有人来搭手，一句话就能说明白该从哪儿帮起。",
+   "en": "Muddle or not, you haven't walked away, and that readiness to catch things is still there. You also know best where the leaks are, so if someone offers a hand, you can tell them in a sentence where to start."
+  },
+  "hidden": {
+   "zh": "总有一头漏，也许是因为交接的地方没人看着：这边收尾、那边开头，中间那半个钟头，可能从来没算进日程里。",
+   "en": "If something always slips, it may be the handover that nobody is watching: the half hour between wrapping up one thing and starting the other, which might never have been put in the schedule."
+  },
+  "conscious": {
+   "zh": "你想喘口气，让日子重新有个准点：几点吃饭，几点收工，哪天是空着的。账目也想理一理，别再拆了这头去补那头。",
+   "en": "You want a breather, and days that keep regular hours again: when to eat, when to stop work, which day is free. You'd like to sort out the accounts too, and stop taking from one side to patch the other."
+  },
+  "self": {
+   "zh": "你觉得自己像个临时救火的，哪里冒烟往哪里跑，做了很多，没有一件让自己满意。能少管一处，哪怕只是一天，你都会觉得赚到了。",
+   "en": "You feel like a stand-in firefighter, running wherever there's smoke; you've done a great deal and are pleased with none of it. One place fewer to look after, even for a single day, would feel like a win."
+  },
+  "other": {
+   "zh": "最近的对方在你眼里有些手忙脚乱，约好的时间常常记混。你本来有点生气，看见那副顾得了头顾不了尾的样子，又不太气得起来。",
+   "en": "What you see is someone all in a scramble lately, who keeps mixing up the times you've agreed. You start out annoyed, then you see them catching one thing while dropping another, and it's hard to stay cross."
+  },
+  "bond": {
+   "zh": "你们被各自的事推着走，见了面也在回消息，聊的多半是谁去取东西、谁来交钱。这段关系像写在单子的最末一行，每天都轮不到它。",
+   "en": "You're both being pushed along by separate demands. Even together you're answering messages, and the talk is mostly about who picks up what and who pays. The two of you are like the last line on the list, the one no day quite gets to."
+  },
+  "environment": {
+   "zh": "身边的人都觉得自己那件最急，同时伸手来要。没有人看得到你全部的单子，也许还当你有空。",
+   "en": "Everyone around you thinks their own matter is the most urgent, and they all ask at once. Nobody can see your whole list, and they may assume you still have time."
+  },
+  "hopes": {
+   "zh": "把钱和时间一笔笔摊开来看，你一直想做，也一直躲着。摊开了才好重新安排，可也可能当场看见，缺口比心里估的要大。",
+   "en": "Laying out your money and hours line by line is something you keep meaning to do and keep avoiding. Only then could you rearrange things, and that's also when you might see that the gap is wider than you'd guessed."
+  },
+  "option": {
+   "zh": "像手里已经接着两样，又有第三样抛过来。哪天要是没有一边赶这头、一边替那头道歉，可能就算是清闲的一天了。",
+   "en": "It could be like having two things in the air when somebody throws you a third. Any day you aren't rushing one job while apologising for another might count as a quiet one."
+  },
+  "factor": {
+   "zh": "把手上已有的事先数一遍，再看这个决定会占掉多少。同一个钟头只能用一次，道理很朴素，做决定时常常被忘记。",
+   "en": "Count what you're already carrying, then look at how much this decision would take. An hour can only be spent once, a plain fact that's easily forgotten when choosing."
+  },
+  "gain": {
+   "zh": "乱里头也可能冒出新东西：几件事撞在一起，原本不相干的人和办法接上了头。日子未必整齐，路子或许会比原先宽一些。",
+   "en": "Something new could come out of the muddle: when several things collide, people and methods that had nothing to do with each other may connect. Life might not be tidy here, but you could end up with more ways of doing things."
+  },
+  "cost": {
+   "zh": "顾此失彼可能会成为常态：忘了回的消息，过了期的账单，临时取消的约会。补这些小窟窿，也要花钱、花时间、花人情。",
+   "en": "Losing track of one thing while minding another may become routine: messages unanswered, bills overdue, dates cancelled late. Mending these small holes takes money, time and goodwill too."
+  },
+  "common": {
+   "zh": "冰箱上的便条，回到一半的消息，热了两遍的饭，你们过的也许是同一种日子。乱是乱，也有默契，一个漏掉的，另一个常常正好想起来。",
+   "en": "Notes on the fridge, half-answered messages, dinner reheated twice: you may be living much the same sort of days. It's a muddle with some teamwork in it, since what one forgets the other often happens to remember."
+  },
+  "conflict": {
+   "zh": "忙乱里漏掉的事，总要有人来认。没取的包裹，过了期的票，「不是你去吗」撞上「以为你会去」，火气其实是冲着那张排不开的日程来的。",
+   "en": "Whatever gets dropped in the rush has to be somebody's fault. An uncollected parcel, an expired ticket: “weren't you going” runs into “I thought you were,” when the real culprit is a schedule with no room in it."
+  },
+  "communication": {
+   "zh": "边做别的边听，话就只进去一半，回头还得再问一遍。放下手里的东西听三分钟，比心不在焉地陪上一小时管用。",
+   "en": "Listening while doing something else lets in only half of what's said, and you have to ask again later. Three minutes with your hands empty is worth more than an hour of being nearby and distracted."
+  },
+  "body": {
+   "zh": "你像端着两碗汤走路的人，手脚都不敢放开，连喘口气也要挑时候。哪怕事情少了一件，胳膊也还端着，过一阵才想得起来放下。",
+   "en": "You're like someone walking with a bowl of soup in each hand, moving stiffly and choosing when to breathe. Even with one thing fewer to carry, your arms stay raised for a while before they remember to come down."
+  },
+  "mind": {
+   "zh": "念头互相插队，刚想起一件，又被下一件挤掉，总觉得忘了什么。把它们倒到纸上，数目未必会少，但至少不用再全靠脑子记着。",
+   "en": "Your thoughts keep jumping the queue; one surfaces and is shoved aside by the next, and you always feel you've forgotten something. Tipped out onto paper they may be no fewer, but at least your head won't have to keep hold of them all."
+  },
+  "spirit": {
+   "zh": "真正喜欢的那件事，已经很久轮不到了，总有更急的排在前面。它不催你，你也就一直欠着；留二十分钟给它，也算没断。",
+   "en": "The thing you truly love hasn't had a turn for a long while, with something more urgent always ahead of it. It never presses you, so you stay in its debt. Twenty minutes would be enough to keep the thread unbroken."
+  },
+  "persona": {
+   "zh": "你在外面撑着「还行，忙得过来」的样子，嘴角平平的，像画里那张脸。新的事情一来，你常常还没看清就先伸手接了。",
+   "en": "Out in the world you keep up the look of managing, your mouth a level line like the one in the card. When something new arrives, you often reach out for it before you've seen what it is."
+  },
+  "shadow": {
+   "zh": "闲下来的那一会儿，也许比忙的时候更难熬，像是没事做就不够要紧。这份心虚不大好跟人说，它背后可能只是想知道，自己不忙的时候也有位置。",
+   "en": "An idle hour may be harder to sit through than a busy one, as if having nothing to do made you matter less. That unease is awkward to mention; behind it there might simply be a wish to have a place even when you aren't busy."
+  },
+  "whole": {
+   "zh": "手忙脚乱的这一阵，装不下全部的你。你也有慢吞吞的时候，有专心到忘了时间的时候，它们只是暂时没排上，并没有走开。",
+   "en": "This scramble doesn't have room for the whole of you. There are also times when you're slow, or so absorbed that you forget the clock. They just haven't made it onto the schedule lately; they haven't gone anywhere."
+  },
+  "origin": {
+   "zh": "事情最初大概是一件一件加上来的，每一件单看都不多，也就没人算过总数。这个没算过的总数，一直垫在最底下。",
+   "en": "Things were probably added one at a time at the start, none of them large by itself, so nobody worked out the total. That uncounted total has been sitting underneath ever since."
+  },
+  "disturbance": {
+   "zh": "原本就绷得很满，也许有一处忽然接不上了，比如一笔该到的钱没有到。时间、开销、答应过别人的事，都跟着挪了位置，一时还排不回去。",
+   "en": "Everything was already stretched, and then perhaps one part stopped connecting, a payment that didn't arrive, for instance. Time, spending and promises to others all shifted with it, and they can't be put back in order just yet."
+  },
+  "gravity": {
+   "zh": "谁喊一声，你就偏过去一点，像沿着画里那条「8」字丝带走了一天，又回到原处。其中最用力的，也许是那些到了时限的事，日子越近，拉得越紧。",
+   "en": "Every call tilts you a little, as if you'd spent the day walking the figure-eight ribbon in the card and ended up where you began. The strongest pull may come from whatever is due; the closer the date, the harder it tugs."
+  },
+  "resources": {
+   "zh": "画里两枚星币都悬在空中，没有一枚握在手里。你的钱和时间也有点像这样，账面上看得见，要用的时候总差一截。",
+   "en": "Both coins in the card hang in the air, and neither is held in a hand. Your money and time are a little like that: visible on paper, and always somewhat short when you need them."
+  },
+  "roots": {
+   "zh": "家里的事和外头的事，可能都挤在同一双手上，锅还在火上，电话又响了。能让你安下来的，也许是有一样可以先不管：碗泡在水里，人先坐下。",
+   "en": "Home and outside may both be crowded into one pair of hands, with a pot on the stove and the phone ringing again. What settles you could be having one thing that's allowed to wait: the dishes left to soak, and you sitting down first."
+  },
+  "joy": {
+   "zh": "爱好也排进了日程，成了又一件要完成的事，玩着玩着就看了一眼时间。真正让你高兴的，也许是没安排上的那半小时，一首歌连放两遍，也没人催。",
+   "en": "Even your hobbies are on the schedule, one more thing to finish, and you catch yourself checking the time halfway through. What really pleases you may be the unplanned half hour, the same song played twice and nobody hurrying you."
+  },
+  "daily": {
+   "zh": "一早在补昨天的，到了下午又在补上午的，手脚总是慢半拍。临时冒出来的事没有地方放，只好硬插进来，原来那件就又往后退一格。",
+   "en": "Mornings go to catching up on yesterday, afternoons to catching up on the morning, always half a beat behind. Whatever turns up unplanned has nowhere to go, so it gets squeezed in, and the thing you were doing moves back another place."
+  },
+  "shared": {
+   "zh": "两个人合在一起的账和家务，可能有些乱了，谁垫了钱、谁该去办，说不太清。坐下来理一遍也许会有点尴尬，理清楚了，至少两边看的是同一本账。",
+   "en": "The accounts and chores you hold in common may have got muddled, and it isn't clear who paid or whose turn it is. Sorting them out could be awkward, but at least you'd both be looking at the same page afterwards."
+  },
+  "horizons": {
+   "zh": "想学的、想去的，单子越攒越长，卡住的多半是钱和时间凑不到一块：有空的时候手头紧，手头松了又走不开。那份想往外看的心，倒一直没有收起来。",
+   "en": "The list of things to learn and places to go keeps growing, and what stalls it is mostly that money and time never line up: free days come when cash is short, and the reverse. The wish to look further hasn't been put away, though."
+  },
+  "calling": {
+   "zh": "几个方向你都占着一点，介绍自己要说上半天，别人还是没记住。每一样也许都有底子，只是没哪样分到过整块的时间，想成为的样子就一直停在草稿上。",
+   "en": "You have a foot in several fields, and introducing yourself takes a while without quite sticking. Each may have a sound base, but none has had an unbroken stretch of time, so who you'd like to be stays in draft."
+  },
+  "community": {
+   "zh": "群里的消息攒多了，你可能对谁都有点歉意，索性谁也没回。朋友们兴许也在各忙各的，那句「改天聚」还挂在那里，没有人说它作废。",
+   "en": "With so many group messages piled up, you may feel vaguely sorry towards everyone and end up answering no one. Your friends could well be busy too; that “let's meet up sometime” is still hanging there, and nobody has called it off."
+  }
+ }
+}

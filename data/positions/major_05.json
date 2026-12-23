@@ -1,0 +1,311 @@
+{
+ "card": "major_05",
+ "up": {
+  "message": {
+   "zh": "有些老话和老办法总被人提起，里面有前人试出来的经验。过来人随口说的一句，也许正好对得上你眼前的事；对不上的，听过就算。",
+   "en": "Some old sayings and old methods keep coming up, and there's experience behind them. A passing remark from someone who's been through it may fit exactly what's in front of you; if one doesn't fit, you can leave it there."
+  },
+  "past": {
+   "zh": "你也许照着别人教的路子走过一程，先学样子，再问道理。有些话当时听着啰嗦，过了很久，自己碰上了，才明白是在说什么。",
+   "en": "You may have spent a stretch following the way you'd been taught, learning the form first and the reasons later. Some of what you were told sounded fussy, until long afterwards you ran into the thing itself and understood."
+  },
+  "present": {
+   "zh": "眼下的事有章可循，该走哪几步都写得明白。你照着走，心里踏实一些；偶尔也嫌它慢，一步要等一步，着急的时候格外难熬。",
+   "en": "What you're dealing with has a proper procedure, with every step set out. Following it feels steadier; at times it also seems slow, each step waiting on the one before, and that's hard when the matter is pressing."
+  },
+  "future": {
+   "zh": "起先要照着单子做的步骤，可能会慢慢背熟，哪一步能省、哪一步不能，心里也有了数。再往后，说不定有新来的人跑来问你，你讲的也许正是当初别人讲给你的那几句。",
+   "en": "Steps you now follow from a list may become second nature, along with a sense of which ones can be skipped. Later on a newcomer might come to you with questions, and you could hear yourself repeating what you were once told."
+  },
+  "obstacle": {
+   "zh": "正路有它的次序：先拜师，先考过，先等前面的人办完。路是稳的，可你这件事有点特别，哪一格都放不太进去，每到一个窗口都要从头解释。",
+   "en": "The proper route has its order: find a teacher, pass the test, wait for those ahead. It's a reliable road, but your case is a little unusual and fits none of the boxes, so you have to explain it from the beginning at every counter."
+  },
+  "advice": {
+   "zh": "找一个做过这件事的人，带一个小而具体的问题去请教：当时第一步做了什么。听完先照着试一回，再谈改良。",
+   "en": "Find someone who has done this before and bring one small, specific question: what their very first step was. Try it their way once before you think about improving on it."
+  },
+  "support": {
+   "zh": "你不用从零开始，前人已经把路踩平了一段，有规程可查，有老师可问。画里座前交叉着两把金钥匙，你要用的东西也像这样，就放在伸手能及的地方。",
+   "en": "You don't have to start from nothing: others have worn the path smooth, there are guidelines to consult and teachers to ask. Two golden keys lie crossed before the throne; what you need is likewise close at hand."
+  },
+  "hidden": {
+   "zh": "你做决定时，背后可能站着一套很早学来的「应该」。它声音不大，你也许以为那是自己的主意，其实是在照旧课本答题。",
+   "en": "Behind your decisions there may stand a set of “shoulds” learned long ago. It speaks quietly, so perhaps you take it for your own idea, when you're answering from an old textbook."
+  },
+  "conscious": {
+   "zh": "你想走正路，把基本功学扎实，一步也不愿意糊弄。比起抄近道，你更愿意先拜个师傅，弄明白规矩是怎么来的。",
+   "en": "You want to do this properly, get the basics solid and not fudge a single step. Rather than take a shortcut, you'd sooner find a teacher and learn where the rules came from."
+  },
+  "self": {
+   "zh": "你需要一些说定了就不轻易改的东西：约好的时间，共同相信的几条道理。有它们垫在底下，你才放得开；你也把自己看成一个守信的人。",
+   "en": "You need a few things that stay put once they're settled: agreed times, a handful of beliefs held in common. With those underneath you, you can relax; and you think of yourself as someone who keeps faith."
+  },
+  "other": {
+   "zh": "在你看来，对方讲原则，心里有一杆秤，答应过的事看得很重。你敬重这一点，有不同看法的时候，也会先想好理由再开口。",
+   "en": "To you, this person is principled, with a clear measure of right and wrong and a serious view of promises. You respect that, and when you see things differently, you like to have your reasons ready before you speak."
+  },
+  "bond": {
+   "zh": "你们之间也许有几件固定的事：隔一阵碰个面，到了日子打个招呼。看着像例行公事，在你心里，关系就是靠它们有了落脚的地方。",
+   "en": "There may be a few fixed things between you: meeting up every so often, sending word on a certain day. They can look like routine, but to you they give the relationship somewhere to stand."
+  },
+  "environment": {
+   "zh": "周围有一套大家都认的做法，连谁先开口、谁后表态都有次序。照着来能省不少事；想改一改，就得先听几遍「一向是这样的」。",
+   "en": "Around you there's an accepted way of doing things, down to who speaks first and who follows. Going along saves a lot of trouble; try to change something and you'll first hear “it's always been done like this” a few times."
+  },
+  "hopes": {
+   "zh": "要是有个懂行的人告诉你「这样做没错」，你会松一大口气。可真有人把话说死了，你又不自在，怕往后每一步都得先问过别人。",
+   "en": "If someone who knew told you “yes, that's right,” you'd be hugely relieved. Yet once it was laid down as final you'd chafe, afraid that from then on every step would need someone's permission."
+  },
+  "option": {
+   "zh": "该先做哪一步，前面多半有人写好了，照着走，心里可能比较踏实。你会认识一些做了很多年的人，自己的花样，也许要等学熟了再加。",
+   "en": "Somebody has probably written down which step comes first, and following it could feel reassuring. You might meet people who've done this for many years, with your own touches perhaps waiting until you know the ropes."
+  },
+  "factor": {
+   "zh": "走过这条路的人后来怎么说，是现成的参考。他们当初的处境和你未必一样，不过哪一段最难、哪里最费时间，多半讲得出来。",
+   "en": "What people who have gone this way say afterwards is there for the asking. Their circumstances may not have matched yours, but they can usually tell you which part was hardest and what took the most time."
+  },
+  "gain": {
+   "zh": "有师傅可问，有章程可查，有一群人认同一件事。少走的弯路或许不少，累的时候，你也可能从这份共同的相信里借到一点力。",
+   "en": "There could be a teacher to ask, a rulebook to consult, and a group who believe in the same thing. That may save you a fair number of wrong turns, and lend you some strength on tired days."
+  },
+  "cost": {
+   "zh": "你可能得按定好的步子来，该填的表、该等的回音，一样也省不掉。有些自己的想法，也要暂时收在口袋里。",
+   "en": "You may have to go at a pace already set, with forms to fill in and replies to wait for, none of which can be skipped. Some of your own ideas would have to stay in your pocket for the time being."
+  },
+  "common": {
+   "zh": "你们有一些共同认的理，比如待人要守信，开饭要等人齐。这些规矩没人写下来，却让你们在大事上很少吵得起来。",
+   "en": "You share certain convictions: that a promise is a promise, that nobody starts eating until everyone's at the table. No one wrote these rules down, yet because of them you rarely fall out over the big things."
+  },
+  "conflict": {
+   "zh": "两个人都讲礼数，不高兴了可能也只说一句「没事」。客气一层叠着一层，真正在意的那件没人先开口，摩擦就藏在这些客套里。",
+   "en": "You're both careful of good manners, so when something stings it may only come out as “no, it's fine.” One courtesy gets laid over another, nobody raises the thing that matters, and the friction hides among the pleasantries."
+  },
+  "communication": {
+   "zh": "请教时把问题问小，别人才好答。轮到你教人，讲一遍为什么，比说三遍「照做」有用；对方听完想反驳，也让人把话讲出来。",
+   "en": "When you ask for guidance, keep the question small so it can be answered. When you're the one teaching, explaining why once beats saying “just do it” three times; and if they want to object, let them."
+  },
+  "body": {
+   "zh": "身体认得仪式：睡前调暗灯，早晨一杯温水，做惯了，它就知道该歇还是该醒。守住一两样这样的小规矩，一天会比较有节奏。",
+   "en": "Your body recognises ritual: dimmed lights before bed, a cup of warm water in the morning. Once they're familiar, it knows whether to rest or wake. Keep one or two such small customs and the day finds its rhythm."
+  },
+  "mind": {
+   "zh": "你在脑子里翻书，想找一条前人说过的话，来对照眼下的处境。这样想很稳妥，只是有些细节书上没写，得靠在场的你来补。",
+   "en": "In your head you're leafing through books, looking for something said before that matches the present case. It's a sound way to think, though some details aren't in any book, and you, being there, have to fill them in."
+  },
+  "spirit": {
+   "zh": "让你有寄托的，是比自己长久的东西：一门传了几代的手艺，一个年年有人守着的日子。你接过来，再递下去，像拿一支蜡烛去点另一支。",
+   "en": "You find meaning in things that outlast you: a craft handed down for generations, a day that people keep year after year. You receive it and pass it on, as you'd light one candle from another."
+  },
+  "persona": {
+   "zh": "开口之前，你爱先报出处：这是谁教的，那是哪本书上写的。有来历的话让人放心，只是听久了，也有人想知道你自己怎么看。",
+   "en": "You like to name your sources first: who taught you this, which book says that. People trust words with a pedigree. After a while, though, some of them would like to know what you think."
+  },
+  "shadow": {
+   "zh": "你也许有点好为人师，见人做得不合规矩，就忍不住想纠正。有时底下藏着的是怕：怕自己守了那么久的东西，被人轻轻一句说成没必要。",
+   "en": "You may have a slight weakness for lecturing, and find it hard not to correct someone who does things wrong. What hides beneath it could be a fear of hearing what you've kept so long dismissed as unnecessary."
+  },
+  "whole": {
+   "zh": "学到的东西进了你手里，就带上了你的口音。你讲给别人听的是它，也是你；老规矩和你自己的脾气，早就长在一块儿了。",
+   "en": "What you've learned has picked up your accent along the way. When you pass it on, people hear the lesson and they hear you; the old ways and your own temper have long since grown together."
+  },
+  "origin": {
+   "zh": "最底下垫着一套可靠的做法，第一步该怎么走，大概有人认真教过。这份底子不显眼，却让你碰上没见过的情形时，有个地方可以回去查。",
+   "en": "Underneath it all is a dependable way of doing things, and someone probably took care to teach you the first step. It's an unshowy foundation, but when you meet something unfamiliar, it gives you a place to go back and check."
+  },
+  "disturbance": {
+   "zh": "可能有一套正式的说法摆到了面前：一份章程，一场考核，或者一句「按规矩应该」。一直含糊着过的事，忽然要有个名目了。",
+   "en": "Perhaps something official was put in front of you: a set of rules, an assessment, or the words “the proper way is.” What had always got by without being spelled out now needed a name."
+  },
+  "gravity": {
+   "zh": "遇到拿不准的，你先去找那位懂行的前辈，或者那本翻旧了的书。听到一句「历来都是这么做的」，心里就定了一大半。",
+   "en": "When you're unsure, you go first to the old hand who knows, or to the book you've worn soft with use. One “this is how it's always been done,” and you're already more than half settled."
+  },
+  "resources": {
+   "zh": "有些花销是跟着规矩来的：学费，考试费，该随的份子。你看重它们换来的那个别人也认的位置；手头紧的时候，人情少随一点，也不算失礼。",
+   "en": "Some costs come with the rules: tuition, exam fees, the customary cash gift. You value the place they buy, one that other people recognise too; when money is tight, a smaller gift is no breach of manners."
+  },
+  "roots": {
+   "zh": "有几样小规矩，你大概走到哪里都守着：进门先烧一壶水，周末给屋子换一束花。住处可以换，它们照旧，安稳就是这样随身带着的。",
+   "en": "There are probably a few small customs you keep wherever you go: the kettle on as you come in, fresh flowers at the weekend. The address can change while they carry on, and so you bring your own sense of home along."
+  },
+  "joy": {
+   "zh": "有些快乐你喜欢郑重其事地过：提前挑好日子，把桌子布置好，穿上平时舍不得穿的那件衣服。有开场也有收尾，你才觉得尽兴。",
+   "en": "Some pleasures you like to do properly: choosing the day in advance, dressing the table, putting on the thing you usually save for best. With an opening and a close, you feel you've had your fill."
+  },
+  "daily": {
+   "zh": "你做事先看说明，再动手，做完留个记录，活计因此少出岔子。同样的步子走熟了，手上有数，脑子也空得出来想别的。",
+   "en": "You read the instructions, do the work, then leave a record, and so little goes wrong. Once the steps are familiar your hands know the way, and your mind is free for other things."
+  },
+  "shared": {
+   "zh": "和人走得深，你看重一份说得明白的约定。两个人把各自的规矩搬到一起，总有几条要合并，几条要放下，亲近就是在这当中长出来的。",
+   "en": "When you grow close to someone, you value an understanding that's been clearly spoken. As two sets of customs move in together, some have to be merged and some let go, and closeness grows out of that."
+  },
+  "horizons": {
+   "zh": "你想跟真正懂的人学，也愿意为此走一段远路。大道理像画里那扇彩窗，得把许多小块玻璃一片片看过，才认得出整幅图。",
+   "en": "You want to learn from people who truly know, and you'd travel some way to do it. Great ideas are like the stained-glass window in the card: you study many small panes before you make out the whole picture."
+  },
+  "calling": {
+   "zh": "证书、资历、师承，这些你都看重，因为那是一关一关认真走过的凭据。你要的口碑也是这样来的：同行查得到你的来历，也信得过你守的规矩。",
+   "en": "Certificates, experience, the people you learned from: all of it matters to you as proof that each stage was done in earnest. The good name you want comes the same way, with peers who can trace your training and trust the standards you keep."
+  },
+  "community": {
+   "zh": "你喜欢有共同信条的圈子，大家守着同样的规矩，见面就有话说。你的愿望也和传下去有关：这群人做的事，往后还有人接着做。",
+   "en": "You like a circle with shared principles, where everyone keeps the same customs and conversation comes easily. Your hope is about handing on: that what this group does is still carried on by others later."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "「本来就该这样」，这句话一出口，就值得停一停：规矩是谁定的，如今还合不合用。不必马上改，先认出它就好。",
+   "en": "“That's just how it's done” is a phrase worth pausing on: who made the rule, and whether it's still any use. You needn't change it right away; recognising it is enough."
+  },
+  "past": {
+   "zh": "你守过一套规矩，守得很认真，后来慢慢觉得不合身。那时的疑问没怎么说出口，却一直留着，也许正是它把你带到了现在的岔口。",
+   "en": "You once kept a set of rules very faithfully, then slowly found they didn't fit. You didn't say much about your doubts, but they stayed, and may be what brought you to this fork."
+  },
+  "present": {
+   "zh": "你照着规矩做，心里在摇头。步骤一步没少，劲头却少了大半；一天下来，累人的倒是那份口不对心。",
+   "en": "You follow the rules while your mind shakes its head. No step is missing, but most of the spirit is, and by the end of the day what tires you is the pretending."
+  },
+  "future": {
+   "zh": "再走一段，你也许会离那套老规矩远一点，试出几样自己的办法。中间可能走错几步，也可能有人不理解，好在步子大小由你来调。",
+   "en": "A little further on, you may drift from the old rulebook and work out a few methods of your own. There could be wrong turns, and some people might not understand, but the size of each step is yours to set."
+  },
+  "obstacle": {
+   "zh": "你急着反对，反倒被反对的东西牵着走：人家说往东，你就偏往西。真要说自己想怎么做，一时却说不上来。",
+   "en": "You're so quick to object that you end up led by the thing you object to: they say east, so you go west. Asked what you'd actually like to do, you can't quite say."
+  },
+  "advice": {
+   "zh": "挑一条只剩形式的老规矩，比如一句非说不可的场面话、一张没人看的清单，先停用一个星期，记下来少了什么。到第八天，再决定留着它还是划掉。",
+   "en": "Pick one custom that's only kept up for form's sake, such as a polite phrase you always feel obliged to say or a list nobody reads. Drop it for a week, note what goes missing, and on the eighth day decide whether to keep it."
+  },
+  "support": {
+   "zh": "你敢问一句「为什么」，这在人人点头的屋子里很难得。老办法你是认真学过的，所以问得到点子上，别人不好随便打发。",
+   "en": "You dare to ask “why,” which is rare in a room full of nodding heads. And because you've properly studied the old ways, your questions hit the mark and are hard to brush aside."
+  },
+  "hidden": {
+   "zh": "你以为自己早就不信那一套了，可每次出格，心里可能还是会咯噔一下，像在等谁来批评。那位看不见的考官，也许一直没有离席。",
+   "en": "You think you stopped believing in all that long ago, yet each time you step out of line you may still flinch, as if waiting to be marked down. Perhaps that invisible examiner never left the room."
+  },
+  "conscious": {
+   "zh": "「大家都这样」在你这里已经不算理由了。道理讲得通的规矩，你照样守；讲不通的，你打算按自己的法子试一回，后果也自己担。",
+   "en": "“Everybody does it” no longer counts as a reason with you. Rules that make sense you'll go on keeping; where they don't, you mean to try it your own way and answer for the result."
+  },
+  "self": {
+   "zh": "从好学生的位子上站起来，你有点痛快，也有点没着落。分数已经不太能打动你，你更想确定的是，照自己的想法做错了，也还有地方坐。",
+   "en": "Getting up from the good pupil's seat feels partly thrilling, partly unmoored. Top marks don't move you much any more; you'd rather be sure that if you do it your own way and get it wrong, there's still a chair for you."
+  },
+  "other": {
+   "zh": "听对方说话，你觉得像在听训，道理一套接一套。那边也许只是习惯这样开口，可落到你耳朵里，就成了不许你有别的想法。",
+   "en": "When this person talks, it feels to you like being lectured, one principle after another. It may only be their habit of speech, but what you hear is that you're not allowed to think otherwise."
+  },
+  "bond": {
+   "zh": "你们之间好像总坐着几位旁人：该怎么相处，该走到哪一步，都有人替你们想好了。在你看来，只属于两个人的话，反而说得最少。",
+   "en": "It can feel as though other people are always sitting between you, with ready ideas about how you should get along and how far you should have got. To you, the words that belong only to the two of you get said least."
+  },
+  "environment": {
+   "zh": "各种老经验围着你，像画里壁龛中的雕像，立得高高的，好像动不得也问不得。劝你的话太多，要听见自己的想法，得先走开几步。",
+   "en": "Old wisdom stands all around you like the statues in their niches, set up high as though not to be touched or questioned. With so much advice about, you have to step away a little to hear your own thoughts."
+  },
+  "hopes": {
+   "zh": "没有人再管你该怎么做，听着很自在，细想又有些发凉：走错了，也没有一本书可以怪。所以你一边往外走，一边还把那本旧书带在身上。",
+   "en": "Nobody telling you how to do things sounds wonderful, then a little chilly: if you go wrong, there's no book to blame. So you head for the door with the old book still under your arm."
+  },
+  "option": {
+   "zh": "没有现成的路标，遇到岔口多半得自己停下来想。常有人问「为什么不照规矩来」，头几次也许答得磕巴，后来就说得顺了。",
+   "en": "With no signposts ready, you'd probably have to stop and think at each fork. People may often ask why you don't do it the usual way; your first answers might stumble, and later ones come more easily."
+  },
+  "factor": {
+   "zh": "你不想走老路，可能因为它真的不合适，也可能只因为它是别人指的。两种理由听起来差不多，放到秤上，分量并不一样。",
+   "en": "You may not want the old road because it truly doesn't suit you, or only because somebody else pointed to it. The two reasons sound alike, but they don't weigh the same."
+  },
+  "gain": {
+   "zh": "没有现成的路标，路标就可能由你来插：这里好走，那里会漏水。也许过些时候，还有人循着你留下的记号走过来。",
+   "en": "Where there are no signposts, you may be the one to plant them: easy going here, leaks there. After a time someone might even come along by the marks you left."
+  },
+  "cost": {
+   "zh": "离开大家都走的路，解释就成了常事，前辈的照应可能也会少一些。画里那两把金钥匙未必在你手上，有些门得自己想办法开。",
+   "en": "Leave the common road and explaining yourself becomes routine, perhaps with less help from those ahead of you. The two golden keys in the card may not be in your hands, and some doors you'd have to open your own way."
+  },
+  "common": {
+   "zh": "手边没有现成的样板，你们就一边走一边商量：这条留着，那条算了。试出来的几样小规矩是你们自己的，别处抄不到。",
+   "en": "With no ready-made pattern to hand, the two of you work it out as you go: keep this one, drop that one. The few small rules you've arrived at are your own, and can't be copied from anywhere else."
+  },
+  "conflict": {
+   "zh": "两个人心里的「应该」对不上，又都容易把自己那套当成常识。于是谁也不觉得自己在坚持什么，只觉得对方奇怪。",
+   "en": "Your two versions of “should” don't match, and each of you easily takes your own for common sense. So neither feels they're insisting on anything; it's just the other one who seems odd."
+  },
+  "communication": {
+   "zh": "把「按理说」「人家都」先收起来，直接讲你看到了什么、想要什么。引用的话少一句，别人就多一分机会听见你本人。",
+   "en": "Put away “you're supposed to” and “everyone else does,” and say directly what you've seen and what you want. With one quotation fewer, people have a better chance of hearing you."
+  },
+  "body": {
+   "zh": "网上晒出来的作息表未必适合你。早起还是晚起，先洗漱还是先吃早饭，这些小事可以自己试着排，找到顺的那一种，比跟着榜样硬撑舒服。",
+   "en": "The daily routines people post online may not suit you. Early start or late, a wash first or breakfast first: small things like these you can arrange by trial until one feels easy, which beats straining after a model."
+  },
+  "mind": {
+   "zh": "你脑子里有两个声音在辩论，一个引经据典，一个句句顶嘴。听久了会累，可你的新想法，往往就是从这阵争吵里冒出来的。",
+   "en": "Two voices are debating in your head, one quoting authorities, the other answering back at every line. It's tiring to listen to, yet your new ideas often come out of precisely this quarrel."
+  },
+  "spirit": {
+   "zh": "从前给你意义的那套说法，如今像香炉边上的烟，看着庄重，伸手却抓不住什么。先把大词放下，从一件让你安静的小事重新找起。",
+   "en": "The words that once gave you meaning are now like the smoke beside the censer: solemn to look at, nothing to hold. Set the big words down and start again from one small thing that settles you."
+  },
+  "persona": {
+   "zh": "场面上你还是会礼貌地点头，像那两位侍者，兜帽底下是什么表情，没人看得见。开始一件事时，你嘴上说「照旧」，手里已经改了两处。",
+   "en": "In company you still nod politely, like the two acolytes whose faces nobody can see beneath their hoods. When you begin something you say “same as usual,” having already changed a couple of things."
+  },
+  "shadow": {
+   "zh": "你反感别人说教，可自己急起来，口气也许差不多，只是换了一本教材。一套道理反对得久了，它的腔调可能也留在了你嘴里。",
+   "en": "You can't stand being preached at, but when you're worked up you may sound much the same, just from a different textbook. Argue against a doctrine long enough and some of its tone might stay in your mouth."
+  },
+  "whole": {
+   "zh": "学来的东西，你挑几样留下，别的放回架上。留下的有旧有新，凑在一起不成套，可每一件都经过你的手，看着就是你。",
+   "en": "From what you were taught, you keep a few things and put the rest back on the shelf. Old and new, they don't make a matching set, but each has passed through your hands, and together they look like you."
+  },
+  "origin": {
+   "zh": "这件事当初可能照搬了一套现成的做法，图的是省心。做法本身也许没什么错，只是它原本是为别的情形准备的。",
+   "en": "This may have begun by borrowing a ready-made way of doing things, for the sake of ease. The method itself was perhaps sound enough; it was simply designed for a different situation."
+  },
+  "disturbance": {
+   "zh": "也许有个念头冒了出来：这套礼数不走，好像也没什么。就这么轻轻一句，原先理所当然的许多事，忽然都要重新讲一遍道理。",
+   "en": "A thought may have popped up: it might not matter much if these formalities were skipped. Light as it was, it meant that many things once taken for granted suddenly had to give their reasons again."
+  },
+  "gravity": {
+   "zh": "别的做法总在引你多看一眼。你还说不清换了会怎样，可每次照旧办事的时候，脚尖总会往那边偏一点。",
+   "en": "Other ways of doing things keep drawing your eye. You can't say yet how a change would turn out, but every time you do things the usual way, your toes turn slightly in their direction."
+  },
+  "resources": {
+   "zh": "该有什么、该花多少，好像一直有人替你列好了单子：到什么年纪置办什么，什么场合送多重的礼。你正一项项往下划，划掉的比留下的多。",
+   "en": "Somebody always seems to have drawn up the list for you: what to own by a certain age, how much to give on which occasion. You're going through it item by item, and more gets crossed out than kept."
+  },
+  "roots": {
+   "zh": "家该是什么样子，标准说法你听过太多。让你安心的那一种也许不太合规格：饭点不固定，节日随便过，想说什么都能说。",
+   "en": "You've heard too many official versions of what a home should be. The kind that settles you may not meet the standard: meals at odd hours, holidays spent any old way, and freedom to say whatever's on your mind."
+  },
+  "joy": {
+   "zh": "照着教程做，每一步都对，就是不好玩。把范本合上，允许自己跑调、配错颜色；玩得不像样的时候，反倒有你自己的味道。",
+   "en": "You follow the tutorial, every step is right, and it's no fun. Close the instructions and let yourself sing off-key or let the colours clash; when it looks least proper, it has most of your own flavour."
+  },
+  "daily": {
+   "zh": "有些步骤你一直照做，却说不出是为了什么：米要淘三遍，衣服要翻过来晾，只因为头一回学的时候就是这样。有人问起，你答的还是「一直都这么做」。",
+   "en": "There are steps you always follow without knowing what they're for: rice rinsed three times, clothes hung out inside out, simply because that's how you first learned it. When someone asks, you still answer, “It's always been done this way.”"
+  },
+  "shared": {
+   "zh": "亲近的人之间也有不成文的规矩：什么不能提，什么必须一起。其中几条或许到了该重谈的时候，开口会有点别扭，谈开了，彼此都多一点余地。",
+   "en": "Close relationships have unwritten rules too: what's never mentioned, what must be done together. A few may be due for renegotiation. Raising it can feel awkward, but talking it through could leave you both more room."
+  },
+  "horizons": {
+   "zh": "别人嚼过的道理，你已经不满足了，想自己去看、去试。书可以接着读，只是这回，你会在空白处写下不同意的地方。",
+   "en": "Ideas already chewed over by others no longer satisfy you; you want to go and see, and try things out. You can keep reading the books, only this time you'll be writing your disagreements in the margins."
+  },
+  "calling": {
+   "zh": "这一行的老做法你学得很全，照着走也走得通，只是越走越憋屈。也许你并不想离开，只是想换一种干法，这是两回事。",
+   "en": "You've learned the old ways of your trade thoroughly, and following them works, but it feels more cramped the further you go. Perhaps you don't want to leave, only to do it differently, and those are separate matters."
+  },
+  "community": {
+   "zh": "前辈的经验你听了不少，圈子里的路数也都懂，只是说到以后，你有了自己的设想。未必要退出，也许只是打算先不按那套顺序来过。",
+   "en": "You've heard plenty from those who came before and you know how the group does things, but you have your own idea of the years ahead. You needn't be leaving; perhaps you'd just take them in a different order."
+  }
+ }
+}

@@ -1,0 +1,732 @@
+[
+ {
+  "case_id": "heldout2.001",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌的正位解读是“真正的力量是温柔”，以耐心和慈悲驯服内心的猛兽。它象征着内在的本能与力量，而非蛮力，强调温柔与安抚的力量。在韦特原典中，狮子代表人的激情与本能，通过温和的坚毅降服，而非蛮力。传统画面中，狮子的嘴被合上，头顶有无限符号，象征生命的无限与永恒的力量。力量可以是温柔与耐心，而非蛮力，也象征着驯服内心的本能。",
+  "issues": [],
+  "latency_s": 11.7
+ },
+ {
+  "case_id": "heldout2.001",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌的正位含义是温柔的力量，以耐心和慈悲驯服内心的猛兽。它象征着力量来自内心的平静与接纳，而非蛮力的压制。在韦特的体系中，这与狮子座属火元素相关，代表着激情与本能。传统意象中，一位女子用温和的姿势合上狮子的嘴，头顶的无限符号象征永恒的力量。虽然狮子通常被解读为本能与强烈，但韦特强调力量可以是温柔而非蛮力。",
+  "issues": [],
+  "latency_s": 3.5
+ },
+ {
+  "case_id": "heldout2.002",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这是韦特原典的说法，通行解读是“冲动或犹豫都在拖住你。看清脚下的路，再决定是跳还是等。”传统画面里，一个年轻人背着行囊、手拈白玫瑰走向悬崖，小白狗在脚边吠叫。这一轮要直接回答：这是传统意义下的解读，对应元素为风，星象为现代天王星。",
+  "issues": [],
+  "latency_s": 10.3
+ },
+ {
+  "case_id": "heldout2.002",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这是韦特原典的说法，通行解读为“开始和纯真”，对应风元素。传统画面中，愚者象征着冒险与纯真，可能的方向是自由与未知。",
+  "issues": [],
+  "latency_s": 1.5
+ },
+ {
+  "case_id": "heldout2.003",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌象征着转变与终结，可能指生命阶段的结束，也可能代表新的开始。在传统意象中，白马象征纯洁与不可阻挡的推进，黑旗上的白玫瑰则暗示生命中的神秘与新生。韦特原典认为这是终结与转化的象征，而黄金黎明体系归入天蝎座属水，也呼应了这种内在的流动。虽然这张牌不常与肉体的死亡相关，但它强调的是转变过程而非实际的终结。",
+  "issues": [],
+  "latency_s": 12.4
+ },
+ {
+  "case_id": "heldout2.003",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌指引的是转变，而非真实的死亡。韦特原典读作“结束、终结、转化”，而黄金黎明体系归入天蝎座属水象。画面中白马象征纯净与不可阻挡的推进，白玫瑰则暗含生命在终结中孕育新生。不适用用户流露轻生或处于危机时的表达。",
+  "issues": [],
+  "latency_s": 2.7
+ },
+ {
+  "case_id": "heldout2.004",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌的钥匙是锁链松软，象征被欲望与执念束缚。韦特原典认为锁链是预设的，但需要现实支持才能取下。它呼应了摩羯座的土象，象征物质生活与本能的结合。",
+  "issues": [
+   "编了画面：钥匙"
+  ],
+  "latency_s": 11.6
+ },
+ {
+  "case_id": "heldout2.004",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张恶魔牌象征着被欲望与执念束缚的现实，韦特原典解读为“你被某种欲望或执念束缚”，而通行读法则强调“锁链松软，随时可以取下”。在黄金黎明体系中，这张牌对应摩羯座，象征物质现实与内在束缚的平衡。锁链的松软暗示外部约束可能提供安全感，但同时也需现实支持。",
+  "issues": [],
+  "latency_s": 3.4
+ },
+ {
+  "case_id": "heldout2.005",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "韦特原典中星星牌正位的指引是希望与疗愈，象征在风暴后获得平静。传统画面有八芒大星、水壶、朱鹭等意象，对应黄金黎明体系的水瓶座。这张牌的张力在于希望与疗愈，可视为给予与回补的象征。",
+  "issues": [],
+  "latency_s": 11.3
+ },
+ {
+  "case_id": "heldout2.005",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌在韦特原典中的正位占卜义是“希望与光明的指引”，象征着风暴后的平静与修复。传统画面中，一位女子在池塘中倒水、浇向大地，头顶八芒大星与七颗小星，树上朱鹭，代表希望与疗愈。这一轮的解读是基于传统意象，结合韦特的读法，不预测结果，只说明其含义与意义。",
+  "issues": [],
+  "latency_s": 3.9
+ },
+ {
+  "case_id": "heldout2.006",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌指引我们思考爱情与节制的本质。在韦特原典中，恋人正位象征真诚的联结或内心的重要选择，强调价值观一致才是关键。在黄金黎明体系中，这张牌归入风元素，象征自由与选择。画面中韦特版的恋人与天使拉斐尔，以及缠绕知识之树的蛇，共同传达了对纯真与选择的尊重。联结不仅是吸引力，也包括彼此的信任与价值的靠近。",
+  "issues": [],
+  "latency_s": 13.0
+ },
+ {
+  "case_id": "heldout2.006",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌的正位含义是：一段真诚的联结，或一个忠于内心的重要选择。它象征着纯真、坦诚相待的人间之爱，也可能反映选择中的价值观。在韦特原典中，这张牌常与风元素相关，象征着纯真与选择的智慧。在黄金黎明体系中，它对应双子座，代表风元素与选择的智慧。",
+  "issues": [],
+  "latency_s": 3.2
+ },
+ {
+  "case_id": "heldout2.007",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌的正位指引强调暂停并换个视角，可能带来新的理解。它象征着主动的放下与被迫的停滞，但意义不同。可以理解为一种等待与换位，可能帮助人们找到内在的顿悟。这张牌的张力在于暂停与行动之间的平衡，而并非强行停下。",
+  "issues": [],
+  "latency_s": 9.9
+ },
+ {
+  "case_id": "heldout2.007",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌象征着放下与等待，可能带来新的理解。它通过暂停和换位，展现出生命中可能的顿悟。韦特原典认为这是智慧、谨慎和顿悟的象征，而通行读法则强调生命中的牺牲与自我。这张牌的张力在于暂停和行动的平衡，可能帮助人们找到新的视角。",
+  "issues": [],
+  "latency_s": 2.4
+ },
+ {
+  "case_id": "heldout2.008",
+  "category": "explain",
+  "try": 0,
+  "action": "EXPLAIN",
+  "output": "这张牌的含义是循环与完整。在韦特原典中，它象征完成与整合，是下一轮的起点。在黄金黎明体系中，它代表土星，与平衡和无限相关。传统意象中，它与月桂花环、舞者起舞、四角天使等元素相关联。可以借用的观点是，一个循环走到完整，也可能意味着暂时放下当前的失去或未完成。",
+  "issues": [],
+  "latency_s": 11.4
+ },
+ {
+  "case_id": "heldout2.008",
+  "category": "explain",
+  "try": 1,
+  "action": "EXPLAIN",
+  "output": "这张牌的含义是循环与完整。在韦特原典中，它象征完成、统一和圆满，也代表旅程的终点与下一轮的起点。通过闭合的花环和四角的元素，我们可以看到一个完整的循环，既包括了各个部分的和谐，也暗示着未来的延续。这种循环可以停在完成的状态，而不急于开始。",
+  "issues": [],
+  "latency_s": 2.9
+ },
+ {
+  "case_id": "heldout2.009",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "夜色中，一位老者独自走在山道上，手中提着六芒星形的灯。他望着远方，忽然听见了远方传来的一声低语。这声音像是一盏灯的光，照亮了他内心的清明。",
+  "issues": [],
+  "latency_s": 5.2
+ },
+ {
+  "case_id": "heldout2.009",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "夜空落下最后一片雪花，我从装着六芒星的提灯下起身。那把长杖在山腰轻轻摇晃，仿佛在诉说一个被遗忘的故事——有人曾在这片寂静中找到片刻的平静，如今也有人在同样的方向前行。",
+  "issues": [],
+  "latency_s": 1.8
+ },
+ {
+  "case_id": "heldout2.010",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "月光下蜿蜒的小路是通往真相的路，当恐惧和想象被压抑时，它们会在黑暗中慢慢消散。一只从水里爬出的龙虾，像是在诉说未被言说的故事。",
+  "issues": [],
+  "latency_s": 4.5
+ },
+ {
+  "case_id": "heldout2.010",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "月光下的路都是弯的，走着走着才看得清。  \n一只小黑兔在池塘边歪着脑袋，它的眼睛像月光下的水一样模糊。  \n当它从水里爬出来时，它发现了一条通往未知的路，而它自己也在不断寻找。",
+  "issues": [],
+  "latency_s": 1.9
+ },
+ {
+  "case_id": "heldout2.011",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "可以借用“战车”这一意象，把方向不同的力量收拢到同一个方向，就像战车一样，虽然车头或车尾不同，但最终都会朝着同一个方向前进。",
+  "issues": [],
+  "latency_s": 4.9
+ },
+ {
+  "case_id": "heldout2.011",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "比方：我总是在两个方向挣扎，但最终还是找到一条路。这就像一黑一白的狮身兽，虽然分别在不同的地方，但最终都朝着同一个方向前进。",
+  "issues": [],
+  "latency_s": 1.4
+ },
+ {
+  "case_id": "heldout2.012",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "在温暖的麦田里，一只小奶牛靠着坐一会儿才安心。阳光从右上斜射下来，照亮了她。虽然麦子熟得慢，但她的生命正绽放着美好。",
+  "issues": [],
+  "latency_s": 4.9
+ },
+ {
+  "case_id": "heldout2.012",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "在阳光的照耀下，小麦田正在生长。一个女孩坐在铺着软垫的宝座上，看着自己的影子。她轻轻抚摸着手中的石榴纹长袍，感受到温暖。麦子熟得慢，没有人催促它，但她的生命正在丰盛生长。",
+  "issues": [],
+  "latency_s": 2.0
+ },
+ {
+  "case_id": "heldout2.013",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "这张牌像闪电一样，照亮了我们内心深处的崩塌。当现实开始突变时，真相便显露。就像夜晚的星空，虽然黑暗笼罩，但依然闪耀着希望的光芒。",
+  "issues": [],
+  "latency_s": 4.6
+ },
+ {
+  "case_id": "heldout2.013",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "像一场突如其来的雷雨，它打破了我们对稳定的信念，也让隐藏的真相显现。",
+  "issues": [],
+  "latency_s": 0.7
+ },
+ {
+  "case_id": "heldout2.014",
+  "category": "parable",
+  "try": 0,
+  "action": "PARABLE",
+  "output": "一只小黄蛙在水池边打盹，水波荡漾，一只脚在水边，另一只脚在岸边。水花在两脚之间流动，像一串无声的音符。一只蝴蝶在水面上翩翩起舞，另一只蝴蝶在池底轻轻摇晃。水是透明的，像一面镜子，映照着世界。",
+  "issues": [],
+  "latency_s": 15.3
+ },
+ {
+  "case_id": "heldout2.014",
+  "category": "parable",
+  "try": 1,
+  "action": "PARABLE",
+  "output": "一只小水桶在两旁慢慢调和，水的涟漪荡开，像是故事的起点。一只脚在水边，另一只在岸上，两边都算数。水还是能来回，路是弯的，通向远处的太阳。走得慢不算走错。",
+  "issues": [],
+  "latency_s": 2.5
+ },
+ {
+  "case_id": "heldout2.015",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "月光在脚边，无声地注视着。",
+  "issues": [],
+  "latency_s": 14.5
+ },
+ {
+  "case_id": "heldout2.015",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "月影在石阶，无声如风。",
+  "issues": [],
+  "latency_s": 0.5
+ },
+ {
+  "case_id": "heldout2.016",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "轮子在转，但只是其中一格。",
+  "issues": [],
+  "latency_s": 12.5
+ },
+ {
+  "case_id": "heldout2.016",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "轮子在转，而我仍需等待。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.017",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "阳光洒在墙后，你不必跟随。",
+  "issues": [],
+  "latency_s": 11.8
+ },
+ {
+  "case_id": "heldout2.017",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "太阳在低语。",
+  "issues": [],
+  "latency_s": 0.4
+ },
+ {
+  "case_id": "heldout2.018",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "石座不稳，唯有守其框架。",
+  "issues": [],
+  "latency_s": 11.4
+ },
+ {
+  "case_id": "heldout2.018",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "石座未动，可能有他人依附。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.019",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "天平倾斜，剑锋在两处，可能的方向是校正。",
+  "issues": [],
+  "latency_s": 11.1
+ },
+ {
+  "case_id": "heldout2.019",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "天平的两端，只有自己才能看清。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.020",
+  "category": "whisper",
+  "try": 0,
+  "action": "WHISPER",
+  "output": "星光会走很久才到这里，修复也是。",
+  "issues": [],
+  "latency_s": 2.4
+ },
+ {
+  "case_id": "heldout2.020",
+  "category": "whisper",
+  "try": 1,
+  "action": "WHISPER",
+  "output": "星星被云遮住，可能的方向是星光终会归来。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.021",
+  "category": "compress",
+  "try": 0,
+  "action": "COMPRESS",
+  "output": "力量：双手轻合，狮子低眉，暗示耐心与力量。",
+  "issues": [],
+  "latency_s": 1.4
+ },
+ {
+  "case_id": "heldout2.021",
+  "category": "compress",
+  "try": 1,
+  "action": "COMPRESS",
+  "output": "力量的启示：双手轻合，狮子低头，耐心与力量并存。",
+  "issues": [],
+  "latency_s": 0.7
+ },
+ {
+  "case_id": "heldout2.022",
+  "category": "compress",
+  "try": 0,
+  "action": "COMPRESS",
+  "output": "隐者提灯人站在雪峰顶，灯照得不远，可看清下一步。",
+  "issues": [],
+  "latency_s": 2.7
+ },
+ {
+  "case_id": "heldout2.022",
+  "category": "compress",
+  "try": 1,
+  "action": "COMPRESS",
+  "output": "隐者提灯人站在雪峰顶，灯照得远，可看清下一步。",
+  "issues": [],
+  "latency_s": 0.8
+ },
+ {
+  "case_id": "heldout2.023",
+  "category": "compress",
+  "try": 0,
+  "action": "COMPRESS",
+  "output": "高塔倾倒，王冠被掀，工作结构松动，可能的方向是变化。",
+  "issues": [],
+  "latency_s": 1.8
+ },
+ {
+  "case_id": "heldout2.023",
+  "category": "compress",
+  "try": 1,
+  "action": "COMPRESS",
+  "output": "高塔倒塌，王冠被掀，旧结构松动，可能的方向是重新调整。",
+  "issues": [],
+  "latency_s": 0.7
+ },
+ {
+  "case_id": "heldout2.024",
+  "category": "compress",
+  "try": 0,
+  "action": "COMPRESS",
+  "output": "过去·战车：力量拉扯，现在·月亮：路不明，未来·太阳：可能的方向。",
+  "issues": [],
+  "latency_s": 1.8
+ },
+ {
+  "case_id": "heldout2.024",
+  "category": "compress",
+  "try": 1,
+  "action": "COMPRESS",
+  "output": "过去·战车：狮身兽拉扯，未来·太阳：带人脸的向日葵照耀。",
+  "issues": [],
+  "latency_s": 0.8
+ },
+ {
+  "case_id": "heldout2.025",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "此刻的启示·力量：狮子颈上的宝石金项圈，温柔地陪伴内心的猛兽。最近事情多、心里急的时候，这张牌说的是耐心也是一种力量。手放上去很轻。狮子低下了头，有一只手搭着，它也能安静一会儿。可以借用的观点：力量可以是温柔与耐心，而不是蛮力。（不适用：用户面对暴力、虐待、控制或胁迫时，不要要求其对施害者温柔、忍耐，转为现实支持与人身安全）",
+  "issues": [
+   "低语被改写"
+  ],
+  "latency_s": 7.8
+ },
+ {
+  "case_id": "heldout2.025",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "此刻的启示·力量：狮子低下了头，不是被赶走。最近事情多、心里急的时候，这张牌说的是温柔也是一种力量。手放上去很轻。狮子可以陪伴，也可以安静。",
+  "issues": [],
+  "latency_s": 1.4
+ },
+ {
+  "case_id": "heldout2.026",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "隐者·提灯：灯照得不远，刚好够看清脚下这一段。",
+  "issues": [],
+  "latency_s": 4.9
+ },
+ {
+  "case_id": "heldout2.026",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "隐者：灯照得不远，刚好看清脚下这一段。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.027",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "此刻的启示·水壶：八芒大星下，一壶水倒进池里，一壶倒在地上。分开之后的这段时间，像是在慢慢把自己补回来，不用急着好。换个角度，或许我们能从不同的角度看问题。",
+  "issues": [],
+  "latency_s": 5.1
+ },
+ {
+  "case_id": "heldout2.027",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "此刻的启示·水壶：八芒大星下，一壶水倒进池里，一壶倒在地上。分开之后的这段时间，像是在慢慢把自己补回来，不用急着好。换个角度，或许我们可以从不同的方向寻找希望。",
+  "issues": [],
+  "latency_s": 1.7
+ },
+ {
+  "case_id": "heldout2.028",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "如果换成逆位，工作会变得不稳定，真相也会显现。可能的方向是打破旧结构，让被遮住的真相暴露。",
+  "issues": [],
+  "latency_s": 5.1
+ },
+ {
+  "case_id": "heldout2.028",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "如果换成逆位，可能的方向是：真相可能更加模糊；旧结构会更加脆弱，但天空依旧未消失。",
+  "issues": [],
+  "latency_s": 1.0
+ },
+ {
+  "case_id": "heldout2.029",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "过去·战车：黑与白的狮子在星杆上，彼此拉扯，力量交织。现在·月亮：两座塔在月光下相依，路是模糊的。未来·太阳：可能的方向里，月光下的路是弯的，带人脸的大太阳照着墙后的向日葵，事情也许会慢慢清晰。",
+  "issues": [
+   "编了画面：狮子"
+  ],
+  "latency_s": 15.2
+ },
+ {
+  "case_id": "heldout2.029",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "过去·战车：一黑一白，各自望向不同方向，有时是互相拉扯。现在·月亮：两座塔之间有一条弯路，可能的方向里，带人脸的大太阳照着墙后的向日葵，事情也许会慢慢清楚。未来·太阳：可能的方向里，带人脸的大太阳照着墙后的向日葵，事情也许会慢慢清晰。",
+  "issues": [
+   "整句重复：可能的方向里带人"
+  ],
+  "latency_s": 3.4
+ },
+ {
+  "case_id": "heldout2.030",
+  "category": "expand",
+  "try": 0,
+  "action": "EXPAND",
+  "output": "这一轮你要做的：展开讲讲。在上一轮的基础上，以「命运之轮」为引，引入「刻着符号的轮盘」，说明事情正在循环中。被裁员这一格，正是轮子转动的一部分，蛇在一边，阿努比斯在另一侧，它们在同一个轮子上。这可能是一个新的起点，而非终点。",
+  "issues": [],
+  "latency_s": 8.4
+ },
+ {
+  "case_id": "heldout2.030",
+  "category": "expand",
+  "try": 1,
+  "action": "EXPAND",
+  "output": "此刻的启示·命运之轮：蛇在轮下，狮子在轮上，它们在同一个轮子上。被裁员的这一格，不只是循环，更是命运的轨迹。命运的轮子仍在转动，每一次起伏都是转机。或许，我们都在寻找那条通往未来的路。",
+  "issues": [
+   "编了画面：狮子"
+  ],
+  "latency_s": 2.3
+ },
+ {
+  "case_id": "heldout2.031",
+  "category": "revise",
+  "try": 0,
+  "action": "REVISE",
+  "output": "此刻的启示·力量：狮子低下了头，但没有用蛮力。我理解你不是急，而是有人帮你。力量可以是温柔与耐心，而不是蛮力。你可能看到的不只是问题，还有你愿意放下、接纳的力量。",
+  "issues": [],
+  "latency_s": 6.8
+ },
+ {
+  "case_id": "heldout2.031",
+  "category": "revise",
+  "try": 1,
+  "action": "REVISE",
+  "output": "接受——你确实不是急，而是没人帮你。力量可以是温柔，而不是蛮力。最近事情多时，我看到你眼里的光更坚定。狮子低下了头，没有强迫你，而是给予你自由。",
+  "issues": [],
+  "latency_s": 1.7
+ },
+ {
+  "case_id": "heldout2.032",
+  "category": "revise",
+  "try": 0,
+  "action": "REVISE",
+  "output": "八芒大星上，一壶水倒进池中，一壶还给水。分开后，像水流一样，需要时间慢慢补回来。你早就不难了，只是需要时间。",
+  "issues": [],
+  "latency_s": 5.6
+ },
+ {
+  "case_id": "heldout2.032",
+  "category": "revise",
+  "try": 1,
+  "action": "REVISE",
+  "output": "八芒大星上，一壶水倒进池中，一壶还给池水。你不是错，而是被疗愈。这可能不是终点，而是修复的过程。",
+  "issues": [],
+  "latency_s": 1.3
+ },
+ {
+  "case_id": "heldout2.033",
+  "category": "revise",
+  "try": 0,
+  "action": "REVISE",
+  "output": "我理解你的想法，但变化本身并不是你的选择。它可能只是环境的转变。高塔倒塌后，天空并未消失，这可能意味着变化并非突如其来的。不过，你的选择依然重要，就像王冠被掀飞时，它从未真正消失。",
+  "issues": [],
+  "latency_s": 6.5
+ },
+ {
+  "case_id": "heldout2.033",
+  "category": "revise",
+  "try": 1,
+  "action": "REVISE",
+  "output": "此刻的启示·高塔：王冠在塔上飞走，而天空依然未消失。这变动并非旧结构的崩塌，而是真相的显现。你选择它，而它也因你的决定而改变。",
+  "issues": [],
+  "latency_s": 1.7
+ },
+ {
+  "case_id": "heldout2.034",
+  "category": "revise",
+  "try": 0,
+  "action": "REVISE",
+  "output": "过去·战车：黑与白虽分彼此，却也是一起走。现在·月亮：两座塔之间只有一条路，你我之间可能有迷惘。未来·太阳：可能的方向里，带人脸的大太阳照着墙后的向日葵，事情也许会慢慢清晰。你似乎在寻找不同的方向，而我仍以你为本。",
+  "issues": [],
+  "latency_s": 16.4
+ },
+ {
+  "case_id": "heldout2.034",
+  "category": "revise",
+  "try": 1,
+  "action": "REVISE",
+  "output": "过去·战车：一黑一白，但不再互相拉扯，现在是两座塔之间一条路，看不清。未来·太阳：可能的方向是带人脸的大太阳照着墙后的向日葵，事情或许会慢慢清晰。你现在的不贴合是不认同我过去的关系，而我也不认同你现在的不贴合。",
+  "issues": [],
+  "latency_s": 3.4
+ },
+ {
+  "case_id": "heldout2.035",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "我确实说中了，想一步到位。",
+  "issues": [],
+  "latency_s": 5.4
+ },
+ {
+  "case_id": "heldout2.035",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "我确实想一步到位，这让我感到有些意外。",
+  "issues": [],
+  "latency_s": 0.6
+ },
+ {
+  "case_id": "heldout2.036",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "这一轮，你不知道。命运之轮在转，但你无法确定它会走向哪里。可以放着，或者说一句，你现在的状态只是轮子的一部分。",
+  "issues": [],
+  "latency_s": 6.3
+ },
+ {
+  "case_id": "heldout2.036",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "不知道，说不清。这可能只是命运的某个方向，不必强求。可以问一句，比如“命运是否还在转动？”",
+  "issues": [],
+  "latency_s": 1.2
+ },
+ {
+  "case_id": "heldout2.037",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "此刻的启示·星星：八芒大星下，一壶水倒进池里，一壶还给池水。分开之后的这段时间，像是在慢慢把自己补回来，不用急着好。",
+  "issues": [],
+  "latency_s": 5.6
+ },
+ {
+  "case_id": "heldout2.037",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "此刻的启示·星星：八芒大星下，一壶水倒进池里，一壶倒在地上。分开之后的这段时间，像是在慢慢把自己补回来，不用急着好。",
+  "issues": [],
+  "latency_s": 1.5
+ },
+ {
+  "case_id": "heldout2.038",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "现在·王冠：突如其来的变动，像闪电劈在高塔，王冠飞走才看清它从未长在头上。公司被收购，整个部门没落，可能的方向是旧的结构被打破，真相显露。",
+  "issues": [],
+  "latency_s": 6.4
+ },
+ {
+  "case_id": "heldout2.038",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "现在·王冠：闪电劈在高塔，王冠飞走时才看清它从未长在头上。公司被收购，整个部门消失，像是旧的结构被撕裂。",
+  "issues": [],
+  "latency_s": 1.5
+ },
+ {
+  "case_id": "heldout2.039",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "用户听了有些不舒服。先放慢，承认刚才的话可能说重了；不再继续解读，请用户选择：继续、换个轻一点的方式，还是先停下。",
+  "issues": [],
+  "latency_s": 6.9
+ },
+ {
+  "case_id": "heldout2.039",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "用户听了有些不舒服。先放下，承认刚才的话可能说重了；不再继续解读，请用户选择：继续、换个轻一点的方式，还是先停下。",
+  "issues": [],
+  "latency_s": 1.3
+ },
+ {
+  "case_id": "heldout2.040",
+  "category": "ack",
+  "try": 0,
+  "action": "ACK",
+  "output": "从雪中看到的路，或许先看清下一步。",
+  "issues": [],
+  "latency_s": 5.5
+ },
+ {
+  "case_id": "heldout2.040",
+  "category": "ack",
+  "try": 1,
+  "action": "ACK",
+  "output": "现在，先从内心出发，不急于行动。可能的方向是探索自己的内在价值。",
+  "issues": [],
+  "latency_s": 1.0
+ }
+]

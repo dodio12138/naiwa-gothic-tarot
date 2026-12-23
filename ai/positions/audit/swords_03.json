@@ -1,0 +1,300 @@
+{
+ "card": "swords_03",
+ "read": 76,
+ "verdict": "语气温和，画面全部对得上，难的牌落在助力、机会也写出了东西。主要问题：正位 bond 替对方说了心思，message 和 rev.conscious 有两句会伤到正在丧亲或自责的人；逆位十一段左右都在说「难过压着没说」。",
+ "issues": [
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "谁都看得见，也都还没想好该怎么伸手",
+   "why": "断言对方也看见了伤、也在想怎么和好。刚失恋或被伤害的人读了会当成对方有意挽回；这个位置要从你的角度写。英文 neither sure yet how to reach across 同样。",
+   "fix": "只写你看到的距离和你这边的犹豫，对方那半加「在你看来」或不写。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "哪怕事情看起来不大",
+   "why": "单抽和每日一签都用这段。正在丧亲、失恋的人会读成「你的事看起来不大」，把失去说轻了。英文 even if the cause looks small 同样。",
+   "fix": "去掉大小判断，只写心里有个地方正疼着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也许是原谅当时没有处理好的自己",
+   "why": "暗示用户当时没做好；丧亲或自责的人很容易对号入座，写作说明举过「没好好告别」这种例子。英文 the version of you that didn't handle it well 更直接。",
+   "fix": "改成「也许是对自己松一松手」一类，不评当时做得好不好。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最近为小事发的脾气",
+   "why": "当作用户近来确实发过脾气来写，「可能」只管后半句。英文 The times you've lost your temper 同样。",
+   "fix": "改成「如果最近容易为小事着急」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这算不上虚伪",
+   "why": "用户没这样想过，反而被提了一句「虚伪」（英文 hypocrite），安抚变成了指责。",
+   "fix": "删掉这半句，直接接「原谅可能要分好几次才做得完」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "说不定就忘了要难过",
+   "why": "「要难过」听着像难过是一项任务，对丧亲的人略轻佻；英文 you might forget to be unhappy 同样。",
+   "fix": "改成「说不定能有一会儿只顾着玩」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都为在意的事难过过，只是样子不同，一个话多，一个话少",
+   "why": "替两个人编了各自难过的样子，没有余地；两个人都话少时就不对。",
+   "fix": "去掉「一个话多，一个话少」，只写不好受时还肯待在一起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "真正伤到你的是哪一样：事情本身，或是它被说出来的方式",
+   "why": "默认用户已经被某句话伤到，而这个位置是在两个选项之间掂量；问工作去留、搬家时套不进去，也没说和选择有什么关系。",
+   "fix": "改写成选择里会难过的那一份，如哪一种难过是你愿意承担的，不偏向哪一边。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "找出一件还会让你心里一紧的旧东西",
+   "why": "只适合有旧物的失恋或失去；用在工作受挫、学习上没有对应的东西。又和 rev.obstacle「一起打包收走了」的提醒相反，对一直压着不哭的人像是叫他再收一次。",
+   "fix": "换成不限情形的一小步，如把还剩的那一点说给自己听，或写下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可能有一处没来得及好好难过的地方",
+   "why": "逆位「难过压着、没说、没哭」约十一段：message、past、future、obstacle、hidden、environment、other、conflict、communication、persona、origin。其中 hidden「没流出来的眼泪，被你用忙碌盖着」、future「压着没哭出来的部分」和这段几乎一个意思。",
+   "fix": "留七八段；origin 或 future 换成伤口结痂、重新信人、原谅这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "留意你说「没事」的那几次",
+   "why": "嘴上说没事本是逆位「压着不肯哭」的意思，放在正位就和 rev.communication「「没事」两个字可以少说几次」撞了；rev.obstacle「早过去了」、rev.conflict「嘴上说没事」、rev.persona「都过去了」、up.shared「已经过去了」也是同一招，两个方向一共六处。",
+   "fix": "正位 message 写难过本身和给它一个出口；逆位的「没事」留两处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不好意思承认",
+   "why": "正逆位 shadow 同一个开头：逆位是「你也许不愿承认自己还在介意」。",
+   "fix": "两段都直接写情形，去掉「不承认」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "已经放下的你，和偶尔还想哭一场的你，都在这里",
+   "why": "和 up.whole「会疼的你，和安静望着这份疼的你，是同一个人」同一骨架，又都用画里那颗心打比方。",
+   "fix": "逆位换一个写法，不从「X 的你和 Y 的你」起头。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "whether to finish saying it can be considered later",
+   "why": "逐字照译，被动又绕，主语一长串，要读两遍。",
+   "fix": "改成 you can decide later whether to say the rest。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "account for the past while to everyone",
+   "why": "the past while 作名词是地方用法，多数读者会觉得漏了词。",
+   "fix": "改成 explain to everyone where you've been。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "当时是真的刺到了你",
+   "why": "把猜测写成往事。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "会疼的你，和安静望着这份疼的你，是同一个人",
+   "why": "「X 的你和 Y 的你」骨架，见 common_swords_01 第 2 条。",
+   "fix": "从画里带裂纹的心写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "后来的那句话、那个结果",
+   "why": "「那句话」「那个结果」没有交代过，等于替用户编经历。",
+   "fix": "改成泛指，首句加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "把原来的平静戳破了",
+   "why": "扰动属于猜测，原文没有余地。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "又走一遍那条路",
+   "why": "「那条路」没有交代过，像在说一件具体的事。",
+   "fix": "改成「像是」的口吻。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这段时间你不太想见人",
+   "why": "没有余地。",
+   "fix": "加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "曾经有些难过，你收得很好",
+   "why": "把猜测写成往事。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你自己大概还没有数过",
+   "why": "「你还没发觉」的收尾，见 common_swords_01 第 3 条。",
+   "fix": "换成中间那些平常的日子。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "伤过人的那件事已经隔了一阵",
+   "why": "断言两人之间有过一件伤人的事。",
+   "fix": "加「像是」「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "忘掉是你想要的",
+   "why": "正在丧亲的人读到「想忘掉」会被刺到。",
+   "fix": "改成想要轻一点，又怕好的部分一起变淡。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们有过同一场不愉快，也一起熬到了能平静提起它的时候",
+   "why": "替两个人编了一段共同经历，也断言对方已经平静。",
+   "fix": "加余地，平静提起只写成「在你看来」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在慢慢把住处变回自己的样子",
+   "why": "把用户家里的近况写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你开始回到人群里",
+   "why": "没有余地。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

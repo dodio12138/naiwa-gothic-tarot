@@ -1,0 +1,97 @@
+{
+ "card": "cups_03",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "身边有人替你高兴，你可能还在惦记下一件没做完的。",
+   "why": "独居、没有朋友的人读到是一句不成立的断言。",
+   "zh": "事情到了可以歇口气、分一分成果的时候，像画里那篮装得满满的葡萄。身边也许有人替你高兴，你可能还在惦记下一件没做完的。",
+   "en": "Things have reached a point where you can rest and share what's come of it, like the full basket of grapes in the card. Someone may well be glad for you, while you're perhaps still fretting over the next task.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "给两三个许久没见的朋友发条消息，定一顿饭",
+   "why": "没有朋友的人拿到一条做不到的建议。",
+   "zh": "挑一个许久没见，或者常打照面却没好好聊过的人，约一顿饭，时间地点都写上。不用等大喜事，最近做成的一件小事就够当由头。",
+   "en": "Pick someone you haven't seen in a while, or often run into but never properly talked with, and set a meal, time and place included. No need for grand news; some small thing you've recently finished is excuse enough.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "翻翻最近的聊天记录，叫得动的人也许不少",
+   "why": "没有朋友的人照做，翻完只会更确认没人可叫，位置还是「助力」。",
+   "zh": "帮得上忙的，未必得是很熟的人：楼下店里的老板，点头之交的邻居，群里那个热心的。话说出去，担子就有机会分着扛。",
+   "en": "Help needn't come from close friends: the person who runs the shop downstairs, a neighbour you nod to, someone obliging in a group chat. Say the word, and the load has a chance of being shared.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "钱花在饭桌和礼物上，你最不心疼。",
+   "why": "欠债、失业的人读到「花钱不心疼」会刺一下。",
+   "zh": "哪怕手头不宽，给人添一双筷子你也不心疼。葡萄装了一篮，分出去才算派上用场，你真正看重的是围着它坐下的人。",
+   "en": "Even when money is short, you don't mind setting one more place at the table. A basketful of grapes is only put to use once it's passed around, and what you truly value is the people sitting around it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "亲近需要一点分寸，哪些话只留在两个人之间，不妨先讲好。",
+   "why": "正被伴侣或家人伤害的人，会读成「这是两个人的事，先讲好别往外说」，正好堵住求助。",
+   "zh": "画里有座三层喷泉，水一层层往下落，秘密传开也是这样。托付心事之前，不妨先想想交给谁最稳当；真正难受的事，找个信得过的人说，不算泄密。",
+   "en": "The card has a three-tiered fountain with water falling from level to level, and secrets spread the same way. Before confiding something, consider whose hands are safest; telling someone you trust about what truly hurts isn't giving away a secret.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.bond",
+   "ok": true,
+   "note": "「也许多了些」有余地，写的是旁人掺和，没有断言第三者。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "有分量但语气平，「也许」「可能」都在。"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "比较只有一瞬，随后真心高兴，不伤人。"
+  },
+  {
+   "at": "up.conflict",
+   "ok": true,
+   "note": "两种想法都说有道理，没有归罪。"
+  },
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "约不齐贴牌义，也有「也许」。"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "占点小便宜写得轻快，不指责。"
+  }
+ ]
+}

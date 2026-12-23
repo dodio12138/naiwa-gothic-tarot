@@ -1,0 +1,277 @@
+{
+ "card": "cups_05",
+ "read": 76,
+ "verdict": "画面基本准确，正位多数段落克制、说得具体，没有催人振作。问题集中在逆位：几段对刚失去亲人或刚分手的人会很伤，引力那段尤其要改；正位反复是「回放过去」和「别催我」，有三个角色正逆位说的是同一件事。",
+ "issues": [
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "把你往前拉的是桥那头的日子：没做完的计划，想再见一面的人",
+   "why": "圣杯五是丧失和哀悼的牌。刚失去亲人的人读到「桥那头」有「想再见一面的人」，还「把你往前拉」「带过去一点」，会直接读成去和逝者见面，在情绪低的人那里有风险。英文 a person you'd like to see again 同样。",
+   "fix": "去掉「桥那头有想见的人」，拉力写成眼前生活里的具体事，如没做完的计划、约好的一顿饭，不用过桥的比方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也许有一部分的你不想恢复得太快，因为难过的时候，别人会温柔些，要求也少些",
+   "why": "虽有「也许」，对丧亲、失恋的人等于说「你拖着不好是为了让人让着你」。后面「这念头并不丢人」又把它坐实了。",
+   "fix": "换成这张牌的另一面：自责、不敢说自己也生气、不愿承认当时其实有预感之类，不给难过安上好处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "于是偶尔故意再难过一下，算是有个交代",
+   "why": "说人的难过是故意的，和审计里 major_13「其实松了口气、装难过」同类；另外正逆位的阴影都把难过写成有目的的，两段撞意思。「怕好得太快等于辜负」也已在 up.hopes 说过。",
+   "fix": "去掉「故意」，写恢复路上不好意思说的别的事，如仍会嫉妒没经历过这些的人、还留着一点怨。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "失去过的东西没有白来一趟，它让你更懂得体谅旁人的难处",
+   "why": "给失去找好处，正在丧亲的人听来是「这事教会了你」，也偏说教。",
+   "fix": "写现在让人有寄托的事本身（能陪别人安静坐着），不替失去算收获。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "盘点之后你发现，损失是有限的，够用的东西比想象中多",
+   "why": "把用户的经济状况当事实写，而且把损失说轻了；真的损失很大的人读来不对。",
+   "fix": "加「也许」，只写注意力从补窟窿转到用好手头的，不评损失大小。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "别人那边都说开了，剩下你还没放过自己。你替这件旧事守着一份歉意",
+   "why": "断定别人都已了结、错在用户，还编了「每次有人请你往前一步，你都说再等等」。没说开的人、并没做错什么的人读来都不对。",
+   "fix": "写成「也许最难放过的是自己」，不断言别人那边的状态，也不预设用户有错。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "说起往后，你们又肯用「一起」这个词了",
+   "why": "没有「在你看来」，把和好当成已经发生的事，也替对方表了态；刚分手的人在关系位抽到会很刺。",
+   "fix": "加「在你看来」「也许」，写气氛松动的程度，不写已经重新说「一起」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "两个人都还在它旁边打转",
+   "why": "断言对方也还没放下；关系位要从用户的角度写。",
+   "fix": "加「在你看来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一个还在难过，一个已经想往前走，快慢对不上",
+   "why": "和 rev.conflict「这一页在一方那里已经翻过去了，另一方偶尔还要翻回来看看」是同一个冲突，正逆位分不开。",
+   "fix": "正位改写失望本身引出的摩擦，如互相怪当初谁没留心、一个要谈一个不想提；快慢不一留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "后来的许多谨慎，都像是从那片打湿的草地上长出来的",
+   "why": "和 rev.origin「每一步都留了余地，这种小心后来成了习惯」同一个收尾：受挫之后留下谨慎。正逆位的起源只差一个比方。整段也没有余地，直接断定事情起于失望。",
+   "fix": "正位写最初投进去的期待有多重，逆位保留「带着教训重新开始」；加一处「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "那片打湿的草地",
+   "why": "画面里三只杯口朝着河，水直接流进小河，symbols 也只写「杯口里的水流进前方的小河」，没有草地被打湿。英文 that wet patch of grass 同样。",
+   "fix": "比方改用流进河里的水，或不用画面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "当时费了很大力气才放下的，如今想起来只剩一点淡淡的酸",
+   "why": "和 up.past「那份难过如今轻了一些」是同一件事：旧的难过现在淡了。「只剩一点」对丧亲的人也说轻了。",
+   "fix": "逆位写那段反复本身留下了什么（如学会了走走停停也算走），不写还剩多少难过。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "脑子里像有一台不停倒带的机器，总停在出错的那一幕",
+   "why": "和 up.obstacle「一遍遍回放「要是当时」」、up.gravity「一次次绕回同一个地方……换个结尾」、up.self「总觉得当初多留个心就不会这样」四段同一个意思，阻碍、思想、引力遮住位置名分不开。",
+   "fix": "回放留给 mind；obstacle 改写目光只在失去的那边、眼前的事没人管；gravity 写还想挽回的渴望或对那个人的牵挂。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你需要有人坐在旁边，不急着劝",
+   "why": "「别催、慢慢来」撑了八段：up.future「慢些也无妨」、up.conscious「别被人催着翻篇」、up.self、up.option「不要求你马上振作」、rev.future「桥不催人」、rev.self「慢慢来的余地」、rev.environment「步子仍归你自己定」、rev.present。up.self 和 up.conscious 因此撞在一起；「安静坐在旁边」又见于 up.support、up.common、rev.spirit。",
+   "fix": "conscious 留「不想被催」，self 只写对自己太严；其余去掉不催的收尾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你可能比自己以为的走得更远了",
+   "why": "和 rev.message「你可能已经走出来一截，只是还没告诉自己」同一句话，启示和现状分不开。",
+   "fix": "present 去掉这句，落在此刻忽轻忽重的具体样子上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "忽然发觉自己一整天没想起那件事",
+   "why": "「没想起它的一天」在 up.hopes「一次也没想起它」、rev.conscious「睁开眼先想到的是当天要做的事」里都用过。",
+   "fix": "扰动只留迟来的道歉，或换一个别的好转。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个原本指望得上的安排落了空",
+   "why": "写作说明要求扰动留余地，这里是既成事实；英文 you'd been counting on 说得更死。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "少掉的那一笔让你心疼",
+   "why": "断定用户损失了钱；「列出来数一数」又和 up.advice 的「记下两样还在的」是同一个动作。",
+   "fix": "写成「若有一笔没了」，后半落在缺口怎样占住注意力，去掉清点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "聚会上你常坐得靠边，笑也跟得上，只是心思在别处",
+   "why": "群体位要求留余地，这里把用户在朋友间的样子当事实写；rev.community「你又回到人群里来了」同样。",
+   "fix": "加「也许」「最近可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "去水边吹吹风",
+   "why": "劝情绪很低的人独自去水边不稳妥；一段里还并列了三条建议。",
+   "fix": "换成别的感官小事，如开窗透气、在楼下走一圈，只留一两样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "手感会慢慢找回来",
+   "why": "没有余地的保证；英文 can gradually return 是留了余地的。",
+   "fix": "改成「也许会」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "愿意陪你的人也知道该坐到哪儿",
+   "why": "「坐到哪儿」不知道指什么，要想一下才明白是说怎么陪；英文 know where to sit 更难懂。",
+   "fix": "直说：知道该怎么陪你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "慢歌和潦草的几笔画，难过的时候也做得成",
+   "why": "「慢歌……做得成」搭配不当；「常常更真」也没说清真在哪里。",
+   "fix": "改成「难过的时候也能哼慢歌、画几笔」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Nothing has been quite fun lately",
+   "why": "quite fun 用在否定句里不自然。",
+   "fix": "Nothing has been much fun lately。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a whole day had gone by without thinking of it",
+   "why": "thinking 没有主语，读成是这一天没想起它。",
+   "fix": "without your thinking of it。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "each time you tidy up a little",
+   "why": "中文「收拾好一点」是说整理心情，英文读成打扫屋子。",
+   "fix": "each time you pull yourself together a little（随中文一起改）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "how to offer a way down",
+   "why": "「递台阶」逐字翻，英文读者看不懂。",
+   "fix": "how to let each other back down gracefully。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "card": "major_07",
+ "up": {
+  "message": {
+   "zh": "一黑一白两只狮身兽连在同一根横杆上，哪一只偏了，车都得跟着歪。你手上那几件事大概也这样连着，最近是谁先偏的，看车往哪边去就知道。",
+   "en": "The black sphinx and the white one are chained to the same bar, so if either veers, the carriage goes with it. The things you're driving are probably linked like that too, and the way you've been drifting shows which one pulled first."
+  },
+  "past": {
+   "zh": "性子相反的人，互相冲突的要求，还有你自己的两种念头，也许有一阵子，都靠你咬着牙拢到一处。旁人多半只看见车跑得稳，没看见你攥得有多紧。",
+   "en": "Opposite temperaments, clashing demands, your own two minds: for a time you may have gritted your teeth and held them all together. People probably saw how steadily it ran and missed how tightly you were gripping."
+  },
+  "present": {
+   "zh": "车已经上路，你手里同时牵着几件性子不同的事，大体都还听你的。局面是握得住的，只是注意力一刻也散不得。",
+   "en": "You're under way, managing several matters of very different temper, and on the whole they do as you ask. Things are well in hand, so long as your attention doesn't wander for a moment."
+  },
+  "future": {
+   "zh": "拖了一阵的事也许会有明显的推进，你拍板也可能越来越快。路上大概还会碰上几个岔口，两股劲又各想各的，到时得重新拢一拢。",
+   "en": "Something long delayed might move noticeably, and you could grow quicker at making the call. There may still be a few forks ahead where the two forces want different things again and need gathering back into line."
+  },
+  "obstacle": {
+   "zh": "同时牵着两股相反的力气，本身就很累人。这边一松，那边就抢；注意力全用在拉住它们上，沿途有没有更近的路，也就没空去看。",
+   "en": "Holding two opposite forces together is tiring in itself. Slacken on one side and the other pulls ahead; with all your attention spent on keeping them in line, there's none left to notice a shorter road."
+  },
+  "advice": {
+   "zh": "从手上的目标里选定一个，连续三天，把最清醒的那一小时都给它。其余的照常放着，三天之后再看要不要换。",
+   "en": "Choose one of your current goals and give it your clearest hour for three days running. Leave the rest where they are, and see after that whether to switch."
+  },
+  "support": {
+   "zh": "方向定了，这就省下一大半力气。画里的车上有一顶缀星的华盖，你也有一个抬头就看得见的目标，吵闹声再大，照着它走就不会偏太多。",
+   "en": "The direction is settled, and that saves a good half of the effort. The chariot has its canopy of stars; you too have an aim you can see by looking up, and however loud it gets, it keeps you from drifting far."
+  },
+  "hidden": {
+   "zh": "这股往前冲的劲里，也许藏着一点不服气，想让某个人看看你做得到。它推得动你，也可能悄悄把目标换成了「赢给人看」。",
+   "en": "Within this forward push there may be a touch of defiance, a wish to show a certain someone you can do it. It moves you, and it might also have quietly turned the goal into winning for an audience."
+  },
+  "conscious": {
+   "zh": "你要的是赢，而且要赢得干净：目标、期限、标准都由自己亲手定下。为了它，你愿意推掉一些玩乐，也愿意管住自己的脾气。",
+   "en": "You want to win, and to win cleanly, with the goal, the deadline and the standard all set by you. For that you're willing to turn down some fun and keep your own temper in check."
+  },
+  "self": {
+   "zh": "习惯了自己定方向，被人安排就会浑身不自在。你需要看得见的进展，哪怕每天只挪一小段，心里才觉得踏实。",
+   "en": "You're used to being the one who steers, and being arranged by others makes you restless. You need progress you can see, even a short stretch a day, to feel steady."
+  },
+  "other": {
+   "zh": "在你眼里，这个人很有主意，说走就走，几乎不露怯。你看到的多半是金冠和权杖那一面，路上的颠簸，对方未必会主动提起。",
+   "en": "To you this person seems sure of themselves, quick to set off and hardly ever rattled. You're mostly seeing the side with the crown and sceptre; the rough patches of the road might go unmentioned."
+  },
+  "bond": {
+   "zh": "你们像画里那两只一黑一白的狮身兽，脾气相反，被同一根横杆连着。在你看来，只要说好去哪里，差别反倒能让两个人走得更稳。",
+   "en": "You two are like the black and white sphinxes, opposite in temper and linked to one crossbar. As you see it, once you agree where you're going, the difference can make you steadier."
+  },
+  "environment": {
+   "zh": "周围比的是谁先到，旁边的人一提速，你的脚也跟着往下踩。这样的场子能把你的劲头逼出来，只是赛道是别人画的，终点未必是你要去的地方。",
+   "en": "Around you it's all about who gets there first; someone beside you speeds up and your own foot goes down. It brings out your drive, but the track was drawn by others, and its finish may not be where you're heading."
+  },
+  "hopes": {
+   "zh": "赢了就得一直赢下去，输了又像一场白忙，心心念念的那个结果因此有点烫手。名次公布前的那一刻，兴奋和发慌分不出先后。",
+   "en": "Win, and you'd have to keep on winning; lose, and all that effort seems wasted, so the result you long for is a little hot to hold. Just before the places are read out, thrill and panic arrive together."
+  },
+  "option": {
+   "zh": "日历可能排得满满当当，而你走路都带着风。成效来得快，人容易上瘾，连等红灯的那半分钟，也许都在想下一步。",
+   "en": "The calendar might be packed and your stride quick. Fast results can be habit-forming, and you may find yourself planning the next move even in the half minute at a red light."
+  },
+  "factor": {
+   "zh": "速度先放一边，真正要掂量的是你愿意朝这个方向走多久。一时的冲劲谁都有，三个月后还肯不肯为它早起，是另一回事。",
+   "en": "Set speed aside; what needs weighing is how long you'd be willing to keep heading this way. Anyone can manage a burst, but whether you'd still get up early for it in three months is another matter."
+  },
+  "gain": {
+   "zh": "你可能会收获一种少见的痛快：自己定下的事，亲手把它做成了。往后再碰上两头拉扯的局面，你也许更有把握。",
+   "en": "You might gain a rare satisfaction: something you decided on, brought off with your own hands. The next time things pull in two directions, you could feel surer of yourself."
+  },
+  "cost": {
+   "zh": "眼睛只盯着目标，别的就容易漏掉，生日、聚会、闲聊，都可能一次次改期。你还得一直撑着有把握的样子，累了也不太好说。",
+   "en": "With your eyes fixed on the goal, other things slip by; birthdays, dinners and idle chats may be put off again and again. You'd also have to keep looking certain, which makes it hard to say you're tired."
+  },
+  "common": {
+   "zh": "你们都受不了原地打转，说定的事恨不得当周就动手。也许正因为都好胜，在同一边使劲时特别痛快，一个想到办法，另一个就接着往下做。",
+   "en": "Neither of you can bear going in circles; once something's agreed you want it started that week. Perhaps because you're both competitive, pulling on the same side feels great, one finding the way and the other carrying it on."
+  },
+  "conflict": {
+   "zh": "冲得太快的那几天，你们容易只顾赶路，忘了看旁边的人跟上没有。到了地方一回头，才看见一张累坏了的脸，高兴和抱歉挤在一起，谁也没心思庆祝。",
+   "en": "On the days the two of you charge ahead, either one can end up watching only the road and forget to check on the other. You arrive, look round and see an exhausted face; triumph and guilt get mixed, and nobody feels like celebrating."
+  },
+  "communication": {
+   "zh": "一开口就把想做成什么讲明，大家才知道该往哪边使劲。你讲话快而有力，中间记得停两秒，让人有机会插进来。",
+   "en": "Say in your first sentence what you want to achieve, so people know which way to pull. You speak fast and with force, so leave a two-second gap for someone to come in."
+  },
+  "body": {
+   "zh": "你可以靠意志走很远，困了说快到了，腿酸了说再走一段，身体也真的听令。它拉得动，不过拉车的也要吃饭喝水，别等到了站才想起来。",
+   "en": "You can go a long way on willpower, telling sleepiness you're nearly there and sore legs just a bit more, and your body does obey. It can pull the load, but whatever pulls a cart needs food and water before the last stop."
+  },
+  "mind": {
+   "zh": "你给思路定好了线，念头一跑偏就被叫回来，连发呆都有时限。这样的脑子很能成事，只是不常告诉你，它其实想在哪一站多看两眼。",
+   "en": "You've laid a track for your thinking, and any thought that strays is called back; even daydreaming has a time limit. A mind like this gets things done, though it seldom tells you at which stop it would have liked to linger."
+  },
+  "spirit": {
+   "zh": "头顶那片缀满金星的华盖，像是你给自己定的方向：白天再忙乱，抬头还认得路。能为一件值得的事全力以赴，你就觉得没有虚度。",
+   "en": "The canopy of gold stars is like the direction you've set yourself: however hectic the day, you look up and know the way. Giving your all to something worthwhile is what keeps time from feeling wasted."
+  },
+  "persona": {
+   "zh": "你说「走吧」的时候，人已经站起来了。大家未必知道要去哪儿，先跟上再问，等你想起来解释，队伍已经出了城门。",
+   "en": "By the time you say “let's go”, you're on your feet. People may not know where to, but they follow first and ask later, and you're all through the city gate before you remember to explain."
+  },
+  "shadow": {
+   "zh": "你也许不喜欢听人说你强势，可别人的步子一慢，你就忍不住伸手接过来。那份着急底下，多半是怕事情脱了手。",
+   "en": "You may dislike being called forceful, yet when someone slows down you can't help taking over. Beneath the impatience there's probably a fear of things slipping from your hands."
+  },
+  "whole": {
+   "zh": "你驾得动这辆车，靠的是懂它们：哪天黑的肯出力，哪天白的要哄一哄。这份懂是一天天攒下来的，谁也替不了你。",
+   "en": "You can drive this chariot because you know the pair of them: the days the black one will pull, the days the white one needs coaxing. That knowledge was gathered slowly, and no one else could have it for you."
+  },
+  "origin": {
+   "zh": "最初大概是一个很硬的决心：不能再这样停着。后来的计划、规矩、作息，多半是从这句话里长出来的，你至今做事也还带着那股劲。",
+   "en": "It probably started with a firm resolve: no more standing still. Most of the plans, the rules and the daily timetable grew out of that sentence, and you still carry its force into what you do."
+  },
+  "disturbance": {
+   "zh": "可能是绿灯忽然亮了：等了很久的许可、名额和空档，一起到了手上。一直在等的人，反而要在很短的时间里想清楚先往哪边开。",
+   "en": "Perhaps the light suddenly turned green, and the permission, the place and the free time you'd waited for all came at once. Used to waiting, you now had very little time to decide which way to drive."
+  },
+  "gravity": {
+   "zh": "远处像有一座亮着灯的城，让你总想再赶一程。你说得出许多理由，真正拉着你的，是想亲手把一件事做成的念头。",
+   "en": "It's as if a lit castle stood in the distance, always making you want to go one stretch further. You can give many reasons, but what draws you is the wish to bring something off yourself."
+  },
+  "resources": {
+   "zh": "手里的东西都得跟着目标走，用不上的先卸下车。这样花钱很见效，只是留给路上歇脚的那一份，常常也一并省掉了。",
+   "en": "Everything you have goes to the goal, and whatever doesn't help gets unloaded. Spending like this gets results, though the part meant for stopping to rest along the way tends to be cut as well."
+  },
+  "roots": {
+   "zh": "让你安心的家，也许是一个不用拿主意的地方：晚饭有什么吃什么，几点睡也不必安排。在外面总要做主，回到这里能一晚上什么都不决定，就是休息。",
+   "en": "The home that settles you may be a place without decisions: supper is whatever there is, and bedtime needs no planning. You're always in charge outside, so an evening of deciding nothing is real rest."
+  },
+  "joy": {
+   "zh": "比赛、闯关、拼一个比上次更难的模型，有一点难度的玩法最让你来劲。规则清楚，输赢当场见分晓，输了你也会笑着要求再来一局。",
+   "en": "Races, puzzles, a model kit harder than the last one: you like your fun with a bit of challenge. The rules are clear and the result comes at once, and when you lose you laugh and ask for another round."
+  },
+  "daily": {
+   "zh": "清单列好，闹钟定好，上午就能划掉一半，这种利落让你很受用。下午留一格空白吧，临时冒出来的事总要有地方放。",
+   "en": "List written, alarm set, half of it crossed off by noon: you thrive on that briskness. Leave one blank slot in the afternoon, since whatever crops up needs somewhere to go."
+  },
+  "shared": {
+   "zh": "和人合伙做一件事，你得让出一部分决定权，这对你不算容易。变化也许就从听完对方的打算再拍板开始，共有的东西因此更像是两个人的。",
+   "en": "Going into something jointly means giving up part of the say, which doesn't come easily to you. The change may begin with hearing the other person's plan before you decide, so that what's shared feels like it belongs to both."
+  },
+  "horizons": {
+   "zh": "地图上没去过的地方，你看着就想出发。学东西也是先上路，遇到不会的再补，所以你弄懂的道理，都带着自己走过的痕迹。",
+   "en": "Places you've never been to on a map make you want to pack. You learn the same way, setting out first and filling the gaps as they come, so what you understand carries the marks of your own road."
+  },
+  "calling": {
+   "zh": "坏天气里还能带队，这是你给自己定的样子：主意稳，再难协调的几拨人也拢得到一处。到终点时，你希望事情做成了，队伍也没有散。",
+   "en": "Someone who can lead a team in foul weather is the standard you've set yourself: steady in judgement, able to bring awkward factions together. At the finish, you'd like the job done and the team still intact."
+  },
+  "community": {
+   "zh": "大家都想做的事，有你在就容易真的出发。你给自己定的目标也一样直接，只是走得快的时候，可能要数一数后面的人还在不在。",
+   "en": "When everyone wants to do something, having you there makes it easier to actually set off. The goals you set yourself are just as direct, though at that speed you may need to check who is still behind you."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "停在路口的车，和抛了锚的车，远远看去差不多。你眼下若是走得慢，也许是心里两边还没商量好往哪儿去，先别急着认定是自己不行。",
+   "en": "A carriage waiting at a crossroads and one that has broken down look much the same from afar. If you're moving slowly right now, perhaps two sides of you haven't agreed where to go; don't be quick to decide that you're the thing at fault."
+  },
+  "past": {
+   "zh": "早先有一程走得太急，方向换过几次，力气多半花在了拉扯上。当时也许怪自己不够用力，现在看，可能是几件事同时在拽你，本来就走不直。",
+   "en": "An earlier stretch was taken too fast, with changes of direction and most of the effort lost to tugging. You may have blamed yourself for not trying hard enough, when perhaps several things were pulling at once and no straight line was possible."
+  },
+  "present": {
+   "zh": "你一边使劲往前，一边心里有一半在往回拽，所以走得特别累。路好不好走先不说，光是这两边谁也没说服谁，就已经很耗力气。",
+   "en": "You're pushing forward while half of you pulls back, which is why it's so tiring. Whatever the road itself is like, having two halves that can't persuade each other is wearing enough."
+  },
+  "future": {
+   "zh": "再这样两头使劲，可能会先耗光耐心，计划也许要停下来重排。停一停未必是坏事，方向理顺了，慢慢走也能走远。",
+   "en": "Keep straining both ways and patience might run out first, and the plan could have to stop and be redrawn. That pause may not be bad; with the direction sorted, even a slow pace can go far."
+  },
+  "obstacle": {
+   "zh": "你想靠更用力来解决问题，可方向没对上，越用力偏得越多。旁人劝你慢一点，你听着像是在拖后腿。",
+   "en": "You try to fix it by pushing harder, but with the direction off, more force only takes you further astray. When someone suggests slowing down, it sounds to you like being held back."
+  },
+  "advice": {
+   "zh": "两股劲拧着的时候，先让其中一股歇一天：这一整天只顾一头，另一头明说轮到明天。轮着来，比同时拽着两边省力。",
+   "en": "When two drives are pulling against each other, rest one of them for a day. Give the whole day to one side and tell the other its turn is tomorrow; taking turns costs less than hauling on both at once."
+  },
+  "support": {
+   "zh": "两股劲都还在，说明你并不缺力气，只是没排出先后。手上也许有一件事，一拿起来就不觉得费劲，它可以替其他几件打个头阵。",
+   "en": "Both forces are still there, so you aren't short of strength, only of an order to use it in. There may be one task that feels light whenever you take it up; let it lead the others."
+  },
+  "hidden": {
+   "zh": "两头拉扯，也许是因为两件事用的是同一份力气：白天给了这件，晚上那件就没得使。你可能一直在怪自己不专心，没算过总共有多少。",
+   "en": "The pull in two directions may come from both tasks drawing on the same supply: what goes to one by day isn't there for the other by night. You might have been blaming your focus without ever adding up how much there is."
+  },
+  "conscious": {
+   "zh": "你最想要的，是把局面重新抓回手里。进度、人手、时间，每一样你都在盯，也知道自己盯得太紧了。",
+   "en": "What you want most is to get things back under control. You're watching the schedule, the people and the hours, and you know you're gripping too hard."
+  },
+  "self": {
+   "zh": "你对自己很不客气，走慢一点就当成不争气。两头都拉着你，哪边你也不想辜负，眼下最盼的，是有一头先松一松，让你把气喘匀。",
+   "en": "You're hard on yourself and treat any slowing down as weakness. You're being pulled from two sides and don't want to let either down; what you long for is one of them to slacken, so you can get your breath back."
+  },
+  "other": {
+   "zh": "你觉得对方忽快忽慢，刚说要往东，转眼又往西，脾气也跟着路况变。坐在旁边的你，老想伸手帮着扶一把方向，又怕越扶越歪。",
+   "en": "You feel this person speeds up and stalls, heading east one moment and west the next, with a temper that follows the road. Sitting beside them, you keep wanting to reach over and steady the course, and fear you'd make it worse."
+  },
+  "bond": {
+   "zh": "画里那两只狮身兽一只朝前、一只侧望，眼下你们俩给你的感觉也差不多：嘴上都说好，指的却像是两个去处。还没有为它吵过，只是一谈到下一步，话就变得含糊。",
+   "en": "One sphinx in the card faces forward and one looks aside, and the two of you feel much like that to you: both say yes, yet seem to mean different places. There's been no quarrel, only vagueness whenever the next step comes up."
+  },
+  "environment": {
+   "zh": "周围像画里那片风暴云，翻涌着没个定形，要求一天一变。你刚调好方向，新的指令又到了，这份乱有一大半来自外面。",
+   "en": "Your surroundings are like the storm clouds in the card, churning and shapeless, with demands that change daily. You've barely adjusted course when a new order arrives; much of this disorder comes from outside."
+  },
+  "hopes": {
+   "zh": "要是有谁说一声「先歇会儿吧」，你大概会松一口气；真歇下来，又惦记别人已经走出多远。想歇和不敢歇，说的都是你太累了。",
+   "en": "If someone told you to take a break, you'd probably breathe easier; once you did, you'd start wondering how far ahead the others had got. Wanting a rest and not daring to take one both say how tired you are."
+  },
+  "option": {
+   "zh": "计划表上可能涂涂改改，刚往东走两步，又被叫回来。你或许有几天跟自己生气，也有几天忽然想通，慢慢开也算在往前。",
+   "en": "The schedule may be full of crossings-out: two steps east, then called back. Some days you might be cross with yourself, and on others it could dawn on you that driving slowly still counts as moving."
+  },
+  "factor": {
+   "zh": "比力气大小更要紧的，是几股力气有没有朝着一个方向。你想要的，你答应过别人的，你每天实际在做的，若各走各的，再快也会打转。",
+   "en": "More important than how hard you're pulling is whether everything pulls the same way. If what you want, what you've promised and what you do each day head off separately, even great speed only goes in circles."
+  },
+  "gain": {
+   "zh": "眼看别人用另一套办法把事做成，也许有点别扭，也有点痛快。少握一条缰绳，最在意的那件事，可能反而走直了。",
+   "en": "Watching others get it done in a way that isn't yours might feel odd and also rather satisfying. With one less rein in your hands, the thing you care about most could actually run straighter."
+  },
+  "cost": {
+   "zh": "不少力气可能要花在掉头和返工上，旁人的耐心也会磨薄一些。最费的是信心，每改一次方向，就要重新说服自己一遍。",
+   "en": "A good deal of effort could go into turning back and redoing things, and other people's patience may wear thin. Confidence costs the most: with each change of direction you have to persuade yourself again."
+  },
+  "common": {
+   "zh": "你们可能在同一件事上都下了很大的力气，所以谁也不肯随便换方向。拌嘴归拌嘴，吵的多半是走哪条路、走多快；肯使劲这一点，两个人倒是很像。",
+   "en": "You may both have put a great deal into the same thing, which is why neither changes direction lightly. The bickering is mostly about which road to take and how fast; in being willing to pull hard, you're rather alike."
+  },
+  "conflict": {
+   "zh": "争的是谁说了算，这次让了一步，下次就要讨回来。事情停在原地，两边却都累得不轻，因为力气全用在了抵住彼此。",
+   "en": "The fight is over who decides, and a step given up this time gets claimed back the next. Nothing moves, yet both of you are worn out, since all the strength goes into holding each other off."
+  },
+  "communication": {
+   "zh": "一着急，你的话就成了命令，人家只听见语气，没听见内容。先喝口水，一次只讲一件事，等这件说明白了再讲下一件。",
+   "en": "When you're rushed, your words come out as orders, and people hear the tone and miss the content. Take a sip of water, say one thing at a time, and wait until it's understood before the next."
+  },
+  "body": {
+   "zh": "身体也像被两头拉着：人已经累了，手脚还停不下来，肩膀端得高高的。找件轻的、只往一处使力的事，比如跟着一首慢歌把毛巾叠好，也许会松快些。",
+   "en": "Your body seems pulled two ways as well: tired, yet unable to keep still, shoulders held high. Something light that asks for one kind of effort, like folding towels to a slow song, may loosen you a little."
+  },
+  "mind": {
+   "zh": "想法刚朝一个方向跑起来，就被你自己拽了回去：那样太冒进，这样又太窝囊。缰绳勒得越紧，它们越不肯并排走。",
+   "en": "An idea has barely set off one way before you haul it back: that would be reckless, this would be timid. The tighter you hold the reins, the less your thoughts are willing to pull side by side."
+  },
+  "spirit": {
+   "zh": "目标把日子照得很亮，也照得别处都暗了。你偶尔会羡慕没什么追求的人，站在路边看两只麻雀抢一粒米，也能看得那么高兴。",
+   "en": "A goal lights your days brightly and leaves everything else in the dark. Now and then you envy people with nothing to chase, who can stand at the roadside watching two sparrows fight over a grain of rice and be so pleased."
+  },
+  "persona": {
+   "zh": "别人看到的你总在赶时间，语速快，主意变得也快。其实开头那股架势有几分是撑出来的，你怕一慢就露了底。",
+   "en": "People see someone always short of time, quick to speak and quick to change plans. Some of that opening bravado is put on; you worry that slowing down would give you away."
+  },
+  "shadow": {
+   "zh": "主意拿了一个又一个，你心里也许正盼着有人能替你拿一次，对错都不用你担。这个念头和你平时的样子不太搭，可能只在很累的时候才冒出来。",
+   "en": "After making one decision upon another, you may be longing for someone to make the next one, right or wrong, so that it isn't on you. It doesn't fit your usual manner, and perhaps only surfaces when you're very tired."
+  },
+  "whole": {
+   "zh": "从握得死紧到全不想管，中间其实还有一大段：管三样，放两样，剩下的明天再说。它不起眼，可你多半的日子都在那里过。",
+   "en": "Between gripping everything and dropping it all there's a wide middle: handle three things, let two go, leave the rest for tomorrow. It isn't much to look at, but it's where most of your days are lived."
+  },
+  "origin": {
+   "zh": "起步时，也许只知道要离开原来的地方，没想清楚要去哪里。这件事的底子因此是一股「先走再说」的劲，力气很足，去处却一直空着。",
+   "en": "At the start, perhaps all you knew was that you wanted to leave where you were, with no clear idea where to go. So it rests on a feeling of “just get moving”: plenty of force, and the destination still blank."
+  },
+  "disturbance": {
+   "zh": "原本顺当的计划，可能卡在了一道没料到的关卡上：该批的没批，该开的门没开。手上忽然空下来，平时被忙碌盖住的问题也许就会冒头。",
+   "en": "A smooth plan may have stuck at a barrier you hadn't expected: an approval that didn't come, a door that stayed shut. With your hands suddenly idle, problems the busyness had been hiding could come to the surface."
+  },
+  "gravity": {
+   "zh": "你本来只想看看别人走到哪里了，看完脚下就快了。一眼接一眼，方向也跟着偏，等静下来才想起，那个终点可能是人家的。",
+   "en": "You only meant to see how far the others had got, and then you sped up. Glance after glance, your direction shifted too, and only when it's quiet do you realise that the finish line may be someone else's."
+  },
+  "resources": {
+   "zh": "摊子铺得开，每一处都押了一点本钱，先停哪边都舍不得。两头的开支各走各的，你夹在中间，成了唯一看得见两本账的人。",
+   "en": "You're spread wide, with a little staked in every place and none of it easy to stop. The two sides run up their own costs, and you stand in the middle, the only one who sees both sets of books."
+  },
+  "roots": {
+   "zh": "家该是什么样子，你心里也许有两个版本：一个要井井有条，一个要随便躺。两边一直没商量好，先照着其中一个，弄出一个让你坐得住的角落。",
+   "en": "You may carry two versions of what home should be: one in perfect order, one where you can sprawl anywhere. They haven't come to terms yet, so follow one of them and make a single corner you can settle in."
+  },
+  "joy": {
+   "zh": "玩也要玩出成绩，画一张画就想着能不能给人看，下一盘棋先惦记排名。难怪越玩越没劲，有些快乐是不计分的。",
+   "en": "Even play has to produce results: a drawing must be fit to show, and a game of chess is all about the ranking. No wonder it's going flat; some kinds of fun don't keep score."
+  },
+  "daily": {
+   "zh": "你赶得很急，赶到一半才发现，照着走的是从前的旧地址。力气一点没少花，只是出发时方向偏了，回头又得把来路重走一遍。",
+   "en": "You're rushing along, and halfway there you find you've been following an old address. No effort was spared; the heading was off from the start, and now the same ground has to be covered again."
+  },
+  "shared": {
+   "zh": "两股力气各拉一头，共有的东西就停在中间，谁也没用上。也许得有人先下车看看路，顺便想想，自己非赢不可的到底是哪一样。",
+   "en": "With two forces pulling at opposite ends, what you share stays stuck in the middle, no use to anyone. Perhaps someone has to climb down and look at the road, and think over what exactly they're so set on winning."
+  },
+  "horizons": {
+   "zh": "你急着给大问题找个定论，书翻到一半就下了判断。远路上的道理常常自相矛盾，容它们并排走一会儿，看到的会更多。",
+   "en": "You're in a hurry to settle the big questions and pass judgement halfway through the book. Ideas met far from home often contradict each other; let them travel side by side for a while and you'll see more."
+  },
+  "calling": {
+   "zh": "座前那枚月桂徽章看着很风光，你一路往上赶，忽然分不清是想成为那样的人，还是只想当第一。这一点，比多赢一次更值得花时间想。",
+   "en": "The laurel-wreathed emblem looks splendid, and climbing fast, you suddenly can't tell whether you want to become that person or only to be first. That deserves more of your time than one more win."
+  },
+  "community": {
+   "zh": "也许你习惯替大家定好方向，觉得这样省事，也是一番好意。朋友未必反对你选的地方，可能只是想在出发之前被问一声。",
+   "en": "You may be used to choosing the direction for everyone, because it saves trouble and you mean well. Friends might not mind the destination at all; perhaps they'd just like to be asked before setting off."
+  }
+ }
+}

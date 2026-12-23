@@ -1,0 +1,89 @@
+{
+ "id": "cups_12",
+ "name": {
+  "zh": "圣杯骑士",
+  "en": "KNIGHT OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "浪漫",
+   "邀请",
+   "追随内心"
+  ],
+  "en": [
+   "Romance",
+   "Invitation",
+   "Following the heart"
+  ]
+ },
+ "upright": {
+  "zh": "骑士把杯子捧在胸前，缓缓渡河而来，带来浪漫的邀请或一个由心出发的提议。跟着感觉走。",
+  "en": "The knight crosses the river slowly, cup held to his chest — a romantic invitation or a heartfelt proposal. Follow your feelings."
+ },
+ "reversed": {
+  "zh": "甜言蜜语不可靠，或情绪化、不切实际的追求。",
+  "en": "Sweet talk you can't trust, or a moody, unrealistic pursuit."
+ },
+ "advice": {
+  "upright": {
+   "zh": "用心表达，但也要准备好行动。",
+   "en": "Express it from the heart — and be ready to act."
+  },
+  "reversed": {
+   "zh": "看对方怎么做，而不只是怎么说。",
+   "en": "Watch what they do, not just what they say."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "浪漫的追求者、约会邀请或求婚。",
+   "work": "收到创意类工作邀约，或跟随热情转换方向。"
+  },
+  "reversed": {
+   "love": "对方说得好听做得少，或你沉迷于浪漫想象。",
+   "work": "情绪化决定，事后后悔。"
+  }
+ },
+ "picture": {
+  "zh": "薄雾中柔和的银金色光里，奶蛙穿着刻金色百合纹的银甲、戴着两侧长白羽翼的头盔，披灰蓝绣百合斗篷，骑着一匹白马缓步涉过浅河，双手把一只圣杯捧在胸前，直视前方。左上垂着柳枝，两岸开着白百合，远处山丘上有拱门废墟和山影。",
+  "en": "In soft misty silver-gold light, Naiwa in silver armor engraved with gold lilies, a helmet with white feathered wings on both sides, and a grey-blue lily-embroidered cape rides a white horse slowly through a shallow river, holding a cup to its chest with both hands and looking straight ahead. Willow branches hang at upper left, white lilies bloom on the banks, and arched ruins and mountains rise in the distance."
+ },
+ "symbols_zh": [
+  "奶蛙穿银色铠甲，甲片和护腕上刻金色百合与卷叶，披灰蓝斗篷，斗篷绣金纹和白百合、下摆带金流苏",
+  "银色头盔两侧各伸出一只白色羽翼",
+  "双手把圣杯捧在胸前，没有向前伸出",
+  "眼睛直视前方，嘴是平线，神情平静",
+  "一匹白马朝右缓步走在浅水里，抬起一条前腿溅起水花，鬃毛长而卷；戴嵌蓝宝石的金色笼头，胸带上有百合纹章和流苏",
+  "一条清浅的河，水面闪着光",
+  "左上方一棵垂柳，柳枝垂下",
+  "两岸草丛里开着白百合",
+  "两侧远处山坡上有圆拱石门和引水桥样的废墟",
+  "远处是起伏的山丘和雾气"
+ ],
+ "light": {
+  "zh": [
+   "真诚",
+   "理想"
+  ],
+  "en": [
+   "Sincerity",
+   "Idealism"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "空许诺",
+   "爱上想象"
+  ],
+  "en": [
+   "Empty promises",
+   "In love with an image"
+  ]
+ },
+ "states": {
+  "lack": "心动了也只放在心里，等对方先开口，不肯为想要的人或事走出一步。",
+  "balance": "带着心意慢慢靠近，把话说得真诚，也愿意看清对方和现实本来的样子。",
+  "excess": "爱上的是自己想象中的那个人，说得多、做得少，热情来得快退得也快。",
+  "blocked": "想去表白、去追梦，却被现实条件拦着，心意只能捧在胸前，河还过不去。"
+ }
+}

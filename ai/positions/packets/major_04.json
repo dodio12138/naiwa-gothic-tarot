@@ -1,0 +1,88 @@
+{
+ "id": "major_04",
+ "name": {
+  "zh": "皇帝",
+  "en": "THE EMPEROR"
+ },
+ "keywords": {
+  "zh": [
+   "秩序",
+   "结构",
+   "权威"
+  ],
+  "en": [
+   "Order",
+   "Structure",
+   "Authority"
+  ]
+ },
+ "upright": {
+  "zh": "建立规则与边界，以稳定的结构掌控局面。责任感会带来真正的力量。",
+  "en": "Set rules and boundaries, and command the situation with steady structure. Responsibility brings real power."
+ },
+ "reversed": {
+  "zh": "控制欲过强或秩序崩塌。僵化的规则需要松动，失控的局面需要框架。",
+  "en": "Too much control, or order collapsing. Rigid rules need loosening; chaos needs a frame."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给自己的生活画一张清楚的结构图。",
+   "en": "Draw a clear structure for your life."
+  },
+  "reversed": {
+   "zh": "放下一点控制，也补上一点纪律。",
+   "en": "Let go of a little control; add a little discipline."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "稳定、可靠、愿意承担的关系。明确的承诺比浪漫的话更有分量。",
+   "work": "建立流程、定规则、带团队的好时机。你说的话有分量，敢于拍板吧。"
+  },
+  "reversed": {
+   "love": "一方太强势，或者谁都不愿负责。控制不等于保护。",
+   "work": "管得太死，或者完全没人管。规矩要么松一松，要么赶紧立起来。"
+  }
+ },
+ "picture": {
+  "zh": "血红色天空下，奶蛙戴红丝绒金冠，端坐在刻着四个公羊头的黑色石宝座上，一手十字顶权杖、一手金十字圆球；身后是锯齿状岩山和古拱桥。",
+  "en": "Under a blood-red sky, Naiwa in a gold crown sits upright on a black stone throne carved with four ram heads, cross-topped sceptre in one hand and gold orb in the other; jagged rock mountains and old aqueducts rise behind."
+ },
+ "symbols_zh": [
+  "宝座顶端和扶手上共四个铜色公羊头",
+  "带尖顶装饰的黑色石宝座，立在台阶上",
+  "一手握顶端为十字花饰、镶红宝石的金权杖",
+  "另一手托着顶有十字的金色宝球",
+  "戴着镶红宝石、内衬红丝绒的金冠",
+  "两侧是尖锐的灰色岩山，云雾缭绕",
+  "翻涌的血红色天空",
+  "红丝绒斗篷垂下，绣金色鹰纹",
+  "山间有几段古拱桥"
+ ],
+ "light": {
+  "zh": [
+   "责任",
+   "稳定"
+  ],
+  "en": [
+   "Responsibility",
+   "Stability"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "专制",
+   "控制"
+  ],
+  "en": [
+   "Tyranny",
+   "Control"
+  ]
+ },
+ "states": {
+  "lack": "规则和边界都很模糊，事情各自散开，没有人愿意担起定下框架的责任。",
+  "balance": "定下清楚的规则与边界，承担决定的后果，让周围的人有可以依靠的结构。",
+  "excess": "秩序收得过紧，不容商量，一切都必须按照自己的方式运转。",
+  "blocked": "有能力也有意愿建立秩序，却没有授权或位置，规划始终无法落地。"
+ }
+}

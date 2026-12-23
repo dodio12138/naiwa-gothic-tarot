@@ -1,0 +1,311 @@
+{
+ "card": "wands_01",
+ "up": {
+  "message": {
+   "zh": "你那个才冒头的念头，眼下最怕的也许是一句「这能有什么用」，不管是谁说的。刚点着的火，风大了会歪，柴添猛了也会闷住。",
+   "en": "What your new idea has most to fear right now may be the remark “and what's the use of that,” whoever happens to say it. A fire just lit bends in a strong wind, and too much wood at once will smother it."
+  },
+  "past": {
+   "zh": "那些日子里，你大概对什么都好奇，见了没试过的东西就想上手摸一摸。做坏的也许比做成的多，如今记得的，多半是手心发热、天黑了都没发觉的那股劲。",
+   "en": "In those days you were probably curious about everything, and anything untried made you want to pick it up. You may have spoiled more than you finished; what you remember is most likely the warm hands, and not noticing it had got dark."
+  },
+  "present": {
+   "zh": "你手里正有一件刚起头的事，热乎着，样子还没定。外人大概看不出什么，你自己已经开始为它腾时间、找材料。",
+   "en": "You have something newly begun on your hands, still warm and without a settled shape. Others probably can't see much yet, but you're already clearing time and gathering what it needs."
+  },
+  "future": {
+   "zh": "照这个势头走下去，念头可能会长成一件看得见的东西，先是草稿，再是有人愿意试用的初版。能长多大，还要看你肯给它多少时间。",
+   "en": "If this keeps up, the idea may grow into something visible: a draft first, then an early version someone is willing to try. How far it goes still depends on the time you give it."
+  },
+  "obstacle": {
+   "zh": "劲头来得比条件早。工具还没齐，搭档还没找到，日程上也没有空格，你手里握着一团火，眼下却没有炉子可放。",
+   "en": "The drive has come before the means. The tools aren't all here, there's no partner yet and no gap in the diary; you're holding a fire and have no stove to put it in."
+  },
+  "advice": {
+   "zh": "给这个念头二十分钟：画一张草图，写一个开头，或者打一通电话。时间到了就停，明天再看它还热不热。",
+   "en": "Give the idea twenty minutes: make a sketch, write an opening, or place one phone call. Stop when the time is up, and see tomorrow whether it's still warm."
+  },
+  "support": {
+   "zh": "你手边最好用的，是那股想动手的劲。它能带你越过最难的第一步，也容易传给旁人，听你说起这件事，别人往往也愿意搭把手。",
+   "en": "The most useful thing you have is the itch to get your hands on it. It can carry you past the hardest first step, and it's catching: people who hear you talk about this often want to help."
+  },
+  "hidden": {
+   "zh": "这股劲头也许有个来处，你没太留意，可能是看过的一场演出，或是谁随口说的「你也可以试试」。火星兴许早就落下了，现在才冒烟。",
+   "en": "This spark may have come from somewhere you didn't notice, perhaps a show you saw or a casual “you could try it too.” It might have landed a while ago and only now begun to smoke."
+  },
+  "conscious": {
+   "zh": "你要做一件像自己的东西：念头是自己的，做法也是自己的，哪怕粗糙一点。为了它，你愿意推掉几个别的邀约。",
+   "en": "You want to make something that feels like yours, in the idea and in the way it's done, even if it comes out a bit rough. You're willing to turn down a few invitations for it."
+  },
+  "self": {
+   "zh": "手上有新东西在做时，你更喜欢自己。先别问有什么用，也别急着要方案，让你由着性子试上几天，你的劲头自己就来了。",
+   "en": "You like yourself better when you have something new in the works. If nobody asks what it's for or wants a proposal just yet, and you can try things your own way for a few days, the drive comes by itself."
+  },
+  "other": {
+   "zh": "在你眼里，对方像刚点着的柴火，说起新主意眼睛发亮，走到哪里都带着热气。你原本只打算听听，听到一半，已经在想自己能出点什么。",
+   "en": "To you, this person is like kindling that has just caught, bright-eyed over new ideas and bringing warmth into every room. You only meant to listen, and halfway through you're already thinking what you could chip in."
+  },
+  "bond": {
+   "zh": "相处里可能正多出一点新的火花。也许是你们头一回聊到半夜，也许是认识多年后忽然想一起学样东西，气氛比往常活，话也多了。",
+   "en": "There may be a fresh spark between you. Perhaps you talked past midnight for the first time, or after many years you suddenly want to learn something together. The air feels livelier, and there's more to say."
+  },
+  "environment": {
+   "zh": "身边可能有新东西在冒头：谁在张罗一个新项目，谁贴出了招人的告示，常听见的一句话是「要不试试」。这种氛围推着你，让动手变得容易。",
+   "en": "New things may be sprouting around you: someone is setting up a project, someone has put up a notice looking for people, and “why not try it” is in the air. The mood nudges you along and makes starting easier."
+  },
+  "hopes": {
+   "zh": "那个想法，你怕它刚点着就灭，让看着的人笑话；可你也想看它亮起来，哪怕只亮一回。所以总是说到一半，就笑着带过去。",
+   "en": "You're afraid the idea might catch like a flame and then go out while people watch. You also want to see it burn, even if only once. So you tell half of it, then laugh and change the subject."
+  },
+  "option": {
+   "zh": "醒得可能比闹钟早，因为昨晚想到的那个法子还没试。桌子乱着，茶也许放凉了，累是累，眼睛倒是亮的。",
+   "en": "You might wake before the alarm because last night's idea hasn't been tried yet. The desk may be a mess and the tea gone cold; you'd be tired, and bright-eyed all the same."
+  },
+  "factor": {
+   "zh": "开了头以后第二步是什么，眼下说不说得出来，很有参考价值。火苗刚起时谁都看得见亮，往后添什么柴，才关系到它烧得了多久。",
+   "en": "It tells you something whether you can already name the second step after the beginning. Anyone can see the light when a flame first catches; what you'd feed it afterwards decides how long it burns."
+  },
+  "gain": {
+   "zh": "工具怎么拿，材料是什么脾气，试过几回，手可能就先懂了。那种早上一睁眼就想动手的劲头，也许才是最让人舍不得的一份收获。",
+   "en": "How to hold the tool, how the material behaves: after a few tries your hands might understand before you do. The best of it could be waking up already wanting to get started."
+  },
+  "cost": {
+   "zh": "新的事一开头就要吃时间，原本留给休息和旧计划的晚上，会先被它占去。你还得忍受一段笨手笨脚、拿不出成果的日子。",
+   "en": "Anything new eats time from the start, and the evenings you kept for rest or older plans tend to go first. You'd also have to put up with a clumsy stretch and nothing to show for it."
+  },
+  "common": {
+   "zh": "你们的许多事，也许都从一句「要不试试」开始。主意最早是谁的，往往说不清，反正一个刚点着，另一个就来添柴。",
+   "en": "A good many things between you may have begun with “why don't we try.” Whose idea it was first is often hard to say; one of you strikes the spark and the other is there with more wood."
+  },
+  "conflict": {
+   "zh": "快的那个已经在穿鞋，慢的那个还在问去干什么。话赶话时，急的觉得被泼冷水，稳的觉得被拽着跑。有时吵的是快慢，有时是有人并不想去，两样得分开说。",
+   "en": "One is already putting on shoes while the other is still asking what the trip is for. In the heat of it, one feels doused and the other dragged along. Sometimes the quarrel is about pace, and sometimes one of you doesn't want to go; those need talking about separately."
+  },
+  "communication": {
+   "zh": "有了想法就趁热讲，先用一句话说清想做什么，细节留到别人问起。有人兴冲冲跟你讲新点子时，先听完，再提哪里行不通。",
+   "en": "Share an idea while it's warm: one sentence on what you want to do, with the details saved for when people ask. When someone brings you theirs, hear it all before pointing out what won't work."
+  },
+  "body": {
+   "zh": "碰上感兴趣的事，你也许会忽然有了精神，困意也退了。白天适合多动动手脚，晚上给自己留个收工的钟点，别让兴头把觉挤掉。",
+   "en": "When something interests you, you may find yourself suddenly awake and the sleepiness gone. Daytime is good for moving about; at night, keep a fixed hour for stopping so that excitement doesn't crowd out sleep."
+  },
+  "mind": {
+   "zh": "这个点子还没想完，下一个已经探出头来。脑子转得快是好事，旁边放张纸，把它们一个个接住，会省下不少力气。",
+   "en": "Before you've finished with one idea, the next is already peeking out. A quick mind is a fine thing, and a sheet of paper beside you to catch each thought saves it a good deal of effort."
+  },
+  "spirit": {
+   "zh": "从没有到有的那一刻，对你有特别的分量：白纸上落下第一笔，安静的屋里响起第一个音。在这种时刻，你觉得日子过得很实在。",
+   "en": "The moment when nothing becomes something carries special weight for you: the first stroke on white paper, the first note in a quiet room. At such times, life feels solid and real."
+  },
+  "persona": {
+   "zh": "旁人多半觉得你爽快：主意说来就来，有话直说，碰上没做过的事也敢应下来。细节通常是应完之后才想到的，你也不太慌。",
+   "en": "People tend to find you forthright: ideas come quickly, you say what you mean, and you'll agree to things you've never done. The details usually occur to you afterwards, and that doesn't bother you much."
+  },
+  "shadow": {
+   "zh": "冲得快的时候，你可能漏听了别人提醒的细节。也许是怕兴头一凉就捡不起来，所以宁可先跑起来，再回头听。",
+   "en": "When you rush ahead, you may miss the details others tried to point out. Perhaps you're afraid that once the excitement cools you won't get it back, so you'd sooner start running and listen later."
+  },
+  "whole": {
+   "zh": "一件事做得再起劲，你中途也会坐下来喝口水，看看还剩多少柴。冲劲和这份看顾出自同一双手，你两样都有，只是前一样更容易被人看见。",
+   "en": "Even when you're working at full tilt, you stop for a drink of water and check how much firewood is left. The drive and the care come from the same pair of hands. You have both; the first is simply easier for others to see."
+  },
+  "origin": {
+   "zh": "像画里从云中伸出的那只手，也许有人或有件事把机会递到了你面前，你伸手去够，事情才归了你。底子里有两份力：递的一份，够的一份。",
+   "en": "Like the hand reaching out of the cloud in the card, someone or something may have held a chance out to you, and it became yours when you reached for it. There are two efforts at the base: the offering and the reaching."
+  },
+  "disturbance": {
+   "zh": "可能只是随口聊到的一句话，把你原来排好的日子撞歪了一点。那个主意赖着不走，手上的旧事于是显得有些没滋味。",
+   "en": "It could be something as slight as a passing remark that knocked your neat schedule a little askew. The idea won't leave, and the things you were already doing have begun to seem rather flat."
+  },
+  "gravity": {
+   "zh": "拉着你的，是还没够着的那一点。画里那只手五指张开，指尖离发光的杖底只差一点；差得越少，你越不甘心就这么算了。",
+   "en": "What pulls at you is the small gap that's left. In the card, the fingers are spread and their tips are just short of the glowing end of the wand. The smaller the gap, the less willing you are to leave it there."
+  },
+  "resources": {
+   "zh": "手头能动用的，你愿意先紧着开工：借来的工具，一门入门课，一块捡来的好木料。在你心里，能变成作品的东西，比摆着好看的值钱。",
+   "en": "Whatever you can spare, you'd sooner put towards getting started: borrowed tools, a beginners' class, a good piece of salvaged timber. In your eyes, things that can be turned into work are worth more than things that look nice on a shelf."
+  },
+  "roots": {
+   "zh": "让你安心的家，得有一个可以弄乱的角落，桌上摊着做到一半的东西也没人急着收。在那里，你的新主意有地方落脚。",
+   "en": "A home that settles you needs one corner you're allowed to mess up, where a half-finished thing can stay on the table and nobody rushes to clear it. Your new ideas have somewhere to land there."
+  },
+  "joy": {
+   "zh": "念头一冒出来你就想动手，等不及买齐工具：拿筷子敲鼓点，拿旧报纸打样。画里那根权杖还带着绿叶，你的快乐也是刚冒出来时最好。",
+   "en": "An idea appears and you want to begin before you've bought the tools: drumming with chopsticks, cutting patterns from old newspaper. The wand in the card is still in green leaf, and your fun is best when it's that fresh."
+  },
+  "daily": {
+   "zh": "每天上手的第一件事，最好是你有兴致的那件。趁头脑新鲜把它开个头，回消息、跑腿这类杂活，放到后面也来得及。",
+   "en": "Let the first task of your day be one you're keen on. Make a start while your mind is fresh; messages, errands and other odds and ends can wait until later."
+  },
+  "shared": {
+   "zh": "把自己在意的点子交到别人手里，需要一点胆量。对方可能会改它、添它，做出来和你想的不一样；这样共有一件东西，也许会让你学着攥得松一点。",
+   "en": "It takes some nerve to put an idea you care about into someone else's hands. They may alter it or add to it, and it may turn out differently from what you pictured. Sharing like this could teach you to hold on a little less tightly."
+  },
+  "horizons": {
+   "zh": "一门完全陌生的学问在招手，可能是一种语言，或者一项手艺。吸引你的是它的不一样：东西叫别的名字，做事讲别的规矩，你像个刚进门的学徒，样样都想问。",
+   "en": "An entirely unfamiliar subject is beckoning, perhaps a language or a craft. What draws you is how different it is: things go by other names and follow other rules, and like an apprentice on the first day, you want to ask about everything."
+  },
+  "calling": {
+   "zh": "你的志业眼下只有一个开头，没有招牌，也没有人催。先动手做上一小段，做的时候有没有忘了看表，比别人怎么评价更能说明问题。",
+   "en": "Your calling is only a beginning so far, with no sign over the door and nobody hurrying you. Do a small stretch of it first; whether you forgot to check the clock tells you more than anyone's opinion."
+  },
+  "community": {
+   "zh": "朋友里也许有人正为一件新鲜事兴冲冲的，你听着听着，手也痒了。愿望在人堆里点得快，可以挑一个你回到家还惦记着的。",
+   "en": "One of your friends may be all fired up about something new, and as you listen your own hands start to itch. Wishes catch quickly in company; pick the one you're still thinking about once you're home."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "炭火看着灭了，底下常常还是热的。有件事你很久没提，可一讲起来还是会多说几句，那里大概还留着一点火。",
+   "en": "Coals that look dead are often still warm underneath. If there's something you haven't mentioned in ages, yet you run on a little once it comes up, there's probably some fire left in it."
+  },
+  "past": {
+   "zh": "有过几次，你也许刚把想法说出口，就被一句「算了吧」浇了一下，于是先收了起来。说好过些日子再看，日子过去了，也没再想起是收在哪里。",
+   "en": "A few times you may have just spoken an idea aloud when somebody's “don't bother” came down on it like cold water, so you put it away. You meant to look again later, and later came without your recalling where it was."
+  },
+  "present": {
+   "zh": "想做的心思还在，手迟迟没动。要么方向没定，要么刚听了句扫兴的话，你一天天绕着它走，连工具都收进了抽屉。",
+   "en": "You still want to do it, but your hands haven't moved. Either the direction isn't settled or someone said something discouraging, and day after day you walk around it, with even the tools put away in a drawer."
+  },
+  "future": {
+   "zh": "如果一直等状态最好的那天，这件事可能会慢慢凉下去，变成一句「当初差点就做了」。要是肯护住其中一小块，它也许会以小一点的样子留下来。",
+   "en": "If you keep waiting for the perfect day, this may slowly cool into “I nearly did that once.” If you protect one small part of it, it might live on in a more modest form."
+  },
+  "obstacle": {
+   "zh": "画里的手指离权杖只差一点，你也总觉得差一点，却说不清差在哪里：一会儿想做大，一会儿想做精。方向没定，力气先在比较里耗掉了。",
+   "en": "The fingers in the card are just short of the wand. You also feel something is missing and can't say what: one moment you want it big, the next you want it refined. With no direction set, your strength goes into comparing."
+  },
+  "advice": {
+   "zh": "去看看当初让你起意的那样东西：重读那本书，再去一趟那家店，或者翻出那时存下的图。先把火种找着，开不开工另说。",
+   "en": "Go back to whatever gave you the idea: reread the book, visit the shop again, or dig out the picture you saved at the time. Find the spark first; whether to start work is a separate question."
+  },
+  "support": {
+   "zh": "火苗小也有小的用处，像画里草地上那几朵小雏菊，没人盯着，也没人催。你可以关起门来，把想法试到顺手为止。",
+   "en": "A small flame has its uses. Like the little daisies in the grass of this card, it draws no stares and nobody hurries it. You're free to close the door and tinker until the idea feels right."
+  },
+  "hidden": {
+   "zh": "你迟迟没有动手，底下可能还有另一层：怕真做出来，发现自己水平普通。没开始的东西总是完美的，这点甜头，你也许还没留意到。",
+   "en": "Behind the delay there may be another layer: the worry that the finished thing would turn out ordinary. What hasn't been started stays perfect, a small comfort you may not have noticed."
+  },
+  "conscious": {
+   "zh": "你想先护住手里这一点热乎劲：不急着告诉别人，也不急着做大，有一件提得起劲的事就好。扫兴的话，暂时想少听几句。",
+   "en": "You want to shelter the bit of warmth you have: no rush to tell people, no rush to make it big, just one thing you can feel keen about. Discouraging remarks you'd like to hear a little less of for now."
+  },
+  "self": {
+   "zh": "你看自己有点泄气，觉得别人说做就做，自己光有想法。一被围着问进度，那点热度就更容易凉；先在自己手里焐一会儿，你会自在些。",
+   "en": "You're a little let down by yourself; others seem to just do things while you only have ideas. People crowding round to ask how it's going cools you further, and you're easier in yourself keeping that bit of warmth in your own hands a while."
+  },
+  "other": {
+   "zh": "同一件事，上回提起时对方劲头很足，这回只是笑笑。在你看来，那点热气没有全灭，倒像怕被风吹着，用手拢着不给人看。",
+   "en": "The same subject that had this person so eager last time now gets only a smile. To you, the warmth hasn't gone out altogether; it's more as if they were cupping a hand round it, out of the wind and out of sight."
+  },
+  "bond": {
+   "zh": "想约对方做点什么的念头，你也许转过好几回，话到嘴边又换成了别的。这点热度还小，经不起一直等，也经不起一上来就问得太多。",
+   "en": "You may have thought several times of suggesting something to do together, then said something else at the last moment. The warmth is still small; it can't stand waiting for ever, or too many questions at the start."
+  },
+  "environment": {
+   "zh": "周围的风有点大：预算没批，有人摇头，还有人说「这个早就有了」。这些话未必有恶意，听多了，你的兴致还是会矮一截。",
+   "en": "It's a bit windy around you: the budget wasn't approved, someone shook their head, someone else said it's been done before. They may mean no harm, but hear it often enough and your enthusiasm shrinks."
+  },
+  "hopes": {
+   "zh": "刚觉得有点来劲，你就先提醒自己别当真。热情肯回来，你当然高兴，只怕它待几天又走，于是门只开了一条缝。",
+   "en": "The moment you feel a bit of drive, you tell yourself not to take it seriously. You'd be glad to have your enthusiasm back, and you dread it leaving again after a few days, so you open the door only a crack."
+  },
+  "option": {
+   "zh": "兴致像一盏接触不良的灯，可能亮一会儿又暗下去。没什么人喝彩，方向也没定，暗的那几天，你也许只做得了最小的一份。",
+   "en": "Your enthusiasm may behave like a lamp with a loose wire, bright for a while, then dim. With little applause and no fixed direction, you might manage only the smallest portion on the dim days."
+  },
+  "factor": {
+   "zh": "等条件齐了再动手，中间隔着多少日子，可以估一估。等的时候，兴致会慢慢变凉；不等的话，就得在缺东少西的情况下做。",
+   "en": "Estimate how many days lie between now and having everything ready. While you wait, your enthusiasm slowly cools; if you don't wait, you'd be working with this and that still missing."
+  },
+  "gain": {
+   "zh": "浇过冷水还没灭的兴趣，往往更耐用。走这条路，你也许会带着一个缩小了、但扎实得多的想法出来，做起来不必再靠一时兴奋。",
+   "en": "Interest that survives a dousing tends to last longer. This way, you might come out with an idea that is smaller but far sturdier, one that no longer depends on a rush of excitement."
+  },
+  "cost": {
+   "zh": "你可能要搭进去不少等待：等批准，等灵感，等自己提起劲来。拖得久了，连当初愿意帮忙的人，也会把这件事忘了。",
+   "en": "You may pay in waiting: for approval, for inspiration, for your own drive to return. Leave it long enough and even the people who once offered to help could forget about it."
+  },
+  "common": {
+   "zh": "你们共有的，可能是一件都还没放下的事，隔一阵就会有人提起。眼下谁也没多少余力，能一起替它挡挡风，不让它灭掉，也算一份默契。",
+   "en": "What you share may be something neither of you has quite let go of; every so often one of you brings it up. There isn't much strength to spare just now, but keeping the wind off it together is an understanding of its own."
+  },
+  "conflict": {
+   "zh": "想法刚冒头，就被问到钱和时间。问得也许有道理，火苗还是跟着矮了下去；几次以后，新鲜事不再往这边讲，安静里头藏着一点不服气。",
+   "en": "An idea has barely surfaced when the questions come about money and time. They may be reasonable, and still the flame sinks a little with each. After a few rounds new things are no longer shared, and there's some defiance in the quiet."
+  },
+  "communication": {
+   "zh": "想法还嫩的时候，不必一开始就讲给所有人听。找一个会好好听的人，先说三分，也说明白你眼下只想有人听着，意见可以晚点再提。",
+   "en": "While an idea is still tender, you needn't tell everyone. Find one good listener, share just a part of it, and mention that for now you only want to be heard; opinions can come later."
+  },
+  "body": {
+   "zh": "你像是没睡够就被叫起来的人，心里想动，身子还沉着。能早点关灯就早点关，整觉一时凑不齐，零碎睡一会儿也算，劲头要一点点攒。",
+   "en": "You're like someone woken before they've had enough sleep, willing in mind but still heavy in body. Put the lights out early when you can; if a full night isn't possible yet, short stretches count too. Vigour is saved up bit by bit."
+  },
+  "mind": {
+   "zh": "脑子里卡着一句否定的话，可能是别人说的，也可能是自己说的，新念头一冒出来就先挨它一下。你还在反复问当初为什么想做，答案是有的，只是声音小。",
+   "en": "A discouraging sentence is lodged in your head, someone else's or your own, and every new thought gets knocked by it first. You keep asking why you wanted this to begin with. There is an answer, only in a quieter voice."
+  },
+  "spirit": {
+   "zh": "一碰就停不下来的那件事，近来你碰得少了，也许是做得太像任务了。那份喜欢可能还留着一点，先别拿成果去考它。",
+   "en": "The thing you could never put down is something you pick up less lately, perhaps because it came to feel like an assignment. A little of that fondness may remain; don't test it with results just yet."
+  },
+  "persona": {
+   "zh": "「随便弄弄」，你这样介绍自己最上心的那件事，还顺手把它翻过去盖住。有人想看，你说还没弄好，眼睛却一直跟着对方的手。",
+   "en": "“Oh, just messing about” is how you introduce the thing you care about most, turning it face down as you speak. If someone asks to see, you say it isn't ready, and your eyes follow their hand."
+  },
+  "shadow": {
+   "zh": "被泼了冷水以后，你也许不只是泄气，还有一点火气，觉得说出来显得小气，就没提。那点火气不难看，会生气，多半是因为真的在意。",
+   "en": "After a dousing you may feel more than deflated; there might be some anger too, which you kept to yourself because it seemed petty. There's nothing ugly in it. People mostly get angry over things they care about."
+  },
+  "whole": {
+   "zh": "提不起劲的日子里，你还是会顺手记下一个念头，把那件事又想一遍。这点惦记和从前的兴冲冲是连着的，不必等到天天放晴，才算得上完整。",
+   "en": "Even on listless days you still jot down a thought and turn the thing over in your mind once more. That quiet caring is of a piece with your old eagerness, and you needn't have sunshine every day to be complete."
+  },
+  "origin": {
+   "zh": "想动手做这样东西，也许不是头一回了，前前后后热过几次，每次又凉下去。真要找根基，可能就在这里：放下了还会再捡起来的手艺，多半是真心喜欢。",
+   "en": "This may not be the first time you've wanted to make something like this; you've perhaps warmed to it several times and cooled again each time. If there's a foundation to be found, it may be here: a craft you put down and keep picking up is usually one you love."
+  },
+  "disturbance": {
+   "zh": "可能是你讲得正起劲，听的人低头看了一眼手机。没有谁说不好，你自己先把后半段收短了，之后再提起它，总要先垫一句「还没想好」。",
+   "en": "Perhaps you were in full flow when your listener glanced down at a phone. Nobody said it was bad, but you cut the second half short yourself, and since then you can't mention it without adding that it's only half thought out."
+  },
+  "gravity": {
+   "zh": "刚有点兴头，那句泼过来的冷话又响起来，手上跟着就慢了。它在你这里还有分量，这不奇怪，只是每次都要把你往回带两步。",
+   "en": "Just as you warm to it, that discouraging remark sounds again and your hands slow down. It still weighs something with you, which is no surprise, and each time it draws you back two steps."
+  },
+  "resources": {
+   "zh": "起头要用的那点钱和材料，也许正被别处占着：一半压在旧计划里，一半答应了别人。能先腾出多少，火就先烧多大。",
+   "en": "The bit of money and material a start would need may be tied up elsewhere: half in an old plan, half promised to someone. For now the fire can only be as big as what you manage to free."
+  },
+  "roots": {
+   "zh": "待在让你安心的地方，人也容易慢下来，新主意一进门，可能就被琐事盖住了。你需要的那份安稳，和你想做的那件事，还没学会同住一个屋檐。",
+   "en": "In the place that settles you, it's easy to slow down, and new ideas may be buried under chores as soon as they come through the door. The calm you need and the thing you want to do haven't learned to share a roof."
+  },
+  "joy": {
+   "zh": "玩也玩得有些心不在焉，画到一半去刷手机，心动了又装作没事。快乐还没走远，它只是经不起你每次都追问有什么用。",
+   "en": "Even your fun is a little absent-minded: you drop a drawing halfway to scroll your phone, or feel a flutter and act as if nothing happened. Joy hasn't gone far; it just wilts when asked what it's for."
+  },
+  "daily": {
+   "zh": "一天里总有些零碎把正事挤到最后：先回个消息，先擦擦桌子。等到终于坐下，兴致已经没了，那件事又顺延到下一天。",
+   "en": "Little things keep pushing the real task to the end of the day: one message to answer, one table to wipe. By the time you finally sit down the mood has gone, and it slides to the next day again."
+  },
+  "shared": {
+   "zh": "说好一起做的事，火候没跟上，看起来一头热、一头还在观望。需要变的也许是分法，两个人先共有一小块，比一上来就摊开全部要轻松。",
+   "en": "A thing you agreed to do together hasn't come to the boil; one side looks keen while the other hangs back. Perhaps the way you divide it needs changing, and sharing a small piece first is easier than laying everything out at once."
+  },
+  "horizons": {
+   "zh": "想学的那样东西，也许挨过一句冷水，之后就没再翻开。换一位讲得有趣的老师，或者换一本薄的，火苗有时只差一点风。",
+   "en": "The thing you wanted to learn may have had cold water thrown on it, and you haven't opened the book since. Try a teacher who makes it fun, or a thinner book; sometimes a small flame only lacks a little air."
+  },
+  "calling": {
+   "zh": "提到将来想做什么，你的答案也许有点发虚，像是还没找到合适的词。画里那根枝条长得歪歪扭扭，照样有叶子；你的志向也是活的，只是还没长直。",
+   "en": "Asked what you want to do in life, you may sound unsure, as if you hadn't found the right words. The branch in the card is crooked and still has leaves. Your ambition is alive too, only not yet straight."
+  },
+  "community": {
+   "zh": "你刚起头的想法，也许一到人多的地方就被一句玩笑岔开，慢慢地也就不提了。愿望还小的时候，挑着人说，算是一种保护。",
+   "en": "An idea you've barely begun to describe may get lost to a joke in company, until you stop mentioning it. While a wish is still small, choosing whom to tell is a way of sheltering it."
+  }
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "card": "cups_03",
+ "read": 76,
+ "verdict": "画面数量、位置都对，正位轻快，逆位有不少准的细节。问题在于正位几乎段段有吃喝举杯，逆位只写了闲话和「人多却没人说真话」，凑不齐人那一层没用上；正逆位的身体、自性撞了意思，志业和家两段把难听的事当事实说。",
+ "issues": [
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "合伙做一桌不太像样的菜",
+   "why": "吃喝和饭桌撑了十几段：obstacle「下一顿饭」、advice「定一顿饭」、hidden「一顿热饭」、bond「同一桌上的人」、gain「坐下来碰一杯」、common「摆到桌上」、body「好吃好喝」、mind「吃什么」、resources「饭桌和礼物」、roots「冰箱」、joy、daily「一盒点心」；举杯另有 message、hopes、shadow、spirit、whole。",
+   "fix": "advice、body、resources、roots 等五六段保留，其余写合作、庆功、出游、帮忙、为别人的好事高兴。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "高兴的事若没人可讲，对你来说就只剩一半",
+   "why": "和 up.conscious「你头一个念头就是告诉谁，舍不得悄悄收进抽屉」是同一句意思。两个角色在凯尔特十字里会同时出现，遮住位置名分不开。",
+   "fix": "conscious 写想要大家聚在一起、愿意出力张罗；self 只写需要什么，例如需要被算进去、需要有人为你高兴。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "好吃好喝，久坐晚归",
+   "why": "rev.body「一连几个晚上吃得太饱、睡得太晚」说的是同一种状态，连补救也都是清淡、早歇。过度属于逆位，正位先占了。",
+   "fix": "正位写相聚带来的精神和胃口，吃撑熬夜留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "爱凑到中间的，和退后一步看着大家的，合起来才完整",
+   "why": "rev.whole 是「爱热闹的你和嫌吵的你」，一对自己几乎相同，也都拿画面作比；「合起来才完整」又是这个角色的套话。",
+   "fix": "正位换一对，例如爱张罗的你和也想被人招待的你；收尾别再说完整。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你有几个叫得动的朋友",
+   "why": "断定用户身边有好几个随叫随到的朋友，正觉得孤单的人读到会刺一下。",
+   "fix": "加余地，或改写成用户自己的长处，例如开得了口、招呼得动人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别人提到你，常说和你共事很开心",
+   "why": "替别人说了评价，也断定名声已经攒下，没有余地。",
+   "fix": "改成「你希望别人提到你时会说……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你最想和谁一起庆祝，这几个名字值得放在心上",
+   "why": "前半是一个问法，后半突然变成「这几个名字」，中间没接上，要读两遍。",
+   "fix": "先说出「你最想一起庆祝的那几个人」，再说值得放在心上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想要几个说真话的朋友",
+   "why": "「人多，能说真话的少」撑了十来段：past「人多未必等于有伴」、advice「真正聊得来的人」、conscious、other「很难单独和对方说上一会儿正经话」、hopes「认得真实的你」、option「真正说得上话的也许不多」、gain「三两个真朋友」、common「一起聊过的难处很少」、calling「说得出你擅长什么的没几个」、community「能接住你一句真话的人却少」、roots 的厨房角落。",
+   "fix": "留五六段；past、option、common、community 可改写牌义里完全没用上的一层：想聚却凑不齐人，各自忙、相隔太远。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "闲话占了太多地方",
+   "why": "闲话和议论也有十来段：obstacle、bond「有人传话」、environment「被那些议论左右」、cost「被人议论」、conflict「背后的一句闲话」、communication「背后说」、mind「那阵笑是不是冲着你」、shadow「说别人闲话」、disturbance「传到你耳朵里的闲话」、roots「比较和闲话」、shared「秘密传开」。",
+   "fix": "留 obstacle、communication、shadow、shared 四五段，其余改写热闹过头误了正事、散场后的空。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "也许是背后的一句闲话，也许是当众开的一个玩笑",
+   "why": "和 rev.bond「有人传话，有人出主意，有人爱打听」是同一件事：旁人掺和，小事走样；「听的人记到现在」又断定了其中一方的心思。",
+   "fix": "bond 保留旁人掺和；conflict 换成两人自己的摩擦，例如一个还想续摊、一个早想回家。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "圈子围得太紧，外面的人进不来",
+   "why": "和 rev.environment「附近有个抱得很紧的小圈子，进去要看脸色」重复。",
+   "fix": "小圈子只留在一处，另一段写凑不齐人或群里很久没人约。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "人一聚齐，比较和闲话也跟着上了桌",
+   "why": "把用户家里写成既成事实，说明要求 roots 留余地、不假设家庭情况；家里人已不齐的人读到「一聚齐」「团圆饭」也不好受。",
+   "fix": "加「有时」「也许」，不写团圆饭，直接从那几句安静的话写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "说得出你擅长什么的没几个",
+   "why": "断定别人不知道用户的长处，后面又断定名声是「靠露脸攒来的」，两句都没有余地，读着像数落。",
+   "fix": "用「也许」起头，重点放在末句想要一件拿得出手的作品。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "代价可能是几段不咸不淡的交情，和一些被人议论的时刻",
+   "why": "以位置名「代价」开头，说明里禁止；而且前一句是去得多的代价，后一句「少去几次，位子就有人坐了」是去得少的代价，不知道在说哪条路。英文 The price may be 同样。",
+   "fix": "只写一种代价，换个开头。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "大家都去，你也去了；大家说好，你也点了头",
+   "why": "断定用户当初是随大流，还评了一句底子虚，没有余地；场景也和 up.origin「有人提了一句，大家都说好」相同。",
+   "fix": "加「也许」，换个场景。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留一个没有安排的下午，什么人也不约",
+   "why": "advice「把那个晚上留给一个真正聊得来的人」、body「空出一个不喝酒、不赴约的晚上」、joy 三段是同一个动作：空出一段时间。",
+   "fix": "body 保留，joy 换成一件自己喜欢、不用观众的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "自己可能没发觉，最近的几次聚会你都在悄悄看时间",
+   "why": "「悄悄看时间」是自己有意在做的，和「没发觉」矛盾。",
+   "fix": "去掉「没发觉」，或把动作换成不自觉的走神。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "这副样子用久了不好脱",
+   "why": "「用」和「脱」不搭，该是「穿久了」「戴久了」。",
+   "fix": "换动词即可。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你开口之前，会先多想一想了",
+   "why": "「会……了」时态含混，说不清是已经这样还是以后会这样；前面「可能是……也可能是……」也是这个角色的老句式。",
+   "fix": "改成「你开口之前总要先想一想」，前句只写一件事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "helping a friend fix a bicycle",
+   "why": "中文是「修一辆车」，读来多半是汽车，中英不是一回事。",
+   "fix": "中文写明「自行车」，或英文改成 car。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "人都到齐，杯子举起来，这样的场面你想了很久",
+   "why": "有亲人离世或刚失恋的人盼的正是「到齐」而到不齐，读来会刺痛；「会比没聚过的时候更明显」又像在劝人别聚。",
+   "fix": "不写到齐，改成想约又迟迟没开口。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "再回去独来独往就不太习惯",
+   "why": "对刚失去伴侣或亲人的人偏刺。",
+   "fix": "改成好消息打乱了安排，不写回不去。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你的周末和清静会被分走一些",
+   "why": "没有余地，像已经定了的代价。",
+   "fix": "加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这话你大概没对人说过",
+   "why": "全库 shadow 的老骨架：没跟人说过，再安抚一句。",
+   "fix": "只写那个情形，不开解。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你以为是一个人撑过来的",
+   "why": "和 up.hidden 在 cups_02 的开头、意思都相同，也替用户断定了想法。",
+   "fix": "换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "不太想面对回家后的安静",
+   "why": "刚失去家人或伴侣的人，回家后的安静是真的难受，这样写像在点破对方逃避。",
+   "fix": "换成怕推辞扫兴，答应得太顺口。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "掺进来的旁人太多了",
+   "why": "把猜测写成两人之间的既成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这点心思很常见",
+   "why": "收尾安抚是老骨架。",
+   "fix": "换成具体的后续。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有多少是你自己的，有多少是因为大家都这么选",
+   "why": "全库 factor 的老骨架「多少是 X，多少是 Y」。",
+   "fix": "换成热闹过后还剩什么。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "想要的和想躲的是同一张桌子",
+   "why": "hopes 收在「想要的和怕的是同一样」的老骨架。",
+   "fix": "末句换成具体的顾虑。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

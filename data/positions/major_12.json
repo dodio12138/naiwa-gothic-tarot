@@ -1,0 +1,311 @@
+{
+ "card": "major_12",
+ "up": {
+  "message": {
+   "zh": "有件事卡在那里不动，先别急着把它推开。留意停下来之后才冒出来的小细节，也许有一处，你一直是从反方向看的。",
+   "en": "Something is stuck, and there's no need to shove it just yet. Notice the small details that surface now that you've stopped; there may be one you've been reading the wrong way round."
+  },
+  "past": {
+   "zh": "那段日子什么都推不动，你只好等着。当时觉得时间白白过去了，可你如今看事情多出来的那个角度，也许就是那时候来的。",
+   "en": "Back then nothing would move, and all you could do was wait. It felt like lost time, yet the extra angle you now have on things may date from exactly those days."
+  },
+  "present": {
+   "zh": "事情停在半途，往前往后都使不上劲。心里急也好，静也好，结果都还没到露面的时候，只是你看它的角度，也许和前几天不一样了。",
+   "en": "Things have stopped halfway, and pushing either way does nothing. Restless or calm, you can't yet see how it turns out, though the angle you see it from may have shifted a little in the last few days."
+  },
+  "future": {
+   "zh": "继续停一阵，答案也许会从你没留意过的方向冒出来。它来得早还是晚，现在还说不准，等的这些天，别的事也可以照常做着。",
+   "en": "If the pause goes on a while, an answer might turn up from a direction you haven't been watching. Whether it comes sooner or later is hard to say yet, and other things can go on as usual meanwhile."
+  },
+  "obstacle": {
+   "zh": "停着的样子，在别人看来就是没有动静。你在换着角度想，外面只看到日历一页页翻过去，催的人越来越没耐心，你也越来越难解释。",
+   "en": "From outside, standing still looks like nothing happening. You're turning the matter over from new angles while others see only the calendar pages going by; they grow impatient, and it gets harder for you to explain."
+  },
+  "advice": {
+   "zh": "把卡住的事写成三句话，再换成另一个当事人的口气重写一遍。哪一句写着写着变了样，就从那一句重新想起。",
+   "en": "Write the stuck matter down in three sentences, then rewrite them in the voice of someone else involved. Whichever sentence changes most is the place to start thinking again."
+  },
+  "support": {
+   "zh": "事情一停下来，平时看不到的那一面也露了出来。可以绕到背面看看，把一直没空问的问题，一个个问完。",
+   "en": "Now that the matter has paused, a side of it shows that usually doesn't. You can go round to the back and work through the questions there's seldom time to ask."
+  },
+  "hidden": {
+   "zh": "看上去是外面的事拖住了你，底下也许并没有全停。画里老树上的苔藓，长的时候谁也看不出动静；你对这件事的看法，可能也在这样慢慢换样子。",
+   "en": "It looks as though circumstances are holding you up, though underneath not everything may have stopped. Moss like that on the old tree in the card grows without anyone seeing it move, and your view of this could be changing just as quietly."
+  },
+  "conscious": {
+   "zh": "眼下还没到能定的时候，你心里有数。信息还不全，硬推只会推出一个将就的决定，你宁可多放几天，把另一面也看过了再说。",
+   "en": "You know it isn't time to decide yet. The facts aren't all in, and forcing it would only produce a makeshift answer, so you'd rather leave it a few more days and look at the other side as well."
+  },
+  "self": {
+   "zh": "你需要一段不用向谁交代进度的时间。看上去也许像没在做事，你自己知道，心里有个守了很久的看法正在转弯。",
+   "en": "You need some time in which nobody asks for a progress report. It may look as if you're doing nothing, but you know that an opinion you've held for a long time is starting to turn."
+  },
+  "other": {
+   "zh": "在你眼里，对方近来话不多，不争，也不表态。你有时把这份安静读成留时间给你，有时又吃不准；想知道是不是这样，可以直接问一句。",
+   "en": "To you, this person seems to say little lately, neither arguing nor taking a side. Sometimes you read the quiet as time left for you to think, and sometimes you aren't sure; if you'd like to know, you can simply ask."
+  },
+  "bond": {
+   "zh": "你们之间眼下没有什么进展。趁着这段停顿，有些从前只站在自己这头看的事，你开始能从对方那一头看一眼了。",
+   "en": "Nothing is moving between you for now. In this pause, you're beginning to look at certain things from the other side, where before you only saw them from your own."
+  },
+  "environment": {
+   "zh": "周围的流程都慢了下来，要等回复，要等别人先定。催是催不动的，倒也没人拦着你趁这会儿把来龙去脉重看一遍。",
+   "en": "Everything around you has slowed: replies to wait for, other people's decisions that must come first. Chasing doesn't help, though nothing stops you from using the time to go over how it all came about."
+  },
+  "hopes": {
+   "zh": "停得久一点，也许真能想通；停得太久，又像是被人忘在了原地。所以你一边享受没人来催，一边隔一会儿就朝门口看看。",
+   "en": "Stay still a little longer and you might really work it out; stay too long and it's as if you've been left behind and forgotten. So you enjoy not being hurried, and every so often you glance at the door."
+  },
+  "option": {
+   "zh": "像等一壶水烧开，眼看着没动静，又不好走开。别人问起进展，你可能只能说「还在等」，说的次数多了，自己也许反倒没那么急。",
+   "en": "It could feel like waiting for a kettle: nothing seems to happen, yet you can't walk away. Asked how it's going, you might only be able to say “still waiting,” and after enough times you may feel less rushed yourself."
+  },
+  "factor": {
+   "zh": "等下去会失去什么，等下去能多看清什么，两样都该算进来。前一样催得急，容易占满脑子；后一样来得慢，也不保证真有。",
+   "en": "What waiting might cost you and what it might let you see both belong in the reckoning. The first is urgent and easily fills your head; the second comes slowly, and there's no guarantee of it."
+  },
+  "gain": {
+   "zh": "老问题倒过来看，说不定会露出一个从没注意过的把手。这样的发现急不来，也可能小得只有你自己知道它有多要紧。",
+   "en": "Looked at upside down, an old question might show a handle you'd never noticed. A find like that can't be rushed, and it may be so small that only you know how much it matters."
+  },
+  "cost": {
+   "zh": "可能要让出一些眼前的东西：一个好时机，一点面子，或者别人的耐心。等的时候看着别人一个个走到前头，心里也许会空落一阵。",
+   "en": "You may have to give up something close at hand: good timing, a little pride, other people's patience. While you wait you might watch others pull ahead, and feel rather hollow for a while."
+  },
+  "common": {
+   "zh": "谈不拢的事先搁着，谁也不急着分出对错，这样的耐性在你们之间也许很平常。过几天再拿起来看，两个人的说法常常都比原来软了一点。",
+   "en": "Setting a disagreement aside, with neither in a hurry to prove who's right, may be quite ordinary between you. Taken up again a few days later, both versions have often grown a little softer."
+  },
+  "conflict": {
+   "zh": "你好不容易站到对方那头去想，对方像是也刚挪到你这头来，又错开了。道理彼此都懂了几分，可「那怎么办」这一句，迟迟没人接。",
+   "en": "You finally manage to stand where the other person was, and they seem to have just moved over to your side, so you've missed each other again. You both see some of the point, yet nobody picks up “so what do we do.”"
+  },
+  "communication": {
+   "zh": "开口反驳之前，先用自己的话把对方的意思复述一遍。复述得不对的那一处，往往就是你们一直没谈拢的地方。",
+   "en": "Before you disagree, repeat the other person's point in your own words. The part you get wrong is often exactly where the two of you have been missing each other."
+  },
+  "body": {
+   "zh": "你的身体在要一次像样的歇息，比如在窗边坐一会儿，什么也不赶。歇着的时候它也没闲着：手脚暖起来，窗外的声音一样样听得清了。",
+   "en": "Your body is asking for a proper rest, such as sitting by the window for a while with nothing to rush to. It keeps busy meanwhile: hands and feet growing warm, the sounds outside coming clear one by one."
+  },
+  "mind": {
+   "zh": "同一个问题，你正着想过，反着也想过，还没急着下结论。念头转得慢，有点像雾里那条溪水，看不清去向，但一直在流。",
+   "en": "You've thought the question through forward and backward and haven't rushed to a conclusion. Your thoughts move slowly, a little like the stream in the mist: hard to see where it goes, but flowing all the same."
+  },
+  "spirit": {
+   "zh": "你渐渐看重那些不急着有用的时刻，比如起雾的早晨，什么都看不清，你也不催，等树一棵棵自己露出来。有些意义，也是这样显出来的。",
+   "en": "You've come to value moments that aren't in a hurry to be useful, such as a misty morning when nothing is clear and you simply let the trees appear one by one. Some kinds of meaning show themselves that way too."
+  },
+  "persona": {
+   "zh": "一屋子人都在抢着表态，你换了个姿势坐着，看窗外。等话题转过两圈，你才慢慢开口，从一个谁也没想到的角度讲起。",
+   "en": "Everyone in the room is rushing to give an opinion, and you shift in your seat and look out of the window. Two rounds later you begin, slowly, from an angle no one had thought of."
+  },
+  "shadow": {
+   "zh": "你停下来的时候没有解释，心里可能早就写好了一份辩词：为什么不回话，为什么还没动。没人来问，那份辩词就一直在改。",
+   "en": "You stopped without explaining, but in your head there may be a full defence: why you haven't answered, why you haven't moved. Nobody asks for it, so you keep revising."
+  },
+  "whole": {
+   "zh": "把你倒过来看，那些毛病的位置也会跟着变：慢成了稳，犟成了认真，爱发呆成了想得深。人还是那一个，翻过来也认得出。",
+   "en": "Turn you upside down and your faults move too: slow becomes steady, stubborn becomes earnest, dreamy becomes thoughtful. It's the same person, recognisable either way up."
+  },
+  "origin": {
+   "zh": "最早也许是原来的做法走不下去了，事情有过一段不上不下的空当。后来的安排不算赶，可能就是因为底下垫着那一次停顿。",
+   "en": "It may have begun when the old way of doing things stopped working, and for a while there was a gap with nothing settled. If what came later wasn't rushed, that pause underneath could be the reason."
+  },
+  "disturbance": {
+   "zh": "可能是一份答复迟迟没来，你只好停着。着急是难免的，等着等着，看惯的东西也许换了次序：一直略过的，倒值得多看两眼。",
+   "en": "Perhaps an answer was slow in coming and all you could do was wait. It's natural to fret; and as you wait, familiar things may change their order, so that what you'd always skipped seems worth a second look."
+  },
+  "gravity": {
+   "zh": "拉着你的是一份好奇：同一样东西，换个方向看会是什么样。别人已经在说下一件事了，你还弯着腰，想把这一件的背面看完。",
+   "en": "What pulls you is curiosity: how the same thing would look from another side. Others are already talking about the next matter, and you're still bending down to finish looking at the back of this one."
+  },
+  "resources": {
+   "zh": "时间在你这里也算一样家当，只是最容易被当成不值钱。花钱的事你愿意先搁几天再定；真正舍不得让出去的，是「不必赶」。",
+   "en": "To you, time counts as something you own, though it's what's most easily treated as worthless. You're happy to sleep on a purchase for a few days; what you'd truly hate to give away is not having to rush."
+  },
+  "roots": {
+   "zh": "你心里的钟也许走得比外面慢：碗先放着，靠在那里看一会儿天花板上的光。让你安下心来的，就是这样一个不用一直转个不停的地方。",
+   "en": "The clock inside you may run slower than the one outside: the dishes can wait while you lean back and watch the light on the ceiling. What settles you is a place like this, one that doesn't have to keep spinning."
+  },
+  "joy": {
+   "zh": "不赶时间的时候你最会玩：把一张照片倒过来照着画，画完再转正，常常比规规矩矩画的还像。唱走了调，中途睡着，也都不碍事。",
+   "en": "You play best when there's no clock. Copy a photograph upside down, turn the drawing the right way up, and it's often truer than the careful version. Singing off key or dozing off halfway does no harm either."
+  },
+  "daily": {
+   "zh": "手上的活有一段在等别人，你索性停下来，把做好的部分又看了一遍。忙着赶路时漏掉的地方，常常就是在这样的空当里看出来的。",
+   "en": "Part of your work is waiting on someone else, so you've stopped and gone over what's already done. What got missed in the rush is often spotted in a gap like this."
+  },
+  "shared": {
+   "zh": "和人亲近，有时是挪到对方的位子上坐一会儿，看看从那边望出去是什么样。看过了，还回自己这边来；哪些能让，哪些不能，由你说。",
+   "en": "Being close to someone sometimes means sitting in their seat for a while to see the view from there. Afterwards you come back to your own side, and it's for you to say what you'll give way on and what you won't."
+  },
+  "horizons": {
+   "zh": "把地图倒过来看，熟悉的海岸线也会变得陌生，你就喜欢这种感觉。一本读不懂的书，一个规矩全然不同的地方，都能让你安静地待上很久。",
+   "en": "Turn a map upside down and even a familiar coastline looks strange, and that's a feeling you enjoy. A book you can't follow, or a place with entirely different rules, can hold you quietly for a long time."
+  },
+  "calling": {
+   "zh": "有的校对会从末尾倒着读稿子，错字才一个个露出来。你想成为的，可能也是这种看得见别人漏看之处的人；这样的眼力急不来，眼下慢一点也算在练。",
+   "en": "Some proofreaders read a page backwards, so the mistakes show themselves. You might like to become that sort of person, one who sees what others miss. An eye like that can't be hurried, and going slowly now is part of the practice."
+  },
+  "community": {
+   "zh": "一张圆桌，坐在不同的位子，看到的菜色都不一样。你也许喜欢听别人讲各自那一面；对以后的几个愿望，也可以请信得过的人从对面帮你看看。",
+   "en": "At a round table, every seat gives a different view of the dishes. You may enjoy hearing what others see from theirs, and you could ask someone you trust to look at a few of your hopes from across the table."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "东西倒着看久了，人会把颠倒的样子当成正的。有些别扭你也许已经习惯到不觉得别扭，要等旁人问起，才想起它还在。",
+   "en": "Look at something upside down for long enough and it starts to seem the right way up. You may have grown so used to something being awkward that you only remember it's there when someone asks."
+  },
+  "past": {
+   "zh": "那时你很在意一个结果，日子就按「等它来」排着，别的事都先放一放。那样等着很不容易，后来排日子的时候，你可能还习惯先空出一块。",
+   "en": "Back then there was one outcome you cared about very much, and life was arranged around its arrival, with everything else set aside. Waiting like that was hard, and when you plan your days now you may still leave a gap first."
+  },
+  "present": {
+   "zh": "日子耗在一件没着落的事上，让也让过，等也等过，还是没有一句准话。心里难免会烦，也难免想问一声，到底什么时候才有回音。",
+   "en": "Your days are being spent on something unresolved. You've given way, you've waited, and there's still no clear word. It's only natural to be fed up, and to want to ask when you might finally hear."
+  },
+  "future": {
+   "zh": "如果一直没人给个准话，你可能会越等越懒得开口。要是有人肯把时间说清楚，或者你先问出一句，局面或许就有了松动的地方。",
+   "en": "If nobody gives a clear answer, you may find yourself asking less and less. Should someone name a time, or should you be the first to ask, the situation might begin to loosen."
+  },
+  "obstacle": {
+   "zh": "当初答应帮的一个忙，后来可能越变越大：时间拖长了，事情也多了几样。你也许还照最早那句话扛着，没跟谁重新商量过，别的事就都被压在了下面。",
+   "en": "A favour you once agreed to may have kept growing: more time, a few more tasks. Perhaps you're still carrying it on the terms of that first yes, without talking it over again with anyone, and everything else ends up underneath."
+  },
+  "advice": {
+   "zh": "想一想这件没定下来的事该问谁，把要问的写成一句话，这两天就发过去。对方要是给不出准信，也可以先问清大概什么时候会有。",
+   "en": "Work out who could answer this unresolved matter, put your question into one sentence, and send it in the next day or two. If they can't give a firm answer, ask roughly when there might be one."
+  },
+  "support": {
+   "zh": "搁着的那件小事还在原处，没有坏，也没有过期。把一直用来等别人的耐性分出半个钟头给它，今晚就能往前挪一点。",
+   "en": "That small thing you set aside is still where you left it, neither spoiled nor expired. Take half an hour of the patience you've been spending on others, and it can move forward a little tonight."
+  },
+  "hidden": {
+   "zh": "也许你已经有了一个新看法，只是它和从前说过的话对不上，就先被搁在了一边。心里那点不踏实，可能有一部分是从这里来的。",
+   "en": "You may already have a new view of this, set aside because it doesn't square with things you've said before. Some of the unsettled feeling could be coming from there."
+  },
+  "conscious": {
+   "zh": "你想知道这件事到底走到哪一步了，不愿总是糊里糊涂地等。眼下你在找一句说得出口的话，好告诉别人，你想换个办法来处理它。",
+   "en": "You want to know where this really stands, instead of always waiting in the dark. What you're looking for now is a way to tell people that you'd like to handle it differently."
+  },
+  "self": {
+   "zh": "你把自己排在最后，排久了，问你想要什么，你都要愣一下。先轮到你一次，哪怕只是挑一部你想看的电影，对眼下的你就很要紧。",
+   "en": "You've put yourself last for so long that when someone asks what you want, you have to stop and think. Having your turn come first for once, even just choosing the film, matters a good deal to you now."
+  },
+  "other": {
+   "zh": "在你看来，对方总是一副受了累又不肯说的样子。你读到的有委屈，也有一点固执，问起来只得到一句「没关系」。",
+   "en": "In your eyes, this person always seems worn out and unwilling to say so. You read some hurt in it, and a streak of stubbornness; when you ask, all you get is “it's fine.”"
+  },
+  "bond": {
+   "zh": "你们像停在一段路的中间，往前走要商量，往回走也要商量，于是就先这么待着。待得久了，暂时的样子差不多成了固定的样子。",
+   "en": "It's as if the two of you have stopped halfway along a road. Going on needs a discussion and so does going back, so you stay put, and by now the temporary arrangement has nearly become the permanent one."
+  },
+  "environment": {
+   "zh": "周围的事一件等着一件，迟迟没有人先定，临时的活又常常落到你手里。夹在中间，你自己的步子很难由自己来排。",
+   "en": "Around you, each thing is waiting on another and nobody settles anything first, while last-minute jobs often land with you. Caught in the middle, you find it hard to set your own pace."
+  },
+  "hopes": {
+   "zh": "没有消息的时候，还可以往好处想。你盼着有个准信，让心落下来；又担心准信来了是一句「不成」，前面等的日子不知该怎么算。",
+   "en": "As long as there's no news, you can still imagine the best. You'd like a definite answer so your mind can settle, but the answer could be no, and then you wouldn't know what to make of all those days of waiting."
+  },
+  "option": {
+   "zh": "旧办法用不顺手了，新的还没成形，你可能有一阵两样各用一半。事情做得比平时慢，也许还常要跟人解释，为什么到现在还没定。",
+   "en": "The old way may no longer suit and the new one hasn't taken shape, so for a time you might be using half of each. Things could go more slowly than usual, with a good deal of explaining why nothing is settled yet."
+  },
+  "factor": {
+   "zh": "这件事大概什么时候会有回话，又该由谁来回，眼下可能还没人说清楚。没有音信的等最费人，这份消耗要单独记一笔。",
+   "en": "When a reply is due, and who should be giving it, may not have been made clear yet. Waiting without word takes the most out of a person, and that cost needs an entry of its own."
+  },
+  "gain": {
+   "zh": "「这回帮不上忙」，这样一句话，也许有一天你能说得平平静静，不带火气，也不用谁批准。一直往外让的那一份，可能也终于轮到自己用。",
+   "en": "“I can't help this time”: you might one day be able to say that quite calmly, with no anger and nobody's permission. The share you've always given away could at last come round to you."
+  },
+  "cost": {
+   "zh": "最先流走的可能是时间，而且不声不响。等的那一头占着心思，原先喜欢的几样容易被挤到边上，得你自己记着给它们留个位子。",
+   "en": "Time may go first, and it goes without a sound. With your mind taken up by the waiting, the things you enjoy can get pushed to the edge, and you'd have to remember to keep a place for them."
+  },
+  "common": {
+   "zh": "两份「没关系」叠在一起，结果去了一个谁也不想去的地方。你们也许都以为，自己让一步是为了对方好，说起来有点好笑，也有点累。",
+   "en": "Two lots of “I don't mind” add up, and you end up somewhere neither of you wanted to go. You may each believe that giving way is for the other's sake, which is a little funny to look back on, and a little tiring."
+  },
+  "conflict": {
+   "zh": "一方觉得自己牺牲了很多，一方觉得从来没有要求过。那些付出当时没人提起，等到吵起来才一件件报数，听的人只觉得意外。",
+   "en": "One side feels they've given up a great deal; the other feels they never asked for it. Nothing was said at the time, so when the list finally comes out in an argument, it lands as a surprise."
+  },
+  "communication": {
+   "zh": "不愿意、又方便说出口的时候，就平平地说一句不愿意，别让叹气和「随便」替你回答。比起忍着答应下来、过后一个人憋着，这样要省力。",
+   "en": "When you'd rather not, and it's all right to say so, say it in an even voice; don't let a sigh or “whatever” answer for you. It takes less out of you than agreeing and then carrying it around alone."
+  },
+  "body": {
+   "zh": "歇了也不觉得歇过，因为人躺着，心还在等消息。把铃声打开，手机放到够得着、看不见的地方，换个亮一点的位子坐一会儿，让身体也换换处境。",
+   "en": "You rest without feeling rested, because while you lie there you're still waiting for news. Turn the ringer up, put the phone within reach but out of sight, and sit somewhere brighter for a while, so your body gets a change of scene."
+  },
+  "mind": {
+   "zh": "「再等等看」成了你脑子里的口头禅，每件事想到半路，都在这一句上停住。一个人想久了，难免绕回原处；说给另一个人听听，也许就多出一个角度。",
+   "en": "“Let's wait and see” has become your mind's catchphrase, and every train of thought halts there halfway. Thinking alone for long tends to bring you back to the same spot; saying it aloud to someone else might add another angle."
+  },
+  "spirit": {
+   "zh": "你也许在等一个说法，想知道这段停顿到底为了什么。没有说法的日子也可以有点光，像画里树下的蜡烛，只是亮着，并不解释什么。",
+   "en": "You may be waiting for an explanation, wanting to know what this pause is for. Unexplained days can have some light in them too, like the candles under the tree in the card, which are simply lit and explain nothing."
+  },
+  "persona": {
+   "zh": "「都可以」「没事」是你在人前最常说的话，看上去极好相处。轮到要开始自己的事，你会先等所有人都方便，于是常常没有开始。",
+   "en": "“Either is fine” and “no problem” are what people hear from you most, and you seem wonderfully easygoing. When it's your own project, you wait until it suits everyone, so it often doesn't begin."
+  },
+  "shadow": {
+   "zh": "有些退让你讲得很大方，心里也许还是盼着有人记得。盼久了，一句普通的道谢反而显得轻，这不算小气。",
+   "en": "You describe some of your sacrifices very generously, and perhaps you still hope someone remembers them. After a long wait, an ordinary thank-you can feel too light, and there's nothing petty in that."
+  },
+  "whole": {
+   "zh": "肯让的你，和想要自己那一份的你，坐的是同一张桌子。让惯了的那个不用走开，想要的那个，这回也可以先动筷子。",
+   "en": "The you who gives way and the you who wants a share of your own sit at the same table. The one who's used to yielding needn't leave, and the one who wants something can pick up a fork first this time."
+  },
+  "origin": {
+   "zh": "最初大概只是一句「先这样吧」，谁也没说先到哪一天为止。后来的安排一件件搭上去，底下这一句，一直没人回头补完。",
+   "en": "It probably started with “let's leave it like this for now,” and nobody said how long “for now” would be. Later arrangements were stacked on top, and no one has gone back to finish that first sentence."
+  },
+  "disturbance": {
+   "zh": "原定的日子可能又往后挪了一次，连原因也没说清。前几回还觉得没关系，这一回你忽然想知道，究竟还要挪几次。",
+   "en": "The agreed date may have slipped again, without any clear reason. The earlier delays seemed all right, but this time you suddenly wanted to know how many more there were going to be."
+  },
+  "gravity": {
+   "zh": "拉着你往后让的，也许是一份不好意思。话到嘴边又咽回去，怕谁失望，怕场面难看；这股力气不大，拽得倒很久。",
+   "en": "What keeps you giving way may be a kind of awkwardness. The words reach your lips and go back down, for fear of disappointing someone or making a scene; the pull isn't strong, but it has gone on a long time."
+  },
+  "resources": {
+   "zh": "给出去的时间、垫出去的钱，你一直当是暂时的，也就没问过几时能回来。问一声不算计较，心里有了数，才好决定还要不要接着垫。",
+   "en": "You've treated the time given and the money advanced as temporary, so you never asked when they might come back. Asking isn't petty; once you know, you can decide whether to go on covering it."
+  },
+  "roots": {
+   "zh": "家里也许有一样一直没定的事：滴水的龙头，要不要搬，由谁去开口问。拖得久了也就习惯了，路过时看一眼，又留到下次再说。",
+   "en": "There may be something at home that has gone undecided for ages: a dripping tap, whether to move, who should be the one to ask. After long enough you get used to it, glance at it in passing, and leave it for next time."
+  },
+  "joy": {
+   "zh": "想画的画、想学的舞，都被你排在「等忙完」后面，而忙是忙不完的。乐趣搁久了会变成一桩心事，先玩十分钟也算数。",
+   "en": "The picture you want to paint and the dance you want to learn are queued behind “when things calm down,” which never quite happens. Fun left too long becomes one more worry; ten minutes of it counts."
+  },
+  "daily": {
+   "zh": "每天都有几件事标着「等确认」，日子久了，连该跟谁确认都记不清了。其中有一两件，也许你自己就能定，只是它们在那一栏里待惯了。",
+   "en": "Every day a few items sit marked “awaiting confirmation,” and by now you can hardly remember whose confirmation it was. One or two may be yours to decide; they've simply grown used to living in that column."
+  },
+  "shared": {
+   "zh": "和人共有的一件事，也许搁得太久了，比如一个说了很久还没定下的打算。转变可能从很小的地方开始，先把其中一样说定就好。",
+   "en": "Something you share with another person may have been left lying too long, such as a plan that's much discussed and never fixed. The change could begin very small, with just one part of it agreed."
+  },
+  "horizons": {
+   "zh": "有个说法你信了很久，最近也许碰上了几件它解释不了的事。先不急着丢掉它，也不急着替它圆，找一本讲法不同的书，放在旁边一起读。",
+   "en": "There's an idea you've believed for a long time, and lately you may have met a few things it can't explain. No need to throw it out or to patch it up; find a book that tells it differently and read the two side by side."
+  },
+  "calling": {
+   "zh": "为了顾全大局，你也许把自己的方向让了又让。织壁毯的人总坐在背面，看见的多是线头；偶尔绕到正面去，看看哪一块花纹是你想织的。",
+   "en": "For the sake of the bigger picture you may have set your own direction aside again and again. Tapestry weavers sit at the back and see mostly loose ends; walk round to the front sometimes and find the part of the pattern you want to make."
+  },
+  "community": {
+   "zh": "有的圈子，你也许是靠忍着才待住的，话总咽下去一半。另有一种聚会，谁先开口都行，坐歪了也没人管；你向往的，多半是后面这一种。",
+   "en": "There may be circles you stay in only by putting up with things, swallowing half of what you meant to say. There's another kind of gathering where anyone can speak first and nobody minds how you sit; that's probably the kind you long for."
+  }
+ }
+}

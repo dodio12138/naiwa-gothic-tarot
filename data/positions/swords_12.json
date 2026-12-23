@@ -1,0 +1,311 @@
+{
+ "card": "swords_12",
+ "up": {
+  "message": {
+   "zh": "事情想清楚以后，常常还有一小段路，是专门用来犹豫的。你眼下也许就走在这一段上，不妨看看，是还有个问题没答上，还是只差开口说第一句。",
+   "en": "After a matter has been thought through, there's often one more stretch set aside for hesitating. You may be on it now; notice whether a question is still unanswered, or whether all that's missing is the first sentence."
+  },
+  "past": {
+   "zh": "从前你靠一股冲劲开过路，话说得直，事办得快。那时的速度解决了不少麻烦，也留下一个习惯：一停下来就觉得心虚。",
+   "en": "You once cleared your way by sheer drive, speaking bluntly and acting fast. That speed solved plenty of problems, and it left you with a habit of feeling guilty the moment you stop."
+  },
+  "present": {
+   "zh": "事情正在加速，你像骑在那匹全速奔跑的白马上，目标就在正前方。犹豫的那一段已经过去，要做的决定一个接一个，你答得也快。",
+   "en": "Things are picking up speed, and you're riding them like that white horse at full gallop, your aim straight ahead. The hesitating part is behind you; decisions come one after another, and you're quick to answer them."
+  },
+  "future": {
+   "zh": "拖着没办的事可能会在不长的时间里有个着落，快得来不及准备一套漂亮的说法。忙过这一阵，也许还要回头补几句解释，给那些没跟上的人。",
+   "en": "A task that's been dragging on may be settled before too long, too fast for you to prepare a polished speech. When the rush is over, you might need to go back with a few words of explanation for those who couldn't keep up."
+  },
+  "obstacle": {
+   "zh": "你认准一条路就不再抬头，提醒的话都当成拖后腿。走得快本来是长处，快到没人跟得上时，后面的事就只能一个人扛。",
+   "en": "Once you've fixed on a route you stop looking up, and every caution sounds like someone holding you back. Speed is your strength, but when no one can keep up, you end up carrying the rest alone."
+  },
+  "advice": {
+   "zh": "挑出最难开口的那件事，放在谈话的第一分钟说，一句讲清楚。天气和近况可以挪到后面，聊不聊都行。",
+   "en": "Take the thing that's hardest to bring up and say it in the first minute of the conversation, in one clear sentence. The weather and the small news can come afterwards, or not at all."
+  },
+  "support": {
+   "zh": "势头已经起来了，这时候顺着它最省力。难开口的话，写好了一直没发的那条消息，借着这股冲劲，也许就说出去了。",
+   "en": "The momentum is already there, and it's easiest to go along with it now. The thing that's hard to say, the message written and never sent: with this force behind you, you might finally get the words out."
+  },
+  "hidden": {
+   "zh": "跑得这么快，也许是因为不想在某个问题上停留。忙着解决事情的时候，可能有些难过或犹豫一直没轮上，自己却没察觉。",
+   "en": "You may be moving this fast because there's a question you'd rather not linger on. While you were busy solving things, some sadness or doubt might have been waiting its turn without your noticing."
+  },
+  "conscious": {
+   "zh": "你要的是结果，而且想尽快看到。绕弯子的话你听得不耐烦，心里的目标只有一个，也不怕让别人知道。",
+   "en": "You want results, and you want them soon. Roundabout talk tries your patience; you have a single goal in mind and don't care who knows it."
+  },
+  "self": {
+   "zh": "你需要感觉到事情在往前走，原地等待最磨你。你欣赏自己的干脆，说一不二让你踏实，哪怕偶尔也会冲过头。",
+   "en": "You need to feel things moving; standing still and waiting is what grates on you most. You like your own decisiveness, and being as good as your word steadies you, even if you overshoot at times."
+  },
+  "other": {
+   "zh": "在你看来，对方来势很直接，想定了就动，刚提的事恨不得马上有结果。你鞋带还没系好，那边已经在路口招手了。",
+   "en": "In your eyes, this person comes straight at things, moves as soon as their mind is made up, and wants a result almost before the sentence is over. You're still tying your laces and they're already waving from the corner."
+  },
+  "bond": {
+   "zh": "你们之间说话不太绕弯子，有想法当场就摆出来，决定也下得爽利。这样相处很痛快，偶尔一句太直的话，也会在你心里多停一会儿。",
+   "en": "The two of you don't talk in circles; opinions go straight on the table and decisions are made cleanly. It's a refreshing way to be with someone, though now and then a remark that's too blunt stays with you for a while."
+  },
+  "environment": {
+   "zh": "周围的节奏很急，催促一个接一个，人人都像在赶时间。这阵风能推你一把，也会让你误以为每件事都得马上回应。",
+   "en": "The pace around you is hectic, one reminder after another, everyone apparently short of time. That wind can give you a push, and it can also fool you into thinking everything needs an answer right now."
+  },
+  "hopes": {
+   "zh": "你想快，也真的快，就怕跑到一半有人喊「等等」。所以你不太回头，只是偶尔听不见后面的脚步声，会疑心是不是跑得只剩自己了。",
+   "en": "You want speed and you have it, and you dread someone shouting “wait” when you're halfway there. So you rarely look back, though when you can't hear footsteps behind you, you wonder if you're the only one still running."
+  },
+  "option": {
+   "zh": "「现在就定吧」这种话，你可能一天要说好几回。事情一件件当面谈完，心里畅快，把钥匙落在家里这样的小岔子，也许会跟着多起来。",
+   "en": "“Let's settle it now” may be something you say several times a day. Talking each matter through face to face could feel splendid, while small slips, like leaving your keys at home, might become more frequent."
+  },
+  "factor": {
+   "zh": "算一算这个决定能不能回头。有些事做错了可以重来，有些话说出口就收不回，两种该花的考虑时间并不一样。",
+   "en": "Work out whether this decision can be undone. Some things can be tried again if they go wrong, some words can't be taken back, and the two deserve different amounts of thought."
+  },
+  "gain": {
+   "zh": "悬了很久的事，在这条路上有机会一口气说清、办完。你可能会重新尝到主动的滋味，不用再等别人先给信号。",
+   "en": "On this path, something long left hanging has a chance of being said and done in one go. You might rediscover how it feels to take the lead, without waiting for someone else's signal."
+  },
+  "cost": {
+   "zh": "有一两次谈话，你可能没坐到最后就站了起来。那句要紧的话，也许正排在你起身之后，过后再问，已经不好提了。",
+   "en": "There may be a conversation or two you got up from before the end. The part that mattered might have been coming just after you stood, and later it's awkward to ask."
+  },
+  "common": {
+   "zh": "你们之间的好时候，也许多半在路上：赶一班车，追一个期限，为同一件事着急。一起跑过一段，两个人说话就不用客套了。",
+   "en": "The good times between you may mostly be on the move: running for a train, chasing a deadline, being in a hurry over the same thing. After a sprint together, there's no more need for polite phrases."
+  },
+  "conflict": {
+   "zh": "你的直说，有时到得比人还快。人刚坐下，题目已经摆到面前，话没有错，对方却还没缓过神，没接住的那几句掉在桌边，过后谁都不大肯弯腰去捡。",
+   "en": "Your plain speaking sometimes arrives before the person does. They've barely sat down and the subject is already there. Nothing you say is wrong, but what isn't caught falls by the table, and later neither of you cares to stoop for it."
+  },
+  "communication": {
+   "zh": "你的话到得快，听的人可能还停在上一句。碰上要紧的事，先打个招呼：「有件事想直说。」给人半分钟坐稳，再往下讲。",
+   "en": "Your words travel fast, and the listener may still be on the previous sentence. When something matters, give a little notice: “There's something I'd like to say straight out.” Allow half a minute to settle, then go on."
+  },
+  "body": {
+   "zh": "精力足的时候你坐不住，出点汗会很痛快：跑步、骑车，快走一段上坡路。没力气的日子就停下来，别把休息当成掉队。",
+   "en": "When you have the drive you can't sit still, and a good sweat feels great: running, cycling, a brisk walk uphill. On days when the strength isn't there, stop, and don't mistake rest for falling behind."
+  },
+  "mind": {
+   "zh": "念头都朝着一个方向跑，计划一条接一条，快得来不及写。这时候思路很利，也容易把不合用的事实当成路上的碎石踢开。",
+   "en": "Your thoughts all run one way, plan after plan, faster than you can write them down. Your thinking is keen at such times, and also liable to kick aside inconvenient facts like stones on the road."
+  },
+  "spirit": {
+   "zh": "为一件你觉得对的事站出来，会让你觉得活得有分量。信念在你这里要落到行动上，只放在心里念一念，你总嫌不够。",
+   "en": "Standing up for something you believe is right makes your life feel substantial. For you a conviction has to turn into action; merely holding it in your heart never seems enough."
+  },
+  "persona": {
+   "zh": "你出现在人前总带着一阵风：声音清楚，步子快，开头就奔着重点去。像画里那样，最醒目的是银甲和高举的剑，那张平静的脸容易被看漏。",
+   "en": "You arrive like a gust of wind: clear voice, quick step, straight to the point from the start. As in the card, it's the silver armour and the raised sword that catch the eye, and the calm face is easily missed."
+  },
+  "shadow": {
+   "zh": "你也许很怕没有事情可冲的下午。坐在椅子上，手不知道往哪儿放，于是又翻出一件旧事来解决，其实它本来可以放着。",
+   "en": "You may dread an afternoon with nothing to charge at. Sitting there, you don't know what to do with your hands, so you dig out some old matter to settle that could have been left alone."
+  },
+  "whole": {
+   "zh": "你快的时候很快，可有几件事你一直慢：原谅一个人，挑一样要用很久的东西，说一句真正要紧的话。这些慢，也是你的速度。",
+   "en": "When you're fast you're very fast, yet a few things you always do slowly: forgiving someone, choosing something meant to last, saying what truly matters. That slowness is your pace as well."
+  },
+  "origin": {
+   "zh": "一切可能从一个很快的决定开始。当时也许没有多等，觉得先动起来总比坐着强，「边跑边看」就这样成了你习惯的节奏。",
+   "en": "It may all have begun with a quick decision. Perhaps you didn't wait long, feeling that moving beat sitting, and working things out on the run became the rhythm you were used to."
+  },
+  "disturbance": {
+   "zh": "也许是有人把话直接挑明了。你一向嫌别人绕，真碰上这么直的，倒愣了一下；接着就坐不住了，觉得这件事当场就得谈完。",
+   "en": "Perhaps someone came right out and said it. You've always been impatient with people who go round in circles, yet such plainness stopped you for a second; then you couldn't sit still and wanted it all talked through on the spot."
+  },
+  "gravity": {
+   "zh": "前面那个目标像有绳子牵着你，别的都退成了背景。你想证明这件事办得成，这份渴望比任何人的催促都更有力。",
+   "en": "The goal ahead pulls you as if by a rope, and everything else fades into the background. You want to prove this can be done, and that wish is stronger than anyone's urging."
+  },
+  "resources": {
+   "zh": "你决定下得快，价钱也许不太还，条款只看头一页。这样省心，也容易漏掉一行要紧的，值得多花十分钟的地方，往往就在后面几页。",
+   "en": "You decide fast, so you may rarely haggle and read only the first page of the terms. That spares you bother, and it also makes it easy to miss a line that matters; the ten extra minutes are often best spent on the later pages."
+  },
+  "roots": {
+   "zh": "你的心思总在外面跑，人到家了，脑子还在下一站。让你安下来的地方也许很简单：有口热饭，没有人催你汇报战果。",
+   "en": "Your mind is always out on the road; you're home, and your head is at the next stop. The place that settles you may be quite simple: a hot meal, and nobody pressing you for a report on your victories."
+  },
+  "joy": {
+   "zh": "速写，即兴问答，十五分钟做完一道菜，有个倒计时在旁边，你反而更来劲。喜欢谁也直说，绕弯子的暧昧不合你的胃口。",
+   "en": "Quick sketches, improvised quizzes, a dish done in fifteen minutes: a ticking clock only makes you keener. When you like someone you say so, and roundabout flirting isn't to your taste."
+  },
+  "daily": {
+   "zh": "难的先啃，绝不拖，积了一周的琐事你一上午就能跑完大半。要留心的是走得太急，人已经到了下一站，伞还挂在上一家的门口。",
+   "en": "You tackle the hard ones first, never stalling, and can get through most of a week's errands in a morning. Watch the hurry, though: you've reached the next stop, and your umbrella is still hanging by the door of the last."
+  },
+  "shared": {
+   "zh": "要紧的话你一口气就说了，亲近的人有时来不及接。说完以后陪着站一会儿，等对方也把心里的话找齐，这段等待，可能比那番话更让人靠近。",
+   "en": "You say what matters in one breath, and someone close can't always catch it in time. Stay a while afterwards, until they've found their own words; the waiting may bring you nearer than the speech did."
+  },
+  "horizons": {
+   "zh": "想去的地方，你多半订了票再查资料。学东西也一样，先上手，碰壁了再翻书，更大的道理都是在路上一点点撞明白的。",
+   "en": "With places you want to see, you probably book first and read up later. You learn the same way, hands on, reaching for the book when you hit a wall, and the larger truths come to you by bumping into them."
+  },
+  "calling": {
+   "zh": "需要有人拍板的时候，你往往已经站起来了，责任也肯一起担。遇上更好的理由肯当场改口，也许会让这份果断更有分量。",
+   "en": "When someone has to make the call, you're usually on your feet already, and ready to answer for it. Being willing to change your mind on the spot for a better reason may give that decisiveness more weight."
+  },
+  "community": {
+   "zh": "团体里，你常把「要不要做」变成「现在就做」。对以后的愿望也差不多，你不爱放着，想到了就直奔过去，成不成很快见分晓。",
+   "en": "In a group you often turn “should we” into “let's go”. You treat your wishes in much the same way: you don't like leaving them on a shelf, so you ride straight at them and soon find out."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有人可能已经提醒过你「慢一点」，不止一次。那句话听着扫兴，也未必全对，不过可以留意一下，人家是在哪一步上替你捏了把汗。",
+   "en": "Someone may have told you to slow down, and more than once. It sounds like a damper and may not be entirely right, but notice which step it was that made them nervous for you."
+  },
+  "past": {
+   "zh": "也许有一段路赶得太急，话说得短，步骤也跳过了几个。当时只想着快些到，到了以后才发现，同行的人还落在半路上。",
+   "en": "Perhaps one stretch was taken in too much of a hurry, with words cut short and steps skipped. You only wanted to get there fast, and found on arrival that your companions were still halfway back."
+  },
+  "present": {
+   "zh": "你手上攥着好几件「马上要做」的事，哪件都没做完。忙乱像马蹄扬起的尘土，谁都看得见；不容易看见的，是其中两件可能方向相反。",
+   "en": "You're gripping several “right now” tasks, none of them finished. The commotion is as visible as the dust under the horse's hooves; what's harder to see is that two of them may be heading opposite ways."
+  },
+  "future": {
+   "zh": "眼前这一程可能会磕磕碰碰，先冲过了头，再掉头回来捡落下的东西。来回几趟之后，你也许会自己慢下来，不用谁劝，只因为这样反而早到。",
+   "en": "This stretch may be a bumpy one, overshooting first and then turning back for what was dropped. After a few such trips you might slow down of your own accord, simply because it could get you there sooner."
+  },
+  "obstacle": {
+   "zh": "冲劲都在，路却不通：要等审批，要等人回话，要等轮到你。力气全用在着急上，真到能动的时候反而乏了。",
+   "en": "The drive is there and the road is blocked: an approval to wait for, a reply to wait for, your turn to wait for. All your strength goes into fretting, and when you can finally move, you're spent."
+  },
+  "advice": {
+   "zh": "下一次商量事情，试着最后一个开口。先把别人的话听完，轮到你时，再看看原本想讲的那句有没有变。",
+   "en": "The next time something is being discussed, try to be the last to speak. Hear everyone out, and when your turn comes, see whether what you'd meant to say has changed."
+  },
+  "support": {
+   "zh": "缰绳一直在手里，画里的骑士也是一手举剑、一手握着它。急归急，你随时收得住马，有时这一下停顿比速度值钱。",
+   "en": "The rein has been in your hand all along; the knight in the card raises a sword with one and holds it with the other. However rushed you are, you can still draw up, and sometimes that pause is worth more than speed."
+  },
+  "hidden": {
+   "zh": "快，也许已经成了你日子里的背景声，久了就听不见，连吃饭走路都带着它。真正着急的事可能只有一件，别的都是被它带起来的。",
+   "en": "Haste may have become the background noise of your days, so constant you no longer hear it, even when you eat or walk. Perhaps only one thing is truly urgent, and the rest have been swept along by it."
+  },
+  "conscious": {
+   "zh": "你知道自己最近太冲，也打算收一收。你想练的是另一种利落：停得下来，听得进去，然后再动。",
+   "en": "You know you've been too headlong lately, and you mean to ease off. The crispness you're after now is of another kind: able to stop, able to listen, and only then to act."
+  },
+  "self": {
+   "zh": "你对自己催得很紧，稍微慢下来就当作退步。就算有人说「这件事可以晚一点」，你也不太信；哪天自己心里也这么觉得，肩膀才会真的放下来。",
+   "en": "You push yourself hard and count any slowing down as slipping back. Even when someone says “this can wait a little,” you don't quite believe it; your shoulders only drop once you think so yourself."
+  },
+  "other": {
+   "zh": "你眼中的对方急躁，说话不留情面，常常话音刚落人已经转身。你留在原地，手里还拿着那句没来得及说的「其实」。",
+   "en": "You see someone impatient and blunt to the point of harshness, who has often turned away before the words have landed. You're left standing there, still holding the “actually” you had no time to say."
+  },
+  "bond": {
+   "zh": "你们说话像在抢拍子，一个还没落下，另一个已经顶上来。让人难受的也许和分歧无关，是那种总被打断、话留了一半的感觉。",
+   "en": "Your conversations are like two people rushing the beat, one coming in before the other has finished. What hurts may have less to do with disagreeing than with always being cut off halfway."
+  },
+  "environment": {
+   "zh": "身边的决定说变就变，上午定的事下午就推翻，你被带得团团转。别人的急匆匆传到你这里，常常就成了火气。",
+   "en": "Decisions around you change without notice; what's settled in the morning is overturned by afternoon, and you're kept spinning. By the time other people's hurry reaches you, it has often turned into temper."
+  },
+  "hopes": {
+   "zh": "你希望人家记住的是你帮过的忙，别是你急起来的语气。越是这样想，越不好意思提起，于是下回见面，你又说得比平时快了一些。",
+   "en": "You'd like people to remember the help you gave and forget the tone you take when you're rushed. The more you wish it, the harder it is to bring up, and so the next time you meet, you talk a little faster than usual."
+  },
+  "option": {
+   "zh": "走这边，你可能会常常顶着不同意见往前走，话说得直，也得看几回脸色。也许痛快，也许有点孤单，要看你肯听进去几句。",
+   "en": "On this side you may often be pushing on against other people's opinions, speaking bluntly and meeting a few cold looks. It could be satisfying, or a little lonely, depending on how much you're willing to take in."
+  },
+  "factor": {
+   "zh": "看看这份着急是谁的。有些期限是真的，有些是别人催出来的，还有些只是自己想快点摆脱「还没决定」的难受。",
+   "en": "Consider whose hurry this is. Some deadlines are real, some come from other people's pressing, and some are only your own wish to be rid of the discomfort of not having decided."
+  },
+  "gain": {
+   "zh": "这条路颠簸，却也可能逼你练出控马的本事：什么时候该放，什么时候该收。以后再碰上急事，手或许会稳一些。",
+   "en": "This path is bumpy, though it might force you to learn how to handle the horse: when to give it its head and when to draw it in. Your hands could be steadier the next time something urgent comes along."
+  },
+  "cost": {
+   "zh": "一处没检查的差错，可能要从头再查一遍；一个被你甩在后头的同伴，也许已经不等了。慢下来的那几天，多半都在回头捡东西。",
+   "en": "One unchecked mistake may mean going over it all again, and a companion you left behind might have stopped waiting. When you do slow down, those days could be spent mostly going back to pick things up."
+  },
+  "common": {
+   "zh": "你们也许都吃过赶的亏：订错日子，买错尺寸，再掉头回去补。说起忙中出错的事，两个人谁也不用笑话谁。",
+   "en": "You may both know what rushing costs: the wrong date booked, the wrong size bought, the trip back to put it right. When it comes to mistakes made in a hurry, neither of you has any grounds to laugh at the other."
+  },
+  "conflict": {
+   "zh": "话赶话，声音一句高过一句，谁都觉得自己只是在回应。一句「随便你」出口很容易，再走回原来的话题却很远，先停下的人并没有输。",
+   "en": "One retort chases another, each a little louder, and everyone feels they're only responding. “Suit yourself” is easy to say, and it's a long walk back to the original subject; whoever stops first hasn't lost."
+  },
+  "communication": {
+   "zh": "消息发出去之前，先小声念一遍。赶着写的句子，连标点都带着火气，念出来就听得见；改慢一点，道理还是那些道理，听的人也好接一些。",
+   "en": "Read a message under your breath before you send it. In a sentence written in a rush even the punctuation sounds cross, and you'll hear it when you say it. Slow it down; your point stays the same, and it's easier to take."
+  },
+  "body": {
+   "zh": "身子常比念头快半步，胳膊碰翻杯子，出了门又折回去拿钥匙，多半都在赶时间的时候。慢下来的好处很具体：少洒几回水，也少跑几趟回头路。",
+   "en": "Your body tends to be half a step ahead of your mind: a cup knocked over, a trip back for the keys, mostly when you're hurrying. The benefits of slowing down are concrete: fewer spills and fewer return trips."
+  },
+  "mind": {
+   "zh": "想到就要说，说完才发现还没想好，这样的时候近来可能不少。你的脑子像一匹放了缰的马，跑得很起劲，去哪里却看当时吹的什么风。",
+   "en": "Lately you may often speak the moment a thought arrives, and find afterwards that it wasn't finished. Your mind is like a horse with loose reins, running with great spirit in whichever direction the wind happens to blow."
+  },
+  "spirit": {
+   "zh": "你对大道理很有热情，只是冲得急，容易把身边具体的人落在后面。比起喊得响，也许肯掉头回来说声抱歉，更能让你觉得自己站在对的地方。",
+   "en": "You're passionate about great causes, but you charge so fast that the actual people beside you get left behind. Turning back to say sorry may do more than any rallying cry to make you feel you're standing in the right place."
+  },
+  "persona": {
+   "zh": "你登场时像来吵架的，其实可能只是紧张。一开口就先声夺人，别人还没认识你，也许已经先往后退了半步。",
+   "en": "You make an entrance as if you'd come for a fight, when you may only be nervous. You open so forcefully that people might take half a step back before they've had a chance to know you."
+  },
+  "shadow": {
+   "zh": "发火之后，你也许会有点后悔，却很少说出来。那句「刚才话重了」，被你藏在一张平静的脸后面，像画里那条平平的嘴线。",
+   "en": "After losing your temper you may feel some regret, though you rarely say so. The words “that was too harsh” stay hidden behind a calm face, like the flat line of the mouth in the card."
+  },
+  "whole": {
+   "zh": "话说重了以后，你也许会绕回去，倒一杯水，或者默默把事情补好。冲动和心软都在这个动作里，比你骂自己「莽撞」时看见的要多。",
+   "en": "After speaking too harshly, you may circle back, pour someone a glass of water, or quietly put the thing right. Your rashness and your soft heart are both in that gesture, and it shows more of you than the word “reckless” does."
+  },
+  "origin": {
+   "zh": "这件事起步时可能带着火气，或是想争一口气，或是不想再等。那股火烧得快，底下垫着的，也许是一个憋了很久没说的「不」。",
+   "en": "This may have started out with some heat in it, whether to prove a point or because you were sick of waiting. The fire burned fast, and underneath it there may have been a “no” held back for a long time."
+  },
+  "disturbance": {
+   "zh": "打破平衡的，也许是一个答应得太快的「行」。出口时很痛快，等细节一样样摆出来，原先的安排才开始晃。",
+   "en": "What tipped the balance may have been a “sure” given too quickly. It felt good to say, and only when the details were laid out one by one did the existing arrangements start to wobble."
+  },
+  "gravity": {
+   "zh": "脚下越来越快，有一半是下坡帮的忙。话赶着话，事赶着事，该拐弯的路口你明明看见了，身子还是朝前冲了过去。",
+   "en": "You keep going faster, and half of it is the slope. One word chases another, one task the next, and though you clearly see the corner where you ought to turn, you've already shot straight past it."
+  },
+  "resources": {
+   "zh": "气头上，最容易把看重的东西拿来赌气：不要了，不算了，都给你。等火气过去再清点一遍，也许会发现有几样你其实舍不得。",
+   "en": "In a temper, it's easy to throw what you value into the quarrel: don't want it, forget it, you can have it all. Go over the list again once you've cooled down, and you may find a few things you'd hate to lose."
+  },
+  "roots": {
+   "zh": "家里的事，你可能也想一口气办完：东西放哪里，周末怎么过，三两句就定了。让人安下来的，往往是那些没有效率的时候，坐着闲聊，什么也不决定。",
+   "en": "You may want to settle things at home in one go as well: where this belongs, how the weekend goes, all decided in a few words. What makes a place restful is often its inefficient hours, sitting and chatting with nothing to decide."
+  },
+  "joy": {
+   "zh": "你开玩笑又快又准，一屋子人笑得前仰后合，偶尔也有一个没笑。玩闹要接得住才好玩，出口前看一眼那个人的脸，大家会更尽兴。",
+   "en": "Your jokes are fast and accurate, and the whole room falls about, except now and then for one person. Teasing is only fun when it can be caught; a glance at that face before you speak lets everyone enjoy it more."
+  },
+  "daily": {
+   "zh": "早上的事做到一半，又有更急的插进来，开了头的活飘得到处都是，像画里那些白羽毛。一次只收尾一件，会省力得多。",
+   "en": "The morning's task is half done when something more urgent cuts in, and half-begun jobs are drifting everywhere, like the white feathers in the card. Finishing one at a time takes far less out of you."
+  },
+  "shared": {
+   "zh": "你想替两个人把事情办好，脚步就容易快过商量，回头才看见对方还站在原地。共同的路，也许得按较慢的那双脚来量。",
+   "en": "You want to get things done for both of you, so your feet easily outrun the discussion, and you look back to see the other person still standing there. A shared road may have to be measured by the slower pair of feet."
+  },
+  "horizons": {
+   "zh": "碰到一套新道理，你有时会急着表态，要么全信，要么全盘推翻。半信半疑的那一段其实最有看头，不妨在那里多待一阵。",
+   "en": "When you meet a new set of ideas, you're sometimes in a hurry to take a side, swallowing it whole or throwing it all out. The half-convinced stretch in between is the most interesting part, and you could linger there a while."
+  },
+  "calling": {
+   "zh": "劲头和主张你都有，只是也许被层级、流程或资历拦着，看问题拖在那里干着急。这段时间里，让人信得过你的判断，可能比抢先一步更有用。",
+   "en": "You have the drive and the views, though rank, procedure or seniority may be holding you back while a problem drags on in front of you. In the meantime, earning trust in your judgement could do more than getting there first."
+  },
+  "community": {
+   "zh": "群里争起来，你有时会冲在最前面，替朋友出头也一样。朋友想要的，也许只是有人坐在旁边，用不着一场胜仗。",
+   "en": "When a group starts arguing, you're sometimes the first to charge, and the same goes for standing up for a friend. What that friend wants may only be someone to sit beside them, with no victory required."
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "card": "swords_07",
+ "up": {
+  "message": {
+   "zh": "有些事你打算先不说，也许是没想好，也许是嫌解释起来麻烦。瞒着未必是错，只是每多一件没说的，就得多记住一件。",
+   "en": "There are things you may have decided not to mention yet, because you're still thinking or because explaining is a chore. That isn't necessarily wrong; it's just that each one left unsaid is one more to keep track of."
+  },
+  "past": {
+   "zh": "绕开麻烦的人，挑没人注意的时候把事办了，有一阵子你也许习惯这样想办法。可能四周真不好说话，有几件是怎么办成的，也就一直没跟人细讲。",
+   "en": "Avoiding the difficult people, getting it done while no one was looking: for a time that may have been your way around things. Perhaps it really was hard to talk to anyone, and how some of it was managed never got explained."
+  },
+  "present": {
+   "zh": "你手上可能有件活还没跟人提，正一个人慢慢做着。像画里抱走了五把剑、地上还插着两把，能顾的你先顾上了，剩下的，也可以找人搭把手。",
+   "en": "There may be a piece of work you haven't mentioned to anyone, and you're doing it bit by bit by yourself. As in the picture, five swords in arm and two still in the ground, you've managed what you could, and someone could help with the rest."
+  },
+  "future": {
+   "zh": "事情或许能悄悄办成一大半，剩下的一小半，可能还得当面说。也许有人早就猜到几分，只等你开口，那场谈话说不定比你预备的要短。",
+   "en": "Much of it could be settled quietly, while the remaining part may still need saying face to face. Someone might have half guessed already and be waiting for you to speak, so that talk could be shorter than the one you've rehearsed."
+  },
+  "obstacle": {
+   "zh": "巧办法灵过一次，你就不太想走正门了。其实这回正门多半开着，绕路要记的弯、要避的人，加起来比老实排队还费工夫。",
+   "en": "A clever way round worked once, so you're not inclined to use the front door. This time the door is probably open, and the turns to remember and people to avoid add up to more trouble than simply standing in line."
+  },
+  "advice": {
+   "zh": "把你正在悄悄做的事，原原本本讲给一个信得过的人听。讲到哪里想跳过去，就在哪里多停一会儿。",
+   "en": "Choose one person you trust and tell them, start to finish, what you've been quietly doing. Wherever you feel like skipping a part, stay there a little longer."
+  },
+  "support": {
+   "zh": "正门关着，旁边多半还有一扇小门，这一点你比谁都清楚。一个人就能动手，不必等人到齐，说走就走得成。",
+   "en": "When the front door is shut there's usually a smaller one to the side, as you know better than most. You can start alone, without waiting for everyone to gather, and be off as soon as you like."
+  },
+  "hidden": {
+   "zh": "也许你防着别人的时候，比自己以为的要多。回消息前先删掉一句，答应事情时留个活口，这些小动作可能正影响着别人肯对你说多少。",
+   "en": "You may be on your guard more often than you realise. Deleting a line before you reply, leaving yourself a way out when you agree to something: small habits like these could be shaping how much people tell you."
+  },
+  "conscious": {
+   "zh": "你想把这件事办成，又不想惊动太多人。先做后说是你自己选的办法，理由你也讲得出来：人一多，主意就容易乱。",
+   "en": "You want to get this done without stirring up too many people. Acting first and explaining later is a method you chose, and you can say why: with too many voices, a plan soon gets muddled."
+  },
+  "self": {
+   "zh": "你觉得自己硬拼未必拼得过，得靠脑筋。做到哪一步，你习惯留一点不说，图的是手脚自由；要是因此被当成有坏心，你会觉得冤。",
+   "en": "You see yourself as someone who has to win by wits, since brute force may not be on your side. You tend to keep a little back so your hands stay free, and it stings if that gets taken for bad intent."
+  },
+  "other": {
+   "zh": "你看到的对方很会绕弯：问起来总有说法，细节却对不太上。留给你的印象是，这个人手里还有半句话没讲。",
+   "en": "You see someone who is good at talking around things: there's always an answer, but the details don't quite line up. The impression you're left with is of half a sentence still being held back."
+  },
+  "bond": {
+   "zh": "有些话好像还没摆上桌面，可能是一笔没提的开销，也可能是一句轻描淡写的「没事」。你觉出来了，想问，还没找到开口的时机。",
+   "en": "There seem to be things not yet on the table, perhaps an expense nobody mentioned, perhaps a breezy “it's nothing.” You've sensed it and would like to ask, but haven't found the moment."
+  },
+  "environment": {
+   "zh": "你觉得周围的人都有些没明说的打算，听来的消息总要自己再核一遍。像画里火光旁的那群人，看得出围在一起，看不清面目。",
+   "en": "You have the feeling that people around you have plans they aren't mentioning, and you end up double-checking whatever you hear. They're like the group by the firelight in the picture: clearly gathered, their faces hard to make out."
+  },
+  "hopes": {
+   "zh": "最好谁也没发现，这是你的指望。可要是真的没人发现，这件做得漂亮的事也就没人知道，想到这里，你又有点不甘心。",
+   "en": "Ideally no one notices; that's what you're counting on. Yet if no one ever does, nobody learns how neatly you managed it, and that thought sits badly with you too."
+  },
+  "option": {
+   "zh": "自己定路线，自己算时间，出门前也不必跟谁报备。你可能觉得灵活、痛快，只是别人随口问一句「最近忙什么」，也许要停一拍才答得上来。",
+   "en": "You'd set your own route and your own hours, with nobody to report to. It may feel nimble and rather fun, though when someone casually asks what you've been up to, you might need a beat before answering."
+  },
+  "factor": {
+   "zh": "掂量一下，这个决定里有哪一部分是你不愿意让人知道的。它有多大，牵涉到谁，都值得算进去。",
+   "en": "Consider which part of this decision you'd rather people didn't know about. How big it is, and whom it touches, both belong in the reckoning."
+  },
+  "gain": {
+   "zh": "不声不响地把事办成，你可能会暗自得意好几天。先手在你这里，省去的争论也不少，说不定还会发现，自己的脑筋比想的活。",
+   "en": "Getting it done without a sound might leave you quietly pleased for days. You'd have the first move and skip a good many arguments, and you could discover that your wits are quicker than you thought."
+  },
+  "cost": {
+   "zh": "一个人拿，就只有一双手。七把剑带走了五把，这条路可能也要你留下些什么，比如别人的信任，或者事后能坦然谈起它的那份轻松。",
+   "en": "Working alone, you have only one pair of hands. Five swords of seven were carried off, and this path may also ask you to leave something behind: someone's trust, perhaps, or the ease of talking about it openly afterwards."
+  },
+  "common": {
+   "zh": "你们之间也许有种搭档式的默契，一个眼神就知道该换条路走。有些小秘密只有你们俩清楚，亲近感可能就是这样攒下来的。",
+   "en": "The two of you may share the understanding of partners in mischief: one glance and you both know it's time to try another route. A few small secrets belong only to you, and some of the closeness may have grown out of them."
+  },
+  "conflict": {
+   "zh": "摩擦常出在「怎么没早说」上。一个觉得小事不必提，一个觉得被蒙在鼓里，争到后来，原本那件事反而没人谈了。",
+   "en": "Friction tends to start with “why didn't you say so earlier.” One thinks it was too small to mention, the other feels kept in the dark, and by the end nobody is discussing the original matter."
+  },
+  "communication": {
+   "zh": "说话可以有分寸，不必句句摊开，只是要分清「现在不方便讲」和「希望没人发现」。如果是前一种，直接说暂时不能谈就好。",
+   "en": "You can be discreet without laying everything out, as long as you know “I can't discuss it yet” from “I hope nobody finds out.” If it's the first, simply say that you can't talk about it for now."
+  },
+  "body": {
+   "zh": "你走路轻，说话轻，连歇着都挑靠门的位置，两只胳膊总像抱着一大捆东西。身体想要的，是一段不用留神四周的时间。",
+   "en": "You walk softly, talk softly, and even resting you take the seat by the door, arms held as if they were full. What your body would like is some time when you needn't watch your surroundings."
+  },
+  "mind": {
+   "zh": "脑子里在排路线：先找谁，避开谁，万一被问起怎么答。盘算得很细，其中有几步，是替还没发生的麻烦准备的。",
+   "en": "Your mind is plotting a route: whom to see first, whom to avoid, what to answer if asked. It's a detailed plan, and several of its steps are there for trouble that hasn't happened."
+  },
+  "spirit": {
+   "zh": "你敬佩不靠蛮力的聪明，喜欢看人在死规矩里找出活路。让你心里踏实的，是自己画下的那条线，再巧的办法也不越过去。",
+   "en": "You admire cleverness that doesn't lean on force, and people who find an opening in rigid rules. What steadies you is the line you've drawn for yourself, one that no trick, however neat, gets to cross."
+  },
+  "persona": {
+   "zh": "「有个办法，不过先别往外讲」，你一压低声音，听的人眼睛就亮了。亮完又摸摸口袋，觉得自己好像也被你算进去了一点。",
+   "en": "“There is a way, but keep it to yourself.” You lower your voice and people's eyes light up. Then they pat their pockets, with a feeling that they may be part of the plan too."
+  },
+  "shadow": {
+   "zh": "只有自己知道的事，你也许揣着有点得意，像兜里藏了一颗糖。得意过后又觉得不够光明，于是连这份得意也一起藏了起来。",
+   "en": "Knowing something no one else knows may please you a little, like a sweet hidden in your pocket. Then it seems not quite aboveboard, and so the pleasure gets hidden along with the secret."
+  },
+  "whole": {
+   "zh": "你给自己留的后路，常常也够另一个人一起走。主意打得再精，你总会多算一份，嘴上说是顺手，其实出门前就想好了。",
+   "en": "The way out you keep for yourself is often wide enough for two. However shrewd the plan, you always count in one more person. You call it an afterthought, but you'd decided before you left."
+  },
+  "origin": {
+   "zh": "这件事也许是从旁观开始的：先看清谁说了算，哪里松，哪里紧，才决定从哪边下手。那番观察是最早的底子，后来的安排都搭在它上面。",
+   "en": "This may have begun with watching: seeing who had the say, where things were loose and where they were tight, before choosing a way in. That early observation is the groundwork, and the later arrangements were built on it."
+  },
+  "disturbance": {
+   "zh": "可能是你看见了一条办事的近路，省事，也不太好跟人讲。要不要用还没定，说话倒先小心了起来，有两句到了嘴边，又换了个说法。",
+   "en": "Perhaps you spotted a quicker way to get a job done, handy and a little hard to explain. You hadn't decided whether to use it, yet you'd already grown careful, and once or twice you changed a sentence just before it came out."
+  },
+  "gravity": {
+   "zh": "「不求人也能办成」的那份痛快，正把你往小路上引。一想到要解释、要等人点头，你的脚就已经朝那边迈出去了。",
+   "en": "The pleasure of managing without asking anyone is drawing you towards the back road. At the mere thought of explaining and waiting for approval, your feet are already heading that way."
+  },
+  "resources": {
+   "zh": "钱和东西的去向，你心里有本账，只是不常拿给人看。别人问起，你多半说个大概；这样行事方便，真想请人出主意时，得先把藏着的那几页翻出来。",
+   "en": "You keep a clear account of where your money and things go, though you rarely show it. Asked, you give only the outline, which is convenient, but if you wanted advice you'd first have to bring out the pages you've kept back."
+  },
+  "roots": {
+   "zh": "能让你安心的家，要有一个归你自己管的抽屉，别人不会随手翻开。住在一起的人不必事事相告，知道哪扇门该先敲，就很舒服。",
+   "en": "A home that settles you has one drawer that is yours alone, which nobody opens in passing. People living together needn't tell each other everything; knowing which door to knock on is comfort enough."
+  },
+  "joy": {
+   "zh": "你玩起来喜欢出其不意：瞒着人筹备一份惊喜，写一个结尾藏得很深的故事。恋爱里的那点心动，也常在悄悄准备的时候。",
+   "en": "You like to play by surprise: a present planned in secret, a story with its ending well hidden. In romance, too, much of the flutter comes while you're quietly getting something ready."
+  },
+  "daily": {
+   "zh": "过日子你总能找到更省事的办法，别人走三道手续，你一道就过。只是这些捷径很少留下记录，隔上一阵，连你自己也想不起当时是怎么弄的。",
+   "en": "You always find the easier way through everyday things, clearing in one step what takes others three. Those shortcuts are rarely written down, though, and after a while even you can't recall how you did it."
+  },
+  "shared": {
+   "zh": "和人共有的事情里，也许有一个你还没提过的打算，或者一点顾虑。藏着的时候，你得一个人算两份；讲出来，对方才有机会一起想办法。",
+   "en": "In what you share with someone, there may be a plan or a misgiving you haven't mentioned. While it's hidden, you have to do the thinking for two; once it's said, the other person gets a chance to help."
+  },
+  "horizons": {
+   "zh": "你学东西不爱照着课程表走，喜欢从旁门进去，自己摸出一套。远行也一样，别人跟着团走，你偏要自己查车次，拐进没人推荐的小巷，回来再把路线讲给朋友听。",
+   "en": "You don't like to learn by the syllabus; you go in by a side entrance and work out your own method. Travel is the same: while others follow the tour, you look up the trains yourself, turn down lanes nobody recommended, and tell friends the route when you're back."
+  },
+  "calling": {
+   "zh": "大家都说只有一个办法，你偏能再想出一个，这份脑筋是你立足的本钱。名声也跟着办法走，再妙的一招，你也希望它经得起别人细问。",
+   "en": "Everyone says there's only one way and you come up with another; that kind of thinking is what you stand on. Reputation follows method, and however clever the move, you'd like it to survive close questions."
+  },
+  "community": {
+   "zh": "有些打算你可能没告诉朋友，怕说早了被劝，也怕被人学了去。瞒一阵有它的道理，只是等到想找帮手时，得有一个人事先知道。",
+   "en": "There may be plans you haven't told your friends, in case they talk you out of them or borrow the idea. Keeping quiet for a while makes sense, but when you want help, one person needs to have known."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "巧办法用到第三回还不见效，问题也许不在够不够巧。有些事就是只开正门，绕着墙走多少圈，人还是在墙外。",
+   "en": "When a clever approach still isn't working on the third try, cleverness may not be the issue. Some things only open at the front door, and however many times you circle the wall, you're still outside it."
+  },
+  "past": {
+   "zh": "也许有过一阵子，话都只说一半，有些事你是后来才知道的。知道以后，前面好些对不上的地方忽然对上了，那滋味不好受，也难怪你后来听人说话会多留个心。",
+   "en": "There may have been a time when things were only half said, and some of them you learned later. Then a lot that hadn't added up suddenly did. It wasn't a pleasant feeling, and it's no wonder if you've listened more carefully since."
+  },
+  "present": {
+   "zh": "原先悄悄进行的事，正一点点摆到明面上，有些是你自己提的，有些也许是别人问起的。你可能有点不自在，心里倒也松了一些。",
+   "en": "What had been going on quietly is coming into view bit by bit, some of it because you brought it up, some perhaps because others asked. You may feel a little awkward, and yet something in you has loosened."
+  },
+  "future": {
+   "zh": "顺着这个势头，原先一个人闷头做的事，可能会慢慢有人一起商量。进度也许比从前慢，卡住的时候，你或许不用再独自想招。",
+   "en": "If this continues, what you used to work on alone might gradually become something you talk over with others. It may go more slowly than before, and when you get stuck, you might not have to find the trick by yourself."
+  },
+  "obstacle": {
+   "zh": "有些话你也许早就想说开，卡在怎么开头。越想找一个不丢脸的说法，拖得越久，要解释的也就从一件变成了两件。",
+   "en": "There may be something you've long wanted to say openly, and you're stuck on the opening line. The longer you look for a version that saves face, the longer it drags on, until there are two things to explain instead of one."
+  },
+  "advice": {
+   "zh": "从最小的一样还起。一本借了很久的书，或者一份该算在别人名下的功劳，选定了，这几天就送回去。",
+   "en": "Start by returning the smallest thing. A book you borrowed ages ago, or credit that belongs to someone else: pick one, and give it back in the next few days."
+  },
+  "support": {
+   "zh": "听见不实的话，你会觉得别扭，哪怕是从自己嘴里说出来的。这点别扭很有用，它替你守着一条线，也让你认真说的话比较可信。",
+   "en": "Untrue words make you uncomfortable, even when they're your own. That discomfort is useful: it guards a line for you, and it makes what you say in earnest easier to believe."
+  },
+  "hidden": {
+   "zh": "也许有人早就看出了几分，只是没说破，留着等你自己来讲。你花力气遮着的那一块，可能没有你以为的那么严实，要不要讲、先跟谁讲，仍然由你挑。",
+   "en": "Someone may have half guessed already and said nothing, leaving it for you to bring up. What you've been working to cover might not be as well hidden as you think, though whether to speak, and to whom first, is still yours to choose."
+  },
+  "conscious": {
+   "zh": "你想换个做法：该走的手续照走，该问的人先问，不再靠抄近路。让你费心的是，怎么换过来又不误事。",
+   "en": "You want to do it differently, following the proper steps and asking the right people first, with no more shortcuts. What concerns you now is how to switch over without holding things up."
+  },
+  "self": {
+   "zh": "你习惯靠自己想辙，辙用完了，也不好意思说。承认一句「这招不灵」，也许比再想一个新招轻松得多，只要说完以后，你在大家那里还是老样子。",
+   "en": "You're used to finding your own way out, and shy about saying when you've run out of ideas. Admitting “that one didn't work” might be far easier than inventing another trick, as long as nobody treats you differently afterwards."
+  },
+  "other": {
+   "zh": "在你看来，这个人最近说话总说一半，到了嘴边又转去聊别的。你读到的是犹豫，像有件事正在找时候讲出来。",
+   "en": "To you, this person seems to keep stopping mid-sentence lately and moving on to something else. What you read in it is hesitation, as if something were looking for its moment to be said."
+  },
+  "bond": {
+   "zh": "一些之前没讲的事，也许正在浮上来，你们重新核对着彼此知道多少。气氛可能有点僵，可从你这边看，话总算开始往实处落了。",
+   "en": "Things left unsaid may be coming up, and you're both checking again how much the other knows. It might feel a little stiff, but from where you stand the talk has finally begun to touch the facts."
+  },
+  "environment": {
+   "zh": "身边的规矩可能比从前紧，做什么都要有个交代，能变通的余地小了。好在事情都放在明面上，你也不必去猜别人知道多少。",
+   "en": "The rules around you may be tighter than before, with everything to be accounted for and less room to improvise. Since it's all in plain view, though, you're spared guessing how much other people know."
+  },
+  "hopes": {
+   "zh": "你想把事情说开，最好对方听完点点头，什么也不多问。最没底的是话刚说完的那几秒，对面还没出声，你也收不回来了。",
+   "en": "You'd like to come clean, and ideally the other person would just nod and ask nothing more. What unnerves you is the few seconds right after, when they haven't spoken yet and you can't take it back."
+  },
+  "option": {
+   "zh": "过程有人看着，也有人问，你可能先觉得束手束脚。做久了，桌上的东西随便谁来翻都行，不用防着谁，也许反倒挺省心。",
+   "en": "With people watching and asking as you go, you might feel hampered to begin with. In time anyone could look through the things on your desk, and having no one to guard against may turn out to be restful."
+  },
+  "factor": {
+   "zh": "别人手里的信息和你手里的，未必一样多。差了哪一块，他们对这个决定的看法就可能缺了哪一块，听意见时要把这点算上。",
+   "en": "Others may not have as much information as you do. Whatever piece they're missing may also be missing from how they see this decision, which is something to allow for when you listen to their views."
+  },
+  "gain": {
+   "zh": "不用记着哪句话对谁说过，心里可能一下子空旷了。做法摆在明处，谁来问都讲得清，也许还会有人学着你的样子做。",
+   "en": "With no need to remember what you told whom, your mind might feel suddenly spacious. Your way of working would be out in the open and easy to explain, and someone may even start doing it your way."
+  },
+  "cost": {
+   "zh": "照规矩办，有些便利可能要交回去：原来打声招呼就成的事，得按顺序排队。看着别人抄近路，你也许会觉得自己吃亏。",
+   "en": "Going by the rules could mean handing back certain conveniences: what used to take a quick word may now mean waiting in line. Watching others cut corners, you might feel you're losing out."
+  },
+  "common": {
+   "zh": "你们之间也许有件没说透的事，两个人都知道绕着走。绕得久了，它反倒成了一个记号，哪天谁先提起，多半不用从头解释。",
+   "en": "There may be a half-spoken matter between you that you both know to walk around. After so long it has become a sort of landmark, and whoever mentions it first probably won't have to explain from the beginning."
+  },
+  "conflict": {
+   "zh": "交代到多细，是你们容易起摩擦的地方。省掉一句，听起来像在隐瞒；多问一句，又像在盘问，两边心里的分寸差着一截。",
+   "en": "How much detail is enough is where the two of you tend to rub. Leave something out and it sounds like hiding; ask one more question and it sounds like an interrogation. Your measures simply don't match."
+  },
+  "communication": {
+   "zh": "要认一件事，就一次说完整，别等人问一句才补一句。先讲做了什么，理由放在后面，对方也许更听得进去。",
+   "en": "If you're owning up to something, say it all at once instead of adding a bit with every question. Begin with what you did and leave the reasons for after; it may be easier to hear that way."
+  },
+  "body": {
+   "zh": "藏着事的时候，人是绷着的：饭吃得快，躺下了还在想对策。有些累是话没说完攒下来的，说出来或写下来，可能比补觉还解乏。",
+   "en": "Keeping something back leaves you tight: you eat fast and lie down still working on your answer. Some tiredness builds up from things unsaid, and speaking or writing them out may rest you more than a nap."
+  },
+  "mind": {
+   "zh": "没说开的事最占地方：对谁讲过哪一半，哪句先别提，都得记着。你也许正在掂量，是这样一直记下去，还是找个时候说完。",
+   "en": "Things not fully said take up the most room: who has heard which half, what not to mention yet, all of it has to be remembered. You may be weighing whether to keep on remembering or to find a moment and finish telling it."
+  },
+  "spirit": {
+   "zh": "你看重的是问心无愧的那点坦然。小到还一把伞，大到认一个错，做完之后的清静，比占到的便宜更合你的心意。",
+   "en": "What you hold dear is the ease of a clear conscience. From returning an umbrella to admitting a mistake, the quiet that follows suits you better than any advantage you might have kept."
+  },
+  "persona": {
+   "zh": "你笑得比平时勤，解释也给得太快，别人还没问，你已经答完了。一件很平常的事，被你这么一讲，倒有人多看了一眼。",
+   "en": "You smile more than usual and explain too quickly, answering before anyone has asked. It was a perfectly ordinary matter, and now that you've gone into it, somebody takes a second look."
+  },
+  "shadow": {
+   "zh": "坦白的时候，你也许会先从小的说起，说完停一停，看看脸色。大的那件先留着，你跟自己说，是怕对方一下子听不过来。",
+   "en": "When you own up, you may begin with the small thing, then pause and check their face. The big one stays back for now, and you tell yourself it's so they won't have too much to take in."
+  },
+  "whole": {
+   "zh": "懂得留一手，也受不了话说得含糊，你的分寸是在这两头之间长出来的。画里的剑，树下两把，怀里五把，要放在一起数才是七把。",
+   "en": "You know how to keep something in reserve, and you can't stand vagueness either; your sense of measure grew up between the two. Two swords under the tree, five in arm: they only make seven when counted together."
+  },
+  "origin": {
+   "zh": "事情的起点，也许是一条走不通的正路：规矩卡得很死，又没人可以商量，这才动了别的念头。那个念头起初只是想把事办成。",
+   "en": "It may have started with a proper route that was blocked: the rules left no give and there was no one to talk to, so another idea came up. At first that idea was only about getting the thing done."
+  },
+  "disturbance": {
+   "zh": "可能有人当着大家的面，问起了那件你以为没人留意的事。语气很平常，你却把手上的东西放下了，心里飞快地想，该从哪一句说起。",
+   "en": "Perhaps someone brought up, in front of everybody, the thing you thought no one had noticed. The tone was quite ordinary, yet you put down what you were holding and began thinking fast about which sentence to start with."
+  },
+  "gravity": {
+   "zh": "人堆里的那点热闹在把你往回拉，像画里身子朝前、脸朝着营地那一侧。一个人走得再快，你也想有谁知道你在忙些什么。",
+   "en": "The warmth of company is drawing you back, like the picture, body heading onward and face towards the camp. However fast you go alone, you'd like somebody to know what you've been busy with."
+  },
+  "resources": {
+   "zh": "钱上也许有些含糊的地方：垫付的没提，借来的没还，共用的没算清。你真正看重的是坦荡，欠着一点点，也会一直惦记。",
+   "en": "There may be some vagueness about money: a sum you covered and never mentioned, something borrowed and not returned, a shared cost not worked out. What you truly value is being square with people, and even a small debt stays on your mind."
+  },
+  "roots": {
+   "zh": "你也许有件事还没跟家里或老朋友交底，每次聊起近况就绕过去。不说可能有不说的道理；要是哪天想说，可以先挑一个听了不会为难你的人。",
+   "en": "There may be something you haven't told family or an old friend, and you steer round it whenever you catch up. You may have good reason not to; if you ever want to, you could start with whoever won't make it hard for you."
+  },
+  "joy": {
+   "zh": "借来的点子用着总不踏实，玩也玩不尽兴。换成笨一点但属于自己的做法，或者大方写上灵感是从哪里来的，兴致也许就回来了。",
+   "en": "A borrowed idea never sits quite right, and it takes the fun out of things. Something clumsier but your own, or an open note about where the inspiration came from, might bring the pleasure back."
+  },
+  "daily": {
+   "zh": "之前图快省下的步骤，现在一样样找上门来：没拧紧的螺丝，没细看的说明书。补起来琐碎，可每补一样，做事时就少一分心虚。",
+   "en": "The steps you skipped for speed are turning up at the door one by one: a screw never tightened, instructions never properly read. Fixing them is fiddly, but with each one you go about things a little less uneasily."
+  },
+  "shared": {
+   "zh": "和人共有的东西，也许到了该把账目和分工写明的时候。写明白有些煞风景，可往后谁想改动，就能当面提，不用私下另作打算。",
+   "en": "It may be time to write down who pays for what and who does what in the things you share. It's not very romantic, but afterwards anyone who wants a change can say so directly, with no need for private plans."
+  },
+  "horizons": {
+   "zh": "你原来信奉「聪明人总有办法」，现在更想弄明白，为什么有些办法用过之后心里不舒服。这个题目书上只写了一半，另一半得自己琢磨。",
+   "en": "You used to believe that clever people always find a way. Now you'd rather understand why some ways leave a bad taste afterwards. Books cover only half of that subject; the rest you have to work out yourself."
+  },
+  "calling": {
+   "zh": "你想把成果的来历摆到明处：谁出过主意，哪一步借了别人的办法，都写上。往后有人问起这件事怎么做成的，你可以从头讲到尾。",
+   "en": "You'd like the origins of your work out in the open: who had the idea, which step borrowed someone else's method, all of it written down. Then if anyone asks how it was done, you can tell it from start to finish."
+  },
+  "community": {
+   "zh": "朋友之间也许有些话传着传着走了样，像隔着雾看画里帐篷边的那群人。你盼着的是能当面问一句的交情，不必从别人嘴里拼凑。",
+   "en": "Among friends, some things may have blurred in the retelling, like the group by the tents in the misty picture. What you hope for is the kind of friendship where you can ask directly, without piecing it together from others."
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "card": "pentacles_08",
+ "read": 76,
+ "verdict": "画面的数量、位置、动作基本都对，正位具体、好认。主要毛病在逆位：「图快糊弄」和「忘了为什么做」两层意思撑了二十多段，正逆位的考虑因素写成了同一件事，几段直接断言用户敷衍、缺席。",
+ "issues": [
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "高",
+   "quote": "自己肯为这件事重复多少次",
+   "why": "和 up.factor「其中有多少是你做着不厌的」问的是同一件事（你受得了多少重复），正逆位分不开，也看不出逆位的敷衍、赶工或失去意义。",
+   "fix": "逆位换一件要掂量的事，如这件事允许你慢慢做好，还是只够你赶完。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "后来事情越垒越高，那个「以后」一直没轮到，底下就有些松动",
+   "why": "逆位「图快、糊弄、返工」约有十四段：message、past、future、obstacle、conscious、environment、cost、conflict、communication、persona、shadow、origin、disturbance、daily。其中 origin 与 obstacle「基础里有一步一直没弄扎实……后面的东西也就跟着不稳」几乎同句，past 的「没补好的接缝」也是它。",
+   "fix": "这一层最多留八段；origin 和 obstacle 只留一处写底子不稳，另一处换意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "越来越难说清为什么选了它",
+   "why": "逆位「重复到忘了为什么做、是不是自己想要的」也撑了约十段：message、present、advice、self、option、mind、spirit、gravity、horizons、calling，读起来都是同一个问题。",
+   "fix": "留五六段，其余写条件不够、没人指点、练成了躲事的地方等别的层次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "图快省下来的工夫，往后可能要拿去修补",
+   "why": "和 rev.future「返工也许会慢慢多起来，省下的时间又还了回去」同一句意思。",
+   "fix": "代价只写兴趣被磨薄那一笔，把省时间再返工留给 future。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "手上做着不费神的活，脑子可能就空得出来，想想下一样真正要练的是什么",
+   "why": "和 rev.support「拿它去应付必须交的部分，腾出来的心思可以用在真正想学的地方」意思重复。",
+   "fix": "二选一；gain 可只写喘口气，或在低要求里重新找到手感。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些活你知道做得糙，交出去时指望没人细看",
+   "why": "阴影是猜测，这里没留余地，等于指认用户交差糊弄；内容又和 rev.conscious「你知道自己在凑合，也说得出哪几处是糊弄过去的」重合，一个说藏着，一个说自己清楚。末句「认下来，下次也许就愿意多花十分钟」还带说教。",
+   "fix": "加「也许」，换成藏得更深的一层，如厌倦了却不好意思说；去掉末句的劝勉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你们都很能忙，也都习惯拿忙当理由",
+   "why": "共同基础问的是两人共有的东西，这里写成两人共同的亏欠，也替对方下了断语；和 rev.bond「该见的见了，谁也没真正坐下来」、rev.other「陪你的时候也在忙别的」又是同一意思。",
+   "fix": "改写两人共有的处境或习惯，用「看上去」留余地，不列少做了什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "照顾人的动作都还在，里面的心意稀了一点",
+   "why": "直接断定两个人的心意变淡，等于断言对方的感情，没有「在你看来」；正不安的人读了会受伤。",
+   "fix": "改成你感觉到的，如「你有时觉得少了点什么」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "朋友约的局你常常缺席，理由总是手头有活",
+   "why": "群体这一格要留余地，这里把用户缺席、找理由写成事实，像在责怪；没什么人约的人读来更难受。",
+   "fix": "加「也许」，从想见朋友又抽不出身写起，不说「理由总是」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你收藏了不少课程，多半停在第三讲",
+   "why": "具体到第几讲的既成事实，属于编用户经历；和 rev.resources「一堆半熟的技能」又是同一个囤了没学完的意思，而且这更像星币侍从逆位。",
+   "fix": "加「也许」，改写重复久了之后对原来那门学问失了兴致。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "画里那只围裙口袋，插着三把工具就够用",
+   "why": "口袋里三把没错，但画里奶蛙手上另握着铁锤和凿子，用的不止三把，「就够用」不成立；英文 Three tools in an apron pocket are enough for the carver 说得更死。",
+   "fix": "改成「围裙口袋里只插着三把工具」，去掉够用的判断，英文同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "这回没说好，下回换个说法",
+   "why": "和 up.bond「吵过之后换种说法再试。你们还在学怎么相处」同一意思同一例子；黄道十二宫里这是相邻的两格。",
+   "fix": "shared 改写共有的东西怎样一起打理，练习相处留给 bond。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "现在练的这样东西还是不是你想要的",
+   "why": "self 也用在「情感关系」的自我和「灵魂共鸣」的我的需要，问的是你在这段关系里的状态与需要；「练的这样东西」套进去接不上。",
+   "fix": "换成关系和事情都说得通的说法，如「你一直在做的这些」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "直到你看见一件做得更好的东西",
+   "why": "扰动是猜测，这段从头到尾没有「也许」，把一件事写成已经发生过。",
+   "fix": "加「也许」或「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "往后也许可以边做边想别的",
+   "why": "这张牌正位讲专注，把分心写成进步；rev.daily 又把「一边走神一边做完」当成出错的原因，正逆位打架。",
+   "fix": "改成不用再盯步骤，可以把心思放到更细的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两种脾气都长在你手上，知道什么时候用哪一种，也是手艺",
+   "why": "和 up.whole「认真打磨的你，和想把工具一扔……的你，共用一双手。手艺里有……」同一骨架，都是两个你加一双手，收在「手艺」上。",
+   "fix": "改一段，从一个具体情形写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "感官有点钝了",
+   "why": "对身体下了断语，正生病、吃不出味道的人会读成症状。",
+   "fix": "只写吃饭时心不在焉，去掉感官变钝的判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "留下的是几处没补好的接缝，还有一点心虚",
+   "why": "断定用户当年没做好还心虚，前半没有余地。",
+   "fix": "「也许」提前，去掉「心虚」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "那份专心里有没有想到你",
+   "why": "「专心」不会想到人，搭配不当。",
+   "fix": "改成「对方专心的时候会不会想到你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "当时省事，往往要花更多话去解释",
+   "why": "后半少了时间，读着像当时就要解释；英文有 afterward。",
+   "fix": "补「事后」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you had no attention to spare for how well",
+   "why": "how well 悬着，要读两遍。",
+   "fix": "改成 and you didn't stop to check how well it was done。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the smooth routine caught",
+   "why": "caught 单用看不出是卡住。",
+   "fix": "改成 the smooth routine snagged。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你把同一件事做了一遍又一遍",
+   "why": "过去是猜测，这里写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也确实比开始时顺了一些",
+   "why": "断定两个人的关系在变好，正闹别扭的人读来不对。",
+   "fix": "改成「在你看来」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都信得过动手这件事",
+   "why": "替对方下断语，后半又把一起攒下的东西写成事实。",
+   "fix": "改「好像」「多半」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "家务做得像赶工",
+   "why": "把用户家里的样子写成事实。",
+   "fix": "加「有时」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

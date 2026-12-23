@@ -1,0 +1,199 @@
+{
+ "card": "cups_06",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "想起来是暖的，你对眼前的人也多了几分耐心。",
+   "why": "早年在家里受过伤害的人，或刚丧亲、看照片只觉得疼的人，被断言了「是暖的」。",
+   "zh": "日子里多了些旧东西的影子，一张照片、一个老名字，都能让你停上一会儿。想起来也许是暖的，也许还掺着点别的；停过这一下，你对眼前的人倒多了几分耐心。",
+   "en": "Traces of old times keep turning up: a photo or an old name can stop you for a moment. The memory may be warm, or may have something else mixed in, and the pause leaves you with a little more patience for the people around you.",
+   "resolution": "fixed",
+   "note": "成立；「不只有暖」仍默认有暖，改成两种都可能。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个想起当时多开心，一个想起当时受了委屈，两边说的都是实话。",
+   "why": "被伴侣或家人伤害过的人，常被一句「我怎么记得挺好的」堵回来，这里像在给两边各打五十分。",
+   "zh": "你们记得的是同一件事，版本却对不上。一个想起当时多开心，一个想起当时受了委屈，那份委屈不会因为另一个人记得开心就不算数。",
+   "en": "You remember the same event in versions that don't agree. One recalls how happy it was, the other recalls being hurt, and one person's happy memory doesn't cancel the other's hurt.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "跟谁学的已经说不清了，手却记得",
+   "why": "刚失去家人的人清楚记得是跟谁学的，这句像在说已经忘了。",
+   "zh": "你的根也许扎在一些学来的小动作里：葱怎么切，被角怎么掖，道别时多说的那一句。有的记得是跟谁学的，有的说不清了，手却都记得。",
+   "en": "Your roots may lie in small things you picked up: how to slice an onion, how to tuck in a quilt, the extra word when saying goodbye. Some you can trace to a person, some you can't, but your hands remember them all.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "下回想说「还是以前好」的时候，可以记起这一点。",
+   "why": "单抽就会看到。刚丧亲、重病、失业的人，以前确实更好，这段等于说「没那么好，是你美化了」。",
+   "zh": "从前也许真有更好的地方，想念就好好想念。只是记忆留下的那张照片，有时会比当时亮一些，拿它来量眼前，眼前容易吃亏。",
+   "en": "Some things may really have been better before, and you're free to miss them. Still, the photo memory keeps can come out brighter than the day was, and the present tends to lose when it's measured against it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你念念不忘的那个地方，也许本身没有那么特别",
+   "why": "想念故去家人的老屋、或离乡的人，会读成「那里没什么了不起，你只是想你自己」。",
+   "zh": "你念念不忘那个地方，想念的也许不只是它，还有那时没什么担子的自己。两样混在一起，就容易一直回原处去找。",
+   "en": "When you can't forget a place, you may be missing more than the place: there's also who you were there, with so little to carry. If the two get mixed together, you could keep going back to the same spot to look.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "哪些留着，哪些送走，哪些放进箱子里不必天天看。腾出来的地方，想留给近来才认识的人和事。",
+   "why": "刚丧偶、丧亲的人对着遗物读到，是「收拾掉，把位置让给新的人」，还写成了自己的打算。",
+   "zh": "你想给旧东西和新东西都留个位置。旧的放在哪里、隔多久看一次，由你慢慢定；近来才认识的人和事，也想分一点时间给他们。",
+   "en": "You'd like room for both old things and new. Where the old ones go, and how often you look at them, is yours to settle in your own time, and you also want to spare some hours for people and interests you've found lately.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "最近有了哪些变化，你还没细看。",
+   "why": "被伤害过的人会读成「他已经变了，是你没看见」；想着故去的人时也读不通。",
+   "zh": "这个人在你眼里，老是停在从前的某个时刻。也可能是你一直拿旧照片认人，现在的样子和照片对得上几分，你还说不准。",
+   "en": "In your eyes, this person is always paused at some moment from before. It could be that you've been going by an old photograph, and you can't yet tell how closely the person now matches it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "少用「以前」开头，试着从「这个星期」说起。",
+   "why": "刚失去亲人的人正需要讲以前，这句像在说「别老提了」。",
+   "zh": "讲完「以前」，也可以接一句「这个星期」，让人知道你近来怎样。别人讲起旧事时，也不用急着纠正细节，先听听其中想念的是什么。",
+   "en": "After “back then,” you can add a line about “this week,” so people know how you've been lately. When others tell old stories, there's no need to correct the details; listen first for what it is they miss.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "想处得更深，就得一起把它打开，商量哪些留着，哪些可以不算了。",
+   "why": "被欺骗或被伤害的人会读成「想好好过，就得答应有些事不算了」。",
+   "zh": "亲近的两个人之间，旧账和旧情常常捆成一包。想处得更深，也许要一起打开看看，说说哪些还疼、哪些淡了，要不要翻过去，不必当场定。",
+   "en": "Between two people who are close, old grievances and old affection often get tied into one bundle. Going deeper may mean opening it together and saying what still hurts and what has faded; whether any of it is forgiven needn't be settled on the spot.",
+   "resolution": "fixed",
+   "note": "成立；「算不算了」拗口，另顺。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "回忆被你反复擦拭，越擦越亮，连当时的不痛快也磨没了。",
+   "why": "刚丧亲的人被断言「你把回忆美化了」。加上余地，不改意思。",
+   "zh": "有些回忆，你也许反复擦拭，越擦越亮，连当时的不痛快也磨淡了。拿它来量眼前的日子，眼前自然显得粗糙，怎么想都少一点光。",
+   "en": "Some memories you may have polished so often that they shine, and the unpleasant parts have worn faint. Measured against them, the present naturally looks rough, and however you think about it, some light seems missing.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你或许能把往事放回它该在的架子上",
+   "why": "「它该在的架子」对刚失去的人像「该放下了」。",
+   "zh": "你或许能给往事找到一个合适的架子，腾出一些心思给现在。没有了比较，眼前的人可能也显得可亲起来。",
+   "en": "You might find the past a shelf that suits it, and free up some attention for the present. Without the constant comparison, the people in front of you could seem more likeable.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "回到那里很安心，待久了，又觉得现在的自己没处放。",
+   "why": "被家人伤害过的人，家里那个「听话的」位置并不安心，写成了事实。",
+   "zh": "家里也许还留着你旧日的位置：最小的那个，听话的那个，或是总在张罗的那个。回到那里，也许安心，也许憋闷，待久了，总觉得现在的自己没处放。",
+   "en": "At home there may still be an old part kept for you: the youngest, the good one, the one who arranges everything. Slipping back into it may be comforting or stifling, and after a while there's no room for who you are now.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "那时候大概也有那时候的难，只是隔得远了",
+   "why": "和 rev.message 同类：刚丧亲、重病、失业的人以前确实更好，这句等于说「没那么好」。",
+   "zh": "一遇到难办的事，你就想起那时候多省心，人也想往回走。那时候也许真的好些，也许也有些难处看不清了；隔着这么远望过去，是一院子白花。",
+   "en": "Whenever something is difficult, you think how easy it was back then, and you want to turn back that way. Perhaps it truly was better, and perhaps some of its troubles are hard to make out now; from this distance, what shows is a courtyard of white flowers.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "「也许是」开头，换了招牌谁都可能碰上，不算编往事。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "一条街、一首歌都带「也许」，够宽。"
+  },
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "离牌面稍远，但回答了沟通，能用。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "两头都委屈，没有归罪。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "写的是拿从前来比，没有断言丢了什么。"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "和几张大牌意思相近，但不同牌，不伤人。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "距离是慢慢退的，想回去看也可以，没有催人放下。"
+  }
+ ]
+}

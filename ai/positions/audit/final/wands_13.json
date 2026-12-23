@@ -1,0 +1,163 @@
+{
+ "card": "wands_13",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你眼下状态不错，说话有人听，做事有人跟",
+   "why": "刚丧亲、重病、失业或独居的人在「现在」位读到，句句是反的，会觉得没被看见。收到一件事上，加「也许」。",
+   "zh": "眼下也许有一件事你做得正顺，说起它来，也有人愿意听。你越来越敢按自己的喜好来，不必先问一圈别人怎么看。",
+   "en": "There may be one thing that's going well in your hands just now, and somebody who likes to hear you talk about it. You're growing bolder about doing it to your own taste without polling everyone first.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你这阵子精神足",
+   "why": "病中、陪护或失眠的人抽到是反的；接着说「累很少露面」，容易让人觉得不必当回事。",
+   "zh": "有精神的日子，你晒着太阳走一走就更有劲，连旁边的人都被你带得话多。正因为看着撑得住，累在你身上很少露面，连你自己也容易看漏。",
+   "en": "On your good days you have plenty of go, more so after a walk in the sun, and people around you grow livelier too. Because you seem to hold up so well, tiredness rarely shows on you, and even you can miss it.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "想认识谁也不太犯难",
+   "why": "没有朋友的人在「群体」位读到，会觉得问题在自己。去掉这半句。",
+   "zh": "你说话带着热乎劲，屋里的人也许会跟着有精神。对以后，你敢说大一点的愿望，别人听了，也许会把自己藏着的那个也拿出来。",
+   "en": "There's warmth in the way you talk, and a room may perk up with it. You dare to say a bigger wish aloud, and hearing it, others might bring out the one they've been hiding.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "那份热乎没有走，你也慢慢学会了先看看当天的天色",
+   "why": "看伴侣或家人脸色过日子的人，会读成「感情还在，你学会看脸色就好」，把受制于人写成了相处之道。",
+   "zh": "兴致好时黏得很紧，一点小事不顺，屋里的温度就降下来。你也许已经习惯了先看看当天的天色再开口，这样过久了，是很累人的。",
+   "en": "You're inseparable when spirits are high, and then one small hitch and the room cools. You may have got used to checking the day's weather before you speak, and living like that for long wears a person out.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你也隐约觉得，那股硬气像是撑出来的",
+   "why": "被对方压着的人，会停在「其实对方也不容易」上替人开脱。补上自己的感受。",
+   "zh": "在你眼里，对方最近有些咄咄逼人，什么都要拿主意，别人一受夸就沉下脸。你隐约觉得那股硬气像是撑出来的，可离得近了，你还是会被硌疼。",
+   "en": "In your eyes, this person has been rather overbearing lately, deciding everything and going stony when someone else is praised. You sense, faintly, that the toughness is being held up with effort, and up close it still hurts you.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "各自望向窗外的时候，亲近其实也还在屋里",
+   "why": "被出轨、被欺骗的人，留意到对方目光落在别处，读到的是「你想多了，感情还在」。",
+   "zh": "看重一个人的时候，你也许会留意对方的目光往哪里去，落到别处，心里就凉一下。这一下可以说出来，是虚惊还是真有事，摊开了才看得清。",
+   "en": "When someone matters to you, you may notice where their gaze goes, and feel a small chill when it rests elsewhere. You can say so aloud; whether it's a false alarm or something real is easier to see once it's in the open.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "只说是看不惯，是就事论事",
+   "why": "和 rev.shared 同类：被出轨、被欺骗的人，会读成「你的不满其实是嫉妒」；「想要的东西暂时在别人手里」也戳人。两种可能都留着。",
+   "zh": "嫉妒这两个字，你也许很少往自己身上放，只说是看不惯。有时是真看不惯，有时是那样东西你也想要；想要，本来就没什么丢人的。",
+   "en": "Jealousy may be a word you seldom apply to yourself; you call it disapproval. Sometimes it really is disapproval, and sometimes it's something you'd like to have too. There's nothing shameful in wanting it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "rev.self",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你觉得自己没有从前那么招人喜欢了",
+   "why": "刚被分手的人读到，像是替自己确认了这件事。加「也许」。",
+   "zh": "你也许觉得自己没有从前那么招人喜欢了，旁人一点冷淡就能让你缩回去。泛泛的夸奖你不太信；说得出喜欢你做的哪一样、好在哪里，你才会暖起来。",
+   "en": "You may feel you aren't as likeable as you used to be, and a little coolness is enough to make you draw back. General praise doesn't convince you; you warm up when someone can name the thing you made and what's good about it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "真要动手了",
+   "why": "写在「冲突」位里，「动手」会读成打人；英文 time to act 没有歧义。",
+   "zh": "你的热情容易把人带着走，有时带得快了一点。你以为已经说定，那边可能只是不好意思扫兴，真要做起来了，才发现那声「好啊」没有那么结实。",
+   "en": "Your enthusiasm carries people along, sometimes a little too fast. You think it's agreed, when the other may only have been reluctant to spoil the mood, and once it's time to act that “sure” turns out to be less solid.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "「也许就有一点要证明给人看的意思」，没有编往事。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": false,
+   "note": "已不像在查问对方，但结尾「亲近其实也还在屋里」对被欺骗的人等于说想多了，见 issues（中）。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "怕不亮眼没人留下；wands_14.rev.hidden 是没想好，两张分得开。"
+  },
+  {
+   "at": "rev.bond",
+   "ok": false,
+   "note": "直接写用户「学会看天色」，对看人脸色过日子的人很伤，见 issues（高）。"
+  },
+  {
+   "at": "up.conflict",
+   "ok": true,
+   "note": "写的是带得快了、对方不好意思扫兴，没有说谁不对，自责的人也受得住。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "找回底气，加上「用力过猛」，是这张牌自己的。"
+  },
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "道贺说得出口、说完要缓一阵，体谅难处中的人。"
+  },
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "偏直但不羞辱，后半句给了出路。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "有「也许」，可以。"
+  }
+ ]
+}

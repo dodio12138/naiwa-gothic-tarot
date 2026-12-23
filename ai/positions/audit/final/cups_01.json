@@ -1,0 +1,111 @@
+{
+ "card": "cups_01",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 4,
+   "severity": "中",
+   "quote": "If some fondness has come to you the same way lately, unasked and with no reason you can name, it's probably genuine.",
+   "why": "英文读成「别人无缘无故对你有好感，多半是真心」，正被骗或被猛烈追求的人会当成背书；中文「有一份喜欢」也分不清是谁喜欢谁。改明是你自己的喜欢。",
+   "zh": "水满了自己会溢出来，用不着谁去舀。眼下你若也这样喜欢上了什么，没人要求，也说不出理由，那这份喜欢多半是真的。",
+   "en": "A full cup spills over by itself; nobody has to ladle it out. If you've grown fond of something the same way lately, unasked and with no reason you can name, that fondness is probably real.",
+   "resolution": "fixed",
+   "note": "成立；中文照改，英文末句顺了一下。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你心里多了一份新的喜欢，自己也觉得出来",
+   "why": "刚失去亲人或刚分手的人抽到「现在」，被断言正在喜欢上新的人或事，不符事实，还可能觉得自己薄情。",
+   "zh": "你心里可能冒出了一点喜欢，对人，或者只是对一件小事：做事比平时起劲些，一想起来，嘴角会先动一下。",
+   "en": "A little fondness may have sprung up in you, for a person or just for some small pursuit: you go about things with more zest than usual, and when it comes to mind, the corner of your mouth moves first.",
+   "resolution": "fixed",
+   "note": "成立；改稿「对人……做起来」搭配不通，另顺。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围的人这阵子待你很温和，有人记得你爱吃什么，有人多问了你一句。",
+   "why": "独居、没有朋友或正被身边人伤害的人读到，是一句不成立的断言。",
+   "zh": "周围也许有人待你很温和，记得你爱吃什么，或者多问了你一句。你像坐在池边长苔的石头上，歇一会儿也没人催。",
+   "en": "Someone around you may be gentle with you, remembering what you like to eat or asking one question more. It's like sitting on the mossy rock by the pond, where nobody hurries you if you rest.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "Pour yourself a cup of something you like and drink it in peace, answering nobody's messages until it's finished.",
+   "why": "难过又在戒酒或靠酒撑着的人，很容易读成「一个人喝一杯，谁也别理」。写明是热茶。",
+   "zh": "给自己泡一杯热茶，安安静静喝完，这段时间谁的消息都先不回。有一点是留给你的了，再去想怎么分给别人。",
+   "en": "Make yourself a cup of hot tea and drink it in peace, answering nobody's messages until it's finished. Once there's been a little for you, think about how to share the rest.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许没有谁做错什么，只是两个人都有点累，手里没多少可给的。",
+   "why": "刚被欺骗或被伴侣伤害的人读到「没有谁做错什么」，像在替对方开脱。",
+   "zh": "最近见面照样客气，好事坏事都只说个大概。在你看来，两个人像是都有点累，手里没多少可给的。",
+   "en": "You're still polite when you meet lately, but good news and bad get shared only in outline. As you see it, you both seem a bit tired, without much to give.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "好像收下就欠了什么，其实那里面没有账单。",
+   "why": "替送东西的人断言了心思；被人用钱和礼物拿捏过的人知道账单是有的。",
+   "zh": "对你来说，收东西比送东西难。别人塞过来的点心、顺手付掉的账，你总急着还回去，好像收下就欠了什么，其实有些好意里，也许并没有账单。",
+   "en": "You find it harder to receive than to give. Snacks pressed on you, a bill quietly paid: you rush to return the favour, as if accepting meant owing, though some kindnesses may come with no debt attached.",
+   "resolution": "fixed",
+   "note": "成立；只补了一个连接词。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "朋友约你，你常说「下次」",
+   "why": "没有朋友的人读到，等于断言常有朋友来约。",
+   "zh": "有人约的时候，你也许常说「下次」，怕自己没兴致，扫了大家的兴。也许可以只去坐半小时，话少的人，在桌边一样占得了一个位子。",
+   "en": "When there's an invitation, you may often say “next time”, afraid your low spirits will dampen the others'. Perhaps you could go for just half an hour; someone who says little still has a place at the table.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.past",
+   "ok": true,
+   "note": "用了「大概」「也许」，只说学会先收着，没有编往事。"
+  },
+  {
+   "at": "rev.community",
+   "ok": false,
+   "note": "偏建议可以接受；另有「朋友约你」的假设，见 issues。"
+  },
+  {
+   "at": "rev.message",
+   "ok": true,
+   "note": "先说「常让人觉得是自己给错了」，再给别的可能，没有怪抽牌的人。"
+  },
+  {
+   "at": "up.option",
+   "ok": true,
+   "note": "留了余地，高兴和难过两面都有，老开头不影响。"
+  }
+ ]
+}

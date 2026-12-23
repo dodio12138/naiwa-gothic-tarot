@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_05",
+ "name": {
+  "zh": "星币五",
+  "en": "FIVE OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "困顿",
+   "匮乏",
+   "被冷落"
+  ],
+  "en": [
+   "Hardship",
+   "Scarcity",
+   "Feeling left out"
+  ]
+ },
+ "upright": {
+  "zh": "两只奶蛙在雪夜里相依站在一扇透着暖光的窗下。困难是真的，但帮助可能就在旁边，只是你还没敲门。",
+  "en": "Two Naiwas huddle in the snowy night beside a warmly lit window. The hardship is real — but help may be right beside you, if you knock."
+ },
+ "reversed": {
+  "zh": "最难的时候过去了，开始接受帮助、慢慢恢复。",
+  "en": "The worst is over; you begin accepting help and recovering."
+ },
+ "advice": {
+  "upright": {
+   "zh": "敲敲那扇亮着的门，开口求助。",
+   "en": "Knock on the lit door — ask for help."
+  },
+  "reversed": {
+   "zh": "接受帮助，不是软弱。",
+   "en": "Accepting help isn't weakness."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "感到被冷落，或两个人一起经历艰难时期。",
+   "work": "收入减少、失业或资源不足。"
+  },
+  "reversed": {
+   "love": "关系熬过低谷，开始回暖。",
+   "work": "财务状况好转，找到新的支持。"
+  }
+ },
+ "picture": {
+  "zh": "下着大雪的夜里，两只裹着破旧补丁斗篷的奶蛙站在一座哥特石墙边的深雪里：小一点的那只头上裹着暗红破布，靠在大的那只身上、一手搭着它；大的那只披深灰破斗篷、拄着一根木拐杖。右上方一扇彩色花窗透出温暖金光，窗上有五枚星币和白百合。左侧远处是灯火点点的哥特城堡，天上一轮满月。",
+  "en": "On a snowy night, two Naiwas in ragged, patched cloaks stand in deep snow beside a gothic stone wall: the smaller one, head wrapped in a dark red rag, leans against the larger one with a hand on it; the larger one wears a dark grey tattered cloak and holds a wooden crutch-cane. At upper right a stained-glass window glows warm gold, showing five pentacles and white lilies. In the distance to the left is a gothic castle with lit windows under a full moon."
+ },
+ "symbols_zh": [
+  "两只奶蛙并排站在雪地里，小的那只靠在大的左侧、一只手搭在它身上；两只都面朝画面，没有明显在走路",
+  "小奶蛙头上和身上裹着暗红色破布斗篷，打着补丁；大奶蛙没戴兜帽，披着深灰褐色破斗篷，边缘撕裂、打补丁，胸前别一枚五芒星金扣；斗篷上积着雪",
+  "小奶蛙头歪着靠向大奶蛙，嘴是一条平线，随头一起倾斜，看不出明显难过；大奶蛙嘴是一条平线；两只都睁眼望向前方，表情平淡",
+  "大奶蛙一手拄着一根顶上带横柄、缠着麻绳的木拐杖",
+  "哥特尖拱花窗透出温暖金光，彩色玻璃上画着五枚金色五芒星圆币和几朵白百合",
+  "大雪纷飞，地上积着很深的雪，留着脚印",
+  "花窗的金光照在右下湿亮的石板路和雪上",
+  "左侧远处山上是层叠的哥特城堡和尖塔，窗里亮着灯，还有一座拱桥",
+  "云中一轮满月",
+  "右侧墙边和左下角是积雪的黑玫瑰和金色荆棘藤",
+  "哥特石墙和石柱，墙上积雪"
+ ],
+ "light": {
+  "zh": [
+   "韧性",
+   "相依"
+  ],
+  "en": [
+   "Endurance",
+   "Leaning on each other"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "只看见缺口",
+   "羞于求助"
+  ],
+  "en": [
+   "Seeing only what's missing",
+   "Too ashamed to ask"
+  ]
+ },
+ "states": {
+  "lack": "困难一来就觉得撑不住，好像什么都没有了，连身边还在的人和东西都看不见。",
+  "balance": "承认眼下确实难，和身边的人互相靠着，留意哪里有光、哪里有门，需要时就开口求助。",
+  "excess": "把苦撑当成本事，越难越不肯开口，站在亮着的窗下也不去敲门，硬扛成了习惯。",
+  "blocked": "想找帮助，也愿意开口，可门是关着的，规定、距离或别人的冷淡把人挡在外面。"
+ }
+}

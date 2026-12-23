@@ -1,0 +1,311 @@
+{
+ "card": "cups_03",
+ "up": {
+  "message": {
+   "zh": "画里的光点，是杯子碰到一起才溅出来的。你手边也许有一份还没碰过杯的高兴，搁得久了，味道会淡一点。",
+   "en": "The sparks in the picture fly up where the cups touch. You may be holding some good news that hasn't been toasted yet, and it goes a little flat if it sits too long."
+  },
+  "past": {
+   "zh": "曾经可能有一群人，随便谁起个头就能聚到一起。要是后来散在了各处，未必是情分淡了，也许只是没人再起头。",
+   "en": "There may once have been a group that could gather whenever anyone said the word. If people have scattered since, it doesn't have to mean the fondness went; perhaps nobody has said the word lately."
+  },
+  "present": {
+   "zh": "事情到了可以歇口气、分一分成果的时候，像画里那篮装得满满的葡萄。身边也许有人替你高兴，你可能还在惦记下一件没做完的。",
+   "en": "Things have reached a point where you can rest and share what's come of it, like the full basket of grapes in the card. Someone may well be glad for you, while you're perhaps still fretting over the next task."
+  },
+  "future": {
+   "zh": "往后也许会多些相聚的由头，久没联系的人或许会重新坐到一起。能不能成局，多半要看有没有人肯先张罗。",
+   "en": "There may be more reasons to get together, and people who've been out of touch might sit down at one table again. Whether it happens could depend on someone being willing to organise it."
+  },
+  "obstacle": {
+   "zh": "几个人抱得太紧，聊的是同一批旧话，听到的是同一种意见。外面有人想加入，找不到门；你想听点不一样的，也得先离开这张桌子。",
+   "en": "The circle has drawn in so close that it tells the same old stories and hears the same opinions. Anyone outside who'd like to join can't find the door, and to hear something different you'd have to leave the table yourself."
+  },
+  "advice": {
+   "zh": "挑一个许久没见，或者常打照面却没好好聊过的人，约一顿饭，时间地点都写上。不用等大喜事，最近做成的一件小事就够当由头。",
+   "en": "Pick someone you haven't seen in a while, or often run into but never properly talked with, and set a meal, time and place included. No need for grand news; some small thing you've recently finished is excuse enough."
+  },
+  "support": {
+   "zh": "帮得上忙的，未必得是很熟的人：楼下店里的老板，点头之交的邻居，群里那个热心的。话说出去，担子就有机会分着扛。",
+   "en": "Help needn't come from close friends: the person who runs the shop downstairs, a neighbour you nod to, someone obliging in a group chat. Say the word, and the load has a chance of being shared."
+  },
+  "hidden": {
+   "zh": "你走到这一步，背后或许有不少人搭过手：一句打气，一次引荐，一回顺路的接送。没说出口的谢意，可能正影响着你的打算。",
+   "en": "Quite a few people may have had a hand in getting you this far: a word of cheer, an introduction, a lift when you needed one. Thanks you never voiced could be shaping your plans."
+  },
+  "conscious": {
+   "zh": "你想要大家在一起时的那种开心，也愿意为它出力。凑人，订地方，记着谁哪天有空，这些张罗你做得心甘情愿。",
+   "en": "You want the happiness that comes of being together, and you're willing to work for it. Rounding people up, booking the place, remembering who's free when: you do all of it gladly."
+  },
+  "self": {
+   "zh": "你需要被算进去：商量事情时有人问一句你怎么想，做成了什么有人替你高兴。有了这些，你就有精神，做什么都肯多出一把力。",
+   "en": "You need to be counted in: asked for your view when things are being decided, and cheered when you pull something off. With that, you're full of life and ready to put in a little extra."
+  },
+  "other": {
+   "zh": "爽朗，合群，走到哪里都有人打招呼，这是对方留给你的印象。你看到的多是热闹里的样子，私下什么模样，也许还不太熟悉。",
+   "en": "Cheerful, sociable, greeted wherever they go: that's your impression of this person. What you see is mostly how they are in company, and you may not know their private side very well yet."
+  },
+  "bond": {
+   "zh": "笑声多，旁边往往还有别的朋友，你们的来往因为轻松而舒服。像一起出游的同伴，很谈得来，只是还不太习惯只剩两个人。",
+   "en": "There's plenty of laughter, often with other friends around, and it's comfortable because it's light. You're like companions on a group outing who get on famously but aren't used to it being just the two of you."
+  },
+  "environment": {
+   "zh": "离你不远的地方，也许常有一张摆开的桌子，谁来都添一副碗筷。这里不问你准备好了没有，人到了就算数，你的小成绩也很容易被拿来碰一杯。",
+   "en": "Not far from you there may often be a table laid out, with one more place set for whoever turns up. Nobody asks if you're ready; being there counts, and your small successes easily get a toast."
+  },
+  "hopes": {
+   "zh": "你给每个人都留了位子，唯独没说自己有多盼着这一天。万一来的人不多，你也想好了，笑一笑，说「本来就是随便聚聚」。",
+   "en": "You've saved a place for everyone and told no one how much you're looking forward to it. If only a few turn up, you already plan to smile and say it was never meant to be a big thing."
+  },
+  "option": {
+   "zh": "吃饭多半凑得成一桌，忙不过来时喊一声就有人应。你说话的声音也许都会比现在大一点，笑点低一点，回家的时间晚一点。",
+   "en": "Dinner would likely fill a table, and a shout for help tends to get an answer. You might talk a little louder than you do now, laugh a little sooner, and get home a little later."
+  },
+  "factor": {
+   "zh": "事情若是成了，你头一个想告诉谁，心里多半有人选。那几个名字，也许就能看出这个决定牵着哪些要紧的人。",
+   "en": "If this worked out, there's probably someone you'd want to tell first. Those few names may show which important people the decision touches."
+  },
+  "gain": {
+   "zh": "你可能收获一群同行的人，以及许多不必独自承担的时刻。即使事情只做成一小半，也许还是值得大家坐下来碰一杯。",
+   "en": "You might gain a band of companions and many moments you needn't carry alone. Even if only a small part of it works out, it may still be worth sitting down together for a toast."
+  },
+  "cost": {
+   "zh": "赴约、记生日、帮忙搬家，周末可能就这样一格格填满了。有时明明累了，也得笑着坐到散场，想一个人待着，反而要找理由。",
+   "en": "Evenings out, birthdays, helping people move: the weekends may fill up square by square. Some nights you're tired and still smile to the end, and wanting to be alone starts to need an excuse."
+  },
+  "common": {
+   "zh": "只有自己人才懂的笑话，你们攒了不少。碰上高兴的事，总要凑到一处再讲一遍，这是你们相处里最自然的部分。",
+   "en": "You've built up a good stock of jokes nobody else would get. When something nice happens, you have to get together and tell it all over again, and that's the most natural part of how you get along."
+  },
+  "conflict": {
+   "zh": "一个想多叫些人，一个只想两个人待着；一个当朋友是自家人，一个觉得被晾在旁边。两种想法都有道理，偏偏总在同一个晚上撞上。",
+   "en": "One wants to invite more people, the other wants it to be just two; one sees friends as family, the other feels left on the sidelines. Both make sense, and they keep colliding on the same evening."
+  },
+  "communication": {
+   "zh": "先说好消息，再说难题。夸人夸得具体一点：哪件事，哪一步做得好。气氛松了，别人也更愿意把自己那份讲出来。",
+   "en": "Start with the good news, then the problem. Make your praise specific: which thing, which step was done well. Once the mood loosens, others are readier to tell you their share."
+  },
+  "body": {
+   "zh": "和人笑过一场，身体也跟着松快：肩膀放下来，胃口开了，走路都轻一些。你的精神有一部分来自相聚，隔些日子见见人，整个人就活泛起来。",
+   "en": "After a good laugh with others your body loosens too: shoulders down, appetite back, a lighter step. Some of your vigour comes from company, and seeing people every so often livens you up."
+  },
+  "mind": {
+   "zh": "叫谁来，去哪里，怎么给人一个惊喜，你满脑子都是这类盘算。主意一个接一个，多半是和别人聊着聊着冒出来的。",
+   "en": "Whom to ask, where to go, how to surprise someone: your head is full of such schemes. Ideas come one after another, most of them born in the middle of a chat."
+  },
+  "spirit": {
+   "zh": "你的寄托在人凑到一处的时刻。画里太阳落向远山，三只杯子还举着；一天收尾时有人互道一声辛苦，你就觉得这天没白过。",
+   "en": "What sustains you is people coming together. In the card the sun is setting behind the hills and three cups are still raised; when a day ends with someone saying “well done,” it feels well spent."
+  },
+  "persona": {
+   "zh": "你做什么都从拉人开始，先凑齐一桌，认认脸，碰个杯。正事要到第二天才谈，那时大家已经熟得可以互相抢着说话了。",
+   "en": "Whatever you do begins with gathering people: fill a table, put names to faces, clink glasses. Business waits until the next day, and by then they know each other well enough to interrupt."
+  },
+  "shadow": {
+   "zh": "朋友报喜的时候，你那声「太好了」也许慢了一点点。就在那一点空隙里，你可能飞快地拿自己比了一下，随后才真心替人高兴起来。",
+   "en": "When a friend shares good news, your “that's wonderful” may come just a little late. In that small gap you've perhaps measured yourself against them, quick as anything, before the real gladness arrives."
+  },
+  "whole": {
+   "zh": "散场以后，你多半会留下来收杯子，也顺手把剩下的点心打包带走。热心和占点小便宜一趟就办完了，大家照样喜欢你。",
+   "en": "After the party you're likely to stay and collect the glasses, and take the leftover cakes home while you're at it. Kindness and a small perk, all in one trip, and everyone still likes you."
+  },
+  "origin": {
+   "zh": "它的根也许不在某一天，在一次次碰头里：这回多来一个人，下回多带一个主意，慢慢就有了名堂。要问是谁起的头，大概每个人说的都不一样。",
+   "en": "Its root may lie in no single day but in many get-togethers, with one more person here and one more idea there, until it amounted to something. Ask who started it and you'd probably get a different answer from everyone."
+  },
+  "disturbance": {
+   "zh": "可能是有人报了个喜，大家约着聚一聚，一顿饭吃成了三顿。你高兴归高兴，日历上写着「在家歇着」的那一格，已经划掉两回了。",
+   "en": "Perhaps someone had good news and everyone agreed to get together, and one dinner turned into three. You're happy about it, though the square on your calendar marked “stay home and rest” has now been crossed out twice."
+  },
+  "gravity": {
+   "zh": "朋友们在哪里，你的脚就往哪里去。他们玩什么、忙什么，你都想凑一份，有时候连方向也是大家笑着笑着定下来的。",
+   "en": "Wherever your friends are, that's where your feet take you. Whatever they're playing at or working on, you want a part in it, and sometimes the direction itself gets settled in the middle of a laugh."
+  },
+  "resources": {
+   "zh": "哪怕手头不宽，给人添一双筷子你也不心疼。葡萄装了一篮，分出去才算派上用场，你真正看重的是围着它坐下的人。",
+   "en": "Even when money is short, you don't mind setting one more place at the table. A basketful of grapes is only put to use once it's passed around, and what you truly value is the people sitting around it."
+  },
+  "roots": {
+   "zh": "厨房里有人说话，冰箱里总备着能招待人的东西，对你来说，这样的声响也许比安静更像家。能随时推门进来的几个人，也算你的根基。",
+   "en": "Voices in the kitchen and something in the fridge for whoever drops by: that may sound more like home to you than silence. The few people who can walk in at any time are part of your foundation too."
+  },
+  "joy": {
+   "zh": "一起胡闹，一起唱歌，合伙排一出不太像样的小戏，这些最能让你发光。你的创意需要观众，有人笑出声，下一个点子就来了。",
+   "en": "Fooling around, singing together, putting on a rather ramshackle little play: these make you shine. Your creativity likes an audience, and one person laughing out loud is enough to bring on the next idea."
+  },
+  "daily": {
+   "zh": "一起干活的人合得来，枯燥的部分也好打发。有人放歌，有人带点心，连搬箱子这种活，也能搬出点过节的样子。",
+   "en": "When you get along with the people you work beside, even the dull parts pass easily. Someone puts music on, someone brings biscuits, and shifting boxes starts to feel a little like a holiday."
+  },
+  "shared": {
+   "zh": "好事拿出来分，难事也有人一起担，玩伴就这样变成了自己人。转变往往不起眼：某次大笑之后，有人说了一句实话。",
+   "en": "Good things are passed around, hard things are carried together, and playmates turn into your own people. The change is often easy to miss: after a good laugh, somebody says something true."
+  },
+  "horizons": {
+   "zh": "学东西、出远门，你都适合结伴：读书会，兴趣班，几个人凑一趟旅行。同一片风景各人看见的不同，回来一对，眼界就宽了一层。",
+   "en": "For learning or travel, you do well in company: a book club, a class, a trip put together by a few friends. Each sees something different in the same view, and comparing notes widens yours."
+  },
+  "calling": {
+   "zh": "你希望别人提到你时会说，和你共事很开心。你看重的名声，是一次次帮忙、一回回捧场攒起来的；等成绩出来，你想让台上站着一群人。",
+   "en": "You'd like people to say, when your name comes up, that you're a pleasure to work with. The reputation you value is built favour by favour, and when results come, you want a whole group standing on the stage."
+  },
+  "community": {
+   "zh": "这里正是你的主场。你对将来的愿望里，多半有一群人：一起办点什么，隔一阵子聚一次，谁有了喜事，大家都知道。",
+   "en": "This is your home ground. Your hopes for the future most likely include a crowd: running something together, meeting every so often, everyone knowing when one of you has something to celebrate."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "散场之后的感觉，值得留意一下。有的聚会让你回家时心里满满的，有的只让你更累，这点差别，平时多半被热闹盖住了。",
+   "en": "Pay attention to how you feel once the party is over. Some gatherings send you home full, others only more tired, and the noise usually hides the difference."
+  },
+  "past": {
+   "zh": "也许有过几次想聚又没聚成的时候：日子改了又改，人越凑越少，最后不了了之。扫兴或许淡了，你约人时先想好「来不了怎么办」的习惯还在。",
+   "en": "There may have been get-togethers that never came off: dates changed, numbers shrank, and it all came to nothing. The letdown has perhaps faded, but when you invite people you still plan for them not coming."
+  },
+  "present": {
+   "zh": "你人还在席上，心思已经离开了。笑照样笑，杯照样举，别人讲到哪里，你得想一下才接得上。",
+   "en": "You're still at the table, but your mind has already left. You laugh when the others laugh and raise your glass on cue, though it takes you a second to work out where the conversation has got to."
+  },
+  "future": {
+   "zh": "往后的聚会可能分成两种：一种到场打个照面就走，一种你会坐到很晚。后一种也许一个月才有一回，桌上的人一只手数得过来。",
+   "en": "Get-togethers may start to fall into two kinds: the ones where you show your face and leave, and the ones where you stay late. The second kind might come once a month, with only a handful of people at the table."
+  },
+  "obstacle": {
+   "zh": "闲话占了太多地方。谁和谁怎样，谁在背后说了什么，听了就放不下，传来传去，本来要一起做的事倒没人提了。",
+   "en": "Gossip takes up too much room. Who's fallen out with whom, who said what behind whose back: it sticks in your mind and gets passed along, and nobody mentions what you had meant to do together."
+  },
+  "advice": {
+   "zh": "推掉一场不想去的聚会，把那个晚上留给一个真正聊得来的人。找个安静的地方，就你们两个，慢慢说。",
+   "en": "Turn down one gathering you don't want to attend and keep that evening for someone you can really talk to. Find a quiet place, just the two of you, and take your time."
+  },
+  "support": {
+   "zh": "场面你见得多了，客套话怎么接，什么时候该离席，心里都有数。这份老练能帮你推掉多余的应酬，又不伤人面子。",
+   "en": "You've been to enough parties to know how to handle small talk and when to leave. That experience can help you get out of needless engagements without hurting anyone's pride."
+  },
+  "hidden": {
+   "zh": "让你累的，也许是席间那些没说完的话题：谁没来，谁和谁最近不太好，一提就有人岔开。你可能一直在替整桌人留神，自己却不知道在留什么神。",
+   "en": "What tires you may be the topics left hanging at the table: who didn't come, which two aren't getting on, subjects dropped as soon as they're raised. You could be keeping watch for the whole party without knowing what you're watching for."
+  },
+  "conscious": {
+   "zh": "客套的局你已经腻了，想要几个说真话的朋友。名单不必长，听你说「最近不太顺」时肯放下手机的，就算数。",
+   "en": "You're tired of polite gatherings and want a few friends who speak honestly. The list needn't be long; anyone who puts down the phone when you say “things haven't been great” counts."
+  },
+  "self": {
+   "zh": "站在人堆里，你常觉得自己像旁听的，和大家隔着一步。你需要有人留意到你话变少了，多一张邀请函帮不上什么忙。",
+   "en": "In a crowd you often feel like someone merely listening in, one step removed. You need somebody to notice that you've gone quiet; another invitation won't do much for that."
+  },
+  "other": {
+   "zh": "这个人在你眼里总忙着应酬，身边围着人，轮到你时只剩几句玩笑。你印象里，很难单独和对方说上一会儿正经话。",
+   "en": "In your eyes this person is always busy socialising, surrounded by people, with only a few jokes left over for you. Your impression is that a serious word alone with them is hard to come by."
+  },
+  "bond": {
+   "zh": "掺进来的旁人也许多了些：有人传话，有人出主意，有人爱打听。你们两个本来能说清的事，绕了一圈回来就变了味。",
+   "en": "Perhaps too many others have got mixed up in it: one passes messages, one gives advice, one loves to pry. Something the two of you could have settled goes all the way round and comes back tasting different."
+  },
+  "environment": {
+   "zh": "附近像是有个抱得很紧的小圈子，进去要守一套不成文的规矩，不进去又容易错过消息。你处在边上，做事多少得顾着他们的步调。",
+   "en": "There seems to be a tight little circle nearby: joining means keeping its unwritten rules, and staying out means missing the news. Standing at its edge, you have to mind its pace to some degree."
+  },
+  "hopes": {
+   "zh": "没被叫上的时候你会难受，真叫上了，又盘算找个借口不去。让你迈不开步子的，也许是怕坐下来以后，还是没人认真问你一句。",
+   "en": "It hurts not to be invited, and when you are, you start looking for an excuse. What holds you back may be the thought of sitting down among them all and still having nobody really ask how you are."
+  },
+  "option": {
+   "zh": "往这边走，可能常常要由你来张罗：约时间，等回复，再改一次。人未必每回都来得齐，你也许得习惯两三个人也照样开始。",
+   "en": "Going this way, you may often be the one arranging: fixing a time, waiting for replies, changing it again. Not everyone might make it each time, and you may need to get used to starting with two or three."
+  },
+  "factor": {
+   "zh": "热闹过后还剩下什么，也要放进来想。人多、声音响的时候，许多事看着都像好主意，只剩你一个人来做的那几天，分量会很不一样。",
+   "en": "Consider what would be left once the excitement is over. With many people and plenty of noise, most things look like a good idea; on the days when you're doing it alone, they can weigh quite differently."
+  },
+  "gain": {
+   "zh": "在人堆里走过这一趟，你也许能留下三两个真朋友。圈子可能会小一些，饭桌上的话倒可以说得深一点。",
+   "en": "After making your way through the crowd, you may come out with two or three true friends. The circle might be smaller, while the talk over dinner could go a little deeper."
+  },
+  "cost": {
+   "zh": "你可能要在不太想去的场合里坐着，钱、时间和笑脸都得往里搭。几轮下来，第二天该做的事也跟着拖了，还得另找时间补。",
+   "en": "You may have to sit through occasions you don't care for, spending money, time and smiles on them. After a few rounds, the next day's work starts to slip too, and has to be made up somewhere."
+  },
+  "common": {
+   "zh": "说好坐一会儿，抬头已经半夜，这样的事在你们之间大概不少。想一起办的正事提过好几回，每回都让位给了下一场热闹。",
+   "en": "Just a short while, you say, and then it's midnight; that probably happens to the two of you a good deal. The things you mean to do together have come up several times, and each time lost out to the next bit of fun."
+  },
+  "conflict": {
+   "zh": "人一多，你们容易各玩各的。隔着半张桌子望过去，对方正笑得开心，那一刻的孤单不好意思讲，散场后就变成了一句「你都不管人」。",
+   "en": "In a crowd you tend to drift to separate corners. You look across half a table and the other is laughing happily. Feeling alone just then is hard to admit, so afterwards it comes out as “you left me to it.”"
+  },
+  "communication": {
+   "zh": "听来的消息先停在你这里，不急着往下传。真想知道，就去问当事人；当面不好说的话，换到背后说，往往更难收拾。",
+   "en": "Let secondhand news stop with you instead of passing it along. If you really want to know, ask the person concerned; what's awkward to say to someone's face is usually messier behind their back."
+  },
+  "body": {
+   "zh": "热闹赶多了，胃是满的，人是空的，第二天做什么都慢一拍。这时候最馋的未必是下一顿好菜，也许是一碗白粥，和一个没人说话的早上。",
+   "en": "After too many gatherings your stomach is full and the rest of you is empty, and the next day runs half a beat slow. What you crave then may be plain porridge and a morning when nobody talks."
+  },
+  "mind": {
+   "zh": "席间的对话还在脑子里回放：那句是不是说多了，那阵笑是不是冲着你。别人这会儿，多半也在回放自己说过的话。",
+   "en": "The dinner conversation keeps replaying: whether you said too much, whether that laugh was aimed at you. The others are probably busy replaying their own lines."
+  },
+  "spirit": {
+   "zh": "酒敬过了，合照也拍了，心里那块地方还是空的。你想要的意义，也许藏在小一点的事里：陪朋友修一辆自行车，替晚归的人留一盏灯。",
+   "en": "The toasts are made, the group photo is taken, and that place inside is still empty. The meaning you want may be in smaller things: helping a friend fix a bicycle, leaving a light on for someone out late."
+  },
+  "persona": {
+   "zh": "在外人看来你总是兴致很高，谁的局都少不了你。这身热闹穿久了不好脱，你想安静一会儿，别人还以为你不高兴。",
+   "en": "From outside you always seem in high spirits, and no gathering is complete without you. Worn this long, the look is hard to take off; if you want a quiet moment, people assume you're upset."
+  },
+  "shadow": {
+   "zh": "说起别人闲话的时候，你也许有过一点痛快，那一刻觉得自己是圈子里的人。等话题转开，你可能又会想，自己不在场时，他们聊的是谁。",
+   "en": "You may have felt a little thrill in talking about someone else, and for that moment you belonged. Then the subject changes, and you perhaps wonder who they talk about when you're not there."
+  },
+  "whole": {
+   "zh": "想聚的时候就去，想走的时候就走，不用每次都给自己定个性子。画里的花园有举杯的石板地，也有一片开着睡莲的湖，你两处都可以待。",
+   "en": "Go when you feel like company and leave when you've had enough; there's no need to settle each time what sort of person you are. The garden in the card has paving for raising cups and a lake with water lilies, and you can spend time in both."
+  },
+  "origin": {
+   "zh": "开头也许带着点凑热闹的意思：周围正在兴头上，你也被带得热起来，先答应了再说。底下那点好奇是你自己的，只是当时没来得及细看。",
+   "en": "The beginning may have had a touch of joining in the fun: everyone around you was excited, it was catching, and you said yes first. The bit of curiosity underneath was your own; there just wasn't time to look at it closely."
+  },
+  "disturbance": {
+   "zh": "让你心里一沉的，也许只是一张没有自己的合照。原来和气的圈子忽然变了味道，你开口之前，总要先想一想。",
+   "en": "What gave you that sinking feeling may have been just a group photo without you in it. A friendly circle suddenly tasted different, and since then you think twice before you speak."
+  },
+  "gravity": {
+   "zh": "怕错过什么，这股劲一直牵着你。群里一响你就去看，有局就答应，有时人已经走到门口，心里想的却是转身回家。",
+   "en": "The fear of missing something has you on a string. The group chat pings and you look, an invitation comes and you accept, and sometimes you're already at the door when you wish you could go home."
+  },
+  "resources": {
+   "zh": "这些热闹里，花得最多的一样是时间。出去一个晚上，第二天上午也跟着没了，账单上看不出来，要翻日历才数得清。",
+   "en": "What these lively evenings use up most is your time. One night out takes the next morning with it, and while no bill ever shows that, a look through the calendar does."
+  },
+  "roots": {
+   "zh": "家里热闹的时候，你有时也许更想找个安静的角落待着。能让你安下心的，可能只是在厨房里和一个人慢慢说的几句话。",
+   "en": "When the house is full of noise, you may sometimes prefer to find a quiet corner. What settles you might be just a few unhurried words with one person in the kitchen."
+  },
+  "joy": {
+   "zh": "热闹的时候你忙着接每个人的话，最想一起玩的那一个，反倒没说上几句。散场后两个人慢慢走的那段路，也许才是你的尽兴。",
+   "en": "When it's lively you're busy answering everyone, and the one you most wanted to have fun with gets a few words at best. The slow walk afterwards, just two of you, may be where your real pleasure is."
+  },
+  "daily": {
+   "zh": "闲聊越拉越长，正事挤到了该收工的时候。热闹散了你才坐下来赶工，心里一半是刚才的笑话，一半是没写完的那页。",
+   "en": "The chatting stretches on and the real work gets squeezed into the end of the day. You sit down to it once everyone has gone, with half your mind on the last joke and half on the unfinished page."
+  },
+  "shared": {
+   "zh": "画里有座三层喷泉，水一层层往下落，秘密传开也是这样。托付心事之前，不妨先想想交给谁最稳当；真正难受的事，找个信得过的人说，不算泄密。",
+   "en": "The card has a three-tiered fountain with water falling from level to level, and secrets spread the same way. Before confiding something, consider whose hands are safest; telling someone you trust about what truly hurts isn't giving away a secret."
+  },
+  "horizons": {
+   "zh": "跟着大家去热门的地方，学流行的东西，回头一想，印象都差不多。下一程也许适合自己走，慢一点，偏一点。",
+   "en": "You follow the others to popular places and pick up what's in fashion, and looking back, it all blurs together. The next stretch may be one to walk alone, a bit slower and off the main road."
+  },
+  "calling": {
+   "zh": "也许不少人是在热闹场合认识你的，提起你时先想到的是好玩。你心里想要的，是一件拿得出手的作品，让人从那里重新认识你。",
+   "en": "Many people may have met you on lively occasions, and think of you first as good fun. What you want at heart is a piece of work you can stand behind, something that lets them get to know you afresh."
+  },
+  "community": {
+   "zh": "群里也许很久没聚成过了，说起来都想见，一对日子就各有各的事。你对以后的愿望里若有他们，可以先在群里写下来，不必等人到齐。",
+   "en": "It may be a long while since the group managed to meet: everyone says they'd like to, and then the dates won't line up. If they're part of what you hope for later on, you can write it in the chat without waiting for a full house."
+  }
+ }
+}

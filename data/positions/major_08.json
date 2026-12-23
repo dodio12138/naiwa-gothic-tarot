@@ -1,0 +1,311 @@
+{
+ "card": "major_08",
+ "up": {
+  "message": {
+   "zh": "火气刚冒头的那一两秒，你是怎么把它接住的，可以看仔细些。能停那么一下，已经是很大的本事，你平时多半没当回事。",
+   "en": "Look closely at the second or two when your temper first rises, and at how you catch it. Being able to pause there is a real skill, and you probably think nothing of it."
+  },
+  "past": {
+   "zh": "从前遇上难对付的局面，你也许试过硬来，没什么用，才改成慢慢磨。耐心大概就是这样学会的：先退开一点，等对面喘匀了气，再往前挪一步。",
+   "en": "Faced with something difficult, you may once have tried force, found it did little, and turned to patience. That's probably how you learned it: back off a bit, let the other side catch its breath, then move one step closer."
+  },
+  "present": {
+   "zh": "心里其实翻腾得厉害，你还是稳住了，话照样说得完整，事照样一件件做。这份镇定是你一点点找回来的，并不轻松，也确实管用。",
+   "en": "There's a good deal churning inside, and still you're holding steady, finishing your sentences and doing one thing after another. You've had to find this calm bit by bit; it isn't easy, and it does work."
+  },
+  "future": {
+   "zh": "耐着性子走下去，你对自己的脾气或许会更熟悉：什么时候会急，急了要多久才过去。原先想绕开的那件难事，也可能渐渐敢走近一点看。",
+   "en": "If you stay patient, you might come to know your own temper better: when it rises, and how long it takes to pass. The hard thing you wanted to avoid could slowly become something you dare look at up close."
+  },
+  "obstacle": {
+   "zh": "温和的办法见效慢，旁边的人未必等得了。有人催你拍桌子，有人说你太好讲话，你得一边稳住那头难缠的，一边应付这些好心的催促。",
+   "en": "Gentle methods take time, and people around you may not have the patience. Some urge you to bang the table, others call you a pushover, so while you steady the difficult thing itself, there's all this well-meant pressing to deal with too."
+  },
+  "advice": {
+   "zh": "下次想顶回去的时候，先把手放到桌面上，慢慢呼一口气，再用平常的音量说出你的要求。要求不用改，只改音量。",
+   "en": "Next time you want to snap back, lay your hand flat on the table, breathe out slowly, and state your request at normal volume. Keep the request exactly as it was; change only the loudness."
+  },
+  "support": {
+   "zh": "难缠的人到了你面前，比较容易放松下来。像画里轻按在黑狮额头的那只手，用不着多大力气；至于值不值得为谁伸这只手，由你说了算。",
+   "en": "Difficult people find it easier to relax around you. Like the hand resting lightly on the black lion's forehead, it takes no great force; and whether anyone is worth holding that hand out for is up to you."
+  },
+  "hidden": {
+   "zh": "你以为自己靠的是理智，底下可能有一股很野的劲在替你撑着。它也许就是你不怕麻烦的原因，只是你还没好好跟它打过招呼。",
+   "en": "You think you run on good sense, but something rather wild underneath may be holding you up. It could be why trouble doesn't scare you, though you've never properly greeted it."
+  },
+  "conscious": {
+   "zh": "你给自己定了一条规矩：再急也不伤人。你想用讲得通的方式把事办成，吃点亏、慢一点，都在你打算之内。",
+   "en": "You've set yourself a rule: however pressed, don't hurt anyone. You want to get this done by fair persuasion, and losing a little or going slower is already in your reckoning."
+  },
+  "self": {
+   "zh": "扛得住，这一点你很清楚，只是不想因为扛得住，就总轮到你来扛。你看重自己的耐心，也希望它被看成一份心意，别被当成本来就该有的。",
+   "en": "You know you can bear it; you'd just rather that didn't make it always your turn. You value your own patience, and you'd like it to be seen as something you give, and not taken for granted."
+  },
+  "other": {
+   "zh": "在你眼里，对方外表温和，骨子里很有分量，再生气也不高声。对着这样的人，你自己那句快要出口的重话，常常也就咽了回去。",
+   "en": "In your eyes this person is gentle on the surface and solid underneath, and doesn't raise their voice even when angry. Facing someone like that, you often swallow the harsh remark you were about to make."
+  },
+  "bond": {
+   "zh": "闹脾气的时候，先软下来的有时是你，有时是对方，过后也不拿它说事。有这份包容垫着，你才敢在对方面前露出不好看的样子。",
+   "en": "When tempers rise, sometimes you soften first and sometimes the other does, and it isn't brought up later. With that forbearance underneath, you dare to show your less flattering sides too."
+  },
+  "environment": {
+   "zh": "周围有几个不好相处的人，或一摊谁也不愿碰的事，正需要有人心平气和地出面。大家的目光已经落到你这边。",
+   "en": "There are some prickly people around you, or a mess no one wants to touch, and someone level-headed is needed to step in. Eyes have already begun turning your way."
+  },
+  "hopes": {
+   "zh": "你很想放心地露出爪子一回，看看还有没有人留下。怕的也正是这个：一旦不再温和，别人就会退开几步。",
+   "en": "You'd love to show your claws for once and see who stays. That's the very thing you're afraid of, too: that if you stopped being gentle, people would take a few steps back."
+  },
+  "option": {
+   "zh": "这条路也许急不来，你可能要反复安抚、解释，把耐心用在细处。走得慢，但稳，夜里躺下时，心里或许是安的。",
+   "en": "This path may not be hurried; you might have to reassure and explain again and again, spending patience on small things. It could be slow and steady going, and you may lie down at night with an easy mind."
+  },
+  "factor": {
+   "zh": "你的耐心还有多少，是这次真正要算的一笔。事情本身难不难还在其次，要看它会不会天天磨着你的同一个地方。",
+   "en": "How much patience you have left is the real sum to work out. The difficulty itself comes second to whether it would rub the same sore spot every day."
+  },
+  "gain": {
+   "zh": "你可能会发现自己比想的更有胆量：没把握的事敢先伸手，碰了钉子也站得住。别人因此也许会更信得过你，愿意把要紧的部分放到你手里。",
+   "en": "You could find you're braver than you thought, able to reach for what you aren't sure of and stay on your feet if it goes badly. Others might trust you more for it, and hand you the parts that matter."
+  },
+  "cost": {
+   "zh": "先消气的那个人，可能总是你。别人只看到事情平息了，不知道你在门外站了几分钟，才把那句话换成软的。",
+   "en": "The one who calms down first may always be you. People see only that it blew over; they don't know you stood outside the door for several minutes, finding a gentler way to say it."
+  },
+  "common": {
+   "zh": "一锅汤能守着炖上半天，话没谈拢就改天再谈，你们好像都信得过慢工夫。兴趣未必相同，一件事却能一起守很久。",
+   "en": "You can watch over a pot of soup for half a day, and a talk that stalls is picked up another time; you both seem to believe in going slowly. Your interests may differ, yet you can tend something together for ages."
+  },
+  "conflict": {
+   "zh": "一个习惯当场发作，一个习惯笑笑说没事，于是火气只有一边看得见。等笑着的那位也撑不住了，另一个常常一头雾水。",
+   "en": "One flares up on the spot and the other smiles and says it's nothing, so only half the anger is ever visible. When the smiling one finally gives out, the other is often baffled."
+  },
+  "communication": {
+   "zh": "声音放低一点，话反而听得更清楚。遇到带刺的回答，先接住里面着急的那部分，问问对方担心哪一点，再去谈对错。",
+   "en": "Speak a little lower and you're heard more clearly. When an answer comes back barbed, respond to the worry inside it first, ask which part troubles them, and leave right and wrong for after."
+  },
+  "body": {
+   "zh": "匀着使劲的事比较合你现在的节奏：揉面团，慢慢拉伸，一壶水分几趟浇完花。不求快，也不用做足全套，觉得差不多了就停。",
+   "en": "Even, unhurried effort suits your present rhythm: kneading dough, a slow stretch, watering the plants in several small trips. There's no need for speed or the full routine; stop when it feels about right."
+  },
+  "mind": {
+   "zh": "那些凶巴巴的念头来了，你多半会让它们先坐下，听完再决定理不理。担心的事还在，只是吵闹的程度小了很多。",
+   "en": "When fierce thoughts arrive, you mostly let them sit down and hear them out before deciding whether to heed them. The worries are still there, only far less noisy."
+  },
+  "spirit": {
+   "zh": "你相信柔软的东西可以留得很久。画里头顶那枚发光的无限符号，没有棱角，也没有尽头，大概就是你想守住的那种劲。",
+   "en": "You believe that soft things can last. The glowing infinity sign overhead has no corners and no end, and it's probably close to the kind of strength you want to keep."
+  },
+  "persona": {
+   "zh": "你说重话也用轻声，别人回去想一想，才发现已经被你拒绝了。和气是真的，这件事没得商量，也是真的。",
+   "en": "You say hard things softly, and people get home before they realise they've been turned down. The gentleness is real, and so is the fact that this one isn't open to discussion."
+  },
+  "shadow": {
+   "zh": "有些怒气也许被你客客气气地收了起来，收得太整齐，连你自己都差点忘了。它偶尔可能从一句玩笑里漏出来，让你听见了有点吃惊。",
+   "en": "Some of your anger may have been politely put away, so neatly that you've almost forgotten it. Now and then it might slip out in a joke, and you're a little startled to hear it."
+  },
+  "whole": {
+   "zh": "那头巨大的黑狮和按着它的手，都可以算作你。一个给你胆量，一个知道分寸，少了哪个，你都会觉得自己缺一块。",
+   "en": "The huge black lion and the hand upon it can both be counted as you. One gives you nerve, the other a sense of measure, and without either you'd feel a piece was missing."
+  },
+  "origin": {
+   "zh": "最底下的可能是一点怕：面前这样东西个头很大，脾气也摸不准，你还是慢慢伸出了手。事情就是从那一下轻轻的接触开始的，胆量是后来才长出来的。",
+   "en": "What lies at the bottom may be a little fear: the thing in front of you was large, its temper unknown, and you slowly held out your hand anyway. It began with that light touch, and the courage grew afterwards."
+  },
+  "disturbance": {
+   "zh": "原来的平静，可能是被一阵没料到的脾气打破的。动静也许不小，却让一件事露了出来：之前的安稳里，说不定一直有人在忍着。",
+   "en": "Perhaps an unexpected burst of temper has broken the calm. It may have been loud, yet it brought something into view: the old quiet might have depended all along on somebody holding back."
+  },
+  "gravity": {
+   "zh": "把硬的慢慢捂软，对你有种说不出的吸引。人也好，难题也好，越是难亲近，你越想多留一会儿。不过难亲近和待你不好，是两回事。",
+   "en": "Slowly warming what is hard has a pull on you that you can't quite explain. Person or problem, the more difficult it is to get near, the longer you want to stay. Being hard to get near, though, isn't the same as treating you badly."
+  },
+  "resources": {
+   "zh": "你最厚的家底是耐心，还有说话算话。花钱也不冲动，想要的东西搁一阵还想要，才去买；真正看重的，你肯花时间慢慢养。",
+   "en": "Your best assets are patience and being someone whose word holds. You don't spend on impulse; if you still want it after a while, you buy it. What you truly value, you're willing to tend slowly."
+  },
+  "roots": {
+   "zh": "你喜欢的家不必整齐，心情不好不用装没事，哭完了还有热饭吃。像画里那座爬满玫瑰的旧园子，旧一点、乱一点都不要紧，待着不用提心吊胆就好。",
+   "en": "The home you like needn't be tidy; nobody has to hide a bad mood, and there's warm supper after a cry. Like the old garden overgrown with roses, it can be worn and a little wild, as long as you never feel on edge there."
+  },
+  "joy": {
+   "zh": "跟怕生的小动物混熟，把一首难曲子练顺，逗一个闹别扭的人笑出来，这类慢慢来的快乐最合你的脾气。越是急不得的事，你越能玩出味道。",
+   "en": "Winning over a shy animal, smoothing out a hard piece of music, coaxing a laugh from someone sulking: slow pleasures suit you best. The less a thing can be hurried, the more you get out of it."
+  },
+  "daily": {
+   "zh": "你的日子是匀着过的：每天做一点，留一点力气给明天。再枯燥的活也经得住这样天天去碰，想一口气干完的冲动，你多半也按得住。",
+   "en": "You get through the days by even pacing: a little done each time, a little strength kept for tomorrow. Even dull work gives way to daily attention, and you can usually resist the urge to finish it all in one go."
+  },
+  "shared": {
+   "zh": "和人走得近了，难免碰到彼此不肯示人的那一面。你自己也有这样的一面，让它被看见，比照顾对方更要胆量，也可能让对方松一口气。",
+   "en": "Getting close to anyone means touching the side they don't show. You have such a side too, and letting it be seen takes more courage than looking after the other person; it might also let them breathe easier."
+  },
+  "horizons": {
+   "zh": "你想弄明白的是，人怎样才能有力气又不伤人。这类道理书里写得少，多半要跟不同脾气的人打过交道，才琢磨得出来。",
+   "en": "What you'd like to understand is how a person can be strong without doing harm. Books say little about it; you mostly work it out by dealing with people of every temperament."
+  },
+  "calling": {
+   "zh": "越是难缠的场面，越用得上你：声音不用高，几句话就能让人坐下来好好谈。带人、调解、教东西，都容得下这份沉得住气的功夫。",
+   "en": "The trickier the situation, the more use you are: without raising your voice, you can get people to sit down and talk properly. Leading, mediating and teaching all have room for that kind of composure."
+  },
+  "community": {
+   "zh": "你盼望的圈子，也许是有脾气的人都能来，来了不用装乖。碰上要紧的事，你愿意在人前把话说出来，语气不重，哪怕一开始附和的人不多。",
+   "en": "The circle you hope for may be one where people with tempers are welcome and nobody has to pretend to be good. When it matters you're willing to speak up in front of others, without harshness, even if few agree at first."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "小事忽然惹出大火气的时候，留意一下，多半是更早的一件事还没消。看见了就好，先别忙着怪自己不够冷静。",
+   "en": "Notice when a small thing sets off a big flare; most likely something earlier hasn't settled yet. Seeing that is enough for now, so don't rush to scold yourself for losing your cool."
+  },
+  "past": {
+   "zh": "有些日子你也许是硬撑过来的，心里翻江倒海，嘴上说没事。那时你觉得这是软弱，怕人看见；换作朋友讲给你听，你大概会说，这已经很不容易了。",
+   "en": "You may have got through some days by sheer holding on, churning inside and saying you were fine. You took it for weakness and hid it; if a friend told you the same story, you'd probably say it can't have been easy."
+  },
+  "present": {
+   "zh": "这阵子你对自己没什么把握：事情照样在做，却总觉得快要露馅。周围一直绷着，没给你留出歇口气的空当，心也就定不下来。",
+   "en": "You aren't sure of yourself lately: the work still gets done, yet you keep feeling you're about to be found out. Everything around you stays tense, with no gap to catch your breath, so your mind can't settle."
+  },
+  "future": {
+   "zh": "照这样压着，哪天可能会为一件不相干的事发作出来。要是肯先认下自己累了，这股劲或许会一点点松开，不必走到那一步。",
+   "en": "Held down like this, it could burst out one day over something unrelated. If you're willing to admit you're tired first, the strain may ease bit by bit and never get that far."
+  },
+  "obstacle": {
+   "zh": "明明已经没什么力气，有人问起，你也许还是说「还行」。别人不知道你缺一把手，剩下的办法好像只有更用力，偏偏这一招现在最不管用。",
+   "en": "You've hardly any strength left, and if someone asks, you may still say “I'm all right”. Nobody learns that you could use a hand, and the only method remaining seems to be pushing harder, which is what works least now."
+  },
+  "advice": {
+   "zh": "找一件你做得好的小事，先把它做完，比如收拾一个抽屉。手稳下来之后，再去回那条让你冒火的消息。",
+   "en": "Choose a small thing you do well and finish it, like tidying one drawer. Once your hands are steady, go back and answer the message that made you see red."
+  },
+  "support": {
+   "zh": "火气上来之前，常常先有个信号：声音高了，手攥紧了。你认得这些信号，它们就是现成的刹车，来得及在说过头之前踩一脚。",
+   "en": "Before temper flares there's usually a sign: your voice rises, your hands clench. You know those signs, and they make a ready brake, one you can still press before you say too much."
+  },
+  "hidden": {
+   "zh": "被你压下去的也许不只是脾气，想要的东西也一起压住了：想休息，想被偏爱，想说不。它们可能没有走，只是换成了没来由的烦躁。",
+   "en": "It may not be only temper you've pushed down; your wants could have gone with it: to rest, to be somebody's favourite, to say no. They may still be there, showing up as irritation without a cause."
+  },
+  "conscious": {
+   "zh": "你不想再一点就着，也不想再低头认怂。你正在找的，是夹在这两样之间的说话方式。",
+   "en": "You don't want to keep catching fire, and you don't want to keep backing down. What you're looking for is a way of speaking somewhere between the two."
+  },
+  "self": {
+   "zh": "看自己的时候，你老盯着没做好的那几处，别人的肯定也听不进去。眼下你最需要有人对你轻一点，可以先从你对自己说话的口气改起。",
+   "en": "Looking at yourself, you fix on the few things you got wrong, and praise slides off. What you need most is gentler handling, beginning with the tone you take with yourself."
+  },
+  "other": {
+   "zh": "你感到对方最近一碰就炸，或者干脆不出声。开口之前，你总要先在心里试一遍轻重，有时就什么也没说。老得这样提着心，是很累人的。",
+   "en": "You sense that this person lately either blows up at a touch or goes silent. Before you speak, you test the weight of the words in your head, and sometimes you say nothing at all. Having to be that careful all the time is exhausting."
+  },
+  "bond": {
+   "zh": "有话不直说，改用冷脸和沉默来试，看谁先撑不住。在你看来两个人都想被哄，结果都在等，屋子里就越来越静。",
+   "en": "Things go unsaid and get tested through cold looks and silence, to see who cracks first. As you see it, you both want to be coaxed, so you both wait, and the room grows quieter."
+  },
+  "environment": {
+   "zh": "这里好像谁嗓门大谁有理，安静说话的人常被盖过去。你在这种场面里绷得紧，也算情理之中，一处不必提高声音的角落就很难得。",
+   "en": "It seems the loudest voice wins here, and people who speak quietly get drowned out. It's understandable to be tense in such scenes, and a corner where nobody has to raise their voice is worth a lot."
+  },
+  "hopes": {
+   "zh": "不再被脾气牵着走，是你期待的；真成了那样，你又担心剩下一个没棱角的人，谁都能踩一脚。你想驯的和你想留的，是同一头狮子。",
+   "en": "You look forward to not being led by your temper, yet worry that what's left would be someone with no edges whom anyone could walk over. The lion you want tamed and the lion you want to keep are the same one."
+  },
+  "option": {
+   "zh": "早晨也许底气十足，到了下午，一句闲话就能让它漏掉大半。在这样的起伏里，有没有一个能歇口气的地方，可能很要紧。",
+   "en": "You might start the morning quite sure of yourself, and by afternoon one idle remark has let most of it out. With ups and downs like these, having somewhere to catch your breath could matter a great deal."
+  },
+  "factor": {
+   "zh": "底气低的时候，看什么都会难上几分，眼下若是这样，这一点该算进去。同一道题，睡足之后的你也许会给出不同的分数。",
+   "en": "When confidence is low, everything looks harder, and if that's how it is for you now, it belongs in the reckoning. You might score the same question differently after a good night's sleep."
+  },
+  "gain": {
+   "zh": "「撑不住了」这几个字，说过一次，也许就没那么难出口了。你可能会发现，话音落下以后，屋顶还在，还有人把椅子往你这边挪了挪。",
+   "en": "“I can't keep this up” might be easier to say once you've said it the first time. You could find that the roof stays on afterwards, and that someone has moved their chair a little closer to yours."
+  },
+  "cost": {
+   "zh": "你可能要在情绪上花掉不少力气，先稳住别人，再稳住自己。最磨人的也许是反复怀疑：刚说出口的话，转头又觉得不该说。",
+   "en": "It could take a lot out of you emotionally, steadying others first and then yourself. The most wearing part might be the second-guessing: no sooner have you said something than you feel you shouldn't have."
+  },
+  "common": {
+   "zh": "你们大概都要强，受了委屈宁可把碗洗得很响，也不肯说一句「难过」。毛病凑成了一对，也正因为这样，你们最有可能听懂那阵响声。",
+   "en": "You're probably both proud, and would sooner wash the dishes loudly than say “that hurt”. It's a matching fault, and for that very reason you're each well placed to understand all that clatter."
+  },
+  "conflict": {
+   "zh": "吵到后来，谁都只记得对方的音量，没人记得起因。越想压过对方，原来要谈的那件事就沉得越深。",
+   "en": "After a while each of you remembers only how loud the other was, and nobody remembers what started it. The harder you try to outdo each other, the deeper the real subject sinks."
+  },
+  "communication": {
+   "zh": "火气顶上来的时候，只讲这一次，别把「总是」「从来」带进来。这两个词一出口，对方忙着举反例，你真正难受的那一处就被盖过去了。",
+   "en": "When your temper is up, speak only about this one time and leave “always” and “never” out of it. Once those words are used, the other person is busy finding exceptions, and the thing that hurt you gets buried."
+  },
+  "body": {
+   "zh": "力气不大听使唤，该用的时候找不着，该歇的时候又不肯走。越是硬拽，它躲得越远；这阵子可以少排几件事，别拿平时的量来要求自己。",
+   "en": "Your strength isn't taking orders: missing when you need it, refusing to leave when it's time to rest. The harder you drag at it, the further off it stays. You can plan fewer things for now, without holding yourself to the usual amount."
+  },
+  "mind": {
+   "zh": "还没发生的争吵，你已经在脑子里排了好几遍：对方会怎么说，你该怎么回，万一没忍住又怎么办。排练得越细，真正开口之前就越累。",
+   "en": "You've rehearsed a quarrel that hasn't happened several times over: what they'd say, how you'd answer, what if you lost control. The more detailed the rehearsal, the more tired you are before you've said a word."
+  },
+  "spirit": {
+   "zh": "你一直把「撑得住」看得很重，撑不动的时候，心里就空落落的。画里那轮满月只是亮着，什么也没扛，你也可以有这样的时刻。",
+   "en": "You've set great store by being able to cope, so when you can't, something goes hollow. The full moon in the card simply shines and carries nothing; you're allowed hours like that too."
+  },
+  "persona": {
+   "zh": "你对外摆出的样子比心里硬：语气冲，开场就先亮底线。这样确实少有人敢惹，也少有人知道你其实很紧张。",
+   "en": "The face you show is harder than what's inside: a sharp tone, limits stated before anything else. Few people dare cross you, and just as few know how nervous you are."
+  },
+  "shadow": {
+   "zh": "你也许很怕自己真的发起火来，怕那股力气收不住。所以刚冒出一点火星，你就先道了歉，对方往往还不知道你为什么道歉。",
+   "en": "You may be afraid of your own temper, in case it gets away from you. So at the first spark you apologise, often before the other person knows what the apology is for."
+  },
+  "whole": {
+   "zh": "脆弱的、暴躁的、咬牙撑着的，都挤在一个你里面，谁也不必被赶出去。那只戴着宝石项圈的狮子也低头闭着眼，再猛的兽也有要歇的时候。",
+   "en": "The fragile one, the short-tempered one and the one hanging on all crowd together in you, and none has to be thrown out. Even the lion in its ruby collar lies with eyes closed; fierce things rest too."
+  },
+  "origin": {
+   "zh": "事情也许是从一股不服输开始的：心里没底，就先用全力顶上去。根基里因此有胆量，也有一份到现在还没松开的紧张。",
+   "en": "It may have started from a refusal to be beaten: unsure inside, you met it with all your force. So there's courage in the foundations, along with a tightness that hasn't let go yet."
+  },
+  "disturbance": {
+   "zh": "也许是谁的一句话，正好碰到你没把握的地方，平时的从容一下子没了。旁人听着可能很平常，它落在你身上有多重，只有你清楚。",
+   "en": "Perhaps something somebody said touched the very spot where you felt unsure, and your usual poise was gone. It may have sounded ordinary to others; only you know how heavily it landed."
+  },
+  "gravity": {
+   "zh": "总有一口气要争，明知可以绕开，你还是迎了上去。这股劲有时是勇敢，有时只是不想让人觉得你好欺负。",
+   "en": "There's always a point to prove; you know you could go around, and you walk straight in. Sometimes that pull is courage, and sometimes you just don't want to look like an easy target."
+  },
+  "resources": {
+   "zh": "人一累，对钱的把握也跟着松：该问的价没问，该退的没退，多付了也没力气去要。这几笔账记下的，是你那几天有多乏。",
+   "en": "When you're worn out, your grip on money slackens too: prices not asked, returns not sent, an overcharge you hadn't the strength to dispute. What those entries really record is how tired you were in those days."
+  },
+  "roots": {
+   "zh": "在住的地方，你也许还端着，进了门也没真正松下来。能让你安心的，大概是一个可以不坚强的角落，哪怕只有一张椅子那么大。",
+   "en": "Even where you live, you may stay braced, and coming through the door doesn't quite undo it. What settles you is probably a corner where you don't have to be strong, even one the size of a single chair."
+  },
+  "joy": {
+   "zh": "高兴起来，你会先压一压声音，怕太吵，也怕收不住。喜欢一个人也是，劲使到一半就往回收。这股热乎劲没那么吓人，放出来一点，或许正好。",
+   "en": "When you're happy you turn the volume down first, afraid of being too loud or not being able to stop. You like people the same way, pulling back halfway. That warmth isn't so alarming; a little more of it might be just right."
+  },
+  "daily": {
+   "zh": "事没少做，每一样都要回头看几遍，一条消息改了又改才敢发，总觉得哪里会出错。你的习惯里缺一句「到这里就行了」，有了它，就能早点歇下。",
+   "en": "You get plenty done, yet look each thing over several times and rewrite a message again and again before sending it, sure there's a mistake. Your routine lacks a “good enough” line; with one, you could finish earlier."
+  },
+  "shared": {
+   "zh": "靠近的人夸你一句，你可能马上找出三条理由推回去。一起高兴也需要一点胆量：站在原地，把那句话听完。",
+   "en": "When someone close praises you, you may have three reasons ready to hand it back. Being glad together takes a little courage too: staying where you are and hearing the sentence out."
+  },
+  "horizons": {
+   "zh": "别人说起远行和学问，你容易先觉得自己不够格：外语不够好，底子不够厚。好多去过远处的人，出发时其实也是半懂不懂的。",
+   "en": "When others talk of travel or study, you're quick to feel unqualified: your languages aren't good enough, your grounding too thin. Plenty of people who have been far away only half knew what they were doing when they left."
+  },
+  "calling": {
+   "zh": "离想成为的样子还差一截，你也许会先替别人把自己否了。真正要练的，是在众人面前站稳的那几分钟，一次比一次站得久，就算数。",
+   "en": "Still some way from who you want to be, you may turn yourself down before anyone else can. What needs practice is standing firm for those few minutes in front of people; a little longer each time counts."
+  },
+  "community": {
+   "zh": "人一多，你要么抢着说，要么整晚不开口，回家再懊恼。好的同伴不急着看你表现，先找一两个在他们面前说错话也没关系的人。",
+   "en": "In a crowd you either talk over people or say nothing all evening, and regret it at home. Good company doesn't ask for a performance; one or two people you can be clumsy with would be a start."
+  }
+ }
+}

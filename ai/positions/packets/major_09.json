@@ -1,0 +1,87 @@
+{
+ "id": "major_09",
+ "name": {
+  "zh": "隐者",
+  "en": "THE HERMIT"
+ },
+ "keywords": {
+  "zh": [
+   "内省",
+   "探索",
+   "智慧"
+  ],
+  "en": [
+   "Introspection",
+   "Search",
+   "Wisdom"
+  ]
+ },
+ "upright": {
+  "zh": "暂时离开人群，提灯向内寻找。独处会带来清明的智慧。",
+  "en": "Step away from the crowd for a while and search inward by lantern light. Solitude brings clear wisdom."
+ },
+ "reversed": {
+  "zh": "过度孤立或拒绝反思。灯还亮着，记得回来。",
+  "en": "Too much isolation, or refusing to reflect. The lamp is still lit — remember to come back."
+ },
+ "advice": {
+  "upright": {
+   "zh": "关掉一些噪音，提灯照照自己的内心。",
+   "en": "Turn down the noise and hold the lantern to your own heart."
+  },
+  "reversed": {
+   "zh": "独处是为了回来，不是为了消失。",
+   "en": "Solitude is for coming back, not for vanishing."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "需要一点个人空间来想清楚。单身的人适合先和自己相处好。",
+   "work": "适合深度钻研、独立完成的工作。少开会，多思考。"
+  },
+  "reversed": {
+   "love": "封闭自己、拒人千里，或者觉得孤单却不肯开口。",
+   "work": "埋头太久与外界脱节，或者在逃避该面对的反馈。抬头看看。"
+  }
+ },
+ "picture": {
+  "zh": "雪夜的岩峰顶上，奶蛙披着积雪的深色破斗篷，一手提着发光六芒星的提灯，一手拄扭曲木杖；满月高挂，远山上是哥特废墟。",
+  "en": "On a snowy rock summit at night, Naiwa wears a snow-dusted ragged dark cloak, holding a lantern with a glowing six-pointed star in one hand and a twisted wooden staff in the other; a full moon hangs above gothic ruins on distant peaks."
+ },
+ "symbols_zh": [
+  "提着一盏铁艺提灯，灯里发光的六芒星",
+  "另一手拄着顶端弯曲的扭曲木杖",
+  "脚下是覆雪的岩石山顶",
+  "披着积雪的深色破边短斗篷，扣着六芒星扣",
+  "雪花从夜空落下",
+  "一轮满月",
+  "左右远山上各有哥特废墟",
+  "山坡上几棵光秃枯树"
+ ],
+ "light": {
+  "zh": [
+   "智慧",
+   "反思"
+  ],
+  "en": [
+   "Wisdom",
+   "Reflection"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "孤立",
+   "傲慢"
+  ],
+  "en": [
+   "Isolation",
+   "Arrogance"
+  ]
+ },
+ "states": {
+  "lack": "一直被外界的声音推着走，很少停下来独处，想法还没沉淀就被新的事情覆盖。",
+  "balance": "适时退到一旁，安静地整理所见所思，再把得到的理解带回人群。",
+  "excess": "越走越远，不再回来，把独处变成了隔绝，觉得别人都不会懂。",
+  "blocked": "需要一段独处和思考的时间，却被事务与人情围住，灯一直点不起来。"
+ }
+}

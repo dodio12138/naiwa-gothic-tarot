@@ -1,0 +1,90 @@
+{
+ "id": "swords_05",
+ "name": {
+  "zh": "宝剑五",
+  "en": "FIVE OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "争胜",
+   "代价",
+   "不光彩的胜利"
+  ],
+  "en": [
+   "Conflict",
+   "Cost of winning",
+   "Hollow victory"
+  ]
+ },
+ "upright": {
+  "zh": "你赢了，收起了别人的剑，但对方转身离开。这样的胜利值得吗？有时候赢了争吵，却输了关系。",
+  "en": "You won and gathered the swords, but the others walk away. Was it worth it? Sometimes you win the argument and lose the relationship."
+ },
+ "reversed": {
+  "zh": "争执平息，愿意和解；或者终于承认自己也有错。",
+  "en": "The conflict settles and you're ready to reconcile — or you admit you were wrong too."
+ },
+ "advice": {
+  "upright": {
+   "zh": "想想你更想要「赢」还是「好」。",
+   "en": "Ask whether you'd rather be right or be well."
+  },
+  "reversed": {
+   "zh": "道歉不是认输。",
+   "en": "Apologizing isn't losing."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "争吵中谁都想赢，结果两败俱伤。",
+   "work": "职场斗争、勾心斗角，赢了也不舒服。"
+  },
+  "reversed": {
+   "love": "放下面子，愿意主动和好。",
+   "work": "冲突告一段落，开始修复关系。"
+  }
+ },
+ "picture": {
+  "zh": "阴沉的灰色海滩上大风卷浪，奶蛙站在湿沙上，把三把银剑斜抱在身体右侧，脸朝画面左方；左边两个披破旧兜帽斗篷的身影背对画面，沿着浪边往远处走，湿沙上躺着两把剑；远处悬崖上是哥特城堡，乌云缝里透出一束光。",
+  "en": "On a gloomy grey beach with wind-driven surf, Naiwa stands on wet sand clutching three silver swords slanted against its right side, face turned to the left; two figures in ragged hooded cloaks walk away along the surf with their backs to us, two swords lie on the wet sand, and a gothic castle crowns the distant cliffs beneath a break of light in the clouds."
+ },
+ "symbols_zh": [
+  "奶蛙两只手把三把银剑斜抱在身体右侧胸前，剑柄朝右上，剑尖朝左下",
+  "奶蛙身体和脸朝画面左方（两个人影那边），嘴是一条平线，表情平淡，看不出轻蔑或得意",
+  "两个披破旧深灰兜帽斗篷的身影背对画面，赤脚沿浪边往远处走，斗篷下摆被风吹起",
+  "湿沙上并排躺着两把剑，剑尖朝右下",
+  "灰色海面浪很大，白浪冲上沙滩",
+  "乌云密布，左上云缝里透出一束阳光",
+  "远处悬崖上一座尖塔哥特城堡连着拱桥，右上方还有一处哥特建筑",
+  "湿沙上留着一串脚印",
+  "几片黑色羽毛在风里飘、落在沙上",
+  "右侧和左下角有黑玫瑰和金色荆棘藤",
+  "右侧是黑色礁岩"
+ ],
+ "light": {
+  "zh": [
+   "好胜",
+   "守住立场"
+  ],
+  "en": [
+   "Will to win",
+   "Standing your ground"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "好斗",
+   "得不偿失"
+  ],
+  "en": [
+   "Combativeness",
+   "Hollow wins"
+  ]
+ },
+ "states": {
+  "lack": "明明有理也不敢争，一遇到冲突就先让，委屈攒在心里，对方并不知道你在意。",
+  "balance": "该争的地方据理力争，也看得见对方的处境，赢了不赶尽杀绝，给彼此留出余地。",
+  "excess": "非赢不可，抓住对方一个错就不放，吵赢了道理，转身发现身边的人都走了。",
+  "blocked": "想把事情争个明白，可规则、权力或场合不给你开口的机会，只能看着结果被别人定下。"
+ }
+}

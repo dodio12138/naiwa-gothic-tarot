@@ -1,0 +1,311 @@
+{
+ "card": "cups_07",
+ "up": {
+  "message": {
+   "zh": "几个选项看上去都很诱人，你对它们的了解可差得远：有的说得出细节，有的只记得它发着光。",
+   "en": "The options all look tempting, but how much you know about each is another matter. Some you can describe in detail; of others you only remember that they glowed."
+  },
+  "past": {
+   "zh": "那些日子，想象大概替你添了不少光彩：没去过的地方，没做成的事，都先在心里漂亮了一遍。真碰上时难免有落差，可当时的高兴也是实实在在的。",
+   "en": "In those days imagination probably did a lot of the decorating: places unvisited, things undone, all lovely in your mind first. Reality was bound to fall a little short, yet the pleasure you took then was real enough."
+  },
+  "present": {
+   "zh": "你面前摆着好些选项，个个都有吸引人的地方，你已经看了好一阵。也许还没注意到，其中几样是同一个愿望换了包装。",
+   "en": "Several options are spread before you, each with its own charm, and you've been looking for quite some time. You may not have noticed that a few of them are the same wish in different wrapping."
+  },
+  "future": {
+   "zh": "新的念头可能还会接着来，旧的也没走，像画里云上那些杯子，一样挨着一样。过一阵再看，有几样也许自己就淡了，剩下的那两三样才值得认真比。",
+   "en": "New ideas may keep arriving while the old ones stay, side by side like the cups on their clouds. Look again after a while and some might have faded by themselves, leaving two or three worth comparing properly."
+  },
+  "obstacle": {
+   "zh": "你像站在起雾的湖边看东西，轮廓都有，距离全靠猜。分不清哪个近、哪个远，也就不知道该先朝哪边迈步。",
+   "en": "It's like looking out from a misty lakeshore: you can make out the shapes, but the distances are guesswork. Unable to tell what's near from what's far, you don't know which way to take the first step."
+  },
+  "advice": {
+   "zh": "从最惦记的那个想法里，切出一小时就能试的一块，这星期找个空当去做。做的时候有没有走神，比想上一个月更能说明问题。",
+   "en": "From the idea you think of most, cut a piece that takes an hour to try, and find a gap for it this week. Whether your mind wanders while you're doing it tells you more than another month of thinking."
+  },
+  "support": {
+   "zh": "点子用不完，也是一种宽裕。这个不行就换下一个，五六条里哪怕一半不现实，剩下的也够挑，你用不着死守一条路。",
+   "en": "Having more ideas than you can use is a kind of plenty. If one fails there's another; even if half of five or six are impractical, there's enough left, and you needn't cling to a single way through."
+  },
+  "hidden": {
+   "zh": "你迟迟没有选，也许是因为只要没选，就什么都还算你的。这个念头可能藏得很好，看上去只像「再考虑考虑」。",
+   "en": "Perhaps you've put off choosing because, until you do, everything still counts as yours. The thought may be well disguised and look like nothing more than “let me think it over.”"
+  },
+  "conscious": {
+   "zh": "你在给日子找一个新方向，学什么、去哪里、和谁一起，名单越列越长。你求的是别漏掉好的那一个，至于选哪个，可以往后放一放。",
+   "en": "You're looking for a new direction, and the list of what to learn, where to go and whom to do it with keeps growing. For now the aim is not to miss the good one; choosing can wait a little."
+  },
+  "self": {
+   "zh": "想法一多，你看自己也跟着变：早上觉得该安定下来，晚上又想去很远的地方。哪一个都是真的，你只盼别人先不要拿其中一个当作你的答复。",
+   "en": "With so many ideas about, your picture of yourself keeps changing: settled in the morning, bound for somewhere far away by night. Both are true, and you'd just rather nobody took either one as your answer yet."
+  },
+  "other": {
+   "zh": "你眼里的对方像隔着一层薄纱，发着光，看不真切。那些让你着迷的地方，有的是亲眼见过的，有的可能是你自己补上的。",
+   "en": "You see this person as if through a thin veil, glowing and not quite distinct. Some of what fascinates you is what you've witnessed, and some of it you may have filled in yourself."
+  },
+  "bond": {
+   "zh": "你们聊过许多以后：想去的地方，想住的房子，想一起做的事。聊的时候很快乐，一落到哪天动身，话题就又换了新的。",
+   "en": "You've talked about so many somedays: places to see, a house to live in, things to do together. The talking is a delight, but once it comes to which day you'd set off, the subject changes."
+  },
+  "environment": {
+   "zh": "你身边到处是好听的提议，人人都像找到了出路。消息一条接着一条，你很难静下来分辨，哪一个真跟你有关。",
+   "en": "You're surrounded by attractive proposals, and everyone seems to have found the way forward. With one piece of news after another, it's hard to get quiet enough to tell which of it has anything to do with you."
+  },
+  "hopes": {
+   "zh": "最想要的那一个，你一直没敢伸手去碰。真做成了，就再也不能拿它来做梦；可要是一直不碰，它也就只能是个梦。",
+   "en": "There's one you want most, and you haven't dared to reach for it. If it came true, you could no longer daydream about it; if you never touch it, a daydream is all it can be."
+  },
+  "option": {
+   "zh": "桌上可能同时摊着好几份草稿，每一份都开了个漂亮的头。早上最爱这一份，下午又换成那一份，真要问哪一件算正事，也许得愣一下。",
+   "en": "Several drafts might lie open on the table at once, each with a handsome beginning. The morning's favourite could be replaced by another after lunch, and being asked which is the real one may give you pause."
+  },
+  "factor": {
+   "zh": "每个选择都有不好看的一面：费时、枯燥、得求人。哪一份麻烦是你受得了的，往往比哪一样最好看更能说明问题。",
+   "en": "Every choice has its unattractive side: slow, dull, or dependent on favours. Which of those troubles you could put up with often tells you more than which option looks best."
+  },
+  "gain": {
+   "zh": "你也许能见到比原先多得多的可能，连从没想过的也在内。里面说不定有一样看着最普通，正好是你肯天天去做的。",
+   "en": "You may get to see far more possibilities than before, including some you'd never considered. Among them could be one that looks quite ordinary and happens to be what you'd gladly do every day."
+  },
+  "cost": {
+   "zh": "夜里比来比去，列了又划，真正动手的那天可能一再往后挪。有几样等你终于比完，也许已经不在原处了。",
+   "en": "Evenings of comparing, listing and crossing out may push the day you actually begin further and further back. By the time you've finished weighing them, a few of the options might no longer be there."
+  },
+  "common": {
+   "zh": "你们都爱做梦，一个起了头，另一个就能接着编下去。云像什么，路过的人要去哪里，随口就是一段，成了只有你们听得懂的暗号。",
+   "en": "You're both dreamers; one starts and the other carries on the tale. What a cloud looks like, where a passer-by is heading: any of it can become a story, and a code only the two of you understand."
+  },
+  "conflict": {
+   "zh": "两个人都以为说好了，心里想的却是两幅图。等到要动手才发现，一个要的是云上的城堡，一个只想要一扇看得见湖的窗。",
+   "en": "You both thought it was agreed, but you had two different pictures in mind. Only when it's time to start does it come out that one wants a castle on a cloud and the other just a window onto the lake."
+  },
+  "communication": {
+   "zh": "说想法时带上一个数字或一个日子，别人才知道你是认真的，还是随口一提。没想好也不要紧，就说明白，这一段是在做梦。",
+   "en": "Attach a number or a date to an idea, so people can tell whether you mean it or are only musing. If it isn't worked out yet, that's fine too; just mention that this part is daydreaming."
+  },
+  "body": {
+   "zh": "夜里念头最多，你常常越想越精神，第二天就懒懒的，脚底像踩着云。手里要摸到点实在的东西，洗把菜，搬盆花，人才落回地上。",
+   "en": "Ideas crowd in at night, and the more you follow them the more awake you are, so the next day is sluggish and the floor feels far away. It takes something solid in your hands, wet vegetables or a flowerpot, to bring you back down to it."
+  },
+  "mind": {
+   "zh": "你的脑子像一家货架太满的店，每样都拿起来看过，又放了回去。新点子还在不停进货，没有一件走到收银台。",
+   "en": "Your mind is like a shop with overfull shelves, where you've picked everything up and put it back. New ideas keep being delivered, and none has made it to the till."
+  },
+  "spirit": {
+   "zh": "让你有寄托的，是「还可以是别的样子」这个念头。仰头对着云和大月亮发一会儿呆，对你来说，本身就是有意思的事。",
+   "en": "What sustains you is the thought that things could be otherwise. Gazing up for a while at the clouds and a great moon is, for you, worthwhile in itself."
+  },
+  "persona": {
+   "zh": "问你的打算，你能讲出一座城：灯在哪里，桥通向哪里，夜里多好看。要是问从哪条路进城，你就笑一笑，说这个还在想。",
+   "en": "Ask about your plans and you'll describe a whole city: where the lights are, where the bridge leads, how it looks at night. Ask which road goes in, and you smile and say you're still working on that."
+  },
+  "shadow": {
+   "zh": "账单没拆，电话没回，你也许先去想了想，那间海边小店该刷什么颜色。在想象里你样样都拿得了主意，回到桌前，才又迟疑起来。",
+   "en": "With the bill unopened and the call unreturned, you may go off and decide what colour to paint that little shop by the sea. In imagination you're sure of everything; back at the desk you hesitate again."
+  },
+  "whole": {
+   "zh": "七只杯里有宝石，有桂冠，也有蛇。你心里的愿望同样什么都有，体面的、贪心的、说不清的都算你的，不用只认好看的那几个。",
+   "en": "The seven cups hold jewels and a laurel wreath, and a snake as well. Your wishes are just as mixed: respectable, greedy, hard to explain. They're all yours, and you needn't own up only to the pretty ones."
+  },
+  "origin": {
+   "zh": "最开始，它只是一句「要是能这样就好了」，没有预算，也没有步骤。从想象里起步的事格外热闹，也一直有点飘。",
+   "en": "In the beginning it was only a “wouldn't it be nice if,” with no budget and no steps. Things that start in the imagination are especially lively, and this one has always floated a little."
+  },
+  "disturbance": {
+   "zh": "可能是翻到一张图，或者听来一个故事，心里就搬去了一座岛，学会了一门手艺。回过神来，锅里的水还没开，你却像走了很远的路，才回到灶台前。",
+   "en": "Perhaps you came across a picture or heard a story, and in your mind you'd moved to an island and learned a craft. When you came back the water hadn't boiled yet, though it felt like a long walk home to the stove."
+  },
+  "gravity": {
+   "zh": "吸引你的是未知，像那颗透着橙光的蛋，谁也说不准里面是什么。越看不清，你越想凑过去，已经看明白的反倒留不住你。",
+   "en": "What attracts you is the unknown, like the egg with its orange glow, whose contents nobody can name. The less you can make out, the closer you want to get; what's already clear doesn't hold you."
+  },
+  "resources": {
+   "zh": "钱和时间不管有多少，也许都被几个「说不定用得上」分走了一点。哪样是真喜欢，哪样只是摆着好看，分开放一放，轻重就出来了。",
+   "en": "However much or little money and time you have, a few things filed under “might come in handy” may each have taken a slice. Separate what you really love from what merely looks nice, and you can see what matters more."
+  },
+  "roots": {
+   "zh": "你也许早就想好了一个理想的家，灯光、窗户、厨房都有了样子。现在住的地方未必比得上，不过可能已有几样顺手的，比如摸黑也找得到的开关。",
+   "en": "You may have an ideal home already worked out, with its lighting, windows and kitchen. Where you live now may not measure up, though a few things there might already suit you, like a switch you can find in the dark."
+  },
+  "joy": {
+   "zh": "你是个会玩的人，随手就能编出一整个故事。用不着每个灵感都做成作品，画几张草图，讲给朋友听，已经很尽兴了。",
+   "en": "You know how to play and can make up a whole story on the spot. Not every inspiration has to become a finished work; a few sketches and a friend to tell it to are fun enough."
+  },
+  "daily": {
+   "zh": "待办单上，新点子和正事混在一处，你被有趣的牵走，正事就拖到了傍晚。早上先做完一件无聊的，后面怎么走神都行。",
+   "en": "New ideas and real tasks share your to-do list, and you get led off by the interesting ones until evening. Finish one boring thing in the morning, and then wander as you please."
+  },
+  "shared": {
+   "zh": "你们共有的，眼下也许多半是想象：以后会怎样，对方大概是个什么样的人。真要一起用的钱、时间和地方，可能还没摆上来谈过。",
+   "en": "Much of what you share so far may be imagined: how things could turn out, what sort of person the other probably is. The money, time and space you'd actually have to share might not have been discussed yet."
+  },
+  "horizons": {
+   "zh": "想去的地方很多，想学的也很多，书单和地图越攒越厚。你真正好奇的，也许是换一种活法会是什么感觉。",
+   "en": "There are so many places to go and things to study, and the reading lists and maps keep piling up. What you're really curious about may be how it would feel to live another way."
+  },
+  "calling": {
+   "zh": "你想成为的样子有好几个，每一个想起来都很风光。换个角度，想想那份工作里平平常常的一个星期二，你愿意过的才算数。",
+   "en": "There are several people you'd like to become, each of them splendid to picture. Try picturing an ordinary Tuesday in that line of work instead; the one you'd be willing to live through is the one that counts."
+  },
+  "community": {
+   "zh": "你在的圈子也许爱谈愿景，一晚上能冒出十个计划，谁说起来都像明天就能成。你很容易跟着热起来，许下的愿里，可能有几个是别人的。",
+   "en": "Your circle may love to talk about grand visions, with ten plans in an evening, each sounding as if it could happen tomorrow. You warm up easily along with them, and a few of the wishes you make may be someone else's."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "眼前有样东西，近看和远看也许不太一样。先不忙着失望，也不忙着替它圆，看清了再说。",
+   "en": "Something in front of you may look different close up from how it looked at a distance. There's no rush to be disappointed or to explain it away; see it plainly first."
+  },
+  "past": {
+   "zh": "你在好几个想法之间绕了很久，后来放掉了大半。当时难免可惜，有几样也许现在想起来还是可惜，只是心里不用再同时装着那么多条路了。",
+   "en": "You went round and round among several ideas and eventually let most of them go. It seemed a pity then, and with a few it may still seem so, but you no longer have to keep that many roads in mind at once."
+  },
+  "present": {
+   "zh": "那股兴奋劲退了，眼前的事露出了本来的大小。你可能有点空，也有点松快，像散场以后走到街上，风一吹，人醒了。",
+   "en": "The excitement has worn off, and things are showing their actual size. You may feel a little empty and a little relieved, as when you step out into the street after a show and the cool air wakes you."
+  },
+  "future": {
+   "zh": "接下来，你或许会选定一样，过上一段有点琐碎的日子：查资料，排时间，反复改。当初的那份喜欢可能还在，只是换成了进度。",
+   "en": "From here you may settle on one thing and enter a rather fiddly stretch of looking things up, arranging time and revising. The early fondness could still be there, only now in the form of progress."
+  },
+  "obstacle": {
+   "zh": "心里已经选好了，麻烦在后头：另外几样你也都半答应过，得一个一个去说「不用了」。这几句话，比选择本身还难开口。",
+   "en": "You've chosen in your own mind, and the awkward part comes after: the other options were all half promised, and each needs its own “no, thank you.” Those few words are harder to get out than the choice was to make."
+  },
+  "advice": {
+   "zh": "把决定不做的那几件事正式取消：退掉报名，删掉收藏，告诉等你答复的人。名单清空了，留下的那件就有地方了。",
+   "en": "Formally cancel the things you've decided against: withdraw the sign-up, delete the bookmarks, tell whoever is waiting for an answer. Clear the list, and the one that's left has room."
+  },
+  "support": {
+   "zh": "你设想过那么多种结果，真碰上变化时不容易慌。从前没用上的点子也别浪费，拆成零件，补到选定的这件事里正合适。",
+   "en": "You've imagined so many outcomes that a change of plan doesn't easily rattle you. The ideas you never used needn't go to waste either; taken apart, they make good spare parts for the thing you've chosen."
+  },
+  "hidden": {
+   "zh": "让你清醒过来的，也许只是一件小事，像是去实地看过的一眼，或者朋友的一句实话。它可能也悄悄改了你看别的事的眼光。",
+   "en": "What woke you may have been something small, like one look at the actual place or a friend's frank remark. It could have quietly changed the way you see other things as well."
+  },
+  "conscious": {
+   "zh": "你不想再飘着了。你要的是一件选定的事、一个写得下来的步骤，哪怕它比原先的设想小了一大圈。",
+   "en": "You're done with drifting. What you want is one chosen thing and a step you can write down, even if it's a good deal smaller than what you first had in mind."
+  },
+  "self": {
+   "zh": "你把自己看得比从前实在，哪些做得来，哪些只是想想，心里有数。新点子再好听，眼下也有点吵，你只想先把选中的这一件守住。",
+   "en": "You see yourself more realistically than you used to, and you know what you can do and what is only a fancy. However good a new idea sounds, it's noise just now; you want to stay with the one you picked."
+  },
+  "other": {
+   "zh": "在你看来，对方没有从前那么神秘了，寻常的地方露了出来，比如也会迟到，也会忘事。少了那层光，喜不喜欢、合不合得来，你反而看得清楚些。",
+   "en": "This person seems less mysterious to you than before, and ordinary traits show through, such as running late or forgetting things. Without the glow, you can see more plainly whether you like them and whether you get along."
+  },
+  "bond": {
+   "zh": "你们不再只聊将来多好，开始谈谁有空、钱从哪里出、谁去打电话。浪漫少了几分，两个人倒是真的站到了同一块地上。",
+   "en": "You've stopped talking only of how lovely it could be and started on who's free, where the money comes from and who makes the call. It's less romantic, but you're now standing on the same ground."
+  },
+  "environment": {
+   "zh": "周围的风向变了，说得天花乱坠的计划一个个没了下文，留下的人讲话都实在。你也被带着，开口先问清条件。",
+   "en": "The wind has shifted around you. The most dazzling plans have gone quiet one by one, and the people who remain talk sense. It's rubbing off, and you now ask about terms first."
+  },
+  "hopes": {
+   "zh": "选定之后，日子会小一点，也实一点。你盼着那份踏实，只是夜里还会替没选的那几样盘算一下，要是当初挑了它们，现在会是什么光景。",
+   "en": "Once you've chosen, life gets a little smaller and a little more solid. You look forward to the solid part, though at night you may still wonder how things would look if you'd picked one of the others."
+  },
+  "option": {
+   "zh": "明天做什么，今晚就知道，这也许是最明显的变化。想象里的金边褪了一些，剩下的多半琐碎、清楚，做完一样可以划掉一样。",
+   "en": "The plainest change may be knowing tonight what you're doing tomorrow. Some of the gilt would have come off, leaving things that are mostly small and clear, to be crossed out one by one."
+  },
+  "factor": {
+   "zh": "梦里的样子打了折以后，剩下的部分你还想不想要，这一点可以仔细掂一掂。折扣几乎总是有的，多少因事而异。",
+   "en": "Consider whether you'd still want what remains once the dream has been marked down. There's almost always some discount, and how large it is varies from case to case."
+  },
+  "gain": {
+   "zh": "你也许会得到一种久违的专心，把一件事从头做到尾。成品可能没有想的那样漂亮，摸得着这一点，是想象给不了的。",
+   "en": "You might recover a concentration you haven't had in ages and see one thing through from start to finish. It may be less beautiful than you pictured, but you could hold it in your hand."
+  },
+  "cost": {
+   "zh": "选定一样，其余的就只能停在想象里了。你可能会几次忍不住回头，猜那条没走的路上是什么光景，这份惦记得自己带着。",
+   "en": "Settle on one and the rest have to stay imaginary. You may catch yourself looking back now and then, guessing what the untaken road was like, and that wondering is yours to carry."
+  },
+  "common": {
+   "zh": "聊起一个想法，你们当中也许总有一个会问，那先做哪一步。把大念头削小到做得成，是两个人凑起来才有的手艺。",
+   "en": "When an idea comes up, perhaps one of you always asks which step to take first. Whittling a big notion down to a size that can be done is a craft it takes the pair of you to practise."
+  },
+  "conflict": {
+   "zh": "说破一个梦，总有点煞风景。账本和日历一拿出来，前阵子聊得火热的那些就显得有点傻，脸上挂不住的时候，话容易冲着拿账本的人去。",
+   "en": "Waking someone from a dream is never welcome. Out come the accounts and the calendar, and what you were both so excited about looks a bit silly; the embarrassment is then easily aimed at whoever fetched them."
+  },
+  "communication": {
+   "zh": "可以大方承认当初想得太美：「那时候没看清，现在想法变了。」改口不丢人，说得越早，照着旧计划白忙的人就越少。",
+   "en": "You can freely admit that the first picture was too rosy: “I didn't see it clearly then, and I've changed my mind.” There's no shame in it, and the sooner it's said, the fewer people keep working to the old plan."
+  },
+  "body": {
+   "zh": "你开始听得见身体的实话：困了就是困了，不想出门就是不想出门。少排一场可有可无的约，晚上早点关灯，也许能替自己省下一点力气。",
+   "en": "You're beginning to hear your body speak plainly: tired means tired, and not wanting to go out means just that. Skipping one optional engagement and turning the lights off early might save you a little strength."
+  },
+  "mind": {
+   "zh": "脑子里清静了一些，念头排起了队，一个说完再轮到下一个。偶尔还有花哨的主意插进来，你看它一眼，又回到手头这件。",
+   "en": "It's calmer in your head; thoughts have formed a queue and speak one at a time. A flashy idea still cuts in occasionally, and you give it a glance and go back to what you were doing."
+  },
+  "spirit": {
+   "zh": "你对宏大的说法没从前那么着迷了。如今能打动你的，是经得起再问一遍的话，和知道有多难还愿意去做的人。",
+   "en": "Grand statements don't captivate you as they once did. What moves you now is a claim that holds up when questioned twice, and people who know how hard a thing is and still choose to do it."
+  },
+  "persona": {
+   "zh": "「先列个单子吧」，这句话如今常从你嘴里出来。爱听你讲故事的人有点失落，等着你交东西的人倒松了口气。",
+   "en": "“Let's make a list first” is something you say a lot these days. The people who loved your stories are a little disappointed, and the ones waiting for you to deliver are relieved."
+  },
+  "shadow": {
+   "zh": "你可能有点看不起从前爱做梦的自己，嫌那时太天真。听见别人兴冲冲地讲起大计划，冷水几乎要脱口而出。",
+   "en": "You may look down a little on your old dreaming self and think it naive. When someone eagerly describes a big plan, a discouraging word is almost out of your mouth."
+  },
+  "whole": {
+   "zh": "梦做得少了，做梦的本事还在。它如今换了用处：替你想出晚饭的第三种做法，或者给一件麻烦事找到一条近路。",
+   "en": "You dream less, but the knack for it hasn't gone. It has found other work: a third way to cook tonight's dinner, or a short cut through something tiresome."
+  },
+  "origin": {
+   "zh": "起点也许是一次从幻想里回过神：事情没有说的那样好，手里有什么，这才被重新打量了一遍。后来的决定，都踩在这层实地上。",
+   "en": "It may have started with coming out of a daydream: things weren't as good as they'd been made to sound, and what was actually in hand got a second look. Every later decision has rested on that firm ground."
+  },
+  "disturbance": {
+   "zh": "一个很实际的消息闯了进来，也许是价钱，也许是期限。浮在云上的那些设想一下子有了重量，你不得不从中挑一个。",
+   "en": "A very practical piece of news broke in, perhaps a price, perhaps a deadline. The notions floating on their clouds suddenly had weight, and you were obliged to pick one."
+  },
+  "gravity": {
+   "zh": "把你往回拽的是脚底下的事：账单，约定，到期该交的东西。这股拉力不讨喜，有时还很沉，好在它们都有名有姓，可以一件一件地看。",
+   "en": "What tugs you back is what's under your feet: bills, promises, things that are due. It isn't a pull anyone enjoys, and at times it's heavy, though each item at least has a name and can be looked at one by one."
+  },
+  "resources": {
+   "zh": "你开始认真算了：这件事要花多少钱，占掉几个周末，得请谁帮忙。算出来的数未必好看，可比起一直悬着，写在纸上也许好应付一点。",
+   "en": "You've begun to do the sums: what it would cost, how many weekends it would take, whose help you'd need. The figures may not be pretty, but on paper they might be easier to deal with than left hanging."
+  },
+  "roots": {
+   "zh": "你也许想过许多种住法：山里，海边，离谁都很远。如今更清楚的，可能是每天推开门真会用到什么，和怎样的人住在一处才自在。",
+   "en": "You may have imagined many ways to live: in the hills, by the sea, far from everyone. What's clearer now may be what you'd really use each day once you're through the door, and what sort of people you can live with at ease."
+  },
+  "joy": {
+   "zh": "想象里的好玩，和真玩起来的好玩，不太是一回事。手会酸，线会画歪，可玩着玩着，你就忘了看时间。",
+   "en": "Fun as you imagine it and fun as it actually goes aren't quite the same. Your hand gets sore and the lines come out crooked, and yet somewhere along the way you forget to look at the clock."
+  },
+  "daily": {
+   "zh": "一天能做多少，你估得比从前准了。吃饭和发呆的空当也算进去，单子看着短，收工时心里倒不欠着什么。",
+   "en": "You're better than you used to be at judging how much fits in a day. With time allowed for meals and for staring into space, the list looks short, and you finish without feeling you owe anything."
+  },
+  "shared": {
+   "zh": "滤镜摘下来以后，你们看见了彼此真实的习惯，有可爱的，也有让人头疼的。在这样的光线里，想靠近多少，可以重新量一量，量出来的才作数。",
+   "en": "With the filter off, you've seen each other's real habits, some endearing and some exasperating. In that light you can measure afresh how close you want to be, and that measure is the one that counts."
+  },
+  "horizons": {
+   "zh": "向往已久的地方，或一门听着很玄的学问，走近了也许平常得多。平常的部分反而能一点点学会，你的好奇也实在了起来。",
+   "en": "A place you've long dreamed of, or a subject that sounded mysterious, may turn out far more ordinary up close. The ordinary parts are the ones you can learn bit by bit, and your curiosity has become more solid too."
+  },
+  "calling": {
+   "zh": "头衔听着没那么响了，你更清楚自己愿意为哪种活儿受累。没人看见的那些步骤，你也开始在意做得对不对。",
+   "en": "Titles don't sound as impressive as they did, and you know better which kind of work you're willing to get tired for. You've also begun to care whether the steps nobody sees are done properly."
+  },
+  "community": {
+   "zh": "你可能不太想待在只剩热闹的群里了。大家说起以后的打算，你更想听听谁真的去试过，碰了哪些钉子。",
+   "en": "You may not feel like staying in groups that are nothing but noise. When people talk about what they'll do someday, you'd rather hear who has actually tried it and what snags they hit."
+  }
+ }
+}

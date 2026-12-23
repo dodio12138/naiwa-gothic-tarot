@@ -1,0 +1,217 @@
+{
+ "card": "major_00",
+ "read": 76,
+ "verdict": "画面引用准确，正位轻快具体，多数牌位答得到点上。问题集中在逆位：有两段对丧亲或处境危险的读者会很重（扰动、希望与恐惧），几段把没走成、没问清、和谁都不熟写成了用户的既成事实；另外逆位「起了头没下文」铺得太多。",
+ "issues": [
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "也许是该动的时候没动。事情本身不大",
+   "why": "扰动的含义是「打破平衡的那件事：变故、新消息」。刚失去亲人或刚查出病的人抽到这里，读到的是「当时该做的没做」加上「这事不大」，既归咎又把变故说轻。英文 not made when it was due / small in itself 同样。",
+   "fix": "不评大小，也不暗示是谁做错或漏做；写成一个仓促的变动或临时改的主意，让原来没站稳的地方显了出来，并留余地。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "让你睡不着的和让你心动的，是同一道崖边",
+   "why": "把失眠和「被悬崖边吸引」放在一起，状态很差的人会读成跳下去的念头；英文 what tempts you is the same cliff edge 更直白。前一句已经把两面写完，这句只剩风险。",
+   "fix": "收尾不用悬崖，改成「怕的和羡慕的，是同一种说走就走」一类。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "和身后那件没处理的事关系更大",
+   "why": "「身后……的事」在中文里容易读成身后事，后面又举「一句没说的抱歉」，丧亲的人会读成自己对逝者有亏欠。前半句又认定用户「急着离开」。",
+   "fix": "「身后」换成「手边」或「原来那边」，例子改成没回的消息、没还的东西，开头加条件。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没有人管、去哪里都行，这样的日子你想了很久",
+   "why": "断言用户早就想要没人管的日子。刚分开或刚失去伴侣的人读来，是说自己早盼着这样。",
+   "fix": "改写成对「可以自己选路」的向往，去掉「没有人管」和「想了很久」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "留在原地的理由已经越来越少了",
+   "why": "命运岔路的「现状」是做选择时所在的位置，这句等于替人判定该走；「也许你还没注意到」只缓和了注意，没有缓和结论。",
+   "fix": "写此刻的样子（东西少、好奇、没底），另找一个没注意到的细节，不评留下还是离开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "行李收了又拆，理由换了好几个",
+   "why": "past 应写状态不写事件。这里是一段具体的「想离开又没走成」，对曾想离开一段关系的人像在翻旧账，也没有余地。",
+   "fix": "写成状态，如「有一阵子，决定总在最后一步停住」，不写收拆行李。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没问清楚就答应了，后来的别扭也许能追到这里",
+   "why": "开头替用户编了一件事，并把后来的不顺归到用户当初没问清；「不等于整件事都做错了」反而把「做错」提了出来。",
+   "fix": "给「没问清楚」加「也许」，只写起点比较仓促、底子薄，删去对错的话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "到了要分工的时候都安静下来，你也在其中",
+   "why": "community 属于要留余地的角色，这里把朋友圈的情形和用户的表现都写成事实，末句带指责。",
+   "fix": "只留「热闹但不太熟」这一层，加「也许」，删掉分工时沉默。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友因此多了些计划外的经历",
+   "why": "同上，把朋友间的事写成既成事实，只是内容是好的，不伤人。",
+   "fix": "改成「可能是那个提议去试试的人」，不写朋友因此怎样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你说不需要一个固定的地方",
+   "why": "替用户说了一句没说过的话，roots 要求是猜测；住处不稳的人读来不舒服。",
+   "fix": "改成「也许你习惯了不要固定的地方」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你手边的东西不多",
+   "why": "直接断言用户的家底，很多人一读就知道不对，后面整段都建立在这句上。",
+   "fix": "从看重什么写起，如「你看重轻便」，不说有多少。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有人在旁边望着你，像画里崖边仰着头的小狗，多半是出于关心",
+   "why": "中文把有人在看写成事实并猜了对方的动机；英文是 Someone may be watching you，中英也不一致。",
+   "fix": "中文补「也许」，动机写成你的感受。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "谁也不想扫兴，这点差别就一直没人提",
+   "why": "替两个人断言了不说的理由，bond 应从用户的角度看。",
+   "fix": "改成「你没提，也没听对方提起」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "两个人都擅长起头，下文就常常空着",
+   "why": "逆位至少八段是同一层意思「起了头没下文、换得勤」：future、resources、daily、common、spirit、horizons、calling、community，正位 obstacle 也是它。逆位牌义里「犹豫」「被处境拦住」只分到少数几段。",
+   "fix": "留三四段，其余改写犹豫、条件不许、没看清脚下这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "拉着你的是好奇",
+   "why": "正位有十段靠「好奇／新鲜／没见过」撑着：present、obstacle、conscious、bond、option、origin、gravity、spirit、shadow、daily。origin「你只是好奇」和 gravity「是好奇」在宇宙神谕里会紧挨着讲同一个词。",
+   "fix": "gravity 保留好奇，origin 改写无计划、试试看，其余几段换成轻装、肯犯错、信任。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "主要是想离开，去哪里倒没想好",
+   "why": "和 rev.hidden「你急着离开，也许和前面有什么关系不大」是同一个意思；rev.option「如果本来就想躲开什么」、up.shadow 也落在逃避上。",
+   "fix": "gravity 写「催你快走」与「叫你别动」两股力互相扯，把逃避留给 hidden。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它们护着的是同一个人",
+   "why": "正位 whole 是「说走就走的你，和……的你，是同一个人」，逆位又是「冒失的你……谨慎的你……同一个人」，正是说明里点名的雷同句式，内容也都是大胆加谨慎。",
+   "fix": "逆位换骨架，从一个具体动作写两面怎样同时在场，不再用「X 的你、Y 的你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你不大愿意承认，自己也会害怕",
+   "why": "说明点名不要扎堆的开头；正位也是「这一层你不太愿意提」，且结尾「这份怕很平常」是固定的安抚句。",
+   "fix": "直接写那句「没兴趣」出口的时刻，不先说不愿承认。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "翻翻自己那只包袱",
+   "why": "包袱这一意象用了四次：up.hidden、up.roots（系在木棍上）、up.shared、rev.resources，超过每张牌三次的上限。",
+   "fix": "这段或 up.hidden 去掉包袱。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "那股说走就走的劲头还留着一点底子",
+   "why": "「劲头留着底子」搭配不当，底子是本事、家当，不是劲头。",
+   "fix": "改成「那股说走就走的劲头还剩一点」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "去那条街走一趟",
+   "why": "「那条街」前文没有所指，读者会停下来想是哪条；英文 that street 同样。",
+   "fix": "写明是什么街，如「去想搬去的那一带走一趟」，或换个例子。",
+   "resolution": "fixed"
+  }
+ ]
+}

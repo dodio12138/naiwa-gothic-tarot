@@ -1,0 +1,172 @@
+{
+ "card": "major_17",
+ "issues": [
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "有一段时间你期待得很高，落空之后就学会了少盼一点。这个办法省去不少难过，也把一些本来会喜欢的东西挡在了外面。",
+   "why": "流产、分手、求职一再落空的人，会读成「是你自己把好东西挡在了外面」，而且当成事实说。",
+   "zh": "期待若落空过，你也许就学会了少盼一点。这个办法那时护过你，现在还用不用得着，可以慢慢看，不必急着换掉。",
+   "en": "If your hopes have fallen through before, you may have learned to hope for a little less. It looked after you then; whether you still need it is something you can find out slowly, with no rush to give it up.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "可你还在出门，还在回消息，这些也都算没有放弃。",
+   "why": "卧病的、这阵子出不了门也不回消息的人，会反过来读成「那我就是放弃了」。",
+   "zh": "日子照样在过，心里的灯却调得很暗，问你想要什么，一时答不上来。可手边的小事你还在做，哪怕只是给自己倒杯水，这也算没有放弃。",
+   "en": "The days go on with the inner light turned low, and if asked what you want, you can't quite say. Still, you go on doing the small things within reach, even if it's only pouring yourself a glass of water, and that counts as not giving up.",
+   "resolution": "fixed",
+   "note": "成立。「照常做事」对出不了门的人也不成立，改成「日子照样在过」。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "再累，也还有一两样东西让你想靠近",
+   "why": "刚失去亲人、什么都提不起劲的人，可能一样也没有，断言会让他觉得自己更糟。加「也许」即可。",
+   "zh": "天黑以后，反而看得见星星。再累，也许也还有一两样东西让你想靠近，一首曲子、一块地、一门想学的手艺，有一样，就够当个方向。",
+   "en": "Stars show once it's dark. However tired you are, there may still be one or two things you're drawn to, a tune, a patch of garden, a craft you'd like to learn, and any one of them will do for a direction.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "省下的钱、学的东西，都在给它铺路。",
+   "why": "欠债、手头紧的人没有省下的钱。",
+   "zh": "你心里有一件长远的事，学的东西、挤出来的时间，都在给它铺路。快慢你看得开，几年后回头看，自己仍然认账就行。",
+   "en": "You have something long-term in mind, and the things you learn and the hours you squeeze out are all laying the way for it. The pace doesn't trouble you, so long as you'd still stand by it years from now.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "没有人会说星星少了一颗。",
+   "why": "刚失去亲人或孩子的人，常把离开的人想成星星，「没有人会说少了一颗」会扎到。",
+   "zh": "云把天遮住的那几天，星星看不见，却也没有变暗。你对自己的看法，也许正隔着这么一层云，先别拿它当定论。",
+   "en": "When clouds cover the sky for a few days, the stars are out of sight and no dimmer for it. Your view of yourself may be clouded over just now too, so it needn't count as the final word.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "白天出去走一小段……也许比再躺一个钟头更歇得过来。",
+   "why": "生病、体力很差的人会读成「别老躺着」。给一个不用出门也做得到的版本。",
+   "zh": "你歇着的时候也在刷屏幕，躺了一晚，精神没添多少。白天挑个有光的地方待一会儿，窗边也行，门口也行，眼睛先歇下来，人也许就跟着歇了。",
+   "en": "You scroll while you rest, so an evening lying down adds little to your strength. Spend a while somewhere with daylight, by a window or on the doorstep; once your eyes are resting, the rest of you may follow.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "分量不重 / It wasn't much",
+   "why": "求职落空、流产、被拒绝的人会读成「没那么严重」。",
+   "zh": "也许是一次没有回音的尝试，也许是一句「现实一点」。旁人听着可能不算什么，却刚好落在你最用心的地方，原来的信心就此缺了一角。",
+   "en": "Perhaps it was an attempt that got no reply, or someone saying “be realistic.” Others might have thought little of it, but it landed exactly where you cared most, and a corner came off your confidence.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "全查清单外，写回时加改。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "聊得来的老朋友 / a friend you can talk to",
+   "why": "没有朋友的人手边并没有这一样，当成现成的存货说会扎到。",
+   "zh": "画里那两只壶还有水可倒，你手边也许也有从前攒下的存货：旧笔记、写了一半的稿子、一首很久没听的歌。没有新灵感时，先用它们。",
+   "en": "The pitchers in the card still have water to pour, and you too may have reserves put by: old notes, a half-written draft, a song you haven't played in years. When no new ideas come, use these first.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "全查清单外，写回时加改。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "You don't need good news to turn up",
+   "why": "英文会读成「不需要等好消息到来」，和中文「不必带着好消息才出现」不是一回事。只改英文。",
+   "zh": "群里聊得热闹，你看完就关掉，觉得自己没什么可说的。跟一个信得过的人说「最近没什么劲」就可以，不必带着好消息才出现。",
+   "en": "The group chat is lively; you read it and close it, feeling you have nothing to add. Telling one person you trust that you're a bit flat is fine. You don't have to bring good news in order to show up.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "全查清单外，写回时加改。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "farther",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "可能是隔了很久，你又顺口说出「以后」两个字，说完自己也留意到了。前一阵你大概只算到明天，这时候目光不知不觉往远处多放了一截。",
+   "en": "Perhaps, after a long while, the words “later on” slipped out of you again, and you noticed them yourself. Lately you may have been planning only as far as tomorrow; now your eyes had moved a little further out.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "围着你的朋友也许不算多，各有各的亮法，像大星旁边那一圈小星。这回可以换你先问一句近况，听完再说自己的。",
+   "en": "The friends around you may not be many, and each shines differently, like the ring of small stars about the great one. This time you could be the one to ask how they've been, and talk about yourself afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "歇得久了，手可能会生，再拿起来要重新找感觉。原来一起做事的人也许先往前走了，有些热闹，你得过后才听说。",
+   "en": "After a long rest your hand may be out of practice, and you'd have to find the feel of it again. The people you used to work with might have gone on ahead, and you'd hear about some of the fun only afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "写的是听歌的兴致、想打电话，没有谈身体状况，末句也不催。"
+  },
+  {
+   "at": "rev.spirit",
+   "ok": true,
+   "note": "略绕，但「也许还留着一点等待」说得轻，对灰心的人合适。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "在一样样试、没打算停下，不断言已经放弃。"
+  }
+ ]
+}

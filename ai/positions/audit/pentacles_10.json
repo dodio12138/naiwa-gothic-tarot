@@ -1,0 +1,356 @@
+{
+ "card": "pentacles_10",
+ "read": 76,
+ "verdict": "画面逐条对得上，十枚星币、两只狗、三处奶蛙都没写错，正位的稳固和逆位的束缚分得清。毛病在于默认人人背后有家、有人可靠，对丧亲或没有依靠的人不够小心；逆位「怕别人失望」「分拣别人交来的规矩」反复太多。",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一间随时能回去的屋子，一套传下来的做法，一个总在那里的人",
+   "why": "单抽和每日一签都用这段。断定用户有随时能回的家、有个总在的人，还说是「习以为常」；刚失去亲人或没有家可回的人读来很伤。",
+   "fix": "改成一两样不必人人都有的依靠，加「也许」，不写「总在那里的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "忽然有个位置要换人了：也许有人要接手，也许有人想退下来",
+   "why": "人人各就各位、忽然空出一个位置，正在丧亲的人会读成家里少了一个人、谁来顶上。",
+   "fix": "改成分工或安排的变动，不写「位置要换人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "争的是一件具体的东西",
+   "why": "开口就认定用户正在和人争东西，没有争执的人套不进去；它还用在黄道十二宫第十二宫（独处、该放下的东西），更别扭。",
+   "fix": "加「如果」或「也许」，从心里没说出的计较写起，不预设一场争执。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "旧的约定当初只是口头一说，如今各记各的",
+   "why": "把一份口头约定写成两人之间的既成事实，是编经历；和 rev.origin「一份含糊的约定」也重复。",
+   "fix": "去掉口头约定这个细节，写两人对公平的算法不同。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你常常走出几步，又被它带回门口",
+   "why": "和 rev.obstacle「每想往自己的方向走一步，就有一份「对不起谁」的心情跟上来……又坐回原位」同一意思同一动作。逆位顾着别人、怕交代不过去的还有 past、conscious、mind、persona、common、calling。",
+   "fix": "gravity 换一股拉力，如旧日情分或熟悉感，不再写走几步又回来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你也先想怎么跟大家交代",
+   "why": "和 rev.mind「这位要怎么交代，那位要怎么安抚」撞意思，连用词都一样。前句「里头的争执一个字不提」也没说清是哪里的争执。",
+   "fix": "persona 只写人前维持和气的样子，交代留给 mind。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "哪些是你愿意担的，哪些是因为不好推辞才担的",
+   "why": "和 rev.present「哪些是你答应过的，哪些是顺手被放上来的」同一意思；advice「只挑一条最不合身的」、gain「重新挑一遍」也在做同一个分拣，「不合身」在 present 和 advice 各用一次。",
+   "fix": "present 写肩上的分量，factor 换一件要掂量的事，如旧账理清要花多少时间。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你觉得对方做决定时总带着一屋子人的意见",
+   "why": "和 up.other「好像自己是在和一屋子人相处」同一角色同一比喻，正逆位只差一点语气；rev.bond「站进了太多旁人」又是它。",
+   "fix": "逆位换掉「一屋子人」，写你看到的为难或沉默。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你在中间照看几年，也算给这份长久出了力",
+   "why": "和 up.self「你也把自己看成中间的一环，接过来，再递下去」同义。正位「接过来传下去」还有 future、advice、mind、gain、gravity、calling，共八段。",
+   "fix": "self 只写归属和位置，中间一环留给 spirit；gain 或 future 换一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "新来的人也能很快找到椅子坐下",
+   "why": "和 up.resources「来了客人，添得出椅子和碗筷」同一画面；正位桌椅还见于 support、bond、conflict、body、joy。",
+   "fix": "换掉一处椅子，桌椅整体减两三处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "饭桌上也许会安静一阵",
+   "why": "和 rev.future「先把账目摊开，气氛也许会紧一阵」同一情形。",
+   "fix": "future 或 cost 换一种后果。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "把别人交到你手上的习惯和责任写下来，只挑一条最不合身的，这个月先不照着做",
+   "why": "责任里可能有照顾人、还钱这类停不得的，一停一个月会出事。",
+   "fix": "只写习惯和老规矩，去掉「责任」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你也不太愿意让它断在自己手里",
+   "why": "默认用户有家、有东西要接，年节加上「断在自己手里」，对和家里疏远或刚失去亲人的人是压力。",
+   "fix": "留归属感，去掉「断在自己手里」，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你习惯了背后有靠，所以起步时并不慌",
+   "why": "替用户写了一段来历，白手起步的人读着不对。",
+   "fix": "改写事情本身的依托，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你嘴上说不在意自己那一份",
+   "why": "直接断言用户口是心非；正在处理亲人遗物的人读来像被说惦记东西。",
+   "fix": "「也许」提到句首，语气再轻一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "圈子里讲辈分、讲资历，新想法要等很久才轮到",
+   "why": "群体这一格要留余地，这里当成用户圈子的事实。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "知道它在，就不容易被它牵着去挑人",
+   "why": "收在一句道理上，有点说教。",
+   "fix": "停在「这点心思很常见」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你走得犹豫，因为上面写的像是别人的志愿",
+   "why": "前面说的是一条路，后面忽然成了一张填志愿的表，比喻接不上。",
+   "fix": "路和表只留一个。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "非到不可的饭局",
+   "why": "后面说「少掉一样，也许没人发现」，和「非到不可」矛盾；签字也不是能悄悄少掉的。英文同样矛盾。",
+   "fix": "换成可去可不去的例子，如凑人数的饭局。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "换你坐久了，大概也会不敢乱动",
+   "why": "「也」字等于说画里的奶蛙不敢乱动，画面只有表情平静。英文没有这层意思。",
+   "fix": "去掉「也」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一直被教着要相信的那些道理",
+   "why": "被动叠着用，翻译腔。",
+   "fix": "改成「从前别人教你信的那些道理」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "What you share has thickened slowly",
+   "why": "照「攒厚」直译，英文不这么说。",
+   "fix": "改成 What you share has built up slowly。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "it's also one shelter fewer",
+   "why": "不自然。",
+   "fix": "改成 and it also means losing some cover。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "how to share out half of the deciding as well",
+   "why": "别扭。",
+   "fix": "改成 how to share the decisions too。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "words that keep the peace and stop shortchanging you",
+   "why": "话不会亏待人，中文是不再委屈自己。",
+   "fix": "改成 a way to say it that keeps the peace without shortchanging yourself。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你从一套安稳的老规矩里受过益",
+   "why": "过去是猜测，这里写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有来往多年的人",
+   "why": "默认人人身边有多年的熟人，刚失去亲友或独自生活的人读来刺。",
+   "fix": "换成走熟的门路。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "熟人的信任",
+   "why": "同上，默认背后有可靠的人；「一张桌子」也属于桌椅重复。",
+   "fix": "先写办法和章程，人只用「或许」带到。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这份关系已经连着不少别的东西",
+   "why": "把两个人的状态写成事实；「常坐的饭桌」也属于桌椅重复。",
+   "fix": "加「在你看来」，换掉饭桌。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都看重长远",
+   "why": "替对方下断语。",
+   "fix": "改「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你也就学会了先看一圈脸色再开口",
+   "why": "过去是猜测，这里写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "两个人之间站进了太多旁人",
+   "why": "把关系里的情形写成事实。",
+   "fix": "改成你的感觉。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "根基里埋着一处没讲清的地方",
+   "why": "又是「起头没弄好，后来都歪了」的骨架，和很多牌的逆位起源雷同，也没留余地。",
+   "fix": "换成接手时别人已经定好大半。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "想守着这里的你，和想离开看看的你",
+   "why": "「X 的你和 Y 的你」骨架，各牌自性扎堆。",
+   "fix": "保留石板路，不再拆成两个你。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

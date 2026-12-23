@@ -1,0 +1,88 @@
+{
+ "id": "major_20",
+ "name": {
+  "zh": "审判",
+  "en": "JUDGEMENT"
+ },
+ "keywords": {
+  "zh": [
+   "觉醒",
+   "呼唤",
+   "重生"
+  ],
+  "en": [
+   "Awakening",
+   "Calling",
+   "Renewal"
+  ]
+ },
+ "upright": {
+  "zh": "号角响起，是觉醒与清算的时刻。回应内心的召唤。",
+  "en": "The trumpet sounds — a time of awakening and reckoning. Answer the call within."
+ },
+ "reversed": {
+  "zh": "自我批判过重，或忽视了召唤。原谅过去，才能重生。",
+  "en": "Too much self-judgment, or ignoring the call. Forgive the past in order to be reborn."
+ },
+ "advice": {
+  "upright": {
+   "zh": "听见那声号角的时候，就站起来吧。",
+   "en": "When you hear the trumpet, stand up."
+  },
+  "reversed": {
+   "zh": "原谅过去的自己，那时候已经尽力了。",
+   "en": "Forgive your past self — you did your best back then."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "旧事重提、旧人重逢，或者终于想清楚自己要什么。给彼此一次重新开始的机会。",
+   "work": "迎来评估、复盘或转折点。回应内心的召唤，做出关键决定。"
+  },
+  "reversed": {
+   "love": "放不下过去的错，对自己或对方太苛刻。",
+   "work": "犹豫不决、错过时机，或者过度地自我批评。"
+  }
+ },
+ "picture": {
+  "zh": "奶蛙背着黑白相间的羽翼、头后有金色放射光环，站在发光的云台上吹响金色号角，号角下挂着红十字白旗；云下的石棺纷纷打开，半透明的光灵顺着光束升起，周围开满白百合。",
+  "en": "With black-and-white feathered wings and a golden radiant halo, Naiwa stands on a glowing cloud blowing a golden trumpet hung with a white banner bearing a red cross; below, stone sarcophagi open and translucent spirits of light rise along the beams among white lilies."
+ },
+ "symbols_zh": [
+  "吹响一支金色号角",
+  "号角下挂着一面红十字白旗",
+  "刻十字的哥特石棺盖子掀开，里面透出光",
+  "半透明的人形光灵顺着光束升起",
+  "两侧翅膀都是白色上层、黑色下层的羽毛",
+  "脚下发光的云台，向下洒出光束",
+  "头后一圈金色放射光环",
+  "四周开满白百合",
+  "雪山、瀑布、哥特拱廊废墟和山顶城堡"
+ ],
+ "light": {
+  "zh": [
+   "反思",
+   "更新"
+  ],
+  "en": [
+   "Reflection",
+   "Renewal"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "自责",
+   "自我否定"
+  ],
+  "en": [
+   "Self-blame",
+   "Self-negation"
+  ]
+ },
+ "states": {
+  "lack": "很少回头看自己走过的路，同样的模式一再出现，却没有停下来认出它。",
+  "balance": "听见内在的召唤，诚实地回看过去，把经历重新理解，再站起来往前走。",
+  "excess": "反思变成反复清算，每件旧事都拿出来再审一遍，只剩下对自己的指责。",
+  "blocked": "已经听见召唤，却被旧身份或他人的期待压住，站不起来去回应。"
+ }
+}

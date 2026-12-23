@@ -1,0 +1,311 @@
+{
+ "card": "major_21",
+ "up": {
+  "message": {
+   "zh": "当初难住你的问题，现在你能讲给别人听了；从前要问人的路，如今也有人来问你。这一圈走到了哪里，这样的小事比日历说得清楚。",
+   "en": "A problem that once stumped you is one you can now explain to others, and people ask you the way where you used to ask them. Small things like these show how far around you've come more clearly than any calendar."
+  },
+  "past": {
+   "zh": "你大概有过一次真正的完成，东西交出去，门带上，没有留尾巴。难得的是，当时你停下来看了它一眼，没有马上去赶下一件。",
+   "en": "You have probably known a real completion, with the work handed over, the door closed and no loose ends. The rare part is that you may have stopped to look at it before rushing on to the next."
+  },
+  "present": {
+   "zh": "先前零零散散学来的、做过的，眼下也许有几样派上了用场，事情正一样样归位。剩下的收尾不用赶，做到哪里算哪里。",
+   "en": "A few of the things you learned and did in bits and pieces may be proving useful now, and matters are settling into place one by one. The finishing touches needn't be rushed; do what you can, and leave the rest for another day."
+  },
+  "future": {
+   "zh": "照这个势头，分头进行的几件事可能会慢慢合到一处，让你有机会像样地收个尾。之后是歇一歇，还是再起一圈，或许到时才想得清楚。",
+   "en": "At this rate, several separate efforts may gradually come together and give you the chance of a proper finish. Whether to rest or start another round might only become clear once you're there."
+  },
+  "obstacle": {
+   "zh": "圆满也有不便的地方：看起来什么都不缺，新的东西就没处放。别人见你样样齐全，有好机会先想到旁人，觉得你多半用不上。",
+   "en": "Completeness has its drawback: nothing seems to be missing, so there's nowhere to put anything new. Everything looks finished from outside, so people offer the next good chance to someone else, assuming you'd have no use for it."
+  },
+  "advice": {
+   "zh": "给刚完成的事留个记号：拍张照，写上日期，还有帮过忙的人的名字，放到一个找得到的地方。留好了，再去开新的头。",
+   "en": "Mark what you've just finished: take a photo, write down the date and the names of those who helped, and keep it where you can find it. Start the next thing after that."
+  },
+  "support": {
+   "zh": "你有把一件事从头做到尾的经验，知道中段会乏，也知道怎么收口。这一路认识的人、练熟的手艺，现在都可以叫来帮忙。",
+   "en": "You know what it is to see something through: how the middle drags, and how to tie off the end. The people you met and the skills you practised along the way can all be called on now."
+  },
+  "hidden": {
+   "zh": "几样看似不相干的经历，可能一直在往同一处凑。你以为自己只是东学一点、西做一点，也许退远一步，就能看出它们围成的形状。",
+   "en": "A few experiences that seem unrelated may have been gathering towards the same place all along. You think you've just dabbled here and there, but from a step further back a shape might show."
+  },
+  "conscious": {
+   "zh": "你想把走过的这几段连成一个整体，拿得出手，也讲得明白。做成的这些，你愿意大大方方认下来，还想跟一起走过来的人好好庆祝一回。",
+   "en": "You want to join the stretches behind you into one whole that you can show and explain. You're ready to own what you've accomplished, and you'd like a proper celebration with the people who came through it with you."
+  },
+  "self": {
+   "zh": "你现在的心境，有点像浮在花环中央，不必踩住什么，也不用再证明什么。「接下来打算做什么」这种话，你想晚一点再听，先把这份「齐了」好好待够。",
+   "en": "Your state of mind is a little like floating at the centre of the wreath, with no need to brace yourself or prove a thing. “So what's next” can wait; you'd like to stay in this fullness as long as you please."
+  },
+  "other": {
+   "zh": "在你看来，对方见过些世面，待人处事自有章法，不急着要谁来补上什么。和这样的人说话，你觉得踏实，自己也跟着从容起来。",
+   "en": "To you, this person seems to have seen something of life, with their own way of handling things and no rush for anyone to fill a gap. Talking with them feels solid, and you grow calmer too."
+  },
+  "bond": {
+   "zh": "在你看来，你们已经走完了从生疏到熟悉的一整圈，各自的长处和毛病，彼此都看得见了。现在适合认真聊一聊，各自对往后是怎么想的，不一样也可以说。",
+   "en": "As you see it, you've gone the full round from strangers to people who know each other well, strengths and faults both in plain view. It's a good time to talk about what each of you wants next, including where you differ."
+  },
+  "environment": {
+   "zh": "你周围的条件可能正一点点凑齐，像花环外那四枚徽章，各在一角，谁也不挤谁。哪一摊要是有人接得住，就放心交出去，自己专心收尾。",
+   "en": "The conditions around you may be coming together bit by bit, like the four medallions outside the wreath, one to a corner and none crowding another. If there's a part someone else can take, hand it over and concentrate on finishing."
+  },
+  "hopes": {
+   "zh": "手上那件东西只差最后一笔，你反而停住了。你盼着看它做好，也有点舍不得：真做好了，那些每天为它忙碌的日子也就跟着散了。",
+   "en": "The piece you've been making needs one last stroke, and your hand stops. You long to see it done, and you're a little reluctant too: once it is, the days you spent working on it are over as well."
+  },
+  "option": {
+   "zh": "前面学过的、攒下的，可能在这里都派得上用场。最初那几天也许圆满得有点不真实，再往后，难的倒是想一想接下来还盼什么。",
+   "en": "Everything you've learned and saved up may turn out to be of use here. The first few days might feel almost too complete to be real; after that, the harder part could be deciding what to look forward to next."
+  },
+  "factor": {
+   "zh": "分一分，哪些事是真的做完了，哪些只做了一半。没了结的那部分，不管往哪边走都会跟着你，应当一起算进去。",
+   "en": "Sort out which things are truly done and which are only half done. The unfinished part comes along with you whichever way you go, so it belongs in the calculation."
+  },
+  "gain": {
+   "zh": "从头做到尾的东西，谁手里都不多，你也许会添上一件。画里的花环是合拢的一圈，你或许同样能指着某处说：这里接上了。",
+   "en": "Nobody has many things they carried from the very beginning to the very end, and you might add one to yours. The wreath in the card is a closed ring; you too could point to a spot and say, this is where it joined up."
+  },
+  "cost": {
+   "zh": "想把一件事做圆，就得让别的事先等着。收尾花掉的时间可能比预想的多，几条看着很有意思的岔路，也只好说声下次。",
+   "en": "To bring one thing full circle, you'd have to let others wait. Finishing may take longer than you expect, and a few interesting side roads would have to be told “next time.”"
+  },
+  "common": {
+   "zh": "要把你们之间的东西列出来，也许能写满一页：去过的地方，收拾过的烂摊子，各自改掉的一两个毛病。少了哪一样，都不太像你们。",
+   "en": "A list of what lies between you might fill a page: places you've been, messes you've cleared up, a fault or two that each has dropped. Take any one of them away and it wouldn't be quite the two of you."
+  },
+  "conflict": {
+   "zh": "两套成熟的做法碰到一块儿，谁也不用谁来教，也就都不好意思开口。看着对方绕了远路，忍着没说，忍到最后的那声叹气，比直接指出来还重。",
+   "en": "Two well-practised ways of doing things meet, and since neither of you needs teaching, neither likes to speak up. You watch the other take the long way round and say nothing, and the sigh at the end weighs more than a plain remark."
+  },
+  "communication": {
+   "zh": "把前因后果连起来讲，让人先看见全貌，再听细节。换成别人讲的时候，也先把整段听完，别只抓住其中一句。",
+   "en": "Connect the causes and effects when you explain, so people see the whole before the details. When someone else is talking, hear the entire account too, and don't seize on a single line of it."
+  },
+  "body": {
+   "zh": "吃饭、睡觉、活动，几样要是能合上拍子，人会省力不少，像几件乐器奏到了一处。忙完一个大段落，也该给身体放个真正的假，哪怕只是睡到自然醒。",
+   "en": "When eating, sleeping and moving find the same beat, like instruments playing together, everything takes less effort. After a big stretch of work your body deserves a real holiday too, even if that's one morning without an alarm."
+  },
+  "mind": {
+   "zh": "以前各管各的几个念头，现在能放进同一张图里看了。想到一件事，你会顺手想到它和另外几件怎么接，看得比平时远，也不觉得乱。",
+   "en": "Ideas that used to keep to themselves now fit into one picture. When you think of one thing you also see how it joins up with the others, and you're looking further ahead than usual without feeling muddled."
+  },
+  "spirit": {
+   "zh": "你看重的是各样东西都有自己的位置，又能连成一气。听一首长曲子绕回最初的旋律时，你会觉得，自己也是其中的一个音。",
+   "en": "What matters to you is that each thing has its place and all of it connects. When a long piece of music circles back to its opening melody, you feel you're one of the notes."
+  },
+  "persona": {
+   "zh": "和你见一面，总觉得有头有尾。开场时谁随口提了一句什么，你都记得，临走前会把它接回来，像给丝带打上一个结。",
+   "en": "An hour with you feels like it has a beginning and an end. You remember what someone let drop at the start and bring it back before you leave, like tying the ribbon in a bow."
+  },
+  "shadow": {
+   "zh": "样样都能应付的样子，你做得很好，好到没人想起来问一句闷不闷。什么都齐了以后，心里也许偶尔会冒出一句「就这些啊」。",
+   "en": "You're so good at looking as if you can handle everything that nobody thinks to ask whether you're bored. With it all in place, a small voice may now and then say, “so that's all of it.”"
+  },
+  "whole": {
+   "zh": "走完这一圈，你带回来的不只是成绩：有几个朋友，一点脾气，还有几样说不清为什么留着的小东西。它们和你一起站在花环中间。",
+   "en": "You've come round the circle with more than results: a few friends, a bit of a temper, and some small things you can't explain keeping. They all stand inside the wreath with you."
+  },
+  "origin": {
+   "zh": "也许是上一圈走完之后，你歇了歇，又想往外再走一点。带着靠得住的经验出发，推着你的多半是好奇：同样的本事，换个地方还灵不灵。",
+   "en": "Perhaps you had finished one round, rested, and then wanted to go a little further out. You began with experience you could rely on, and what moved you was probably curiosity about whether the same skills would work elsewhere."
+  },
+  "disturbance": {
+   "zh": "事情圆满的时候，也许有人随口问起接下来做什么。你答了一句「先歇歇」，那个问题却留了下来，像门缝底下透进来的一点风。",
+   "en": "Just when everything had come together, someone may have asked in passing what you'd do next. You said you'd rest first, but the question stayed, like a slight draught from under the door."
+  },
+  "gravity": {
+   "zh": "学一样东西，你总想看看它还通向哪里，于是绕路成了常事。绕来绕去也不觉得散，像是每一段都在给同一张图添上一小块。",
+   "en": "Whatever you learn, you want to see where else it leads, so detours are normal for you. They never feel scattered; each one seems to add a small piece to the same map."
+  },
+  "resources": {
+   "zh": "你手里的东西已经配成了套：几样本领，几件用惯的工具，一些自己摸出来的门道。单看哪样都不稀奇，你看重的，正是它们合在一起时的那份够用。",
+   "en": "What you have now makes a set: a few abilities, some well-worn tools, tricks you worked out for yourself. None is remarkable alone, and what you value is that together they are enough."
+  },
+  "roots": {
+   "zh": "对你来说，家不一定只有一处。住惯的房间，常坐的那家店，一个说得上话的人，有其中一两样，就能当根基，走到哪里都接得上。",
+   "en": "For you, home needn't be a single spot. A room you're used to, the café where you always sit, someone you can talk to: one or two of these are ground enough, and you can pick it up anywhere."
+  },
+  "joy": {
+   "zh": "你喜欢把一件作品真正做完：故事写到最后一行，曲子弹到结尾，毛衣收了针。拿给喜欢的人看，是这份乐趣的后半截。",
+   "en": "You love truly finishing a piece: the story's last line, the closing bars, the final stitch of a sweater. Showing it to someone you like is the second half of the pleasure."
+  },
+  "daily": {
+   "zh": "日常的几摊事各就各位，哪天做什么，你已经不用多想。做饭时临时少了一样料，你换个做法照样能开饭，一天的次序也不会乱。",
+   "en": "Your routine tasks have all settled into place, and you hardly need to think about what happens on which day. If an ingredient turns out to be missing, you cook the meal another way, and the day keeps its order."
+  },
+  "shared": {
+   "zh": "两个人的东西可能慢慢并成了一份，书混在一个架子上，习惯也互相传染。分不清是谁的，有时很甜，有时也想留一个自己的小抽屉。",
+   "en": "Your belongings may be slowly merging, books mixed on one shelf and habits catching from one to the other. Not knowing whose is whose can be sweet, and at times you still want one small drawer to yourself."
+  },
+  "horizons": {
+   "zh": "你想亲眼看看更大的地方，弄懂不同的道理怎样讲到一处去。一张地图，一门外语，一趟要倒几次车的远行，都很合你现在的胃口。",
+   "en": "You want to see more of the world firsthand and work out how different ideas can meet. A map, a new language, a long trip with several changes of train: all of it is to your taste right now."
+  },
+  "calling": {
+   "zh": "你做的事到了可以盖个章的阶段，拿得出成品，也说得清来路。下一步想成为什么样的人，可以站在这份成果上慢慢挑。",
+   "en": "Your work has reached a stage where it can be stamped complete: there's a product to show and a history you can explain. You can stand on that and take your time choosing who you'd like to become next."
+  },
+  "community": {
+   "zh": "你认识的人不论多少，大概来自不同的地方，平日互不相干。你对以后的愿望也是这个样子：桌子够长，谁来都添得下一把椅子。",
+   "en": "The people you know, however many or few, probably come from different places and have little to do with each other. That's how you'd like the future too: a long table with room for another chair."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "越是只剩个尾巴的活，越容易被看成已经做完。待办里那件「就差一点」的事，躺了多久，值得看一眼。",
+   "en": "The less there is left of a job, the easier it is to mistake it for finished. That “almost done” item on your list deserves a glance, if only to see how long it has been lying there."
+  },
+  "past": {
+   "zh": "日子曾经被你排得严丝合缝，每样东西都有固定的位置。偏有一两样怎么也放不进去，当时你也许怪它们不听话，没想过可能是格子画得小了。",
+   "en": "You once had your days fitted tightly together, everything in its fixed place. One or two things refused to go in, and you may have blamed them, without considering that the squares were drawn too small."
+  },
+  "present": {
+   "zh": "事情悬在半空，庆祝嫌早，另起一头又放不开手。日子有点不上不下，旁人问起近况，你得想一想才知道怎么答。",
+   "en": "Things are up in the air: too early to celebrate, and hard to let go of for something new. Life feels neither here nor there, and when someone asks how it's going, you have to think before you can answer."
+  },
+  "future": {
+   "zh": "缺的那样条件，可能要等一阵才到，也可能换个样子出现。你若肯留一点活动的余地，到时候接起来，或许会顺手些。",
+   "en": "The condition you're missing may take a while to arrive, or it may turn up in a different form. If you leave yourself some room to adjust, fitting it in could be easier."
+  },
+  "obstacle": {
+   "zh": "最后那一点活儿格外难找人帮忙：大的部分都做完了，剩下的零碎只有你知道在哪里。热闹的人已经散去，你对着一张很短的单子，反而提不起劲。",
+   "en": "The last bit is oddly hard to get help with: the big parts are done, and only you know where the loose ends are. The crowd has gone home, and you face a very short list with surprisingly little drive."
+  },
+  "advice": {
+   "zh": "把剩下的步骤全写出来，圈出真正不能省的那一步，给它留一个不受打扰的下午。没圈到的，这次就先不做。",
+   "en": "Write out every remaining step, circle the one that truly can't be skipped, and give it an undisturbed afternoon. Whatever isn't circled can go undone this time."
+  },
+  "support": {
+   "zh": "你手上的几块各自都做得扎实，拆开来也照样能用。哪怕暂时拼不成一整幅，先拿出其中一块，也帮得上眼前的忙。",
+   "en": "Each of the pieces you have is soundly made and works on its own. Even if they don't form a full picture yet, you can take out one of them and it will help with what's in front of you."
+  },
+  "hidden": {
+   "zh": "迟迟不收尾，也许是因为有点怕那之后的空白。只要还差一点，你就有事可忙，也不用回答接下来要做什么。",
+   "en": "You may be slow to finish because the blank afterwards is a little frightening. As long as something is still missing, you have work to do and needn't say what comes next."
+  },
+  "conscious": {
+   "zh": "这件活的清单只剩最后两三行，你想把它们一一划掉，好好收工。你盼的是收工以后，一直被它占着的那块心思能空出来。",
+   "en": "Only two or three lines are left on the list for this job, and you want to cross them off and finish up properly. What you're looking forward to is getting back the corner of your mind it has been occupying."
+  },
+  "self": {
+   "zh": "画里四个角都有徽章，你看自己的时候，却总觉得空着一角。你需要有人陪你往后退一步，把已经齐了的那几处也看进去。",
+   "en": "All four corners of the card have their medallions, yet when you look at yourself, one corner always seems empty. You need someone to step back with you and take in the parts that are already there."
+  },
+  "other": {
+   "zh": "在你看来，对方离「说定」总差一步：话到了，人也到了，最后那句却停着。像一幅只空着一角的拼图，越是快好了，你越忍不住去看那个空。",
+   "en": "To you, this person is always one step short of settling it: the words are there, they're there, and the last sentence hangs. It's like a puzzle with one corner empty, and the nearer it is to done, the more you look at the gap."
+  },
+  "bond": {
+   "zh": "你们各有各的安排，凑到一处的时间零零碎碎。你觉得彼此都不缺什么，只是那些好的片段散在各处，还没有连成一件共同的事。",
+   "en": "You each have your own arrangements, and the time you get together comes in scraps. As you see it, neither of you lacks anything, but the good moments lie scattered and haven't yet joined into something shared."
+  },
+  "environment": {
+   "zh": "事情卡在别人手里的那一环：一个签字，一份回复，一个还没定的日期。你这边准备好了，周围的步子还没跟上，急也急不来。",
+   "en": "It's stuck at a link that's in other people's hands: a signature, a reply, a date not yet fixed. You're ready on your side, the rest hasn't caught up, and hurrying doesn't help."
+  },
+  "hopes": {
+   "zh": "你反复检查那件快做好的东西，找到一处毛病就松一口气，又能多留它几天。你想把它漂漂亮亮地交出去，也怕交出去以后，人家觉得不过如此。",
+   "en": "You keep checking the nearly finished thing, and finding a flaw is a relief, since you can keep it a few more days. You want to hand it over in splendid shape, and you dread hearing that it's merely fine."
+  },
+  "option": {
+   "zh": "手头的事大体能用，就缺那么一块，别人多半看不出来，你心里却清楚在哪儿。和一个没画完的圆相处，也许会慢慢习惯，也许会总想着它。",
+   "en": "Things would mostly work, with one piece missing that others may never notice and you could point to at once. You might grow used to living with an unfinished circle, or you might keep thinking about it."
+  },
+  "factor": {
+   "zh": "有些缺口补得上，有些补不上，还有些不补也照样能用。眼前这件事缺的那一块属于哪一种，会影响你对它的估量。",
+   "en": "Some gaps can be filled, some can't, and some do no harm if left. Which kind you're facing here makes a difference to how you weigh the whole matter."
+  },
+  "gain": {
+   "zh": "留着一个缺口的东西，也可能先用起来，而且比想的好用。往里添一枝、换一枝都方便，这份余地，封死了的圆也许给不了。",
+   "en": "Something with a gap in it might still be put to use, and work better than you'd expect. It could be easy to add a sprig or swap one out, a looseness that a sealed circle may not allow."
+  },
+  "cost": {
+   "zh": "为了保住整齐的样子，你可能要推掉一些临时冒出来的好事。样样照原定的来，日子会很稳，过久了也许有点闷。",
+   "en": "To keep things neat, you may have to turn down some good things that come up unplanned. With everything going by the original scheme, life could be steady and, after a while, somewhat airless."
+  },
+  "common": {
+   "zh": "有一件事，你们也许一起做到了九成，剩下那一点，两个人都知道是什么。一提起来就笑，一笑完又往后推，这「还差一口气」也算是两个人的。",
+   "en": "There may be something you've brought nine-tenths of the way together, and you both know what the last bit is. Mention it and you laugh, and after laughing you put it off again; that “nearly there” belongs to you both."
+  },
+  "conflict": {
+   "zh": "只差一点就完成的事，最容易起争执。你觉得已经算好了，那边又翻出一截没收的尾巴；「差不多了」和「还差一点」，说的其实是同一个进度。",
+   "en": "Things that are almost finished cause the most argument. You count it as done, and then a loose end gets pointed out; “nearly there” and “not quite there” are describing exactly the same progress."
+  },
+  "communication": {
+   "zh": "谈到最后，常停在一句「差不多就这样吧」，两个人理解的却不是同一件事。缺的往往只是末尾那句：谁来做，做到哪里算完。",
+   "en": "Talks tend to end at “that's about it, then,” with each of you understanding something different. What's missing is usually just the last line: who does it, and what counts as done."
+  },
+  "body": {
+   "zh": "你的精力被切成了小块，吃饭时看消息，休息时想着活儿，哪一段都不完整。身体想要的是整块的东西，比如一个从头睡到尾的觉。",
+   "en": "Your stamina has been cut into small pieces: messages over meals, work on your mind during breaks, no stretch of it whole. What your body wants comes in one piece, such as a night slept straight through."
+  },
+  "mind": {
+   "zh": "有个没收完的尾老挂在你脑子里，做别的事时也会想起来，像出门以后疑心炉子没关。它是大是小先不论，你只是还没等到一个能放心的答复。",
+   "en": "One loose end keeps hanging in your mind and surfaces while you're doing other things, like wondering on the road whether the stove is off. Whether it's large or small, you simply haven't had an answer that lets you rest easy."
+  },
+  "spirit": {
+   "zh": "你总觉得要等某样东西到位，日子才算真正开始。那些被你当作过渡的下午里，也许已经有让你觉得值得的事了。",
+   "en": "You keep feeling that life can properly begin only once a certain thing is in place. In the afternoons you count as merely in-between, there may already be something worthwhile."
+  },
+  "persona": {
+   "zh": "你会做的事不少，介绍自己时却东一块西一块。新的事情你开得很起劲，别人记住的也许只是其中一两片，还拼不出你的全貌。",
+   "en": "You can do quite a few things, but when you introduce yourself it comes out in pieces. You launch new projects with gusto, and people may remember one or two fragments without being able to put together the whole of you."
+  },
+  "shadow": {
+   "zh": "有几件事，你可能早就不想做了，却一直挂在那里不肯划掉。说一声「算了」也许有点难为情，但那不等于你做什么都半途而废。",
+   "en": "There are things you may have stopped wanting to do long ago, yet they stay on the list and you won't cross them off. Calling them off might be a little embarrassing, but it doesn't make you someone who never finishes."
+  },
+  "whole": {
+   "zh": "画里的花环用月桂叶编成，也编进了黑玫瑰，丝带的结就露在外面。你也差不多，有编得密的地方，也有看得见接头的地方，绕下来仍是一整圈。",
+   "en": "The wreath in the card is woven of laurel with black roses worked in, and the ribbon's knot is plain to see. You're much the same, tightly woven in places, with the join showing in others, and still one full circle."
+  },
+  "origin": {
+   "zh": "当初的设想也许太完整了，连最后一步是什么样都画好了。后来每遇到一点出入，就容易觉得是走偏了，那张图可能本来只够用来起个头。",
+   "en": "The first plan may have been too complete, drawn right down to the final step. Any small deviation since could easily feel like going off course, when that drawing was perhaps only ever good enough to begin with."
+  },
+  "disturbance": {
+   "zh": "可能就差一个签名、一份回执，偏偏卡在这里。那句「做完了」已经到了嘴边，又咽了回去，东西还摊在桌上，收也不是，不收也不是。",
+   "en": "Perhaps it came down to one signature or one receipt, and that's exactly where it stuck. “It's done” was on the tip of your tongue and had to be swallowed, and everything is still spread over the table, neither finished nor put away."
+  },
+  "gravity": {
+   "zh": "有个缺口在拉着你，做着别的也会分神去想它。你也许不知道怎么跟人提起。鞋里的一粒沙都能改变走路的样子，何况是它。",
+   "en": "A gap keeps pulling at you, and your attention drifts to it while you do other things. You may not know how to bring it up with anyone. Even a grain of sand in a shoe changes the way you walk, and this is more than that."
+  },
+  "resources": {
+   "zh": "你手上有好几套不齐的东西：差一本的丛书，少了盖子的壶，买了一半的工具。总想着配全，配全了有没有用处，倒很少去算。",
+   "en": "You own several incomplete sets: a series missing one volume, a pot without its lid, half a kit of tools. You keep meaning to complete them, and rarely work out whether you'd use them if you did."
+  },
+  "roots": {
+   "zh": "说到家，你也许总觉得还差一点才算数：差一次长谈，差一间像样的屋子，差某个人点头。哪些是真的缺，哪些可以不等，分开来想，心里会清楚些。",
+   "en": "When it comes to home, you may always feel it's one step short of counting: a long talk not had, a decent room, somebody's approval. Which of these you truly lack and which you needn't wait for may be clearer if you take them separately."
+  },
+  "joy": {
+   "zh": "对喜欢的事你也追求完满，画要挑不出错，约会要样样合意。其实让人笑出来的，常常是走了样的那一笔，留着它就好。",
+   "en": "Even with things you love you're after perfection: a drawing without a fault, a date where everything goes right. What makes people laugh is often the line that went astray, so let it stay."
+  },
+  "daily": {
+   "zh": "开了头的小事越积越多：叠到一半的衣服，理到一半的抽屉，看到一半的书。先挑最小的一件做到底，屋里会清爽一些。",
+   "en": "Small things you've started keep piling up: laundry half folded, a drawer half sorted, a book half read. Pick the smallest and take it all the way, and the room gets a little clearer."
+  },
+  "shared": {
+   "zh": "有些共同的事停在最后一步：一本没贴完的相册，一间只差窗帘的屋子。一直留着没做，也许是舍不得这段一起忙的日子结束。",
+   "en": "Some shared things stop at the last step: an album not quite filled, a room that only lacks curtains. Leaving them so may be a way of not wanting the time of working on them together to end."
+  },
+  "horizons": {
+   "zh": "你对世界已经有一套说得通的解释，新的见闻都往里面塞，塞不进去的就当作例外。去学一样完全外行的东西，也许能让这个圈开个口。",
+   "en": "You already have an explanation of the world that hangs together, so you fit each new thing into it and call the rest exceptions. Learning something you know nothing about might open a gap in that circle."
+  },
+  "calling": {
+   "zh": "原来那个位置，你做得很圆熟，样样拿得出手。想走到新的地方，就得先当一阵生手，让人看见还没拼好的样子，这一步最难迈。",
+   "en": "You're thoroughly polished in the place you've held, with everything fit to show. Getting somewhere new means being a beginner for a while and letting people see you not yet put together, and that's the hardest step to take."
+  },
+  "community": {
+   "zh": "你可能在几个圈子里都只站了半只脚，熟到能打招呼，还没熟到能开口求助。你想要完整的归属，也许可以先在其中一处把椅子坐热。",
+   "en": "You may have half a foot in several circles, familiar enough to say hello and not enough to ask for help. You'd like to belong fully somewhere, and might begin by keeping one seat warm."
+  }
+ }
+}

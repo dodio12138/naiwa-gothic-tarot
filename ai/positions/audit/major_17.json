@@ -1,0 +1,177 @@
+{
+ "card": "major_17",
+ "read": 76,
+ "verdict": "画面全部对得上，语气温和，英文总体自然。正位的毛病是把好转当成事实告诉人（最难的已经过去、身体正在养回来），还有近一半段落都在讲「一个很远的愿望」；逆位更稳，但「怕失望所以少盼」说得太多。",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "最难熬的那段已经在身后了",
+   "why": "断言最坏的已经过去。正在丧亲、失恋、生病的人未必如此，等于替人保证；「当时撑着你的是……」又替用户编了心路。英文 The hardest stretch is behind you 同样是断言。",
+   "fix": "写成状态并留余地：「有过一段不容易的日子，也许是一点很淡的盼头陪着你」，不说难关过完了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "你的精神正一点点养回来，早上醒得痛快些了，走路也不总想着坐下",
+   "why": "断言身体在好转，细节像病后恢复的描述。正在生病或照顾病人的读者会被说错，也碰到「不谈疾病、症状」的边。英文同。",
+   "fix": "不判断体力升降，只写适合的节奏，如早些睡、傍晚看看天色。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你正在缓过来，胃口、兴致、想联系人的念头，一样一样回来了",
+   "why": "同样把恢复当事实，还点到胃口；没缓过来的人会觉得自己不对劲。和 up.body 也说的是同一件事。",
+   "fix": "改成「也许有一两样东西先回来了」，不列胃口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有个很远的目标在轻轻牵着你",
+   "why": "「远处的愿望、长远的事」撑了十几段：message（看远处）、future（搁久的愿望）、obstacle（远景）、advice（很远的愿望）、support（朝向）、conscious（长远的事）、environment（长远的打算）、option（慢事）、factor（五个春天）、common（总有一天要去）、conflict（看远处）、mind（想得远）、gravity、daily（长远的事）、calling（长一点的方向）、community（对以后的想象），远超八段。",
+   "fix": "这一层留六到八段，其余分给安静补给、重新有灵感、愿意给也愿意受照顾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每天固定给一件长远的事浇一点水，二十分钟就行",
+   "why": "和 up.advice「给那个很远的愿望找一件十分钟能做完的小事……接下来几天照做」是同一条建议，只换了分钟数。",
+   "fix": "daily 改写工作日常的样子，不再给每日小任务。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你嘴上说已经不指望了",
+   "why": "「嘴上说不要，其实还想要」在 up.hidden、rev.message（「算了」没真算了）、rev.hidden（「反正不行」是在保护愿望）三段重复，正逆位 hidden 撞意思；而且「已经不指望」更像逆位。首句没有余地。",
+   "fix": "正位 hidden 改写没察觉到的恢复或灵感来源，首句加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有时谈理想是为了躲开眼前的一地琐事",
+   "why": "和 up.obstacle 的「理想成了不动手的好理由」同一个意思。",
+   "fix": "shadow 换一面，如不好意思承认自己也想被照顾、怕希望显得天真。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "它告诉你这件事该用多长的尺子来量",
+   "why": "比喻要读两遍，没说清「尺子长短」对应什么；英文 how long a ruler to measure with 更费解。另外「等过了五个春天」对重病的人不够体贴。",
+   "fix": "直接说：值得用长远的眼光看，还是只算眼前；时间换成「过几年」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "走得慢也不容易走散",
+   "why": "「走散」是和同伴失散，这里说的是不迷路，英文是 lose your way。",
+   "fix": "改成「走得慢也不容易走偏」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你想要的是几年后回头看仍然认账",
+   "why": "「想要的是」后面缺中心语，不成句；英文有 something。",
+   "fix": "补成「你想要一件几年后回头看仍然认账的事」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "先把这几样备齐，心里就不觉得缺什么",
+   "why": "正为钱发愁的人抽到「资源」，会觉得困难被一盏灯、一双鞋带过。英文 unlikely to feel you lack a great deal 又弱了一档，两边不一致。",
+   "fix": "去掉「不觉得缺什么」，停在看重哪几样上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也能让它重新像个有人住的地方",
+   "why": "家里刚少了一个人的读者会被直接戳中，等于说这个家现在不像有人住。英文 feel lived in again 稍轻。",
+   "fix": "改成「给家里添一点你喜欢的东西」，不评价家像不像有人住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "为了不失望，你得把期待调低，惊喜也跟着少了",
+   "why": "和 rev.past「落空之后就学会了少盼一点……也把一些本来会喜欢的东西挡在了外面」几乎同句。「怕失望所以不敢盼」还出现在 hidden、hopes、bond（不想先许没把握的愿）、conflict（不太敢盼）、persona（先声明别抱期望），共七段。",
+   "fix": "cost 换别的代价，如手生、错过一起做事的人；persona 或 bond 也换一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "会灰心的你和舍不得放弃的你，一直共用一双手",
+   "why": "正是补充口径点名的「X 的你和 Y 的你是同一个人」句式，和 up.whole（既是浇水的人，也是等水的黑玫瑰）骨架相同。末句「也是走在路上的」接近口号。",
+   "fix": "不再对举两个自己，从一个具体画面写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "落空起来越疼",
+   "why": "「落空」不能接「起来」，搭配不当。",
+   "fix": "改成「落空的时候越疼」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the more it hurts to be wrong",
+   "why": "中文是期望落空，不是判断错误；末句「这两头你都记得很清楚」漏译。",
+   "fix": "改成 the more it hurts when it falls through，并补上末句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "shouldn't be entered as one",
+   "why": "像在说记账，前面没有铺垫，读者不知道 entered 到哪里。",
+   "fix": "改成 shouldn't be treated as the same thing。",
+   "resolution": "fixed"
+  }
+ ]
+}

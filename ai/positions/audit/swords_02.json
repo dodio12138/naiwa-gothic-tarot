@@ -1,0 +1,298 @@
+{
+ "card": "swords_02",
+ "read": 76,
+ "verdict": "画面和原图对得上，正位的僵持写得具体，不少段落好认。主要问题：逆位约十三段都在说「意见和信息太多」，正逆位的关系类角色各自撞在「那件没提的事」上；past、roots、origin 有几处把用户的往事和家里写成事实。",
+ "issues": [
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些话题，大家走到门口就会自动绕开",
+   "why": "把「家里有不能提的话题」写成事实，还假设用户和几个人同住；独居的人套不进去，家里真有难处的人读来刺人。写作说明点名 roots 要留余地。英文同样。",
+   "fix": "加「也许」，或只写用户想把住处守成一个安静的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有一个早该做、却一直没做的选择",
+   "why": "没有余地地替用户编了一段往事，「早该做」带责备，后面「一翻就是一大叠」又加重一层。英文 long overdue 的意思同样。",
+   "fix": "改成「也许有一个当时没做的选择」，去掉「早该」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你曾把一件事长久地挡在外面不去看",
+   "why": "past 应写状态，这里写成了一件发生过的事，没有余地；用户没有这样的事就套不进去，有的人会觉得被指责逃避。",
+   "fix": "改成「有一阵子，你习惯把难选的事先放着」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "肯在这里吵，多少也说明信得过这个地方",
+   "why": "把家里争吵解释成信任，对在家里被吼、不敢还口的人不合适。",
+   "fix": "去掉这句解释，只写话题摊开后屋里一时不安静，需要一个能歇的角落。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "想往远处去，未必有你估计的那么险",
+   "why": "从「海很平」推到远行不险，是替用户低估风险；前句讲两种道理都没真信，后句忽然讲远行，两句接不上。",
+   "fix": "后句接着前面写，如先挑一种道理走近看看，不评风险大小。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "非此即彼的题目说不定能找到折中的写法",
+   "why": "这个位置问「选这一边能得到什么」，两张牌各占一边。这里写的是两边都不选、找折中，还提到「两边还没说完的理由」，放进抉择牌阵的 A 或 B 都别扭。",
+   "fix": "只写这一边：一段不被催的缓冲、心情平下来、少说错话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "选一个，写下日期和一句理由，然后照着它过一周",
+   "why": "一段里有停问、重看、选定、写下、照做五步，不是一条小建议；不可逆的决定也没法「照着过一周」，这个牌位在五种牌阵里都用。",
+   "fix": "只留一步，如先不再问新的人，把已知道的重看一遍。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你问了一圈，得到的建议彼此打架",
+   "why": "逆位「意见、信息、选项太多」约十三段：message、present、obstacle、advice、environment、factor、mind、joy、daily、resources、horizons、community、self。environment「人人都有建议，也人人都说为你好」和 community「每个人都拿自己的经验替你打算」几乎一样，马蹄铁和十二宫换个位置也通。",
+   "fix": "留七八段；environment 或 community 换一段，其余多写睁眼面对真相、选定以后自己担着。",
+   "resolution": "fixed",
+   "reason": "这一段和 environment 保留；改写了 message、joy、horizons、community，写睁眼看清和选定以后自己担着。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也一起熬到了不得不谈的时候",
+   "why": "和 rev.bond「一直没提的那件事，现在摆到了你们中间」同义，收尾「站在同一边」和 bond「两个人看着的，终于是同一个问题」也撞；conflict、roots、shared、disturbance 都是「藏着的事露出来」。common 还把「现在两个人都有点乱」说成对方的实情。",
+   "fix": "common 改写两人共有的东西（一起扛过的僵局、都怕选错），对方的状态加「在你看来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也让几个该谈的题目一直留着",
+   "why": "和 up.bond「那件事谁也不先提」、up.conflict「一个在等对方先开口」、up.roots「有些话题…自动绕开」、up.origin「谁也没有明说，大家就默认先这样放着」都是「有件事没人提」。",
+   "fix": "common 落在共有的克制带来的好处，conflict 写快慢或立场不同，origin 换成两边都舍不得。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "每一本书都劝你换一种活法",
+   "why": "和 up.horizons「两种道理你都读过，都觉得有几分对」同一情形，只是数目变多；swords_01 的 rev.horizons 也是「每一种刚看完时都觉得对」。",
+   "fix": "逆位改写看清之后不再信的东西，或选定一个方向去走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你花在挑选上的时间，快要超过玩的时间了",
+   "why": "和 up.joy 一样是挑不出玩哪个、先随便试一样；又和 rev.resources「比价的页面开了一排…东西还没买」同一个例子的两种写法。",
+   "fix": "逆位 joy 写选定之后放开玩，或承认某样其实已经不喜欢了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许你不太想承认，不表态有时也是一种办法",
+   "why": "正逆位 shadow 都用同一个骨架：这里「你不太想承认」，逆位「你可能不好意思承认」。",
+   "fix": "直接写那个情形，去掉「不想承认」的开场。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "有些过了某个日子就算替你答了",
+   "why": "主语是「门」，门替人作答，比喻串了，要读两遍；英文 some take your silence as an answer 主语也还是 doors。",
+   "fix": "改成「有些过了某个日子就关上了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "saying nothing can be a tactic",
+   "why": "中文是「一种办法」，tactic 带算计的意思，语气变成指责。",
+   "fix": "改成 a way of coping 或 a way out。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Knowing it yourself is weighty enough",
+   "why": "weighty enough 不自然，是「很有分量」的直译。",
+   "fix": "改成 Knowing it yourself is enough, and it counts for a lot 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "waiting for you to declare",
+   "why": "declare 这样单用没有宾语，读着像报关或宣布参选；rev.gain 的 without waiting for anyone to declare first 同样。",
+   "fix": "改成 waiting for you to take a side / for anyone to speak first。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "makes it harder to commit to paper",
+   "why": "commit to paper 是「写下来」，还缺宾语；这里想说的是难以定下来。中文「更难落笔」前面没有写字的比方，也略突然。",
+   "fix": "改成 makes it harder to commit。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也留下一两件当时没定、后来就没再提的事",
+   "why": "替用户断定留下了没定的事，没有余地。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "把两个选项写在同一张纸上",
+   "why": "和 swords_01 正位 advice 都是写在纸上再看，见 common_swords_01 第 7 条。",
+   "fix": "改成出声把两个选项各讲一遍。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "闭着眼的你，和其实什么都听得见的你",
+   "why": "「X 的你和 Y 的你」骨架，见 common_swords_01 第 2 条。",
+   "fix": "换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "两个人共有的事，卡在需要",
+   "why": "把两人共有的事断定为卡住了。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "大家信你公道",
+   "why": "把朋友的看法写成事实。",
+   "fix": "删去，前后加余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那笔账、那份打算、那件没说的事",
+   "why": "连用三个没交代过的「那」，等于替用户编事。",
+   "fix": "改成泛指，加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有一件事露了出来",
+   "why": "扰动属于猜测，首句断言。",
+   "fix": "把「也许」提到句首，不再并列两个「也许是」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "近来意见和消息都来得很密",
+   "why": "同属「意见太多」母题，每日一签还没有余地地说用户近况。",
+   "fix": "改写成睁眼看清后的第一反应。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你既想看清一切，又想有个地方可以闭上眼",
+   "why": "两个自己并排的变体，见 common_swords_01 第 2 条。",
+   "fix": "换开头，从画面写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "从前别人只觉得你安静",
+   "why": "断言别人怎么看用户。",
+   "fix": "改成「你从前给人的印象也许只是安静」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "card": "major_17",
+ "up": {
+  "message": {
+   "zh": "白天抬头看不见星，星也没有走。心里那点盼头最近若显得清楚了些，也许是周围终于安静下来了。",
+   "en": "You can't see the stars by day, though they haven't gone anywhere. If some small hope has seemed clearer lately, it may be because things around you have finally gone quiet."
+  },
+  "past": {
+   "zh": "有过一段不容易的日子，也许是一点很淡的盼头陪着你，不吵，也说不出什么道理。它没能让事情变快，只是让你每天还愿意出门。",
+   "en": "There was a stretch that wasn't easy, and perhaps a faint hope kept you company, quiet and hard to give reasons for. It didn't make anything go faster; it just left you willing to step outside each day."
+  },
+  "present": {
+   "zh": "眼下有点像风停以后的那段安静。也许有一两样东西先回来了：听歌的兴致，想给谁打个电话的念头；别的还没跟上，也不用赶。",
+   "en": "This is a little like the quiet after the wind drops. One or two things may have come back first, a taste for music, the thought of calling someone; the rest hasn't caught up, and there's no need to hurry it."
+  },
+  "future": {
+   "zh": "像这样一点点补给自己，往后也许会慢慢有余力，去碰那个搁了很久的愿望。它可能不会一下子实现，但有机会变得具体起来。",
+   "en": "If you keep replenishing yourself little by little, you may in time have strength to spare for a wish you shelved long ago. It might not come true all at once, but it could start to take a definite shape."
+  },
+  "obstacle": {
+   "zh": "那颗星太好看，你看着看着就忘了赶路。远景一天比一天完整，第一步要打的那个电话还没打，理想成了不动手的好理由。",
+   "en": "The star is so lovely that you forget to walk. The distant picture grows more complete each day while the first phone call remains unmade, and the ideal has become a good excuse for not starting."
+  },
+  "advice": {
+   "zh": "给那个很远的愿望找一件十分钟能做完的小事，做完在日历上画一颗星。接下来几天照做，别加量。",
+   "en": "Find a ten-minute task that belongs to that faraway wish, do it, and draw a star on the calendar. Repeat for the next few days without adding more."
+  },
+  "support": {
+   "zh": "天黑以后，反而看得见星星。再累，也许也还有一两样东西让你想靠近，一首曲子、一块地、一门想学的手艺，有一样，就够当个方向。",
+   "en": "Stars show once it's dark. However tired you are, there may still be one or two things you're drawn to, a tune, a patch of garden, a craft you'd like to learn, and any one of them will do for a direction."
+  },
+  "hidden": {
+   "zh": "也许有些东西正悄悄给你添水，你还没把它们当回事：一首循环了很多遍的歌，一个说话很慢的朋友。哪天忽然有了主意，来处可能就在这里。",
+   "en": "Perhaps some things have been quietly filling you up without your giving them credit: a song you've played over and over, a friend who talks slowly. If an idea turns up one day, this may be where it came from."
+  },
+  "conscious": {
+   "zh": "你心里有一件长远的事，学的东西、挤出来的时间，都在给它铺路。快慢你看得开，几年后回头看，自己仍然认账就行。",
+   "en": "You have something long-term in mind, and the things you learn and the hours you squeeze out are all laying the way for it. The pace doesn't trouble you, so long as you'd still stand by it years from now."
+  },
+  "self": {
+   "zh": "经过一番折腾，你对自己温和了一些，不再事事挑错。那些还不成形的打算，你想先慢慢养着，不用论证能不能成，也不用定出日子。",
+   "en": "After all that commotion you've grown gentler with yourself and stopped finding fault at every turn. You'd like to let your half-formed plans grow quietly for now, with no need to prove they'll work or to name a date."
+  },
+  "other": {
+   "zh": "在你眼里，对方像夜里一盏不刺眼的灯，待在旁边就让人安静下来。也留心一下，这份好里有多少是你自己把愿望放了上去。",
+   "en": "To you, this person is like a soft lamp at night, someone whose presence is calming. It's worth noticing, too, how much of that glow comes from the wishes you've placed there."
+  },
+  "bond": {
+   "zh": "相处正变得坦然，话不用包装，沉默也不尴尬。各自受过的累可以拿出来说一说，说完不必谁来解决，一起坐会儿就好。",
+   "en": "Being together is growing easy: words need no wrapping and silence isn't awkward. You can each speak of what has worn you out, and nobody has to solve it; sitting together a while is enough."
+  },
+  "environment": {
+   "zh": "周围可能有几个不催你的人，话说到一半停住也没关系。待在他们旁边，你不用时时解释自己，搁着的想法也比较容易冒出来。",
+   "en": "There may be a few people around you who don't hurry you, with whom you can stop halfway through a sentence. Near them you needn't keep explaining yourself, and ideas you'd put aside come up more easily."
+  },
+  "hopes": {
+   "zh": "你不太敢把愿望说得太大声，好像一说出口就会落空。可一直藏着，也没人能帮上忙，于是每次话到嘴边，都变成了「随便想想」。",
+   "en": "You don't dare say the wish too loudly, as if speaking might spoil it. Kept hidden, though, it's something no one can help you with, so each time it reaches your lips it turns into “oh, just a thought.”"
+  },
+  "option": {
+   "zh": "不用费心装得若无其事，话也许会变短，觉也好睡些。手上的事离成形还远，你却可能愿意每天浇它一点水，不太着急。",
+   "en": "With no need to act unconcerned, you might say things more briefly and sleep a little better. What you're working on may be far from finished, and you could be content to water it a little each day."
+  },
+  "factor": {
+   "zh": "把日子拉远一点看：过几年，你还会不会常常想起它。如果会，它可以按长远的事来掂量；如果不会，算清眼前的得失也就够了。",
+   "en": "Take a longer view: consider whether you'd still think of this often a few years from now. If so, weigh it as a long-term matter; if not, the gains and losses in front of you may be enough to go on."
+  },
+  "gain": {
+   "zh": "你也许会重新对什么东西着迷，晚上有想翻开的书，早上有想接着做的活。这种劲头不大，却可能撑得很久。",
+   "en": "You might become fascinated with something again: a book you want to open at night, work you want to pick up in the morning. It's a modest sort of drive, but it could last a long time."
+  },
+  "cost": {
+   "zh": "浇下去的水，可能很久都看不见去了哪里。你做的事也许没人问起，更快的好处从旁边经过，还得笑着说一声「不用了」。",
+   "en": "You may water for a long time without seeing where the water goes. Nobody might ask about your work, and when quicker rewards pass by, you'd have to smile and say “no, thank you.”"
+  },
+  "common": {
+   "zh": "你们都信一点不太实用的东西，比如某个地方总有一天要去，某件事慢慢做总会像样。聊起这些，两个人可以说上很久。",
+   "en": "You both believe in a few impractical things: a place you'd go someday, a project that will come right if done slowly. On such subjects the two of you can talk for hours."
+  },
+  "conflict": {
+   "zh": "风浪里顾不上计较的小事，静下来以后才一件件露头：谁少说了一句谢谢，谁那阵子口气急了点。说出来嫌小，不说又总想得起。",
+   "en": "Small things there was no time to mind in rough weather come up once it's calm: a thank-you that was missed, a tone that was too sharp. They seem too small to mention, and yet they keep coming to mind."
+  },
+  "communication": {
+   "zh": "讲你真正盼望什么，少讲一点别人哪里不够。听人谈梦想时先别算可行性，多问一句「后来呢」，话往往会更完整。",
+   "en": "Speak about what you truly hope for, and a little less about where others fall short. When someone shares a dream, hold off on feasibility and ask what comes next; people often tell you more that way."
+  },
+  "body": {
+   "zh": "你的感官可能比前阵子松软一些：晚风是凉是温，水流过手背有多快，都觉得出来。这些细小的舒服不费力气，正合适慢一点的日子。",
+   "en": "Your senses may be a little softer than they were: you can tell whether the evening wind is cool or mild, how fast water runs over your hand. Small comforts like these take no effort and suit slower days."
+  },
+  "mind": {
+   "zh": "念头之间好像有了空隙，灵感会在洗碗、走路时忽然冒出来。它们还很嫩，先让它们待着，别急着问能派什么用场。",
+   "en": "There seems to be more space between your thoughts, and ideas turn up while you wash dishes or walk. They're still tender; let them be for now, and don't rush to ask what they're good for."
+  },
+  "spirit": {
+   "zh": "画里两只壶，一只浇花，一只把水还给池塘。你觉得有意思的日子大概也是这样：照料眼前的，也把一些好处还给更大的地方。",
+   "en": "In the card one pitcher waters the roses and the other returns water to the pond. The days that feel meaningful to you are perhaps like that: tending what's near and giving something back to what is larger."
+  },
+  "persona": {
+   "zh": "说起想做的事，你不夸口，也不藏着还缺什么。这样讲话的人不多，所以常有人听到一半就接上一句：「这个正好会一点。」",
+   "en": "When you describe what you hope to do, you don't boast and you don't hide what's missing. Few people talk that way, so someone often breaks in halfway with, “Actually, I know a bit about that.”"
+  },
+  "shadow": {
+   "zh": "说到愿望，你也许总挑小的讲。大的那一个，你怕说出口会被笑，也怕说了就得去做，于是只在没人的时候抬头看它一眼。",
+   "en": "Asked what you wish for, you may always name a small thing. The big one could be laughed at, or you'd have to do it, so you only look up at it when no one is around."
+  },
+  "whole": {
+   "zh": "有盼头的人也会丢三落四，也会蹲在路边系鞋带。那颗大星周围本来就绕着一圈小的，你那些零碎的小愿望，都在同一片天上。",
+   "en": "Hopeful people lose their keys and stop to tie their shoelaces too. The great star already has a ring of small ones round it, and your odds and ends of wishes belong in the same sky."
+  },
+  "origin": {
+   "zh": "它的源头可能很远，是一句话、一本书，或者某个晚上抬头看了一会儿天。当时没想拿它做什么，它自己慢慢渗下来，等你低头，已经聚成了一小池水。",
+   "en": "Its source may lie far back: a sentence, a book, some evening when you looked up at the sky for a while. You had no use in mind for it; it seeped down by itself, and when you looked there was a small pool."
+  },
+  "disturbance": {
+   "zh": "可能是隔了很久，你又顺口说出「以后」两个字，说完自己也留意到了。前一阵你大概只算到明天，这时候目光不知不觉往远处多放了一截。",
+   "en": "Perhaps, after a long while, the words “later on” slipped out of you again, and you noticed them yourself. Lately you may have been planning only as far as tomorrow; now your eyes had moved a little further out."
+  },
+  "gravity": {
+   "zh": "牵着你的是好看的东西、安静的地方，还有让你觉得「原来可以这样」的人。这股力很轻，从不催促，你却常在拐弯时偏向它那边。",
+   "en": "What draws you is beautiful things, quiet places, and people who make you think “so it can be done like that.” The pull is light and never hurries you, yet at a turning you often lean its way."
+  },
+  "resources": {
+   "zh": "你手里也许不算宽裕，却还愿意匀一点出去，像画里那两只银壶，一只倒进池里，一只浇着玫瑰。给出去的不多，日子倒因此没那么干。",
+   "en": "You may not have a great deal, yet you're still willing to pour some out, like the two silver jugs in the card, one filling the pool, one watering the roses. It isn't much, and life feels a little less dry for it."
+  },
+  "roots": {
+   "zh": "也许有个地方，你去了话会变少，觉会变长，可能是谁家的客厅，也可能是一段河边。它没替你解决过什么，只是每回离开，你都比来的时候松一点。",
+   "en": "There may be a place where you talk less and sleep longer, someone's living room perhaps, or a stretch of riverbank. It has never solved anything for you, but each time you leave a little looser than you came."
+  },
+  "joy": {
+   "zh": "你喜欢的快乐没什么声响：躺在草地上认星座，把一首老歌唱给在意的人听。你做出来的东西也像这样，干净，不费力，叫人看了心里松快。",
+   "en": "The pleasures you like make little noise: lying on the grass naming constellations, singing an old song to someone you care about. What you make is like that too, clear and unforced, and it puts people at ease."
+  },
+  "daily": {
+   "zh": "一天里若有一小段没人打断，手上的事就顺，你也更愿意帮旁人一把。那段时间也许是清早，水刚烧开，街上还很静。",
+   "en": "When part of the day goes uninterrupted, things run smoothly and you're readier to lend others a hand. It may be early morning, with the kettle just boiled and the street still quiet."
+  },
+  "shared": {
+   "zh": "和亲近的人之间，你开始肯把软的一面露出来，也肯收下别人给的照顾。这种变化没有声响，像池塘倒映着星光。",
+   "en": "With those close to you, you're beginning to show the softer side and to accept the care you're given. The change makes no sound, like starlight reflected in the pond."
+  },
+  "horizons": {
+   "zh": "你想弄懂的东西有点大，大到一辈子未必有答案，你也不着急。去一个看得见星星的地方待一晚，对你来说就算得上远行。",
+   "en": "What you want to understand is rather large, perhaps too large for one lifetime, and you're in no hurry. A night somewhere dark enough to see the stars would count as a real trip for you."
+  },
+  "calling": {
+   "zh": "你想做的是对人有点用处的事，名气大小排在后面。现在适合定一个长一点的方向，细节留着空白，边走边填。",
+   "en": "You want to do something of some use to people, with fame further down the list. This is a good time to set a longer direction and leave the details blank, to be filled in as you go."
+  },
+  "community": {
+   "zh": "围着你的朋友也许不算多，各有各的亮法，像大星旁边那一圈小星。这回可以换你先问一句近况，听完再说自己的。",
+   "en": "The friends around you may not be many, and each shines differently, like the ring of small stars about the great one. This time you could be the one to ask how they've been, and talk about yourself afterwards."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "云把天遮住的那几天，星星看不见，却也没有变暗。你对自己的看法，也许正隔着这么一层云，先别拿它当定论。",
+   "en": "When clouds cover the sky for a few days, the stars are out of sight and no dimmer for it. Your view of yourself may be clouded over just now too, so it needn't count as the final word."
+  },
+  "past": {
+   "zh": "期待若落空过，你也许就学会了少盼一点。这个办法那时护过你，现在还用不用得着，可以慢慢看，不必急着换掉。",
+   "en": "If your hopes have fallen through before, you may have learned to hope for a little less. It looked after you then; whether you still need it is something you can find out slowly, with no rush to give it up."
+  },
+  "present": {
+   "zh": "日子照样在过，心里的灯却调得很暗，问你想要什么，一时答不上来。可手边的小事你还在做，哪怕只是给自己倒杯水，这也算没有放弃。",
+   "en": "The days go on with the inner light turned low, and if asked what you want, you can't quite say. Still, you go on doing the small things within reach, even if it's only pouring yourself a glass of water, and that counts as not giving up."
+  },
+  "future": {
+   "zh": "这阵子的灰也许还会待一会儿，然后在某个平常的下午松开一点。你若给自己留些空闲，兴趣可能会先从很小的地方回来。",
+   "en": "The greyness may linger a while, then loosen a little on some ordinary afternoon. If you leave yourself some idle time, interest could return first in a very small place."
+  },
+  "obstacle": {
+   "zh": "你拿理想的样子去量现在的进度，怎么量都差一大截。越量越没劲，越没劲越不想动，真正卡住你的是那把尺子。",
+   "en": "You measure your progress against the ideal, and it always falls far short. The more you measure the flatter you feel, and the less you want to move; it's the ruler that has you stuck."
+  },
+  "advice": {
+   "zh": "把目标先收起来一个星期，只挑一件做了会舒服的小事，每天做一次。不用记录，也不用向谁汇报进展。",
+   "en": "Put the big goal away for a week and pick one small thing that feels good to do, once a day. Don't keep a record, and don't report to anyone."
+  },
+  "support": {
+   "zh": "画里那两只壶还有水可倒，你手边也许也有从前攒下的存货：旧笔记、写了一半的稿子、一首很久没听的歌。没有新灵感时，先用它们。",
+   "en": "The pitchers in the card still have water to pour, and you too may have reserves put by: old notes, a half-written draft, a song you haven't played in years. When no new ideas come, use these first."
+  },
+  "hidden": {
+   "zh": "光也许一直在，只是你看的时辰不对，总在最累的晚上问自己还有没有盼头。同一个问题，换到上午十点，答案可能是另一个样子。",
+   "en": "The light may have been there all along, and you've been looking at the wrong hour, asking on your most tired evenings whether there's anything to hope for. At ten in the morning, the same question might get a different answer."
+  },
+  "conscious": {
+   "zh": "你在找一件让人愿意早起的事。换个环境，重列清单，能试的你在一样样试，还没有哪样点得着你，你也没打算停下不找。",
+   "en": "You're looking for something worth getting up early for. A change of scene, a fresh list: you're trying what can be tried, one thing after another. Nothing has lit you up yet, and you aren't planning to stop looking."
+  },
+  "self": {
+   "zh": "你对自己有点苛刻，好像不够亮就不配谈愿望。愿望其实可以先小下来，小到一个晴天，一碗热汤，眼下这样的分量，你才接得住。",
+   "en": "You're a little hard on yourself, as if you had no right to wishes unless you shine. Wishes can shrink for a while, down to a clear day or a bowl of hot soup; that's about the size you can hold at present."
+  },
+  "other": {
+   "zh": "你觉得对方最近黯淡了些，话里少了从前的兴致。也可能是你起初把这个人看得太高，如今只是看见了平常的样子，两种都先别当成结论。",
+   "en": "To you this person seems dimmer lately, with less of the old enthusiasm. Or you may have set them very high at first and are now seeing an ordinary self; hold both as guesses."
+  },
+  "bond": {
+   "zh": "你们不太谈以后了，话题停在这周的安排上。未必是感情淡了，也许两个人都有点累，能一起把眼前几天过稳，也是一种陪伴。",
+   "en": "You rarely talk about the future now; it stops at this week's plans. It needn't mean the feeling has faded. Perhaps you're both tired, and getting through the next few days steadily together is company too."
+  },
+  "environment": {
+   "zh": "这里好像不太谈以后，谁说起打算，话头就自己断了。你的兴致放在这样的地方，像灯放在风口，亮还是亮着，只是晃得厉害。",
+   "en": "People here don't seem to talk much about the future; someone mentions a plan and the conversation just stops. Your enthusiasm in such a place is like a lamp in a draught, still lit but flickering badly."
+  },
+  "hopes": {
+   "zh": "有人说「这次说不定可以」，你第一反应是往后缩。缩，是因为你很想信；越想信的事，落空的时候越疼，这两头你都记得很清楚。",
+   "en": "When someone says “maybe this time,” your first move is to draw back. You draw back because you badly want to believe it, and the more you want to, the more it hurts when it falls through. You remember both ends of that clearly."
+  },
+  "option": {
+   "zh": "选这一边，你可能会先进入一段比较淡的日子，没有大目标，也没有大起伏。也许有点闷，但像池边那块岩石，够你站着歇一会儿。",
+   "en": "Choosing this, you may enter a rather plain stretch, with no grand aims and no great highs or lows. It might feel a bit dull, yet like the rock by the pond it could be a place to stand and rest."
+  },
+  "factor": {
+   "zh": "分一分眼下的没兴趣，是单对这件事，还是累得对什么都提不起劲。两者看上去一样，分量差得很远，掂量时别混成一个。",
+   "en": "Consider whether it's this one thing you've lost interest in, or whether you're too tired to be interested in anything. The two look alike but weigh very differently, and shouldn't be treated as the same."
+  },
+  "gain": {
+   "zh": "你也许能卸下「必须有梦想」的压力，把日子过小一点。空出来的地方，可能会让一个更合自己尺寸的愿望慢慢冒头。",
+   "en": "You might set down the pressure of having to have a dream and let life be a bit smaller. In the room that leaves, a wish closer to your own size could gradually show itself."
+  },
+  "cost": {
+   "zh": "歇得久了，手可能会生，再拿起来要重新找感觉。原来一起做事的人也许先往前走了，有些热闹，你得过后才听说。",
+   "en": "After a long rest your hand may be out of practice, and you'd have to find the feel of it again. The people you used to work with might have gone on ahead, and you'd hear about some of the fun only afterwards."
+  },
+  "common": {
+   "zh": "提不起劲的日子，你们也许都有过。这时候能一起做的事很小：洗一碗葡萄，看一集旧剧，谁也不逼谁振作。",
+   "en": "You may both have known days with no spark in them. What you can do together then is small: wash a bowl of grapes, watch an old episode, with nobody pushing anyone to cheer up."
+  },
+  "conflict": {
+   "zh": "摩擦常出在打气的时候。一句「振作点」听着像催促，一声叹气听着像否定，谁都没有恶意，却总在同一个地方磕到。",
+   "en": "Friction tends to come when one of you tries to cheer the other up. “Come on, chin up” sounds like pressure and a sigh sounds like a verdict; no one means harm, yet you keep bumping into the same corner."
+  },
+  "communication": {
+   "zh": "没什么灵感的时候，不用硬找话题。把近来看到的一小段念给人听，或者问问那边在忙什么，借别人的话头坐一会儿，也算聊过了。",
+   "en": "When you're out of inspiration, there's no need to force a topic. Read someone a short passage you came across, or ask what they've been busy with; sitting a while on a thread of theirs counts as a talk too."
+  },
+  "body": {
+   "zh": "你歇着的时候也在刷屏幕，躺了一晚，精神没添多少。白天挑个有光的地方待一会儿，窗边也行，门口也行，眼睛先歇下来，人也许就跟着歇了。",
+   "en": "You scroll while you rest, so an evening lying down adds little to your strength. Spend a while somewhere with daylight, by a window or on the doorstep; once your eyes are resting, the rest of you may follow."
+  },
+  "mind": {
+   "zh": "你想开个头，脑子给出的全是「有人做过了」「没什么意思」。这些评语来得太早，好点子还没写完第一行，就被退了稿。",
+   "en": "You try to begin, and your mind answers “it's been done” and “what's the point.” The verdicts come too early; a good idea gets rejected before its first line is finished."
+  },
+  "spirit": {
+   "zh": "你不太敢抱指望了，怕又落空，好消息来了也先打个折。可那点不肯全信里头，也许还留着一点等待，不然不会每次都抬头看。",
+   "en": "You're wary of hoping, afraid of being let down again, and you mark down even good news. Yet inside that refusal to believe fully there may still be some waiting, or you wouldn't look up every time."
+  },
+  "persona": {
+   "zh": "你鼓励人的话说得很亮，自己的计划却只在角落里小声提一句。有人顺着问下去，你先摆摆手，过一会儿又绕回来多讲了两句。",
+   "en": "Your encouragement for others is bright and clear, while your own plan gets a murmur in the corner. If someone asks for more you wave it away, then find your way back and add a sentence or two."
+  },
+  "shadow": {
+   "zh": "你可能把失望说成了看透。「早料到了」这句话说起来省力，也省得再抬头确认一次，那颗星是不是还在原处。",
+   "en": "You may be calling disappointment wisdom. “I saw that coming” is easy to say, and it saves you from looking up once more to check whether the star is still there."
+  },
+  "whole": {
+   "zh": "画里有拱门的废墟，也有瀑布，同在一片星空下。你的灰心、好奇、三天打鱼两天晒网，也不用先理顺了才作数，它们都是你。",
+   "en": "The card has a ruined arch and a waterfall under the same starry sky. Your low spirits, your curiosity, your habit of starting and stopping needn't be put in order before they count; they're all you."
+  },
+  "origin": {
+   "zh": "起初也许有一份很大的信心，是它把你带到这里的。后来信心用掉了一些，眼下托着这件事的，可能早就换成了你每天照样在做的那些小事。",
+   "en": "At the start there may have been a great deal of faith, and it was what brought you here. Some of it has been used up since, and what holds this up now may be the small things you still do every day."
+  },
+  "disturbance": {
+   "zh": "也许是一次没有回音的尝试，也许是一句「现实一点」。旁人听着可能不算什么，却刚好落在你最用心的地方，原来的信心就此缺了一角。",
+   "en": "Perhaps it was an attempt that got no reply, or someone saying “be realistic.” Others might have thought little of it, but it landed exactly where you cared most, and a corner came off your confidence."
+  },
+  "gravity": {
+   "zh": "拉着你往下坐的是疲倦，它说得很有道理：歇一晚再说，明天再说。另有一股很细的力还朝着原来的方向，平时不太听得见。",
+   "en": "Weariness is what pulls you down into the chair, and it argues well: leave it tonight, leave it tomorrow. Another, much thinner pull still points the old way, though you seldom notice it."
+  },
+  "resources": {
+   "zh": "没精神的时候，容易靠买点什么来换一下心情，包裹拆完，兴致也就散了。先用手上已有的，那本没看完的书就很好。",
+   "en": "When you're low, buying something is an easy lift, and it fades once the parcel is open. Start with what you already have; that unfinished book is a fine place to begin."
+  },
+  "roots": {
+   "zh": "家近来也许更像一个充电的插座，回来躺下，天亮又走。给窗台添一样你喜欢的东西，一盆草也行，进门时眼睛有个地方可以落。",
+   "en": "Home may lately have been more like a charging point: you come in, lie down, and leave in the morning. Put something you like on the windowsill, even a pot of grass, so your eyes have somewhere to rest when you come in."
+  },
+  "joy": {
+   "zh": "灵感这阵子不上门，画出来的都像旧的。那就先不求新：给旧作品换个颜色，把喜欢过的书再读一遍，手和眼睛都不会闲着。",
+   "en": "Inspiration isn't calling at the moment, and whatever you make looks like something you've made before. Leave new things for later: recolour an old piece, reread a book you loved, and give your hands and eyes something to do."
+  },
+  "daily": {
+   "zh": "事情照做，也没出错，只是做的时候没什么盼头，像在替别人家刷墙。偶尔想起当初喜欢的是这里头的哪一点，手上会轻一些。",
+   "en": "Things get done, and done correctly, but there's little to look forward to in them, like painting the walls of someone else's house. Now and then you remember what you first liked about it all, and your hands feel lighter."
+  },
+  "shared": {
+   "zh": "有人把好意递过来，你的第一句常是「不用了」，也许是怕还不起。试着收下一次，只说谢谢，让照顾也有机会朝你这边走一回。",
+   "en": "When someone offers kindness, your first words are often “no need,” perhaps because you're afraid you can't repay it. Accept once and just say thanks, so that care gets a chance to come your way."
+  },
+  "horizons": {
+   "zh": "你也许信过一些很大的词，现在说起来有点底气不足。不用急着重新信，也不用笑从前的自己，留意其中哪一个，念出来心里还会动一下。",
+   "en": "You may once have believed in some very large words, and saying them now you feel less sure. No need to believe again in a hurry, or to laugh at who you were. Notice which one still stirs something when spoken."
+  },
+  "calling": {
+   "zh": "你怀疑这些努力到底有没有用，成果迟迟不来，怀疑也说得通。先把「想成为谁」放一放，看看手里这件活本身还值不值得做好。",
+   "en": "You doubt whether all this effort is any use, and with results so slow the doubt makes sense. Set aside who you want to become and see whether the work in your hands is still worth doing well."
+  },
+  "community": {
+   "zh": "群里聊得热闹，你看完就关掉，觉得自己没什么可说的。跟一个信得过的人说「最近没什么劲」就可以，不必带着好消息才出现。",
+   "en": "The group chat is lively; you read it and close it, feeling you have nothing to add. Telling one person you trust that you're a bit flat is fine. You don't have to bring good news in order to show up."
+  }
+ }
+}

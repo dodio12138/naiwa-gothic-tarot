@@ -1,0 +1,311 @@
+{
+ "card": "cups_01",
+ "up": {
+  "message": {
+   "zh": "水满了自己会溢出来，用不着谁去舀。眼下你若也这样喜欢上了什么，没人要求，也说不出理由，那这份喜欢多半是真的。",
+   "en": "A full cup spills over by itself; nobody has to ladle it out. If you've grown fond of something the same way lately, unasked and with no reason you can name, that fondness is probably real."
+  },
+  "past": {
+   "zh": "那时大概什么都能打动你：一首歌，一句随口的关心，一个对你笑的陌生人。喜欢来得容易，给出去也不心疼，像水自己从杯沿漫出来。",
+   "en": "In those days probably anything could move you: a song, a passing kindness, a stranger's smile. Affection came easily and you gave it away without a pang, like water spilling over the rim by itself."
+  },
+  "present": {
+   "zh": "你心里可能冒出了一点喜欢，对人，或者只是对一件小事：做事比平时起劲些，一想起来，嘴角会先动一下。",
+   "en": "A little fondness may have sprung up in you, for a person or just for some small pursuit: you go about things with more zest than usual, and when it comes to mind, the corner of your mouth moves first."
+  },
+  "future": {
+   "zh": "这份刚冒头的喜欢，或许会变成一段新的来往，也可能只让你重新喜欢上手边的日子。两样都来得很轻，起初你也许分不出是哪一样。",
+   "en": "This newly sprung fondness might turn into a new connection, or it may simply make you fond of your ordinary days again. Both arrive lightly, and at first you might not be able to tell which it is."
+  },
+  "obstacle": {
+   "zh": "每一份心动你都舍不得放过，谁的心事都接，谁的邀约都应。杯子早就满了还在往里添，真正想好好对待的那一个，反而分不到多少。",
+   "en": "You can't bear to pass up a single stirring of the heart; you take in everyone's troubles and accept every invitation. The cup was full long ago and you keep pouring, so the one you most want to treat well gets little."
+  },
+  "advice": {
+   "zh": "下次有人对你好，先只说一句「谢谢，真好」，然后停在那里。不急着回礼，也不用解释自己配不配。",
+   "en": "The next time someone is kind to you, say only “thank you, that's lovely” and stop there. Don't rush to return the favour or explain whether you deserve it."
+  },
+  "support": {
+   "zh": "别人的好意到了你这里，有地方落。一句关心，一杯热的，你会真的高兴起来，递东西的人也就愿意再来。",
+   "en": "Kindness has somewhere to land with you. A word of concern or a warm drink can truly cheer you, and whoever brought it is usually glad to come again."
+  },
+  "hidden": {
+   "zh": "你偏偏被这么一件小事打动，也许有它的缘故：它碰到了一个你很久没顾上的愿望。像看池塘里的涟漪，先见到水纹，才想到有水落下。",
+   "en": "There may be a reason why such a small thing moved you: perhaps it touched a wish you haven't attended to for a long while. It's like ripples on the pond, where you see the rings first and only then think of the water that fell."
+  },
+  "conscious": {
+   "zh": "不管是人还是一件事，眼前这份喜欢你都打算认真对待，先把时间空出来给它。傻气一点也不要紧，你要的是真的去喜欢一回。",
+   "en": "Whether it's a person or a pursuit, you mean to take this fondness seriously, beginning with setting time aside for it. Looking a little foolish is fine; what you want is to love something properly for once."
+  },
+  "self": {
+   "zh": "你现在心很软，感受也多，一首歌就能让你停下来。你需要的是有人陪着一起高兴，肯听你把一件小事讲得很长。",
+   "en": "You're tender-hearted just now and feel a great deal; a single song can stop you in your tracks. What you need is someone to be glad with you, who will listen while you make a long story of a small thing."
+  },
+  "other": {
+   "zh": "在你眼里，对方藏不住高兴，一说起喜欢的事，话就停不下来。待在这样的人旁边，你也容易把平时不讲的小事顺口说出来。",
+   "en": "To you, this person can't hide being happy; once they start on something they love, there's no stopping them. Next to someone like that, you find yourself mentioning small things you'd normally keep to yourself."
+  },
+  "bond": {
+   "zh": "你们之间有一股新鲜的暖意，像刚认识，或者像重新认识了一次。话题随便起个头就能说下去，这时候不用赶着给关系起名字。",
+   "en": "There's a fresh warmth between you, as if you'd just met, or met all over again. Any topic will carry you along, and there's no rush at this point to decide what to call it."
+  },
+  "environment": {
+   "zh": "周围也许有人待你很温和，记得你爱吃什么，或者多问了你一句。你像坐在池边长苔的石头上，歇一会儿也没人催。",
+   "en": "Someone around you may be gentle with you, remembering what you like to eat or asking one question more. It's like sitting on the mossy rock by the pond, where nobody hurries you if you rest."
+  },
+  "hopes": {
+   "zh": "心一打开，好的坏的都能进来。你等的是那种被填得满满的感觉，担心的是满到收不住，在人前露出自己有多在乎。",
+   "en": "Once a heart is open, good and bad can both come in. You're waiting to feel filled to the brim, and you worry about spilling over, letting everyone see how much you care."
+  },
+  "option": {
+   "zh": "挑了这一边，你可能会先动感情，再弄明白细节。那样的日子，也许高兴来得容易，难过也来得容易，一点小事就能惦记半天。",
+   "en": "If you pick this one, your feelings may get involved before you've understood the details. Gladness could come easily in a life like that, and so could sadness, with some small thing staying on your mind for half a day."
+  },
+  "factor": {
+   "zh": "头一回听说这件事时，你心里是松开了还是收紧了，值得记上一笔。它说明不了事情能做多久，只说明那一刻你有多愿意开始。",
+   "en": "Whether something in you loosened or tightened when you first heard of this deserves a note. It can't tell you how long the thing would last, only how willing you were at that moment to begin."
+  },
+  "gain": {
+   "zh": "你也许能重新尝到被什么打动的滋味，还可能多一个说得上心里话的人。工作和杂事还是那些，做起来或许多了点盼头。",
+   "en": "You might taste again what it's like to be moved, and perhaps gain someone you can really talk to. The work and the chores would be the same, though there may be a little more to look forward to in them."
+  },
+  "cost": {
+   "zh": "心敞开了，别人的难过也会跟着进来。你可能要为此多掉几次眼泪，也可能在事情还没谱的时候，就已经放进去很多真心。",
+   "en": "With your heart open, other people's sadness comes in too. It may cost you a few more tears, and you could find you've put in a great deal of feeling before anything is certain."
+  },
+  "common": {
+   "zh": "你们大概都容易被小事感动，电影里的一句话，路上一朵好看的云，都想指给对方看。不怕在彼此面前心软，是你们难得的底子。",
+   "en": "Small things probably touch you both: a line in a film, some lovely clouds on the way home, and you want to point them out to each other. Not being afraid to go soft in front of one another is a rare thing to have in common."
+  },
+  "conflict": {
+   "zh": "一个人的心意来得太满，另一个人还没准备好怎么接。给的人觉得被冷落，接的人觉得被淹没，未必是谁不好，只是水来得快慢不同。",
+   "en": "One of you gives in a flood before the other is ready to receive it. The giver feels ignored and the receiver feels swamped. Neither need be in the wrong; the water just comes at different speeds."
+  },
+  "communication": {
+   "zh": "心里有什么感受，就照原样说，「听了很感动」「有点想哭」都可以。听别人讲时先别忙着出主意，让那份心情在中间放一会儿。",
+   "en": "Say what you feel just as it is; “that really touched me” or “I could almost cry” will do. When someone else is talking, hold back the advice and let the feeling sit between you for a while."
+  },
+  "body": {
+   "zh": "你的感官这阵子特别灵，水温、香味、一口热汤都觉得好。找个有水的地方坐坐，或者把澡洗得慢一点，精神多半会跟着舒展。",
+   "en": "Your senses are wide awake at the moment: the warmth of water, a scent, a mouthful of hot soup all feel good. Sit somewhere near water or take your bath slowly, and you will probably unwind too."
+  },
+  "mind": {
+   "zh": "你想理出个头绪，念头却总绕回那份感觉上，写着计划，写成了日记。这时候脑子不太适合算账，倒很适合记下那些突然冒出来的句子。",
+   "en": "You try to get things in order, but your thoughts keep circling back to that feeling, and the plan you're writing turns into a diary. Your mind isn't much good for sums now, though it's excellent for catching stray sentences."
+  },
+  "spirit": {
+   "zh": "让你安下心来的，是那些说不出用处的感动：陌生人让的座，清晨水面的光，合唱时忽然齐了的那一声。它们让你觉得，人和人之间是通的。",
+   "en": "What settles you is being moved for no useful reason: a seat offered by a stranger, early light on water, the instant a choir comes together. Such things make you feel that people can reach one another."
+  },
+  "persona": {
+   "zh": "你的喜欢藏不住，眼睛先亮，话才跟上。要做一件事也是先喜欢上了，才去打听得花多少工夫，听完有点吓人，还是喜欢。",
+   "en": "You can't hide it when you like something: your eyes light up before the words come. You fall for a thing first and find out how much work it is later, and the answer rarely puts you off."
+  },
+  "shadow": {
+   "zh": "别人随手的一点好意，你可能会当成特别的偏爱，心里先热了大半。等发觉对方待谁都这样，那点失落，也许只有你自己知道。",
+   "en": "You may take a casual kindness for special affection and find yourself half won over already. Then you notice they're like that with everyone, and perhaps nobody but you knows about the little drop you feel."
+  },
+  "whole": {
+   "zh": "高兴的时候你总想分给别人一半，分完了，自己那半也没见少。会流出去，也会重新满上，你大概就是这样一个人。",
+   "en": "When you're happy you want to give half of it away, and your own half never seems any smaller. It runs out and it fills up again, and that may be the simplest description of you."
+  },
+  "origin": {
+   "zh": "开头大概没有什么道理可讲，先动了心，理由是后来慢慢找的。所以别人问起为什么，你给过好几个说法，哪个都对，哪个都差一点。",
+   "en": "The beginning probably had no reasoning in it: your heart went first and the reasons were found afterwards. That's why, when people ask, you've given several answers, all of them true and each a little short of it."
+  },
+  "disturbance": {
+   "zh": "原本平平的日子，也许被一次心动打乱了：一个新认识的人，或一句正好说进心里的话。事情都还是老样子，你看它们的眼光变了。",
+   "en": "A flutter of feeling may have upset your even days: someone new, or a remark that went straight to the heart. Everything is just as it was, but you've begun to look at it differently."
+  },
+  "gravity": {
+   "zh": "哪里让你觉得被真心对待，你就往哪里靠。没有谁在拽你，只是坐着坐着就离那边近了，话也多说了几句，等发觉时已经不太想走。",
+   "en": "You lean towards wherever you feel sincerely treated. Nobody is tugging at you; you simply end up sitting a little closer and saying a little more, and by the time you notice, you don't much want to leave."
+  },
+  "resources": {
+   "zh": "你看重的是东西背后的心意，一张手写的字条，能在抽屉里留上很多年。说到感情，你手头很宽裕，给得出，也不心疼。",
+   "en": "What you value is the thought behind a thing; a handwritten note can stay in your drawer for years. When it comes to affection you're well off, able to give it and not begrudging what you give."
+  },
+  "roots": {
+   "zh": "家对你来说，也许就是几样小东西：一盏留着的灯，一只用惯的碗，厨房里熟悉的味道。看见它们，你先松一口气，人才算真的到了。",
+   "en": "Home, to you, may come down to a few small things: a lamp left on, a bowl you've always used, a familiar smell in the kitchen. You see them and let out a breath, and only then have you really arrived."
+  },
+  "joy": {
+   "zh": "你正处在看什么都想画下来、写下来的时候，灵感像杯口的水，自己往外淌。恋爱也好，做手工也好，先由着它乱一点，晚些再收拾。",
+   "en": "You're at a stage where everything makes you want to draw or write, and ideas run over like water at the brim of the cup. In love or in making things, let it be a bit messy first and tidy up later."
+  },
+  "daily": {
+   "zh": "带着喜欢去做，琐碎的活也没那么磨人，擦桌子时哼两句，顺手给窗台的花添点水，都很自然。只是别人的情绪，进门时记得先放在外头。",
+   "en": "Done with affection, small tasks grate less, and humming as you wipe the table or giving the plant on the sill some water comes naturally. Just remember to leave other people's moods outside when you come in."
+  },
+  "shared": {
+   "zh": "两个人的心事放在一处，慢慢就分不清哪件是谁的了。亲密走到这一步很动人，也需要你把不那么好看的心情拿出来，让对方见一见。",
+   "en": "When two people keep their cares in one place, it gradually becomes hard to say whose is whose. It's a touching stage of closeness, and it asks you to bring out your less attractive moods as well and let the other person see them."
+  },
+  "horizons": {
+   "zh": "你向往的远方，是能让心里重新热起来的地方：听不懂的歌，没见过的海，一种陌生的待人方式。你在找的道理，大概和怎么去爱有关。",
+   "en": "The far places you long for are ones that would stir your heart again: songs you can't understand, a sea you've never seen, an unfamiliar way of treating people. The truth you're after probably has to do with how to love."
+  },
+  "calling": {
+   "zh": "有些活你做完了还舍不得走，想再看它一眼。你向往的事业大概就是这样：做的人动了心，用的人也觉得出来。",
+   "en": "Some work you can't quite walk away from when it's done; you want one more look. The career you long for is probably like that: whoever makes the thing is moved by it, and whoever uses it can tell."
+  },
+  "community": {
+   "zh": "新认识的人里，也许有谁几句话就聊到了你心里。往后的念想常常这样冒头：一顿饭吃到一半，忽然盼着明年还能和这桌人坐在一起。",
+   "en": "Among the people you've just met, someone may have reached you in a few sentences. Hopes often start this way: halfway through a meal, you catch yourself wishing the same table could meet again next year."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "给出去的心意没有回音，常让人觉得是自己给错了。也可能只是时候不对，或者对方手里正拿着别的东西，腾不出来接。",
+   "en": "When something you gave from the heart gets no reply, it's easy to think you were wrong to give it. The timing may simply have been off, or the other person's hands may have been full."
+  },
+  "past": {
+   "zh": "给出去的心意多，被接住的少，你大概是那时学会先收着的。当时少给一些有它的道理，眼下也许不用算得那么紧了。",
+   "en": "You gave a lot of feeling and little of it was received, and that's probably when you learned to hold back. Giving less made sense then; perhaps you needn't measure it out so strictly now."
+  },
+  "present": {
+   "zh": "你现在看什么都像隔着一层玻璃，好消息听着也只是淡淡的。也许并非没有感觉，只是攒得太多，一时不知道从哪里放出来。",
+   "en": "Everything seems to reach you through a pane of glass, and even good news sounds faint. It may not be that you feel nothing; perhaps so much has built up that you don't know where to let it out."
+  },
+  "future": {
+   "zh": "歇过这一阵，你也许会重新为小事高兴起来，先是一顿饭，然后是一个人。也可能要慢得多，这段平淡还会陪你一些日子，不用催它。",
+   "en": "After some rest, you might start to take pleasure in small things again, a meal first, then a person. It could also be much slower, and this flat stretch may keep you company for a while; there's no need to rush it."
+  },
+  "obstacle": {
+   "zh": "话到嘴边，你先替对方想好了拒绝的理由，于是干脆不说。别人看到的只有你的平静，也就无从知道你有过想说的话。",
+   "en": "With the words on your lips, you've already thought up the other person's reasons for refusing, so you say nothing. All anyone sees is your calm, so they have no way of knowing there was something you wanted to say."
+  },
+  "advice": {
+   "zh": "给自己泡一杯热茶，安安静静喝完，这段时间谁的消息都先不回。有一点是留给你的了，再去想怎么分给别人。",
+   "en": "Make yourself a cup of hot tea and drink it in peace, answering nobody's messages until it's finished. Once there's been a little for you, think about how to share the rest."
+  },
+  "support": {
+   "zh": "关上的门也可以从里面开。什么时候开、先给谁留一条缝，都由你来定；这几天不想见人，门闩就先放着。",
+   "en": "A closed door can be opened from the inside. When to open it, and for whom to leave it ajar first, is up to you; if you'd rather see no one for a few days, the latch can stay on."
+  },
+  "hidden": {
+   "zh": "你说自己没什么感觉，底下可能有一汪水一直没干。也许是某句该说没说的话，总在洗碗、等车这类空当里冒上来。",
+   "en": "You say you don't feel much, but there may be a pool underneath that never dried up. Perhaps it's something you meant to say and didn't, which keeps surfacing while you wash the dishes or wait for a bus."
+  },
+  "conscious": {
+   "zh": "你定了主意，先把心收一收，日子过简单些。见面少约几次，话说到一半也可以停，省下来的力气想留给自己用。",
+   "en": "You've decided to pull your heart in for now and keep life simple: fewer meetings, conversations that can stop halfway. The strength you save is meant for yourself."
+  },
+  "self": {
+   "zh": "给出去很多，却很少有人问你要不要，你觉得自己快空了。真有人端一杯热的过来，你大概会先说不用，说完又有点舍不得那杯茶。",
+   "en": "You've given a lot, few people have asked whether you'd like some too, and you feel nearly empty. If someone did bring you a hot drink, you'd probably say no thanks at first, and then be sorry to see it go."
+  },
+  "other": {
+   "zh": "你看到的对方客气、周到，就是隔着一层，问起心情总是「还行」。你觉得那扇门关着，至于里面是冷淡还是害羞，从外面分不出来。",
+   "en": "You see someone polite and considerate but at one remove, whose answer about their mood is always “fine”. The door looks closed to you, and from outside there's no telling coldness from shyness."
+  },
+  "bond": {
+   "zh": "最近见面照样客气，好事坏事都只说个大概。在你看来，两个人像是都有点累，手里没多少可给的。",
+   "en": "You're still polite when you meet lately, but good news and bad get shared only in outline. As you see it, you both seem a bit tired, without much to give."
+  },
+  "environment": {
+   "zh": "你待的地方不太容人流露，谁说得动情，马上就有人打趣。于是高兴和难过都只能先揣着，带到路上再慢慢消化。",
+   "en": "You're in a place that leaves little room for showing feeling; the moment anyone speaks from the heart, somebody makes a joke. So gladness and sadness both get pocketed, to be sorted through on the way home."
+  },
+  "hopes": {
+   "zh": "门只留了一条缝。有人走近，你就紧张，怕被看见里面乱糟糟的；没人走近，你又会去听外面有没有脚步声。",
+   "en": "You've left the door open just a crack. When someone comes near you tense up, afraid they'll see the mess inside; when nobody does, you find yourself listening for footsteps."
+  },
+  "option": {
+   "zh": "电话少响几回，周末空着也不用解释。情绪多半一直平平的，高兴和难过都隔着一层，像隔着玻璃看人说话。",
+   "en": "The phone may ring less, and an empty weekend needs no explaining. Your mood would likely stay level, with gladness and sadness both a little muffled, like watching people talk through glass."
+  },
+  "factor": {
+   "zh": "你心里还剩多少余裕，是该量一量的。人快见底的时候，看什么都提不起劲，那未必是这件事本身不好。",
+   "en": "How much you have left inside is worth measuring. When you're nearly at the bottom, nothing looks appealing, and that doesn't necessarily mean there's anything wrong with the thing itself."
+  },
+  "gain": {
+   "zh": "你可能换来一段不用应付谁的时间，把散在各处的心思收回来。等再想对谁好时，那份好或许是攒足了才给的，不带勉强。",
+   "en": "You may gain a stretch of time with nobody to attend to, and gather in the feelings you'd scattered about. When you next want to be good to someone, it might come from having enough, with nothing forced in it."
+  },
+  "cost": {
+   "zh": "把心关好，伤人的进不来，暖人的也进不来。你也许得习惯一个人消化好消息，也可能错过几次本来只要点点头的亲近。",
+   "en": "Shut your heart firmly and what hurts can't get in, and neither can what warms. You may have to get used to enjoying good news alone, and could miss a few moments of closeness that needed only a nod."
+  },
+  "common": {
+   "zh": "两个人凑在一起，最后一块点心也许总是剩下。让来让去成了你们共有的习惯，哪天有一个先伸手拿了，另一个说不定会松一口气。",
+   "en": "When the two of you are together, the last piece of cake may always be left over. Giving way has become a habit you share, and if one of you reached for it some day, the other might well be relieved."
+  },
+  "conflict": {
+   "zh": "有些好意在你们中间没有拆开：一句关心被岔了过去，一份礼物放着没提。这回没听到回音，下回就少给一点，别扭是这样一层层积下来的。",
+   "en": "Some kindnesses between you never get opened: a caring remark is talked past, a present sits unmentioned. When nothing comes back, a little less is given next time, and that's how the awkwardness builds up."
+  },
+  "communication": {
+   "zh": "憋着的话不用一次倒完，先说一句最轻的，比如「最近有点闷」。没被接好，也可能是对方没听懂，换个时候再说一遍就是。",
+   "en": "You don't have to pour out everything you've held back. Start with the lightest sentence, such as “I've been a bit low lately”. If it doesn't land, they may simply not have understood, and you can say it again another time."
+  },
+  "body": {
+   "zh": "你压着不说的时候，身体会替你记着：话到嘴边换成一口水，歌听到一半换了台。感官其实没睡着，只是你习惯快一步把它们调小声。",
+   "en": "When you hold something back, your body keeps a note of it: the words turn into a sip of water, the song gets switched off halfway. Your senses haven't gone to sleep; you're just quick to turn them down."
+  },
+  "mind": {
+   "zh": "你在脑子里把感情分析得清清楚楚，为什么淡了，为什么算了，条条有理。偏偏心里有一小块不听道理，一静下来就要翻案。",
+   "en": "In your head you've analysed your feelings neatly: why they cooled, why you let it go, every point well argued. But one small corner won't listen to reason, and reopens the case whenever things go quiet."
+  },
+  "spirit": {
+   "zh": "从前会让你停下脚步的东西，现在只是看一眼就走过去。不必勉强自己感动，找个没有要求的地方坐坐，池面上那几朵睡莲，也没有要谁去赞叹。",
+   "en": "Things that once made you stop now get a glance as you pass. You needn't force yourself to be moved. Sit somewhere that asks nothing of you; the water lilies on the pond aren't asking to be admired either."
+  },
+  "persona": {
+   "zh": "你把在意说成「路过」，把喜欢说成「还行」，说得多了，别人就照单全收。新鲜事你也凑近看，只是脚尖一直朝着门。",
+   "en": "You call caring “just passing by” and call liking “it's all right”, and after a while people take you at your word. You do lean in to look at new things, only with your toes still pointing at the door."
+  },
+  "shadow": {
+   "zh": "那句「无所谓」里，也许有点赌气。心意没人接，你就先说自己本来也没想给，这样至少不那么难堪。",
+   "en": "There may be some sulking in that “I don't mind”. When nobody takes what you offer, you say you never meant to give it, because at least that's less embarrassing."
+  },
+  "whole": {
+   "zh": "关着的门后面，东西一样没少：爱听的歌，想说的话，对人好的习惯，都还在原来的位置。门开不开是一回事，屋子是满的。",
+   "en": "Behind the closed door nothing is missing: the songs you love, the things you'd say, your habit of being kind, all where they always were. Whether the door opens is another matter. The room is full."
+  },
+  "origin": {
+   "zh": "最底下可能有一个老习惯：感情的事自己处理，不麻烦别人。它让日子过得很平稳，也让旁人很难知道，什么时候该来搭把手。",
+   "en": "At the very bottom there may be an old habit of dealing with feelings yourself and not troubling anyone. It has kept life quite steady, and it has also made it hard for others to know when to lend a hand."
+  },
+  "disturbance": {
+   "zh": "也许是有人忽然对你特别好，好得你有点不知所措。原本收得稳稳的心被碰了一下，你可能先往后退了半步，那份平静却一时找不回来了。",
+   "en": "Perhaps someone was suddenly so kind to you that you hardly knew what to do. The heart you'd kept safely put away was touched, and though you may have taken half a step back, the calm hasn't quite returned."
+  },
+  "gravity": {
+   "zh": "你被「别再那样了」的念头往回拉。每次想往前靠一步，它就提醒你可能会有多尴尬，于是你又坐回原来那块石头上。",
+   "en": "A thought keeps drawing you back: “not that again”. Each time you want to move a step closer, it reminds you how awkward things could get, and you sit down again on the same old rock."
+  },
+  "resources": {
+   "zh": "对你来说，收东西比送东西难。别人塞过来的点心、顺手付掉的账，你总急着还回去，好像收下就欠了什么，其实有些好意里，也许并没有账单。",
+   "en": "You find it harder to receive than to give. Snacks pressed on you, a bill quietly paid: you rush to return the favour, as if accepting meant owing, though some kindnesses may come with no debt attached."
+  },
+  "roots": {
+   "zh": "在住的地方，你也许总先顾着别人舒不舒服，自己怎么都行。那床留着待客的好被子，平常的夜里拿出来给自己盖，也不算浪费。",
+   "en": "Where you live, you may always see to other people's comfort first and tell yourself anything will do for you. That good quilt you save for guests wouldn't be wasted on you on an ordinary night."
+  },
+  "joy": {
+   "zh": "想画的没动笔，想约的没开口，喜欢这件事被你一再往后放。不用等到心潮澎湃，先涂坏一张纸，手热了，兴致常会跟上来。",
+   "en": "The picture isn't started, the invitation isn't made, and you keep putting off the things you love. You needn't wait for a surge of feeling. Spoil one sheet of paper first; once your hand warms up, the mood often follows."
+  },
+  "daily": {
+   "zh": "饭照做，地照扫，只是没什么滋味，像照着单子一项项划掉。有人谢你一句，你也只回声「没什么」，听完就去忙下一样。",
+   "en": "Meals get cooked and floors get swept, but there's no flavour in it, just items crossed off a list. When somebody thanks you, you say “it's nothing” and move on to the next one."
+  },
+  "shared": {
+   "zh": "有些感动你只在心里过了一遍，没让人知道。和人亲近时，也许会有人看见你眼圈红了，那一刻不必急着转开脸，也不必解释。",
+   "en": "Some things move you and you let them pass through without telling anyone. When you're close to a person, they may one day see your eyes redden; you needn't turn away in a hurry, or explain."
+  },
+  "horizons": {
+   "zh": "远处的人怎样示好，怎样道歉，你读得津津有味，合上书又说和自己无关。会被哪一段打动，其实已经透露了一点你想弄懂的事。",
+   "en": "You read with relish how people far away show affection or say sorry, then close the book and call it nothing to do with you. Which passage moved you already gives away a little of what you want to understand."
+  },
+  "calling": {
+   "zh": "手上这一行你做得熟练，心却不太在场，交出去的东西挑不出错，也留不下印象。也许可以回想一下，当初是哪件小事让你愿意做它。",
+   "en": "You're practised at your work, but your heart isn't quite in the room; what you hand over has no faults and leaves no impression. You might think back to the small thing that first made you want to do it."
+  },
+  "community": {
+   "zh": "有人约的时候，你也许常说「下次」，怕自己没兴致，扫了大家的兴。也许可以只去坐半小时，话少的人，在桌边一样占得了一个位子。",
+   "en": "When there's an invitation, you may often say “next time”, afraid your low spirits will dampen the others'. Perhaps you could go for just half an hour; someone who says little still has a place at the table."
+  }
+ }
+}

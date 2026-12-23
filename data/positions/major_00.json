@@ -1,0 +1,311 @@
+{
+ "card": "major_00",
+ "up": {
+  "message": {
+   "zh": "想起一件想试试的新鲜事，你的脚步也许先轻了一下。做不做得成是另一回事，这一点轻快已经是真的，用不着等到动手那天才算。",
+   "en": "When you think of something new you'd like to try, your step may grow lighter for a second. Whether it would work out is another matter; that lightness is already real and doesn't have to wait for the day you start."
+  },
+  "past": {
+   "zh": "那时你懂得不多，胆子倒不小，许多事是先做了才弄明白的。冤枉路大概没少走，好笑的事也攒了不少，换成现在的你，也许就不会出发了。",
+   "en": "Back then you knew little and dared a lot, and understood most things only after doing them. There were probably plenty of wrong turns, and plenty to laugh about too; the person you are now might never have set off."
+  },
+  "present": {
+   "zh": "你站在一件新事的门口，带的东西不多，步子倒是轻的。往后几步还看不清，心里有点没底，又有点想先走到拐角那里看看。",
+   "en": "You're at the threshold of something new, lightly packed and light on your feet. The next few steps aren't clear yet; you feel a little unsure, and also tempted to walk as far as the corner and look."
+  },
+  "future": {
+   "zh": "接下来也许是一段没有现成路线的日子，要学的多，能照搬的少。走着走着，方向可能会改几次，这在刚开始的时候很平常。",
+   "en": "A stretch without a ready-made route could be ahead, with plenty to learn and little to copy. You might change direction a few times along the way, which is ordinary for a beginning."
+  },
+  "obstacle": {
+   "zh": "没有经验这件事，外面的人比你更在意。你兴冲冲地去敲门，人家先问做过没有，要凭据，要先例，好奇心在表格上没有一栏可以填。",
+   "en": "Other people mind your lack of experience more than you do. You knock eagerly, and they ask what you've done before, for proof, for precedent; there's no box on the form for curiosity."
+  },
+  "advice": {
+   "zh": "挑一个二十分钟内能做完的开头，比如约一节体验课、写下第一段、给懂行的人发条消息问一句。鞋先穿上，路可以边走边认。",
+   "en": "Choose an opening move that takes twenty minutes: book a trial class, write the first paragraph, send one question to someone who knows. Get your shoes on first; you can learn the road as you walk it."
+  },
+  "support": {
+   "zh": "包袱小，是现成的方便：走错了路，掉头也不费什么力气。路上遇见懂行的人，直说自己不会，对方往往愿意从头讲起。",
+   "en": "A small bundle is a convenience you already have: take a wrong turn, and going back costs little. When you meet someone who knows the way, say plainly that you don't, and people are often happy to explain from the start."
+  },
+  "hidden": {
+   "zh": "你觉得轻快，也许有一半是因为还没顾上去数难处。起头的时候，这可能帮了你一把；往后碰上一样弄清一样，也不算晚。",
+   "en": "Part of your lightness may come from not having counted the hard parts yet. That could have helped you begin, and it isn't too late to look into each one as you come to it."
+  },
+  "conscious": {
+   "zh": "你想把日子过得松一点，少些「应该」，多些自己挑的事。成不成先放在后面，眼下追求的是亲自走一遍，不再只听别人讲。",
+   "en": "You want a looser life, with fewer “shoulds” and more things you picked yourself. Success can come later; what you're after for now is trying it in person, instead of hearing about it from others."
+  },
+  "self": {
+   "zh": "在你自己看来，你还是个刚上路的人，随身的东西越少，心里越自在。一上来就被问打算走多远，你会想往后缩；先一起走一段，你倒很乐意。",
+   "en": "You see yourself as someone who has only just set out, and the less you carry, the more at ease you are. Asked at the start how far you mean to go, you shrink back; walking a stretch together first suits you fine."
+  },
+  "other": {
+   "zh": "轻快，没什么架子，想到哪里就说到哪里，这是你看到的对方。你喜欢这份坦率，只是还摸不准这个人打算走到哪一步。",
+   "en": "You see someone light and unpretentious who says whatever comes to mind. You like that openness, though you can't yet tell how far this person means to go."
+  },
+  "bond": {
+   "zh": "你们相处起来很轻，约出去不用想太多，说错一句也笑笑就过去。以后怎样还没谈到，眼下也不急着给它起个名字。",
+   "en": "Things are light between you: going out takes little planning, and a wrong word gets laughed off. Nothing has been said about later, and for now there's no hurry to give it a name."
+  },
+  "environment": {
+   "zh": "四周没人替你划好路线，规矩松，试一试的成本也不高。也许有人会好奇地问上一句，像画里崖边仰着头的小狗，答不答、答多少，都随你。",
+   "en": "Nobody around you has drawn up a route; the rules are loose and trying things costs little. Someone may ask out of curiosity, like the small dog gazing up from the cliff edge; whether you answer, and how much, is up to you."
+  },
+  "hopes": {
+   "zh": "你喜欢「还没定下来」这几个字，走哪条路都还能选。让你心慌的也是它：一天不定，脚下就一天没有可以踩实的地方。",
+   "en": "You like the words “nothing settled yet,” with every road still open to choose. They're also what unnerves you: as long as nothing is settled, there's no firm ground to put your weight on."
+  },
+  "option": {
+   "zh": "等于重新当一回新手，许多事要现学，也要靠陌生人指点。头几个月也许有些狼狈，好在大家对新来的人，要求往往也松一些。",
+   "en": "You could find yourself a beginner again, learning as you go and relying on strangers for directions. The first few months might be clumsy, though people tend to ask a little less of someone who has just arrived."
+  },
+  "factor": {
+   "zh": "有一件事值得先量清楚：万一走不通，退回来要花多少工夫。回头的路好不好走，和你想不想试，是两个分开的问题。",
+   "en": "One thing to measure first: if this doesn't work out, how much effort it would take to come back. How easy the way back is and how much you want to try are two separate questions."
+  },
+  "gain": {
+   "zh": "也许能换来一个没有旧账的开头，没人记得你从前擅长什么、搞砸过什么。你可以试着用另一种方式做事，说不定也会认识一批新的人。",
+   "en": "You might gain a start with no old record attached, where nobody remembers what you were good at or what you botched. You could try doing things differently, and perhaps meet new people through it."
+  },
+  "cost": {
+   "zh": "得把熟练放下。在原来的地方，你闭着眼也能把事做好；到了这里样样从头问起，攒下的资历大半用不上，被当成外行也得受着。",
+   "en": "You'd have to leave your fluency behind. Where you were, you could do it with your eyes shut; here you'd be asking about everything, your seniority would count for little, and you'd be treated as an amateur."
+  },
+  "common": {
+   "zh": "你们都爱临时起意，说一声「走」，两个人就能一起出门。攻略没做，路走错了再绕回来，这样的相处你们都不陌生。",
+   "en": "You both like a spur-of-the-moment plan; one “let's go” and you're out the door. No itinerary, a wrong turn, a detour back: that way of being together is familiar to you both."
+  },
+  "conflict": {
+   "zh": "「以后再说」这四个字，说的时候很轻，听的时候可能很重。你觉得那叫自在，落到对方耳朵里，也许成了没打算，越是随口，越容易招来追问。",
+   "en": "“Let's see later” is light to say and may be heavy to hear. To you it means freedom; to the other person it might sound like having no plans at all, and the more casual it is, the more questions it invites."
+  },
+  "communication": {
+   "zh": "把这次当成头一回聊这件事：不翻旧话，不预先猜答案，遇到不懂的词当场就问。话说得笨一点没关系，听的人反而容易接。",
+   "en": "Talk as if the subject had never come up before: no old quotes, no guessing the answer, and ask on the spot about any word you don't know. Clumsy phrasing is fine; it's often easier to respond to."
+  },
+  "body": {
+   "zh": "你也许有点坐不住，总想看点新鲜的。换一条没走过的路，或者只是换一扇窗，看看陌生的店招和树，说不定就能提起一点精神。",
+   "en": "You may be restless and hungry for something new to look at. A street you've never used, or simply a different window, with unfamiliar shopfronts and trees, might perk you up a little."
+  },
+  "mind": {
+   "zh": "念头一个个往外蹦，都以「要是能……」开头。你还没顾上排先后，脑子像一张刚铺开的空白地图，哪里都想先画一笔。",
+   "en": "Ideas keep hopping out, each one starting with “what if I could.” You haven't got round to ranking them; your head is like a blank map just unrolled, and you want to draw on every corner first."
+  },
+  "spirit": {
+   "zh": "世上还有没见过的东西，光这一点就让你有盼头。你不太需要一个说得通的终点，路上看见什么、碰上谁，已经够你往前走。",
+   "en": "That there are still things you haven't seen is enough to look forward to. You don't much need a destination that makes sense; what you see and whom you meet on the way is reason enough to go."
+  },
+  "persona": {
+   "zh": "头一天报到，你可能连笔都没带，先跟门口的狗打了招呼。别人替你捏把汗，又忍不住想跟着走一段，看看会碰上什么。",
+   "en": "On the first day you may turn up without even a pen, having already said hello to the dog at the gate. People worry for you, and still want to walk along a little way to see what happens."
+  },
+  "shadow": {
+   "zh": "「想看看新的」这句话，有时候正好是在旧的那件变难的时候说出口的。想往前走是真的，绕开了什么，也许也是真的。",
+   "en": "“I want to see something new” sometimes comes out just when the old thing gets hard. The wish to move on is real, and perhaps it's also true that something is being stepped around."
+  },
+  "whole": {
+   "zh": "你出门不带地图，半路又会惦记门锁了没有。胆子和牵挂是一起上路的，不必总装得满不在乎，两样都带着，也走得动。",
+   "en": "You go out without a map, then worry halfway about whether the door is locked. Your daring and your attachments travel together; there's no need to act carefree all the time, and you can carry both and still walk well."
+  },
+  "origin": {
+   "zh": "事情起头时也许很随便：没有计划，没人保证什么，只是一句「要不试试」。最底下这一层很轻，里面还没有「必须做成」四个字。",
+   "en": "It may have begun quite casually: no plan, no guarantee, just a “why not give it a try.” That bottom layer is a light one, and the words “it has to work” weren't in it yet."
+  },
+  "disturbance": {
+   "zh": "也许是一个从没考虑过的念头，听起来不太靠谱。你先当笑话讲给人听，讲到第三遍的时候，已经在查路线、问价钱了。",
+   "en": "Perhaps it was an idea you'd never considered, and it didn't sound very sensible. You told it to people as a joke at first, and by the third telling you were looking up routes and asking about prices."
+  },
+  "gravity": {
+   "zh": "听人讲起没去过的地方，你会追着多问几句，问完就开始想该带什么。手边的事一件没变，只是从那一刻起，好像都可以晚点再办。",
+   "en": "When someone describes a place you've never been, you ask question after question, then start thinking about what to pack. Nothing on your desk has changed, but from that moment it all seems able to wait."
+  },
+  "resources": {
+   "zh": "你手里能动用的也许不多，像一只布包袱就装得下。东西少，挪动起来方便；真碰上要押金、要担保的时候，也会觉得为难。",
+   "en": "What you have to draw on may not be much, about as much as one cloth bundle would hold. Having little makes it easier to move, and harder when someone asks for a deposit or a guarantee."
+  },
+  "roots": {
+   "zh": "家对你来说可以很小，小到能系在木棍上带走：几样旧物、一道会做的菜、一首听惯了的歌。有了这些，换到哪里都睡得着。",
+   "en": "Home can be small for you, small enough to tie to a stick: a few old things, a dish you know how to cook, a song you've heard a hundred times. With those, you can sleep anywhere."
+  },
+  "joy": {
+   "zh": "让你发光的是没有目的的玩：乱画一张，学一首只会前半段的歌，和喜欢的人坐车到终点站再坐回来。做得好不好，不在考虑之内。",
+   "en": "What lights you up is play without a purpose: a messy sketch, a song you only know half of, riding to the last stop and back with someone you like. Being good at it doesn't come into it."
+  },
+  "daily": {
+   "zh": "每天的活儿里，你不怕问「这是做什么用的」，也不怕先做坏一份。碰上没人做过的新差事，你常是先举手的那一个。",
+   "en": "In everyday work you're not afraid to ask “what's this for,” or to spoil the first attempt. When a job comes up that nobody has done before, yours is often the first hand in the air."
+  },
+  "shared": {
+   "zh": "和人亲近，对你来说像把包袱解开给对方看，里面没几样值钱的，但都是真的。你愿意先摊开，两个人共有的东西就从这里起头。",
+   "en": "Getting close to someone is, for you, like untying your bundle to show what's in it: little of value, all of it real. You're willing to go first, and what you share starts from there."
+  },
+  "horizons": {
+   "zh": "你想去一个谁也不认识你的地方，学一点和眼前生活无关的东西。学会多少不要紧，能发现自己原来想错了，你就挺高兴。",
+   "en": "You'd like to go where nobody knows you and learn something unrelated to your present life. How much you master doesn't matter; finding out you'd been wrong about something is enough to please you."
+  },
+  "calling": {
+   "zh": "你想做的事还没有现成的职位名称，介绍起来总要多说两句。比起沿着梯子往上爬，你更想当探路的人，哪怕履历看着有点跳。",
+   "en": "What you want to do has no ready job title, and explaining it always takes an extra sentence. You'd sooner scout the path than climb the ladder, even if your CV looks a little jumpy."
+  },
+  "community": {
+   "zh": "新圈子对你有吸引力，哪怕一个人都不认识，你也可能推门就进去了。以后会和谁成为朋友，现在完全看不出来，这也许正是让你高兴的地方。",
+   "en": "New circles appeal to you, and you might walk straight in without knowing a soul. There's no telling yet who could turn into a friend, and that may be exactly what you like about it."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "一口答应和一口回绝，看着相反，可能都是想赶紧躲开那点不确定。留意自己回答得特别快的时刻，也许还没看清问的是什么。",
+   "en": "A quick yes and a quick no look like opposites, but either could be a way of getting away from uncertainty. Notice when your answer comes very fast; you may not have seen yet what was being asked."
+  },
+  "past": {
+   "zh": "有过几回，你也许已经走到门口，又把包放下了。理由当时都说得通，有的到现在也还说得通，只是那几条没走的路，偶尔会冒出来让你想一下。",
+   "en": "A few times you may have got as far as the door and then put your bag down again. The reasons made sense, and some still do, though every so often one of those untaken roads comes to mind."
+  },
+  "present": {
+   "zh": "你一只手拿着地图，一只手还抓着门框，资料查了很多，日期始终没有定。有时候烦了，又想干脆什么都不管，拔腿就走。",
+   "en": "You have a map in one hand and the doorframe in the other: plenty of research, no date. Now and then you get fed up and want to forget the whole plan and simply bolt."
+  },
+  "future": {
+   "zh": "往后碰上想学的、想去的，也许有一回当场就报了名，又有一回填到一半缩了回来。两种你可能都会再碰上，次数多了，就摸得出自己是在哪一步开始慌的。",
+   "en": "With something you'd like to learn or somewhere you'd like to go, you may sign up on the spot one time and back out halfway through the form the next. After a few rounds of both, you could begin to recognise where the nerves set in."
+  },
+  "obstacle": {
+   "zh": "怕和急轮着当家：怕的时候什么都要再查一遍，急的时候鞋带没系好就往外冲。两回都没看清脚下，一回是没敢看，一回是没顾上。",
+   "en": "Fear and haste take turns in charge: one checks everything yet again, the other is out of the door with its laces undone. Neither gets a proper look at the ground, the first for not daring to, the second for not stopping."
+  },
+  "advice": {
+   "zh": "动身之前，先挑出最可能出岔子的一处，想好到时怎么补。想得出就继续，想不出就先把这一处备好。",
+   "en": "Before you set off, pick out the one spot most likely to go wrong and think how you'd patch it. If you can see how, carry on; if you can't, get that part ready first."
+  },
+  "support": {
+   "zh": "你心里那个劝你慢点的声音可以拿来用，它就像画里崖边那只小狗。有时嫌它烦，可它知道哪里容易绊脚，听它说完能少走些回头路。",
+   "en": "The voice that tells you to slow down can be put to use; it's rather like the small dog at the cliff's edge. It can be tiresome, but it knows where people trip, and hearing it out saves some backtracking."
+  },
+  "hidden": {
+   "zh": "如果你总急着往前赶，原因也许不在前面，在手边某件还没了结的小事，比如一件等着缝扣子的外套、一个没收拾的抽屉。它很小，却可能一直在催你。",
+   "en": "If you're always in a hurry to get going, the reason may lie less ahead than close at hand, in some small unfinished matter: a coat waiting for its button, a drawer left in a mess. Small as it is, it could be what keeps pushing you."
+  },
+  "conscious": {
+   "zh": "你告诉自己要稳一点，别再头脑一热就答应。这个目标你记得很牢，牢到有些没什么风险的小事，也要想上好几天。",
+   "en": "You've told yourself to be steadier and stop agreeing on impulse. You hold to that so firmly that even small, harmless things now take you days to think over."
+  },
+  "self": {
+   "zh": "你对自己有点不耐烦，好像别人都出发了，只有你还在原地系鞋带。真被推着跑起来，你又会慌；系好了再走，才是合你自己的步子。",
+   "en": "You're a little impatient with yourself, as if everyone else had set out while you're still tying your laces. Yet being pushed into a run makes you panic; laces first, then walking, is the pace that fits you."
+  },
+  "other": {
+   "zh": "你觉得对方想到哪里是哪里，前一句说要去海边，后一句已经在看别的车票。跟着高兴很容易，跟着准备就难了，你索性先听着，不急着收拾行李。",
+   "en": "You see someone who goes wherever the thought goes: the seaside in one sentence, tickets to somewhere else in the next. Sharing the excitement is easy and preparing for it isn't, so you listen and leave your bag unpacked."
+  },
+  "bond": {
+   "zh": "你们开头跑得很快，有几件该问的事跳了过去，走到一半，才觉出两个人步子不一样。眼下像在并排走路，一会儿你在等，一会儿你在追。",
+   "en": "The two of you started fast and skipped a few things you ought to have asked; halfway along, your strides turn out to differ. It's like walking side by side, with you waiting one minute and catching up the next."
+  },
+  "environment": {
+   "zh": "你想动，眼前的条件没跟上：手续没办完，人手不够，或者有事一时走不开。门是从外头关着的，怪自己不够勇敢不太公平。",
+   "en": "You're ready to move and circumstances aren't: paperwork unfinished, too few hands, something that keeps you here for now. The door is shut from outside, so blaming your own courage isn't quite fair."
+  },
+  "hopes": {
+   "zh": "看到别人当天买票、当天就出门玩，你一边替人家捏把汗，一边有点羡慕。换到自己身上也一样：收不了场是你怕的，那股不管不顾的痛快，你又舍不得说不要。",
+   "en": "When someone buys a ticket and is off on a trip the same day, you worry for them and envy them a little. With you it's the same: you dread a mess you can't put right, yet you'd be sorry to pass up that headlong delight."
+  },
+  "option": {
+   "zh": "这一路也许走得很急，许多细节得边走边补，前一阵子或许手忙脚乱。要是心里还有没想清楚的事，路上也得给它留点空。",
+   "en": "You might set off in a rush and have to fill in the details on the way, with a scrambling first stretch. If something is still unsettled in your mind, it could need some room on the road as well."
+  },
+  "factor": {
+   "zh": "想走的劲头是只在心烦的晚上才有，还是到了平静的早晨也还在，分量不一样。它什么时候出现，本身就是一条线索。",
+   "en": "An urge to go that comes only on fretful evenings weighs differently from one that's still there on a calm morning. When it turns up is a clue in itself."
+  },
+  "gain": {
+   "zh": "也许能得到重来一次的余地，而且这回手里有了经验。原先漏掉的准备可以补上，步子放小些，试错的花费可能也跟着变小。",
+   "en": "It might give you room for a second try, this time with some experience in hand. You could make up the preparation you skipped, and with smaller steps, mistakes might cost less too."
+  },
+  "cost": {
+   "zh": "赶着出发时没谈妥的条件、没问清的规矩，可能会一件件追上来。你或许得停在半路打好几个电话，还要向帮过你的人解释。",
+   "en": "Terms you didn't settle and rules you didn't ask about in the rush may catch up with you one by one. You might have to stop halfway to make several calls, and explain yourself to those who helped."
+  },
+  "common": {
+   "zh": "你们都不太擅长拍板，挑一部电影也能从晚饭挑到睡前。慢是慢了点，好在两个人都不爱催，拿不定主意的时候总算有个伴。",
+   "en": "Neither of you is quick to decide; choosing a film can take from dinner until bedtime. It's slow, but neither of you likes to push, and there's company in being undecided."
+  },
+  "conflict": {
+   "zh": "约定在你们这里有点轻，说改就改。次数多了，答应的时候先留半句，出门前还要再问一遍，连去哪里吃饭，也带上了几分试探。",
+   "en": "Plans weigh rather little between you and change at a moment's notice. After enough of that, every yes comes with a reservation, everything is checked again before setting out, and even choosing where to eat involves some testing."
+  },
+  "communication": {
+   "zh": "话出口之前先数三下，玩笑尤其如此。有些你觉得轻飘飘的句子，别人听着可能不轻，说完补问一句对方怎么想，并不丢人。",
+   "en": "Count to three before you speak, jokes especially. A line that feels weightless to you can land heavily on someone else, and there's no shame in checking how it came across."
+  },
+  "body": {
+   "zh": "你用力气的方式有点孤注一掷，一天走两万步，接着三天不出门。冲的时候想不起要收，等歇透了，又忘了上回是怎么累着的。",
+   "en": "You spend your strength like a gambler: twenty thousand steps one day, then three days indoors. Mid-sprint you never think of easing off, and once you're rested you've forgotten what wore you out."
+  },
+  "mind": {
+   "zh": "脑子里同时有两个声音，一个催你快走，一个把出错的场面放了一遍又一遍。它们吵得太响，真正要查的那个问题倒还没去查。",
+   "en": "Two voices run at once in your head: one says hurry, the other replays everything that could go wrong. They're so loud that the one question that needs looking up hasn't been looked up."
+  },
+  "spirit": {
+   "zh": "你暂时说不清要往哪里去，心里便有点空。也许用不着先找到什么大意义，有一件小事能让你每次做完都踏实，就可以在那里歇歇脚。",
+   "en": "You can't say for now where you're heading, and it leaves you a little empty. Perhaps no grand meaning has to be found first; if one small thing leaves you settled each time you do it, you can rest there a while."
+  },
+  "persona": {
+   "zh": "说「都可以」的时候，你手里其实攥着一张反悔用的票。出发那天你会到，鞋带系得很紧，只是站在队伍的最后一个。",
+   "en": "When you say “anything's fine”, there's a return ticket crumpled in your hand. On the day, you do turn up, with your laces tied tight, standing at the very end of the queue."
+  },
+  "shadow": {
+   "zh": "有时别人邀你试试，你说「没意思」，过后又悄悄去查那是怎么玩的。嘴上不想，底下也许是担心试了不行，还被人看见。",
+   "en": "Sometimes you're invited to try something, say “boring,” and later quietly look up how it's done. What sounds like not wanting to may only be the worry of failing where people can see."
+  },
+  "whole": {
+   "zh": "过马路时先迈出一只脚，又缩回来看看两边：这一个动作里，莽撞和小心都在。你不用先改掉哪一样，才算是个靠得住的人。",
+   "en": "You put one foot off the kerb, then draw it back to look both ways: rashness and care are both in that one movement. You don't have to get rid of either before you count as someone reliable."
+  },
+  "origin": {
+   "zh": "这件事当初也许是照着「先试试」搭的，东西都没钉死，随时拆得开。说不上牢，可也正因为没钉死，如今想改哪里，还改得动。",
+   "en": "This may have been put together on a “let's just try it” basis, with nothing nailed down and everything easy to take apart. You couldn't call it solid, but for the same reason any part of it can still be changed."
+  },
+  "disturbance": {
+   "zh": "有个变动可能来得很急，没给人留准备的时间，脚下一时踩不稳。哪里还站得住，哪里得扶一把，要过些时候才看得清。",
+   "en": "A change may have come in a hurry, leaving no time to prepare, and the ground feels uncertain for now. Which parts still hold and which need propping up could take a while to see."
+  },
+  "gravity": {
+   "zh": "有个想去看看的地方一直勾着你，手边的责任也牢牢牵着你。两头都是你在意的，所以你往外走两步，又被拽回来两步。",
+   "en": "There's a place you'd love to go and see, and it keeps tempting you, while the duties close at hand hold you just as firmly. You care about both, so you take two steps out and are drawn two steps back."
+  },
+  "resources": {
+   "zh": "想动身的时候，先冒出来的往往是「钱不够、时间不够」。这话多半是实情，偶尔也可能是心里没底在说话，看重的东西就一直排在后头。",
+   "en": "When you think of setting out, the first thing to come up is often “not enough money, not enough time.” That's usually the plain truth, though now and then it may be nerves talking too, and what you value keeps waiting its turn."
+  },
+  "roots": {
+   "zh": "也许你习惯了不要固定的地方，可累的时候还是会想，有张属于自己的桌子多好。安顿下来和被困住是两回事，你可能还没把它们分开。",
+   "en": "Perhaps you've grown used to doing without a fixed place, yet when you're tired you think how nice a table of your own would be. Settling down and being trapped are different things, and you may not have separated them yet."
+  },
+  "joy": {
+   "zh": "你喜欢上什么，不是当晚就买齐全套，就是在门口转上半个月。两头都热闹，中间那段真正玩起来的时间，反而少得可怜。",
+   "en": "When something takes your fancy, you either buy the full kit that night or hover at the door for a fortnight. Both ends are lively; the stretch in the middle, where you actually play, is surprisingly short."
+  },
+  "daily": {
+   "zh": "事情来了你先动手，说明做到一半才翻，有时得拆掉重来。也有反过来的日子，光是琢磨先做哪一件，一上午就过去了。",
+   "en": "When a task lands you start at once and open the instructions halfway through, and sometimes it all has to come apart again. Other days go the opposite way, with a whole morning spent wondering what to do first."
+  },
+  "shared": {
+   "zh": "借来的东西、合租的屋子，你也许答应得很痛快，细节是后来才冒出来的。从随口一句「没问题」，到真的把它放在心上，人会在这中间沉稳一点。",
+   "en": "A borrowed car, a shared flat: you may have said yes in a flash, with the details turning up later. Between a casual “no problem” and truly keeping it in mind, a person grows a little steadier."
+  },
+  "horizons": {
+   "zh": "远方对你来说，有时就像画里山顶那片灯火，远远看着，眼前的日子就好熬一点。票价查了又查，想学的东西也换得勤，书签总停在前几页。",
+   "en": "Faraway places can be like the lights on the hilltop in the card: just looking makes the present easier to bear. You keep checking fares and changing what you want to study, and the bookmark stays in the opening pages."
+  },
+  "calling": {
+   "zh": "想做的事，你有个大概的样子，却总觉得还差一张证书、差一点经验，迟迟没跟人说。让你犹豫的，可能是一说出口就得当真。",
+   "en": "You have a rough picture of what you'd like to do, yet one more certificate or a bit more experience always seems to be missing, so you haven't told anyone. What gives you pause may be that saying it means taking it seriously."
+  },
+  "community": {
+   "zh": "新加入一个圈子时，你可能一头扎进去，答应了一堆事，过一阵才发现还没弄清大家是做什么的。先当几次客人，也不算怠慢。",
+   "en": "On joining a new group you may dive in and say yes to a heap of things, then find you never quite learned what everyone is there for. Coming as a guest a few times first isn't rude."
+  }
+ }
+}

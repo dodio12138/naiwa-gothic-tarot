@@ -1,0 +1,11 @@
+# 宝剑七、八、九：没把握的段落
+- swords_07.rev.past：「有些事没有摊开讲」接近替读者编经历。
+- swords_07.rev.shadow：说「也许有个小小的亏欠」，语气可能偏指责。
+- swords_07.up.common：「同伙式的默契」对普通伙伴关系可能偏重。
+- swords_08.up.hidden：说受困里有「安全」的好处，处境确实受限的读者可能觉得被怪罪。
+- swords_08.up.shadow：「身不由己」比「不想去」好听，同上。
+- swords_08.rev.support：「你已经越过几次线」断言了读者做过的事。
+- swords_09.up.body、rev.body：谈到睡眠和饮食，已避开症状说法，仍请留意边界。
+- swords_09.up.hidden：「对自己的责怪」可能触到正自责的读者。
+- swords_09.up.factor：中文略绕。
+- swords_09.rev.disturbance、rev.origin：贴近具体事件。

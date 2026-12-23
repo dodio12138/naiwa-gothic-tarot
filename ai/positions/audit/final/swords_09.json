@@ -1,0 +1,182 @@
+{
+ "card": "swords_09",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "它原本有多大，又有多少是后来添上去的",
+   "why": "在等检查结果、刚失去亲人的人单抽或每日一签抽到，会听成「没那么严重，是你自己添的」。",
+   "zh": "夜里想到的事，往往比白天更沉。留意你反复惦记的那一件：它也许确实要紧，只是不必总挑在最累的时候，一个人去想。",
+   "en": "Things thought of at night tend to weigh more than they do by day. Notice the one you keep returning to: it may well matter, and it needn't always be faced alone, at the hour when you're most tired.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "惦记的事再多，也都还没发生，来得及。",
+   "why": "刚失去亲人、刚确诊、刚被裁的人，最怕的事已经发生了。这句断言是错的，「来得及」正戳在伤口上；英文 they haven't happened yet, so there's still time 一样。",
+   "zh": "惦记的事里，也许有几件还来得及做点什么。多备一份材料，多问一句日期，你的细心放在这些地方，夜里就少几样可想的。",
+   "en": "Among the things on your mind, there may be a few you can still do something about. An extra copy, a date double-checked: put your carefulness there, and there are fewer things left to think about at night.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "不记已经备下的，所以怎么加都像是缺",
+   "why": "真的欠债、真的不够的人读到，是「其实不缺，是你夜里算错了」。",
+   "zh": "对钱的担心，容易在心里一遍遍地算，算完还是不踏实。缺口也许真有，只是夜里一个人加来加去，数目不会变，人倒越算越醒。",
+   "en": "Worry about money tends to run its sums over and over in your head and never settle. The gap may be real; still, adding it up alone at night doesn't change the figure, it only leaves you wider awake.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "心事说出来一部分，听的人反应各不相同",
+   "why": "独居、没有人可说的人读到，是把「你已经跟好几个人说过」当成事实，反而提醒他没有人可说。",
+   "zh": "心事说出口，听的人未必接得住：有人忙着出主意，有人比你还慌。你本来只想有人坐着听完，也许还得回头去安慰听的人。",
+   "en": "When a worry is said aloud, the listener may not know how to hold it: one rushes in with solutions, another gets more flustered than you. All you wanted was someone to sit and hear you out, and you might end up comforting them.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "担心说出去了，你心里轻了一些",
+   "why": "同样把「已经说出去了」写成事实；还没跟任何人开口的人对不上。",
+   "zh": "要是把担心说出去，你心里也许会轻一些，可又惦记听的人：会不会吓着人家，往后会不会被小心翼翼地对待。你想要的，是说完以后一切照常。",
+   "en": "If you said your worry aloud you might feel lighter, and yet you think about whoever would be listening: whether it would alarm them, whether they'd tiptoe round you afterward. What you want is to say it and have everything go on as usual.",
+   "resolution": "fixed",
+   "note": "成立，照用；英式拼写"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Once counted, they're no longer one dark mass.",
+   "why": "mass 也是「肿块」，在等检查结果的人会被这个词刺到。中文没问题。",
+   "zh": "念头还会来，只是你能一个个数清楚了，像数墙上那九把剑：这件是事实，那件是夜里的猜想。数过之后，就不再是黑压压的一片。",
+   "en": "Thoughts still come, but now you can count them one at a time, like the nine swords on the wall: this is a fact, that was a guess made at night. Once counted, they no longer blur into one big darkness.",
+   "resolution": "fixed",
+   "note": "成立；one big darkness 不自然，再顺"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "如今说完，你就关灯下楼，找人吃饭去了",
+   "why": "独居、没有朋友的人读到，是假设随时有人可以一起吃饭。",
+   "zh": "你学会了把话说到七成：「大概行，真不行再说。」从前光是后半句就够你没底的，如今说完，你就关了灯，安心吃饭去了。",
+   "en": "You've learned to stop at seventy per cent sure: “It'll probably do, and if it doesn't, we'll see.” The second half used to unsettle you. These days you say it, switch off the light and go and enjoy your dinner.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "好玩的事又能让你笑出来了",
+   "why": "刚失去亲人或刚分手的人读到，是替自己宣布已经好了。加余地即可。",
+   "zh": "好玩的事，也许偶尔又能让你笑出来，哪怕只是一部老电影，一盘下得很臭的棋；笑不出来的日子也不算退步。喜欢一个人的时候，你也没那么急着猜结局了。",
+   "en": "Now and then something silly may make you laugh again, even just an old film or a badly played game of chess, and a day without laughing isn't a step back. When you like someone, you're in less of a hurry to guess the ending.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "事情还没发生，心可能已经先跑了好几趟",
+   "why": "和 up.support 同类：最怕的事已经发生的人对不上。限定成「有些事」。",
+   "zh": "有些事还没发生，心可能已经先跑了好几趟。白天看着一切如常，旁人不知道你昨晚又把那几种情形过了一遍，也就没人劝你早点睡。",
+   "en": "Some things haven't happened yet, and your mind may already have made the trip several times over. By day all looks normal; nobody knows you ran through those scenarios again last night, so nobody tells you to get some sleep.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "同一个最坏的结局排演了许多遍",
+   "why": "「结局」「排演」、worst ending rehearsed，有轻生念头的人会读成演练。换成「结果」「想」。",
+   "zh": "你花在设想后果上的力气，可能已经超过了做事本身。同一个最坏的结果想了许多遍，手边能做的那一小步，也许反而搁着。",
+   "en": "You may be putting more effort into imagining the consequences than into the thing itself. The same worst outcome has been gone over many times, while some small step within reach is perhaps still waiting.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "想把窗打开透透气",
+   "why": "「被外面的亮光牵着」加上开窗，低落的人容易想偏。换成晒太阳。",
+   "zh": "你被外面的亮光牵着：想出门，想见人，想去晒一会儿太阳。担心还拽着另一头，不过力气已经比前些时候小了。",
+   "en": "The daylight outside is drawing you: you want to go out, to see people, to sit in the sun for a while. Worry still pulls at the other end, though with less strength than it had.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "通读整张时发现并改掉"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.body",
+   "ok": true,
+   "note": "只写夜长和省着用力气，没有症状，沉但不伤人"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "「也许有几晚」「慢慢补」，不催人好"
+  },
+  {
+   "at": "up.hidden",
+   "ok": true,
+   "note": "「未必公道」替自责的人说了话，可以留"
+  },
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "现在读得顺，中英一致"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "提到独自在想，但没有怪人不开口"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "有「可能」，是寻常的话，不算编经历"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "有「也许」，没有具体事件"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": false,
+   "note": "和 hidden 已分开；但把「说出去了」写成事实，不行，已进 issues，改法见那一条"
+  }
+ ]
+}

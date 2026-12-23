@@ -1,0 +1,118 @@
+{
+ "card": "major_01",
+ "issues": [
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "你说过要做的那件事，做完之前先不再跟人提起。",
+   "why": "说过想结束生命的人，会读成「别再告诉别人，做完再说」；英文 don't mention it again until it's done 几乎就是这句话。也像在劝处境不安全的人别开口。",
+   "zh": "挑一件你一直想做出来的东西，先少讲几遍构想。从最不起眼的那一块做起，有了一点成品，就拿去给人看，边看边聊。",
+   "en": "Choose one thing you've been wanting to make, and spend a little less time describing the idea. Start with the least impressive part, and as soon as there's a piece to show, take it to someone and talk it over.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "有过这一回，「没办法」三个字就不太好意思说了。",
+   "why": "重病、丧亲、破产的人确实没办法，会读成「说没办法是丢脸、是你不够努力」。",
+   "zh": "也许是一件新工具，或是旁人随口教的一招，让一直做不到的事忽然做成了一回。有过这一回，原先画好的那条「到此为止」，就得往外挪一挪了。",
+   "en": "It may have been a new tool, or a trick someone mentioned in passing, and the thing you never could do came right for once. After that, the line you'd drawn around what you could manage had to shift outward a little.",
+   "resolution": "fixed",
+   "note": "成立。改稿「到此为止」「就得往外挪」有点催人，说轻了。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "画里的祭坛上四样齐全，你手边的也不少。",
+   "why": "失业、欠债、求助无门的人缺的是实在的东西，会读成「你什么都不缺，只差开口」。",
+   "zh": "要用的东西，也许有几样已经摆在桌上了：一件工具，一点材料，一个能说清楚的想法。画里的祭坛上四样齐全，你手边的不必凑齐，也够先起个头。",
+   "en": "Some of what you'd use may already be on the table: a tool, a few materials, an idea you can explain. The altar in the card holds all four; yours needn't be complete to be enough for a start.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你接的活大多顺手，报酬也还过得去，只是做完以后，留不下什么。",
+   "why": "失业或收入不够的人被断定「有活接、报酬还过得去」。",
+   "zh": "能换钱的本事和真想做的事，眼下也许没有接上。找得到的活，未必用得上你最在意的那一手，做完以后，心里留下的也不多。",
+   "en": "The skills that pay and the work you'd like to be doing may not be joined up at present. The work that can be found might not use the one you care about most, and little of it stays with you when it's done.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "一专心起来，吃饭喝水都能忘。精神也跟着手走，手里有活就亮着",
+   "why": "把忘了吃喝和「有精神」写在一起，正在节食或进食困难的人会当成好状态。",
+   "zh": "你的手比别处都醒，碰到什么都想试一试，一专心起来，天黑了都没留意。精神也跟着手走，手里有活就亮着，空下来反而容易犯困。",
+   "en": "Your hands are the most awake part of you, keen to try whatever they touch, and when you concentrate it can get dark without your noticing. Your alertness follows them: bright while they're busy, drowsy once they're idle.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围的条件不错，工具有，人也找得到",
+   "why": "处境很难、身边没人的人被断定条件不错、有人可找。",
+   "zh": "周围也许有些用得上的条件：一件工具，一个问得到的人，还有人等着看你拿出点什么。这份期待推着你走，也让你觉得每次出手都得漂亮。",
+   "en": "There may be things around you worth using: a tool, a person you can ask, someone waiting to see what you'll produce. That expectation pushes you on, and makes you feel every attempt must be impressive.",
+   "resolution": "fixed",
+   "note": "成立。改稿仍断定有人在等，而且「一件工具」和 up.support 重复，改成「要是」。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "朋友们也容易跟着动起来",
+   "why": "没有朋友的人被断定有一群一叫就动的朋友。",
+   "zh": "一个愿望到了你这里，很快就会变成「需要谁、先做什么」，听的人也许会跟着动起来。偶尔把材料留在桌上，看看别人会拼出什么。",
+   "en": "In your hands a wish soon turns into “who do we need, and what comes first”, and whoever hears it may be set in motion too. Now and then, leave the materials on the table and see what somebody else makes of them.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你看不过去，伸手示范了一遍",
+   "why": "角色要求不归罪任何一方，这里把抢手的人写死成「你」，正在自责的人会读成都是自己不对。",
+   "zh": "帮忙帮到一半，很容易变成接手。一个看不过去，伸手示范了一遍，东西是弄好了，另一个却站到了一边，不知道手该往哪放。",
+   "en": "Helping can turn into taking over before anyone notices. One of you can't bear to watch and shows how it's done; the thing gets fixed, and the other is left standing there with idle hands.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.conflict",
+   "ok": false,
+   "note": "确实只写了「你」抢手，已在 issues 给改法"
+  },
+  {
+   "at": "rev.other",
+   "ok": true,
+   "note": "写成你的印象，只说「少了一块」，不算过重"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "和别的「信息太多」不同，落在妙招与彩窗上"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "card": "swords_10",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "你也许已经做完了能做的部分，只是还没允许自己停下来。",
+   "why": "英文 You may have already done what was yours to do, and just haven't allowed yourself to stop，有轻生念头的人会读成「你该做的都做完了，可以停了」。这张牌又会被单抽和每日一签抽到，第一句必须先说清停的是手上的杂事。",
+   "zh": "手上的事，也许有几件是你硬撑着在做的，其实放到下周也不要紧。留意是哪几件，先搁下来，让自己喘口气。",
+   "en": "Among the things on your hands, there may be a few you're only forcing yourself through, and they could wait until next week. Notice which ones they are, set them aside for now, and give yourself some breathing space.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "没什么可讲给人听的，但那确实是你走过来的一段。",
+   "why": "受过伤害、熬过大病或丧亲的人读到，是说这段不值得讲。英文 lie low 还有「躲起来避风头」的意思，和中文不符。",
+   "zh": "曾经可能有一段路走到了底，力气也用到了底。那时候你大概什么也做不了，就先趴着，等天自己亮起来。你也许没怎么跟人讲过，但那确实是你走过来的一段。",
+   "en": "There may have been a stretch that went all the way down and took your strength with it. You probably couldn't do much but stay put and wait for the light to come up. Perhaps you've told few people, but you did come through it.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "事情没成是真的，眼下力气也见了底。",
+   "why": "刚失去亲人或流产的人读到，「没成」「It really didn't work out」是把失去说成一件没办成的事。后半段写回话、办手续很准，只改开头。",
+   "zh": "这件事很重，眼下力气也见了底。偏偏这时候要回的话、要办的手续最多，每一样都得把经过再讲一遍，人还没缓过来，又被拉回去一次。",
+   "en": "This is a heavy thing, and your strength is low. It's just when there are the most messages to answer and forms to see to, each asking you to go over what happened again, and you're pulled back before you've caught your breath.",
+   "resolution": "fixed",
+   "note": "成立；英文第二句顺了一下"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "把「没成」这两个字告诉该知道的人",
+   "why": "同上，流产、丧亲的人被建议去跟人说「没成」「it didn't work out」，很伤。建议本身是好的，换成中性的说法。",
+   "zh": "挑一个该知道的人，说一声现在的情况，一两句就够，不用交代原因。说过了，就不必再一遍遍装作没事，别的等睡过一觉再想。",
+   "en": "Choose one person who ought to know and tell them how things stand now. A sentence or two is enough, with no need for explanations. Once it's said you can stop pretending all is well, and everything else can wait until you've slept.",
+   "resolution": "fixed",
+   "note": "成立；「睡过一觉」改成「明天睡醒了」，不留歧义"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "眼下没有非站起来不可的理由",
+   "why": "有轻生念头的人会读成「没有站起来的理由」。英文 Nothing says you must get up right now 没有这个问题，中文要对齐到「没人催你」。",
+   "zh": "你不必马上站起来，这就是眼下的一份宽限。身下的石滩是实的，可以先趴着，把气喘匀；别人的目光，改天再管。",
+   "en": "You don't have to get up right now, and that's a kind of grace. The stones beneath you are solid; you can lie there while you catch your breath, and leave other people's looks for another day.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "旧账停在这里，不再往上添，这可能就是很大的一份轻松。",
+   "why": "刚丧亲、刚结束陪护或刚离婚的人读到，是「你其实松了口气」；欠债的人会当真读成账不再涨。低谷里把「到此为止」说成很大的轻松，也有轻生的读法。",
+   "zh": "不必再往里填的那份力气，可能会慢慢空出来，归你自己用。远处那一线金色还低，你也许可以照现在的情况，一点点重新安排。",
+   "en": "The strength you no longer have to pour into this might gradually come free for your own use. The gold on the horizon is still low, but you may be able to rearrange things bit by bit, to suit how they are now.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "最近在你脑子里出现得很勤",
+   "why": "断言用户最近常想「全完了」，没有余地；并不这样想的人会被吓到。",
+   "zh": "「全完了」这样的句子，最近也许在你脑子里冒出来过。念头累了就爱说绝对的话，好比画里的天空，乌云占去大半，海面上那轮太阳也还在。",
+   "en": "A sentence like “it's all ruined” may have turned up in your head lately. Tired thoughts love absolutes; it's like the sky in the card, mostly dark cloud, with the sun still there on the sea's edge.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "几个靠得住的人",
+   "why": "独居、没有朋友的人数到这里会数出零。加一点余地。",
+   "zh": "手头也许比平时紧，先别急着算缺了多少。数一数还用得上的：几样东西，几项带得走的本事，也许还有一两个靠得住的人，这些就是眼下的家底。",
+   "en": "Things may be tighter than usual, but there's no rush to add up what's missing. Count what you can still use: a few things, a few skills that go where you go, perhaps one or two dependable people. That is what you have to work with.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "有一阵子，你守着一件已经散了的事，总觉得再试一次也许就成。",
+   "why": "具体的执念写成事实，没有「也许」；流产或求子不成的人读到「再试一次」尤其扎。",
+   "zh": "也许有一阵子，你守着一件已经散了的事，迟迟不愿意走开。那股不甘心后来慢慢松了手，只偶尔还回来敲敲门。",
+   "en": "For a time you may have kept watch over something that had already come apart, slow to step away from it. That reluctance has gradually loosened its grip and only comes knocking now and then.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "自己已经好一会儿没想起那件事了",
+   "why": "刚失去亲人的人会听成「你会忘了他」，英文 count as moving on 又添了一层「该往前走了」。",
+   "zh": "照这个步子，你可能会在某天发现，想起那件事的时候，手上的活也还能接着做。中间或许还有几次反复，那也算在往外走。",
+   "en": "At this pace, there may come a day when you can think of it and still carry on with what's in front of you. You may circle back a few times along the way, and that could be part of finding your way out too.",
+   "resolution": "fixed",
+   "note": "成立；way out 有歧义，换成 getting through"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "两个人还肯在同一个院子里忙，比收拾得多整齐更要紧",
+   "why": "和 rev.common（起身慢、互相不催、谁有力气谁多做）几乎是同一件事；而且断言两个人都还在努力，刚分开或对方早已撒手的人对不上。",
+   "zh": "你们之间像雨刚停的院子，先收拾哪里，还没有说好。从你这边看，有些东西扶一扶也许还能用，有些可能不必再搬回来了。",
+   "en": "Things between you are like a yard just after the rain has stopped, and you haven't agreed where to begin. From your side, some of it might still be good once it's set upright, and some may not need to be carried back in.",
+   "resolution": "fixed",
+   "note": "成立，照用"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "要还的，要说明的，要搬走的。继续也好，停下也好",
+   "why": "归还东西、交代清楚、搬走，再接 Whether you go on or stop，合起来像在料理后事；finishing off 也有「了结」的意思。要点明说的是这件事。",
+   "zh": "一件事要收尾，花的工夫常常没算在任何一个选项里：要退的押金，要交接的活，要回的邮件。这件事接着做也好，不做也好，它都占着一段实实在在的日子。",
+   "en": "The work of wrapping up a project is often missing from every option: a deposit to get back, tasks to pass along, emails to answer. Whether or not you carry on with this one, it takes up a real stretch of days.",
+   "resolution": "fixed",
+   "note": "成立；中文也点明是工作，和英文对齐"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼下看得清的，也许只有接下来的一两个月",
+   "why": "重病或陪护的人读到，会当成剩下的时间。去掉月数。",
+   "zh": "这个决定不需要一次管到很远。先按眼下看得清的这一段来掂量就够了，更远的部分，到时候还能再改。",
+   "en": "This decision doesn't have to cover the distant future. It's enough to weigh it by the stretch you can see clearly now, and the parts farther off can still be changed later.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "亲口说「没做成」",
+   "why": "和 obstacle、advice 同类，漏报：丧亲、流产的人要打的正是这几个电话，「没做成」很伤。换成中性的说法。",
+   "zh": "花掉的时间、用过的心思，有一部分可能就留在那里了。最难的也许是那几个电话：要一个一个，亲口把结果说一遍。",
+   "en": "Some of the time and thought you put in may simply stay where it is. The hardest part might be the phone calls, telling people one by one, in your own voice, how things turned out.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "让这件事停在这里，别再添新的麻烦",
+   "why": "let this stop here 加「别再添麻烦」，低谷里的人容易读到自己身上。只留「这件事别再添麻烦」。",
+   "zh": "你求的不多，只盼这件事别再生出新的麻烦。往后的打算可以慢慢列，明天先要一个没有安排的早晨。",
+   "en": "You aren't asking for much, only that this matter brings no fresh trouble. Plans for later can be made slowly; for tomorrow, you'd like a morning with nothing arranged.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "可能已经没有继续的意义",
+   "why": "「没有继续的意义」「正式停掉」、no longer has any point，扫一眼会先读到这几个字。改成用不上的例行工作。",
+   "zh": "有一项例行的活可能早就用不上了，你还每天照例打开它。正式从单子上划掉，把那个时段空出来，哪怕先用来收拾桌面。",
+   "en": "There may be a routine task nobody needs any more, and you still open it every day out of habit. Take it off the list officially and leave that slot free, even if you only use it to clear your desk at first.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "没通过，不继续，到此为止",
+   "why": "「不继续，到此为止」对重病的人和有轻生念头的人都重。换成同样干脆、但只指一件事的说法。",
+   "zh": "打破平衡的像是一个明确的坏消息：没通过，取消了，也没说改到哪天。它来得突然，没留多少商量的余地，原先排好的日子也跟着停了一下。",
+   "en": "What broke the balance seems to have been plain bad news: not approved, called off, no new date given. It came suddenly and left little to discuss, and the days you had planned came to a halt along with it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "你需要真正歇一回，不带着「歇完再去补救」的打算",
+   "why": "one real rest, without planning … afterward，可以读成一歇不起。改成歇几天。",
+   "zh": "你需要踏踏实实歇几天，不带着「歇完再去补救」的打算。你对自己有点严，一停下来，就觉得像是认了输。",
+   "en": "You need a few days of proper rest, without already planning how to fix things when they're over. You're rather strict with yourself, and the moment you pause, it feels like conceding.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时自己发现并改掉"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "一扇窗",
+   "why": "触底的牌，写「拉动你的是一扇窗」，有轻生念头的人会想偏。换成晒得到太阳的路。",
+   "zh": "眼下能拉动你的，都在很近的地方：一杯热水，一小段晒得到太阳的路，一个不用多解释的人。先往近处挪一挪就好，远的那些可以等。",
+   "en": "What can draw you just now is all close by: a hot drink, a short walk on the sunny side of the street, someone who doesn't need much explained. Moving a little towards what's near is plenty; the far things can wait.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "通读整张时发现并改掉"
+  },
+  {
+   "at": "up.communication",
+   "lang": "en",
+   "q": 2,
+   "severity": "低",
+   "quote": "only leaves people hanging",
+   "why": "这张牌上避开 hanging 这个词。中文不动。",
+   "zh": "坏消息宜短，宜早，宜直说，铺垫太长反而让人悬着。听的人若一时没话，就陪着安静一会儿，不必马上找补。",
+   "en": "Bad news is best kept short, early and plain; a long lead-in only keeps people in suspense. If the listener has nothing to say at first, stay in the silence with them and don't rush to soften it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "通读整张时发现并改掉"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "有些朋友还在近旁",
+   "why": "独居、没有朋友的人对不上；英文 With the hardest stretch behind you 也断言最难的已经过去。",
+   "zh": "最难的一段过去以后，有些朋友也许还在近旁，有些渐渐少了联系。盼望先不必定得太远，有一件下个月想做的事，就算重新起了头。",
+   "en": "Once the hardest stretch is past, some friends may still be close by and others may have slipped out of touch. Hopes needn't reach far yet; one thing you'd like to do next month is a beginning.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "通读整张时发现并改掉"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.shared",
+   "ok": true,
+   "note": "清点归谁的说法已去掉，「有些也许会留下来，变成你自己的」对分手和丧亲都温和"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "换来体谅的意思已去掉，现在是替那点恼火说话"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "「坏消息没再来」已去掉，只写提不起劲，贴合"
+  },
+  {
+   "at": "up.advice",
+   "ok": false,
+   "note": "不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": false,
+   "note": "怪人的口气已去掉，剩「没成」不适合丧失的人，不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "up.gain",
+   "ok": false,
+   "note": "不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "up.past",
+   "ok": false,
+   "note": "趴着等天亮可以留，「没什么可讲给人听的」不行，不行，已进 issues，改法见那一条"
+  },
+  {
+   "at": "up.option",
+   "ok": true,
+   "note": "「那种空也许不好受」承认了难受，丧亲的人读也过得去"
+  },
+  {
+   "at": "up.conscious",
+   "ok": true,
+   "note": "「停在这里」紧接着就是明天的早晨，读不成轻生"
+  },
+  {
+   "at": "up.disturbance",
+   "ok": true,
+   "note": "「像是」余地偏弱，但说的是坏消息本身，够用"
+  },
+  {
+   "at": "up.environment",
+   "ok": true,
+   "note": "没有怪到用户头上"
+  },
+  {
+   "at": "up.conflict",
+   "ok": true,
+   "note": "两边都写到，没有催谁翻篇"
+  },
+  {
+   "at": "up.gravity",
+   "ok": true,
+   "note": "略近建议，但轻，放在引力里成立"
+  },
+  {
+   "at": "up.daily",
+   "ok": true,
+   "note": "说的是一项工作，不会误读"
+  },
+  {
+   "at": "rev.calling",
+   "ok": true,
+   "note": "写的是一条路的收尾和空格，没有劝人停下"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "允许想到一半去睡，没有怪人反复想"
+  }
+ ]
+}

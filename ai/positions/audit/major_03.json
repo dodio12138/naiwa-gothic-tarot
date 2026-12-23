@@ -1,0 +1,167 @@
+{
+ "card": "major_03",
+ "read": 76,
+ "verdict": "画面基本都对得上，句子顺，具体。毛病在取材太窄：正位几乎全靠种东西和吃饭两个比方撑着，逆位大半在说「只顾别人、自己排最后」；正逆位的阻碍写成了同一件事。",
+ "issues": [
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "大事小事都绕不开你",
+   "why": "和 rev.obstacle「拿回来自己重做一遍，于是活和累都留在你这里」是同一个卡点：什么都由你包办、别人插不上手。付出过度本来是逆位的牌义，正逆位在这里分不开。",
+   "fix": "正位换成丰饶自己的难处，例如待得太舒服不想动、养的东西多了一样也舍不得摘；包办留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你可能只顾着浇水",
+   "why": "种植的比方过多：present、future、hidden、environment、hopes、gain、mind、spirit、origin、daily、shared 都在说土、枝、浇水、扎根、收成，cost、option 也说「会长的东西」，超过八段。每段单看都行，连起来像同一段话。",
+   "fix": "留 future、gain、shared 等五六段，其余写美感、感官、陪伴、创作，用平常话说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "先一起吃顿饭",
+   "why": "吃喝撑了约十五段：advice、support、conscious、bond、common、conflict、communication、body、spirit、gravity、resources、roots、joy、horizons、community 都有饭、菜、汤、茶、食材之类。",
+   "fix": "留 body、roots、joy 等五六段，别的换成布置住处、手作、衣料、花草、散步。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你可能要交出许多零碎时间",
+   "why": "option「总有人或事等着照看」、factor「每天要花多少功夫」、cost「交出许多零碎时间」、disturbance「占满了你原先的空当」、hopes「离不开人照看」说的是同一层：要花时间照看。option 和 factor 会在同一个牌阵里出现，选择类的几段最该分开。",
+   "fix": "照看占时间只留给 cost；factor 换成别的掂量点（例如这件事能不能慢慢来），option 写那一边的心境。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你一直没把它当回事",
+   "why": "和 up.message「不声不响，很容易被你当成本来就有的」、up.present「没发现有几样已经可以摘了」是同一个意思：有东西长好了你没注意。遮住位置名分不出是启示还是潜在影响。",
+   "fix": "hidden 改写没留意到的动力，例如照顾人的时候也想被需要，或对美和舒适的要求在左右你的选择。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "会给的你，和想被照顾的你",
+   "why": "和 rev.whole「肯给的是你，给不动了的也是你」、rev.shadow「你也想被人照顾一回」、rev.hidden「等人发现你累了」意思几乎一样，正逆位的自性分不开；两段 whole 也都是「X 的你和 Y 的你」这个骨架，写作说明点名要避开。",
+   "fix": "正位写爱享受、爱美的一面和能生养的一面怎样合在一起，换掉「……的你，和……的你」的句式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "戴着星星冠冕坐得端正也好",
+   "why": "画面写的是「靠坐」在红丝绒宝座上，姿态放松，不是端正地坐着；英文 Sitting up straight 更明确地说反了。",
+   "fix": "改成「戴着星星冠冕靠坐在那里」，英文同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你手里的东西够用，也愿意拿出来分",
+   "why": "直接断言用户钱物够用。手头正紧的人在第二宫读到会很刺，也没有留余地。",
+   "fix": "改成从看重什么写起，不判断够不够，例如「比起攒着，你更看重东西能让日子变舒服」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你常是那个张罗聚会、记得谁不吃香菜的人，大家因为你聚得起来",
+   "why": "community 属于要留余地的角色，这里写成朋友间的既成事实，连别人为什么来都断定了。",
+   "fix": "加「也许」，去掉「大家因为你聚得起来」，重点放在你希望群体是什么样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "留一份饭，顺路带样东西，一起把屋子收拾出来",
+   "why": "bond 也用在第七宫（伴侣、合作），朋友和合作伙伴读到「一起把屋子收拾出来」会别扭；末句「你也感觉得到」又替用户断定了感受。",
+   "fix": "换成伴侣、朋友、搭档都成立的小事，删掉「你也感觉得到」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "more has piled up than you'd think",
+   "why": "piled up 说工作时是「积压了」，和中文「攒得比你以为的多」正好相反。",
+   "fix": "改成 you've built up more than you'd think 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你常在成全别人的成果",
+   "why": "逆位过半段落在讲「力气给了别人，自己排最后」：message、past、hidden、self、persona、environment、mind、resources、body、daily、calling、community，超过八段，互换位置也通。牌义里的灵感枯竭、控制太多、占有、关系要两个人浇水写得很少。",
+   "fix": "最多留七八段，其余分给创作停滞、管得太密、不会接受照顾、和自己的喜好断了联系。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你可能一直在等人发现你累了",
+   "why": "和 rev.shadow「你也想被人照顾一回」是同一个没说出口的愿望，两段遮住位置名分不开。",
+   "fix": "保留 hidden；shadow 改写牌的另一面阴影，例如用付出来留住人、或享受别人离不开自己。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "吃喝冷暖归一个人管，其他人慢慢习惯了",
+   "why": "起源也用来问工作、考试、计划，「吃喝冷暖」只适合家里的事；而且没有「也许」，像在说用户家里的往事。英文 everyone's comfort 反而宽一些。",
+   "fix": "改成「有个人多担了一些，旁人慢慢习惯了」这类不限家庭的说法，并留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "本该让你歇脚的地方，如今样样都攀着你",
+   "why": "断定用户的家让人喘不过气，roots 要求留余地、不假设家庭情况。",
+   "fix": "开头加「也许」，或改写成你想要怎样的歇脚处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一群人里你总是管后勤，热闹散了，留下来洗杯子的也是你",
+   "why": "community 要留余地，这里是既成事实的口气，还带出一点别人占你便宜的意思。",
+   "fix": "加「也许」「有时」，不写别人不帮忙。",
+   "resolution": "fixed"
+  }
+ ]
+}

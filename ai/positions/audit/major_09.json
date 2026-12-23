@@ -1,0 +1,217 @@
+{
+ "card": "major_09",
+ "read": 76,
+ "verdict": "画面全部对得上，正位整体扎实。问题集中在两处：逆位大半靠「不跟人说、不跟人来往」一个意思撑着；阴影、群体、日常几段把猜测写成了用户做过的事，读着像被数落。",
+ "issues": [
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "有些反馈你没听进去，转身说是对方不懂行",
+   "why": "阴影位说的是猜测，这里没有「也许」，直接断定用户拒听反馈还贬低别人，既编了经历又带指责。",
+   "fix": "改成有余地的倾向，比如听到某些反馈时可能先想到对方不懂，别写成已发生的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "可也很久没给过他们机会了",
+   "why": "群体位要留余地。前面已断定用户只看不回、总说下次，这里再把疏远算到用户头上，对正孤单的人像责备。",
+   "fix": "加「也许」，收尾落在想要什么样的一群人，去掉「没给机会」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "朋友不多，留下的几个都谈得深",
+   "why": "把用户的朋友多少写成既成事实，WRITER_BRIEF 点名 community 不能这样写。",
+   "fix": "改写成偏好：你更喜欢人少、能谈深的圈子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "常常到了交出去那天，才知道要求早就改了",
+   "why": "编了一件反复发生的具体工作失误，没有余地，多数人对不上。",
+   "fix": "改成可能的风险：埋头久了，要求有变动也可能最后才知道。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "好几次连试都没试，你就替对方答了",
+   "why": "「好几次」是编出来的经历，加上「下得太早」，两句连着数落。",
+   "fix": "保留「觉得说了也不懂」这个卡点，去掉次数，语气放平。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "后来的别扭多半能追到这里",
+   "why": "把后来的不顺归因到用户当初一个人定方向，既断言往事也像归罪。这个收尾在 major_10、major_11 的同一段又出现。",
+   "fix": "写起点的样子即可，归因改成「也许」或删掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有心事先自己收着，等对方看出来",
+   "why": "断言了对方也在憋着、也在等，等于替对方说出心里想法。",
+   "fix": "改成从用户角度看到的相处习惯：碰到心事，你们之间好像都不太先开口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "笑话听不懂，有事也不再来问你",
+   "why": "选择的代价还没发生，这里整段用已经发生的口气，没有一个「可能」，读成预测。",
+   "fix": "补「可能」「也许」，写成会承担的风险。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有些人慢慢就不再叫你了",
+   "why": "同样是对别人今后做法的断言，没有余地。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这话你大概不爱听",
+   "why": "先判了傲气，再预先说用户会抗拒，语气像训人。",
+   "fix": "删掉这句，直接用「也许」带出那点傲气。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你嘴上说没事，心里晃了晃",
+   "why": "前半句有「也许」，后半句却断定用户当时怎么说、心里怎样。",
+   "fix": "改成「可能嘴上说没事」一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "看看自己有多久没主动找过谁了",
+   "why": "逆位的母题「不跟人说、不跟人来往」远超八段：message、past、obstacle、hidden、option、factor、cost、communication、gravity、joy、calling、community、origin、resources。牌义里「拒绝反思」和「被事务围住、静不下来」只有 present、environment 等很少几段写到。",
+   "fix": "从 factor、option、gravity、resources、calling 里挑几段，改写拒绝反思和没空静下来这两层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "又不愿让人看半成品",
+   "why": "「没做好不给人看」用了四次：hidden（不想让人看见还没准备好的样子）、advice（半成品也可以拿出来）、joy（不给人看就没人挑剔）、calling。joy 和 calling 几乎是同一段。",
+   "fix": "joy 或 calling 换一层意思，这个例子只留一两处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "还是会回到那个问题跟前",
+   "why": "和 up.mind「别的念头来来去去，最后都连回它身上」是同一句话；up.hidden（有个问题一直没放下）、up.conscious（想把一件事真正弄明白）也是同一个意思。",
+   "fix": "gravity 换成别的拉力，比如对清静本身的向往，或想把所得带给别人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "什么都想先自己琢磨透了再开口",
+   "why": "「想好了才开口」正位出现八次左右：obstacle、support、self、persona、communication、community、origin、shared。",
+   "fix": "persona、community、shared 里改掉一两处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "越是有人敲门，门关得越紧",
+   "why": "和 up.conflict「退开的人觉得被追着，等着的人觉得被晾在一边」是同一个一追一退，只换了比方，正逆位分不开。",
+   "fix": "逆位改写另一种摩擦，比如一方长期不表态，另一方只好自己猜着定。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两边都在等对方先开口",
+   "why": "和 rev.common「等对方看出来」意思重复，关系和共同基础没分开。",
+   "fix": "common 改写真正共有的东西，把互相等留给 bond。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是让另一个人知道你真实的难处",
+   "why": "和 up.shared「把还没想好的心事也拿给信得过的人看」落点一样，rev.advice 也是找信得过的人讲。",
+   "fix": "逆位落在怎样共用、怎样分担上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两个都是真的",
+   "why": "和 up.whole「爱清静和惦记别人都是真的」用了同一个判断句。",
+   "fix": "换一种把两面放在一起的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "剩下的路你想亲自走到、亲眼看过才算数",
+   "why": "「路」不能「走到」，前面说的又是学问，搭配乱了。",
+   "fix": "改成「剩下的你想亲自走一遍才算数」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You hear no verdicts",
+   "why": "verdicts 是裁决，和中文「评价」不符，读着突兀。",
+   "fix": "改成 You get no feedback。",
+   "resolution": "fixed"
+  }
+ ]
+}

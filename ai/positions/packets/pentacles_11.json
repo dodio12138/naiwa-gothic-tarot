@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_11",
+ "name": {
+  "zh": "星币侍从",
+  "en": "PAGE OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "学习",
+   "踏实",
+   "新计划"
+  ],
+  "en": [
+   "Study",
+   "Diligence",
+   "New plans"
+  ]
+ },
+ "upright": {
+  "zh": "在春天的草地上双手举着一枚星币仔细端详。一个踏实的学生：认真学习、规划未来、从小处开始。",
+  "en": "In a spring meadow, holding up a coin and studying it closely. A diligent student: learning carefully, planning ahead, starting small."
+ },
+ "reversed": {
+  "zh": "只想不做、拖延，或者对学习失去兴趣。",
+  "en": "All plans and no action, procrastination, or losing interest in learning."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天学一点点新东西。",
+   "en": "Learn a little something new today."
+  },
+  "reversed": {
+   "zh": "把大计划切成今天能做的一小块。",
+   "en": "Cut the big plan into one piece you can do today."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "慢热但认真，一步一步建立信任。",
+   "work": "适合考证、进修、开始一份新工作或理财计划。"
+  },
+  "reversed": {
+   "love": "想得多做得少，关系停在原地。",
+   "work": "拖延、半途而废，或者目标不切实际。"
+  }
+ },
+ "picture": {
+  "zh": "春日开花的草地上，戴墨绿天鹅绒贝雷帽、披墨绿金纹短斗篷的奶蛙站着，双手把一枚大金星币举在脸的右侧；头顶是开白花的大树，身后有犁过的田和一架木犁，地上一只麻袋洒出金色颗粒，远处是粉色花树、树林和柏树，前景开满野花和白百合。",
+  "en": "In a flowering spring meadow, Naiwa in a dark green velvet beret and a short dark green cape with gold embroidery stands holding a large gold pentacle up beside the right side of its face with both hands; a white-blossoming tree spreads overhead, a ploughed field and a wooden plough lie behind, a burlap sack spills golden grains on the ground, pink-blossoming trees, woods and cypresses stand in the distance, and wildflowers and white lilies fill the foreground."
+ },
+ "symbols_zh": [
+  "奶蛙站在草地上，戴墨绿天鹅绒贝雷帽（插一根金羽、别一枚刻星圆徽），披墨绿天鹅绒短斗篷，金线藤叶刺绣，胸前刻星圆扣系着金色编绳和流苏",
+  "双手把一枚大金星币竖着举在脸的右侧，币面刻五角星和月桂叶环",
+  "奶蛙头朝正前方，眼珠偏向右侧星币的方向，嘴是一条平直的线，表情平静认真；看不准是否在凝视星币",
+  "奶蛙双脚并立站稳，没有迈步",
+  "身后一大片刚犁过的褐色田垄",
+  "田边停着一架旧木犁",
+  "草地上一只敞口麻袋，洒出一堆金色颗粒",
+  "头顶一棵开满白花的大树，树干在左侧",
+  "远处一片树林，夹着粉色花树和几棵柏树",
+  "满地粉、紫、黄、白色野花",
+  "几朵盛开的白百合"
+ ],
+ "light": {
+  "zh": [
+   "好学",
+   "踏实"
+  ],
+  "en": [
+   "Eagerness to learn",
+   "Steadiness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "只想不做",
+   "浅尝辄止"
+  ],
+  "en": [
+   "All plan, no action",
+   "Dabbling"
+  ]
+ },
+ "states": {
+  "lack": "对新东西提不起兴趣，或者翻两页就放下，觉得学了也用不上，干脆不去碰。",
+  "balance": "拿起一样东西仔细端详，弄明白它怎么回事，订个小计划，一点一点学下去。",
+  "excess": "一直在查资料、记笔记、比较方案，迟迟不肯下地，学习成了不必开始的理由。",
+  "blocked": "想学，也有计划，但没有门路、没有学费或没有时间，种子拿在手里，还没有地方种。"
+ }
+}

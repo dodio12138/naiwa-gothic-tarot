@@ -1,0 +1,263 @@
+{
+ "card": "swords_01",
+ "read": 76,
+ "verdict": "画面逐条对过原图，数量和位置都对；正位多数段落具体、认得出位置。主要问题：逆位靠「话说重了」撑了十三段左右，关系和群体类有几处把别人的心思或做法写成事实，正逆位的 self、shadow 撞意思。",
+ "issues": [
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "事后也都要懊恼一阵，又拉不下脸先开口",
+   "why": "断言对方也在后悔、也攒着一句没说的「刚才话说重了」。共同基础明写不断言对方的想法；刚被话伤到的人读了，会以为对方已经想道歉。英文同样。",
+   "fix": "只写你们共有的、看得见的习惯，比如都嘴快、都不爱当场收回；懊恼只写你这一边，或加「在你看来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你说过的一句，回到耳边时已经不是原样",
+   "why": "把「朋友圈子在传走样的话」写成既成事实，等于告诉用户身边人在背后传话。写作说明点名 community 要留余地。英文同样。",
+   "fix": "加「也许」「有时」，或改写用户自己想要怎样的圈子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最近有些句子来得又快又尖",
+   "why": "每日一签和单抽共用，没有余地地说用户最近说话伤人，近似指责；而且只覆盖伤人的一面，想法混乱这一面完全没有。",
+   "fix": "改成「也许」的口吻，或写成留意消息和话是不是没对准。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你给人的感觉有点冲，开口先挑毛病",
+   "why": "对用户的性格下断语，后半句「最先说的也常是它哪里行不通」又加一次，读来像数落。",
+   "fix": "留一处就够，加「有时」，或写急着表态、话先到心意后到。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最近也有一两笔钱花得糊涂",
+   "why": "替用户编了一件花钱的事，没有余地。英文 a little money has lately gone out without much thought 同样。",
+   "fix": "改成「也许有一两笔」，或只写凭印象记账。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "几个人各有各的理解，都以为别人想的和自己一样",
+   "why": "起源、根基会用在任何事上，用户问的是自己的选择时没有「几个人」；整段也没有余地词，把别人当时怎么想写成事实。",
+   "fix": "写成最初的信息或前提可能就没弄清，不限定有几个人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "落下来的时候不算大事",
+   "why": "替用户评了变故的大小，对刚出事的人偏轻；下一句「每个人开口都小心了几分」又把别人的反应写成事实。",
+   "fix": "去掉大小判断，只写那句话或那条消息让原来的理解对不上了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "大家凭着差不多的理解过日子",
+   "why": "「差不多的理解」可读成「彼此理解相近」，也可读成「大概懂个意思」，英文 a rough understanding 是后一种。整段也没有余地词。",
+   "fix": "改成「大家凭着一个大概的理解过日子」，并给首句加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "所以偶尔犯糊涂时，对自己格外严厉",
+   "why": "和 rev.self「你对自己说的话，可能比对谁说的都重」是同一个意思，正逆位撞了。首句「悬着最磨人」又和 rev.gravity「悬而未决太难受了」、rev.conscious「你要的是一个确切的说法」同义。",
+   "fix": "正位 self 只写需要一个明白答复，去掉对自己严厉；逆位 gravity 换成别的拉力，比如想证明自己没看错。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许掺了一点想扳回一局的心思",
+   "why": "和 up.shadow「有点享受把人驳倒的那一刻」都是「道理里掺了想赢的心」，正逆位撞；又和 rev.hidden「专挑能证明别人不对的那些」接近，三段一个意思。两段 shadow 还都用「不大承认／不太愿意承认」。",
+   "fix": "逆位 shadow 换到想法混乱那一层，如其实没看懂却不肯说；去掉「不愿承认」的句式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一个人随口一说，另一个人听成了评价",
+   "why": "和 rev.bond「一句普通的话，绕一圈回来就变了味」同义，都是平常话被听歪、越解释越远；rev.message、rev.communication、rev.roots、rev.community 也是这个意思。",
+   "fix": "bond 写误会让两人变得怎样，conflict 换成信息不对等或谁的判断算数。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "话说得太利，正事就谈不下去了",
+   "why": "逆位「话重、带刺、伤人」约十三段：message、obstacle、advice、self、other、cost、common、persona、shadow、whole、disturbance、shared、roots，远超八段，连起来读像一直在说用户嘴不好。",
+   "fix": "留七八段，其余分给信息混乱、判断反复、看清了却没机会说（states.blocked）。",
+   "resolution": "fixed",
+   "reason": "这一段保留。改写了 message、advice、cost、shadow、whole、disturbance、community，「话说重了」只留在 obstacle、self、other、common、persona、shared、roots。"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们都受不了把话藏着掖着",
+   "why": "正位「有话直说、说实话」约十段：past、conscious、other、bond、cost、common、roots、community、origin、disturbance。roots「有话直说的地方」和 past「有话直说」连用词都一样。",
+   "fix": "past、roots、community 至少换两段，用新想法、分清主次、判断力这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "让你停住的，可能是一旦把话说清楚，接下来就得照着去做",
+   "why": "和 up.hopes「清楚能让你安心，也会收走你最后那点可以含糊的余地」同义，都是怕说清；拖着不表态也更像宝剑二（swords_02 的 up.hidden 就是「已经偏向其中一边了，只是还没对自己说破」）。",
+   "fix": "hidden 换成王牌自己的暗面，比如把推测当成了看清，或急着用一个答案盖住别的可能。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "剩下的那些疑问，大多不影响下一步了",
+   "why": "牌不知道用户还有哪些疑问，这句等于替人判定可以不管，遇到重要决定会误导。",
+   "fix": "改成「剩下的疑问里，也许有几个并不影响下一步」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "分一分哪些是查证过的，哪些是推测的",
+   "why": "开头是动手的指令，成了行动建议；和 up.advice「左边只写发生了什么，右边只写你的感受和猜测」也是同一招。",
+   "fix": "改成陈述：这件事里查证过的和推测的各占多少，分量不一样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "量多少次也合不拢",
+   "why": "尺子量东西不说「合不拢」，搭配不当；英文 the measurements never match 是对的。",
+   "fix": "改成「量多少次也对不上」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "这本身就是一项条件",
+   "why": "翻译腔，「条件」在这里指什么要想一下；英文 is a condition in itself 同样不清楚。",
+   "fix": "改成「这本身就该算进去」，英文 is worth counting too 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "part of you is fond and can't explain why",
+   "why": "fond 后面缺对象，英文读着像半句话；中文是「说不清、舍不得」。",
+   "fix": "改成 part of you holds on to things without being able to say why 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "never have to find out sideways",
+   "why": "find out sideways 不是通行说法，读者要猜。",
+   "fix": "改成 never have to hear it secondhand。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那层窗户纸正在被捅破",
+   "why": "把两个人之间的事写成正在发生的事实，还替对方说「总算不用再互相猜了」。",
+   "fix": "加「也许」，只写你这一边。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在没看清的时候也得下判断",
+   "why": "past 属于猜测，原文没有余地。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "那条写好还没发的消息，先放一个晚上",
+   "why": "swords_12、swords_13 的逆位 advice 是同一招；「那条」也是没交代过的前提。",
+   "fix": "换成开口前先问对方方不方便听。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "睡前把明天的事写在纸上",
+   "why": "「写在纸上」在这几张牌里重复，见 common_swords_01 第 7 条。",
+   "fix": "换成不写字的睡前动作。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "每一种刚看完时都觉得对",
+   "why": "和 swords_02 正逆位 horizons 是同一情形，见 common_swords_01 第 4 条。",
+   "fix": "改写成从好几头同时读起、都没读到底。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

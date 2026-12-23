@@ -1,0 +1,15 @@
+# 写手自报没把握的段落：pentacles_08、pentacles_10、pentacles_11
+- pentacles_08.up.gravity：用「换作是你」把动作归给读者，衔接稍硬。
+- pentacles_08.up.past：和「现在」一样在讲练习，主要靠「那时、如今」区分。
+- pentacles_08.up.common：「你们都信得过动手这件事」是直说两个人，接近断言对方。
+- pentacles_08.rev.gain：落在「喘口气、腾出脑子」，离逆位牌义稍远。
+- pentacles_08.rev.shadow：默认读者交过糙活，可能偏重。
+- pentacles_10.up.roots、pentacles_10.rev.roots：写到院子和「有些屋檐下」，注意有没有假设读者的家庭。
+- pentacles_10.up.communication：画面描述占了大半，建议只有第一句。
+- pentacles_10.rev.disturbance、pentacles_10.rev.conflict：谈到「怎么分」，靠近财产分配，没有给法律意见。
+- pentacles_10.rev.factor：「愿意担／不好推辞」略带倾向。
+- pentacles_10.rev.future 与 rev.cost：都写到摊开来谈后气氛会紧一阵，意思相近。
+- pentacles_11.up.obstacle：写成「总把自己当学生」，是从牌义引申的，牌面没有直接说。
+- pentacles_11.rev.disturbance：书签一句接近写具体事件。
+- pentacles_11.rev.hidden：「目标是别人替你看好的」是引申，已加「也许」。
+- pentacles_11.rev.factor：「按平常的一周来算」有一点像行动建议。

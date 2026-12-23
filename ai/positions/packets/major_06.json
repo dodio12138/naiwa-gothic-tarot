@@ -1,0 +1,88 @@
+{
+ "id": "major_06",
+ "name": {
+  "zh": "恋人",
+  "en": "THE LOVERS"
+ },
+ "keywords": {
+  "zh": [
+   "联结",
+   "信任",
+   "抉择"
+  ],
+  "en": [
+   "Union",
+   "Trust",
+   "Choice"
+  ]
+ },
+ "upright": {
+  "zh": "一段真诚的联结，或一个忠于内心的重要选择。价值观一致才是关键。",
+  "en": "A sincere bond, or an important choice made from the heart. Shared values are what matter."
+ },
+ "reversed": {
+  "zh": "关系失衡或选择摇摆。先问清自己真正想要什么。",
+  "en": "An unbalanced relationship or a wavering choice. First ask yourself what you truly want."
+ },
+ "advice": {
+  "upright": {
+   "zh": "选你真正想要的，而不是看起来正确的。",
+   "en": "Choose what you truly want, not what merely looks right."
+  },
+  "reversed": {
+   "zh": "先问自己，再问对方。",
+   "en": "Ask yourself first, then ask them."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "心意相通、彼此信任的阶段。有好感就表达，有承诺就兑现。",
+   "work": "合作顺利，适合找搭档、签约。面临选择时，选和你价值观一致的那条。"
+  },
+  "reversed": {
+   "love": "沟通不畅、三心二意，或者一方付出得更多。先停下来聊聊。",
+   "work": "合作出现裂缝，或在两个选项之间摇摆太久。拖着也是一种选择。"
+  }
+ },
+ "picture": {
+  "zh": "花园石径分岔处，两只一模一样的奶蛙手牵着手；左边是开暗红玫瑰的树，右边是结石榴、缠着一条蛇的树，长翼天使在高处云中张开双臂。",
+  "en": "Where a garden path forks, two identical Naiwas hold hands; on the left a tree of dark red roses, on the right a pomegranate tree with a serpent coiled around it, and a winged angel opens its arms in the clouds above."
+ },
+ "symbols_zh": [
+  "两只一模一样的奶蛙并肩站立，手牵着手",
+  "带光环的长翼天使闭眼张开双臂，浮在云上",
+  "右边树干上缠着一条吐信的蛇",
+  "右边的树结满红色石榴",
+  "左边的树开满暗红玫瑰",
+  "脚下石径分成左右两条，围成心形",
+  "远处山谷里有哥特城堡、拱桥和瀑布",
+  "右下角开着白百合",
+  "地上散落着红色花瓣"
+ ],
+ "light": {
+  "zh": [
+   "亲密",
+   "承诺"
+  ],
+  "en": [
+   "Intimacy",
+   "Commitment"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "依附",
+   "沉溺"
+  ],
+  "en": [
+   "Clinging",
+   "Losing oneself"
+  ]
+ },
+ "states": {
+  "lack": "与人保持着安全距离，不愿投入也不愿决定，关系一直停在若即若离。",
+  "balance": "真诚地靠近对方，也清楚自己看重什么，在联结之中做出自己的选择。",
+  "excess": "把全部重心放在关系上，离开对方就失去方向，选择也交给了别人。",
+  "blocked": "有想靠近的人或想做的选择，却被距离、处境或他人的意愿隔开。"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "cups_06",
+ "name": {
+  "zh": "圣杯六",
+  "en": "SIX OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "回忆",
+   "纯真",
+   "善意"
+  ],
+  "en": [
+   "Nostalgia",
+   "Innocence",
+   "Kindness"
+  ]
+ },
+ "upright": {
+  "zh": "小时候的花园、旧日的朋友、单纯的善意。回忆带来温暖，也提醒你保留那份纯真。",
+  "en": "A childhood garden, old friends, simple kindness. Memory brings warmth and reminds you to keep that innocence."
+ },
+ "reversed": {
+  "zh": "困在过去不肯往前，或者把回忆美化得太过。",
+  "en": "Stuck in the past, or remembering it as better than it was."
+ },
+ "advice": {
+  "upright": {
+   "zh": "做一件小时候喜欢做的事。",
+   "en": "Do something you loved as a child."
+  },
+  "reversed": {
+   "zh": "回忆可以带走，不必住在里面。",
+   "en": "Carry memories with you — don't live inside them."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "旧情复燃、青梅竹马，或关系里的单纯与温柔。",
+   "work": "老朋友或老东家带来的机会，或与孩子相关的工作。"
+  },
+  "reversed": {
+   "love": "拿现在和过去比，觉得都不如从前。",
+   "work": "守着旧方法不肯改变。"
+  }
+ },
+ "picture": {
+  "zh": "阳光明亮的古堡庭院里，一只小奶蛙站在石台阶顶上，单手把一只插满白百合的银金圣杯递向旁边一只大奶蛙，大奶蛙一只手摊开伸向杯子、另一只手放在肚前；台阶上和右侧喷泉石台上还摆着五只插满白百合的杯。左侧是爬满白花藤的石拱门，背景是哥特城堡，右侧有喷泉和顺台阶流下的小水瀑。",
+  "en": "In a sunlit castle courtyard, a small Naiwa at the top of stone steps holds out a silver-gold cup full of white lilies with one hand toward a larger Naiwa, who reaches toward it with one open hand, the other resting at its belly; five more lily-filled cups stand on the steps and on the stone ledge by the fountain at right. A stone arch covered in white-flowered vines is at left, a gothic castle behind, and at right a fountain and a small cascade running down beside the steps."
+ },
+ "symbols_zh": [
+  "小奶蛙（体型约大奶蛙的一半）伸出一只手，把一只插满白百合的圣杯递向大奶蛙，眼睛望向右边的大奶蛙",
+  "大奶蛙站在旁边，靠近小奶蛙的一只手摊开伸向杯子、像要接过，另一只手放在肚子前；头朝左转，视线朝左边的小奶蛙和杯，嘴是平线",
+  "另外五只银金杯摆在台阶各处和喷泉旁石台上，每只都插满白百合",
+  "几级长苔的旧石台阶",
+  "左侧是爬满绿藤、开满白色小星花的石拱门",
+  "背景是一座尖塔林立、尖拱窗的哥特城堡，墙上挂着开花藤蔓",
+  "右侧一座多层石喷泉，水往下流",
+  "台阶右侧有小水瀑流进前景水池，水面漂着白花瓣",
+  "前景开着白百合、淡蓝色的绣球状小花，中景花丛里有白、粉、紫的花"
+ ],
+ "light": {
+  "zh": [
+   "纯真",
+   "善意"
+  ],
+  "en": [
+   "Innocence",
+   "Kindness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "沉溺过去",
+   "美化回忆"
+  ],
+  "en": [
+   "Living in the past",
+   "Gilding memories"
+  ]
+ },
+ "states": {
+  "lack": "很少回头看，把旧日当作翻过去的一页，也忘了曾经让自己高兴的那些小事。",
+  "balance": "回想旧时光，把其中的温暖和单纯的给予带回来，用它们照顾现在的生活。",
+  "excess": "总觉得以前什么都更好，拿回忆去比较今天，人一直留在旧庭院里不肯出来。",
+  "blocked": "想联系旧友、回到故地，却发现人已散、地方已改，能去的只剩记忆。"
+ }
+}

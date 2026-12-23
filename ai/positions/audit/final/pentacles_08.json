@@ -1,0 +1,116 @@
+{
+ "card": "pentacles_08",
+ "issues": [
+  {
+   "at": "rev.spirit",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "你想找的是当初刻下第一刀时的那点高兴",
+   "why": "有自伤经历的人会直接读成「怀念第一刀的快感」，英文 the small delight of the very first cut 尤其直白。",
+   "zh": "曾经让你入神的那件事，近来只剩下步骤。金色的卷屑散了一桌，看着热闹，你想找的是头一回做成一枚时的那点高兴。",
+   "en": "The thing that used to absorb you has lately shrunk to a list of steps. Golden shavings lie all over the table, a busy sight, and what you're looking for is the small delight of finishing your very first piece.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "谁先低头",
+   "why": "在关系里总被逼着让步、受过伤害的人，会读成「低头本来就是你的分内事，补一句谢谢就行」。",
+   "zh": "两个人之间，有些付出已经成了默认：谁洗碗，谁订票，谁记着交水电费。做的人做惯了，看的人看惯了，需要有人重新说一声谢谢。",
+   "en": "Between two people, some efforts have turned into defaults: who washes up, who books the tickets, who remembers the bills. Both have grown used to it, and someone needs to say thank you afresh.",
+   "resolution": "fixed",
+   "note": "成立；水电费默认两人同住，换成记生日。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "人乏得没什么来由",
+   "why": "没来由的乏力可能是该去看的事，这里替他解释成重复干活，有点像劝人别当回事。",
+   "zh": "手熟了，身子就容易被忘在一边：灯暗了也没去开，一抬头已经过了饭点。忙的又多是重复的活，一天下来很累，却说不出做成了什么。",
+   "en": "Once your hands know the work, the rest of you is easily forgotten: the room has gone dark, no lamp is on, and dinner time has passed. Much of it is repetition, so by the end of the day you're worn out and can't quite say what got done.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你舍得在工具和学费上花钱，别处倒可以将就",
+   "why": "手头紧的人没有这笔钱可舍得；加个前提就好。",
+   "zh": "手头要是有余钱，你多半先想到工具和学费，别处倒可以将就。手上最值钱的是练出来的熟练，它不占地方，别人借不走，用得越多越顺。",
+   "en": "If there's money to spare, you probably think of tools and lessons first and make do elsewhere. The most valuable thing you own is practiced skill: it takes up no room, nobody can borrow it, and it improves with use.",
+   "resolution": "fixed",
+   "note": "成立；照改，英文改英式拼写。"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "practicing",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你合得来的，是一起练功夫的人：交换做法，互相挑毛病，谁有进步都看得出来。对往后的愿望也不大，有这么一张长桌就很好。",
+   "en": "You get along with people who are practising too: trading methods, finding one another's flaws, noticing who has improved. Your wish for the years ahead is modest, a long table with company like that.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "recognized",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "敷衍的回答多半听得出来。没空细说，就讲明什么时候有空；一连几声「嗯嗯」当时省事，事后往往要花更多话去解释。",
+   "en": "Half-hearted replies are usually recognised for what they are. If you can't talk properly now, say when you can; a string of “mm-hm” saves time in the moment and often takes more explaining afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.gravity",
+   "ok": true,
+   "note": "「换作是你」读得通，不伤人。"
+  },
+  {
+   "at": "up.past",
+   "ok": true,
+   "note": "有「曾经」和最早那一件作对照，和 present 分得开。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已有「好像」，余地够。"
+  },
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "有「也许」「可能」，手感回来也贴逆位。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "有「可能」，只说几处糊弄过去，不重。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "做好的不止一枚，和画面对得上。"
+  },
+  {
+   "at": "rev.spirit",
+   "ok": false,
+   "note": "倦怠的意思没问题，但「第一刀」会被读成自伤，已列改法。"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "card": "wands_11",
+ "read": 76,
+ "verdict": "画面细节大体准确，建议、引力、希望与恐惧写得有个性。逆位「家与根基」编了用户屋里的画和灯，必须改；逆位「开了头就停」和正位「爱问爱打听」两个母题太密。",
+ "issues": [
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "想挂的画一直靠在墙边，想换的灯也还没换",
+   "why": "把用户家里的样子写成既成事实，还说用户对家「心不在焉」。写作说明点名「家里角落很久没动过」越界，这句是同一种。英文同样。",
+   "fix": "改成留余地的说法，例如心思总在外头的时候，住处可能容易将就。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "抽屉里留下不少只用过一两回的家什",
+   "why": "过去只写状态，不编事。抽屉里有什么是编出来的具体事实，没有留余地。",
+   "fix": "去掉抽屉，写那时兴趣来去都快这个状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你手上的本钱不多",
+   "why": "直接断言用户的经济状况，手头宽裕或正为钱发愁的人读来都不对。",
+   "fix": "去掉多少的判断，只写用得活、愿意花在长见识上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你加了不少圈子，每个都待在门口",
+   "why": "群体说的是猜测，这里把加了几个圈子、说过几句话都当事实讲。",
+   "fix": "加「也许」，或写成一种容易出现的情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "却让你头一次认真想到，事情还可以有别的做法",
+   "why": "通篇当成已经发生的事，扰动只有「来了一条消息」一种，连用户「头一次」怎么想都替人说了，唯一的「也许」只管内容大小。",
+   "fix": "加「可能」，把变故或新念头也包进来，去掉「头一次」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "倒也不全是谁的错",
+   "why": "前面没人提到错，这句反而引出「有一部分是谁的错」。问的若是一段刚结束的关系，会像在分责任。英文 not entirely anyone's fault 读着也别扭。",
+   "fix": "删掉这句，停在根扎得浅。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "计划表换了三种颜色，习惯还是没养成",
+   "why": "具体到换了几次颜色，当成用户做过的事来写。",
+   "fix": "改成「换几种颜色的计划表，也未必养得成习惯」一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "每丢下一样，下次再说要学什么，底气就少一分",
+   "why": "信心下降写成必然，没有余地，读着像吓人。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "那片沙漠隔着石柱看上去很近",
+   "why": "画面和符号都写沙漠在远处，「看上去很近」和画相反。",
+   "fix": "改成隔着石柱就能望见那片沙漠。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "每一样都留了点皮毛在手上",
+   "why": "「皮毛」指粗浅的知识，说「懂点皮毛」可以，「留在手上」会先读成动物的毛。",
+   "fix": "改成「每一样都让你懂了点皮毛」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "熟透了以后也还有得问",
+   "why": "「熟透」多说果子，说两个人应是熟悉了、处熟了；前面「一门新的话」也不顺，应为一门新的语言。",
+   "fix": "换成「彼此很熟了以后」「一门新的语言」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "spend your money and time on seeing things",
+   "why": "seeing things 是「看见幻觉」的固定说法，和「长见识」意思不符；后面 keep them in store 也不自然。",
+   "fix": "改成 on broadening your experience than save them up 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "each left a smattering behind",
+   "why": "smattering 要接 of something，单用不成话。",
+   "fix": "改成 each left you with a smattering of skill。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想一想你平时半途停下，多半停在哪一步",
+   "why": "「你常在哪一步停下」写了四遍：message（刚好走到了不新鲜的那一段）、past（记着你常在哪一步停下）、obstacle（碰上枯燥部分就换）、factor。考虑因素和过去的末句几乎相同。",
+   "fix": "过去写别的留下来的影响，这一层只留给考虑因素。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "于是又去找下一样，一直停在入门那一页",
+   "why": "逆位「开头多、收不住尾」撑了太多段：message、past、future、obstacle、conscious、hopes、factor、cost、shadow、resources、calling、daily、mind。牌义另一半「有想法却不敢迈第一步」只有 present、hidden、self、horizons 几段。",
+   "fix": "开头不收尾留八段以内，其余分给不敢开始、被外界拦住、提不起兴趣。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "爱打听、有朝气",
+   "why": "正位「爱问、爱打听」过密：past（爱打听的劲头）、support（问最笨的问题）、other（见什么都想问一句）、bond（互相打听）、communication（多问少答）、persona、shared（还有得问）、calling（愿意多问一句）。",
+   "fix": "留四五段，其余写动手试、新消息、起步的笨拙和轻快。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "两个人一起瞎琢磨，就是你们的老节目",
+   "why": "和 up.bond「一起去试点两个人都不会的东西」同一个意思：两个人一起玩新鲜的。",
+   "fix": "共同基础改写都在意的事，或都不怕从头学。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们攒了不少「说好要一起做」的事",
+   "why": "和 rev.bond「你们约好的事常停在「下次」」是同一件事，关系和共同基础分不开。",
+   "fix": "关系只写新鲜感退下去之后的相处，约了没做留给共同基础。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你嘴上说他们无趣，心里或许有点羡慕",
+   "why": "「嘴上说 A，也许其实 B」的骨架用了三遍：up.shadow（你嘴上说只是随便玩玩，也许是怕……）、rev.shadow、rev.hidden（你说是没时间，也许真正拦着你的……）。up.shadow 和 rev.hidden 连意思也一样，都是怕做不好。",
+   "fix": "三段各换开头，up.shadow 换一层意思，例如不愿承认自己想被夸。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "当时谁也没当回事",
+   "why": "替别人断定当时的反应。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你常是那个带来新玩意儿的人",
+   "why": "群体说的是猜测，这里当事实写。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "计划一个比一个响亮，回到家才发愁怎么兑现",
+   "why": "仍是「开头多、不收尾」，又和改后的阴影（当时说得太满）相撞。",
+   "fix": "改写不敢开始的外在样子：话说一半先收着，等别人先下场再跟上。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

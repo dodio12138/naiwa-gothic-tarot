@@ -1,0 +1,311 @@
+{
+ "card": "wands_07",
+ "up": {
+  "message": {
+   "zh": "你同时护着的东西有点多，每一样都只分到一点力气。里面也许有一两样，你早就没那么在意了，只是习惯了挡在前面。",
+   "en": "You're guarding quite a few things at once, and each gets only a little of your strength. One or two of them may have stopped mattering to you a while ago, and you stand in front of them out of habit."
+  },
+  "past": {
+   "zh": "你现在站的位置，也许是一点一点争来的，当时没什么人让着你。哪几回差一点就退了，哪几回是靠嘴硬撑住的，旁人说不上来，你心里大概有数。",
+   "en": "The place you stand in now may have been won bit by bit, with nobody making it easy. Other people couldn't say which times you nearly backed down and which times you got through on bravado, but you could probably tell them."
+  },
+  "present": {
+   "zh": "你脚下有一块站得住的地方，因为没有退，意见从好几头一起来，像岩石下竖着的那六根权杖。一一回应很费神，先答哪一个，可以由你自己挑。",
+   "en": "You have a piece of ground that holds, and because you haven't stepped back, opinions come at you from several sides, like the six wands standing below the rock. Answering them all is tiring, and which to take first is yours to pick."
+  },
+  "future": {
+   "zh": "要是你还想守下去，质疑的声音也许会慢慢少下来，剩下几个真正要谈的问题。也可能换一批新的对手上来，到那时，这块地方你大概比现在更熟。",
+   "en": "If you still want to hold this ground, the objections may thin out and leave a few questions worth discussing. New challengers could turn up too, and by then you'd probably know the place better than you do now."
+  },
+  "obstacle": {
+   "zh": "你站的地方人人都看得见，一举一动都有人评。想试一个还没把握的新办法，得当着所有人的面试，于是你总挑最稳的那一招。",
+   "en": "Where you stand, everyone can see you and everything gets commented on. Trying a method you're not sure of means trying it in front of them all, so you keep falling back on the safest move."
+  },
+  "advice": {
+   "zh": "写下你正在争的几件事，只圈出一件非守不可的。下次有人提起其他几件，可以不接这个话，把力气省给圈出来的那件。",
+   "en": "List the things you're currently fighting over and circle the single one you must keep. When any of the others comes up, you can leave it unanswered, and save your strength for the one you circled."
+  },
+  "support": {
+   "zh": "你比别人早到一步，哪块石头稳，哪边晒得到夕阳，都摸熟了，理由也想过不止一遍。这点先手不大显眼，眼下很顶用，你不必每次都从头证明自己。",
+   "en": "You got here a step ahead of the others; you know which stones are steady and which side gets the evening sun, and you've thought your reasons through more than once. It's a quiet advantage, and you needn't prove yourself from scratch each time."
+  },
+  "hidden": {
+   "zh": "你守的也许不只是这件事本身，还有当初说出口的那句话，不太肯收回。它可能一直在给你撑腰，也可能挡住了那些早就谈得拢的部分。",
+   "en": "You may be guarding more than the matter itself; there could be some pride in it too, a reluctance to take back what you once said. It may have stiffened your back, and it may also be hiding points already half agreed."
+  },
+  "conscious": {
+   "zh": "你要这件事照你认定的原则做下去，别的都好商量，唯独这一条不行。为此被人说难缠，你也认了。",
+   "en": "You want this done according to the principle you've settled on. Everything else is open to discussion, and that one point isn't. If it gets you called difficult, so be it."
+  },
+  "self": {
+   "zh": "你把自己看成那个不能退的人，好像后面没有别人顶着。对面认不认输，你也许没那么在意；旁边能多站一个人，让你换一换手，就很好。",
+   "en": "You see yourself as the one who can't step back, as if nobody were standing behind you. Whether the other side concedes may not matter to you all that much; one more person beside you, so you could change hands, would do nicely."
+  },
+  "other": {
+   "zh": "在你眼里，对方很有主见，一谈到某些事就寸步不让。你有点佩服这份硬气，也留意到，轮到你说话的时候，地方有时不太够。",
+   "en": "You see someone with firm opinions who won't give an inch on certain subjects. You rather admire that backbone, and you've noticed too that when it's your turn to speak, there isn't always much room."
+  },
+  "bond": {
+   "zh": "你们这段来往也许正被旁人评头论足，合不合适、值不值得，谁都能说上两句。有的你听过就算，有的会在心里多留一会儿，也许因为你自己也问过同样的话。",
+   "en": "Other people may be passing comment on the two of you, on whether it suits or whether it's worth it. Some of it you let go by, and some stays with you a while, perhaps because you've asked the same thing yourself."
+  },
+  "environment": {
+   "zh": "你所处的地方竞争不少，好位置总有人惦记，做出一点成绩就有人来比一比。这种气氛逼着你把本事磨亮，也让人不太敢放松。",
+   "en": "You're somewhere competitive, where a good spot always has other takers and any success invites comparison. It keeps your skills sharp, and it makes it hard to let your guard down."
+  },
+  "hopes": {
+   "zh": "没人再来争的那一天，你想象过很多次，终于可以坐下了。可是没人来争，或许也说明这位置不再要紧，所以你向往清静，又躲着它。",
+   "en": "You've often pictured the day nobody comes to challenge you and you can finally sit down. But an unchallenged place might also be one that no longer matters, so you long for the quiet and avoid it too."
+  },
+  "option": {
+   "zh": "站的地方可能一开始就高，看得清，也使得上劲。底下总有人喊话，你多半要回上几句，一天下来，嗓子比腿累。",
+   "en": "You might start out on high ground, with a clear view and good leverage. There would often be someone calling up from below and you'd likely answer, so that by evening your voice may be wearier than your legs."
+  },
+  "factor": {
+   "zh": "这件事被人反对到第三次、第五次的时候，你手里的理由还够不够用，值得先想一想。一时的热闹总会散，到那时撑着你的是理由。",
+   "en": "Consider whether your reasons would still hold up the third or the fifth time someone objects. The early excitement dies down eventually, and after that the reasons are what you'd be leaning on."
+  },
+  "gain": {
+   "zh": "守下来，你说的话可能会多一点分量：先做哪样，做到什么程度，不必事事等别人点头。底气也许就是这样一回一回攒出来的。",
+   "en": "Holding on might give your word more weight: what to do first, and how far to take it, without waiting for a nod on everything. Confidence could well be built up like that, one round at a time."
+  },
+  "cost": {
+   "zh": "守着一样东西，就得常常待在它旁边。别处的邀约和新鲜事，你也许只能看着它们过去；哪天想换个地方站，脚可能也有点沉。",
+   "en": "To guard something you have to stay close to it. Invitations and new things elsewhere may have to pass you by, and if you ever want to stand somewhere else, your feet might be slow to move."
+  },
+  "common": {
+   "zh": "你们大概都不是随口说说的人，认准一件事就会做得很认真。兴趣和做法可以差得很远，对「什么算做得像样」，两个人的看法倒很接近。",
+   "en": "Neither of you, probably, says things lightly, and once something matters you do it in earnest. Your tastes and methods can be far apart, yet your ideas of what counts as a job done properly are quite close."
+  },
+  "conflict": {
+   "zh": "一人占着一块石头，谁也不肯先下来。争到后来，已经不太像在谈那件事，更像在比谁先松口。",
+   "en": "Each of you has a rock to stand on, and neither wants to be the first to climb down. After a while it's hardly about the matter any more and more about who gives way first."
+  },
+  "communication": {
+   "zh": "先把不能让的那一点讲明，再告诉人哪些可以商量。界线画得清楚，声音就不必抬高，别人也知道该从哪里谈起。",
+   "en": "State the one point you can't give up, then say what's open to discussion. With the line clearly drawn you don't need to raise your voice, and people know where the talking can start."
+  },
+  "body": {
+   "zh": "肩膀和下巴绷得太久，你都忘了它们在使劲。画里那双脚分得很开，稳当是从腿上来的；你也可以让上半身先歇一歇。",
+   "en": "Your shoulders and jaw have been tight so long you've forgotten they're working. In the card the feet are planted wide, and the steadiness comes from the legs; you can let your upper half take a rest."
+  },
+  "mind": {
+   "zh": "你脑子里常开辩论会，对方会怎么说，你该怎么答，连洗碗时都在打草稿。备好的答案早就够用了，多出来的那些，多半没人会问。",
+   "en": "There's often a debate running in your head: what they'd say, how you'd reply, drafted even while you wash the dishes. You have answers enough already, and most of the extra ones are for questions nobody plans to ask."
+  },
+  "spirit": {
+   "zh": "有些东西你不肯拿去交换，比如说话算话，比如替不在场的人讲句公道话。守着它们不见得有好处，可你觉得这样活着才像自己。",
+   "en": "Some things you won't trade away, such as keeping your word, or speaking up fairly for someone who isn't in the room. There may be no reward in it, yet that's when you feel most like yourself."
+  },
+  "persona": {
+   "zh": "你把话放在最前面：这一条不谈。后头其实样样好商量，可多数人看见那根横在身前的杖就停了步，没走到后头去。",
+   "en": "You put it right at the front: this point is not for discussion. Everything after that is quite negotiable, but most people see the staff held across you and stop before they get that far."
+  },
+  "shadow": {
+   "zh": "你也许把想帮忙的人也拦在了石头底下。一个人守着虽然累，至少不用开口求谁，也不怕欠下人情；这点好处，你可能不太愿意提。",
+   "en": "You may be keeping your helpers at the foot of the rock as well. Holding it alone is tiring, but at least you needn't ask anyone or worry about owing a favour, and that's a convenience you might not care to mention."
+  },
+  "whole": {
+   "zh": "你会为一件小事寸步不让，转身又把更大的一块让给别人，旁人未必看得懂。哪里硬，哪里软，连起来才是你的轮廓。",
+   "en": "You'll refuse to budge over something small, then turn round and give away something much larger, and people may not follow the logic. Where you're hard and where you're soft, joined up, make your outline."
+  },
+  "origin": {
+   "zh": "最早大概是有一样东西你不愿意让：一个看法，一份职责，或者一点自由。当时未必说得清为什么，只是心里先有了一声「不行」。",
+   "en": "It probably began with something you weren't willing to give up: an opinion, a duty, a bit of freedom. You may not have been able to say why at the time; there was simply a “no” in you first."
+  },
+  "disturbance": {
+   "zh": "也许冒出了一个实力相当的对手，看中的正好是你这块地方。你原本坐着，这下得站起来，也才发觉它对你有多要紧。",
+   "en": "A rival of equal strength may have appeared, with an eye on the very ground you hold. You were sitting down and now have to stand, and only then do you realise how much it matters to you."
+  },
+  "gravity": {
+   "zh": "有一种不服气在拉着你：凭什么要让。跟它一起使劲的还有责任，你总觉得自己一松口，这件事就没人替它说话了。",
+   "en": "A certain defiance is pulling at you: why should you be the one to give way. Responsibility pulls alongside it, because you feel that if you gave in, nobody would speak up for this."
+  },
+  "resources": {
+   "zh": "对看重的东西，你会先划出一块不许动的，哪怕很小：一个留给自己的晚上，一件不外借的旧物。别人来借、来占，哪些能给，哪些不能，你心里有数。",
+   "en": "You ring-fence what you value, however small the patch: an evening kept for yourself, an old thing you never lend. When people come to borrow or to claim, you know which parts can be given and which can't."
+  },
+  "roots": {
+   "zh": "住的地方，你会站出来护着。外面的事都可以商量，属于你的那一块，你想自己说了算：谁能进来，几点安静下来，灯开多亮。",
+   "en": "The place you live is something you'd stand up for. Things outside are open to discussion, but in the part that's yours you want the say: who comes in, when it goes quiet, how bright the lamps are."
+  },
+  "joy": {
+   "zh": "你的喜好常和大家不一样，别人嫌吵的你听得入迷，别人说难看的你当宝贝。能跟人争上几句它好在哪里，这本身就是乐趣。",
+   "en": "Your tastes often differ from everyone else's: you're entranced by what others call noise and treasure what they call ugly. Getting to argue for what's good about it is half the pleasure."
+  },
+  "daily": {
+   "zh": "手头的活总有人来插队，一条消息就想把你的下午拿走。你守着自己的次序，回一句「排在后天」，对方不太高兴，你的活倒是没乱。",
+   "en": "Someone is always trying to jump the queue, and a single message wants your whole afternoon. You hold to your own order and answer “it's down for the day after tomorrow”; they aren't thrilled, but your work stays in one piece."
+  },
+  "shared": {
+   "zh": "两个人共有一样东西，总要说清哪些归「我们」，哪些仍归各自。走得近了，难免碰到你守得最紧的那扇门，开不开、开多大，都由你自己定。",
+   "en": "When two people share something, they have to say what is “ours” and what stays separate. Closeness is bound to reach the door you guard most tightly, and whether to open it, and how far, is up to you."
+  },
+  "horizons": {
+   "zh": "有些道理你站得很稳，是因为替它挨过不少反驳。想再往上走一步，可以去查它的来历：最早是谁提出来的，当时又是冲着什么说的。",
+   "en": "You stand firmly on some ideas because you've taken plenty of objections on their behalf. To climb a step higher, look into where they came from: who first put them forward, and what they were answering at the time."
+  },
+  "calling": {
+   "zh": "名字一响，来比试的人就多，这个价钱你大体愿意付。你守的是自己那一套做法，哪怕旧得像画里那两面旗，边角破了，上面的纹章你照样讲得出来历。",
+   "en": "The better known your name, the more people come to test it, and on the whole you're willing to pay that price. You're guarding your own way of working, and even if it's as worn as the two torn banners in the card, you can still explain the emblem."
+  },
+  "community": {
+   "zh": "一群人里，你也许常是先举手反对的那个，场面会冷一下。过后也可能有人悄悄来说，其实早就这么想，只是没好意思开口。",
+   "en": "In a group you may often be the first to raise a hand and object, and the room goes cool for a moment. Afterwards someone might come over quietly to say they'd thought so all along and hadn't liked to speak."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些事你也许让得很快，让完了又在心里惦记。过后还放不下的那一件，可能比你点头的时候以为的更要紧。",
+   "en": "Some things you may give way on quickly and then keep thinking about. The one you still can't put down afterwards may matter more than you supposed when you nodded."
+  },
+  "past": {
+   "zh": "有一阵子，你可能是一个人守着，回头看不到几个帮手。力气是那样慢慢用薄的，现在有人说要来帮忙，你也许还会先愣一下。",
+   "en": "For a while you may have been holding on alone, with few helpers in sight when you looked round. Your strength wore thin that way, and even now an offer of help might take you by surprise for a second."
+  },
+  "present": {
+   "zh": "你还守着原来那个位置，劲头已经退了半步。来问的人没见少，你答得一次比一次短，心里在挑哪几句可以不答。",
+   "en": "You're still holding the same position, though your drive has taken half a step back. No fewer people come with questions, your answers get shorter each time, and you're picking out which ones can go unanswered."
+  },
+  "future": {
+   "zh": "挑战的声音可能还没散，只是你接招的时候少了，有些话听过就算了。到那时再看这块高地，也许更容易分清，哪些真是冲着你来的，哪些只是路过喊了一句。",
+   "en": "The challenges may not be over, though you might answer fewer of them and let some remarks simply go by. Looking round your patch of high ground then, it could be easier to tell which were truly aimed at you and which were shouted in passing."
+  },
+  "obstacle": {
+   "zh": "来提意见的不止一拨，你刚跟这边讲完，那边又起了头。没有哪一个特别难缠，难的是中间没有空当，像画里那样一直双手横着木杖，放不下来。",
+   "en": "The objections come in more than one wave; you've just finished with one lot when the next begins. None of them is especially tough, but there's no gap in between, and like the figure in the card you never get to put the staff down."
+  },
+  "advice": {
+   "zh": "这一周挑一场争论，明白地说「先不谈了，周末再说」。然后真的放下它，去吃饭，去睡觉，到了周末再看自己还想不想争。",
+   "en": "Pick one argument this week and say plainly, “Let's leave it until the weekend.” Then really put it down, eat, sleep, and see on Saturday whether you still want to have it."
+  },
+  "support": {
+   "zh": "你平时站得太稳，没人想到要来搭把手，现在露出一点吃力，别人才看得见。这时候开口，肯过来的人也许比你以为的多。",
+   "en": "You usually look so steady that nobody thinks to help, and only now, with the strain showing, can they see it. If you ask, more people may be willing to come over than you'd assume."
+  },
+  "hidden": {
+   "zh": "让你疲倦的也许不全是外面的压力。没有人来的时候，你可能也还在留神听下一声，于是安静的日子也没真的歇到。",
+   "en": "Outside pressure may not be the whole reason you're tired. Even when nobody comes, part of you might still be listening for the next voice, so that the quiet days haven't given you much rest either."
+  },
+  "conscious": {
+   "zh": "你直说自己累了，也不怕别人听见。眼下你盘算的是怎么退一步又不全丢掉，能把最要紧的那一小块留住就行。",
+   "en": "You say openly that you're tired, and you don't mind who hears it. What you're working out now is how to step back without losing everything, and keeping the small part that matters most would be enough."
+  },
+  "self": {
+   "zh": "解释得多了，你开始用别人的问题来审自己，老觉得差一点才够格。你想有几天不用说明理由，喜欢就是喜欢，不想就是不想。",
+   "en": "After so much explaining, you've begun to question yourself in other people's words, always just short of good enough. You'd like a few days without reasons, when yes means yes and no means no."
+  },
+  "other": {
+   "zh": "你感觉对方像是撑累了，话没谈完就先说「随便吧」。那在你听来像退让，又像关门，究竟是哪一种，你从外面分不出来。",
+   "en": "You sense that this person is worn down, saying “whatever you like” before the talk is over. To you it sounds partly like giving in and partly like a door closing, and from outside you can't tell which."
+  },
+  "bond": {
+   "zh": "争执变少了，安静里带着一点倦。表面上谁都不计较，在你看来，也可能是两个人都觉得，再说一遍还是老样子。",
+   "en": "You argue less than you did, and there's some weariness in the quiet. On the surface nobody minds; as you see it, you may both also feel that saying it again would change nothing."
+  },
+  "environment": {
+   "zh": "要求从四面围过来，像画里岩石下那一排权杖，替你说话的人不多。在这样的地方待久了，很容易怀疑自己，未必说明你做错了什么。",
+   "en": "Demands close in from all sides, like the row of wands below the rock, and few people speak up for you. Anyone would start doubting themselves in such a place, which doesn't mean you've done something wrong."
+  },
+  "hopes": {
+   "zh": "你怕一歇下来，别人就说你到底还是认输了。可你盼着的偏偏也是歇一歇：手机静音一个下午，喝完一杯热茶，谁的质问都留到明天再回。",
+   "en": "You're afraid that if you take a break, people will say you gave in after all. Yet a break is also just what you look forward to: phone on silent for one afternoon, a hot drink finished, everyone's questions left until tomorrow."
+  },
+  "option": {
+   "zh": "要不要再争下去，你可能一天要想好几遍。让出一部分，担子轻了，心里那点可惜也许还会跟着走一段；咬住不放，晚上多半没力气说话。",
+   "en": "You may ask yourself several times a day whether to keep contesting it. Give up a part and the load lightens, though some regret might follow you a while; hold on, and you could have no strength left to talk at night."
+  },
+  "factor": {
+   "zh": "除了道理站不站得住，也看看自己还剩多少力气。对的事一样会累人，这是两笔账，混在一起就都算不清。",
+   "en": "Besides whether your case holds, look at how much strength you have left. A thing can be right and still wear you out; these are separate accounts, and mixing them muddles both."
+  },
+  "gain": {
+   "zh": "你也许能学会挑着让，让哪一块、让到哪里，由你自己定。手空出来以后，那些一直被防守挤到边上的事，说不定就有了位置。",
+   "en": "You might learn to choose what you yield, deciding for yourself which piece and how far. With your hands free, the things that defending has always pushed to the edges could finally have some room."
+  },
+  "cost": {
+   "zh": "让过一步之后，别人可能会以为你每次都肯让。往后想把话收回来、把位置要回来，也许得多费几倍的口舌。",
+   "en": "Once you've yielded a step, people may assume you always will. Taking back your words or reclaiming your place later could cost several times as much talking."
+  },
+  "common": {
+   "zh": "你们大概守过同一样东西，用的办法不一样，出的力气也未必一样多。如今各自怎么看它，也许已经不同，一起使过劲的那段日子，还是两个人都有份。",
+   "en": "There's probably something the two of you once guarded together, each in your own way and not always with equal effort. How each of you sees it now may differ, but the stretch when you pulled together belongs to you both."
+  },
+  "conflict": {
+   "zh": "争到没力气的时候，最容易冒出一句「算了，都依你」。它听着像让步，其实多半是累了，要是真照着办，过几天又会有哪里不对劲。",
+   "en": "When you've argued yourselves out, the easiest thing to say is “fine, have it your way.” It sounds like giving in and is mostly tiredness, and if it's taken at its word, something is likely to feel wrong again in a few days."
+  },
+  "communication": {
+   "zh": "累的时候，短句比长篇解释管用，「还没想好」就是一句完整的话。说到这里可以停下，不必再补一串理由，等着别人打分。",
+   "en": "When you're tired, a short sentence does more than a long explanation, and “I haven't decided yet” is complete as it stands. You can stop there, with no string of reasons for others to grade."
+  },
+  "body": {
+   "zh": "守得太久，力气是一点一点漏掉的，等你察觉，连起身关灯都嫌远。承认累了，和认输是两回事，真坐下来的时候，腿会先松一口气。",
+   "en": "After holding on so long, your strength has leaked away drop by drop, until even the light switch seems far off. Admitting you're tired is a separate matter from giving in, and once you do sit, your legs are the first to be relieved."
+  },
+  "mind": {
+   "zh": "别人的质疑在你脑子里反复重放，放到最后，声音都变成了你自己的。里面有些话原本只是别人的看法，待得久了，才听着像是你说的。",
+   "en": "Other people's doubts keep replaying in your mind until the voice becomes your own. Some of it was only ever somebody else's opinion, and it has stayed so long that it sounds like something you said."
+  },
+  "spirit": {
+   "zh": "守着一件事太久，你有点说不清自己是还信它，还是只是不想认输。两样常常长得很像，也可以同时都在；累的时候分不清很平常，歇过来再看也不迟。",
+   "en": "You've held on to one thing so long that you can't quite say whether you still believe in it or just don't want to lose. The two look alike and can both be there. It's hard to tell when you're tired; it can wait until you've rested."
+  },
+  "persona": {
+   "zh": "在人前你还摆着站稳的样子，语气也硬。只是开头几句说得比从前快，像背一段早就背熟的词，心思已经有点跟不上了。",
+   "en": "In front of people you still look planted, and your tone is still firm. But your opening lines come faster than they used to, like a passage learned by heart, with your thoughts trailing a little behind."
+  },
+  "shadow": {
+   "zh": "有几次让步，可能是因为怕场面难看，也怕被讨厌。说起来的时候，你把它们都归到「懒得计较」那一栏里，没提当时心里其实发紧。",
+   "en": "Some of your concessions may have come from fear of a scene, or of being disliked. When they come up, you file them all under “couldn't be bothered to argue” and leave out how tense you felt at the time."
+  },
+  "whole": {
+   "zh": "画里的身影一直站在石顶上，你不必。你可以找块平地坐下来发一会儿呆，歇够了再站回去，站得高不高，你的分量都一样。",
+   "en": "The figure in the card is always up on the rock; you needn't be. You can sit on level ground and let your mind wander, and take up your place again once you're rested. High or low, you count for just as much."
+  },
+  "origin": {
+   "zh": "这个位置当初也许是顺势接下来的，没有仔细挑过。你一接手就守得很认真，日子久了，哪些是分内的，哪些是顺手揽的，渐渐混在了一起。",
+   "en": "You may have taken this place on because it came your way, without choosing it very carefully. You guarded it in earnest from the first, and over time what was yours to do and what you'd simply picked up ran together."
+  },
+  "disturbance": {
+   "zh": "一向支持你的人，这回也许没有作声。谁也没反对什么，只是静了一下，你可能就从那时起，把自己的理由又从头想了一遍。",
+   "en": "Someone who normally backs you may have stayed silent this time. Nobody objected; there was only a pause, and since then you may have been going back over your own reasons from the start."
+  },
+  "gravity": {
+   "zh": "两头都在牵着你：一头说别跟他们争了，位置让出去就是；另一头是舍不得，毕竟花了这么多工夫。这样来回地想，本身就很费力气。",
+   "en": "Two things are tugging at you. One says to stop arguing and let them have the spot; the other is reluctance, after all the work you've put in. Going back and forth like that is tiring in itself."
+  },
+  "resources": {
+   "zh": "你的时间和钱被零零碎碎地要走，像细藤一圈一圈绕上来，每次都不多，加起来是一大块。真正看重的那样东西，好像总是最后才轮到。",
+   "en": "Your time and money get asked for in small pieces, like a thin vine winding on one turn at a time, never much at once, though they add up to a good deal. The thing you truly value always seems to come last in line."
+  },
+  "roots": {
+   "zh": "守了一整天，你也许只想找个不用站得那么稳的地方。它不必是一整间屋子，一把坐惯了的椅子，也能算是你的根。",
+   "en": "After a whole day of holding your ground, you may only want somewhere you needn't stand so firm. It doesn't have to be an entire house; a chair you're used to sitting in can count as your roots."
+  },
+  "joy": {
+   "zh": "你喜欢的东西好像总要解释：为什么迷这个，花这么多时间值不值。解释多了，喜欢也成了一场答辩；有些爱好可以不报备，关上门自己乐。",
+   "en": "What you enjoy always seems to need explaining: why this, and is it worth so many hours. After enough of that, liking something turns into a defence. Some hobbies needn't be declared; shut the door and have your fun."
+  },
+  "daily": {
+   "zh": "有人说这一步多余，你就改了；换个人说少不了，你又改了回来。一份活来回几趟，最累的倒是每次都得重新说服自己。",
+   "en": "One person calls a step unnecessary, so you change it; another says it's essential, and you change it back. After a few rounds of this, the tiring part is having to win yourself over again each time."
+  },
+  "shared": {
+   "zh": "跟人共用一样东西，你近来常说「都行」，说多了，哪一份是你的就看不清了。真正的亲近，也容得下你说一句「不行」。",
+   "en": "When something is shared, you've taken to saying “either is fine,” and after enough of that it's hard to see which part is yours. Real closeness has room for you to say no."
+  },
+  "horizons": {
+   "zh": "你坚信的一些道理开始松动，这让人不安，也腾出了地方。远处的城堡望着是一个样，走到跟前是另一个样；可以去听听，别处的人怎么说同一件事。",
+   "en": "Some of the ideas you were sure of are working loose, which is unsettling and also makes room. A castle looks one way from far off and another up close; you could go and hear how people elsewhere talk about the same thing."
+  },
+  "calling": {
+   "zh": "想做的事还在，像杖头那一簇绿叶，劲头却不太跟得上，你偶尔会怀疑当初要争的是不是这个位置。名声可以先搁着，你更想弄明白自己还愿意为哪部分辛苦。",
+   "en": "What you wanted to do is still there, like the tuft of green at the top of the staff, but the drive is lagging, and you sometimes wonder if this was the place you meant to fight for. Reputation can wait; you'd rather know which part still deserves your hard work."
+  },
+  "community": {
+   "zh": "撑得久了，你也许开始怀疑，当初那个共同的愿望，只剩自己还当真。可以问问同路的人现在怎么想，他们不出声，未必是不在意了。",
+   "en": "After holding out so long, you may begin to suspect that you're the only one who still takes the shared wish seriously. Ask the others where they stand now; silence doesn't have to mean they've stopped caring."
+  }
+ }
+}

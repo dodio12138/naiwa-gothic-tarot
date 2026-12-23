@@ -1,0 +1,91 @@
+{
+ "id": "pentacles_08",
+ "name": {
+  "zh": "星币八",
+  "en": "EIGHT OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "专注",
+   "练习",
+   "精进"
+  ],
+  "en": [
+   "Diligence",
+   "Practice",
+   "Mastery"
+  ]
+ },
+ "upright": {
+  "zh": "系着皮围裙在工作台前一枚一枚地雕刻星币。专注、重复、精益求精——手艺就是这样练成的。",
+  "en": "In a leather apron at the workbench, carving coins one by one. Focus, repetition, refinement — that's how craft is built."
+ },
+ "reversed": {
+  "zh": "敷衍了事、追求速度忽视质量，或者陷入重复失去意义。",
+  "en": "Cutting corners, speed over quality, or stuck in meaningless repetition."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天把一件小事做到满意为止。",
+   "en": "Do one small thing today until you're satisfied with it."
+  },
+  "reversed": {
+   "zh": "问问自己：现在练的，是你想要的吗？",
+   "en": "Ask: is what you're practising what you want?"
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "用行动而不是言语经营感情，一点点变好。",
+   "work": "适合进修、练技能、埋头做好手上的活。"
+  },
+  "reversed": {
+   "love": "只顾工作，忽略了陪伴。",
+   "work": "敷衍、急躁，或重复劳动让人倦怠。"
+  }
+ },
+ "picture": {
+  "zh": "阳光明亮的哥特庭园里，系着皮背带围裙的奶蛙坐在木椅上，右手握锤、左手扶凿，凿尖抵在木桌上一枚金星币的五角星上；桌上还放着两枚刻好的金星币，右边木柱上用链子竖挂着五枚金星币。四周是黑玫瑰和带刺藤，背景是常春藤哥特拱廊、柏树和一座哥特大教堂。",
+  "en": "In a sunlit gothic garden, Naiwa in a leather bib apron sits on a wooden chair, hammer in its right hand and chisel in its left, the chisel tip set on the star of a gold pentacle on a wooden table; two more finished gold pentacles lie on the table, and five gold pentacles hang on a chain down a wooden post at right. Black roses and thorny vines surround the scene, with an ivy-covered gothic arcade, cypresses and a gothic cathedral behind."
+ },
+ "symbols_zh": [
+  "奶蛙坐在木椅上，穿深棕皮背带围裙，围裙口袋里插着三把凿子类工具；右手握铁锤停在胸前，左手握凿子，凿尖抵在星币上",
+  "奶蛙眼睛望向画面前方，没有低头看手里的活，嘴是一条平线，表情平静",
+  "木桌左端一枚金星币正被凿刻，凿尖抵在五角星上，周围散着金色卷屑",
+  "右侧粗木柱上用金链上下串挂着五枚金星币",
+  "木桌上另平放着两枚刻好的金星币",
+  "粗糙的旧木桌，上面散着金色卷屑",
+  "远处蓝天下一座有尖塔和高大尖拱花窗的哥特大教堂",
+  "爬满常春藤的哥特尖拱拱廊",
+  "左上角一道石拱，上面缠着带刺藤和黑玫瑰",
+  "一排高耸的柏树",
+  "拱廊前几丛开白花的玫瑰灌木",
+  "右下前景、左上和右侧木柱旁开着黑玫瑰，缠着带金色尖刺的绿藤"
+ ],
+ "light": {
+  "zh": [
+   "专注",
+   "精进"
+  ],
+  "en": [
+   "Focus",
+   "Refinement"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "机械重复",
+   "敷衍了事"
+  ],
+  "en": [
+   "Mindless repetition",
+   "Cutting corners"
+  ]
+ },
+ "states": {
+  "lack": "刚学会一点就觉得够了，不愿意重复练，一碰到枯燥的部分就跳过去。",
+  "balance": "一枚接一枚地做，每一枚都比上一枚好一点，耐得住重复，也清楚自己为什么在练。",
+  "excess": "埋头做到停不下来，只顾数量和标准，忘了抬头，练习变成了躲开其他事的地方。",
+  "blocked": "想好好练，可没有工具、没有时间，或者没人指点，只能在原地打转。"
+ }
+}

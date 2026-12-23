@@ -1,0 +1,87 @@
+{
+ "id": "major_21",
+ "name": {
+  "zh": "世界",
+  "en": "THE WORLD"
+ },
+ "keywords": {
+  "zh": [
+   "完成",
+   "统一",
+   "圆满"
+  ],
+  "en": [
+   "Completion",
+   "Unity",
+   "Wholeness"
+  ]
+ },
+ "upright": {
+  "zh": "一个循环圆满完成。你已抵达，享受这份完整。",
+  "en": "A cycle is complete. You have arrived — enjoy the wholeness."
+ },
+ "reversed": {
+  "zh": "还差最后一步，或迟迟无法收尾。把未竟之事画上句号。",
+  "en": "One last step remains, or you can't quite finish. Put a full stop on what's undone."
+ },
+ "advice": {
+  "upright": {
+   "zh": "好好庆祝这一刻，然后开启下一轮。",
+   "en": "Celebrate this moment, then begin the next round."
+  },
+  "reversed": {
+   "zh": "把最后一步走完，圆才会闭合。",
+   "en": "Take the last step; only then does the circle close."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系圆满、彼此成全，适合确认长久的约定。",
+   "work": "项目完成、目标达成，值得庆祝。下一段旅程也在招手了。"
+  },
+  "reversed": {
+   "love": "差一点就圆满，却总有一个结没解开。",
+   "work": "收尾一拖再拖、细节没完成，或者害怕结束后的空白。"
+  }
+ },
+ "picture": {
+  "zh": "紫色星云旋涡前，月桂叶、黑玫瑰和金丝带编成的椭圆花环中央，奶蛙失重般漂浮着，两手各握一支星顶礼杖；四角圆形徽章里分别是天使、鹰、狮和牛。",
+  "en": "Before a swirling violet nebula, at the centre of an oval wreath of laurel, black roses and gold ribbon, Naiwa floats weightlessly with a star-topped wand in each hand; round medallions in the four corners hold an angel, eagle, lion and bull."
+ },
+ "symbols_zh": [
+  "月桂叶与黑玫瑰编成的椭圆花环，缠着金丝带，底部打蝴蝶结",
+  "奶蛙悬浮在花环中央，双脚并拢",
+  "两手各握一支顶端带星光的金色礼杖",
+  "四角圆形徽章：左上天使、右上鹰、左下狮、右下牛",
+  "花环上点缀着多朵黑玫瑰",
+  "缠绕花环的金色丝带",
+  "身后旋转的紫色星云旋涡",
+  "散落的金色四芒星"
+ ],
+ "light": {
+  "zh": [
+   "完整",
+   "统一"
+  ],
+  "en": [
+   "Wholeness",
+   "Unity"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "僵化",
+   "完美主义"
+  ],
+  "en": [
+   "Rigidity",
+   "Perfectionism"
+  ]
+ },
+ "states": {
+  "lack": "各个部分零散地并存，开了头的事越积越多，迟迟收不成一个整体。",
+  "balance": "把走过的各段连成一圈，让不同的部分各安其位，完成时也留着下一轮的开口。",
+  "excess": "非要一切严丝合缝才算完成，圆被封死，任何变动都被当作破坏。",
+  "blocked": "只差最后一步，却缺少收尾所需的条件，整体悬在将成未成之间。"
+ }
+}

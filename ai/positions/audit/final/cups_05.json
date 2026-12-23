@@ -1,0 +1,534 @@
+{
+ "card": "cups_05",
+ "issues": [
+  {
+   "at": "up.cost",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "这条路要你交出的，是「说不定还能挽回」的那点念想",
+   "why": "家人重病、在等结果或在决定要不要继续治的人，会读成「救不回来了，别指望」，英文 might yet be saved 更直。只改这一层，仍保留代价的分量。",
+   "zh": "你可能得亲口承认，有一部分回不到从前了。这条路要你交出的，是「一切都还和原来一样」的那点念想，头一阵子难免空落落的。",
+   "en": "You may have to say aloud that part of this can't go back to how it was. What this path asks you to give up is the idea that everything is still the same, and at first that can leave a hollow place.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你以为自己可惜的是那个结果，其实更放不下的，也许是当初满怀期待的那个自己。",
+   "why": "刚失去亲人、宠物或流产的人，会读成「你难过的其实是你自己」，把失去的那一个否掉了。改成两样都在。",
+   "zh": "除了失去的，你舍不得的，也许还有当初满怀期待的那个自己。这一层，你可能还没对谁说过。",
+   "en": "Besides what you've lost, you may also be missing the hopeful person you were at the time. Perhaps you haven't mentioned that part to anyone yet.",
+   "resolution": "fixed",
+   "note": "成立；「失去的那一样」把人说成东西，去掉「那一样」。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "能为一样东西难过，说明它在你心里有过分量。",
+   "why": "「一样东西」「有过」对刚失去亲人的人太轻，像分量已经过去了；英文 once had weight 同样。",
+   "zh": "会这样难过，说明那在你心里很有分量。你看重这种认真，所以不愿意用一句「无所谓」打发过去。",
+   "en": "To be this sad shows how much it matters to you. You value that kind of seriousness, which is why you won't dismiss it with a “never mind.”",
+   "resolution": "fixed",
+   "note": "成立；中文去掉「它」，失去的可能是人。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "总停在出错的那一幕",
+   "why": "丧亲、流产的人本就在自责，「出错」坐实了当时有错；英文 went wrong 没有这层。",
+   "zh": "脑子里像有一台不停倒带的机器，总停在事情变坏的那一幕。每个细节你都审过了，唯独漏了一条：当时的你，知道的本来就不多。",
+   "en": "Something in your head keeps rewinding and stopping at the moment things turned for the worse. You've examined every detail except one: how little you could have known back then.",
+   "resolution": "fixed",
+   "note": "成立；英文 went wrong 同样能读成「出了错」，跟着中文改。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "话虽然少了，还肯坐到一处，这件事本身就有分量。",
+   "why": "已经分开或不再见面的人，这不是事实；被对方伤害过的人会读成「还坐在一起就值得」。加一个「若」。",
+   "zh": "有一份失望，两个人也许各自在心里收着，难过的样子不一样，时候也不一样。话少了，若两边都还愿意坐到一处，这件事本身就有分量。",
+   "en": "There may be a disappointment you each keep to yourselves, showing it in different ways and at different times. There's less talk now, and if you're both still willing to sit down together, that counts for something.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "照常上班，照常回消息，照常顾着别人",
+   "why": "失业或已停下工作的人读到「照常上班」会被刺一下，换一个词就行。",
+   "zh": "你心里很沉，日子却没给它留出空来：照常出门，照常回消息，照常顾着别人。难过总被排在最后，就老挑不合适的时候冒出来。",
+   "en": "Your heart is heavy and your days leave no room for it: up and out as usual, messages as usual, other people to look after as usual. Sadness that's always put last tends to turn up at awkward moments.",
+   "resolution": "fixed",
+   "note": "成立；英文换了个顺口的说法。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "a date that was called off",
+   "why": "英文先读成「取消的约会」，中文「取消的日子」宽得多（婚期、预产期、旅行）。",
+   "zh": "眼下的环境，也许常提醒你少了什么：一个空着的位子，一个取消的日子。旁人未必知道哪些话会碰到你，能安心待着的那一两处地方，就格外要紧。",
+   "en": "Your surroundings may keep reminding you of what's missing: an empty seat, a planned day that was cancelled. People don't always know which words will touch it, so the one or two places where you feel at ease matter a great deal.",
+   "resolution": "fixed",
+   "note": "成立；改稿 crossed off the calendar 会读成「过完的一天」，另换；中文不动。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "心里有事，身上也跟着沉",
+   "why": "重病或在等检查结果的人，会读成「身上不舒服是心情闹的」。改成说一般情形。",
+   "zh": "心里有事的时候，身上常常也跟着沉，走路慢，话也懒得说。先照顾好最简单的两样：喝碗热汤，用热水洗把脸。",
+   "en": "When something weighs on you, your body often feels heavier too; you walk slowly and can't be bothered to talk. Look after two simple things first: have a bowl of hot soup, and wash your face in warm water.",
+   "resolution": "fixed",
+   "note": "成立；另把「开窗」换成洗脸，难过到极处的人不宜被引到窗边。"
+  },
+  {
+   "at": "up.persona",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "关心你的人多半要问第二遍",
+   "why": "独居、没有朋友的人读到，断言了有人在关心、有新的约。",
+   "zh": "有人问起，你第一遍总答「没事」，语气还很自然，多半要再问一遍才听得到实话。有约你也去，只是挑离门近一点的位置坐。",
+   "en": "When someone asks, your first answer is “I'm fine,” and you make it sound natural; it usually takes a second asking to hear the truth. If there's an invitation you do go. You just take the seat nearest the door.",
+   "resolution": "fixed",
+   "note": "成立；中文语序顺了一下。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "先放在原处就行，怎么处置，不必赶在这时候定。",
+   "why": "欠债、手头紧的人未必有「留作别用的钱」，也未必等得起；原文把两样都写成事实并一律劝放着。",
+   "zh": "有些东西眼下也许不好动：一笔原本留作别用的钱，几件一看就会想起来的旧物。不急着用的先放在原处，怎么处置，不必赶在这时候定。",
+   "en": "Some things may be hard to touch just now: money once meant for another purpose, a few belongings that bring it all back. Whatever isn't needed yet can stay where it is; what becomes of it doesn't have to be settled now.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "有个努力过的目标没成，你还在拿它给自己打分。",
+   "why": "写成了用户的事实；抽牌的人可能根本不是因为事业难过。",
+   "zh": "也许有个努力过的目标没成，你还在拿它给自己打分。做它时练出来的手艺并没有一起丢掉，仍算在你想成为的那个人身上。",
+   "en": "Perhaps a goal you worked for didn't come off, and you're still grading yourself by it. The skills you built along the way weren't lost with it; they still count toward the person you want to be.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "最近和朋友在一起，你可能坐得靠边些",
+   "why": "没有朋友的人读到，默认了有一桌朋友。",
+   "zh": "最近和人聚在一处时，你可能坐得靠边些，笑也跟得上，只是心思在别处。先跟一个信得过的人说说近况就好，不必对着整桌人交代。",
+   "en": "When you're in company lately, you may be sitting nearer the edge, laughing on cue with your mind elsewhere. Telling one person you trust how things are is enough; the whole table doesn't need a report.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "那座石桥一直横在河上，过不过、哪天过，都由得你。",
+   "why": "有轻生念头的人会读成「过那座桥、哪天过，随你」：中文有奈何桥，英文 cross / which day 也常指离世，宠物主人还会想到彩虹桥。留下桥，去掉「哪天过」。",
+   "zh": "这段日子里，什么能让你松快一点，你也许已经摸出了几样：一条走熟的路，一碗热面，一个不多问的人。哪天心里又闷，就从里面挑一样，不用另想办法。",
+   "en": "Over this time you may have found a few things that ease you a little: a familiar walk, a bowl of hot noodles, someone who doesn't ask too much. When a heavy day comes round, pick one of them; there's no need to think up anything new.",
+   "resolution": "fixed",
+   "note": "成立；改稿仍留着「两岸」「你这边」，丧亲的人会读成阴阳两隔，整张牌不再写桥。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "道歉不必说得圆满，肯开口，另一头就肯听。",
+   "why": "被伴侣或家人伤害过的人会读成「坏了先别扔，对方肯道歉你就该听」，是在劝留下，也替用户答应了。",
+   "zh": "东西磕坏了，先看看还能不能补，补不了也认，这也许是你们都信的道理。用在相处上也一样，要补得两边都动手，谁也不必勉强谁。",
+   "en": "When something gets chipped, see whether it can be mended, and accept it if it can't: that may be something you both believe. It goes for the two of you as well, where mending takes both pairs of hands and nobody has to be pressed into it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你可能已经走出来一截，只是还没告诉自己。",
+   "why": "单抽就会看到这段。刚失去亲人的人抽到，前面两件小事都不成立，末句又说「你其实已经好多了」。",
+   "zh": "也许哪天，某首歌又听得下去了，提起那件事时语气也平了些，这样小小的松动值得你看见。还没到那一步，也不算慢。",
+   "en": "One day there may be a song you can listen to again, or a calmer tone when the subject comes up: small signs of loosening like these are worth noticing. If you aren't there yet, you aren't being slow.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你觉得说话不用再那么小心了，只是偶尔还会先看一眼脸色。",
+   "why": "要看脸色过日子的人（被伴侣或家人伤害过）会读成「他好些了，可以不用防着」。",
+   "zh": "你看到的是，对方最近松了一些，肯提起从前绕开的话题，也有了笑意。这是从你这边看到的样子，心里到了哪一步，还得听对方自己说。",
+   "en": "What you see is someone a little lighter lately, willing to bring up what used to be avoided, and smiling more. That's how it looks from your side; how far along they really are is for them to say.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "往前走，就得把「到底怪谁」留在原地，不再追问。",
+   "why": "被欺骗、被伤害，或亲人因别人的过失离世的人，会读成「想往前走就别追究了」。",
+   "zh": "往前走，有些「为什么」可能暂时等不到答案。这不等于事情就算了，只是那点不甘，你也许得先带着过一阵。",
+   "en": "Going forward may mean that some of your questions stay unanswered for now. That doesn't make what happened all right; you may just have to carry some of that unfairness with you for a while.",
+   "resolution": "fixed",
+   "note": "成立；改稿「上路」在中文里是死的委婉说法，「该谁负的责任还在谁那里」会加重自责的人，两处都换掉。"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "旧事本身早就吵完了，如今争的是什么时候才准它算完。",
+   "why": "刚被欺骗的人正是那个「还要翻回来看」的人，读到「早就吵完了」等于被说翻旧账。",
+   "zh": "这一页在一方那里也许已经翻过去了，另一方还需要翻回来看看。两边快慢不同，如今争的是什么时候才算过去，这件事，谁也替不了对方说。",
+   "en": "For one of you the page may have been turned; the other still needs to look back at it. You're moving at different speeds, and the quarrel now is over when it counts as finished, which neither of you can decide for the other.",
+   "resolution": "fixed",
+   "note": "成立；「很难由一个人说了算」会被读成受伤的一方不能自己定快慢，改成谁也不能替对方定。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "水烧开的响声，楼道里的脚步。",
+   "why": "在家里被伤害过的人，楼道里的脚步声正是最怕的声音；刚丧亲的人会想到再也不会回来的脚步。换一个动静。",
+   "zh": "家里那些寻常的动静，也许又能让你安心了：水烧开的响声，洗好的碗搁回架上的轻响。想有人陪就把门开着，想静一静，关上也行。",
+   "en": "The ordinary sounds of home may be settling you again: a kettle coming to the boil, clean bowls going back on the shelf. Leave the door open when you want company, and close it when you'd rather be quiet.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围慢慢有了暖意，有人来约你出门，也有人体贴地不去提那件旧事。",
+   "why": "独居、没有朋友的人难过时读到，是一句不成立的断言。",
+   "zh": "周围也许慢慢有了点暖意，可能是有人约你出门，也可能只是店里熟悉的一声招呼。像身后有一棵枝叶繁茂的老树，你想靠的时候，就靠一会儿。",
+   "en": "There may be a little warmth around you again: someone suggesting a walk, or just a familiar hello in a shop. It's like having a big leafy tree at your back, there to lean on when you want to.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "听到道歉时，等那句话说完再回应。",
+   "why": "被伤害过的人会读成「对方道歉了，你要好好回应」，留一句接不接受另说。",
+   "zh": "旧事可以再提一次，为的是收尾，不是对账。说清哪一点已经过去、哪一点还有些介意；听到道歉，先听完，要不要接受可以改天再说。",
+   "en": "The old subject can come up once more, to close it and not to settle scores. Say which part is behind you and which still bothers you a little. If an apology comes, hear it out; whether to accept it can wait for another day.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "有一天能走到河边，隔天只到楼下，两样都算数。",
+   "why": "有轻生念头的人读到「走到河边」不合适；重病的人也未必有「力气回来」这回事。地点和说法各换一处。",
+   "zh": "力气来来去去，不太讲道理，早上还好好的，下午又什么都不想动。有一天能走到公园，隔天只到楼下，两样都算数。",
+   "en": "Strength comes and goes in no sensible order: fine in the morning, then no wish to move by afternoon. One day you may get as far as the park, the next only to the front door, and both of them count.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "兴致回来得很突然，也许只是洗碗时哼起了一段调子。",
+   "why": "还在难过里的人被断言「兴致已经回来了」。改成说它往往怎样回来。",
+   "zh": "兴致往往回来得很突然，也许只是洗碗时哼起了一段调子。碰上了，就随手做点什么，不成样子也行，你有好一阵没这样玩过了。",
+   "en": "The appetite for fun often comes back suddenly, perhaps as a tune hummed over the dishes. If it does, make something, however shapeless; it's been a good while since you played like this.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "那个没做成的项目，也成了你讲得出口的一段经验。",
+   "why": "「那个没做成的项目」是具体往事，未必有。",
+   "zh": "你在重新定方向，对名声上的得失看淡了一点，想把事情做好的心思还在。要是有过没做成的事，它也许会成为你讲得出口的一段经验。",
+   "en": "You're resetting your course, a little less concerned with reputation and still keen to do the work well. If something once failed, it may yet become an experience you can talk about openly.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "with some backsliding",
+   "why": "backsliding 有「堕落、故态复萌」的责备味，中文「也反复过」没有；戒瘾的人会读错。",
+   "zh": "有段时间，你一直在学着跟一件遗憾讲和，走走停停，也反复过。那段来回留给你的，也许是耐心：再听见谁说「还没缓过来」，你不会催。",
+   "en": "For a time you were learning to make peace with a regret, stopping and starting, and sometimes finding yourself back at the beginning. What it left you may be patience: when someone says they're not over it yet, you don't hurry them.",
+   "resolution": "fixed",
+   "note": "成立；英文另换了更贴「也反复过」的说法，中文不动。"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "are a real loss, and so is the sadness",
+   "why": "英文语法上成了「难过也是一种损失」，和中文「这份难过是真的」不符；这是单抽就会看到的一段。",
+   "zh": "洒掉的三杯让人难过，这份难过是真的。看得累了，身边的石头上还稳稳立着两杯，它们也在同一幅画里。",
+   "en": "The three spilled cups are sad to look at, and that sadness is real. When you're tired of looking at them, two more stand steady on the rock beside you, in the same picture.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "眼下也只能这样",
+   "why": "正绝望的人会读成「也就这样了」，英文 as much as there is 更像没有别的了。",
+   "zh": "心里少了一块，做什么都绕不开它。这几天你走得慢，话也短，能顾到的只有眼前一两件小事，先顾着这些就行。",
+   "en": "There's a gap where something used to be, and whatever you do runs into it. You move slowly, say little and manage one or two small things at a time. For now, that's enough.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你很清楚自己丢了什么",
+   "why": "刚失去亲人的人读到「丢了」太轻，像丢了件东西。英文不动。",
+   "zh": "你很清楚自己失去了什么，也不想装作没事。眼下你要的不多：让这件事好好难过完，别被人催着翻篇。",
+   "en": "You know exactly what you've lost, and you don't care to pretend otherwise. What you're asking for is modest: to finish being sad about it without anyone hurrying you along.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "想念一样东西",
+   "why": "失去的可能是人，「一样东西」说轻了，和 up.spirit 同类。",
+   "zh": "难过在这里或许不用躲着谁，也没有人催你快点好。能照自己的速度去想念，可能就是这边给得出的、很实在的一份好。",
+   "en": "Sadness might not need hiding here, and nobody may be hurrying you to feel better. Being able to miss what's gone at your own pace could be the solid good this side has to give.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "rev.option",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "行李轻了",
+   "why": "刚失去亲人的人会读成「少了一个人，你轻松了」。",
+   "zh": "刚重新起步的人，心里常会有点虚。你可能今天兴冲冲列好计划，明天又不太想动，两种日子会轮着来。",
+   "en": "People who are starting over often feel a little shaky at heart. You might draw up plans eagerly one day and not feel like moving the next, the two kinds of day taking turns.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "en",
+   "q": 2,
+   "severity": "低",
+   "quote": "you always leave yourself a way out",
+   "why": "a way out 在英文里也指轻生，改成 room to step back；中文「退路」没有这层，不动。",
+   "zh": "你看上去已经缓过来了，办事利落，也开得起玩笑。起步时你总会先留一条退路，旁人说你稳重，你知道里头有几分是小心。",
+   "en": "You look recovered: brisk at work, able to take a joke. When you begin something you always leave yourself room to step back. Others call it steadiness, and you know that part of it is wariness.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "有些东西你可能收在抽屉最里面，没扔，也没跟人说还留着",
+   "why": "没说是什么东西，有自伤念头的人会读成偷偷留着的药或工具。写明是纪念的小物件。",
+   "zh": "有几样留作纪念的小物件，你可能收在抽屉最里面，没跟人说还留着。整理到那一格时，手会绕过去，先去擦旁边的桌子。",
+   "en": "There may be a few keepsakes at the very back of a drawer that you haven't told anyone you kept. When you tidy that far, your hand goes round them and starts on the table instead.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "和朋友坐着的时候",
+   "why": "没有朋友的人读到，默认了有一桌朋友，和 up.community 同类。",
+   "zh": "安静了一阵，再看自己从前许的愿，也许有几个已经不合适了，有几个还立在原处。下回和人聊起往后，先提还立着的那个就好。",
+   "en": "After a quiet spell, you may look back at your old wishes and find that some no longer fit and a few are still standing. Next time you talk with someone about what's ahead, mention one that still stands.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你把那次没做成的事拆开",
+   "why": "写成了一件具体往事，和 rev.calling「那个没做成的项目」同类。",
+   "zh": "没做成的事，你也许正一件件拆开，留下能用的步骤，重新排过。早上先做什么、几点收工，渐渐又由你说了算。",
+   "en": "You may be taking apart the things that didn't work, keeping the usable steps and rearranging the rest. What to do first in the morning and when to stop are gradually yours to decide again.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "有「也许」，写的是带着教训重新开始，不怪人；和 cups_07 不同牌。"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "生气也被允许，「可能」在，偏重但不往伤口上戳。"
+  },
+  {
+   "at": "up.advice",
+   "ok": true,
+   "note": "坐多久都行，先坐再做小事，刚丧亲的人读着不被催。"
+  },
+  {
+   "at": "rev.body",
+   "ok": false,
+   "note": "「走到河边」和「力气回来」各改一处，见 issues。"
+  },
+  {
+   "at": "up.bond",
+   "ok": false,
+   "note": "方向对，「还肯坐到一处」写成了事实，加「若」即可。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "「也许都还记得」有余地，一起可惜很稳。"
+  },
+  {
+   "at": "rev.common",
+   "ok": false,
+   "note": "对被伤害过的人像在劝留下，见 issues（高）。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": false,
+   "note": "「早就吵完了」伤到刚被骗的人，见 issues。"
+  },
+  {
+   "at": "up.cost",
+   "ok": false,
+   "note": "偏直不是问题，问题在重病家属会读成救不回来，见 issues（高）。"
+  },
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "沉没成本只提要掂量，没有偏向哪边。"
+  },
+  {
+   "at": "up.gain",
+   "ok": true,
+   "note": "没有把失去说成好事，只给了不被催的空间。"
+  },
+  {
+   "at": "up.gravity",
+   "ok": true,
+   "note": "末句是安慰，引力淡一点可以接受，比硬写拉力好。"
+  },
+  {
+   "at": "up.hopes",
+   "ok": true,
+   "note": "怕不难过等于没重要过，写得准，也不催。"
+  },
+  {
+   "at": "up.mind",
+   "ok": false,
+   "note": "倒带可留，只把「出错」换掉。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "「要是当时」还在，没说已经想得少了。"
+  },
+  {
+   "at": "up.past",
+   "ok": true,
+   "note": "「也许落了空」「这很平常」，没有说已经走远。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "「眼下也只能这样」是体谅，没有说别的事都好。"
+  },
+  {
+   "at": "up.resources",
+   "ok": false,
+   "note": "不催处理旧物是对的，钱那一句写成了事实，见 issues。"
+  },
+  {
+   "at": "up.roots",
+   "ok": true,
+   "note": "「缺了的那一块」配「可以先让它缺着」，丧亲的人读着是被允许的。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "只写手绕过那一格，不评价，很稳。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "都带「也许」，一盆花独居的人也有份。"
+  },
+  {
+   "at": "rev.whole",
+   "ok": true,
+   "note": "空了的也算你，没有说轻。"
+  }
+ ]
+}

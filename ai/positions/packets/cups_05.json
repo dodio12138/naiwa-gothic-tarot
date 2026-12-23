@@ -1,0 +1,90 @@
+{
+ "id": "cups_05",
+ "name": {
+  "zh": "圣杯五",
+  "en": "FIVE OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "失落",
+   "遗憾",
+   "哀悼"
+  ],
+  "en": [
+   "Loss",
+   "Regret",
+   "Grief"
+  ]
+ },
+ "upright": {
+  "zh": "三只杯子倒了，你只顾看着洒掉的部分。悲伤是真实的，但旁边还有两只杯子立着。",
+  "en": "Three cups have spilled and you only see the loss. The grief is real — but two cups still stand beside you."
+ },
+ "reversed": {
+  "zh": "慢慢从失落中走出来，开始接受、原谅，转身看向还剩下的。",
+  "en": "Slowly recovering from loss, accepting, forgiving, turning to what remains."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给悲伤一点时间，然后回头数数剩下的杯子。",
+   "en": "Give grief some time, then count the cups still standing."
+  },
+  "reversed": {
+   "zh": "那座桥一直在，过去吧。",
+   "en": "The bridge has always been there — cross it."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "分手、失望，或还沉浸在过去的遗憾里。",
+   "work": "计划受挫、损失，或对结果感到失望。"
+  },
+  "reversed": {
+   "love": "开始放下前任或过去的伤，愿意重新开始。",
+   "work": "从失败里吸取教训，重新调整方向。"
+  }
+ },
+ "picture": {
+  "zh": "雾气弥漫的河边，披深灰兜帽斗篷的奶蛙站在一棵老树下，眼睛望向右下方；身旁河边石上立着两只银金圣杯，前方草地上横倒着三只圣杯往河里流水，远处石拱桥横跨河面，山上是哥特城堡。",
+  "en": "By a misty river, Naiwa in a dark grey hooded cloak stands under an old tree, eyes turned down and to the right; two silver-gold cups stand on a mossy rock by the water, three cups lie on their sides in the grass pouring water into the stream, and a stone arched bridge crosses the river below a gothic castle on the hill."
+ },
+ "symbols_zh": [
+  "奶蛙披着深灰近黑的兜帽斗篷，斗篷上有金色藤叶刺绣，胸前别着一朵黑玫瑰和一枚金色圆扣，双手垂在身侧",
+  "奶蛙头微微偏向右，瞳孔落在眼睛偏下方，视线朝右下（前景倒杯和河边立杯那一侧），嘴角微微上扬像一丝淡笑；头没有明显低下",
+  "三只银金圣杯横倒在草地上，杯口里的水流进前方的小河",
+  "两只圣杯直立在河边长满青苔的大石上",
+  "一条雾气弥漫的河从背景流到前景，倒杯的水流入其中",
+  "一座多孔石拱桥横跨河面",
+  "远处山上一座尖塔林立的哥特城堡，旁边有残破拱廊废墟",
+  "奶蛙身后一棵枝叶繁茂的老树，树枝伸到画面上方",
+  "树干上和左下角开着几朵黑玫瑰",
+  "画面左右两边和前景河岸开着白百合",
+  "城堡山坡上有几棵细高的柏树"
+ ],
+ "light": {
+  "zh": [
+   "承认失去",
+   "诚实的悲伤"
+  ],
+  "en": [
+   "Acknowledging loss",
+   "Honest sorrow"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "沉溺遗憾",
+   "自责"
+  ],
+  "en": [
+   "Dwelling in regret",
+   "Self-blame"
+  ]
+ },
+ "states": {
+  "lack": "失去了也说「没事」，急着翻篇，悲伤没被认领，换个时候又冒出来。",
+  "balance": "允许自己为倒掉的杯难过一阵，也知道哭完之后，可以回头看看还剩下什么。",
+  "excess": "一遍遍回放那一刻，只盯着洒掉的部分，把还立着的两只杯也当成不存在。",
+  "blocked": "心里很痛，却没有时间和空间去难过，还得撑着照常上班、照顾别人、过日子。"
+ }
+}

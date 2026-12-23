@@ -1,0 +1,217 @@
+{
+ "card": "major_13",
+ "read": 76,
+ "verdict": "没有吓人的话，也没有预测，画面基本准确，多数段落克制。但有几段对正在丧亲或失恋的人会很重：说不完的告别、暗自松口气、几片花瓣、家里没动过的角落；另外正位反复是「旧的不管用了」，逆位反复是「又绕了一圈」。",
+ "issues": [
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "那时候有一场告别没有说完，你把它搁下就往前走了",
+   "why": "替用户编了一件具体往事（口径是 past 写状态不写事件），还带一点责怪。刚失去亲人的人抽到死神逆位，会直接读成「你没好好跟走的人告别」。",
+   "fix": "写成状态并加余地，如「有一阵子，旧的事停在半路，谁也没正式说结束」，去掉「搁下就往前走」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "别人都当你在难过，你也就没去纠正",
+   "why": "断言了别人的看法和用户的一段经历。丧亲的人抽到死神，这段等于说「你其实松了口气、只是在装难过」，伤人。",
+   "fix": "整段换方向，写不愿承认自己也想改变，或怕别人说自己太快放下；不提别人以为你在难过。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "如今留下的，不过像地上那几片红花瓣",
+   "why": "「不过像」把一段失去说得很轻，丧亲、失恋的人读来是「剩不下什么」；英文没有这层轻慢。画面里花瓣是散落一地，「几片」也说少了。",
+   "fix": "去掉「不过」，写成留下的东西仍看得见，如「像散在地上的红花瓣，看得见，也不必扫」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "家里有些角落很久没动过，东西还按从前的样子摆着",
+   "why": "当成事实说用户家里的情况（角色要求不假设家庭）。留着逝者房间的人会被直接戳中，后面还说「有点闷」并劝挪动一件。",
+   "fix": "改成老规矩、老习惯这类不涉遗物的例子，加「也许」，不劝人动东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "最近再提到它，你的反应很淡",
+   "why": "把用户近况当事实写出来；英文是 If you've had little to say 的条件句，中英意思也不一致。",
+   "fix": "中文改成条件句：「如果最近提到它时，你的反应很淡，……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你对世界的看法像是停在了某一年",
+   "why": "直接说用户观念过时、听不进新说法，是指责；整段没有余地。",
+   "fix": "写成一个信了很久的看法不太够用，加「也许」。注意别和 up.horizons 撞。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有个信念你早已不太信了",
+   "why": "断言用户已经不信自己的寄托，对有信仰的人冒犯；没意识到的事应加「也许」。",
+   "fix": "加余地，并换成习惯、讲究一类不指向信仰的例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有些步骤只是因为没人喊停才留着",
+   "why": "正位有九段是同一个骨架「旧的 X 不合用了」：message、bond、common、body、joy、daily、shared、horizons、calling，「旧」字出现在 14 段里。连着翻几个牌位像同一段话换名词。",
+   "fix": "留四五段，其余从「空出来的地方」「收尾的动作」「慢慢成形的新东西」写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "同样的话题，同样的收场，你们已经绕了好几圈",
+   "why": "和 rev.conflict「说着说着就回到了很久以前那一次」同一个意思，在关系牌阵里分不开；rev.message、conscious、communication、mind、persona、community 也都用「一再重复」。",
+   "fix": "bond 写两人守着旧样子的感受，冲突留给 conflict；其余段落减少「重复」这个例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "结束就说结束",
+   "why": "up.common 收在「结束了的事，就痛快地说结束」，up.persona 又有「说了结束就不再拉扯」，同一句话三次；前两个角色在共鸣牌阵里会同时出现。",
+   "fix": "common 换成两人共同经历过变化这一点本身，persona 换说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "is down to its form",
+   "why": "不是自然的英文，读者看不懂；中文是「只剩下形式」。",
+   "fix": "改成 exists in name only 或 is only a formality now。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "所以还来得及分清",
+   "why": "写作说明要求逆位助力不要都落在「看清了、分得清」，三张样例牌的 rev.support 全落在这里。",
+   "fix": "留住废园里玫瑰仍开着这个画面，写旧东西里还能用的部分，不落到「分清」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别用「再看看」来代替",
+   "why": "默认用户有一件事要宣布结束；用在两个人的牌阵里，像在催人把分开说出口。英文有 If something is over，中文没有这个前提。",
+   "fix": "补上「如果真有一件事结束了」，或改成说清变化。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "把上一个身份体面地交接出去",
+   "why": "等于劝人离开现在的职位，近于替人决定。",
+   "fix": "改成写头衔和实际所做的事对不上这个感受，不落到交接。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个房间换了用途，一条老规矩没人再提",
+   "why": "对刚失去家人的人，这两个例子恰好都指向少了一个人。",
+   "fix": "换成搬动家具、换了吃饭时间这类中性的例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "自己对那些已经往前走的人有点不服气",
+   "why": "直接断言，没有「可能」；失恋的人会读成在说自己不甘心。",
+   "fix": "加「可能」，和正位的写法保持一致。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你不太愿意承认",
+   "why": "和 up.shadow「你可能不太愿意承认」同一个开头，同一角色正逆位起句一样。",
+   "fix": "换个起句，从一个具体的小反应写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "眼前还做得动的事情上",
+   "why": "「做得动」多指体力还行，读来像在说人老了；英文是 what still works，意思不同。",
+   "fix": "改成「眼前还行得通的事情上」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你看重的东西正在变少，也在变真",
+   "why": "「变真」搭配不当，像是以前看重的是假的。",
+   "fix": "改成「正在变少，留下的更要紧」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "The old has broken up",
+   "why": "broken up 用在这里不自然，放进关系问题还会读成分手。",
+   "fix": "改成 The old has come to an end。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "with a fairly steady stretch for a while",
+   "why": "stretch 和 for a while 重复，尾巴挂不上主句。",
+   "fix": "拆成单句，如 Things could stay fairly steady for a time。",
+   "resolution": "fixed"
+  }
+ ]
+}

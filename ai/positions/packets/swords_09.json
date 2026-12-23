@@ -1,0 +1,90 @@
+{
+ "id": "swords_09",
+ "name": {
+  "zh": "宝剑九",
+  "en": "NINE OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "焦虑",
+   "失眠",
+   "过度担忧"
+  ],
+  "en": [
+   "Anxiety",
+   "Sleeplessness",
+   "Worry"
+  ]
+ },
+ "upright": {
+  "zh": "深夜在床上坐起，双手捂脸，墙上挂着九把剑。很多恐惧在夜里会被放大，天亮后可能没那么可怕。",
+  "en": "Sitting up in bed at night, hands over your face, nine swords on the wall. Fears grow large at night; by daylight they may shrink."
+ },
+ "reversed": {
+  "zh": "焦虑开始减轻，或者终于愿意说出心里的担忧、寻求帮助。",
+  "en": "Anxiety easing, or finally voicing your worries and asking for help."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把担心写下来，看看哪些真的会发生。",
+   "en": "Write the worries down and see which could really happen."
+  },
+  "reversed": {
+   "zh": "天亮了，先拉开窗帘。",
+   "en": "It's morning — open the curtains first."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "对关系过度担心、胡思乱想。",
+   "work": "工作压力导致失眠，担心犯错或被否定。"
+  },
+  "reversed": {
+   "love": "最坏的时刻过去了，焦虑慢慢平复。",
+   "work": "开始求助，或者找到减压的方法。"
+  }
+ },
+ "picture": {
+  "zh": "夜里的哥特石室中，奶蛙盖着深蓝花纹被子坐在雕花金属床上，双手捂住眼睛，嘴露在外面是一条平线；身后深色石墙上分三组、每组三把，共九把银剑水平横挂；右侧尖拱花窗外是云中的满月和哥特废墟，几根白羽毛在空中飘落。",
+  "en": "In a gothic stone chamber at night, Naiwa sits up in an ornate metal bed under a dark blue patterned quilt, both hands covering its eyes, its mouth a flat line left uncovered; nine silver swords hang horizontally on the dark stone wall behind in three groups of three; through a pointed tracery window at right a full moon shines among clouds above gothic ruins, and a few white feathers drift through the air."
+ },
+ "symbols_zh": [
+  "深色石墙上九把银色长剑水平横挂，分三组、每组三把，银色十字护手、黑色缠柄，剑柄在左、剑尖朝右",
+  "奶蛙在床上坐起，下半身盖在被子里，背靠灰蓝色枕头",
+  "双手捂住两只眼睛（指缝边只露出一点眼眶），嘴没被遮住，是一条平直的线",
+  "深色金属床架，床头有金色卷叶雕饰，两根床柱顶上是金色尖顶球饰",
+  "深蓝色暗花被子，边缘绣着金色卷藤花纹，上面落着一两片黑色花瓣",
+  "有裂纹的深色石墙、哥特石柱和尖拱",
+  "右侧高大的哥特尖拱花窗，窗外云中一轮满月，月光斜射进屋",
+  "窗外远处是夜色中的哥特废墟",
+  "几根白色羽毛在空中飘落，被子上也落着一根",
+  "左上角垂着深蓝色绣金纹的床帐",
+  "左下角一丛黑玫瑰缠着金色荆棘藤，右侧床边也有金色荆棘藤"
+ ],
+ "light": {
+  "zh": [
+   "细心",
+   "未雨绸缪"
+  ],
+  "en": [
+   "Carefulness",
+   "Preparedness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "反复担忧",
+   "自责"
+  ],
+  "en": [
+   "Endless worry",
+   "Self-blame"
+  ]
+ },
+ "states": {
+  "lack": "对风险几乎不去想，计划只看好的一面，该准备的没准备，出了事才开始慌。",
+  "balance": "把担心的事写下来，分清哪些能做点什么、哪些只是想象，做完能做的，然后去睡觉。",
+  "excess": "夜里一个念头接一个念头，把最坏的情况想了十遍，越想越清醒，天亮时比昨晚还累。",
+  "blocked": "担心的事是真的，可眼下什么也做不了，只能等一个结果，夜里那些念头就一直悬着。"
+ }
+}

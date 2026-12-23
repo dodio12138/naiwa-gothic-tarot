@@ -1,0 +1,106 @@
+{
+ "card": "major_02",
+ "issues": [
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "有个答案你也许早就知道了，只是它来得太轻，没被你当成答案。那个反复想起的小细节，可能就是它露出来的一角。",
+   "why": "等检查结果的人会读成「你怕的那个结果是真的」；刚发现被骗的人会读成「你早就知道，是自己不肯看」。",
+   "zh": "自己想要什么，你也许早就有了答案，只是它来得太轻，没被你当成答案。那个反复冒出来的小愿望，可能就是它露出来的一角。",
+   "en": "About what you want, you may have had an answer for some time; it arrived so quietly that you didn't take it for one. The small wish that keeps coming back could be a corner of it showing.",
+   "resolution": "fixed",
+   "note": "成立。用改稿的方向，再写明是「想过什么样的日子」，免得「想要什么」被往坏处填。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你替大家收着这些，很安静，也有一点分量。",
+   "why": "在家里受过伤害、被要求别说出去的人，会读成「替大家保密是你的本分」。",
+   "zh": "家里的事，你知道的也许比说出来的多：谁和谁为什么不来往，哪张旧照片后面有故事。一直收着也有分量，想讲给信得过的人听，随时可以。",
+   "en": "You may know more about home than you say: why two people no longer speak, which old photograph has a story behind it. Keeping it all in weighs something, and you're free to tell someone you trust whenever you like.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "挑一个能单独说话的时候，只问这一件",
+   "why": "和有暴力或控制倾向的人相处时，照做等于独自去当面对质，不安全。",
+   "zh": "去问那句你一直绕开的话。挑一个你觉得安心的人，和一个安心的场合，只问这一件，问完就停下来，听完回答再想下一步。",
+   "en": "Ask the question you've been walking around. Choose someone you feel safe asking, in a place where you feel at ease, ask only that one thing, then stop, hear the answer out, and think about the next step afterwards.",
+   "resolution": "fixed",
+   "note": "成立。用改稿，只顺了一处断句。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "对一对日期，问一问当时在场的人，多半能扯出一点实在的东西。",
+   "why": "正疑心伴侣或反复担心的人，会读成「你怀疑的多半是真的」，越查越停不下来。",
+   "zh": "那点说不清的疑心，先别急着赶走。把它当一条线头捏在手里，对一对日期，问一问当时在场的人，对得上的留着，对不上的就放掉。",
+   "en": "Don't be too quick to chase off that vague suspicion. Hold it like a loose thread, check a date, ask someone who was there; keep what fits, and drop what doesn't.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "你也许会撞见一两个，先不必告诉谁。",
+   "why": "有轻生念头或正被人伤害的人会读成「想到的答案别跟人说」；英文 you needn't tell anyone yet 同样。",
+   "zh": "书可能读得进去了，一个问题也追得到底。有些答案只在安静的时候上来，你也许会撞见一两个，先记在本子上，回头慢慢看。",
+   "en": "You might be able to read properly again and follow one question to the bottom. Some answers only surface when it's quiet; you could come upon one or two, and jot them down to look at later.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "和 major_01 rev.advice 同类：不劝人瞒着。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "只是暂时把它算在「最近太累」头上",
+   "why": "在等检查结果的人会读成「你觉得累其实是有病，只是没说破」。",
+   "zh": "表面一切照常，你却总觉得哪里少了一块。可能有件事还没被摆出来，你隐约感到了，只是暂时把它算在「最近太忙」头上。",
+   "en": "On the surface all is as usual, yet something seems to be missing. There may be a matter that hasn't been brought out; you half sense it, and for now you've put it down to being busy.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "自己多改的：「太累」换成「太忙」，不往身体上引。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "与 rev.bond 已分开：正位是默契和回避，逆位是反复核对"
+  },
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "落在不用再猜、省下心思，可留"
+  },
+  {
+   "at": "rev.advice",
+   "ok": false,
+   "note": "和 major_18 逆位现在已不撞；但单独当面问对处境不安全的人有风险，已在 issues 给改法"
+  },
+  {
+   "at": "up.hidden",
+   "ok": false,
+   "note": "「答案你早知道」对等结果或被欺骗的人会刺到，已在 issues 给改法"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "写的是人人要你表态，和 major_01 逆位不同"
+  }
+ ]
+}

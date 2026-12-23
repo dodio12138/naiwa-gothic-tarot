@@ -1,0 +1,88 @@
+{
+ "id": "major_07",
+ "name": {
+  "zh": "战车",
+  "en": "THE CHARIOT"
+ },
+ "keywords": {
+  "zh": [
+   "驾驭",
+   "意志",
+   "胜利"
+  ],
+  "en": [
+   "Control",
+   "Willpower",
+   "Victory"
+  ]
+ },
+ "upright": {
+  "zh": "驾驭相反的力量，以坚定意志向前推进，胜利属于专注的人。",
+  "en": "Harness opposing forces and drive forward with firm will. Victory belongs to the focused."
+ },
+ "reversed": {
+  "zh": "方向失控、内耗拉扯。先让两只狮身兽朝同一个方向。",
+  "en": "Losing direction, pulled apart from within. First get both sphinxes facing the same way."
+ },
+ "advice": {
+  "upright": {
+   "zh": "认准一个方向，握紧缰绳。",
+   "en": "Fix one direction and hold the reins tight."
+  },
+  "reversed": {
+   "zh": "慢一点没关系，方向比速度重要。",
+   "en": "Slower is fine; direction matters more than speed."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "主动争取会有结果。两个人目标一致时，关系会前进得很快。",
+   "work": "竞争、考试、冲业绩的好时机。目标清楚、节奏坚定，你会赢。"
+  },
+  "reversed": {
+   "love": "各拉各的、想法不一致，或者控制欲作祟。先对齐方向。",
+   "work": "冲太快翻车、计划被打乱，或者内耗严重。先停车检修。"
+  }
+ },
+ "picture": {
+  "zh": "风暴夜空下，奶蛙戴金冠、披星纹蓝斗篷，坐在缀满星星的蓝色华盖下，手握星轮权杖；前方一黑一白两只戴埃及头巾的狮身兽被金链连在一根横杆上，右后方是亮灯的城堡。",
+  "en": "Under a stormy night sky, Naiwa in a gold crown and star-patterned blue cape sits beneath a star-spangled blue canopy holding a star-wheel sceptre; a black and a white sphinx in Egyptian headdresses are chained to a crossbar in front, a lit castle behind to the right."
+ },
+ "symbols_zh": [
+  "一黑一白两只戴蓝金条纹头巾的狮身兽卧在前方，黑的朝前、白的侧望右方",
+  "头顶深蓝华盖上缀满金色星星",
+  "手握顶端为星形轮盘的金色权杖",
+  "戴着顶部有星形装饰的金冠",
+  "两只狮身兽之间用金链连在一根带星徽的横杆上",
+  "右后方是亮着灯火的哥特城堡和城门",
+  "左侧竖着一面绣八芒星的蓝色旗帜",
+  "座前镶着月桂环绕的八芒星徽",
+  "翻涌的蓝黑风暴云"
+ ],
+ "light": {
+  "zh": [
+   "意志",
+   "方向"
+  ],
+  "en": [
+   "Will",
+   "Direction"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "支配",
+   "冒进"
+  ],
+  "en": [
+   "Domination",
+   "Rashness"
+  ]
+ },
+ "states": {
+  "lack": "方向迟迟定不下来，几股力量互相牵扯，车停在原地，始终没有出发。",
+  "balance": "认清目标，把相互拉扯的力量收拢到同一个方向，稳稳地向前推进。",
+  "excess": "只管向前冲，碾过别人的意愿，也不顾路况，把胜利当成唯一的标准。",
+  "blocked": "方向已经清楚，却被外部的阻力卡住，车停在城门前，门迟迟不开。"
+ }
+}

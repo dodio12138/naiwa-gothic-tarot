@@ -1,0 +1,301 @@
+{
+ "card": "wands_10",
+ "read": 76,
+ "verdict": "画面基本对得上，沟通、助力、阻碍写得具体。逆位潜意识和阴影两段在暗示用户「其实早就想放」「是你弄砸的」，对刚失去或刚分开的人会伤到，必须改；正位「大家都等你接手」和逆位「交出去还惦记」两个母题过密。",
+ "issues": [
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "或许心里早就想放了，只差一个说得过去的由头",
+   "why": "潜意识、潜在影响、第十二宫都用这段。刚结束照料、丧亲或分开的人读来，等于说「你其实早想放手，只是找借口」，还补一句「那点轻松」。写作说明点名不能暗示「其实松了口气」。",
+   "fix": "改写别的潜在影响，例如放下以后仍觉得欠着谁，不去猜放手的动机。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "有几件事是因为你放手太晚才弄砸的",
+   "why": "把失败当成既成事实，又归到用户头上，后面「这笔账不大，认下来反倒轻松」既说轻了又在劝人认错。阴影要求温和、不指责。英文同样。",
+   "fix": "不写弄砸了什么，写可能不愿让人看见的一面，例如不好意思承认自己也会累、也想被照顾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "哪件事你一放下就松了口气",
+   "why": "和逆位潜意识同一个问题：默认用户放下后觉得轻松，又说这口气「比列出来的理由更诚实」，等于说用户的理由不诚实。单抽时什么处境的人都会读到。",
+   "fix": "留意的对象换成此刻手上哪一样格外沉，不评判理由诚不诚实。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "家里有些规矩是从前定下的，比如哪件事非得谁来做。现在情形变了",
+   "why": "家与根基说的是猜测，这里把家里有旧规矩、情形已变都当事实讲。家中刚少了一个人的读者，「非得谁来做」「情形变了」会很刺。",
+   "fix": "加「也许」，去掉「现在情形变了」，只说家务的分法可以再商量。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没人说定，你先伸了手，后来就成了惯例",
+   "why": "一连串具体经过都当成发生过的事，没有一个留余地的词，还把现在的混乱归到那时；正位同一角色就用了「也许」。",
+   "fix": "加「可能」，写成一种起头的状态，不写谁先伸手。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这阵子你吃得快、走得快、睡得晚",
+   "why": "三样作息都替用户断定了，对不上的人会觉得在说别人。",
+   "fix": "改成「容易」一类的说法，或只留一样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "接手的人觉得不被信任",
+   "why": "直接断言别人的感受。",
+   "fix": "改成接手的人可能会觉得。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也都有过硬撑着不说的时候",
+   "why": "对方心里撑没撑着，用户未必知道，这里当共同事实写。",
+   "fix": "加「也许」，或只写看得见的共同习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "吵的常是谁洗碗",
+   "why": "冲突这个角色恋人、朋友、伙伴都会用到，洗碗只对得上同住的人；中文「常是」是断言，英文写的是 may be，两边也不一致。",
+   "fix": "换成不同住也成立的小事，或加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "新的事再好，也要占一份时间和力气",
+   "why": "考虑因素不能暗中偏向一边，这句默认其中一个选择是接新事，又把话说向「别接」。",
+   "fix": "只留掂量还腾得出多少地方，不预设选项是加一件新事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "没再去过的会员",
+   "why": "搭配不当，会员不能「去」，应是没再去过的健身房或没再用过的会员。",
+   "fix": "换成「没再用过的会员」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "a membership you've stopped visiting",
+   "why": "和中文同一个搭配错误，membership 不能 visit；前半句 feel a pity to lose 也不自然。",
+   "fix": "改成 a membership you no longer use，前半改成 a shame to throw away。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "leaves fewer words on your card",
+   "why": "写作说明明确规定名片写 business card，单写 card 会被读成塔罗牌。",
+   "fix": "改成 business card。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "so full that it's hard to see ahead, like the face in the card",
+   "why": "like 接不上前面的 it's hard to see ahead，成了「难看清，像那张脸」。",
+   "fix": "改成 much as the face in the card has only a gap to look through 一类的完整比较。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "东西再多也面色平平",
+   "why": "「面色」说的是气色，「面色平平」不是通行说法，想说的是神情平静。",
+   "fix": "换成「神色平静」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "脚下的岩石小路不会先替你铺平",
+   "why": "小路成了铺路的人，主语不通。",
+   "fix": "改成「没有谁会先把脚下的岩石小路铺平」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也可以共用一份重量",
+   "why": "重量说「分担」，「共用」搭配不当。",
+   "fix": "换成「一起分担」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "周围的人默认你会接手",
+   "why": "正位「事情都往你这里来、大家等你接手」撑了太多段：past、obstacle、environment、persona、joy、daily、calling、community，再加 origin 的一根根往上添。",
+   "fix": "留四五段，其余写耐力、有始有终、视线被挡、离终点还差一点体力这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "大家谢过你，然后照旧等你张罗",
+   "why": "和 up.joy「聚会是你张罗，旅行是你查攻略」是同一件事、同一个收尾（换别人来一回）。",
+   "fix": "群体改写对未来的愿望，或在一群人里除了办事还想要什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你在心里一遍遍核对",
+   "why": "逆位「交出去了还忍不住回去看」反复出现：present（又忍不住拿回来看看）、obstacle（反复检查、悄悄返工）、mind、gravity（回去看看他们弄好了没有）、cost（忍住不去补），阻碍、思想、引力三处几乎可以互换。",
+   "fix": "只留阻碍一段写这个，思想和引力另找一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你自己也还在练习怎么把它说得自然",
+   "why": "和 rev.conscious「眼下你在练的是……说得出一个「不」字」同一句意思。「学着说不」还出现在 advice、environment、communication、disturbance、whole。",
+   "fix": "人格面具写别的外在样子，说不只留两三段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你原以为要把所有事安顿好才能出发",
+   "why": "和 up.horizons「行李却总也收拾不完……哪些牵挂可以托人照看」是同一个意思：放不下手上的事所以走不了。正逆位没有拉开。",
+   "fix": "逆位改写信念或学习，例如重新想「辛苦才有价值」这个道理。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "底下说的是谁在扛",
+   "why": "和 up.bond「大多压在其中一个人身上……少的是一次摊开来说的分工」都是分工不均。逆位 bond（重新分配谁做什么）和 common（把各自手上的东西摆出来对一对）也相近。",
+   "fix": "冲突改写帮忙被挡回来的那一面，分工留给关系。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是你忽然说了「不」，也许是忽然没了力气",
+   "why": "和 up.disturbance「也许有人退出，也许期限提前了」同一个骨架，写作说明点名不要都用「也许……也许……」。",
+   "fix": "其中一段换句式，只写一种变化。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "能扛的是你，会累、会拒绝、把东西搁在路边的也是你",
+   "why": "和 up.whole「能扛的你和想撂挑子的你，一直是一起走路的」同一个骨架、同一对特质，正逆位分不开。",
+   "fix": "逆位换一对特质，例如给得出去的和收得下来的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一起熬过的忙日子",
+   "why": "把两个人都肯担事、一起熬过忙日子当成事实写。",
+   "fix": "加「也许」「若有过」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有些事你早就不觉得有趣了",
+   "why": "正在照料家人的人读来，像在说自己早就嫌烦了；也替用户断定了感受。",
+   "fix": "改成「做起来也许早没了趣味」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "后来撑不下去了",
+   "why": "把「撑不下去」写成用户经历过的事实。",
+   "fix": "加「也许」，写成担子重过一个人的分量。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "用不上的物件……替人保管的杂物",
+   "why": "刚失去家人、正对着遗物的人会读成劝人清掉。",
+   "fix": "例子换成买重了的工具、没拆封的打折货。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

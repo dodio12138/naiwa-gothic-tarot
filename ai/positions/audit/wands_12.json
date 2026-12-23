@@ -1,0 +1,304 @@
+{
+ "card": "wands_12",
+ "read": 76,
+ "verdict": "牌义准，正逆位分得开，考虑因素、希望与恐惧写得好。没有必须马上撤的段落，但逆位好几段把用户的脾气和失约写成事实，读来像数落；正位骑马的比方和逆位的火气都用得太多。",
+ "issues": [
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "临到跟前又自己改了主意，剩下一群人站在原地",
+   "why": "编了一件用户放朋友鸽子的具体事，没有余地，又带责备；群体要求写成猜测。",
+   "fix": "改成兴头上召集、过后容易变卦这种可能，不写一群人被晾着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "好几件事并没有碰上什么大难处，就散在这些等不及的当口",
+   "why": "把几件事散掉断定为用户没耐心造成的。刚分开的人读来，像在说本来没大问题，是你等不及。",
+   "fix": "只写等不及会让判断下得太早，不说已经散了什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "对你来说，家更像驿站",
+   "why": "家与根基不能假设用户的家庭情况，这句直接替用户定了家的分量，恋家或刚失去家人的人都会别扭。",
+   "fix": "加「也许」或「有时」，写成忙着往外跑的时候容易这样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没有方案，也没有预算，只觉得非做不可",
+   "why": "起头的经过全当事实写，没有一个留余地的词。问的若是关系或家事，方案、预算也对不上。",
+   "fix": "加「可能」，去掉预算，写一股冲动先走在了打算前面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些话没说清，有些条件没谈拢，靠一股热气先顶了过去",
+   "why": "同样是编经过，又把现在的毛病「大多」归到当初跳过的步骤，像在追责。",
+   "fix": "加「也许」，去掉「大多」，只说当初有几步可能走得太快。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "看中了就出手，为一次痛快的体验从不心疼",
+   "why": "对用户花钱的习惯下了断语，「从不」尤其满。",
+   "fix": "去掉「从不」，加「容易」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "发火有时是为了不用认错，这一点你也许不太想承认",
+   "why": "语气接近指责，又是写作说明点名别扎堆的「不太愿意承认」句式，末句「谁都有过」是补救。",
+   "fix": "换开头，写火气底下可能有一点心虚或难为情，不说「认错」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "要去的地方倒是同一个",
+   "why": "断言两个人目标一致，方向本来就不同的人会觉得被说轻了。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "精力旺，闲不住，适合跑一跑、出一身汗",
+   "why": "身体这一位什么状况的人都会抽到，正病着或很累的人读到断定精力旺、又劝出汗，会别扭。",
+   "fix": "加「若是」，把跑步换成动一动。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "马已经腾空",
+   "why": "符号写的是前蹄腾空、后腿蹬地，「马已经腾空」说成了整匹离地。英文 in mid-leap 也偏。",
+   "fix": "改成马的前蹄已经扬起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "缺的是中间那段无聊的收尾",
+   "why": "收尾在末尾，不会在「中间」，前后矛盾；英文只写了 the dull work of finishing，是对的。",
+   "fix": "去掉「中间那段」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "现在冒出来的毛病，大多是那时跳过的几步",
+   "why": "主语和宾语对不上，毛病不等于步骤，应是「出在」那几步。英文 the snags are the steps 同样。",
+   "fix": "改成「出在那时跳过的几步」，英文用 come from。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "零碎的留给没风的时候",
+   "why": "这一段前面没提过风，「没风的时候」突然冒出来，要想一下才知道是没劲的时候。英文 windless hours 同样。",
+   "fix": "直接说提不起劲的时候。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一个摔下话就走",
+   "why": "通行说法是「撂下话」，「摔下话」搭配不当。",
+   "fix": "换成「撂下一句话就走」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Behind the blowing hot and cold, perhaps you'd rather nobody saw",
+   "why": "前半句悬着，没有东西在 Behind 后面，逐字跟着中文走。",
+   "fix": "改成 The blowing hot and cold may come from not wanting anyone to see 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "What's easily forgotten at such times is water and knocking off",
+   "why": "water 和 knocking off 不能这样并列，读着像漏了词。",
+   "fix": "改成 it's easy to forget to drink water or call it a day。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "if you stop, your drive would be gone for good",
+   "why": "条件句时态不一致。",
+   "fix": "改成 if you stopped, your drive would be gone。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你已经上了马鞍",
+   "why": "正位拿骑马打比方过多：past（扬起的尘土）、present（骑在上面）、future（喂马）、support（上了马鞍）、hopes（缰绳）、conflict（勒马）、whole（收缰）、origin（人在马背上）、gravity（上马）、shared（并排骑）。写作说明规定同一意象最多三次。",
+   "fix": "留三段，其余直接说事情本身。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "听上去是火气，里头也许只是着急",
+   "why": "逆位火气撑了太多段：message、future、self、support、bond、environment、conflict、shadow、disturbance、cost、roots、whole。逆位的计划不周、想动却被拦住写得少。",
+   "fix": "留六七段，其余写半途而废、方向偏了、有劲没处使。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "合作的人还在看地图，你已经跑出去很远",
+   "why": "和 up.present「同行的人有没有跟上来」同一个意思，cost（本来愿意陪你慢慢走的人）、shared（有时等一等）、community（有人想歇一天）也落在同伴跟不上。",
+   "fix": "现在这一位改写进展本身的样子，同伴跟不上留给阻碍和代价。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "热情的时候许下的诺言",
+   "why": "和 rev.bond「热乎的时候许了不少愿，冷下来就没再提起」是同一件事，两个位置分不开。",
+   "fix": "关系写一点就着的来往，许诺留给共享。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "火一上来，两个人说的都是气话",
+   "why": "和 rev.bond「你们最近容易点着，一句玩笑也能擦出火来」开头的意思一样，关系和冲突都在写一点就吵。",
+   "fix": "冲突改写一个要马上谈、一个想走开的节奏差。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "再不去就晚了",
+   "why": "刚失去亲人、或正守着病人的人读到这句会很刺。",
+   "fix": "改写动起来本身的快意，顺便去掉「上马」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友们跟着你去过不少临时决定的地方",
+   "why": "编了用户和朋友的经历，又落回「同伴跟不上」。",
+   "fix": "改写想要怎样一群朋友。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一起冲过几回之后",
+   "why": "把共同经历当事实写。",
+   "fix": "加「也许」，去掉「冲过几回」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你常冲出去又折回来，留下几件半截的事",
+   "why": "把过去的经过当事实写。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都开过轰轰烈烈的头",
+   "why": "断言两个人都有这段经历，还有一堆半成品。",
+   "fix": "加「也许」「要是」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "en",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "has you riding so hard",
+   "why": "中文没有骑马，英文却多出骑马的比方，up.conscious、up.factor 同样。",
+   "fix": "三处英文改成不带骑马的说法。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "好有个理由下马歇一歇",
+   "why": "逆位骑马的说法也偏多，rev.conscious（勒得住）、rev.communication（马蹄声）同样。",
+   "fix": "三处改成直说，只留自我和自性两段。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

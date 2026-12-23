@@ -1,0 +1,230 @@
+{
+ "card": "pentacles_05",
+ "issues": [
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你把开口求助看成丢脸的事",
+   "why": "欠债、失业的人很可能已经问遍了、被拒过，这里断言是他自己不肯开口，等于「是你的错」。",
+   "zh": "开口求助也许让你觉得丢脸，也可能是问过几回，都没问到门路，于是又回到「再撑撑看」。别人听见的只有「没事」，想搭手也不知道从哪里搭起。",
+   "en": "Asking for help may feel shameful, or you may have asked before and got nowhere, so it goes back to “I'll hold out a bit longer.” All anyone hears is “I'm fine,” which leaves them no place to step in.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "它不显眼，往往到缺的时候才被人想起",
+   "why": "余量早就没了的人，会读成「早干什么去了」；「够你撑多久」也有点像让人存应急钱的理财建议。",
+   "zh": "值得掂量的是余量：手头的钱、时间和体力，走这一步要用掉多少。要是本来就没剩多少，它在这个决定里就该占更重的分量，这算不上胆小。",
+   "en": "One thing to weigh is your margin: how much of your money, time and strength this step would use up. If there wasn't much left to begin with, it deserves even more weight in the decision, and there's nothing timid about that.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "活多人少，一个人顶着几份事",
+   "why": "抽到星币五的人很可能正没有工作，读到「活太多」正好说反。",
+   "zh": "能搭手的人少，很多事得一个人顶着，东西坏了先凑合用。上班也好，找工作也好，张罗吃喝也好，每一件都比本来该花的力气多一点。",
+   "en": "There's little help to be had, so a lot falls to you, and whatever breaks gets patched up for now. Whether it's a job, looking for one, or keeping meals on the table, each thing takes a little more out of you than it should.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "找一个信得过的人",
+   "why": "独居、没有朋友的人第一步就做不到；这张牌的牌义正是「帮助可能就在旁边」，该把专门帮忙的地方也写进去。",
+   "zh": "找一个信得过的人，或一处专门帮忙的地方，把缺的那一样说具体：看一眼这份申请，陪着跑一趟，借一个周末的车。说得越具体，对方越好接手。",
+   "en": "Pick someone you trust, or a place set up to help, and name exactly what you're short of: a second look at an application, company on an errand, a car for the weekend. The more specific you are, the easier it is for them to step in.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "en",
+   "q": 2,
+   "severity": "中",
+   "quote": "Something is drawing you toward the light",
+   "why": "drawn toward the light 在英文里就是说濒死、离世，有轻生念头或亲人刚走的人会这样读。中文「往亮处去」后面接着吃饭见人，没有这层意思，不用改。",
+   "zh": "有一股往亮处去的劲在拉你：想吃顿好的，想见见人，想把屋子重新收拾出来。都是小事，方向倒很一致。",
+   "en": "Something is pulling you back into the thick of things: wanting a good meal, wanting to see people, wanting to set your room to rights. They're small things, and they all point the same way.",
+   "resolution": "fixed",
+   "note": "成立；中文「往亮处去」也一并换掉，中英文说同一件事。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "先还清欠下的，再补上缺的",
+   "why": "欠债的人会读成「先还债，吃穿缺的往后放」，这是一条具体的还债顺序，等于理财建议，而且可能害人。",
+   "zh": "你想把日子重新搭起来，一件一件来：欠着的、缺着的都摆到明面上，急的排在前头。该开口的地方也打算开口，不全靠自己硬顶。",
+   "en": "You want to put your life back in order one piece at a time, with what's owed and what's missing out in the open and the urgent things first. Where help can be asked for, you mean to ask, and not do it all by brute effort.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "工作的节奏接上了",
+   "why": "还在找工作的人抽到逆位，会读到一件没有发生的事。",
+   "zh": "日子的节奏慢慢接上了，拖着的事一件件有了着落。你也许开始肯把一部分交出去，不再样样自己兜底，一天收尾的时间早了一点。",
+   "en": "Your days are slowly finding their rhythm again, and overdue things are getting settled one by one. You may have started handing some of it over, no longer the backstop for everything, and the day winds up a little earlier.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "周围的口子正在松开：有人肯牵个线，有地方重新收人，问事情也有了回音",
+   "why": "还在一封封收拒信的人，会读到「已经有地方招人了、伸手就够得着」，像在说是他没伸手。加上余地就好。",
+   "zh": "周围也许有口子在松开：有人肯牵个线，有地方重新收人，问事情也有了回音。支持未必多，里头可能有一两样，是你伸手够得着的。",
+   "en": "Openings may be appearing around you: someone willing to make an introduction, places taking people on again, questions that get answers. It may not be a flood of support, but one or two of them could be within reach.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "钱和东西正慢慢回到手上",
+   "why": "还欠着债的人，钱并没有回来，断言会落空。",
+   "zh": "钱和东西也许正慢慢回到手上，你花起来仍然小心。有些节省出于需要，有些只是还没改掉的习惯，两种混在一起，你未必分得开。",
+   "en": "Money and means may be slowly coming back, and you still spend with care. Some of the saving is needed and some is a habit you haven't dropped; mixed together, they can be hard to tell apart.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.communication",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "求助的话，越早讲越好开口",
+   "why": "已经拖了很久的人，会读成「现在讲已经晚了」。",
+   "zh": "求助的话，什么时候讲都不算晚。不必先把来龙去脉交代完，也不必先道歉，一句「这周有点紧，想请你搭把手」，就够让人知道往哪边伸手了。",
+   "en": "It's never too late to ask for help. You needn't give the whole history or begin with an apology; “it's a tight week, could you lend a hand” is enough to show people where to reach.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "能撑到哪天",
+   "why": "英文 how long you can last 单看像在说人还能活多久、忍多久；说清楚是手里的东西够用几天就好。",
+   "zh": "你心里有一本账：还差多少，手里的还够用几天，哪些事可以先放一放。你现在要的很朴素，就是先稳下来，别再往下掉。",
+   "en": "You keep a running tally: how much is missing, how many days what's in hand will stretch, what can be set aside for now. What you want is simple, to steady yourself and stop slipping any further.",
+   "resolution": "fixed",
+   "note": "成立；中文照改，英文原改法拗口，顺了一下。"
+  },
+  {
+   "at": "up.origin",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "久了，紧一点成了你熟悉的常态，宽松下来倒有些不习惯",
+   "why": "正缺钱的人会读成「你就是习惯了穷，宽裕了反而不自在」。",
+   "zh": "事情大概是从「不够」开始的，人少，东西少，一上来就得省着走。久了，你也许养成了先想怎么省的习惯，偶尔有点余地，也会先留着。",
+   "en": "This probably began with not enough: few people, few means, and care needed from the first step. Over time you may have learned to think first about making things last, and when there's a little room, you keep it in hand.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "说明它从来不靠你一个人撑着",
+   "why": "确实一个人扛过来的人（独自陪护、独自还债），会觉得自己的辛苦被一笔抹掉。",
+   "zh": "事情能起头，也许是因为有人帮过一把：先垫了一步，或者耐心等了一会儿。这份帮衬留在底子里，和你自己使的力气垒在一处。",
+   "en": "This may have got started because someone lent a hand, covering the first step or waiting patiently for a while. That help is still there in the foundation, laid alongside the strength you put in yourself.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.persona",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "也因为这样，可能少有人想到问你冷不冷",
+   "why": "up.self（要有人问一句近况）、up.persona（少有人问你冷不冷）、up.shadow（怨没有人发现）说的都是「没人来问我」，几乎同义。面具这段改成怎样开始一件事，正好补上这个角色要问的。",
+   "zh": "旁人看你，大概是很能吃苦的一个人，条件再差也不挑，先动手再说。有新的事要做，你多半先应一声「行」，缺什么留到后面才提。",
+   "en": "People probably see you as someone who can take a lot: however poor the conditions, you don't complain, you just get started. When something new comes up, you tend to say “sure” first and mention what's lacking only later.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "等一等对方再吃饭，这样的小事也会变得很有分量",
+   "why": "和 up.common「东西不多时先问对方够不够，留一半的饭」撞成同一件事，连细节都是吃饭；还默认两个人同吃同住。",
+   "zh": "从你这边看，你们像是正一起过一段不好过的日子，能给彼此的东西都不多。这种时候，一条「到家了」的消息，也能让人松一口气。",
+   "en": "From where you stand, the two of you seem to be going through a hard patch, without much to give each other. At a time like this, even a short “home safe” can let someone breathe easier.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "受过别人的好，你对「人情」两个字有了新的看法。现在让你觉得踏实的，是知道好意可以传给下一个人，不必原路还回去。",
+   "en": "Having been treated kindly, you see favours differently. What feels solid to you now is knowing that kindness can be passed to the next person and needn't go back the way it came.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.mind",
+   "ok": true,
+   "note": "写的是脑子里的念头，末句点出「本来没问题的也被划进了缺口」，是替人说话，不加重。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已有「也许」，不再是断言；只是和 up.bond 撞细节，改 bond 即可。"
+  },
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "有「从你这边看」「像是」，余地够；另列一条低的，为和 common 分开。"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "有「大概」「可能」，没说一起熬过什么。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "现在写的是「怕人家觉得怎么还没完」，体贴，没有指责。"
+  },
+  {
+   "at": "up.option",
+   "ok": true,
+   "note": "手头紧写得实，但落在谁让了座、哪家店多留灯上，不伤人。"
+  }
+ ]
+}

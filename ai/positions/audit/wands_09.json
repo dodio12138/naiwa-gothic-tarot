@@ -1,0 +1,315 @@
+{
+ "card": "wands_09",
+ "read": 76,
+ "verdict": "画面细节准确，难牌写得有分寸，助力、阴影和身体几段尤其好，没有高严重度问题。主要毛病是正逆位太近：潜意识、阻碍、选择、共同基础、家五个角色两边说的几乎是同一件事；起源、扰动和现状有几句说得太满。",
+ "issues": [
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你防着的，也许和眼前这个人、这件事都没有关系",
+   "why": "和 up.hidden「那份防备可能早就没有对象了」同义，正逆位分不开；up.message「不需要盯着、你却还在盯着」、rev.present「早就没人想翻的栅栏」、rev.factor「几成来自上一次」也是同一个意思。",
+   "fix": "hidden 只留一边，另一边写别的，如正位写等着有人来换班；rev.present 和 rev.factor 也去掉一处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你先想背后有什么条件，于是人走了",
+   "why": "和 up.obstacle「先过一遍盘查……好消息在外面等久了，也就走了」同一个卡点、同一个结尾：防得太紧，好事走掉。",
+   "fix": "up 改写正位自己的卡点，如不肯交班、撑惯了不会停；「防备过重」留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你可能时时都留着神",
+   "why": "和 up.option「再硬挺一阵，凡事多留个心眼」同义，后半也都落在吃力中懂得何时停（「知道什么时候该靠一靠」／「更早学会说到此为止」）。",
+   "fix": "逆位写放下防备、边走边歇的状态，或透支着走的状态，别再写警觉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们都把累藏得很好，问起来都是「还行」",
+   "why": "和 up.common「累了互相不说破」同一件事；wands_07 的 rev.common「也都习惯先说一声没事」又几乎一样。",
+   "fix": "正位写一起熬过来的交情，逆位换成两人都慢慢学着卸下防备，或都怕再受一次累。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "灯一盏盏地查，躺下了也留意着门外",
+   "why": "和 up.roots「门锁好了，窗也看过了，你才坐得下来」都是睡前查门窗，正逆位同一画面。",
+   "fix": "正位改写让人踏实的东西，查岗的情形留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "都走了这么远，放下太可惜",
+   "why": "和 up.conscious「都走到这里了，要把它做完……对得起前面花掉的工夫」是同一句话，up.spirit「没有在半路上丢下它」是第三次。",
+   "fix": "conscious 留「做完」，gravity 改写另一股力，如别人指望着你，或想看看终点是什么样；spirit 另找寄托。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一句平常的提醒，听着也像指责",
+   "why": "「平常话听成责怪」出现三次：up.conflict「一句普通的你去哪了……听出了审问」，rev.communication「好话也会变味」，这里又用。",
+   "fix": "留 communication 一处，另两处换例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "最难的几关已经在身后了",
+   "why": "「可能」只管「没发觉」，后半句是断言，等于向用户保证最难的已经过去；正在生病或处境还在变坏的人读来会刺痛。",
+   "fix": "把余地落在后半句，如「最难的几关，也许有几道已经过去了」，或只说已经走了很远。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "这件事大约是从一回没守住开始的",
+   "why": "暗示用户当初有过失手；失去亲人或感情的人会读成「是你没守住」。写作说明要求不暗示用户没做好。",
+   "fix": "改成「从一次吃力的经历开始」一类不带责任的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "又添了一桩新麻烦，不算大，却正好落在你最累的时候",
+   "why": "扰动写成已经发生的事，全段没有余地，还替用户判断了麻烦「不算大」。",
+   "fix": "加「也许」，去掉对大小的判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "压上来的是一件小事，小到平时根本不会在意，你却忽然觉得撑不住了",
+   "why": "没有余地，还把用户遇到的事断定为小事；真遇上大变故的人读来是被说轻了。",
+   "fix": "写成可能，如「也许只是最后那一点重量」，不断定事情大小。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都在等对方先放下防备",
+   "why": "直接断言对方也在等、也有防备，没有「你觉得」「也许」。",
+   "fix": "加上从你这边看的口吻。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "可你已经不是当初那个精神饱满的状态",
+   "why": "主谓搭配不当：「你」不能「是」一个状态。",
+   "fix": "改成「可你已经没有当初那么饱满的精神了」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "leaning your weight like the figure on the staff",
+   "why": "读成「站在杖上的那个人」，也没说明是牌里的画面，读者不知道 the figure 指谁。",
+   "fix": "改成 with your weight on the staff, like the figure in the card 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "怕这一躺下，就再也不想起来接着做了",
+   "why": "本意是怕停下就没劲继续，但「一躺下就再也不想起来」给状态很差的人读，容易往更重的地方想；英文 won't want to get up and carry on 更明显。",
+   "fix": "换成「怕一停下来就接不上了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "对身边人的耐心变短了，喜欢的事一件件停掉了",
+   "why": "和 up.cost「拿睡眠、周末和好脾气去换」付出的是同样两样东西：脾气和闲暇。",
+   "fix": "逆位换成别的代价，如放下防备要先承认自己撑不住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "你需要有人看见你额头上那块纱布",
+   "why": "把画里的纱布直接安在用户头上，没有「像画里」一类提示，字面上说用户受了伤；up.whole「额头贴着纱布的你」同样。",
+   "fix": "补一句「像画里那样」，或改成「看见你也磕碰过」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "旧木杖上冒出一小枝绿叶",
+   "why": "画里权杖中段长着一小枝叶，但没有说杖是旧的，「冒出」又带变化；而且没提画，前文讲难走的日子，这根木杖来得突然。",
+   "fix": "写明是画里的权杖，用「长着」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "别人撤了，你还在",
+   "why": "up.support「别人散了场，你还能再站一会儿」、up.self「最后还得留下来的人」、up.common「谁也不会先走」反复用同一情形。",
+   "fix": "留一两处，calling 改写想以什么本事立住名声。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "扛得住的你，和额头贴着纱布的你，是同一个人",
+   "why": "正是写作说明点名不要再用的「X 的你和 Y 的你是同一个人」。",
+   "fix": "换骨架，可以学 rev.whole 用斗篷的写法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "旁人这时候最容易明白，该从哪里搭把手",
+   "why": "和 wands_07 的 rev.support「露出一点吃力，别人才看得见」同一个意思，两张牌同时出现时会撞。",
+   "fix": "留「话说直了、要求提小了」这一层，去掉别人看得见。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你渐渐不去聚会了",
+   "why": "群体这一格要留余地，这里把用户的生活写成既成事实；up.community「朋友们把你当成最后一道防线」也没有余地。",
+   "fix": "加「也许」或「有时」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "灯亮着，饭热着，门外没有一个人敲门",
+   "why": "正在丧亲、失恋、独居的人读来是在描写自己的晚上，太戳人。",
+   "fix": "改成围得太好、好消息也进不来，有时故意留一道缝。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "磕碰的印子多半淡了",
+   "why": "断定用户的伤已经淡了，刚受过打击的人会觉得被说轻。",
+   "fix": "加「大概」「也许淡了些」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们一起扛过了不少，感情是结实的，人也都乏了",
+   "why": "断言两人的经历和对方的状态，没有从用户这边看的口吻。",
+   "fix": "加「从你这边看」，一起熬过来那层移到 common。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那些日子，你把自己用得太狠，谁来帮忙都挡在外头",
+   "why": "没有余地，像在编用户的经历，还带责备。",
+   "fix": "加「可能」「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "从一开始，计划里就没有休息这一项",
+   "why": "没有余地，和 wands_07、wands_08 逆位是同一个「开头缺一块」的故事。",
+   "fix": "改成一句「撑一下就过去了」用得太久。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "回到住处你还像在值夜",
+   "why": "把用户在家的情形写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你有些日子没有无缘无故地高兴过了……晾一晾还点得着",
+   "why": "断定用户很久没高兴过，正难过的人读来刺痛；末句又像在保证会恢复。",
+   "fix": "改成可能，去掉保证。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "快慢都由你",
+   "why": "三张牌的未来都用「由你决定」收尾。",
+   "fix": "改写收尾。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

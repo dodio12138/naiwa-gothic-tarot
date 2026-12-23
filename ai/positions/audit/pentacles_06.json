@@ -1,0 +1,243 @@
+{
+ "card": "pentacles_06",
+ "read": 76,
+ "verdict": "76 段中英文都逐段读过，并对照了牌面。天平、光点、六枚星币、左右手都写对了，语气克制，例子具体。主要问题在逆位：大半都在讲「你给得太多、没人看见」，带条件的给予写得少；正逆位的自我、冲突几乎是同一件事；还有一处说时间送出去能收回来，道理不通。",
+ "issues": [
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你的力气总是先借给别人用",
+   "why": "逆位约十三段都是「你一直给，给到自己没有了」：present「口袋已经快见底」、obstacle「很难开口说不」、self「没人问过你还剩多少」、hidden「一直在付出」、body「先借给别人用」、persona「有求必应」、spirit「像交差」、gravity「一次次答应下来」、resources「回来得很慢」、roots「总忙着照应」、joy「做给自己的越来越少」、daily「又接了分外的」、community「总是那几个人在出力」。牌义的另一半「给予带着条件」有写到（other、environment、factor、hopes 等），但篇幅明显少，而且用户几乎总是吃亏的一方。",
+   "fix": "roots、community、persona、gravity 里挑四五段改写带条件的好意、接受时的不自在、想帮却帮不上（states.blocked），也写用户站在接的那一边。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "因为你在意的本来就不是那几笔钱",
+   "why": "「不是为钱，是没被看见」重复五次：conscious「做了的事有人认」、mind 本句、resources「让你心疼的也许不是数目，是那种不被当回事的感觉」、daily「功劳簿上却没有这一行」、calling「不只是多一点报酬，还有让人知道」。mind 和 resources 连句子结构都一样。mind 这句也断言了用户没说出口的心思，没有「也许」。",
+   "fix": "mind 停在翻旧账的状态，去掉点破的后半句；resources 或 calling 再换一段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "既然一直能送出去，也就能收回一部分",
+   "why": "道理不通：前面列的是「时间、手艺和人情」，送出去的时间收不回来，能给出去也推不出能收回。对付出一直没有回音的人，这句像一个不成立的保证。英文「can be partly called back in」同样。",
+   "fix": "改成从现在起先留一份给自己用，或写用户看得出别人缺什么、给得恰当的本事可以用在自己身上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也当一回被照顾的人",
+   "why": "与 up.self 的需要是同一句：正位「你同时也需要有人照顾到你」，逆位「你需要的是也当一回被照顾的人」。遮住正逆位分不出来。",
+   "fix": "正位的需要换成别的，如希望自己的帮忙给得恰当、被当成平等的朋友而不只是帮手。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一边觉得心意被浪费，一边觉得处处被管着",
+   "why": "与 up.conflict 撞：正位「一边觉得自己付出了很多，一边觉得那些并不是自己要的」，逆位「都是为你好」碰上「又没让你这么做」，都是给的人委屈、收的人说没要过，句式也都是「一边觉得……一边觉得」。",
+   "fix": "逆位留管束和条件；正位换成分配上的摩擦，如谁出得多、怎么算公平、节奏不一样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "坐不了一会儿又站起来",
+   "why": "当成事实说用户在家里总在操劳、家务没人分担，角色要求不假设家庭情况，也没有余地。「那把椅子」前面没有出现过，指代悬空。",
+   "fix": "加「也许」，改成说什么样的安排能让人在家里歇得下来；「那把椅子」先交代或去掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "The unopened account just sits there",
+   "why": "“unopened account” 会被读成「没开的账户」，不是「没摊开的账」。这是本段的核心比喻，读错就不通。",
+   "fix": "改成 the unspoken tally 或 the score nobody mentions。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "只是当时谁都觉得「先这样吧」",
+   "why": "和十几张牌的逆位「起源」是同一个骨架（起头没分匀或没说清，后来就成了惯例），major_11、major_03、wands_10 几乎同义；还替当时的所有人说了想法。见 common_pentacles_05.md。",
+   "fix": "从「给予带条件」入手，如事情起于一份好意，当时没说清算不算要还。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "那样说会不会让人难堪",
+   "why": "与 up.conscious 撞：conscious「你在意公平……又不让谁难堪」，mind「公不公平……会不会让人难堪」，同两个词同一个意思。",
+   "fix": "mind 换成别的念头，如在估自己拿得出多少、想着谁还缺什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "接着就开始找后面的小字",
+   "why": "与 up.hopes 是同一个场景：收到好意的那一刻先高兴或先紧张，想要又不敢要。正位怕站到接的一边，逆位怕有条件，区别只在末尾。",
+   "fix": "正位换一个场景，如想送出一份好意，又怕给得不合适。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "水果分两袋，消息转一遍",
+   "why": "把两个人的相处细节写成既成事实（「早就不用商量了」），刚认识或关系淡的人套不上；意思也和 up.bond「账从没认真算过」很近。",
+   "fix": "加「也许」，例子写成「比如」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "事情的开头是一次分享",
+   "why": "断言起点是一次具体的分享，问工作变动、个人选择时对不上，也没有余地。",
+   "fix": "加「也许」，写成起步时有人愿意拿出一份、有人用得上，不说成一次事件。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一笔迟迟没还的钱，或一句「你欠的」",
+   "why": "扰动属于猜测类角色，这里直接写成发生过的事。up.disturbance「一份资助、一个请求，或一件意外的礼物」同样没有余地。",
+   "fix": "两段都加「可能是」，但句式不要都写成「也许是……也许是……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "因为收过一份好意，你一次次答应下来",
+   "why": "编了用户的一段经历，并当成原因讲。",
+   "fix": "写成一种可能的拉力，如「也许是觉得欠着什么」，去掉一次次答应的过程。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "圈子里总是那几个人在出力，你是其中之一",
+   "why": "群体属于猜测类角色，这里断言圈子的情况和用户的角色。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你得想想怎么放才合适",
+   "why": "前一句的主语是「一层往来」，「放」没有对象，往来也不能「放」。英文「work out where it fits」是通的。",
+   "fix": "改成「你得想想怎么安排才合适」或点明放的是那份东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Whether it's even usually shows",
+   "why": "“it's even usually” 连着读会先理解成「甚至通常」，要读第二遍才断得开。",
+   "fix": "把 even 换成 balanced，或调整词序。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你身边有愿意分享的人",
+   "why": "断言用户身边有人。",
+   "fix": "改成「都是可以依靠的东西」，不说身边一定有。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "能拿出东西的你，和需要东西的你",
+   "why": "「X 的你和 Y 的你」，写作说明和 common_pentacles_05.md 都点名。",
+   "fix": "从换位置写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意那些让你心里一沉的好意",
+   "why": "正逆位的启示都以「留意」开头。",
+   "fix": "两段都换掉开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那时的往来常常是斜的",
+   "why": "旧日情形写成事实。",
+   "fix": "加「也许」「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们像隔着几级石阶说话",
+   "why": "缺「在你看来」，两个人的情形像在断言。",
+   "fix": "加上用户的视角。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "它不好看，也很常见",
+   "why": "先说破一件藏着的心思，再安抚一句，和许多牌的阴影同一套走法。",
+   "fix": "改成从一个具体情形写起，去掉安抚。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

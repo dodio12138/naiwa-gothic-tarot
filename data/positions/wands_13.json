@@ -1,0 +1,311 @@
+{
+ "card": "wands_13",
+ "up": {
+  "message": {
+   "zh": "说到某件事时，你的声音会亮起来，旁边的人也跟着坐直了一点。那是你藏不住的喜欢，也是你最像自己的时候。",
+   "en": "There's a subject that makes your voice brighten and the people beside you sit up a little. It's a liking you can't hide, and it's when you are most yourself."
+  },
+  "past": {
+   "zh": "走到哪里都不怯场，喜欢什么就直说，你也许有过这样的一段。如今若安静了些，也不算退步，当时那股暖意出自你自己，场合只是让它露了面。",
+   "en": "Never shy in a room, open about what you liked: you may have had a time like that. If you're quieter now, it isn't a loss of ground; the warmth came from you, and the occasion only let it show."
+  },
+  "present": {
+   "zh": "眼下也许有一件事你做得正顺，说起它来，也有人愿意听。你越来越敢按自己的喜好来，不必先问一圈别人怎么看。",
+   "en": "There may be one thing that's going well in your hands just now, and somebody who likes to hear you talk about it. You're growing bolder about doing it to your own taste without polling everyone first."
+  },
+  "future": {
+   "zh": "可能会有人因为你才来：先是坐近一点，再是问你下回还办不办。有些事也许就这样由你带了头，你自己倒是最后一个发觉的。",
+   "en": "People might start coming because of you, first sitting a little closer, then asking if there'll be a next time. Some things may get going under your lead this way, and you could be the last to notice."
+  },
+  "obstacle": {
+   "zh": "大家习惯了你有主意、有精神，你也就不好意思说累。场子一冷，你总是第一个站出来暖，轮到自己需要人搭把手时，反而没人看得出来。",
+   "en": "Everyone is used to you having ideas and spirit, so you feel awkward saying you're tired. You're the first to warm up a cold room, and when you need a hand yourself, nobody can tell."
+  },
+  "advice": {
+   "zh": "找一件你做得好、却一直没给人看过的东西，这周拿给一个人看。别用「随便做的」开场，直接告诉对方你喜欢它哪里。",
+   "en": "Find something you've done well but never shown anyone, and show it to one person this week. Skip the “it's nothing much” and simply say what you like about it."
+  },
+  "support": {
+   "zh": "你身上有股让人放松的热乎劲。陌生的场合里，你先笑着打个招呼，气氛就松动了；要找人帮忙时，这比准备一套说辞管用。",
+   "en": "You have a warmth that puts people at ease. In an unfamiliar room, your smile and hello are enough to loosen things up, and when you need help, that works better than any prepared speech."
+  },
+  "hidden": {
+   "zh": "你的从容也许比你以为的更显眼。可能有人正悄悄拿你当参照，学你怎么开口、怎么拒绝，而你还觉得自己只是在过日子。",
+   "en": "Your ease may be more noticeable than you realise. Someone could be quietly taking their cue from you, learning how you speak up or say no, while you think you're just getting on with your day."
+  },
+  "conscious": {
+   "zh": "你想大大方方地做自己，不愿意为了合群把颜色调淡。喜欢的事要摆到明面上做，做出来的东西，也要带着你的名字。",
+   "en": "You want to be yourself openly and won't tone down your colours to fit in. What you love, you mean to do in plain sight, and what you make should carry your name."
+  },
+  "self": {
+   "zh": "你需要被看见，也承认自己喜欢被看见，这没什么好难为情的。给你一个能施展的位置，你就坐得很稳，还能顺手照应旁边的人。",
+   "en": "You need to be seen, and you admit you enjoy it, which is nothing to be embarrassed about. Given a place where you can do your thing, you're steady in it and look after whoever sits beside you."
+  },
+  "other": {
+   "zh": "你眼里的这个人很亮堂：有主见，说话直，一进门就让人注意到。你觉得待在这样的人身边很舒服，偶尔也会不自觉地把自己的声音放小。",
+   "en": "This person strikes you as bright: opinionated, direct, noticed the moment they walk in. You feel comfortable around someone like that, though now and then you catch yourself lowering your own voice."
+  },
+  "bond": {
+   "zh": "你们在一起时话多，笑声也多，夸起对方来不吝啬。这股热闹让关系走得很近，只是谁更出彩这件事，偶尔会被半开玩笑地提起。",
+   "en": "There's a lot of talk and laughter when you're together, and you're both generous with praise. It has brought you close, though the question of who shines brighter does come up now and then, half as a joke."
+  },
+  "environment": {
+   "zh": "你正待在一个看得见人的地方：做得好有人夸，有想法可以当场说。像坐在高窗斜照进来的阳光里，适合把手上的东西摊开来做。",
+   "en": "You're somewhere that notices people: good work gets praised, and ideas can be voiced on the spot. It's like sitting where the sun slants in through tall windows, a good place to spread out what you're working on."
+  },
+  "hopes": {
+   "zh": "有人说喜欢你，你高兴完会琢磨，人家喜欢的到底是你，还是你亮堂堂的那一面。所以没精神的时候，你会先想好一个理由，再决定要不要见人。",
+   "en": "When someone says they like you, you're pleased, and then you wonder whether they mean you or only your bright side. So on your duller days you think of an excuse first, and then decide whether to see anyone."
+  },
+  "option": {
+   "zh": "走进一间屋子，可能会有人先认出你来。你也许得常常开口、常常带头，穿自己喜欢的颜色，高兴和不高兴都摆得明白些。",
+   "en": "You may walk into a room and be recognised before you speak. You might often have to talk first and lead the way, wearing the colours you like, with your pleasure and displeasure both plainer to see."
+  },
+  "factor": {
+   "zh": "在哪种处境里你更像平时的自己，说话不用先打草稿，穿什么也不用想太久，这一点值得掂量。它很难写进利弊清单，分量却不轻。",
+   "en": "Consider where you're most like your everyday self, where you don't have to rehearse a sentence or think long about what to wear. It's hard to fit into a list of pros and cons, but it weighs a fair amount."
+  },
+  "gain": {
+   "zh": "你也许能得到一个亮相的机会，让别人认识你真正拿手的那一面。就算掌声不多，也可能有两三个合得来的人因此找上门来。",
+   "en": "You might get a chance to step out and let people see what you're really good at. Even if the applause is thin, two or three kindred spirits could come knocking because of it."
+  },
+  "cost": {
+   "zh": "人站得显眼，就很难悄悄犯错。你可能要拿出不少私下的时间去应酬、去回应，有些不想说话的日子，也得打起精神见人。",
+   "en": "When you stand where everyone can see, it's hard to make mistakes in private. You may give up a good deal of your own time to socialising and replying, and have to face people on days you'd rather not talk."
+  },
+  "common": {
+   "zh": "你们大概都不爱闷着，有好吃的、好玩的，容易想到一块儿去。肯一起张罗，也肯为一点小事高兴，是你们之间很结实的底子。",
+   "en": "Probably neither of you likes to sit around bored, and when there's good food or fun to be had, you tend to have the same idea. Being willing to pitch in and to enjoy small things makes a sturdy base."
+  },
+  "conflict": {
+   "zh": "你的热情容易把人带着走，有时带得快了一点。你以为已经说定，那边可能只是不好意思扫兴，真要做起来了，才发现那声「好啊」没有那么结实。",
+   "en": "Your enthusiasm carries people along, sometimes a little too fast. You think it's agreed, when the other may only have been reluctant to spoil the mood, and once it's time to act that “sure” turns out to be less solid."
+  },
+  "communication": {
+   "zh": "你一开口，气氛就容易热起来，不妨把这份光分一点出去：当着大家的面，说出某个人做得好的那件事。话少的人，常常就是这样被请进来的。",
+   "en": "The room tends to warm up when you speak, so share a little of that light: in front of everyone, name one thing a particular person did well. That's often how the quieter ones get invited in."
+  },
+  "body": {
+   "zh": "有精神的日子，你晒着太阳走一走就更有劲，连旁边的人都被你带得话多。正因为看着撑得住，累在你身上很少露面，连你自己也容易看漏。",
+   "en": "On your good days you have plenty of go, more so after a walk in the sun, and people around you grow livelier too. Because you seem to hold up so well, tiredness rarely shows on you, and even you can miss it."
+  },
+  "mind": {
+   "zh": "点子一个接一个冒出来，你边想边已经在跟人讲了。脑子里转得最勤的，是怎么把这件事做得漂亮、有自己的样子。",
+   "en": "Ideas pop up one after another, and you're telling someone about them while you're still thinking. What turns over most in your head is how to do this handsomely and in your own style."
+  },
+  "spirit": {
+   "zh": "你最看重的时刻，是把热情传给了另一个人：对方听着听着来了兴致，回去也动手做起来。有这样一次，好些天都觉得没白过。",
+   "en": "The moments you prize most are when your enthusiasm passes to someone else: they listen, get interested, and go home to try it themselves. One of those can make a whole week feel well spent."
+  },
+  "persona": {
+   "zh": "你夸人夸得很大声，当着本人，也当着一屋子人。被你看见的人会站直一点，于是有你在，大家都显得比平时精神。",
+   "en": "You praise people loudly, to their face and in front of the whole room. Anyone you've noticed stands a bit taller, so with you around everybody looks brighter than usual."
+  },
+  "shadow": {
+   "zh": "你也许偷偷练过那种不经意：坐哪个位置，哪句话要说得像临时想到。大家都说你天生就会发光，你笑着收下了，没提练习的事。",
+   "en": "You may have practised looking effortless: which seat to take, which line should sound like it just came to you. People say you were born to shine. You accept it with a smile and don't mention the rehearsals."
+  },
+  "whole": {
+   "zh": "向日葵开得那么大，也靠底下看不见的根。你从人堆里回来，关上门发一会儿呆，长的就是那一截；第二天的好兴致，有它一半功劳。",
+   "en": "A sunflower that size depends on roots no one sees. When you come home from a crowd, shut the door and stare at nothing for a while, that's the part that's growing. Tomorrow's good spirits owe it half."
+  },
+  "origin": {
+   "zh": "这件事能立住，多半因为你清楚自己是谁：喜欢什么，适合什么，没等谁点头就动了手。像那根木杖，嫩叶是从自己身上长出来的。",
+   "en": "This probably stands because you know who you are: what you like, what suits you, and no waiting for anyone's nod before you began. It's like the wooden wand, whose young leaves grow out of itself."
+  },
+  "disturbance": {
+   "zh": "也许是有人点名请你出来讲几句。你推了一下，还是站了起来，讲完坐下，心还跳着，后排那个不起眼的座位，好像比刚才小了一点。",
+   "en": "Perhaps someone called on you to say a few words. You demurred, then stood up after all, and when you sat down again with your heart still thumping, that modest seat in the back row seemed a size smaller than before."
+  },
+  "gravity": {
+   "zh": "你总往有光、有人气的地方走。哪里能让你施展，哪里有人听得高兴，你的脚就先一步过去了，道理往往是后来才补上的。",
+   "en": "You're drawn to light and good company. Wherever there's room to do your thing and people glad to listen, your feet get there first, and the reasons are usually filled in afterwards."
+  },
+  "resources": {
+   "zh": "同样一件东西，经你一讲，别人就愿意多看两眼。这份吸引力能换来机会，只是也耗人，撑过一晚上的热闹，第二天总得留给自己歇着。",
+   "en": "The same object, once you've described it, gets a second look from people. That appeal can bring openings, though it uses you up as well, and a lively evening usually needs a quiet day after it."
+  },
+  "roots": {
+   "zh": "你喜欢屋里是暖的，灯亮着，桌上有吃的，谁来都能坐下。你也乐意当那个开门的人，不过客人走后剩下的安静，也该有你一份。",
+   "en": "You like a home that's warm, with the lights on, food on the table and a seat for whoever turns up. You enjoy being the one who opens the door, and the quiet after the guests leave should be yours as well."
+  },
+  "joy": {
+   "zh": "唱歌、打扮、跳舞、变着花样做菜，凡是能让人眼前一亮的事，你都玩得起劲。恋爱里的你也爽快，喜欢谁，就先想办法逗人笑。",
+   "en": "Singing, dressing up, dancing, cooking something new each time: if it makes people's eyes light up, you're all in. You're just as forthright in love, and when you like someone you start by making them laugh."
+  },
+  "daily": {
+   "zh": "你做事带着兴头，连排队和拖地都能弄得有点意思，别人也爱找你搭话。一天里逗笑了谁、顺手帮了谁，在你看来都算正经事。",
+   "en": "You do things with gusto and can make even queueing and mopping the floor fairly fun, so people like to stop and chat. Making someone laugh or lending a hand along the way counts, to you, as part of the day's real business."
+  },
+  "shared": {
+   "zh": "你喜欢的东西，挨着你的人很容易也跟着喜欢：几首歌，一家店，一种颜色。分享到后来，也许说不清是谁先爱上的，你倒乐意把它让出去。",
+   "en": "People close to you easily come to like what you like: a few songs, a shop, a colour. After enough sharing, it may be hard to say who loved it first, and you're rather pleased to give it away."
+  },
+  "horizons": {
+   "zh": "远方对你来说是能去见人的地方：换一座城市，学一门新手艺，和口音不同的人聊到半夜。你想弄懂的，多半是别人怎样活得起劲。",
+   "en": "For you, far away means somewhere to meet people: another city, a new craft, talking past midnight with someone whose accent isn't yours. What you want to understand is mostly how others live with such relish."
+  },
+  "calling": {
+   "zh": "你适合做带着自己名字和面孔的事，讲给人听，领着人做。想成为的样子也很具体：别人提起你，先想到的是一种风格，然后才是职位。",
+   "en": "You're suited to work that bears your name and face, telling people about it and doing it with them. You know what you'd like to be, too: someone remembered for a style first and a job title second."
+  },
+  "community": {
+   "zh": "你说话带着热乎劲，屋里的人也许会跟着有精神。对以后，你敢说大一点的愿望，别人听了，也许会把自己藏着的那个也拿出来。",
+   "en": "There's warmth in the way you talk, and a room may perk up with it. You dare to say a bigger wish aloud, and hearing it, others might bring out the one they've been hiding."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "看到别人做着你喜欢的事，你的眼睛大概会亮一下，接着手又放回膝上，继续鼓掌。台下的位子坐得再久，也不等于你本来就是观众。",
+   "en": "When you see someone doing the thing you love, your eyes probably light up for a moment, and then you go back to clapping. However long you've sat in the audience, it doesn't mean that's where you were always meant to be."
+  },
+  "past": {
+   "zh": "想说的话留到散场，做好的东西压在抽屉里，你也许有过这样把自己调暗的日子。当时觉得这样安全，也不招人议论，抽屉里那几样，大概还好好地放着。",
+   "en": "Comments saved until everyone had left, finished work kept in a drawer: there may have been days when you dimmed yourself like that. It felt safe and gave nobody anything to talk about, and what's in the drawer is probably still in good order."
+  },
+  "present": {
+   "zh": "轮到你露脸的场合，你最近能推就推，理由总是还没准备好。手艺也许一点没退步，退下去的是底气，一个人的时候又格外爱挑自己的毛病。",
+   "en": "Lately, when it's your turn to be seen, you get out of it if you can, always because you aren't ready. Your skill may not have slipped at all; your nerve has, and alone you're quick to find fault with yourself."
+  },
+  "future": {
+   "zh": "信心可能不会一下子回来，先回来的也许是手感：菜又做得对味，话又讲得顺口。至于别人怎么看，或许要再晚一点，才没那么要紧。",
+   "en": "Confidence may not return all at once; the feel for things might come first, a dish that tastes right again, a story that tells itself. What others make of you could take a little longer to matter less."
+  },
+  "obstacle": {
+   "zh": "别人的好消息来得不是时候。你正对自己没把握，那边又传来一桩喜事，道贺的话说得出口，说完却要花好一会儿，才能坐回自己的活儿跟前。",
+   "en": "Other people's good news arrives at a bad time. You're unsure of yourself as it is, and then comes another success; you manage the congratulations, but it takes a good while afterwards to settle back to your own work."
+  },
+  "advice": {
+   "zh": "下次忍不住想证明自己时，先问对方一个问题，听完答案再开口。少赢一句话，你在那个房间里的位置并不会变小。",
+   "en": "The next time you're itching to prove yourself, ask the other person a question first and hear the whole answer before you speak. Letting one point go doesn't make your place in the room any smaller."
+  },
+  "support": {
+   "zh": "你的热情收小了，没有灭。在信得过的人面前，你照样会说笑、会出主意，这一小圈人，就是你眼下最靠得住的地方。",
+   "en": "Your warmth has been turned down, but it hasn't gone out. Among people you trust you still joke and come up with ideas, and that small circle is the best thing you have to lean on right now."
+  },
+  "hidden": {
+   "zh": "你的强硬底下，也许藏着一个小小的担心：要是不够亮眼，就没人留下来了。这个念头可能从没说出口，所以总换成一副不好惹的口气露面。",
+   "en": "Beneath the toughness there may be a small worry that if you aren't dazzling, nobody will stay. Perhaps it has never been said aloud, so it keeps turning up as a don't-mess-with-me tone."
+  },
+  "conscious": {
+   "zh": "你想把从前那份底气找回来，重新大大方方地站到人前。为这个你已经在使劲了，有时用力过猛，自己听着也觉得别扭。",
+   "en": "You want your old confidence back, and to stand in front of people at ease again. You're already working at it, and sometimes you push so hard that it sounds forced even to you."
+  },
+  "self": {
+   "zh": "你也许觉得自己没有从前那么招人喜欢了，旁人一点冷淡就能让你缩回去。泛泛的夸奖你不太信；说得出喜欢你做的哪一样、好在哪里，你才会暖起来。",
+   "en": "You may feel you aren't as likeable as you used to be, and a little coolness is enough to make you draw back. General praise doesn't convince you; you warm up when someone can name the thing you made and what's good about it."
+  },
+  "other": {
+   "zh": "在你眼里，对方最近有些咄咄逼人，什么都要拿主意，别人一受夸就沉下脸。你隐约觉得那股硬气像是撑出来的，可离得近了，你还是会被硌疼。",
+   "en": "In your eyes, this person has been rather overbearing lately, deciding everything and going stony when someone else is praised. You sense, faintly, that the toughness is being held up with effort, and up close it still hurts you."
+  },
+  "bond": {
+   "zh": "兴致好时黏得很紧，一点小事不顺，屋里的温度就降下来。你也许已经习惯了先看看当天的天色再开口，这样过久了，是很累人的。",
+   "en": "You're inseparable when spirits are high, and then one small hitch and the room cools. You may have got used to checking the day's weather before you speak, and living like that for long wears a person out."
+  },
+  "environment": {
+   "zh": "身边的气氛有些冷，做得好没人说，做得显眼还有人撇嘴。这地方像一张石头王座，看着气派，坐久了凉，你想先护住自己的兴致，也合情理。",
+   "en": "The mood around you is chilly: good work goes unmentioned, and standing out earns a smirk. It's like a stone throne, grand to look at and cold to sit on, so wanting to protect your enthusiasm makes sense."
+  },
+  "hopes": {
+   "zh": "你怕当众露怯，怕到有时干脆不上场。可你又像化好了妆等在台侧的人，一直听着有没有人喊自己的名字，那一声既让你心跳，也让你腿软。",
+   "en": "You're so afraid of faltering in public that sometimes you simply don't go on. Yet you're like someone waiting in the wings with their make-up done, listening for their name, the very call that thrills you and turns your knees to water."
+  },
+  "option": {
+   "zh": "往这边走，你也许会常常觉得被人打量，出门前多换一次衣服，开口前多想两遍。能不能自在下来，可能要待上一阵才知道。",
+   "en": "Going this way, you might often feel you're being sized up, changing clothes once more before you leave and thinking twice before you speak. Whether you could relax into it may take a while to find out."
+  },
+  "factor": {
+   "zh": "心里也许有一个你暗暗想比过的人，承认了反而好算。那个人往后过得怎样由不得你，压在这上面的分量，随时可能跟着变。",
+   "en": "There may be someone you secretly want to outdo, and admitting it makes the sum easier. How that person gets on is out of your hands, so whatever weight you rest there could shift at any time."
+  },
+  "gain": {
+   "zh": "这条路不太给人掌声，你可能因此练出一种安静的底气。没人围着看的时候，手艺往往长进得快，做坏了也不必解释。",
+   "en": "There isn't much applause along this way, and you may develop a quieter sort of confidence because of it. Skills often improve faster with nobody watching, and a botched attempt needs no explaining."
+  },
+  "cost": {
+   "zh": "为了守住面子，你可能要花很多力气去解释、较真、抢话。比较这件事没有下班时间，原本留给高兴的那部分，常常先被它占掉。",
+   "en": "Keeping face may take a lot out of you: explaining, quibbling, talking over people. Comparing yourself has no closing time, and it's often the hours set aside for enjoyment that go first."
+  },
+  "common": {
+   "zh": "你们大概都是有热情的人，也都怕冷场，屋里一静就有人忙着找话。心里没底时先开个玩笑遮过去，这个习惯两个人可能也差不多。",
+   "en": "You're probably both warm-blooded people who dread an awkward silence, so when the room goes quiet, one of you hurries to fill it. Covering an unsure moment with a joke may be a habit you share as well."
+  },
+  "conflict": {
+   "zh": "夸了别人一句，屋里忽然就没了声音，这种时候你们都不太会说破。那口酸气换了别的题目出来，鞋没摆好，门关重了，句句有理，又句句不在点上。",
+   "en": "A compliment goes to somebody else and the room falls silent, and neither of you is good at naming it. The jealousy comes out under other headings, shoes left about, a door shut too hard: all fair points, none of them the real one."
+  },
+  "communication": {
+   "zh": "酸话和反话最容易伤人，也最难让人听懂。吃醋了就说吃醋，没底就说没底，短短一句，比绕着弯子敲打更容易得到回音。",
+   "en": "Snide remarks and sarcasm hurt easily and are hard to understand. If you're jealous, say so; if you're unsure, say that. One short sentence gets a reply sooner than a string of hints."
+  },
+  "body": {
+   "zh": "你把精神都用在见人的那几个小时，门一关就像断了电。剩给自己的，常常只有椅子上的一个姿势，和一盏忘了关的灯。",
+   "en": "You spend all your vigour on the hours when people are watching, and once the door closes it's as if the power were cut. What's left for you is often one position in a chair and a lamp you forgot to turn off."
+  },
+  "mind": {
+   "zh": "你常拿眼下的自己和最神气的那个自己比，一回冷场，就怀疑光彩是不是用完了。念头都围着「还行不行」打转，倒很少问一句累不累。",
+   "en": "You keep comparing yourself now with yourself at your most dazzling, and one flat moment makes you wonder if the shine has run out. Your thoughts circle around whether you've still got it, and rarely ask if you're tired."
+  },
+  "spirit": {
+   "zh": "让你觉得日子有意思的那样东西，眼下也许没什么人懂，说起来还会冷场。它的分量不靠附和的人数来定，你心里那簇火也还认得它。",
+   "en": "The thing that makes life interesting to you may not mean much to the people around you just now, and mentioning it falls flat. Its worth isn't decided by how many agree, and the fire in you still knows it."
+  },
+  "persona": {
+   "zh": "你亮出来的是一张厉害的脸：语速快，主意硬，不太留商量的余地。别人先看见扶手上那对张着嘴的狮子，也就不敢问你要不要帮忙。",
+   "en": "The face you show is a formidable one: quick speech, firm views, little room for discussion. People see the open-mouthed lions on the armrests first, and don't dare ask whether you could use some help."
+  },
+  "shadow": {
+   "zh": "嫉妒这两个字，你也许很少往自己身上放，只说是看不惯。有时是真看不惯，有时是那样东西你也想要；想要，本来就没什么丢人的。",
+   "en": "Jealousy may be a word you seldom apply to yourself; you call it disapproval. Sometimes it really is disapproval, and sometimes it's something you'd like to have too. There's nothing shameful in wanting it."
+  },
+  "whole": {
+   "zh": "有些日子你说话太响，有些日子又一声不吭，看着像两个人，底下要的也许是同一样东西：被当回事。认下这个需要，音量就不用总拧到两头。",
+   "en": "Some days you're too loud and some days you don't make a sound. It looks like two different people, but underneath, the wish may be the same: to be taken seriously. Own that, and the volume needn't always sit at either extreme."
+  },
+  "origin": {
+   "zh": "这件事最早的底子里，也许就有一点要证明给人看的意思。凭着这口气，你做成了不少，只是停下来歇着，也总觉得像在退步。",
+   "en": "From the very beginning there may have been a touch of wanting to show people in this. That drive got a lot done, but it also means that whenever you pause, it feels like slipping backwards."
+  },
+  "disturbance": {
+   "zh": "原本围着你的目光，也许忽然转到了一个新来的人身上。事情不大，你的步子却乱了，连拿手的事也要多检查两遍才敢交。",
+   "en": "The attention that used to surround you may have suddenly moved to someone new. It was a small thing, yet it threw you off, and now you double-check even what you do best."
+  },
+  "gravity": {
+   "zh": "谁的认可最难拿到，你就总往谁那边使劲。身边也许不缺夸你的人，偏偏那一个没开口，你的脚步就停不下来。",
+   "en": "Whoever's approval is hardest to win, that's where your effort goes. There may be no shortage of people who praise you, but as long as that one person says nothing, your feet won't stop."
+  },
+  "resources": {
+   "zh": "你可能把好东西都收着：舍不得戴的首饰，没拿出来过的本事，总说等合适的场合。看重归看重，收得太久，也容易忘了它们本来是拿来高兴的。",
+   "en": "You may be keeping your good things put away, the jewellery you daren't wear, the skill you've never shown, always for the right occasion. You do treasure them, but stored too long, it's easy to forget they were meant to be enjoyed."
+  },
+  "roots": {
+   "zh": "在住的地方，你可能不自觉就管得很细，碗怎么放、灯几点关都要照你的来。也许在外面说话没人听的时候，只有这里还让你觉得算数。",
+   "en": "Where you live, you may run things down to the detail without meaning to: how the bowls are stacked, when the lights go off. Perhaps when nobody listens outside, this is the one place where your word still counts."
+  },
+  "joy": {
+   "zh": "你有段时间没好好打扮、没大声唱歌了，总觉得不合适，怕人笑。画里的王后把向日葵握在自己手上，你也可以挑个没人的晚上，先玩给自己看。",
+   "en": "You haven't dressed up or sung out loud for a while; it seems unsuitable, and someone might laugh. The queen holds the sunflower in her own hand, and you too could pick an evening alone and play just for yourself."
+  },
+  "daily": {
+   "zh": "一天里你纠正别人的次数有点多，自己的活反而拖到最后。交出去的事就让人按自己的办法做完，你也能少生几场闷气。",
+   "en": "You spend a lot of the day correcting others, and your own work ends up last. Once you've handed something over, let people finish it their way, and you'll be spared a few private sulks."
+  },
+  "shared": {
+   "zh": "看重一个人的时候，你也许会留意对方的目光往哪里去，落到别处，心里就凉一下。这一下可以说出来，是虚惊还是真有事，摊开了才看得清。",
+   "en": "When someone matters to you, you may notice where their gaze goes, and feel a small chill when it rests elsewhere. You can say so aloud; whether it's a false alarm or something real is easier to see once it's in the open."
+  },
+  "horizons": {
+   "zh": "你想出去看看，又怕到了新地方没人认得你，得从头做个新手。窗外那片荒漠隔得很远，先别想着穿过它，当几天生面孔也挺新鲜。",
+   "en": "You'd like to get out and see things, but in a new place nobody would know you and you'd be a beginner again. The desert beyond the window is far off; never mind crossing it. A few days as a stranger can be fun."
+  },
+  "calling": {
+   "zh": "你很想做出点名堂，急起来就什么都要插手，生怕功劳记在别人名下。真正让人记住你的，也许是最拿手的那一样，别的可以让旁人去做。",
+   "en": "You badly want to make your mark, and in your hurry you have a hand in everything for fear the credit goes elsewhere. What people remember you for may be the one thing you do best; the rest can be left to others."
+  },
+  "community": {
+   "zh": "朋友里有谁正得意，你替人高兴，心里也可能酸了一下。这点酸不必藏得太深，它多半指着一件你自己也想做的事。",
+   "en": "When one of your friends is having a great run, you're glad for them, and there may be a small sour note as well. No need to bury it too deep; it's probably pointing at something you'd like to do yourself."
+  }
+ }
+}

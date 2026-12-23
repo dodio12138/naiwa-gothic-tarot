@@ -1,0 +1,200 @@
+{
+ "card": "pentacles_12",
+ "issues": [
+  {
+   "at": "up.hopes",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "偶尔让你心里发慌的，也正是这种一眼望得到头。",
+   "why": "重病或在等检查结果的人，会把「望得到头」、尤其英文 see all the way to the end of it，读成看见生命的尽头。",
+   "zh": "你想要一种过上很多年都不走样的日子，每天醒来就知道该做什么。偶尔让你心里发慌的，也正是这种天天一个样。",
+   "en": "You'd like a life that holds its shape for years, where you wake up knowing what to do. What occasionally makes you uneasy is that very same thing: one day looking so much like the next.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "话里都没有恶意，只是听得多了",
+   "why": "替对方断定「没有恶意」；常被伴侣数落的人读到，像在说是自己太敏感。",
+   "zh": "「你倒是快点」和「急什么」，是你们中间最顺嘴的两句。单听哪一句都很平常，听得多了，走路的快慢就成了对一个人的评价。",
+   "en": "“Do hurry up” and “what's the rush” are the two lines that come most easily between you. Either one sounds ordinary by itself, but heard often enough, a walking speed begins to sound like a judgement on the person.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "磨一把刀，抄一段喜欢的文字，做到后来手稳了，心也静了。",
+   "why": "有自伤念头的人，会把「刀、手稳、心静」连起来读；英文 Sharpening a knife… the hand grows steady, and so does the mind 同样。换一样活儿就行。",
+   "zh": "把同一件事好好做上很多遍，这里面有让你安心的意义。揉一团面，抄一段喜欢的文字，做到后来手稳了，心也静了。",
+   "en": "There's meaning for you in doing the same thing well, many times over. Kneading dough, copying out a passage you like: after a while the hand grows steady, and so does the mind.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文去掉生硬的 a ball of。"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "take a day off and ride the train to the end of the line. Perhaps you've even looked up the fare",
+   "why": "「不像你的心愿、坐到终点、票价都查过了」合在一起，很像藏着的轻生打算；英文 the end of the line 本身就有「走到尽头」的意思。英文末尾 for work 也比中文多断定了有工作。",
+   "zh": "你可能有一个很不像你的心愿：空出一天，随便坐上一趟车，看哪站顺眼就下去吃碗面。也许连哪条线路风景好都查过了，查完，你又把第二天的闹钟定好。",
+   "en": "You may have a wish that isn't like you at all: keep a day free, get on any train, and have a bowl of noodles at whichever stop looks nice. Perhaps you've even checked which route has the best views, and then set tomorrow's alarm as usual.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文不用 hop off a train，和中文的「吃碗面」对齐。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你挣得慢，也漏得少。",
+   "why": "失业的人没有「挣」，欠债的人读到「过两三年零头就够办正事」会觉得说得太轻巧。",
+   "zh": "你攒东西慢，也漏得少。手头紧的月份看不出什么，日子拉长了再回头，那些不起眼的零头，也许能帮上一件正经事。",
+   "en": "You put things by slowly and leak little. A tight month shows nothing much, but looking back over a longer stretch, those unremarkable bits might help with something that matters.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "账目写清楚，该你出的那份不拖欠",
+   "why": "正欠着钱、一时还不上的人，会被「不拖欠」（never late）扎到。",
+   "zh": "要不要把东西放到一起，你会看很久，一旦放了就当真。账目写清楚，该你出的那份记在心上，亲近也是这样一次一次攒出来的。",
+   "en": "You take a long time deciding whether to pool things with someone, and once you do, you mean it. The accounts are clear, you keep your share in mind, and closeness builds up the same way, one occasion after another.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你就这样将就着过下来了。",
+   "why": "在一段受伤害的关系里的人，会把「刚好没到非换不可的地步……将就着过」读成「没那么严重，是你自己不动」。把话收在具体办法上。",
+   "zh": "老办法停在那里，不坏，也不好，刚好没到非换不可的地步。没有一件事逼你动手，每天又都差那么一点，这一处也就一直照旧。",
+   "en": "The old way has settled into being neither good nor bad, never quite poor enough to force a change. Nothing is pushing you to act and every day falls a little short, so this one thing stays as it was.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "坐得久了，人就发沉，越沉越不想起来。……爬两层楼梯，开窗站一会儿",
+   "why": "病中或累到起不来的人，读到像在说「是你坐出来的」；爬楼梯也未必做得到。",
+   "zh": "一个姿势待久了，人容易发沉。你的身体也许想要一点小小的变动，挑省力的就好：换把椅子，晒一会儿太阳，或者跟着一首歌晃几下。",
+   "en": "Stay in one position long enough and anyone starts to feel sluggish. Your body might like some small variation, whatever takes least effort: a different chair, a little sun, swaying along to a song.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文 grows heavy 会被读成体重，换成 sluggish。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "总等着另一个人开口，一件小事能搁上半个月。",
+   "why": "和 rev.conflict（为一件小事僵几天，搁在中间没人碰）落在同一个画面上。common 改成互相推「都行」，两段就分开了。",
+   "zh": "你们也许都不爱先拿主意，吃什么，去哪儿，一句「都行」推来推去。好处是谁也不逼谁，难处也正在这里。",
+   "en": "Perhaps neither of you likes to be the one who decides, so “either is fine” goes back and forth over where to eat and where to go. The good part is that nobody pushes; that's also the hard part.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "只是这个底怎么看都嫌薄，存着的那些，也就一直没有派上用场。",
+   "why": "真没钱的人，底薄是事实，不是「嫌」；读到像在说你其实有，只是舍不得。",
+   "zh": "好东西你也许总留到以后，旧的先将就着用。你在意的是手里有底，手头紧的时候，这样很自然；只是有几样存了很久，还没轮到用。",
+   "en": "You may keep the good things for later and make do with the worn ones. What matters to you is having something to fall back on, which is natural when things are tight; still, a few have waited a long time.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你在一个位置上待得很熟，熟到快忘了当初想去哪里。",
+   "why": "断定有一份干了很久的工作；刚被裁的人读到「资历给你底气」会很难受。",
+   "zh": "你也许在一个位置上待得很熟，熟到快忘了当初想去哪里。做熟了是一种底气，也可能让你把「做得久」当成了「想做的」。",
+   "en": "You may know one role so well that you've nearly forgotten where you once meant to go. Knowing the work gives you confidence, and it may also lead you to mistake what you've done for long for what you want to do.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文 position 改成 role。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "新办法摆在旁边，你点头说不错，手还是伸向旧的那把工具。",
+   "why": "和 up.spirit 的刀同类：正在戒掉自伤的人，会把「旧的那把工具、磨得合手」读成自己。换成锅。",
+   "zh": "新锅摆在旁边，你点头说不错，做饭时手还是伸向旧的那口。它的脾气你早就摸透了，光是「顺手」这一点，就能把你留住很久。",
+   "en": "The new pan is right there, and you nod and call it good, yet when it's time to cook you reach for the old one. You learned its ways long ago, and being comfortable is enough to keep you for a very long time.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "cilantro",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "两个人的熟悉是一天天处出来的：固定的电话，留好的座位，记得谁不吃香菜。进展不快，好在谁也不用撑场面，安静坐着也不尴尬。",
+   "en": "The two of you have grown familiar day by day: the regular call, the saved seat, knowing who can't stand coriander. It moves slowly, but nobody has to put on a show, and sitting in silence isn't awkward.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "已改成「因为不出岔子，别人忘了这要花工夫」，不再像逆位的固执。"
+  },
+  {
+   "at": "up.hidden",
+   "ok": true,
+   "note": "现在写有人照着你的钟过日子，和 obstacle 的被抄近路是两回事，「也许」也在。"
+  },
+  {
+   "at": "rev.self",
+   "ok": true,
+   "note": "原句已删，现在写劲头时有时无、偶尔落空，末句给了小约定，不伤人。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "「就好像输了」是比方，两边同等，没有断定对方的想法。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "封路绕行、看见两家店，是轻的比方，不会当成真实往事。"
+  },
+  {
+   "at": "up.body",
+   "ok": true,
+   "note": "「多半会喜欢」有余地，还留一天闲着，病中也读得下去。"
+  },
+  {
+   "at": "up.shadow",
+   "ok": false,
+   "note": "新换上的「坐车坐到终点」会被读成轻生打算，已列高。"
+  }
+ ]
+}

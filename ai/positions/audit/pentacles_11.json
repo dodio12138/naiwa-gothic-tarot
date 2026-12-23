@@ -1,0 +1,233 @@
+{
+ "card": "pentacles_11",
+ "read": 76,
+ "verdict": "画面全部对得上，正位亲切具体，other、hopes、conflict 写得好。最大的毛病是逆位几乎每段都在说「起了头没做完」，道具和「停在第几页」反复出现；关系和共同基础因此撞在一起。",
+ "issues": [
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每样都停在三分之一处",
+   "why": "逆位「起了头、停在半路」约十五段：past、present、future、conscious、environment、bond、hopes、option、common、persona、gravity、resources、disturbance、daily、mind，还总用同一种写法报停在哪里：「前几页」「第二稿」「第二周」「月中」「三分之一」。本子、书签、清单也反复出现。",
+   "fix": "这一层留八段左右，其余写没有门路或时间、对学习没了胃口、目标不切实际；「停在哪里」只留两处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一聊就到半夜，第二天谁也没再提起",
+   "why": "和 rev.bond「聊过不少「以后一起」……写进日历的还没有」是同一件事，关系和共同基础遮住位置名分不开。",
+   "fix": "common 写两人都有的东西，如都怕起头、都喜欢新鲜；光说不做留给 bond。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把它切小一点，哪怕只动一个角",
+   "why": "和 rev.advice「把那个大计划切到最小」同一条建议，落在未来里也成了行动指示。",
+   "fix": "后半改写可能出现的样子，不给做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "认识的人多，能一起做成一件事的还没有几个",
+   "why": "断言用户加了群不说话、没几个能共事的人，孤单的人读来很伤，群体这一格又要求留余地。",
+   "fix": "加「也许」，只写自己多半在旁边看，去掉对人数的判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你坐着的时间太长，想运动的念头也都坐着想完了",
+   "why": "断言加打趣，后面又要人站起来下楼走一圈；正生病、行动不便的人读来像被责怪。",
+   "fix": "去掉「太长」的断语，换成谁都做得到的小事，如开窗透透气。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你怕自己跟不上，就先不提了",
+   "why": "把用户躲着不说写成事实，没有余地。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你手头的东西不算多",
+   "why": "断定用户家底薄，手头紧的人读着不舒服，宽裕的人对不上。",
+   "fix": "去掉多少的判断，直接写想用在长得出东西的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "你需要的是一位肯耐心讲的人，和几次可以做砸的机会",
+   "why": "在「情感关系」「灵魂共鸣」里问的是关系中的需要，「要成绩」「耐心讲的人」只像在说上课；rev.self「还在预习」也一样。",
+   "fix": "换成关系里也说得通的话，如有人愿意等你慢慢熟起来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你身上有一个认真的学生，也有一个懂了不少、可以教人的人",
+   "why": "和 rev.whole「爱空想的你……嫌自己没长性的你」同一骨架，都是拆成两个再放到一起。",
+   "fix": "改一段，从一个具体情形写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一次不如意的结果，也许是看见别人学得更快",
+   "why": "写作说明点名要避开的「也许是……也许是……」；up.disturbance 也是「也许是一则消息，一份招生简章，或者……」。",
+   "fix": "只写一件事，换个开头。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "只是好些门，因此还没推就算关上了",
+   "why": "「只是」和「因此」叠在一起，断句别扭，要读两遍。",
+   "fix": "改成「好些门还没推，就这样算关上了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "只希望别人别催着要成绩",
+   "why": "「别人别」连着念拗口。",
+   "fix": "改成「只希望没人催着要成绩」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a long list of interesting openings",
+   "why": "openings 容易读成空缺职位。",
+   "fix": "改成 beginnings。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "move even one corner",
+   "why": "照「动一个角」直译，英文看不懂。",
+   "fix": "改成 start on even one corner of it。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "silence is easily taken for leaving",
+   "why": "不自然，也没说清是退出这件事。",
+   "fix": "改成 silence is easily taken as dropping out。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "your enthusiasm broke off short",
+   "why": "搭配不自然。",
+   "fix": "改成 your enthusiasm suddenly dropped away。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你有过一段当学生的日子",
+   "why": "过去是猜测，这里写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们还在互相认识的阶段",
+   "why": "把两个人的状态写成事实。",
+   "fix": "加「在你看来」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们对新东西都有好奇心",
+   "why": "替对方下断语。",
+   "fix": "改「看上去」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们聊过不少「以后一起」",
+   "why": "把两个人说过的话写成事实。",
+   "fix": "加「也许」和「在你看来」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最初的打算定得太大",
+   "why": "把起因写成事实。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "每一版都写得像别人的简历",
+   "why": "和星币八、星币十逆位的志业同一意思，都是这条路不像自己选的（见 common_pentacles_08.md 第 4 条）。",
+   "fix": "改写目标太远、装不下平常日子。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

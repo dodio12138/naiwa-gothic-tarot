@@ -1,0 +1,13 @@
+# 写手自报没把握的段落：pentacles_05、06、07
+- pentacles_05.up.mind：「自己也不够好」对正难着的读者可能偏重。
+- pentacles_05.up.common：直说「你们都会先问一句够不够」，接近断言两个人的习惯。
+- pentacles_05.up.bond / rev.common：一个说正一起难、一个说一起熬过来，若读者没有这样的经历会不贴。
+- pentacles_05.rev.shadow：说读者有点舍不得「正难着」的位置，可能让人觉得被指责。
+- pentacles_06.up.obstacle：好意落偏出自画面里没看小奶蛙的目光，牌义里没有直接写，是引申。
+- pentacles_06.rev.support：把送出去的时间和人情说成「可以收回一部分」，略功利。
+- pentacles_06.rev.common：两个人都忍着不说，靠「好像」留余地，仍接近猜对方。
+- pentacles_06.rev.cost：同时写了拿人手短和给得太多两种情形，可能不够集中。
+- pentacles_07.up.other：「对方对这件事是上了心的」虽写成印象，仍接近断言。
+- pentacles_07 正逆位：土地、种子、收成的比喻偏密（牌义本身如此，已删过一轮）。
+- pentacles_07.up.daily：末句带建议口气，和 up.advice 的小盘点相近。
+- pentacles_07.rev.factor：意思和 rev.present（方法错还是地方错）相近。

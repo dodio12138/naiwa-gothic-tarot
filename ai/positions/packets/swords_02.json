@@ -1,0 +1,89 @@
+{
+ "id": "swords_02",
+ "name": {
+  "zh": "宝剑二",
+  "en": "TWO OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "僵持",
+   "回避",
+   "两难"
+  ],
+  "en": [
+   "Stalemate",
+   "Avoidance",
+   "Dilemma"
+  ]
+ },
+ "upright": {
+  "zh": "你闭着眼睛、双剑交叉护在胸前，试图不去面对选择。平静只是暂时的，迟早需要睁眼。",
+  "en": "Eyes closed, two swords crossed over your heart, you try not to face the choice. The calm is temporary; sooner or later you must look."
+ },
+ "reversed": {
+  "zh": "终于睁开眼面对真相，或者被信息淹没、更加混乱。",
+  "en": "Finally opening your eyes to the truth — or overwhelmed by information and more confused."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把两个选项都写下来，睁眼看一遍。",
+   "en": "Write both options down and look at them with open eyes."
+  },
+  "reversed": {
+   "zh": "选一个，然后让自己承担它。",
+   "en": "Choose one, and let yourself own it."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "在两个人或两个选择之间犹豫，或冷战僵持。",
+   "work": "决策卡住，信息不够，不敢拍板。"
+  },
+  "reversed": {
+   "love": "真相浮出，不得不面对。",
+   "work": "被太多意见拉扯，越想越乱。"
+  }
+ },
+ "picture": {
+  "zh": "蓝色的月夜海边，奶蛙闭着眼坐在雕花石凳上，双手各握一把银剑的剑柄放在胸腹前，两把剑在胸前交叉成 X 形，剑尖分别指向左上和右上；身后是平静的海面和礁石，右上方挂着一弯新月，左侧悬崖上有哥特拱门废墟。",
+  "en": "On a blue moonlit shore, Naiwa sits with eyes closed on a carved stone bench, each hand gripping the hilt of a silver sword in front of its belly; the two blades cross in an X before its chest, pointing up-left and up-right. Behind lie a calm sea and rocks, a crescent moon hangs at upper right, and gothic arch ruins stand on the left cliff."
+ },
+ "symbols_zh": [
+  "两把银剑在奶蛙胸前交叉成 X 形，剑尖指向左上和右上，剑身反着月光",
+  "奶蛙两只手各自握住一把剑的剑柄放在胸腹前，手臂没有交叉",
+  "奶蛙双眼闭着，没有蒙眼布，嘴是一条平线，表情平静",
+  "奶蛙坐在一张灰色石凳上，凳侧刻着尖拱和金色卷纹，下面是几级石阶",
+  "身后是平静的夜海，月光在水面铺出一条亮带",
+  "海面上立着几块黑色礁石",
+  "右上方云间挂着一弯新月",
+  "左侧悬崖上立着残破的哥特拱门废墟",
+  "几片白色羽毛在空中飘",
+  "左右下角和前景爬着金色荆棘藤，开着黑玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "克制",
+   "冷静"
+  ],
+  "en": [
+   "Restraint",
+   "Composure"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "回避",
+   "拖延"
+  ],
+  "en": [
+   "Avoidance",
+   "Stalling"
+  ]
+ },
+ "states": {
+  "lack": "一碰到选择就急着拍板，来不及听清两边的理由，事后又常常后悔当时太快。",
+  "balance": "知道自己还没准备好，就先停一停，让情绪平下来，给两边的理由都留出时间。",
+  "excess": "闭着眼把选择一直挡在胸前，告诉自己再等等，等到别人替你选了，或者机会自己走了。",
+  "blocked": "心里已经有了倾向，却缺少关键信息，或者还在等别人表态，只能先把两把剑都握着。"
+ }
+}

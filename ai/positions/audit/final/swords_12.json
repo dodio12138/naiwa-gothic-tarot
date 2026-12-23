@@ -1,0 +1,180 @@
+{
+ "card": "swords_12",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "你眼下也许就走在这一段上，前面已经没有新东西要想了。",
+   "why": "单抽、每日一签都会用到。有轻生念头、或正要冲动做一件回不了头的事的人，会读成「已经想清楚了，别再犹豫」；英文 nothing new left to think about up ahead 更像一句放行。",
+   "zh": "事情想清楚以后，常常还有一小段路，是专门用来犹豫的。你眼下也许就走在这一段上，不妨看看，是还有个问题没答上，还是只差开口说第一句。",
+   "en": "After a matter has been thought through, there's often one more stretch set aside for hesitating. You may be on it now; notice whether a question is still unanswered, or whether all that's missing is the first sentence.",
+   "resolution": "fixed",
+   "note": "问题成立，两种可能都留着，不再像放行。审稿末句中英文都绕，理顺了。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "拖着的事可能会在不长的时间里见分晓",
+   "why": "在等检查结果、守着重病家人的人，「拖着的事见分晓」「尘土落下之后」（英文 once the dust comes down）会被读成人快不行了。改成明确在说办事。",
+   "zh": "拖着没办的事可能会在不长的时间里有个着落，快得来不及准备一套漂亮的说法。忙过这一阵，也许还要回头补几句解释，给那些没跟上的人。",
+   "en": "A task that's been dragging on may be settled before too long, too fast for you to prepare a polished speech. When the rush is over, you might need to go back with a few words of explanation for those who couldn't keep up.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "难按下去的那个按钮，借着这股冲劲，也许一口气就过去了。",
+   "why": "「难按下去的按钮」没说是什么，又劝人趁冲劲一口气按下去，处在危险念头里的人会读成鼓励；中文「一口气就过去了」还容易听成人走了，刚丧亲的人会被扎到。",
+   "zh": "势头已经起来了，这时候顺着它最省力。难开口的话，写好了一直没发的那条消息，借着这股冲劲，也许就说出去了。",
+   "en": "The momentum is already there, and it's easiest to go along with it now. The thing that's hard to say, the message written and never sent: with this force behind you, you might finally get the words out.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "可能有一点难过或犹豫被你甩在了后面",
+   "why": "忙着办后事、忙着陪护的人，难过不是「一点」，也不是自己把它甩掉的。",
+   "zh": "跑得这么快，也许是因为不想在某个问题上停留。忙着解决事情的时候，可能有些难过或犹豫一直没轮上，自己却没察觉。",
+   "en": "You may be moving this fast because there's a question you'd rather not linger on. While you were busy solving things, some sadness or doubt might have been waiting its turn without your noticing.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "鞋刚换下，题目已经摆到面前",
+   "why": "「刚进门换鞋」默认两个人住在一起，和朋友、同事或分开住的人对不上。",
+   "zh": "你的直说，有时到得比人还快。人刚坐下，题目已经摆到面前，话没有错，对方却还没缓过神，没接住的那几句掉在桌边，过后谁都不大肯弯腰去捡。",
+   "en": "Your plain speaking sometimes arrives before the person does. They've barely sat down and the subject is already there. Nothing you say is wrong, but what isn't caught falls by the table, and later neither of you cares to stoop for it.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你精力旺，坐不住，适合出汗的活动：跑步、骑车、快走一段上坡路。",
+   "why": "重病、刚做完手术或正在休养的人，被断定「精力旺」，还被劝去跑步、爬坡，既不符合事实也可能有害。",
+   "zh": "精力足的时候你坐不住，出点汗会很痛快：跑步、骑车，快走一段上坡路。没力气的日子就停下来，别把休息当成掉队。",
+   "en": "When you have the drive you can't sit still, and a good sweat feels great: running, cycling, a brisk walk uphill. On days when the strength isn't there, stop, and don't mistake rest for falling behind.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "大多数时候这样省心，偶尔漏掉的那一行，会等事情办完了才来敲门。",
+   "why": "说死了用户不看条款，又说大多数时候没事。因合同、借款吃了亏的人会读成「谁叫你不看清楚」，没吃亏的人则像被鼓励不看。",
+   "zh": "你决定下得快，价钱也许不太还，条款只看头一页。这样省心，也容易漏掉一行要紧的，值得多花十分钟的地方，往往就在后面几页。",
+   "en": "You decide fast, so you may rarely haggle and read only the first page of the terms. That spares you bother, and it also makes it easy to miss a line that matters; the ten extra minutes are often best spent on the later pages.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "那句话听着扫兴，也许正因为它碰到了你还没看清的地方。",
+   "why": "没说提醒的是什么。丧亲、失恋的人反复听到的是「该放下了」，被伴侣打压的人反复听到的是「你太敏感」，这段等于说：听着难受，正因为人家说得对。把提醒限定在「慢一点」上就不会误伤。",
+   "zh": "有人可能已经提醒过你「慢一点」，不止一次。那句话听着扫兴，也未必全对，不过可以留意一下，人家是在哪一步上替你捏了把汗。",
+   "en": "Someone may have told you to slow down, and more than once. It sounds like a damper and may not be entirely right, but notice which step it was that made them nervous for you.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，「想一想」改成「留意」，贴合启示位。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "曾有一段路赶得太急，话说重了，步骤也跳过了几个。",
+   "why": "把猜测写成发生过的事。最后一次见面说过重话的丧亲者，会觉得牌在翻这笔账。加上「也许」，并把「话说重了」换成不针对人的说法。",
+   "zh": "也许有一段路赶得太急，话说得短，步骤也跳过了几个。当时只想着快些到，到了以后才发现，同行的人还落在半路上。",
+   "en": "Perhaps one stretch was taken in too much of a hurry, with words cut short and steps skipped. You only wanted to get there fast, and found on arrival that your companions were still halfway back.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "别是你那天的语气",
+   "why": "「那天」指着一件具体往事，用户未必有；刚失去亲人、最后一次说话不愉快的人会被扎到。",
+   "zh": "你希望人家记住的是你帮过的忙，别是你急起来的语气。越是这样想，越不好意思提起，于是下回见面，你又说得比平时快了一些。",
+   "en": "You'd like people to remember the help you gave and forget the tone you take when you're rushed. The more you wish it, the harder it is to bring up, and so the next time you meet, you talk a little faster than usual.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "中",
+   "quote": "一开口就撞在一起，你们大概都怕慢一步会被误会。",
+   "why": "和 rev.bond「说话像在抢拍子，一个还没落下，另一个已经顶上来」是同一件事，两张牌位并排时等于说了两遍。改 common，写共同吃过赶的亏。",
+   "zh": "你们也许都吃过赶的亏：订错日子，买错尺寸，再掉头回去补。说起忙中出错的事，两个人谁也不用笑话谁。",
+   "en": "You may both know what rushing costs: the wrong date booked, the wrong size bought, the trip back to put it right. When it comes to mistakes made in a hurry, neither of you has any grounds to laugh at the other.",
+   "resolution": "fixed",
+   "note": "和 rev.bond 撞意思，成立。用审稿的方向，去掉末句「比道理好用」的套话，换成具体的小差错。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.persona",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "armor",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "你出现在人前总带着一阵风：声音清楚，步子快，开头就奔着重点去。像画里那样，最醒目的是银甲和高举的剑，那张平静的脸容易被看漏。",
+   "en": "You arrive like a gust of wind: clear voice, quick step, straight to the point from the start. As in the card, it's the silver armour and the raised sword that catch the eye, and the calm face is easily missed.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "想到就要说，说完才发现还没想好，这样的时候近来可能不少。你的脑子像一匹放了缰的马，跑得很起劲，去哪里却看当时吹的什么风。",
+   "en": "Lately you may often speak the moment a thought arrives, and find afterwards that it wasn't finished. Your mind is like a horse with loose reins, running with great spirit in whichever direction the wind happens to blow.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "有劲却被拦住，等审批等回话的人读着不受责怪，可以留。"
+  },
+  {
+   "at": "rev.joy",
+   "ok": true,
+   "note": "「偶尔也有一个没笑」不是具体往事，提醒得轻，可以。"
+  },
+  {
+   "at": "up.hidden",
+   "ok": false,
+   "note": "「一点难过被你甩在后面」对正忙着办后事或陪护的人偏轻，已在 issues 给改法。"
+  }
+ ]
+}

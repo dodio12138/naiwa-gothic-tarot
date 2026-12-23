@@ -1,0 +1,92 @@
+{
+ "id": "wands_13",
+ "name": {
+  "zh": "权杖王后",
+  "en": "QUEEN OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "自信",
+   "魅力",
+   "热情"
+  ],
+  "en": [
+   "Confidence",
+   "Charisma",
+   "Warmth"
+  ]
+ },
+ "upright": {
+  "zh": "自信、温暖、有吸引力。你知道自己是谁，也敢让别人看见——像向日葵一样大方地朝向阳光。",
+  "en": "Confident, warm and magnetic. You know who you are and let others see it — turning toward the sun like a sunflower."
+ },
+ "reversed": {
+  "zh": "自信心动摇，或者用强势、嫉妒掩盖不安。",
+  "en": "Confidence shaken, or insecurity masked by domineering or jealousy."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天穿一件让自己开心的衣服出门。",
+   "en": "Wear something today that makes you feel good."
+  },
+  "reversed": {
+   "zh": "自信不需要压过别人。",
+   "en": "Confidence doesn't need to overpower anyone."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "自信迷人，容易吸引别人，也能大方表达爱意。",
+   "work": "适合当众展示、领导团队、做个人品牌。"
+  },
+  "reversed": {
+   "love": "占有欲或嫉妒心冒头。",
+   "work": "过度强势、急于证明自己，或突然失去自信。"
+  }
+ },
+ "picture": {
+  "zh": "阳光从哥特高窗斜射进来的石殿里，戴红宝石金冠、披金色火蜥蜴纹斗篷的奶蛙坐在两侧扶手雕着狮头的石王座上，一手握缠金藤的发芽权杖，一手拿一朵向日葵，直视前方；脚下石阶上坐着一只戴红项圈的黑猫，四周开着向日葵和玫瑰。",
+  "en": "In a stone hall where sunlight slants through tall gothic windows, Naiwa in a ruby-set gold crown and a golden mantle patterned with salamanders sits on a stone throne with lion heads carved on both armrests, holding a sprouting gold-vine-wrapped wand in one hand and a sunflower in the other, looking straight ahead; a black cat with a red collar sits on the steps at its feet, with sunflowers and roses all around."
+ },
+ "symbols_zh": [
+  "一根缠金藤的扭曲木权杖，竖握在手，上半段长满嫩叶",
+  "奶蛙另一只手拿着一朵带茎叶的大向日葵",
+  "奶蛙端坐在王座上，双脚踩在石阶上，眼睛直视前方，嘴是一条平线",
+  "一顶镶红宝石的金冠",
+  "金色锦缎斗篷，绣红色火蜥蜴和卷叶，胸前一枚红宝石金扣垂两条流苏",
+  "王座两侧扶手各雕一只张嘴咆哮的石狮头",
+  "王座椅背是尖拱形石雕，顶上有卷叶尖饰，没有狮子或向日葵图案",
+  "一只黑猫坐在王座台阶上，戴红色宝石项圈，抬头望向上方",
+  "前景两侧开着一丛丛向日葵",
+  "左侧石柱上缠着开红玫瑰的藤，前景夹杂几朵暗红近黑的玫瑰",
+  "王座和台阶上铺着深红金叶纹的锦缎，垂着金流苏",
+  "身后是高大的哥特尖拱花窗和石柱，阳光从窗外射入",
+  "窗外远处是黄色荒漠和石拱废墟"
+ ],
+ "light": {
+  "zh": [
+   "自信",
+   "感染力"
+  ],
+  "en": [
+   "Self-assurance",
+   "Infectious warmth"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "嫉妒",
+   "强势"
+  ],
+  "en": [
+   "Jealousy",
+   "Overbearingness"
+  ]
+ },
+ "states": {
+  "lack": "不敢让人看见自己的光，把热情收起来，宁愿坐在角落替别人鼓掌。",
+  "balance": "知道自己是谁，大方地把温暖分出去，别人靠近时会被鼓舞，也想动手做点什么。",
+  "excess": "总要当房间里最亮的那一个，别人一出彩就不舒服，热情变成了要人围着自己转。",
+  "blocked": "心里有火，却待在冷淡、不欣赏人的环境里，说什么都没人接，只能先护住自己的温度。"
+ }
+}

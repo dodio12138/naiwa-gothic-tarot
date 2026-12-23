@@ -1,0 +1,217 @@
+{
+ "card": "major_06",
+ "read": 76,
+ "verdict": "画面全部对得上（两只一样的牵手、右蛇石榴、左玫瑰、石径围成心形），对方口吻和预测都守住了。主要问题是逆位「迁就别人、丢了自己」一层意思撑了十来段，正逆位的阴影、自性撞意思，另有几处把用户身边的人和事写成了既成事实。",
+ "issues": [
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "为了配合别人，你的计划改了又改",
+   "why": "「一直迁就别人，忘了自己要什么」在逆位里反复出现：message、past、self、factor、body、persona、joy、daily、shared、horizons 都落在这一层，超过八段。牌义里的「选择摇摆」「沟通不畅、三心二意」「拖着也是一种选择」被挤薄了。",
+   "fix": "保留 self、persona、shared 三四段，其余改写摇摆、拖延、三心二意或沉溺。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你不太愿意承认，有时候贴得那么近，是因为一个人待着会心慌",
+   "why": "阴影是猜测，这里直接断言动机，全段没有「也许」「可能」；「你不太愿意承认」又是说明里点名别再用的句式。刚失去伴侣的人读来像在说自己黏人。",
+   "fix": "加余地，换掉「不愿承认」的开头，语气放软。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你不大想承认自己会计较",
+   "why": "和 up.shadow「你不太愿意承认……你也会悄悄计较」同一句式、同一个结论（暗中计较），正逆位分不开；前半句「心里有一本没给人看过的账」也没留余地。",
+   "fix": "逆位换一面写（如享受被两边争取、用拖延躲责任），并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "两样都留着，亲近就不会把你变小",
+   "why": "和 up.self「想在亲近里保留自己原来的样子」是同一个意思；rev.whole「亲近和空间，你本来就都需要」又说了一遍。自我与自性、正位与逆位都没分开。",
+   "fix": "正位自性改从「好相处的外表」和「怕独处的一面」怎样并存来写，逆位保留亲近与空间。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可能早就选好了",
+   "why": "up.present「心里其实已经有了偏向，也许你还没发觉」、up.mind「每次排到最后，都停在同一个名字」、up.hidden 三段都是「其实已经选好了」。现状和潜意识同在一个牌阵时会读到重复的话。",
+   "fix": "只留一段写「已有答案」，present 写处境，hidden 换成别的暗流（如怕承诺之后没有退路）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "太想保持一致，分歧就没人肯先提",
+   "why": "和 up.obstacle「怕说出不同的看法会伤了和气」同义，rev.common「你们都不爱当那个先说难听话的人」又是同一件事，正逆位也混在一起。",
+   "fix": "冲突改写成两人看重的东西先后不同，把「不敢提分歧」留给一段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "催答案的越催越紧，想再等等的越躲越远",
+   "why": "和 rev.bond「一个往前赶，一个想停一停」是同一个场面、同一个意思，关系和冲突分不开。",
+   "fix": "bond 改写付出不对等或三心二意，一赶一停留给 conflict。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "旁边出主意的人太多",
+   "why": "和 rev.obstacle「问了一圈人，越问越乱」同一情形，收尾也一样（「没有一个是你的」／「连自己的第一反应都快记不清了」）。",
+   "fix": "环境改写处境本身，如时间、距离、身边人对这段关系的态度不一。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "犹豫让你还没有把话说死",
+   "why": "前半说「话还没说死」，后半又说「当初答应得太快的部分，也来得及收回来一点」，已经答应了就不是没说死，前后打架；「趁现在」「来得及」也像在催人反悔。",
+   "fix": "只写一头：犹豫留出了重新谈条件的余地，去掉「趁现在」和反悔的意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "拉着你的也许只是它好看，未必是你饿了",
+   "why": "前面说两股力是「舍不得」和「想清静」，后面的石榴比喻讲的是被好看的东西引诱，跟哪一股都对不上，要读两遍还是接不上。",
+   "fix": "把两股力改成「一边是眼前的吸引，一边是真正的需要」，或换掉比喻。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那人一走远，心里就空一大块",
+   "why": "刚丧偶或失恋的人读来，像在说难过是因为自己把意义押错了地方，紧接着「也可以散在好几个地方」显得把失去说轻了。",
+   "fix": "不从「那人走远」写起，改写让人有寄托的东西可以不止一处，并加余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一个让你动心的人或提议出现了",
+   "why": "扰动要写成猜测，这里是既成事实。对有伴侣的人等于断言出现了第三者，后面又接一条蛇，更重。",
+   "fix": "改成「也许是一个让你动心的提议……」，不把「人」写成已经发生。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "朋友分成了两拨，你两边都去，话却只敢说一半",
+   "why": "把用户朋友间的分裂写成了事实，community 应留余地。",
+   "fix": "改成「也许你常在两拨人之间……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "多半有人等你一起吃饭",
+   "why": "独居或刚失去家人的人读来会刺痛，也等于替用户假设了家里有人；另外「商量着来，你的意见算数」与 up.self「有人和你商量，也听得进你的不同意见」重复。",
+   "fix": "改写让人安心的条件（说话不用绕弯、可以自己拿主意），不写有人等。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "原本说好的事忽然有人变了主意",
+   "why": "开头是断言，「也可能变的是你」只是换了个责任人，并没有留余地。",
+   "fix": "开头加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没有多少算计就点了头",
+   "why": "整段用断言讲一件具体的往事，没有余地，用户未必有这样的开头。",
+   "fix": "加「也许」，写成底子上的状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个总在迁就，一个没有察觉",
+   "why": "断言了另一个人当时没察觉，也没有余地。",
+   "fix": "只写「你」这一侧的状态，或加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "身边有你信得过的人",
+   "why": "断言用户身边有这样的人，孤立无援时抽到会落空。",
+   "fix": "改成「若有一个信得过的人」，或写用户自己能坦诚的本事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "谁垫了钱，谁出了力",
+   "why": "和 up.resources「谁出多少，先说清楚会更舒服」讲的是同一件事，正逆位区别不大。",
+   "fix": "正位去掉分账一句，只写愿意共用、共享。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许能找回原本属于你的节奏",
+   "why": "up.body 结尾「别忘了自己几点就该困了」已是「别跟丢自己的作息」，两段结论相同。",
+   "fix": "正位去掉末句的提醒，或逆位只写悬着事时的疲累。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "things may feel unsettled until it's said",
+   "why": "it 没有所指，中文是「说清楚之前」。",
+   "fix": "改成 until the two of you have talked it through 之类。",
+   "resolution": "fixed"
+  }
+ ]
+}

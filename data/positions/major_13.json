@@ -1,0 +1,311 @@
+{
+ "card": "major_13",
+ "up": {
+  "message": {
+   "zh": "有一套办事的老法子，比如什么都先记在纸上再誊一遍，也许已经不合用了，只是手还照着来。留意自己提起它时，语气是不是已经像在说从前。",
+   "en": "Some working method, such as writing everything on paper and then copying it out, may no longer suit, though your hands still follow it. Notice whether you already talk about it as if it belonged to the past."
+  },
+  "past": {
+   "zh": "那也许是一个阶段结束之后的日子，不太好受，少了些熟悉的角色和安排，你可能还在慢慢适应。留下来的还看得见，像散在地上的红花瓣，不必急着扫。",
+   "en": "Those may have been the days after a chapter closed: not easy, with some familiar roles and routines gone, and you may still be getting used to it. What remains is visible, like the red petals scattered on the ground, and needn't be swept up in a hurry."
+  },
+  "present": {
+   "zh": "旧的一段已经结束，下一段才露出一点边，你正站在中间。地上那顶金冠，捡不捡都可以晚一点再说。",
+   "en": "One chapter has closed, the next is only just beginning to show, and you're standing in between. The gold crown is there on the ground, and whether to pick it up can wait."
+  },
+  "future": {
+   "zh": "一些早就不合用的老规矩可能会退场，一开始也许不太习惯。换成什么样子，眼下还看不出来，可能要等季节换过一轮才有点眉目。",
+   "en": "Some old rules that no longer suit may fall away, and it could feel strange at first. What takes their place can't be seen yet, and it may take a turn of the seasons before it has a shape."
+  },
+  "obstacle": {
+   "zh": "变化太彻底，你一时找不到可以照旧的部分。手边每件事都得重新想一遍，光是决定从哪里下手，就已经耗掉不少力气。",
+   "en": "The change is so thorough that you can't find any part to carry on as before. Everything has to be thought through again, and simply deciding where to begin takes a good deal out of you."
+  },
+  "advice": {
+   "zh": "挑一件你一直照旧在做、其实早就不合适的小事，这个星期换个做法：换条路回家，或者换一天大扫除。只动这一件，别的照旧。",
+   "en": "Choose one small thing you've gone on doing the old way though it stopped suiting you long ago, and do it differently this week: another route home, another day for the big clean. Change just that one."
+  },
+  "support": {
+   "zh": "你肯承认有些事已经和从前不一样了，这比听上去难得。黑旗上那朵白玫瑰，你也认得出来：哪些变了、哪些还在，看得清，眼前先顾什么就好排一些。",
+   "en": "You're able to admit that some things aren't as they were, which is rarer than it sounds. You can also make out the white rose on the black banner: seeing what is still here makes it easier to know what to look after first."
+  },
+  "hidden": {
+   "zh": "有些东西也许留了下来，只是还没被你认出来：一种切菜的手法，一个出门前看天的习惯，可能早就长在你身上了。往后的日子里，说不定哪天又露一下面。",
+   "en": "Some things may have stayed without your recognising them yet. A way of chopping vegetables, a habit of checking the sky before going out: they could have grown into you long ago, and might show themselves now and then in the days to come."
+  },
+  "conscious": {
+   "zh": "要换的是哪几处，你说得出来：哪套流程太旧，哪个习惯早就不顺手。你没打算一次换完，先把眼前这一步做得像样，别的一样一样来。",
+   "en": "You can name the parts you want changed: a routine that's out of date, a habit that stopped suiting you. You don't mean to do it all at once; the step in front of you comes first, and the rest one by one."
+  },
+  "self": {
+   "zh": "你正在脱下一个穿了很久的角色，新的还不合身。照旧的称呼叫你，你会答应，只是心里慢了一拍；这段时间，你想先空着，不急着补上什么。",
+   "en": "You're taking off a role you've worn for a long time, and the new one doesn't fit yet. You still answer to the old name, a beat late. For now you'd like to leave the space empty, with no hurry to fill it."
+  },
+  "other": {
+   "zh": "在你看来，对方和你当初认识的样子不太一样了，有些旧习惯、旧说法已经不见了。你还在适应，有时仍拿从前的印象去认人。",
+   "en": "In your eyes, this person is no longer quite who you first knew; certain old habits and phrases have gone. You're still adjusting, and at times you still go by the earlier picture."
+  },
+  "bond": {
+   "zh": "你可能觉得，你们之间有一种旧的相处方式走到头了，比如谁总让步、谁总拿主意。结束的是这个老样子，往后怎么相处，两个人都愿意的话，可以重新商量。",
+   "en": "You may feel that an old way of being together has run out between you, such as who always gives in and who always decides. That pattern is what's ending; how you go on from here can be talked over afresh, if you both want to."
+  },
+  "environment": {
+   "zh": "熟悉的地方也许正在更换：一块招牌摘了，一个常打交道的人调走了。别人好像很快就习惯了，你慢一点也没什么，先把新挂上来的那块认熟就好。",
+   "en": "Familiar places may be changing over: a sign taken down, someone you often dealt with moved to another post. Others seem to adjust quickly; it's fine to take longer, and to start by getting used to the new sign."
+  },
+  "hopes": {
+   "zh": "你怕变化一来，好的部分也跟着一起被换掉。你盼的其实也是变化：累人的老一套能改一改，珍惜的还留得住。",
+   "en": "You're afraid that when change comes, the good parts will be swept out with the rest. Change is also what you hope for: that the wearying old ways can be altered, and what you cherish can still be kept."
+  },
+  "option": {
+   "zh": "和旧日子之间，可能会有一条比较清楚的线。头一阵子，你也许还会顺手去拿已经不在那里的东西，想起来了，再把手收回来。",
+   "en": "There may be a fairly clear line between you and the old days. At first you might still reach out of habit for something that's no longer there, then remember, and draw your hand back."
+  },
+  "factor": {
+   "zh": "想一想，哪一部分是无论怎么选都已经回不去的。把它从比较里拿掉，剩下的才是你真正在权衡的东西。",
+   "en": "Work out which part can't go back to what it was, whichever way you choose. Take that out of the comparison, and what's left is what you're really weighing."
+  },
+  "gain": {
+   "zh": "有些早就没人在意的排场，也许可以省掉了。省下来的时间和力气，说不定会慢慢长出一样从前顾不上的东西，比如一门你一直想学的手艺。",
+   "en": "Some formalities that nobody has cared about for years might be dropped. The time and strength you save could slowly grow into something you never got round to, such as a craft you've always wanted to learn."
+  },
+  "cost": {
+   "zh": "有些熟悉的东西可能没法原样留着，其中几样还带着感情。舍不得是自然的，也许会舍不得很久，而且往往是在最平常的时候想起来。",
+   "en": "Some familiar things might not stay as they are, a few of them dear to you. Missing them is natural and could last a good while, and it often comes at the most ordinary moments."
+  },
+  "common": {
+   "zh": "你们共有的，也许是一起经过的变化：计划改过，有些事从头来过，也见过彼此手忙脚乱的样子。说起这些，两个人大概都接得上话。",
+   "en": "What you share may be change you've been through together: plans altered, things begun again, each of you seen at your most flustered. When it comes up, you can probably both pick up the story."
+  },
+  "conflict": {
+   "zh": "旧的做法已经不用了，只是谁也没有正式说过。钥匙还挂在老地方，规矩也没人改口，碰到这些小处就要顿一下：照从前的来，还是照现在的来。",
+   "en": "The old way is no longer in use, though nobody has said so outright. The keys still hang in the same place and the rules were never reworded, so small things make you both stop: do we go by then, or by now."
+  },
+  "communication": {
+   "zh": "重要的话说得短一点，少绕弯子。有什么变了，就直说变了，别用「再看看」含糊过去；语气可以软，意思要让人听得明白。",
+   "en": "Keep the important words short and direct. If something has changed, say that it has, without hiding behind “let's see.” The tone can be gentle as long as the meaning is clear."
+  },
+  "body": {
+   "zh": "旧的作息和现在的日子不太合拍了，熬夜、硬撑也不再划算。这段时间宜多睡，日程空一点，让身体慢慢换到新的步调。",
+   "en": "Your old hours don't quite match your days any more, and staying up or pushing through isn't worth what it costs. Extra sleep and an emptier schedule suit this stretch, while your body settles into a new rhythm."
+  },
+  "mind": {
+   "zh": "脑子里在慢慢清点：哪些要好好留着，哪些不必再照旧。有时想的是以后怎么过，有时停在一样东西上很久，两样都算在清点里。",
+   "en": "In your head you're slowly taking inventory: what to keep with care, what no longer has to be done the old way. Sometimes you think about how to live from here, sometimes you stay a long while on one thing; both belong to the counting."
+  },
+  "spirit": {
+   "zh": "你看重的东西，也许和从前不太一样了。热闹和头衔不太能打动你，反倒是把一件小事从头到尾做好，让你觉得踏实。",
+   "en": "What matters to you may not be quite what it was. Bustle and titles don't move you much; what feels solid is doing one small thing well from start to finish."
+  },
+  "persona": {
+   "zh": "别人先看到的是你的利落，说换就换，一点不拖。走近了才发现细处另有讲究，像画里那件黑斗篷绣着金玫瑰；你开始一件事，也是先把小地方打点好。",
+   "en": "People notice first how briskly you make a change. Up close they find the detail, like the gold roses embroidered on the black cloak in the card, and when you begin something you see to the small parts first."
+  },
+  "shadow": {
+   "zh": "你也许照常做事，照常说笑，不想让人看见自己其实还舍不得。舍不得不用藏，平常的日子里容得下它，也可以说给人听。",
+   "en": "You may be working and joking as usual so that no one sees how hard it still is to part with something. That reluctance needn't be hidden; ordinary days have room for it, and you can tell someone about it too."
+  },
+  "whole": {
+   "zh": "画里满园红玫瑰，右边也开着一丛白的。你能很快换一副样子，也会对着一只旧杯子舍不得半天，这两样长在同一个园子里，都是你。",
+   "en": "The garden in the card is full of red roses, and a white bush blooms on the right. You can change your ways quickly, and you can also linger over one old cup; both grow in the same garden, and both are you."
+  },
+  "origin": {
+   "zh": "这件事也许是从一次结束开始的。前一个阶段过去了，有些习惯和想法用不上了，新的就在那块空地上一点点搭起来，所以底子里新旧都有。",
+   "en": "This may have started from an ending. An earlier stage was over, some habits and ideas were no longer of use, and new ones went up bit by bit on the cleared ground, so there's both old and new in its foundations."
+  },
+  "disturbance": {
+   "zh": "也许是一样你以为不会动的安排变了，比如一个固定的碰头时间，或者一条大家一直照着走的规矩。它一变，周围的事都得重新找位置。",
+   "en": "An arrangement you thought was fixed may have changed, such as a regular meeting time or a rule everyone had always gone by. With that altered, everything around it has to find a new place."
+  },
+  "gravity": {
+   "zh": "拉着你的，是一点想换个样子的心思。它不吵也不催，只是点菜时手指会停在从没吃过的那一行，路过理发店也要多看两眼。",
+   "en": "What draws you is a wish to do things differently. It's neither loud nor pushy; only, your finger stops at the dish you've never ordered, and you look twice when you pass the hairdresser's."
+  },
+  "resources": {
+   "zh": "东西的价值在你这里也许正在重新排序。有些从前觉得要紧的，现在看着平常；有些不起眼的小物件，反而想好好留着。",
+   "en": "The worth of things may be reordering itself for you. Some that once seemed important now look ordinary, while a few small, plain objects are the ones you want to keep safe."
+  },
+  "roots": {
+   "zh": "家的样子可能正在改：家具挪了位置，窗帘换了颜色，一时还有点不顺手。在哪里可以安心放下包，也许要花些时间重新认一认。",
+   "en": "What home looks like may be shifting: the furniture has moved, the curtains are a new colour, and it all takes some getting used to. Relearning where it feels right to put down your bag may take a while."
+  },
+  "joy": {
+   "zh": "眼下让你来劲的，是看着一样东西变成另一样：旧稿子拆开重写，衬衫改成布包，毛衣拆了织围巾。成品像不像样不要紧，动手的那会儿最开心。",
+   "en": "What delights you now is watching one thing turn into another: an old draft taken apart and rewritten, a shirt made into a bag, a jumper unravelled for a scarf. The result hardly matters; the making is the best of it."
+  },
+  "daily": {
+   "zh": "手边的活儿里，有些步骤也许正在换代：旧表格停用了，新的还没人用顺。手忙脚乱几天很平常，卡在哪一步，就先问一声。",
+   "en": "Some steps in your everyday work may be changing over: the old form has been withdrawn, and nobody is at ease with the new one yet. A few clumsy days are quite normal; where you get stuck, just ask."
+  },
+  "shared": {
+   "zh": "跟人走得近，自己也会被改掉一点：口味，说话的腔调，过周末的办法。你正经历的也许就是这样的变化，有些只属于自己的，慢慢愿意拿出来一起用。",
+   "en": "Being close to someone alters you a little: your tastes, your turns of phrase, how you spend a weekend. That may be the change you're going through, as a few things that were yours alone become ones you're glad to share."
+  },
+  "horizons": {
+   "zh": "你想知道一样东西变了样以后，哪一部分还算是它自己：改过道的河，换了好几代人的老城，译成别种语言的诗。这问题适合慢慢读，也适合走着想。",
+   "en": "You'd like to know which part of a thing is still itself after it changes: a river that shifted its course, an old city many generations on, a poem in translation. It's a question for slow reading and long walks."
+  },
+  "calling": {
+   "zh": "你想成为的样子正在成形，只是还没有现成的名字。别人问起你是做什么的，你答到一半可能会停一下，觉得原来那个说法只说对了一部分。",
+   "en": "The person you want to become is taking shape but has no ready name yet. When someone asks what you do, you may pause halfway through the answer, feeling that the usual words cover only part of it."
+  },
+  "community": {
+   "zh": "圈子也许正在换样子，若有朋友渐渐淡了，未必是谁做错了什么。对还常来往的人，哪怕只有一位，你可能会想让对方认识现在的你：新迷上的歌，新学会的一道菜。",
+   "en": "Your circle may be changing shape, and if some friendships have thinned, it needn't be anyone's fault. With whoever you still see, even just one person, you might want them to know you as you are now: the song you're hooked on, the dish you've just learned."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "留意哪些事是靠惯性撑着的：一个不再打开的订阅，一个早就安静下来的群。它们单看占不了多少地方，加起来就不小了。",
+   "en": "Notice what you're keeping up out of sheer habit: a subscription you never open, a group chat that went quiet long ago. Each takes up little room, but together they add up."
+  },
+  "past": {
+   "zh": "有一阵子，事情也许停在半路：没有人说结束，也没有人往下走，日子就这样过惯了。那种悬着的平静，可能最近才开始一点点松动。",
+   "en": "For a while things may have rested halfway: nobody called them over, nobody took them further, and that became the usual way. The suspended calm might only lately have begun to loosen."
+  },
+  "present": {
+   "zh": "周围已经变了样，你还照老样子过着日子，因为照旧至少熟悉。一边记着旧的，一边应付新的，你可能比看上去累得多。",
+   "en": "Things around you have changed, and you still live your days the old way, because the old way is at least familiar. Remembering the old while dealing with the new may be tiring you more than it shows."
+  },
+  "future": {
+   "zh": "旧的样子可能还会留一阵：照老时间响起的闹钟，照老习惯多走的那段路。哪一样先停、哪一样再留一留，也许会由着日子一点点分出来，不必一次做完。",
+   "en": "The old ways may stay on for a time: the alarm still set to its old hour, the extra stretch you walk out of habit. Which of them stops first and which stays longer might sort itself out day by day, and it needn't all be done at once."
+  },
+  "obstacle": {
+   "zh": "别人说该往前走了，却没有人告诉你先收哪一样。旧东西都还在原处，每动一件，都像要把那件事重新决定一次。",
+   "en": "People say it's time to move on, but nobody tells you which thing to put away first. Everything is still where it was, and each time you touch something, it feels like having to decide the whole matter over again."
+  },
+  "advice": {
+   "zh": "从旧安排里拆下一样顺手的，放进现在的日子里接着用：一个做法、一本笔记或一件工具都行。剩下的先留在原处，哪天想动了再动。",
+   "en": "Take one handy part out of the old arrangement and go on using it in your days as they are now: a method, a notebook, a tool. The rest can stay where it is until you feel like touching it."
+  },
+  "support": {
+   "zh": "画里的园子荒了，玫瑰仍开得很满。守了这么久的旧东西里，也有还能用的：老朋友、老手艺、一套做惯了的办法，眼下都可以拿来搭把手。",
+   "en": "The garden in the card is in ruins, and the roses are still in full bloom. Among the old things you've held on to, some can lend a hand now: a longtime friendship, a practised skill, a method you know by heart."
+  },
+  "hidden": {
+   "zh": "也许你怕的是，那一段过去之后，不知道自己是谁。那顶金冠已经落在地上，你可能还时不时低头去看它一眼。",
+   "en": "Perhaps what frightens you is not knowing who you are now that a certain time is behind you. The gold crown is already on the ground, and you may still be glancing down at it now and then."
+  },
+  "conscious": {
+   "zh": "你的说法一直很明确：再等等，还不到时候。你想保住的是安稳，这句话说过好几遍，每一遍都是认真的。",
+   "en": "Your line has been consistent: wait a little, the time isn't right. Stability is what you're trying to keep, and however many times you've said it, you've meant it each time."
+  },
+  "self": {
+   "zh": "你一半想换个过法，一半还想照旧，像画里满月和太阳同在天上。两半都是你。也许你想要的，是暂时不用表决，让它们先一起待着。",
+   "en": "Half of you wants a change and half wants things as they were, like the full moon and the sun sharing the sky in this card. Both halves are you. Perhaps what you want is no vote for the time being, just room for the two side by side."
+  },
+  "other": {
+   "zh": "说起以前，对方话很多；说起往后，就短了。在你看来，这个人像守着一间不愿重新摆放的屋子，你进去坐，总怕碰动了什么。",
+   "en": "On the past, this person has plenty to say; on what comes next, very little. To you, it's as if they were keeping a room just as it was, and when you sit down in it you're afraid of moving something."
+  },
+  "bond": {
+   "zh": "在你看来，你们像坐在一辆停着的车里，没有人下车，也没有人发动。安静久了，也就分不清是在休息，还是在等谁先开口。",
+   "en": "As you see it, the two of you are like people sitting in a parked car: nobody gets out and nobody starts the engine. After a long quiet it's hard to tell whether you're resting or waiting for someone to speak first."
+  },
+  "environment": {
+   "zh": "你想动一动，四周的摆设却都照老样子放着，连别人跟你打招呼的方式也没变。这份熟悉很省心，也让新的东西一时找不到地方搁。",
+   "en": "You'd like to shift something, but everything around you stands where it always did, down to the way people greet you. The familiarity saves you trouble, and leaves nowhere to put anything new just yet."
+  },
+  "hopes": {
+   "zh": "你停在那道爬满玫瑰的拱门前，不进也不退。从前是你最想回去的地方，也最让你犹豫，因为它可能早就不是记忆里的样子。",
+   "en": "You linger at the rose-covered arch, neither going in nor turning away. The way things were is what you long for most and what gives you most pause, since it may no longer match your memory."
+  },
+  "option": {
+   "zh": "走这边，你可能暂时不用动那些旧的，心里会安稳一些。只是悬着的那部分多半还跟着你，过些时候，说不定又要重新想一遍。",
+   "en": "This way you might not have to disturb the old things for now, and that could feel steadier. The unsettled part would likely come along with you, though, and you may find yourself thinking it all through again later."
+  },
+  "factor": {
+   "zh": "你舍不得的那一部分，可以当成一个正经的条件摆出来，不用藏在别的理由后面。说得出舍不得什么，其余的才好各归各位。",
+   "en": "The part you can't bear to give up can be set out as a proper condition, without hiding behind other reasons. Once you can say what it is, the rest can more easily find their places."
+  },
+  "gain": {
+   "zh": "熟门熟路也是一种便利。走这边，你可能省下从头适应的力气，把它用在眼前还行得通的事情上，日子也许会平稳一阵。",
+   "en": "Knowing your way around is a convenience of its own. Here you might be spared the effort of starting over and could put it into what still works. Things could stay fairly steady for a time."
+  },
+  "cost": {
+   "zh": "花费一开始可能看不出来。为了让旧安排还转得动，这周多跑一趟，下周多解释一句，等你想换的时候，手里剩下的力气也许不多了。",
+   "en": "The expense may not show at first. Keeping an old arrangement going takes an extra errand this week, another explanation the next, and by the time you want a change you might have little strength to spare."
+  },
+  "common": {
+   "zh": "你们也许守着同一份旧回忆，也守着几样年年照办的安排。它们让你们觉得亲，也让人不太好开口，说有些地方已经不合适了。",
+   "en": "You may share the same old memories, along with a few things you do the same way every year. They make you feel close, and they also make it awkward to say that some parts no longer fit."
+  },
+  "conflict": {
+   "zh": "旧账总是跟着新话题一起出来。明明在商量周末去哪，说着说着就回到了很久以前那一次，谁也没真正把它说完。",
+   "en": "Old scores keep arriving with new subjects. You begin with plans for the weekend and end up back at that time long ago, which neither of you has ever quite finished discussing."
+  },
+  "communication": {
+   "zh": "同一番话讲到第三遍，就不必再加大音量了。换个问法试试，或者干脆说一句「这件事先讲到这里」，给它一个结尾，别的话题才进得来。",
+   "en": "By the third time you've made the same speech, more volume won't help. Try asking it another way, or simply say “let's leave this one here”; once it has an ending, there's room for other subjects."
+  },
+  "body": {
+   "zh": "你的身体还照着旧日程在走，钟点一到就醒，哪怕已经用不着；明明累了，又觉得还没到歇的时候。换一个步调，对它来说是件大事，得容它慢一点。",
+   "en": "Your body still runs on the old timetable, waking at the set hour even when there's no need, and feeling it's too early to rest when it's plainly tired. Changing pace is a big thing for it, and it needs to be allowed to be slow."
+  },
+  "mind": {
+   "zh": "脑子里还按从前的样子排日子：几点出门，东西放在哪边，想到一半才记起已经不一样了。习惯总比事情走得慢，这不算你糊涂。",
+   "en": "Your mind still arranges life the old way, what time to leave the house, which side things are kept on, and halfway through you remember it's different now. Habits always lag behind events; it doesn't mean you're muddled."
+  },
+  "spirit": {
+   "zh": "有些小讲究你一直守着，比如某一天一定要吃某样东西，原先的意思也许淡了。真要丢开，心里又会空一块，看来它托着的比你以为的多。",
+   "en": "You keep up certain small customs, such as a dish that must be eaten on a particular day, though their first meaning may have faded. Dropping them would leave a gap, so they seem to hold up more than you'd thought."
+  },
+  "persona": {
+   "zh": "你在人前还是从前那副样子，同样的说法，同样的笑话。真要开始什么新事情，你也总要先声明一句「其实没什么变化」。",
+   "en": "In public you keep up the person you used to be, with the same lines and the same jokes. When you do start something new, you tend to announce first that nothing has really changed."
+  },
+  "shadow": {
+   "zh": "旧的那套做法，别人一提要改，你的脸也许就先绷起来。护得这么紧，可能是因为它身上有你最像样的一段日子。",
+   "en": "When someone suggests changing the old way of doing things, your face may tighten before you've said a word. Perhaps you guard it so closely because some of your best days are in it."
+  },
+  "whole": {
+   "zh": "你像一间正在搬的屋子，有的箱子封好了，有的还敞着，灯也没拆。这算不上狼狈，人本来就是一边住一边搬的。",
+   "en": "You're like a house in the middle of a move: some boxes taped, some still open, the lamps still up. There's nothing shameful in it. People have always lived and packed at the same time."
+  },
+  "origin": {
+   "zh": "事情的底子，也许是一套曾经很管用的老办法。它撑住过不少日子，所以后来走了样，也没人想过要换，只是一层层往上加。",
+   "en": "At the bottom of this there may be an old method that once worked very well. It carried a good many days, so when it went out of shape nobody thought of replacing it; they only added layers on top."
+  },
+  "disturbance": {
+   "zh": "也许是一处小小的变动，一则改了时间的通知，或者一条忽然取消的老路线。日子照样在过，只是从那以后，心里没那么踏实了。",
+   "en": "It may have been some small alteration, a notice of new opening hours or an old bus route suddenly dropped. Life has gone on as before since then, only it doesn't feel quite so settled."
+  },
+  "gravity": {
+   "zh": "你想把日子重新排一排，日历上的旧安排却还一格一格照着走：老时间，老位置，老一套说法。它们没有拦你，只是每一样都先把明天占好了。",
+   "en": "You'd like to rearrange your days, yet the old arrangements still march across your calendar: the usual time, the usual seat, the usual lines. None of them is blocking your way; each has simply booked tomorrow in advance."
+  },
+  "resources": {
+   "zh": "柜子里、账单上，都有几样为过去的自己留着的东西。丢了可惜，留着又费钱费地方。你看重的，可能是它们代表的那段日子。",
+   "en": "In the cupboard and on the bills there are a few things kept for a former you. They'd be a pity to lose, and they cost money and space to keep. What you value may be the time they stand for."
+  },
+  "roots": {
+   "zh": "让你安心的，也许是几条从没改过的老规矩：几点开饭，哪天打扫，东西买哪个牌子。它们让住处有了样子，偶尔也让你觉得有点紧。",
+   "en": "What settles you may be a few house rules that have never changed: when to eat, which day to clean, which brand to buy. They give a home its shape, and now and then they feel a little tight."
+  },
+  "joy": {
+   "zh": "你还在重复同一种玩法，因为它曾经让你很快乐。现在玩过之后多半只觉得「还行」，新鲜感也许在你一直没去试的那一样里。",
+   "en": "You keep going back to one kind of fun because it once made you very happy. These days it mostly leaves you thinking “fine.” The freshness may be in the thing you've been putting off trying."
+  },
+  "daily": {
+   "zh": "一天的工作照着旧模板往下填，做得完，也没留下什么印象。有个早就想改的步骤，每次都因为「先赶完这批」留到了下回。",
+   "en": "The working day gets filled in on an old template; it's finished, and leaves no impression. There's one step you've long meant to change, and each time “after this batch” pushes it to the next round."
+  },
+  "shared": {
+   "zh": "有些一起用过的旧东西还摆在原处，你也没想好怎么办。不必今天就收，它连着的是哪一段日子，也许放一阵，心里自然会分得出来。",
+   "en": "Some old things you once used together may still be where they were, and you haven't decided what to do. They needn't be put away now; given a while, you may be able to tell which part of the past they belong to."
+  },
+  "horizons": {
+   "zh": "你向往的远方也许总带点旧：断了半截的石柱，爬满玫瑰的老墙，让人想知道它从前什么样。不妨也打听一下，那附近现在有什么好吃的。",
+   "en": "The faraway places you long for may all be a little old: broken columns, walls grown over with roses, the kind that make you wonder what they once were. You could also ask what's good to eat round there now."
+  },
+  "calling": {
+   "zh": "你还在为一个从前定下的目标努力，像举着画里那面破了边的旗，白玫瑰还看得清，要不要接着举却说不准。放不下的，可能是当初向人宣布过的那句话。",
+   "en": "You're still working towards a goal you set long ago, as if holding up the tattered banner in the card: the white rose is clear, but whether to go on carrying it isn't. What's hard to drop may be the fact that you once announced it to people."
+  },
+  "community": {
+   "zh": "老朋友聚在一起时，聊的也许总是从前那几件事。你喜欢这群人，又觉得自己在里面只能当旧的那个你，近况就很少提起。",
+   "en": "When old friends get together, the talk may always come back to the same few stories. You're fond of them, yet you feel you can only be your former self there, so your present life rarely comes up."
+  }
+ }
+}

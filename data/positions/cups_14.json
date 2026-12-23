@@ -1,0 +1,311 @@
+{
+ "card": "cups_14",
+ "up": {
+  "message": {
+   "zh": "周围的声音越来越大时，你的反倒低了下来。在那几秒停顿里多待一会儿，常有别人没听见的东西。",
+   "en": "As the voices around you rise, yours drops. Stay in that short pause a little longer; there's often something in it the others haven't heard."
+  },
+  "past": {
+   "zh": "沉得住气，也许不是天生的。你大概经过几回大风浪，头一回也慌，后来才慢慢摸清浪头怎么来、怎么过，手里的杯子该怎么端。",
+   "en": "Your calm may not have been something you were born with. You probably came through a few rough seas, frightened the first time, and only slowly learned how waves arrive and pass, and how to hold a cup through them."
+  },
+  "present": {
+   "zh": "周围并不平静，你像画里坐在浪中的国王，还坐得住，哪怕心里也起着浪。旁人看你没有乱，可能跟着定了些，不过你不必时时都这么稳。",
+   "en": "Things around you aren't calm, and you're still in your seat like the king among the waves, even if there are waves inside you too. Seeing you steady, people nearby may feel steadier, though you needn't be that steady all the time."
+  },
+  "future": {
+   "zh": "照现在的步子，心里的起伏也许会慢慢平下来，事情也显出轻重。你可能会更拿得准，什么时候该开口，什么时候等一等就好。",
+   "en": "At this pace the ups and downs inside may gradually settle, and it could become clearer what matters and what doesn't. You might get surer of when to speak and when waiting is enough."
+  },
+  "obstacle": {
+   "zh": "你稳得太像没事，旁人也就当你真的没事。该有人搭把手的时候，可能没人想到要过来，你也没有开口，担子就一直停在你这里。",
+   "en": "You're so steady that people assume you're fine. When a hand would help, it may not occur to anyone to offer, and you don't ask, so the load simply stays with you."
+  },
+  "advice": {
+   "zh": "收到让你上火的消息，先不回，去倒杯水，走回来再读一遍。回的时候只写事实和你的请求，别的留到见面谈。",
+   "en": "When a message makes your temper rise, don't answer yet; go and pour a glass of water, then read it again. When you do reply, give only the facts and your request, and save the rest for when you meet."
+  },
+  "support": {
+   "zh": "风浪里那张石座是稳的，你心里也有这么一处坐得住的地方。事情再急，先回到那里坐一会儿，说出口的话就不容易后悔。",
+   "en": "The stone seat holds steady among the waves, and you have somewhere inside that's just as firm. However urgent things are, go back and sit there a moment, and you're less likely to regret what you say."
+  },
+  "hidden": {
+   "zh": "平静底下，也许有件事比你承认的更牵动你。它可能像画里左下角跃起的那条银鱼，你只瞥见一眼，还没认出那是高兴还是难过。",
+   "en": "Beneath the calm, something may be moving you more than you admit. It could be like the silver fish leaping at the lower left of the card: you caught only a glimpse, and can't yet tell whether it was gladness or sorrow."
+  },
+  "conscious": {
+   "zh": "局面要稳住，每个人都有话说，也都有台阶下，这是你在使劲的方向。为了它，自己的风头让出去一些也行。",
+   "en": "You're working to keep things steady, with a say for everyone and a graceful way out for each. If that costs you some of the spotlight, you don't mind."
+  },
+  "self": {
+   "zh": "你对自己要求不低：可以难过，不可以失态。你需要一个不必拿主意的地方，连晚饭吃什么都由别人定，你坐着等就好。",
+   "en": "You hold yourself to a high standard: being sad is allowed, losing composure isn't. You need somewhere you don't have to decide anything, where even dinner is someone else's choice and you just sit and wait."
+  },
+  "other": {
+   "zh": "你看到的对方沉稳、宽厚，再大的事也讲得慢条斯理。你觉得可以放心把难题摊开，同时也会好奇，这个人什么时候才肯示弱。",
+   "en": "The person you see is composed and generous, talking unhurriedly about even serious matters. You feel safe laying out a problem, and you also wonder when they'd ever let themselves look weak."
+  },
+  "bond": {
+   "zh": "在你看来，你们意见不同的时候多半还能把话讲完，这在很多关系里并不常见。安稳若是两边轮着让出来的，才稳得久；这一点，你心里大概也在留意。",
+   "en": "As you see it, the two of you can usually disagree and still finish the conversation, which isn't common. Steadiness lasts when both sides take turns giving way, and that's something you're probably keeping an eye on."
+  },
+  "environment": {
+   "zh": "你周围正有些动荡，各说各的理，但也许有一两个头脑清醒的人。听听他们怎么讲同一件事，乱成一团的说法里，可能就理得出一个先后。",
+   "en": "There's some turbulence around you, with everyone arguing their own case, but one or two people may be keeping a cool head. Listen to how they tell it, and some order might come out of the tangle."
+  },
+  "hopes": {
+   "zh": "大家慌的时候看你一眼，就定了下来，你喜欢自己有这个用处。没跟人提过的是，有些晚上你也想慌一回，换别人来当那个不动声色的人。",
+   "en": "When people panic, one look at you settles them, and you like being good for that. What you haven't mentioned is that some nights you'd like to panic too, and let someone else be the calm one."
+  },
+  "option": {
+   "zh": "两头的人可能都把话说给你听，你点点头，先不表态。屋里吵起来的时候，你也许是声音最低的那个，回到家才慢慢想自己是怎么看的。",
+   "en": "Both parties might tell you their side while you nod and hold your opinion. When the room gets loud, yours may be the lowest voice in it, and only at home would you work out what you think."
+  },
+  "factor": {
+   "zh": "风浪大的日子里，你还能不能好好说话、好好吃饭，是个很实在的条件。要靠天天绷着才待得住的地方，和松着也能待的地方，算法不同。",
+   "en": "Whether you could still speak kindly and eat properly on the rough days is a very practical condition. A place you can only stay in by bracing yourself has to be reckoned differently from one where you can relax."
+  },
+  "gain": {
+   "zh": "听见难听的话，心里动了，嘴上还留着余地，你也许会发现自己做得到。桌上有人吵起来时，可能就有目光转向你，等一句公道话。",
+   "en": "Hearing something harsh, feeling it, and still leaving room in what you say: you might find you can do it. When a quarrel breaks out at the table, a few eyes could turn to you for a fair word."
+  },
+  "cost": {
+   "zh": "坐在中间的人，两边的话都得听，自己的话反而最后说。你可能要放弃痛快发一次火的自由，也少有人想起来问你站在哪边。",
+   "en": "Whoever sits in the middle hears both sides and speaks last. You may have to give up the freedom of a good outburst, and few people think to ask where you stand."
+  },
+  "common": {
+   "zh": "你们都不爱当着外人给对方难堪，有话回头再说。看重的事也相近：答应了就算数，别人讲话时先听完。",
+   "en": "Neither of you likes to embarrass the other in front of people; it can wait until later. You care about similar things too: a promise counts, and whoever is speaking gets heard to the end."
+  },
+  "conflict": {
+   "zh": "一个越急，一个越平静，于是急的更急了。一方觉得冷静才能解决问题，一方觉得这么冷静就是没放在心上，争的原是同一件事。",
+   "en": "The more worked up one gets, the calmer the other becomes, which makes it worse. One thinks calm solves problems, the other takes calm for not caring, and both are arguing about the same thing."
+  },
+  "communication": {
+   "zh": "语速放慢，先承认对方有情绪，再谈办法：「这事是让人窝火，咱们一件件看。」有了前半句，后半句才有人听得进去。",
+   "en": "Slow down, acknowledge the feeling, then move to solutions: “Yes, this is infuriating; let's take it piece by piece.” The second half only gets heard because of the first."
+  },
+  "body": {
+   "zh": "再乱的日子，你也想守住几个固定的点：几时吃饭，几时关灯。呼吸是你最好用的节拍器，忙乱时把它放慢几拍，手脚也跟着稳下来。",
+   "en": "However messy the day, you like to hold on to a few fixed points: when to eat, when to turn out the light. Breathing is your best metronome: slow it a few beats in a rush, and your hands steady too."
+  },
+  "mind": {
+   "zh": "你想事情习惯先找最难的那一处，再往回排步骤，不太被一时的消息带偏。担心也有，只是你把它们编了号，一个一个过。",
+   "en": "You think by finding the hardest part first and then working back through the steps, not easily thrown off by the latest news. You have worries too; you've simply numbered them and go through them in turn."
+  },
+  "spirit": {
+   "zh": "你敬重那种历经风浪还待人温和的人，也想活成那样。一件事做得体面，没伤着谁，对你来说就是很大的安慰。",
+   "en": "You respect people who've weathered a lot and stayed kind, and you'd like to live that way. Handling something decently, with nobody hurt, is a great comfort to you."
+  },
+  "persona": {
+   "zh": "你走进来，屋里的声音会低一点。人们看到的是稳重、好商量，开始做事前你先把各方听一遍，开场白往往很短。",
+   "en": "When you come in, the room gets a little quieter. People see someone steady and reasonable; before starting anything you hear everyone out, and your opening words are usually brief."
+  },
+  "shadow": {
+   "zh": "你可能很会逗人笑，只是觉得和自己的身份不搭，就一直没拿出来。偶尔漏了一句，满桌人都愣住，你自己先咳嗽了一声。",
+   "en": "You may be very funny and have decided it doesn't suit your position. Now and then a line slips out, the whole table freezes, and you're the first to clear your throat."
+  },
+  "whole": {
+   "zh": "熟人大概都见过你破功的样子：笑到拍桌子，或者看一部老片子看红了眼。沉得住气的是你，绷不住的也是你，两样放在一起，才像你本人。",
+   "en": "People who know you well have probably seen you lose your composure: slapping the table with laughter, or teary over an old film. The one who keeps calm is you and so is the one who can't, and it takes both to look like you."
+  },
+  "origin": {
+   "zh": "底子里也许是一份信任：有人觉得你靠得住，或者你自己觉得这件事担得起。后来若有波折，撑着它的，多半也还是这份信任。",
+   "en": "At the bottom there may be trust: someone thought you reliable, or you felt you could carry this yourself. If there have been twists since, that trust is probably still what holds it up."
+  },
+  "disturbance": {
+   "zh": "一阵别人的情绪冲到了你面前，可能是一场争吵，或者一通很急的电话。你手上的事停在半路，得先想想怎么回应，才接得下去。",
+   "en": "Someone else's emotion has broken in on you, perhaps a quarrel, perhaps an urgent call. What you were doing has stopped halfway, and you have to work out how to respond before you can pick it up again."
+  },
+  "gravity": {
+   "zh": "别人一乱，你就往中间站。没有谁安排过，只是大家习惯了往你这边看，看得久了，你常常要等散了场，才想起自己原本要往哪里去。",
+   "en": "When others are in a flap, you move to the middle. Nobody arranged it; they've simply got used to looking your way, and often it's only after everyone has gone that you remember where you were headed."
+  },
+  "resources": {
+   "zh": "钱和东西，你看重的是它们能不能让人过得安稳。真正宝贝的是信誉：手头宽的时候说到做到，手头紧的时候，肯把难处照实讲出来，也算守信。",
+   "en": "With money and things, what matters to you is whether they let people live steadily. What you really treasure is your word: doing as you said when there's plenty, and when things are tight, saying so honestly, which counts as keeping it too."
+  },
+  "roots": {
+   "zh": "家里若有风浪，你多半是坐得住的那个，别人吵完了，会到你旁边来待一会儿。你自己想靠一靠的时候，最好也有个去处，哪怕只是一通电话。",
+   "en": "If there's rough weather at home, you're probably the one who stays seated, and when the quarrel is over people come and sit by you. When you'd like to lean, it's good to have somewhere too, even if only a phone call."
+  },
+  "joy": {
+   "zh": "你玩起来不张扬，喜欢的东西都很耐久：下一盘慢棋，钓半天鱼，陪喜欢的人做顿饭。偶尔笑得收不住，反倒是你最有光彩的时候。",
+   "en": "Your fun is quiet and long-lasting: a slow game of chess, half a day's fishing, cooking with someone you like. Now and then you can't stop laughing, and that's when you shine most."
+  },
+  "daily": {
+   "zh": "一天里的突发状况，你处理得不慌不忙：先看哪件真急，再看哪件只是声音大。旁边的人慌了，看你还在慢慢喝水，也就跟着坐了回去。",
+   "en": "You deal with the day's surprises unhurriedly, checking which is truly urgent and which is merely loud. When the others start to panic, they see you still sipping your water and sit back down."
+  },
+  "shared": {
+   "zh": "两个人的坏心情撞在一起时，你多半想先稳住，等两边都静下来再谈。能这样谈，前提是谁也不用怕谁；有了这个底，意见不合也许就没那么让人发怵。",
+   "en": "When two bad moods collide, you tend to steady yourself first and talk once both sides are quiet. That only works where neither has to be afraid of the other; given that much, disagreeing may feel less daunting."
+  },
+  "horizons": {
+   "zh": "历史、小说、传记，你都当成航海日志来读：别人在风浪里怎么掌舵，哪一回差点翻了船。读得多了，遇到大事，你心里比较有数。",
+   "en": "You read history, novels and biographies like ships' logs: how others steered in rough weather, and which time they nearly went over. After enough of them, you have a better sense of things when something big comes up."
+  },
+  "calling": {
+   "zh": "你想要的位置，是出事时别人会先想到的那个。慌乱时稳得住，有功劳时分给大家，这些事没什么声响，名声就是这样一次次攒下来的。",
+   "en": "You'd like to be the one people think of first when something goes wrong. That kind of name makes little noise; it builds each time you keep your head and share the credit."
+  },
+  "community": {
+   "zh": "你话可能不多，有时说上一句，大家会停下来听。至于往后，你也许不求风平浪静，只盼有浪的时候，自己和身边的人都还坐得稳。",
+   "en": "You may not say much, and sometimes when you do, people stop to listen. As for the years ahead, you might not ask for calm water, only that you and those near you can keep your seats when it's rough."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "最近杯子也许放得响了一点，回话也短了半句，你自己未必听见。压下去的情绪不爱待在原处，手上的动静，有时比嘴先说了实话。",
+   "en": "Lately you may be setting your glass down a little harder and cutting your answers a little shorter, without hearing it yourself. Feelings pressed down don't like to stay put, and your hands sometimes tell the truth before your mouth does."
+  },
+  "past": {
+   "zh": "不动声色，你大概曾经把它当成一样本事，再大的浪都留在水面以下。别人看你总是很稳，来找你拿主意的多，问你累不累的少。",
+   "en": "Showing nothing was probably something you once counted as a skill, keeping even the biggest waves below the surface. You looked steady to people, so many came for your opinion and few asked if you were tired."
+  },
+  "present": {
+   "zh": "表面上一切照常，你说话比平时更客气，也更短。底下的浪其实不小，亲近的人可能已经觉出凉意，只是没跟你提。",
+   "en": "On the surface all is as usual; you're more polite than normal, and briefer. The waves beneath are not small, and those close to you may have felt the chill without mentioning it."
+  },
+  "future": {
+   "zh": "压着的情绪也许会挑个不相干的场合冒出来，比如为一个停车位发火。它也可能慢慢找到小一点的出口，那样，身边的气氛或许会先松下来。",
+   "en": "What's been held down might pick an unrelated moment to come out, such as a row over a parking space. It could also find smaller outlets over time, and then the air around you may be the first thing to ease."
+  },
+  "obstacle": {
+   "zh": "一不安，你就想把事情管得更紧：行程要确认，细节要过目。在别人那里，这可能更像是被盯着；你担心的那件事没说出来，也就没人能替你分担。",
+   "en": "When you're uneasy you tighten control: confirming schedules, checking every detail. To others it may feel more like being watched, and since the worry itself goes unsaid, nobody can share it."
+  },
+  "advice": {
+   "zh": "找个没人的时候，把心里那句最难听的话原样写在纸上，写完撕掉。然后再想，其中哪半句值得好好说给人听。",
+   "en": "When you're alone, write the harshest thing on your mind on paper, word for word, and tear it up. Then consider which half of it deserves to be said properly to someone."
+  },
+  "support": {
+   "zh": "话含在嘴里，就还有改口的机会。这份克制替你争来了一个晚上，够把最气的那一阵让过去；到了明天，挑平静的那句说。",
+   "en": "While the words are still in your mouth, you can change them. That restraint has bought you an evening, long enough for the angriest part to pass; tomorrow, pick the calm version."
+  },
+  "hidden": {
+   "zh": "你以为自己早就不在意了，也许只是很久没去碰。画里海浪拍着王座的底座，座上的人神色平静；你可能也把那阵声响听惯了。",
+   "en": "You believe you stopped caring long ago; perhaps you just haven't touched it for a while. In the card the waves beat at the throne's base beneath a calm face, and you too may have grown used to the sound."
+  },
+  "conscious": {
+   "zh": "你想当那个可靠的人，答应的事不走样，场面上不让谁难堪。为此你愿意少说话、多做事，也知道这样一来，离人是远了些。",
+   "en": "You want to be the reliable one: promises kept to the letter, nobody embarrassed in public. For that you're willing to talk less and do more, and you know it puts some distance between you and others."
+  },
+  "self": {
+   "zh": "你觉得自己一旦松口就会收不住，所以连小小的不满也先关起来。你怕的也许是一次倒完；一次只讲一句，讲完照旧往下走，这样的分量你受得住。",
+   "en": "You suspect that once you start you won't be able to stop, so even small grievances are locked away. Perhaps what scares you is pouring it all out; one sentence at a time, with things carrying on afterwards, is an amount you can manage."
+  },
+  "other": {
+   "zh": "碰上不高兴的事，对方的话会收得很短，门轻轻带上，你看到的就到这里为止。在你心里，这比吵一架更难应付，因为不知道该敲门，还是该等。",
+   "en": "When something's wrong, this person's words get very short and the door closes softly, and that's as far as you see. To you it's harder to deal with than a quarrel, since you don't know whether to knock or to wait."
+  },
+  "bond": {
+   "zh": "你们相处得很客气，客气到有点像同事。争吵是没有了，聊到要紧处也停了，那片安静里，至少有你这边没说的几句话。",
+   "en": "You treat each other politely, almost like colleagues. The arguments have stopped, and so has any talk that gets near what matters; in that silence there are at least a few things you haven't said."
+  },
+  "environment": {
+   "zh": "你待的地方不太欢迎情绪，大家习惯说「先把事办了」。在这样的空气里，你学着不露声色，回到家一时也松不下来。",
+   "en": "The place you're in doesn't welcome feelings; the usual line is “let's just get it done.” In that air you've learned to show nothing, and it takes a while to relax once you're home."
+  },
+  "hopes": {
+   "zh": "你怕有人敲开这层平静，看见里面一团乱。可每次有人敲到一半走开，你又有点失望，原来自己也在门后等着。",
+   "en": "You're afraid someone might knock through the calm and see the mess inside. Yet each time someone stops halfway and leaves, you're a little disappointed; it turns out you were waiting behind the door."
+  },
+  "option": {
+   "zh": "人前体面，门一关才松下来，这样的日子可能会持续一阵。有人问你怎么样，你多半答「还行」，答得太快，连自己都差点信了。",
+   "en": "For a while you might be composed in company and only loosen once the door is shut. Asked how you are, you'd likely say “fine,” so quickly that you almost believe it yourself."
+  },
+  "factor": {
+   "zh": "冷静有两种，一种是想透了，一种是先把感觉关掉了。你手上的这份属于哪种，会影响这个决定过几个月看起来的样子。",
+   "en": "There are two kinds of calm: having thought it through, and having switched the feeling off for now. Which one yours is affects how this decision may look a few months on."
+  },
+  "gain": {
+   "zh": "搅在一起的心事，也许能一根一根分开来看：这是气，这是累，这是舍不得。分清楚以后，那句话可能比当场喊出来的更准。",
+   "en": "Feelings that have become tangled might be pulled apart one at a time: this is anger, this is tiredness, this is not wanting to let go. After that, the words could be more accurate than anything shouted on the spot."
+  },
+  "cost": {
+   "zh": "问你「还好吗」的人，可能会慢慢变少，因为每次听到的都是「挺好」。咽下去的那些委屈没有别的去处，也许就一直压在原来的地方。",
+   "en": "Fewer people may ask whether you're all right, since the answer is always “fine.” The hurts you swallow have nowhere else to go, and might simply stay where they were pressed down."
+  },
+  "common": {
+   "zh": "你们都擅长把场面撑住，也都看重体面，外人看着稳稳当当。遇上事，两个人大概都会先把该做的做完，这份可靠是你们共有的。",
+   "en": "You're both good at holding things together, and both care about doing it with dignity; from outside it looks solid. When something comes up, you probably each see to what needs doing first, and that reliability is something you share."
+  },
+  "conflict": {
+   "zh": "一句「随你」，一扇轻轻带上的门，你们的争执常在这里停住。被留在外面的觉得挨了罚，走开的觉得只是想冷静，两头都没说清。",
+   "en": "“Do as you like,” then a door quietly closed: that's where your disputes tend to stop. The one outside feels punished, the one who left only wanted to cool off, and neither says so."
+  },
+  "communication": {
+   "zh": "需要静一静的时候，把时间也说出来：「现在讲不清楚，晚饭后再谈。」有了钟点，沉默就不容易被听成拒绝。",
+   "en": "When you need quiet, say for how long: “I can't put this clearly right now; let's talk after dinner.” With a time attached, silence is less likely to be heard as rejection."
+  },
+  "body": {
+   "zh": "你很少喊累，别人问起来，总是一句「还行」。咽下去的那些并没有走远，多半都存在后背上，要到没人的时候，才肯稍微弯一弯。",
+   "en": "You seldom say you're tired; when people ask, it's always “I'm fine.” What you swallow doesn't go far. Most of it is stored in your back, which only bends a little once nobody is around."
+  },
+  "mind": {
+   "zh": "你把感受翻译成了分析，条理清楚，结论也对，唯独漏了一行「这件事让人难过」。所以想了很多遍，还是不踏实。",
+   "en": "You've translated the feeling into analysis: well ordered, correctly concluded, and missing one line, “this is sad.” That's why, after many rounds of thinking, it still doesn't settle."
+  },
+  "spirit": {
+   "zh": "你把意义放在尽责上，事情办妥了，就算对得起自己。责任填得满日程，填不满想被触动的那一小块，那里也许缺一首歌，或者一场痛快的哭。",
+   "en": "You find meaning in duty, and a job well handled lets you feel square with yourself. Duty can fill the schedule but not the small part of you that wants to be moved; what's missing there may be a song, or a good cry."
+  },
+  "persona": {
+   "zh": "周全的礼数成了你的一堵矮墙，别人看得见你，够不着你。收到邀请，你回得又快又得体，去不去，却要拖到最后一天才说。",
+   "en": "Good manners have become your low wall: people can see you but not reach you. You answer invitations promptly and gracefully, and leave whether you're coming until the last day."
+  },
+  "shadow": {
+   "zh": "你有时把规矩当成国王手里那根金杖，让人别靠得太近。外面的事管得这么紧，可能是因为心里有一处管不住，又不知道该跟谁说。",
+   "en": "Sometimes you hold your rules like the king's gold sceptre, to keep people at arm's length. Things may be managed so tightly outside because something inside won't be managed, and you don't know whom to tell."
+  },
+  "whole": {
+   "zh": "压着浪的你，和浪本身，都在等另一边先让步。画里乌云开着一道缝，阳光斜斜照下来；你也可以只开那么一点，不用整片天都放晴。",
+   "en": "The you who holds down the waves and the waves themselves are each waiting for the other to yield. In the card, sunlight slants through a gap in the clouds; you can open just that much without clearing the whole sky."
+  },
+  "origin": {
+   "zh": "也许从开头起，就有一条没明说的约定：不谈心情，只谈事情。它让许多事办得很顺，也让该说的话，一直没找到合适的日子。",
+   "en": "From the beginning there may have been an unspoken agreement to talk about the business and never about the feelings. It made a lot of things run smoothly, and it also meant that what needed saying never found its day."
+  },
+  "disturbance": {
+   "zh": "也许是一次没忍住：声音忽然高了，或者话说得比想的重。在场的人愣了一下，你也是，原来那份平静里早已攒了东西。",
+   "en": "Perhaps it was a slip: your voice suddenly rose, or the words came out harder than you meant. Everyone froze for a second, you included; something had been piling up inside that calm."
+  },
+  "gravity": {
+   "zh": "你被拉向能掌控的地方：表格、流程、一个人就能办妥的事。那里没有谁会忽然哭起来，也没有谁会忽然抱住你。",
+   "en": "You're drawn to what can be controlled: spreadsheets, procedures, jobs one person can finish. Nobody there suddenly bursts into tears, and nobody suddenly hugs you either."
+  },
+  "resources": {
+   "zh": "心里没底时，你会把账算得格外细，话也收得格外紧。数字理得清是你的本事，只是真正放不下的那样东西，可能不在账本上。",
+   "en": "When you feel unsure, you count every penny and guard every word. Keeping figures straight is a real skill of yours, though the thing you can't put down may not be in the accounts."
+  },
+  "roots": {
+   "zh": "在可以放松的地方，你也许还端着，问起来只说「都安排好了」。换身旧衣服，做点不用动脑子的活儿，擦擦杯子、浇浇花，肩膀可能先松下来。",
+   "en": "Even where you could relax, you may keep up the front and say it's all arranged. Put on old clothes and do something that takes no thought, drying cups or watering plants, and your shoulders might loosen first."
+  },
+  "joy": {
+   "zh": "你玩的时候也留着一半心思看场面，笑得有分寸，夸喜欢的人也像在写评语。找件没法做得体面的事，比如打水仗，让自己湿透一回。",
+   "en": "Even at play you keep half an eye on the room, laugh in moderation, and compliment the person you like as if writing an appraisal. Find something that can't be done with dignity, a water fight for instance, and get soaked."
+  },
+  "daily": {
+   "zh": "越忙，你可能越不说话，午饭也对着屏幕吃完。一周里挑两顿离开屏幕去吃，碰上人就聊两句菜咸不咸，没碰上就听听周围的动静，日子也许会少一点硬邦邦。",
+   "en": "The busier you are, the less you may say, finishing lunch in front of a screen. Pick two meals a week to eat away from it: talk about the salt if you run into someone, listen to the room if you don't, and the days might feel less stiff."
+  },
+  "shared": {
+   "zh": "共有的事都归你安排，账目清楚，日程妥当，旁人可能连插手的地方都找不到。亲近需要一点乱，试着让出一件，按对方的办法来，哪怕没那么周全。",
+   "en": "You arrange everything you share, with clear accounts and a tidy calendar, and others may find nowhere to lend a hand. Closeness needs a little mess; try handing one thing over and doing it their way, even if it's less thorough."
+  },
+  "horizons": {
+   "zh": "你的信念越来越像一套结论，问题少了，答案很齐。去一个规矩不一样的地方待几天，或者读一本你多半不同意的书，答案松动一点，眼界也许就宽一点。",
+   "en": "Your beliefs have come to resemble a set of conclusions, few questions and all the answers. Spend a few days somewhere with different rules, or read a book you'll probably disagree with; looser answers might mean a wider view."
+  },
+  "calling": {
+   "zh": "你守着一个从不出错的形象，守得久了，连请教别人都觉得丢分。想走得更远，也许得让人看见你还在学、还没想好的样子。",
+   "en": "You've guarded the image of someone who never slips, so long that even asking for advice seems to cost you points. Going further may mean letting people see you learning and undecided."
+  },
+  "community": {
+   "zh": "你在朋友中间有时像个旁听的，知道每个人的近况，自己的那份只说「老样子」。下回轮到你时，多讲两句，哪怕是件烦心事。",
+   "en": "Among friends you're sometimes more of a listener than a member, up to date on everyone while your own news is “same as ever.” Next time it's your turn, say a sentence or two more, even about something annoying."
+  }
+ }
+}

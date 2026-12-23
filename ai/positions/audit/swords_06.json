@@ -1,0 +1,306 @@
+{
+ "card": "swords_06",
+ "read": 76,
+ "verdict": "画面引用准确，人物数量、剑、城堡和瀑布都对；余地大体留足。最大的问题是意象单一：正位过半段落离不开船、水、岸，逆位离不开行李；另有两组成对角色撞意思，逆位阴影对正难过的人不够体贴。",
+ "issues": [
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你也许有点舍不得那份难受，因为它熟悉，还能解释很多事",
+   "why": "正在丧亲、失恋的人读到，像在说难过是自己不肯放、还拿来当理由。有「也许」，但意思本身会伤人；「那份难受」前面也没有交代。",
+   "fix": "换一个不碰痛苦的侧面，例如嘴上说往前、心里希望有人留自己。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "还有和你同船的人",
+   "why": "正位 38 段里有 21 段用船、篙、水、岸（message、past、present、future、advice、support、conscious、self、bond、hopes、factor、gain、conflict、communication、spirit、whole、origin、gravity、shared、horizons、calling）；撑篙一项就有 future、support、self、spirit、whole、shared 六次，超过同一意象三次的上限。",
+   "fix": "带画面的留四五段，其余直接写过渡期的具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们带着同一批旧行李",
+   "why": "逆位行李、包袱、箱子出现在 future、environment、hopes、gain、common、shadow、origin、roots、shared 九段，advice 的「正背着的事」、cost 的「重的东西」也是同一个比喻。",
+   "fix": "行李留三段，「想走走不了」和「走得不甘心」改用别的具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可每到一处，你想的还是原来那几个问题",
+   "why": "「换了地方，老问题还在」反复出现：present、future、bond、conflict、factor、hopes、origin、horizons、persona，超过八段。",
+   "fix": "horizons、factor 或 hopes 中换掉两三处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "旧事本身却一直没翻开",
+   "why": "和 rev.bond「同样的争执换了地方又来一遍……旧的那一页，一直没有一起读完」同一情形、同一结论，连翻页的比喻都一样。",
+   "fix": "bond 留旧争执重演，conflict 换成走不走、谁拖着谁之类的摩擦。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "学会了在沉默的时候不多追问",
+   "why": "和 up.bond「一起经过一段不好走的水路，话少，步子倒还合得上」几乎一样：共渡难处、话少、方向合得上。共同基础和关系分不开；「你们一起走过」也断言了往事。",
+   "fix": "common 写两人共有的习惯或在意的事，不再写共渡难关，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你给人的感觉安静、可靠",
+   "why": "正位十来段都写话少、安静：message、self、other 话不多、bond 话少、environment 未必多说什么、option 来得很安静、common 沉默、conflict 安静得有点僵、persona、whole 不想说话、community 话不必多。",
+   "fix": "留四五段，其余换别的特征。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "先让人知道你要往哪儿去，为什么走，可以等对方问了再讲",
+   "why": "这个位置在「灵魂共鸣」里问两个人的话可以怎么说，在十二宫里问说话、学习和近处往来。这句默认用户正要离开，放进关系牌阵会读成教人怎么通知对方自己要走。",
+   "fix": "改成过渡期通用的说法，如先说眼下需要什么、一次少说一点，不预设要走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "撑船的是你，裹着斗篷坐在船里、不想说话的也是你",
+   "why": "和 rev.whole「说要重新开始的是你，把旧东西一直留着的也是你」句式完全相同，正是写作说明点名别扎堆的骨架；swords_05 正位也是这一句式。",
+   "fix": "正逆位至少改掉一段的骨架，另从一个动作或场面写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你和原来的圈子渐渐远了，没有闹翻，只是方向不同",
+   "why": "community 要求按猜测写，这里把疏远朋友及其原因都写成事实。",
+   "fix": "加「也许」，不写原因。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "在新圈子里你常坐在边上，聊天时总拿原来那群朋友作比较",
+   "why": "同上，断言用户进了新圈子、融不进去，没有余地。",
+   "fix": "加「也许」「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那时没有周全的计划",
+   "why": "整段断言用户当初的想法和准备情况，没有「也许」；rev.origin 就留了余地。",
+   "fix": "加一处「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "眼看要离开了，事情又起了变化",
+   "why": "disturbance 要求按猜测写，这段从头到尾是已发生的事，并默认用户正要离开。",
+   "fix": "加「也许」，不预设离开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "离得远一点之后，从前缠成一团的事，也许能看出个头绪来",
+   "why": "和 up.horizons「走远一点再看，也许就松动了」是同一个意思。",
+   "fix": "其中一处换角度。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "走得不甘心，留着也不甘心",
+   "why": "和 rev.mind「走了怕后悔，留下又不甘心」同意同词。",
+   "fix": "calling 只留「介绍自己仍用从前那句话」这层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "话头又绕回原来那个地方",
+   "why": "和 rev.other「说起新的打算总要拐回旧事」同一个情形，自己和对方写成了一样；「熟一点的人可能会发现」也在替别人下判断。",
+   "fix": "other 或 persona 换一个表现。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "有几件担心可以不用再每天检查一遍",
+   "why": "「几件担心」「检查担心」搭配不当。",
+   "fix": "改成「有几件担心的事，不必每天再看一遍」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你的身体正从紧绷里慢慢往外挪",
+   "why": "「身体从紧绷里往外挪」不像中文，英文 easing its way out of tension 反而自然。",
+   "fix": "直接写身体正慢慢松下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a bit heavy in the shoulders",
+   "why": "容易读成形容体型（肩膀厚），中文是背影显得沉重。",
+   "fix": "改成 with something weighed down about the way they walk 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You always feel slightly short of enough to leave",
+   "why": "short of enough 别扭，要读两遍。",
+   "fix": "改成 You never feel you have quite enough to leave。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你的快乐正在慢慢回来",
+   "why": "替用户宣布快乐在回来，正在丧亲、失恋的人读来像被催着好转。",
+   "fix": "改成「让你高兴的事，也许和从前不太一样了」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "好在停留得越来越短",
+   "why": "暗示想起从前的次数该越来越少，对正在怀念的人不体贴；整理行李也默认用户要搬走。",
+   "fix": "去掉评价，只写念头来了又走。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "问题原来在自己身上",
+   "why": "刚失恋的人读到容易当成怪自己。",
+   "fix": "改成怕到了那边还是老样子。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "船系在岸边没解开",
+   "why": "画里的船在水上走着，这句借了船的意象却是另一幅样子；也是对过去的断言。",
+   "fix": "去掉船，加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意那些已经安静下来的事",
+   "why": "启示一律以「留意」开头，见 common_swords_04.md 第 4 条；逆位同。",
+   "fix": "正逆位都换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你可能没察觉",
+   "why": "「你还没发觉」是各牌 present 第二句的通用骨架。",
+   "fix": "直接写眼前的样子。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许换了住处，也许换了差事",
+   "why": "扰动「也许……也许……」骨架，见 common_swords_04.md 第 2 条。",
+   "fix": "只留一个「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不太愿意承认",
+   "why": "写作说明点名别扎堆的开头；「一场该谈的话被你绕了过去」对丧亲的人也像在说没好好告别。",
+   "fix": "换开头，写碰上难事先想走开。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "后来反复遇到的麻烦，可能那时就已经在行李里了",
+   "why": "起源收在「后来的麻烦从这来」，见 common_swords_04.md 第 3 条。",
+   "fix": "写走和留两个念头并排的起点。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

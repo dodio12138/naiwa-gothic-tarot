@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_13",
+ "name": {
+  "zh": "星币王后",
+  "en": "QUEEN OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "滋养",
+   "务实",
+   "温暖富足"
+  ],
+  "en": [
+   "Nurturing",
+   "Practicality",
+   "Warm abundance"
+  ]
+ },
+ "upright": {
+  "zh": "坐在玫瑰花园里的王座上，温柔地捧着一枚星币，脚边一只小白兔。务实又温暖，把生活照顾得井井有条。",
+  "en": "On a throne in a rose garden, tenderly cradling a coin, a little white rabbit at her feet. Practical and warm, she keeps life well tended."
+ },
+ "reversed": {
+  "zh": "过度操劳、只顾照顾别人，或者被物质和琐事淹没。",
+  "en": "Overworked, caring for everyone but yourself, or buried in chores and things."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给自己做一顿好吃的。",
+   "en": "Cook yourself something good."
+  },
+  "reversed": {
+   "zh": "把照顾分一点给自己。",
+   "en": "Save some of that care for yourself."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "温暖体贴、会照顾人的伴侣，日子过得踏实温馨。",
+   "work": "兼顾工作与家庭，理财有方，事业稳中有升。"
+  },
+  "reversed": {
+   "love": "照顾别人照顾到忘了自己。",
+   "work": "被家务和琐事拖累，或者过分看重物质。"
+  }
+ },
+ "picture": {
+  "zh": "阳光明亮的玫瑰花园里，戴红宝石小金冠、披苔绿天鹅绒斗篷的奶蛙坐在雕着山羊头和葡萄果实的石王座上，双手把一枚大金星币竖着抱在胸腹前，直视前方；左下一只小白兔仰望着，右下一篮水果，背后是红玫瑰花拱和远处的哥特拱廊废墟和雾中林木山坡。",
+  "en": "In a sunlit rose garden, Naiwa in a small ruby-set gold crown and moss-green velvet cape sits on a stone throne carved with goat heads, grapes and fruit, holding a large gold pentacle upright against its chest and belly with both hands and looking straight ahead; a small white rabbit gazes up from the lower left, a fruit basket sits at lower right, with a red rose arbor overhead and gothic arcade ruins and hazy wooded hills in the distance."
+ },
+ "symbols_zh": [
+  "奶蛙双手把一枚大金星币竖抱在胸腹前，币面刻着五角星和卷叶纹",
+  "奶蛙眼睛直视前方，没有低头看星币",
+  "一顶镶红宝石的小金冠",
+  "苔绿色天鹅绒斗篷，金线藤叶刺绣，肩头两枚红宝石扣",
+  "石王座椅背两角各雕一个盘角山羊头，羊头下挂着带叶的红苹果和紫葡萄（有颜色，像真果实），扶手正面雕着石葡萄和藤叶，椅背中间是尖拱镂空",
+  "王座上方和两侧是开满红玫瑰的花拱，夹杂几朵黑玫瑰",
+  "一只白色小兔坐在王座台阶旁的花草里，抬头望向奶蛙",
+  "一只藤篮装着苹果、青葡萄、无花果和切开的石榴",
+  "地上开满白色雏菊和红色小花，前景有红玫瑰和黑玫瑰",
+  "右侧远处是尖拱拱廊的哥特废墟和柏树，蓝天",
+  "废墟后面是雾气里的林木山坡，坡顶有一座方形石塔"
+ ],
+ "light": {
+  "zh": [
+   "温暖",
+   "务实"
+  ],
+  "en": [
+   "Warmth",
+   "Practicality"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "过度操劳",
+   "被琐事淹没"
+  ],
+  "en": [
+   "Overwork",
+   "Buried in chores"
+  ]
+ },
+ "states": {
+  "lack": "顾不上自己和身边人的生活，吃饭睡觉、家里琐事都草草应付，日子过得很粗糙。",
+  "balance": "把吃穿住行打理得井井有条，照顾身边的人，也记得照顾自己，温暖但不委屈自己。",
+  "excess": "什么都揽过来照顾，别人的事比自己的还上心，忙得停不下来，累了也不好意思说。",
+  "blocked": "想好好照顾家人和自己，可钱、时间或身体不允许，心里有那份温暖，手上却腾不出来。"
+ }
+}

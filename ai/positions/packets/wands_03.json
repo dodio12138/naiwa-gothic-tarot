@@ -1,0 +1,89 @@
+{
+ "id": "wands_03",
+ "name": {
+  "zh": "权杖三",
+  "en": "THREE OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "扩展",
+   "等待回报",
+   "远航"
+  ],
+  "en": [
+   "Expansion",
+   "Awaiting results",
+   "Setting sail"
+  ]
+ },
+ "upright": {
+  "zh": "船已经出发，你站在高处看它们远去。之前播下的努力正在向外扩展，耐心等待回音。",
+  "en": "The ships have sailed and you watch them go from high ground. What you set in motion is spreading outward — wait patiently for word back."
+ },
+ "reversed": {
+  "zh": "回报比预期来得慢，或者计划遇到阻滞。别急着撤回，检查一下航线。",
+  "en": "Returns are slower than hoped, or plans hit a snag. Don't recall the ships yet — check the course."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把眼光放远，同时准备好接住回来的消息。",
+   "en": "Look far ahead, and be ready to catch the news when it returns."
+  },
+  "reversed": {
+   "zh": "降低一点预期，但别放弃航线。",
+   "en": "Lower expectations a little, but keep the course."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "异地、跨文化或需要等待的关系，有望慢慢靠近。",
+   "work": "出口、外地合作、长线投资开始有动静。"
+  },
+  "reversed": {
+   "love": "期待落空或对方迟迟没有回应。",
+   "work": "进展延误、合作伙伴掉链子。"
+  }
+ },
+ "picture": {
+  "zh": "夕阳下的海边悬崖上，奶蛙背对观者、侧着头望向右边的大海，海上三艘帆船驶向远方；三根缠藤发芽的权杖插在崖顶地上，一根在它身后左侧，两根在它前方右侧。远处岬角上有一座城堡，左侧是爬满红叶的哥特拱廊废墟。",
+  "en": "On a seaside cliff at sunset, Naiwa stands with its back to the viewer, head turned toward the sea at right where three sailing ships head into the distance; three vine-wrapped sprouting wands are planted in the cliff top, one behind it at left and two ahead of it at right. A castle stands on a distant headland, and red-leaved gothic arcade ruins rise at left."
+ },
+ "symbols_zh": [
+  "奶蛙背对观者站在崖顶，头侧向右，只露出一只眼睛望向海面，看得见的一只手臂（画面右侧）垂在身侧，另一只被身体挡住",
+  "三根缠藤发芽的木权杖插在地上：左侧一根，右前方崖边两根",
+  "长着草和小白花的岩石悬崖，下方是海浪拍打的崖壁",
+  "海上三艘帆船，一艘较大在前，两艘小的在更远处，正驶向远方",
+  "夕阳低悬在海平线上方，海面反射一条金色光带",
+  "远处岬角上的城堡，有圆塔和尖顶",
+  "左侧是爬满红叶藤的哥特尖拱拱廊废墟",
+  "左下角两朵暗红近黑的大玫瑰和红叶",
+  "崖顶草里开着几朵白色小雏菊",
+  "画面顶部垂下红色秋叶"
+ ],
+ "light": {
+  "zh": [
+   "耐心",
+   "格局"
+  ],
+  "en": [
+   "Patience",
+   "A wide view"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "焦躁",
+   "顾远忘近"
+  ],
+  "en": [
+   "Restlessness",
+   "Watching only the horizon"
+  ]
+ },
+ "states": {
+  "lack": "第一份成果拿到手就停住了，不敢把它送得更远，守着岸边那一点不放。",
+  "balance": "该做的已经做完，把船放出去，站在高处留意动静，同时准备好下一步。",
+  "excess": "一下子铺得太开，同时押注好几条航线，每条都顾不过来，还嫌回报来得慢。",
+  "blocked": "船已经出港，风向或市场却不配合，消息迟迟不回，只能站在崖上干等。"
+ }
+}

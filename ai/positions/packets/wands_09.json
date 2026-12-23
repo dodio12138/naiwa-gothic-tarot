@@ -1,0 +1,91 @@
+{
+ "id": "wands_09",
+ "name": {
+  "zh": "权杖九",
+  "en": "NINE OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "韧性",
+   "戒备",
+   "最后坚持"
+  ],
+  "en": [
+   "Resilience",
+   "Vigilance",
+   "Last stand"
+  ]
+ },
+ "upright": {
+  "zh": "你已经受过伤、很累了，但还站着。再撑一下，终点就在前面。",
+  "en": "You're bruised and tired, but still standing. Hold on a little longer — the finish is close."
+ },
+ "reversed": {
+  "zh": "戒备心太重、身心透支，或者终于决定放下防备休息。",
+  "en": "Too guarded, burned out, or finally deciding to lower your defences and rest."
+ },
+ "advice": {
+  "upright": {
+   "zh": "你不需要一个人守着全部栅栏。",
+   "en": "You don't have to guard the whole fence alone."
+  },
+  "reversed": {
+   "zh": "承认累了，请人帮忙。",
+   "en": "Admit you're tired and ask for help."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "曾受过伤，所以很难再敞开心扉。",
+   "work": "项目到了最后冲刺阶段，咬牙撑住。"
+  },
+  "reversed": {
+   "love": "防备心让对方靠不近。",
+   "work": "筋疲力尽，快要撑不住了。"
+  }
+ },
+ "picture": {
+  "zh": "橙金色晚霞下的哥特教堂废墟前，额头贴着纱布、披破旧暗红斗篷的奶蛙站在石板地上，双臂交叠搭在身前一根竖立的权杖顶上；身后左侧八根缠着红布条的发芽权杖等距竖成一排栅栏，前景角落是暗红玫瑰和带刺的荆棘藤。",
+  "en": "Before gothic cathedral ruins under an orange-gold sunset, Naiwa, with gauze on its forehead and a tattered dark red cape, stands on stone paving with both arms folded over the top of an upright wand in front of it; behind it to the left, eight sprouting wands tied with red cloth strips stand evenly spaced like a palisade, with dark red roses and thorny vines in the foreground corners."
+ },
+ "symbols_zh": [
+  "八根带疙瘩的木权杖等距竖成一排栅栏，顶端和杖身长着嫩绿叶；左起前六根缠着几圈破旧红布条。只有左起前三根完整可见，第四到第八根都被奶蛙的斗篷、身体或头挡住一部分，最右两根只露出上段",
+  "一根竖立的权杖撑在奶蛙身前的地上，杖身缠红布条，中段长一小枝叶",
+  "奶蛙站着，双臂交叠搭在权杖顶上，把身体的重量靠在杖上",
+  "奶蛙额头偏画面右侧（它的左额）贴着一块米白色纱布",
+  "眼睛直视观者，嘴是一条平线，表情平静、有点疲惫的沉稳，看不出明显的戒备张望",
+  "暗红色斗篷边缘破烂撕裂，绣着金色藤叶纹，胸前一枚铜色星纹圆扣",
+  "手臂和肚子上有几处浅褐色擦痕污迹",
+  "左侧是爬满红叶的哥特尖拱大窗，右上是尖塔林立的哥特教堂废墟，右侧还有一扇哥特花窗",
+  "红色爬山虎叶子从左上垂下来",
+  "空中飘着细小的金色火星",
+  "脚下是龟裂的石板地，散落着红色花瓣，栅栏在地上投出长影",
+  "左下和右下角开着暗红近黑的玫瑰，缠着带刺的荆棘藤"
+ ],
+ "light": {
+  "zh": [
+   "韧性",
+   "警醒"
+  ],
+  "en": [
+   "Resilience",
+   "Alertness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "过度戒备",
+   "透支"
+  ],
+  "en": [
+   "Over-guardedness",
+   "Running on empty"
+  ]
+ },
+ "states": {
+  "lack": "受过一次伤就不再设防，或者干脆让出这个位置，没力气再守最后一段。",
+  "balance": "记得上次的伤，留着该有的警觉，靠着杖歇一口气，再守住剩下这一程。",
+  "excess": "把每个靠近的人都当成下一次伤害，栅栏越围越密，明明可以休息了也不敢放下。",
+  "blocked": "很想停下来疗伤，却没有人能换班，局面也不让你离开，只好带着伤继续站着。"
+ }
+}

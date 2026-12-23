@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_07",
+ "up": {
+  "message": {
+   "zh": "你花了功夫做的那件东西，可能已经有了一点样子，只是离收成还早。这时候看得出做法顺不顺手，还谈不上收多收少。",
+   "en": "The thing you've been working on may already be taking shape, though harvest is still a way off. What you can tell at this stage is whether your way of doing it suits you; it's too soon to talk about how much."
+  },
+  "past": {
+   "zh": "你也许长久地埋头在同一件活上，看不出多少进展。那时有人来问做到哪了，你大概答不上来，只记得地翻过几遍，水浇过几回。",
+   "en": "You may have kept your head down over one piece of work for a long while with little to show for it. Asked how far along it was, you probably had no answer beyond how often you'd turned the soil and watered it."
+  },
+  "present": {
+   "zh": "你正处在中场：前半截的力气已经花下去，收成还没见着，人拄着锄头站在那里，有点累，也有点拿不准。回头一看，做完的比想的多，没做的也比想的多。",
+   "en": "You're at the halfway point: the first half of the effort is spent, there's no harvest to show yet, and you stand leaning on the hoe, a bit tired and a bit unsure. Looking back, you've done more than you thought, and there's more left to do than you thought, too."
+  },
+  "future": {
+   "zh": "活计若按现在的节奏做下去，也许会慢慢看到一部分成果，像园子里的菜，有的先熟，有的晚些。哪些做法要留、哪些要改，到那时可能更好判断。",
+   "en": "If the work goes on at this pace, some results may gradually show, a few early and others later, like the vegetables in a garden. Which methods to keep and which to change could be easier to judge by then."
+  },
+  "obstacle": {
+   "zh": "进度慢，可能是方法不对，也可能本来就要这么久，两种解释都说得通。你对着那丛灌木看得再仔细，它也不会替你说是哪一种。",
+   "en": "Slow progress may mean the method is wrong, or simply that this is how long it takes, and both explanations hold up. However closely you look at the bush, it won't tell you which one it is."
+  },
+  "advice": {
+   "zh": "到手头那几件事跟前走一圈，像看菜地那样，看清哪一件该搭个架子，哪一件可以先搁着。先只料理一件，别的明天还在那里。",
+   "en": "Walk round the things you have on the go the way you'd walk round a vegetable patch, and see which one wants a stake and which can be left for now. Tend just one of them; the others will keep till tomorrow."
+  },
+  "support": {
+   "zh": "你有耐性，也有已经打好的底子。前面一垄一垄翻过的地还在，哪里土松，哪里容易积水，你心里大致有数。",
+   "en": "You have patience and groundwork already done. The soil you turned, row after row, is still there, and you have a fair idea where it's loose and where water collects."
+  },
+  "hidden": {
+   "zh": "停下来的时候，你可能隐隐有些不安，好像手一闲，就对不起那块地。这份不安不声不响，却也许让你歇也歇不踏实。",
+   "en": "When you stop, you may feel faintly uneasy, as if idle hands were letting the field down. The unease makes no noise, yet it might be what keeps your rest from being restful."
+  },
+  "conscious": {
+   "zh": "你知道这是一件要花长功夫的事，也愿意慢慢做。眼下最想弄明白的，是这套做法合不合用，哪一道工序该调一调。",
+   "en": "You know this is slow work, and you're willing to take your time over it. What you most want to find out now is whether your method fits the job, and which step of it could be adjusted."
+  },
+  "self": {
+   "zh": "你肯下慢功夫，也为此有点骄傲，只是一被问起什么时候能做好，就忽然觉得累。一句「已经做了这么多了」，比一句「加油」更让你松一口气。",
+   "en": "You'll do the slow, unglamorous work, and you're a little proud of it, but being asked when it'll be ready makes you suddenly tired. “Look how much you've done” relieves you more than “keep it up.”"
+  },
+  "other": {
+   "zh": "你看到的对方像在观望，不急着表态，也没有走开。这份安静，你有时读成认真，有时读成犹豫，到底是哪一种，光靠看还看不出来。",
+   "en": "The person you see seems to be watching and waiting, in no rush to declare anything, yet not walking away. Sometimes you read that quiet as care, sometimes as hesitation, and looking alone doesn't tell you which it is."
+  },
+  "bond": {
+   "zh": "你们的关系像一块长到一半的菜地，日常的照料都有，还没到能说「成了」的时候。看看眼下长出来的，也问一句以后怎么打算，两样都算照料。",
+   "en": "What's between you is like a vegetable patch in mid-season: the daily care is there, but it's too early to call it done. Looking at what has come up so far and asking where it's heading both count as tending it."
+  },
+  "environment": {
+   "zh": "周围的节奏偏慢，审批、回信、别人的进度，样样都要等。你这边也许很急，那边的季节没到，催也催不快，这样等着并不轻松。",
+   "en": "The pace around you is slow: approvals, replies, other people's progress all take waiting. You may be pressed on your side, but their season can't be hurried, and waiting like this isn't easy."
+  },
+  "hopes": {
+   "zh": "一件东西快做成的时候，你反而会多看两眼，迟迟不交出去。你等的是做完那一天，怕的也是那一天，往后就没有一句「还在弄」可以挡在前面了。",
+   "en": "When something is nearly finished, you look it over again and put off handing it in. The day it's done is what you've waited for and also what you dread, since after that there's no “still working on it” to stand behind."
+  },
+  "option": {
+   "zh": "每天去看一眼，每天好像都一样，这可能是最常有的感觉。中间的日子长，手边若有点别的事做，也许就不会总想把土扒开看看。",
+   "en": "You look every day and every day seems the same; that may be the commonest feeling here. The time between is long, and with something else to do you might be less tempted to dig up the soil and check."
+  },
+  "factor": {
+   "zh": "值得放上桌面的是它要占的工夫：每个礼拜几个晚上，还是断断续续拖上几季，和你匀得出来的对不对得上。这一点比快慢本身更要紧。",
+   "en": "Put the hours on the table: a few evenings a week, or bits and pieces over several seasons, and whether that fits what you can spare. It matters more than whether the thing goes fast or slow."
+  },
+  "gain": {
+   "zh": "慢慢做出来的成果，也许会像画里挂在枝叶间的星币，底下连着自己的根。来得不快，别人一时也搬不走。",
+   "en": "Something made slowly might turn out like the coins in the card, hanging among the leaves of a bush with roots of its own: a while in coming, and not easily carried off by anyone else."
+  },
+  "cost": {
+   "zh": "「还在弄那个啊」，这句话你可能会听上好几回。晴天去，雨天也去，收成还没影子，也许连你自己都懒得再解释。",
+   "en": "“Still at that old thing, I see,” is a line you may hear more than once. You go out in sun and in rain with no harvest in sight, and eventually you might not feel like explaining any more."
+  },
+  "common": {
+   "zh": "你们也许一起做着一件急不来的事，比如一个计划，或者就是这段相处。隔一阵停下来，聊聊走到哪一步了，可以是两个人共有的节奏。",
+   "en": "You may be working on something together that can't be rushed, a plan perhaps, or simply this bond itself. Stopping now and then to talk over how far it's come can be a rhythm the two of you share."
+  },
+  "conflict": {
+   "zh": "一件合着做的事，隔多久问一次进度，也能让你们拌嘴。问得勤，被说沉不住气；问得少，被说不上心。地里那点进展，还没到能替谁说话的时候。",
+   "en": "Even how often to ask after a shared project can start a squabble. Ask often and you're called impatient, ask seldom and you're called careless, while the patch itself hasn't grown enough to prove anyone right."
+  },
+  "communication": {
+   "zh": "学东西学到半路，最难说清自己进步了没有。隔一阵就讲给同一个人听，那人记得你上回卡在哪里，比你自己盯着看得明白。",
+   "en": "Halfway through learning something, it's hard to say whether you're getting better. Every so often, explain it to the same person; they remember where you were stuck last time and can see the change more clearly than you can."
+  },
+  "body": {
+   "zh": "画里的那双手交叠搭在锄头柄上，靠一会儿也是干活的一部分。你的力气需要这样的中场，忙完一段就坐下，喝口水，晒晒太阳。",
+   "en": "The hands in the card rest folded on the hoe; leaning for a while is part of the work. Your strength needs a halftime like that: finish a stretch, sit down, drink some water, get some sun."
+  },
+  "mind": {
+   "zh": "你在心里排来排去：这几处要剪，那几处先留着，下一季试试别的。计划改了好几版，还没有哪一版让你全放心。",
+   "en": "You keep rearranging it in your head: prune here, leave that for now, try something else next season. The plan has been through several versions, and none has put your mind fully at rest."
+  },
+  "spirit": {
+   "zh": "你信的是慢功夫，有些东西只认时间，不认着急。看一棵苗从两片叶子长到能遮阴，这件事本身就让你觉得踏实。",
+   "en": "You believe in slow work, and that some things answer to time and not to hurry. Watching a seedling go from two leaves to a patch of shade is enough in itself to make you feel settled."
+  },
+  "persona": {
+   "zh": "你给人的样子，有点像画里那顶宽檐草帽：朴素，耐晒，边上毛了也不在意。问起近况，你不报喜也不报忧，其实哪天下过雨，哪片叶子先黄，你都记着。",
+   "en": "You come across a little like the wide straw hat in the picture: plain, fit for any sun, unbothered by a frayed brim. Asked how things are going, you report neither good news nor bad, though you remember which day it rained and which leaf turned first."
+  },
+  "shadow": {
+   "zh": "道理你都懂，也劝过别人别急。可轮到自己动手做点什么，你也许和那些忍不住扒开土看根的人差不多，嘴上说慢慢来，心里催得比谁都紧。",
+   "en": "You know all about patience and have advised others to have some. Yet with something of your own to make, you may be a bit like the gardener who digs up the roots to check, saying “no rush” while hurrying it along harder than anyone."
+  },
+  "whole": {
+   "zh": "园子里不只有那七枚星币，还有番茄、卷心菜和一排胡萝卜。你盯着最要紧的那一件时，别的也一直在长，有的已经能吃了。",
+   "en": "There's more in the garden than seven coins: tomatoes, cabbages, a row of carrots. While you've been watching the one that matters most, everything else has kept coming along too, and some of it is ready to eat."
+  },
+  "origin": {
+   "zh": "最早大概只是一个肯花时间的决定，没有什么把握。底子是一天天照料出来的，所以你习惯了先付出，再等回音。",
+   "en": "At first there was probably only a decision to give it time, without much certainty. The foundation came from day after day of tending, which is why you're used to putting in the work first and waiting for a reply later."
+  },
+  "disturbance": {
+   "zh": "也许是一个念头，打断了埋头干活的日子：手上做出来的，和当初想做的未必是一回事。你停下手，把最早的打算重新翻出来看了一遍。",
+   "en": "Perhaps it was a thought that broke into the days of steady work: what you're making may not be what you set out to make. It made you stop and dig out the original plan for another look."
+  },
+  "gravity": {
+   "zh": "已经花进去的心血在拉着你。每次想换个方向，总会回头看一眼那块地：哪道垄是自己翻的，哪根架子是自己搭的，每一处都太熟了。",
+   "en": "The care you've already put in is what pulls at you. Each time you think of changing direction you glance back at the plot: the rows you turned, the stakes you put up, every inch of it familiar."
+  },
+  "resources": {
+   "zh": "你投进去的多半是时间和心力，一时还换不回东西来。日子得靠手边剩下的过，所以哪样能缓一缓，哪样等不起，你分得很细。",
+   "en": "What you've put in is mostly time and effort, and for now it can't be turned into anything you can use. You have to live on what's left at hand, so you sort carefully between what can be put off and what can't wait."
+  },
+  "roots": {
+   "zh": "安稳的地方，隔一阵也需要重新看看：哪些老习惯还合用，哪些只是一直没动过。画里的旧石墙爬满常春藤，墙上照样留着一道门。",
+   "en": "Even a settled place needs a fresh look now and then: which old habits still fit, and which have simply never been moved. The old stone wall in the card is thick with ivy, and there's still a doorway in it."
+  },
+  "joy": {
+   "zh": "让你高兴的是看着东西一点点成形：面团发起来，毛线织过半，新学的曲子终于连得上。没做完的时候，往往最有意思。",
+   "en": "What delights you is watching things take shape: dough rising, knitting past the halfway mark, a new tune finally holding together. The unfinished stage is often the most fun."
+  },
+  "daily": {
+   "zh": "眼下到了要多看少动的阶段，看得见的活少，跟进和记录的活多。旁人以为你闲着，其实哪一处是从什么时候开始变的，只有你说得出来。",
+   "en": "Things have reached a stage of more looking and less doing, with little to show and plenty to follow up and record. Others may think you're idle, yet you're the only one who can say when each small change began."
+  },
+  "shared": {
+   "zh": "和别人一起做的事，正到了要对一对想法的时候：往下怎么走，各自还能出多少。关系也在这样的商量里慢慢加深。",
+   "en": "Something you're doing together with someone has reached the point of comparing notes: how to go on from here, and how much each of you can still put in. Talks like that slowly deepen the tie as well."
+  },
+  "horizons": {
+   "zh": "书读到一半，路走到一半，正好回头理一理：哪些道理真的用上了，哪些只是记住了。往下学什么，线索可能就在用上的那几样里。",
+   "en": "Halfway through the book or the road is a good place to look back: which ideas have you really used, and which have you only memorised. The clue to what to learn next may lie among the ones you used."
+  },
+  "calling": {
+   "zh": "你想做的是那种过了很久回头看，仍然站得住的事，像画里园子后面那座石塔。眼下作品也许还没定型，你最怕的倒不是慢，是走偏了自己没发现。",
+   "en": "You want to do work that still holds up when you look back much later, like the stone tower beyond the garden in the picture. It may not have found its final shape yet. Slowness worries you less than drifting off course without noticing."
+  },
+  "community": {
+   "zh": "交朋友像种地，有几段来往隔了好几年才看出长势。对以后的愿望，你也许同样不急，先看看地里已经有了什么，再决定添哪一样。",
+   "en": "Friendship is a bit like gardening; some take years before you can see how they're growing. You may be just as unhurried about the future, looking at what's already in the ground before adding anything."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "你最近可能老是停下来查看进度。画里的目光也朝着那丛挂星币的灌木，可数得再勤，也还是那七枚。",
+   "en": "You may have been stopping to check on your progress a lot lately. The eyes in the card are turned towards the bush of coins too, but however often you count them, there are still seven."
+  },
+  "past": {
+   "zh": "你也许着急过一阵，一件事刚上手就想看见成果，看不到就换。那时候谁也说不准该等多久，换来换去，倒把好几样工具都用熟了。",
+   "en": "There may have been a spell when you were in a hurry, wanting results as soon as you'd begun something and switching when none appeared. Nobody could have said then how long to wait, and all that switching did leave you handy with quite a few tools."
+  },
+  "present": {
+   "zh": "力气花了不少，做出来的还只有一点点，你开始怀疑是不是把劲用错了地方。干劲一天比一天薄，像草帽戴上又摘下，半个上午就过去了。",
+   "en": "You've put in plenty of effort with only a little made so far, and you wonder if it's going into the wrong place. Your drive thins a little each day: the straw hat goes on, comes off again, and half the morning is gone."
+  },
+  "future": {
+   "zh": "离做完可能还有一段，这中间你也许会灰心几次，想推倒重来。成果多半不会一齐到，像画里那丛灌木，挂着星币，也还开着小白花。",
+   "en": "The finish may still be some way off, and you might lose heart a few times and want to scrap it and start over. Results seldom arrive together; like the bush in the card, things can bear coins and still be in flower."
+  },
+  "obstacle": {
+   "zh": "一件活，你在硬赶和干脆搁下之间来回摆，哪边都没使上全力。这几天做到半夜，过几天碰都不碰，它就一直半生不熟。",
+   "en": "You swing between forcing your way through a piece of work and dropping it, never putting full weight on either. A few nights of working late, then days of not touching it, and the thing stays half-cooked."
+  },
+  "advice": {
+   "zh": "从正在做或正在学的东西里，挑出最让你灰心的一件，只改其中一处做法，其余照旧，先看两周。一次只动一样，才看得出问题在哪里。",
+   "en": "Among the things you're making or learning, take the one that discourages you most, change just one part of how you do it, leave the rest alone, and watch for two weeks. Moving one piece at a time shows you where the trouble lies."
+  },
+  "support": {
+   "zh": "你的不耐烦也有用处，它会提醒你，哪件事已经磨得太久了。手艺和工具都还在，拿到旁边那一垄，照样用得上。",
+   "en": "Your impatience has its uses: it tells you what has dragged on too long. Your skills and tools are still with you, and they'd serve just as well in the next row along."
+  },
+  "hidden": {
+   "zh": "你对这件活的灰心里，也许掺着一个没说过的期限：到某个时候还没做完，就算输。这条线可能是你随手画的，一直在催你，其实往后挪一挪也行。",
+   "en": "Mixed into your discouragement over this work there may be a deadline you've never mentioned: if it isn't finished by a certain point, you've lost. You might have drawn that line casually, and though it keeps pushing you, it can be moved back."
+  },
+  "conscious": {
+   "zh": "你想看见一点实在的进展，小一点也行：做完的一页，一声回音，一处终于顺手的地方。要是活儿还卡在老地方，你打算试试别的法子。",
+   "en": "You'd like to see some real progress, however small: a finished page, a reply, one part that finally goes smoothly. If the work is still stuck in the same place, you plan to try another way."
+  },
+  "self": {
+   "zh": "做出来的样子和花的力气对不上，你就疑心是自己手艺不行。这时候，一件做完了、摆得出来的小东西，比一堆道理更能让你心里有底。",
+   "en": "When what you've made doesn't match the effort you gave it, you suspect your skill is to blame. At such times one small thing, finished and set where you can see it, steadies you more than any amount of reasoning."
+  },
+  "other": {
+   "zh": "在你看来，对方有些没耐心了，答应的事做一半放一半，话里常带一句「算了」。你听着有点慌，好像说好一起做的事，只剩你还惦记着。",
+   "en": "To you, they seem to be losing patience, leaving promises half done and saying “never mind” a lot. It makes you a little uneasy, as if you were the only one who still had your shared plans in mind."
+  },
+  "bond": {
+   "zh": "你在这段关系里下了不少功夫，回应却稀稀落落，心里开始打鼓。一个人浇水浇久了会累，这份累是真的，不必先替谁找好理由。",
+   "en": "You've put a lot of work into this relationship, and the response has been patchy enough to make you wonder. Watering alone for a long time is tiring. That tiredness is real, and you needn't find anyone an excuse first."
+  },
+  "environment": {
+   "zh": "周围的人都在讲速成，谁几个月就做出了名堂，谁又找到了新路子。听得多了，你那件慢的事就显得格外拿不出手。",
+   "en": "Everyone around you is talking about quick wins: who made it in a few months, who has found a new way in. Hear enough of it, and the slow thing you're making starts to look hardly worth showing."
+  },
+  "hopes": {
+   "zh": "「再不成就换一样」你说过几回，手上那件活却一直没舍得放。换了能轻松些，前面的辛苦也就没了着落，所以那句话，你总是说得特别轻。",
+   "en": "You've said “if it doesn't work this time, I'll try something else” more than once, and still kept hold of the same project. Switching would be easier, and it would also leave all that effort without an ending, so you always say it very quietly."
+  },
+  "option": {
+   "zh": "做了一大堆，抬头一看好像还在原处，钟也走得特别慢。你可能会把清单重排好几遍，排到最后，又觉得还是头一版顺手。",
+   "en": "You might get through a great deal, look up, and seem to be in the same spot, with the clock crawling. You may rearrange the list several times, only to decide that the first version was the handiest."
+  },
+  "factor": {
+   "zh": "做得慢和做错了方向，从外面看是一个样子，都是还交不出东西。手里有没有能分辨这两种的线索，会影响这个决定有多稳。",
+   "en": "Slow work and work in the wrong direction look the same from outside: there's nothing to hand over yet. Whether you have any clues for telling the two apart affects how solid this decision is."
+  },
+  "gain": {
+   "zh": "开了头的活不必件件做到底，腾出来的晚上也许就很值。搁下一件怎么也做不顺的，说不定能空出手，把另一件做得像样。",
+   "en": "Not having to see every project through might be worth a good deal, if only for the free evenings. Setting aside one that won't go right could leave your hands free to do another one well."
+  },
+  "cost": {
+   "zh": "做到一半换掉的活，可能就没有下文了，也没有一样东西能拿给人看。换的次数多了，下一回起头时，劲头也许就没那么足。",
+   "en": "Work you switch away from halfway may simply lead nowhere, with nothing to show people for it. After enough switching, the next beginning might come with a little less zest."
+  },
+  "common": {
+   "zh": "你们忙着的也许是同一件事，舍不得放的一样，着急的也一样。只是平时很少说起，各自都以为，最近只有自己在出力。",
+   "en": "It may be the same thing you're both busy with, with the same reluctance to drop it and the same impatience. You just rarely mention it, so each supposes nobody else has been working at it lately."
+  },
+  "conflict": {
+   "zh": "一件事合着做了这么久，谁都不爱听「换条路」这三个字。它一出口，像是在说前面都白做了，于是话停在那里，各自憋着一口气，朝原来的方向再使劲。",
+   "en": "After working on something together this long, nobody likes to hear “let's try another way.” It sounds as though everything so far was wasted, so the talk stops there, and you each clench your jaw and go on pushing in the old direction."
+  },
+  "communication": {
+   "zh": "着急的时候，问出来的话容易像查岗。先说自己在担心什么，再问进度，人家才知道你要的是安心，不是认错。",
+   "en": "When you're anxious, your questions can sound like an inspection. Say what's worrying you before asking about progress, so people know you're after reassurance and not an apology."
+  },
+  "body": {
+   "zh": "你的力气像晒了一整天的菜叶，有点蔫，该到荫凉里歇一歇了。空出一个什么都不做的下午，别拿它赶工，打个盹也算歇。",
+   "en": "Your strength is like a cabbage leaf after a whole day in the sun, a little limp and due some shade. Clear one afternoon for nothing at all. Don't use it to catch up on work; a nap counts as rest."
+  },
+  "mind": {
+   "zh": "你的脑子跳得很快，刚想好这个方案，又觉得那一个更好。比较得太多，每一个看上去都差了一点，一个晚上就这么过去。",
+   "en": "Your mind jumps quickly: no sooner have you settled on one plan than another one looks better. After so much comparing, each of them looks slightly off, and there goes the evening."
+  },
+  "spirit": {
+   "zh": "你爱拿收成来衡量日子，收成平平，就疑心这段日子也平平。可傍晚鞋上的泥，手上洗不掉的土腥味，也是认真过了一天的凭据。",
+   "en": "You measure your days by the harvest, and when it's modest you suspect the days were too. Yet the mud on your shoes at dusk and the smell of soil that won't wash off are also proof of a day lived in earnest."
+  },
+  "persona": {
+   "zh": "在别人看来，你可能是个开头特别热情的人，说起新计划，声音都会高一点。只是近来再谈到它，你会先补一句「还没什么成绩」。",
+   "en": "Others may see you as someone who starts with great enthusiasm, your voice rising a little when you describe a new plan. Lately, though, when it comes up again, you're quick to add “nothing to show yet.”"
+  },
+  "shadow": {
+   "zh": "你可能早就不喜欢其中几件事了，还在做，是怕人说你没有长性。真要给个说法时，你提的也许是时机不对，没提那句「不喜欢」。",
+   "en": "You may have stopped liking some of these things a while ago, and keep on for fear of being told you never stick at anything. Asked for a reason, you might mention bad timing and leave out “I don't like it.”"
+  },
+  "whole": {
+   "zh": "着急的你和有耐心的你，一直在抢同一把锄头。一个怕错过季节，一个怕伤了根，两种担心都有道理，也都是你。",
+   "en": "The impatient you and the patient you keep fighting over the same hoe. One is afraid of missing the season, the other of hurting the roots. Both worries make sense, and both are yours."
+  },
+  "origin": {
+   "zh": "当初选这条路，也许是听说走过的人都有收成。话未必有错，只是别处的收成有别处的天气，你这里是什么样，要从你这里看起。",
+   "en": "You may have picked this path because you'd heard that those who took it did well. That might well be true, but other harvests had other weather; what yours is like has to be read from where you are."
+  },
+  "disturbance": {
+   "zh": "也许是忍不住把做到一半的东西给人看了一眼，对方的反应比想的要淡。本来还可以闷头再做一阵，看过以后就静不下来了，老想去问问人家到底怎么看。",
+   "en": "Perhaps you couldn't resist showing someone the thing half finished, and their response was cooler than you'd hoped. You might have gone on working quietly; since then you can't settle, and you keep wanting to ask what they really thought."
+  },
+  "gravity": {
+   "zh": "「很快就能做成」这几个字很有吸力，哪里有新法子，你的心思可能就往哪里去。它许给你的也许不只是成果，还有一段不用等的日子。",
+   "en": "“Done in no time” is a phrase with real pull, and wherever there's a new method, your thoughts may follow. What it promises might be more than the results themselves: a stretch with no waiting in it."
+  },
+  "resources": {
+   "zh": "花进去的工夫，有时会替你拿主意：因为已经花过，就觉得该接着花。花掉的钟点先放到一边，只看眼下在意什么、还匀得出多少，也许会好想一些。",
+   "en": "The hours you've put in sometimes make decisions for you: having spent so many, you feel you ought to spend more. With those set aside, it may be easier to look only at what you care about now and how much you can spare."
+  },
+  "roots": {
+   "zh": "让人安心的地方，也许要待得够久，墙角和窗台才会变得眼熟。要是眼下还觉得陌生，可能只是日子还短，怪不到谁头上。",
+   "en": "A place may have to be lived in long enough before its corners and windowsills feel familiar. If it still seems strange for now, perhaps it's only been a short while, and that's nobody's fault."
+  },
+  "joy": {
+   "zh": "琴才学了三天，你就想弹完整首曲子。养花、画画、喜欢一个人，好玩的常在那段看不出变化的日子里，一急，就被你跳了过去。",
+   "en": "Three days into learning an instrument, you want to play the whole piece. With a plant, a drawing or a person you like, the fun is often in the days when nothing seems to change, and in your hurry you skip them."
+  },
+  "daily": {
+   "zh": "同一份东西返工了好几回，成品总差一点，你越来越不想打开那个文件夹。活儿还在做，只是从「试试看」变成了「反正也就这样」。",
+   "en": "The same piece of work has been redone several times, the finished thing always falls a little short, and you're less and less inclined to open the folder. You keep at it, but “let's see” has turned into “that's about all it'll be.”"
+  },
+  "shared": {
+   "zh": "两个人合着做的事，进度落在了预想后面，容易各算各的辛苦。先把各自做了哪些摆出来看看，再商量剩下的怎么分。",
+   "en": "Something you're doing together has fallen behind what you'd planned, and it's easy for each to count only their own effort. Lay out what each of you has done, then talk over how to divide the rest."
+  },
+  "horizons": {
+   "zh": "学了一阵看不出长进，你开始算花掉的钟点值不值。学问长得比菜慢，有时隔了一季，碰上别的事，才发现那一点早就懂了。",
+   "en": "After a while with no visible progress, you've started working out whether the hours were worth it. Learning grows more slowly than vegetables. Sometimes a season later, busy with something else, you find you'd understood that bit long ago."
+  },
+  "calling": {
+   "zh": "你给自己的志向设了一张很紧的时间表，慢一点就觉得落后。也许那条路没错，只是你拿来对照的，是别人的钟。",
+   "en": "You've given your ambition a very tight timetable, and the least delay feels like falling behind. The road may be fine; it's just that the clock you're checking belongs to someone else."
+  },
+  "community": {
+   "zh": "你为大家张罗的事，可能回应不多，日子也总凑不齐。这未必是你不够用心，各人有各人的忙法，有些约也许只是得往后挪一挪。",
+   "en": "What you try to arrange for everyone may get few replies, and the dates never quite line up. That doesn't have to mean you haven't tried enough; people are busy in their own ways, and some plans may just need moving back a little."
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "pentacles_07",
+ "name": {
+  "zh": "星币七",
+  "en": "SEVEN OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "耐心",
+   "评估",
+   "长期投资"
+  ],
+  "en": [
+   "Patience",
+   "Assessment",
+   "Long-term investment"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙拄着锄头看灌木上长出的星币。收获需要时间，现在是停下来评估、调整方向的时候。",
+  "en": "Naiwa leans on a hoe watching coins grow on a bush. Harvest takes time; now is the moment to pause, assess and adjust."
+ },
+ "reversed": {
+  "zh": "急于求成、看不到回报而灰心，或者投入方向不对。",
+  "en": "Impatient for results, discouraged by slow returns, or investing in the wrong place."
+ },
+ "advice": {
+  "upright": {
+   "zh": "看看哪些种子值得继续浇水。",
+   "en": "See which seeds are worth watering."
+  },
+  "reversed": {
+   "zh": "不是所有种子都会发芽，换一块地也可以。",
+   "en": "Not every seed sprouts — you can try another plot."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系需要时间慢慢培养，别急着要结果。",
+   "work": "长期项目进入观察期，适合复盘和调整策略。"
+  },
+  "reversed": {
+   "love": "付出很多却看不到回应，开始动摇。",
+   "work": "投资回报差，或者半途而废。"
+  }
+ },
+ "picture": {
+  "zh": "温暖的夏末午后菜园里，戴宽檐草帽、披深红绣金斗篷的奶蛙双手交叠搭在一把插进土里的长柄锄头上，眼睛望向右侧；右边一丛开着小白花的绿叶灌木上像果子一样挂着七枚金星币。四周是番茄架、卷心菜、胡萝卜和一篮番茄，身后是爬满常春藤的旧石墙和一座挂红旗的石塔。",
+  "en": "In a vegetable garden on a warm late-summer afternoon, Naiwa in a wide straw hat and deep red gold-embroidered cloak rests both folded hands on a long-handled hoe planted in the soil, eyes turned right; to the right, seven gold pentacles hang like fruit on a leafy green bush dotted with small white flowers. Around are tomato trellises, cabbages, carrots and a basket of tomatoes, with an ivy-covered old stone wall and a stone tower with a red banner behind."
+ },
+ "symbols_zh": [
+  "奶蛙站在菜地里，双手交叠搭在锄头柄顶端，身体靠着锄头；眼睛望向右边挂着星币的灌木，嘴是一条平线",
+  "一把长木柄锄头，铁刃插在翻过的土里",
+  "一丛茂密的绿叶灌木，开着小白花，上面挂着七枚金星币",
+  "奶蛙的视线朝向右边的星币灌木",
+  "一顶宽檐草帽，边缘毛糙",
+  "深红天鹅绒斗篷，绣着金色花叶纹",
+  "左边竹木架上爬着结红番茄的番茄藤",
+  "前景有卷心菜，右下有一排胡萝卜，左下一篮红番茄",
+  "身后一道爬满常春藤的旧石墙，墙上有一个圆拱门洞",
+  "右上远处一座红瓦顶石塔，挂着红底金纹旗，旁边有柏树"
+ ],
+ "light": {
+  "zh": [
+   "耐心",
+   "长远眼光"
+  ],
+  "en": [
+   "Patience",
+   "The long view"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "急于求成",
+   "患得患失"
+  ],
+  "en": [
+   "Impatience",
+   "Endless second-guessing"
+  ]
+ },
+ "states": {
+  "lack": "刚种下就想看到结果，几天没动静就把土挖开看看，或者干脆换块地重来。",
+  "balance": "种下之后停一停，看看哪里长得好、哪里要调整，接受成长需要时间，再决定下一步。",
+  "excess": "一直拄着锄头看，等得太久、算得太多，明知方向不对也舍不得换，季节就这么过去了。",
+  "blocked": "该做的都做了，也愿意等，可天气、市场或别人的进度不配合，收成就是迟迟不来。"
+ }
+}

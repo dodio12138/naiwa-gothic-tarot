@@ -1,0 +1,256 @@
+{
+ "card": "swords_08",
+ "read": 76,
+ "verdict": "画面准确，正位把「限制有真有假」讲得具体，逆位松动的过程也温和。问题集中在关系位置互撞、正位反复说「你还没去核实」，以及少数句子把困住说成借口。",
+ "issues": [
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "「身不由己」有时只是比「不想去」好听",
+   "why": "把走不开说成好听的借口。真的被合同、病人、家里绊住的人（牌义 states.blocked 就是这种）读来是指责；up.hidden「不用为选择负责」又从另一面说了一次。英文同样。",
+   "fix": "承认限制可能是真的，只写「也许里面掺了一点不想去」；hidden 去掉「负责」这一层。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "抱怨的话已经讲够了",
+   "why": "像在嫌读者抱怨太多，也编了读者的经历；英文 You've done enough complaining 是训人的口气。",
+   "fix": "删掉这句，直接写在意先改哪一处、怎么开口。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "拉住你的是怕出错",
+   "why": "引力问的是把你往某个方向拉的力量，这里写的是不让你动的力量，放到阻碍也通；和 up.hidden「不动就不会出错」也是一个意思。",
+   "fix": "写它把你拉向哪里：熟悉、稳当、有人点头的那一边，而不是拦着你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有些话题一碰到就都停下来",
+   "why": "和 up.bond「能谈的话题越来越窄」同义，都是怕碰疼、有话不谈。关系与共同基础应当分开。",
+   "fix": "common 写两人共有的谨慎带来的好处，例如做事前都先问一句，不再写避开话题。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "以前都不提的难处，现在偶尔能拿来开个玩笑",
+   "why": "和 rev.bond「以前绕开的话题，最近碰了一碰，也没怎么样」是同一件事，连「以前……现在……」的骨架也一样。",
+   "fix": "common 换成别的共有物，例如都尝过不自由，所以肯给对方留地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每想到一条路，马上就有三个理由把它堵上",
+   "why": "和 up.obstacle「还没试，你就先替自己把答案想好了……凑在一起就成了一堵墙」完全同义。",
+   "fix": "mind 改写另一层，例如反复想象出错的场面，或盯着一处限制看不到别处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "这些门槛有几道是真的，你也许还没逐一查过",
+   "why": "「限制真假没核实过」撑了八九段：message、present、advice、self、factor、resources、horizons、calling，其中 self、factor、calling 都是逐项分辨哪些动得了。",
+   "fix": "留 self 和 factor，calling、resources、horizons 改写谨慎、熟悉处境、限制确实存在这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "先站稳，把四周摸清楚",
+   "why": "up.support（哪里危险、哪里能落脚都记着）、up.option（把脚下摸得很熟）、up.gain 三段都是站着摸清四周。",
+   "fix": "gain 换成另一种得到的东西，例如规矩明确带来的省心。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你渐渐不再拿别人画好的格子量自己",
+   "why": "逆位句式扎堆：「渐渐不再」用在 past、spirit、calling 三段；「以前／从前／原来……现在……」又用在 bond、common、mind、resources、horizons 等段，连着读像一个模板。",
+   "fix": "各留一处，其余直接写现在的样子，不写今昔对比。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "you could begin with something small for yours to do",
+   "why": "for yours to do 省略得太远，读者要回头找 yours 指手，不自然。",
+   "fix": "改成 you could start by giving your own hands one small job。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "把搁了很久的申请表拿出来",
+   "why": "默认读者手头有一份拖着的申请表，没有的人接不上。英文 the form you've been putting off 同样。",
+   "fix": "前面加「比如」，或换成人人都有的小事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也有人愿意替你说句话",
+   "why": "把期限可商量、规定有例外、有人撑腰都写成已经发生的事；处境没有松动的人读来落空，也断言了别人的意愿。",
+   "fix": "加「也许」，只举一两样。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "站起来，甩甩手，到门外走一圈",
+   "why": "前文「整个人缩在很小的一块地方里」加上这条，卧床或行动不便的人做不到。",
+   "fix": "换成谁都能做的，例如换个姿势、把窗打开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "界线还照原样留着，你也就习惯了",
+   "why": "和 up.past「那样做当时很稳妥，留下来的习惯是……」同一个意思：当时为了安全，后来成了习惯。",
+   "fix": "origin 改写最初是谁或什么划下界线，不再落到习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "A home can hold you dear",
+   "why": "hold someone dear 是珍爱某人，主语用 home 很怪，也不是「可以有牵挂」。",
+   "fix": "改成 A home can have ties and still have a door that opens easily。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也不用为选择负责",
+   "why": "处境真受限的人读来像被怪罪贪图安全（和 up.shadow 那条是同一层），又和 up.gravity 撞在「不动就不会出错」。",
+   "fix": "整段换成听来的旧话变成了自己的口气，留余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "至于为什么不动，你未必知道",
+   "why": "宝剑七、八、九正位的「对方」都用声明收尾（见 common_swords_07 第 2 条）。",
+   "fix": "印象放进句子里，去掉声明。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你身上有一个站着不敢动的人，也有一个早就发觉布带很松的人",
+   "why": "把自己分成两个人的老骨架（见 common_swords_07 第 3 条）。",
+   "fix": "改成看不清和动得了可以同时是真的。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你曾经慢慢从一种拘束里走出来",
+   "why": "把读者的过去写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你已经越过几次线，天并没有塌",
+   "why": "断言读者做过的事。",
+   "fix": "加「也许有过那么一两回」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "以前绕开的话题，最近碰了一碰，也没怎么样",
+   "why": "把两人之间的情形写成事实。",
+   "fix": "加「也许」，顺带去掉「以前」的今昔对比。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "明明早就能动，怎么站了那么久",
+   "why": "等于说读者本来可以早点走，真受过限制的人会更自责；结尾又是安慰的套路。",
+   "fix": "去掉「早就能动」，写懊恼夹在轻松里、不好跟人讲。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "不必挑一个当真正的你，它们可以轮着来",
+   "why": "「两样都是你，不必挑」的老骨架（见 common_swords_07 第 3 条）。",
+   "fix": "借画里松松绕着的布带重写。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你试着往原来的小圈子外面走了几步",
+   "why": "把读者的近况写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

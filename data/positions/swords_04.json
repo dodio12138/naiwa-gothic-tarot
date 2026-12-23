@@ -1,0 +1,311 @@
+{
+ "card": "swords_04",
+ "up": {
+  "message": {
+   "zh": "累是从哪一刻开始的，做什么的时候又松了下来，这两样平时很容易忙过去。论要紧，它们可能排在待办单前面。",
+   "en": "When the tiredness set in, and what you were doing when your shoulders finally dropped: both usually get lost in the rush. In order of importance, they may come before anything on your to-do list."
+  },
+  "past": {
+   "zh": "从前的日子也许排得很满，一仗接着一仗，闹钟没响人就醒了。谁劝你歇一歇，你都说忙完这一件；而这一件后面，总还有一件。",
+   "en": "Life may once have been one battle after another, and you woke before the alarm. Whenever someone told you to rest, you said after this one, and after this one there was always another."
+  },
+  "present": {
+   "zh": "也许是费力的一段刚告一段落，也许只是中间让你停了一停。四周静了，你可能还下意识地等着下一通电话；眼下这一小会儿，手可以先空着。",
+   "en": "Perhaps a demanding stretch has just wound down, or perhaps it has only paused for a moment. It's quiet, and you may still be half waiting for the next call; for this little while, your hands can stay empty."
+  },
+  "future": {
+   "zh": "力气可能先从小地方回来：看得进几页书，听得进别人说话。别的不用急着接上，等这些小地方稳了，下一步或许也就不难想了。",
+   "en": "Strength may come back in small ways first: a few pages you can take in, a conversation you can follow. The rest needn't be picked up in a hurry; once these small things hold, the next step might be easier to think about."
+  },
+  "obstacle": {
+   "zh": "歇是该歇的，只是门关久了，也许就有点难开。消息攒着，不知道从哪条回起，见面也一推再推；难的往往是重新开口的那一下。",
+   "en": "The rest was needed, but a door that's been shut a while can be hard to open. Messages pile up until you don't know which to answer first, and meetings get put off again; often the hard part is simply the first word."
+  },
+  "advice": {
+   "zh": "在这周的日程里划出一个小时，写上「不安排」，手机调到只有要紧的来电才响。躺着、发呆都行，只是别拿它来补工作。",
+   "en": "Block out one hour this week, label it “nothing”, and set your phone so only calls that matter can ring. Lie down or stare at the ceiling, as long as you don't use it to catch up on work."
+  },
+  "support": {
+   "zh": "你还肯让自己歇一歇，哪怕只有一会儿，这很要紧。画里三把剑挂在墙上，一把搁在台阶上，没有一把需要举着；肩膀松下来的时候，力气才有空回来。",
+   "en": "You're still willing to let yourself rest, even briefly, and that counts for a lot. In the card three swords hang on the wall and one lies on the step, none of them needing to be held up. While your shoulders are loose, strength has a chance to come back."
+  },
+  "hidden": {
+   "zh": "表面上你只是没什么兴致。也许有一场仗早就打完了，心里还有一处在守着；独处时反复想起的那件事，可能就是它。",
+   "en": "On the surface you're just not in the mood. There may be a fight that ended long ago while some part of you still stands guard. Whatever keeps coming back when you're alone might be the clue."
+  },
+  "conscious": {
+   "zh": "这一歇是自己要的也好，是事情逼出来的也好，你心里清楚先顾哪几样：睡够、吃好，给脑子腾出一块空地。新的事都往后排。",
+   "en": "Whether you chose this break or were pushed into it, you know what comes first: enough sleep, decent meals, and a bit of clear space in your head. New things can wait their turn."
+  },
+  "self": {
+   "zh": "你需要一段不用应付谁的时间，不必解释，也不必显得有用。你看自己像个刚下场的人，本事都还在，只是眼下先坐在场边。",
+   "en": "You need some time without having to deal with anybody, with no explaining and no need to seem useful. You see yourself as a player just off the field: the skill is still there, and for now you're sitting at the side."
+  },
+  "other": {
+   "zh": "你看到的对方安静了许多，话少，回应也慢，像是把房门轻轻掩上了。你从门外经过，脚步不自觉放轻了，也惦记着里面的人好不好。",
+   "en": "You see someone who has gone quiet, slow to answer and sparing with words, as if they had softly pulled their door to. Passing it, you catch yourself walking lightly and wondering whether the person inside is all right."
+  },
+  "bond": {
+   "zh": "你们之间的动静小了，像是争到一半，各自先收了手。在你看来这算不上冷淡，更像一起歇口气，暂时谁也不必说赢谁。",
+   "en": "Things between you have gone quieter, as if you had both put an argument down halfway. To you it doesn't feel cold; it's more of a shared breather, with nobody needing to win for now."
+  },
+  "environment": {
+   "zh": "周围的节奏也许也慢了一拍：有的事停在那里，催的人少了一两个，或者有人劝你先歇歇。外面让出来的空地未必很大，够你坐下喘口气。",
+   "en": "Things around you may have slowed a little as well: something is on hold, one or two fewer people are chasing you, or someone has told you to take it easy. The room this leaves may not be large, but it's enough to sit down and breathe."
+  },
+  "hopes": {
+   "zh": "你想过把手机关上半天，又怕再打开时，真的一条消息也没有。没人来找的清静，和没人惦记的冷清，隔得并不远。",
+   "en": "You've thought of switching your phone off for half a day, and you dread turning it back on to find nothing there. The peace of not being called and the loneliness of not being missed lie close together."
+  },
+  "option": {
+   "zh": "日程空出来，天黑就收工，屋里可能静得听得见钟。头两天你也许总觉得忘了什么事，过些天，午觉才慢慢睡得沉。",
+   "en": "With the diary cleared and work ending at dusk, the room might be quiet enough to hear the clock. For a day or two you may feel you've forgotten something, and only later start to nap soundly."
+  },
+  "factor": {
+   "zh": "上一次真正歇过是多久以前，跟眼前的决定有关系。人没歇过来的时候，往往只看得见最省力的那个选项，别的要缓过一阵，才慢慢显出来。",
+   "en": "How long it is since you truly rested has something to do with this decision. People who are still tired often see only the option that takes the least effort; the others show themselves more slowly, after some rest."
+  },
+  "gain": {
+   "zh": "有一阵不用应战，也不用表态，脑子里搅浑的水或许就慢慢清了。到那时再看原先那件难事，你可能更知道该从哪里做起。",
+   "en": "After a while with no battle to fight and no side to take, the muddied water in your head might slowly clear. Looking again at what seemed so hard, you could have a better idea of where to begin."
+  },
+  "cost": {
+   "zh": "几次碰头，几个决定，可能都在你躺着的时候过去了。回来那天，大家的话题换了一轮，你也许得先点着头听，再慢慢补上。",
+   "en": "A few meetings and a few decisions may go by while you're lying down. On the day you return, the talk has moved on, and you might have to nod along first and catch up afterwards."
+  },
+  "common": {
+   "zh": "「再加把劲」这种话，你们好像很少拿来催对方，力气有用完的时候，两个人也许都知道。能一起把步子放慢，又不觉得耽误了什么，是合得来的地方。",
+   "en": "You seldom seem to push each other with “just try harder”; perhaps you both know that strength runs out. Slowing down together without feeling you've lost time could be part of why you get along."
+  },
+  "conflict": {
+   "zh": "歇着的时候能不能被打扰，你们心里的线画在不同的地方。门关着，是「别进来」，还是「轻点敲就行」，没有说过，所以每回推门都有点冒险。",
+   "en": "You draw the line in different places over whether a rest may be interrupted. A closed door could mean “stay out” or “just knock softly.” Nobody has said which, so every time it's opened there's a small risk."
+  },
+  "communication": {
+   "zh": "不必句句都当场接上。说一句「先歇一晚，明早接着聊」，比硬撑到半夜更容易谈拢；学新东西也是，隔一夜再看会清楚些。",
+   "en": "You don't have to answer everything on the spot. “Let's sleep on it and pick this up in the morning” gets further than pushing on past midnight. Learning works the same way: a night's gap makes things clearer."
+  },
+  "body": {
+   "zh": "你像刚走了很远的路回来，想要的是整块的休息，零碎打的盹总觉得不够。窗边有光的地方，厚一点的毯子，早些关灯，身体都会喜欢。",
+   "en": "You feel like someone just back from a very long walk, and what you want is rest in one solid piece; short naps never seem quite enough. A spot by a bright window, a heavier blanket and an early night would all suit you."
+  },
+  "mind": {
+   "zh": "念头转得慢了，长一点的句子要看两遍。那几件没定的事还在心里，你不急着下结论，先让它们摊在桌上晾着。",
+   "en": "Your thoughts are moving slowly, and longer sentences need a second reading. The undecided matters are still there, but you're in no hurry to conclude anything; they can lie on the table for a while."
+  },
+  "spirit": {
+   "zh": "能让你定下来的是安静本身，像画里那样，光从高窗斜照进来，屋里没有人说话。这种时候什么也没做成，你仍觉得日子有分量。",
+   "en": "What steadies you is quiet itself, as in the card: light slanting from a high window and nobody speaking. Nothing gets accomplished at such times, and still the day feels like it counts."
+  },
+  "persona": {
+   "zh": "你开工像铺床：把旧的收走，边角抻平，再坐在旁边歇一会儿。性急的人受不了，可你一旦起身，中间就很少再停。",
+   "en": "You start work the way you make a bed: clear off the old, pull the corners straight, then sit beside it for a while. It drives hasty people mad, but once you're up you rarely stop again."
+  },
+  "shadow": {
+   "zh": "歇着的时候，你也许一直在留意外面的动静：谁在忙，谁提起了你。人是躺下了，好胜的那一半还靠在墙边，和那几把剑站在一起。",
+   "en": "While you rest, you may still be listening for what goes on outside: who's busy, who has mentioned you. You've lain down, but the competitive half of you is propped against the wall beside the swords."
+  },
+  "whole": {
+   "zh": "你的力气有两种来处：一种是做成了事，一种是睡了个好觉。后一种从来没人夸，可前一种多半是靠它撑起来的。",
+   "en": "Your strength comes from two places: getting something done, and a good night's sleep. No one ever praises the second, though the first mostly rests on it."
+  },
+  "origin": {
+   "zh": "底下垫着的，也许是一段歇下来的日子。手上没有急事，念头才有地方慢慢沉，这件事的第一个想法，可能就是那样冒出来的。",
+   "en": "Underneath this there may be a spell of rest. With nothing urgent in hand, thoughts had room to settle, and the first idea of it may have surfaced that way."
+  },
+  "disturbance": {
+   "zh": "可能是排满的日子忽然空出一块，没有会要开，也没有人催。忙惯了的人一下子没了节拍，手闲着，反而不知道往哪儿放。",
+   "en": "A packed calendar may have suddenly opened up, with no meetings and nobody chasing. For someone used to being busy, the beat is gone, and idle hands don't know where to put themselves."
+  },
+  "gravity": {
+   "zh": "看见有软靠垫的椅子，你就想坐；有人约你，你先问几点散。这不算冷淡，也用不着向谁解释，眼下你就是更想待在安静的地方。",
+   "en": "You see a chair with a soft cushion and want to sit; someone invites you out and you ask when it ends. That isn't coldness, and you don't have to account for it to anyone. Right now you'd simply rather be somewhere quiet."
+  },
+  "resources": {
+   "zh": "能安心歇着的时间，眼下也许比什么都贵，未必人人都有，你有一点就先护着一点。钱上的事，能等的先等一等，睡醒了再算，数目会看得清楚些。",
+   "en": "Time to rest with an easy mind may be worth more than anything just now. Not everyone has it, so guard whatever bit you've got. Money matters that can wait may wait; figures are easier to read after some sleep."
+  },
+  "roots": {
+   "zh": "让你安心的地方，也许不用多讲究：被子晒过，水壶在响，进了门不用再打起精神。能放心睡到自然醒，就很像家了。",
+   "en": "The place that settles you may not need much: a sun-dried quilt, a kettle on the boil, no need to put on a bright face once you're in. Anywhere you can sleep until you wake by yourself is a lot like home."
+  },
+  "joy": {
+   "zh": "眼下的快乐是小声的：重翻一本旧书，拼一幅不赶时间的拼图，泡一壶茶坐到它凉。没写完的作品，也可以先在抽屉里睡一觉。",
+   "en": "Your pleasures are soft-spoken at the moment: rereading an old book, a jigsaw with no deadline, a pot of tea you sit beside until it's cold. Unfinished work can nap in a drawer."
+  },
+  "daily": {
+   "zh": "手上的事，也许有一两件可以放慢，新的也晚一天再接。中午离开座位走一圈，下午挑个有太阳的窗边坐十分钟，一天就靠这几处停顿撑着。",
+   "en": "One or two of the things on your hands may be able to slow down, and anything new can wait a day. A walk away from your seat at noon, ten minutes by a sunny window in the afternoon; small pauses like these carry you through the day."
+  },
+  "shared": {
+   "zh": "和人共有的事可以先放一放，账不用今晚就算清。靠在一起不说话也是一种亲近，有些转变，是在这样的安静里慢慢完成的。",
+   "en": "What you share with someone can wait a little; the accounts needn't be settled tonight. Leaning together without talking is a closeness of its own, and some changes finish slowly in that kind of quiet."
+  },
+  "horizons": {
+   "zh": "远门可以晚些出，书也可以只读半页。看窗格的影子从桌角挪到墙边，你琢磨的大概是同一个问题：人停下来的时候，心里那些事是怎么自己理顺的。",
+   "en": "The long trip can wait, and half a page of a book is enough. Watching the shadow of the window lattice move from the table to the wall, you're probably turning over one question: how the things on a person's mind sort themselves out once they stop."
+  },
+  "calling": {
+   "zh": "画里的桂叶没有戴在头上，绣在了靠垫上。名声这阵子也可以这样用，先拿来垫着歇一会儿；原本想做成什么样的人，不急，慢慢想。",
+   "en": "In the card the gold laurel isn't worn on anyone's head; it's stitched on a cushion. Your reputation can serve the same way for now, as something to lean back on, while you take your time remembering who you meant to become."
+  },
+  "community": {
+   "zh": "热闹的局你也许想少去几个。往后想留住的，是不用每次都到场也不会走散的朋友：三个月没露面，再见时照样有你的座位。",
+   "en": "You may want to skip a few of the livelier gatherings. The friends you hope to keep are the ones you don't lose by missing a night: gone three months, and there's still a seat for you."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "「忙完这阵就休息」，这句话最近说了几次，值得数一数。说的时候人往往已经坐下了，手还在回消息。",
+   "en": "“I'll rest once this is over”: it's worth counting how often you've said that lately. You may well be sitting down as you say it, thumbs still answering messages."
+  },
+  "past": {
+   "zh": "有些日子你也许把自己收得很紧，谁的约都推掉，连窗帘也懒得拉开。外面照常热闹，你也听得见，只是那时没有力气走进去。",
+   "en": "There may have been days when you drew yourself in, turning down every invitation and leaving even the curtains shut. It was as lively as usual outside and you could hear it; you just hadn't the strength to walk into it."
+  },
+  "present": {
+   "zh": "你卡在停和走之间：有时人坐下了，心还在外面跑；有时心想出门了，力气还没跟上。哪一头都不算错，只是夹在中间，坐着也不太安稳。",
+   "en": "You're caught between stopping and going. Sometimes you've sat down while your mind is still out running; sometimes your mind wants to go and your strength hasn't caught up. Neither is wrong, but it's hard to sit easily in between."
+  },
+  "future": {
+   "zh": "等到能重新忙起来的时候，头几天可能还带着倦。节奏未必要接回从前那一种，也许从半天做起，剩下的半天照旧留着，晚些再开始也行。",
+   "en": "When you're able to get busy again, you may still be tired for the first few days. There's no need to pick up the old pace; it might begin with half a day's work, leaving the other half free, and starting later is fine too."
+  },
+  "obstacle": {
+   "zh": "休息的条件其实不太够：手边放着没做完的活，椅背上搭着明天要穿的衣服，躺下也像在候命。周围没有一个地方，是专门留给你什么都不做的。",
+   "en": "The conditions for rest aren't really there: unfinished work sits within reach, tomorrow's clothes are laid over the chair, and lying down feels like being on call. Nowhere around you is set aside for doing nothing."
+  },
+  "advice": {
+   "zh": "从手上的事里挑一件最不急的，往后挪几天，空出来的那一小段别再填上。坐着也好，躺一会儿也好，不算偷懒。",
+   "en": "Pick the least urgent thing on your hands, move it back a few days, and don't fill the gap it leaves. Sit, or lie down for a while; that isn't laziness."
+  },
+  "support": {
+   "zh": "这阵子就算歇得断断续续，也许也攒下了一点力气和几个没说的主意。它们不多，可都是现成的，哪天你想重新动一动，不用从头找起。",
+   "en": "Your rest may have been patchy, but perhaps it has left you some strength and a few unspoken ideas. There isn't a lot, but it's ready to hand, and whenever you feel like stirring again you won't have to start from nothing."
+  },
+  "hidden": {
+   "zh": "歇不下来，也许是因为身边的安排还停在最忙的那阵：闹钟照旧响，群消息照旧跳，日历上没有空格。你想停，这些东西可能还在替你往前赶。",
+   "en": "If you can't rest, it may be that the arrangements around you are still set for the busiest days: the alarm rings as before, group messages keep popping up, the calendar has no blank square. You want to stop, and these could still be marching on for you."
+  },
+  "conscious": {
+   "zh": "你心里排在最前面的是尽快回到场上，把落下的补齐。累你是知道的，也会跟人说，只是休息在你的计划里写在最后一行。",
+   "en": "At the top of your list is getting back in the game and making up lost ground. You know you're tired, and you say so, but in your plans rest is written on the very last line."
+  },
+  "self": {
+   "zh": "歇一下都要先找个理由，在你心里，自己好像是不能停的。做到七分就收工，你会觉得亏欠；可你缺的，也许正是空出来的那三分力气。",
+   "en": "Even a short break needs a reason, as if you weren't allowed to stop. Calling it a day at seventy percent feels like owing somebody, yet the thirty percent you'd keep may be exactly what you're short of."
+  },
+  "other": {
+   "zh": "在你看来，对方像一盏忘了关的灯，说好要歇，转头又接了新的事。你想劝一句，又觉得那边多半会答「等忙完这一阵」。",
+   "en": "To you, this person is like a lamp someone forgot to switch off: rest is promised, and a minute later there's a new task in hand. You'd like to say something, though you feel the answer would probably be “once this is over.”"
+  },
+  "bond": {
+   "zh": "说好先静一静，好像谁也没定过静到哪一天。也许你已经想重新说话了，可隔得久了，连一句「吃了吗」都要重新学着讲。",
+   "en": "You agreed on some quiet, and it seems nobody set a day for it to end. Perhaps you'd like to talk again by now, but it's been so long that even asking “have you eaten” has to be learned again."
+  },
+  "environment": {
+   "zh": "外面也许又有人来问你什么时候回来，有约饭的，也有派活的。惦记和催促混在一起，听着都像敲门，不必一次全答应。",
+   "en": "People may be asking again when you'll be back, some with dinner plans, some with work to hand out. Concern and pressure arrive mixed together, all sounding like a knock at the door, and you needn't say yes to everything at once."
+  },
+  "hopes": {
+   "zh": "你想一回去就跟从前一样利落，又怕头一天就被人看出慢了半拍。要是有谁先说一声「不急」，你就不用装作已经歇好了。",
+   "en": "You'd like to go back as sharp as ever, and you're afraid that on the first day people will notice you're half a beat slow. If someone would only say “no rush,” you could stop pretending you're fully rested."
+  },
+  "option": {
+   "zh": "歇够了的话，你也许会觉得手脚终于活动开了；要是还没缓过来，多半走一段就得再停一次。同一份忙，落在这两种时候，可能完全是两种滋味。",
+   "en": "If you've rested enough, it might feel good to stretch your limbs at last; if you haven't, you may have to stop again after a short stretch. The same busyness could taste quite different in each case."
+  },
+  "factor": {
+   "zh": "想做决定的这股急劲从哪里来，值得看一看：可能是歇好了想动，也可能是坐着心慌。两种都会催人起身，后劲不太一样。",
+   "en": "It's worth looking at where the urge to decide is coming from. You may be rested and ready to move, or simply uneasy sitting still. Both get a person on their feet, but they don't last equally well."
+  },
+  "gain": {
+   "zh": "久没碰的工具，久没去的那家店，也许一样样又熟起来了。歇过的手脚起初有点僵，活动开以后，那种「还能行」的感觉可能很让人高兴。",
+   "en": "Tools you haven't touched and a shop you haven't been to for a while might become familiar again one by one. Rested limbs are stiff at first, but once they loosen, that feeling of “I can still do this” could be a real pleasure."
+  },
+  "cost": {
+   "zh": "觉少睡几个，饭凑合几顿，进度是赶上了。等到终于能躺下，脑子可能还在转，要好几个晚上，才慢慢静得下来。",
+   "en": "A few short nights, a few thrown-together meals, and you've kept pace. When you finally lie down, your mind may still be running, and it could take several evenings to wind down."
+  },
+  "common": {
+   "zh": "凑到一起也总在聊没做完的事，你们可能都不太会歇着。这份能扛让两个人聊得来，也让「累了」这句话变得有点难出口。",
+   "en": "Even together you talk about what's still unfinished; perhaps neither of you is much good at resting. That stamina gives you common ground, and it also makes “I'm tired” a little hard to say."
+  },
+  "conflict": {
+   "zh": "「该接着来了吧」这一句，说的人是盼着，听的人只觉得累。一个怕事情放久了就凉，一个怕自己刚缓过来又垮下去，两头都有点委屈。",
+   "en": "“Time to pick this up again,” says one, hopefully, and the other only feels tired. One fears things will go cold if left too long; the other fears wearing out again so soon after recovering. Both feel a little wronged."
+  },
+  "communication": {
+   "zh": "很久没说话的人，你要是想找，开头不用写得周全，一句「最近怎么样」就能把话头接上。回得短也先别往坏处想，慢慢接着聊。",
+   "en": "If there's someone you'd like to reach after a long silence, the first message needn't be thorough; a simple “thought I'd say hello” is enough to begin. If the reply is short, don't assume the worst, just keep the thread going."
+  },
+  "body": {
+   "zh": "歇得久了，手脚会有点发僵。能动到哪一步，按自己的来：伸伸胳膊也好，坐到有光的地方待一会儿也好，觉得累了就回来接着歇。",
+   "en": "After a long rest, arms and legs go a little stiff. Go by how much you can manage: a stretch of the arms, or a while sitting where there's some light, and back to resting as soon as you're tired."
+  },
+  "mind": {
+   "zh": "你的脑子像一间忘了关灯的办公室，人走了还亮着。明天要回的话，上周没说好的那句，排着队来，越想静，听得越清楚。",
+   "en": "Your mind is like an office where someone forgot the lights: everyone's gone and it's still lit. Tomorrow's replies and last week's clumsy sentence line up, and the more you want silence, the louder they get."
+  },
+  "spirit": {
+   "zh": "从前一个人待着就能踏实，近来静下来只觉得空。你的寄托也许正往外走，挪到一件要动手的事、一群能一起做事的人那里。",
+   "en": "Being alone used to settle you; lately the quiet just feels empty. What you find meaning in may be moving outward, towards something you make with your hands or people you can work beside."
+  },
+  "persona": {
+   "zh": "人前的你总是「没事，还能再来一个」，开工也比谁都早。别人夸你精神好，你就更不好意思让人看见自己趴在桌上的样子。",
+   "en": "In front of others you're always “fine, I can take one more”, and you start earlier than anyone. People praise your stamina, which makes it harder to let them see you with your head on the desk."
+  },
+  "shadow": {
+   "zh": "才歇半天，你可能就去翻抽屉、擦灶台，好让人看见你没闲着。连休息你也想做出点成绩，躺下之前先定好了时长。",
+   "en": "Half a day into a rest, you may be sorting drawers and wiping the stove so no one thinks you're idle. You even want to be good at resting, and set a target before lying down."
+  },
+  "whole": {
+   "zh": "恢复得像不像样，不用天天去量。有一天走到门口，有一天走到街角，有一天哪儿也没去，连起来看，都是你走过的路。",
+   "en": "You needn't measure every day how well you're recovering. One day you reach the door, one day the corner, and one day you stay in. Joined together, they're all ground you've covered."
+  },
+  "origin": {
+   "zh": "最底下那层，也许是一份舍不得停的心气。手上刚空，就想着接下一件，事情因此起得很快，歇脚的地方却没有留出来。",
+   "en": "At the bottom of this there may be an eagerness that hates to stop. Your hands had barely emptied before they reached for the next thing, so it started fast, with no place marked out for resting."
+  },
+  "disturbance": {
+   "zh": "说不上是哪个早晨，你可能忽然就躺不住了。前一天还觉得刚好的安静，这天开始嫌长，原先歇着的打算也跟着松动。",
+   "en": "One morning, for no reason you could name, you may have found you couldn't lie still. The quiet that felt just right the day before suddenly seemed too long, and the plan to keep resting began to loosen."
+  },
+  "gravity": {
+   "zh": "把你往外拉的，也许是一件歇下来之前搁着的事，做到一半，还留着当时的记号。它没有催你，你却时不时想翻开看看。",
+   "en": "What draws you out may be something you set aside before you rested, half done, your place still marked. It isn't hurrying you, yet every so often you feel like opening it again."
+  },
+  "resources": {
+   "zh": "力气也是家底。刚攒回来一点，你可能就想一口气花出去；钱和时间也一样，留个零头，往后的日子才转得开。",
+   "en": "Strength is savings too. You've only just built a little back, and you may feel like spending it all at once. The same goes for money and time: keeping some change in your pocket leaves you room to move."
+  },
+  "roots": {
+   "zh": "再舒服的屋子，待得太久也会觉得小。你也许还是喜欢它，只是开始想出门走走，心里知道晚上有地方可以回来。",
+   "en": "Even a comfortable room can feel small after too long inside. You may be as fond of it as ever and still want to be out and about, knowing there's somewhere to come back to at night."
+  },
+  "joy": {
+   "zh": "真到能玩的时候，你也许又排得太满：山要爬，展要看，晚上还约了人。到头来，最让你高兴的可能是下雨，终于可以赖在屋里听一张老唱片。",
+   "en": "When there's finally time to play, you may pack that too full as well: a hill to climb, a show to see, someone to meet at night. In the end, what delights you most may be rain, and an excuse to stay in with an old record."
+  },
+  "daily": {
+   "zh": "午饭在键盘旁边吃，休假也带着电脑，一天从头到尾没有换气的地方。刚复工的时候也容易这样，一上来就想把进度全补齐。",
+   "en": "Lunch beside the keyboard, a laptop packed for days off, no place in the day to come up for air. Coming back from a break can look like this too, when you try to catch up on everything at once."
+  },
+  "shared": {
+   "zh": "两个人一起担的事，近来多半落在还醒着的那个人身上。谁累了、谁该换班，若一直不说，亲近就容易变成交接工作。",
+   "en": "Lately whatever you carry together lands mostly on whoever is still awake. If nobody says who's tired and whose turn it is, closeness can easily turn into handing over shifts."
+  },
+  "horizons": {
+   "zh": "行程排得太满，看过的拱顶和花窗叠在一起，最后只记得脚酸。也可能是你在原地待久了，远处又开始吸引你，想出去看看、学点什么的心思是真的。",
+   "en": "The itinerary is packed, the vaulted ceilings and tracery windows blur together, and all you remember afterwards is sore feet. Or perhaps you've stayed put long enough that distant places are tempting again, and that wish to see and learn is real."
+  },
+  "calling": {
+   "zh": "停过一阵再露面，你也许总想先解释自己去了哪里。旁人更留心的，多半是你接下来做什么，做好手上这一件，比补一篇说明管用。",
+   "en": "After time away, you may feel you have to explain where you've been before you show your face. People are likelier to look at what you do next, and one piece of work done well says more than an account of your absence."
+  },
+  "community": {
+   "zh": "你也许退到安静处有一阵子了，清静是清静，说话的人也少了。可能也开始想念一起吃饭说笑，只是拿不准该怎么重新出现。",
+   "en": "You may have been off in the quiet for a while: peaceful enough, with fewer people to talk to. Perhaps you've begun to miss shared meals and jokes, and aren't sure how to reappear."
+  }
+ }
+}

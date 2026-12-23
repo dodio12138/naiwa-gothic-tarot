@@ -1,0 +1,11 @@
+# 写手自报没把握的段落：pentacles_12 / 13 / 14
+- pentacles_12.up.obstacle：写「按老步骤走，不肯换省力的办法」，离逆位的固执较近。
+- pentacles_12.up.hidden：「对变动的提防」和 up.obstacle 相邻，可能算同一层意思。
+- pentacles_12.rev.self：「攒了几天的活儿挤到一天做完」取自牌义资料的「没有固定步调」，语气偏断言。
+- pentacles_12.rev.conflict：「谁先松口就好像输了」贴近替双方说心里话。
+- pentacles_13.up.common、pentacles_14.up.common：直说「你们都……」，没有留余地。
+- pentacles_13.rev 整张：「照顾别人忘了自己」仍是最大的母题，约十段，已分出琐事、物质、条件不足、放不下手几层。
+- pentacles_13.rev.conscious：写成惦记住处、存款和添置，取自「过分看重物质」，离主牌义稍远。
+- pentacles_14.up.gravity / up.self：都和「被人指望」有关，成对看可能偏近。
+- pentacles_14.rev.present / rev.calling：都写「有本事但施展不开」，意思相近。
+- pentacles_14.rev.conscious：「你要赢，要更多」话说得较重。

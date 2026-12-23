@@ -1,0 +1,217 @@
+{
+ "card": "pentacles_01",
+ "read": 76,
+ "verdict": "逐段读完。画面都对得上，没有投资建议，正位的开头和逆位的不落地方向清楚。主要问题是逆位好几段替用户编了家里和手边的具体东西；正位「开头」和种植的比方太密，有两组正逆位同角色撞了意思。",
+ "issues": [
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "箱子没拆完，坏掉的灯泡也一直没换",
+   "why": "把用户家里的样子写成既成事实，正是说明点名越界的写法（「家里角落很久没动过」），后面「才肯好好过日子」还带一点责备。刚搬离伴侣或刚失去家人的人读来会疼。",
+   "fix": "去掉箱子和灯泡，用「也许」写住处还没让人安下心。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没去成的地方，没开张的小店，买了没拆封的工具",
+   "why": "替两个人编出具体的共同经历，没有余地；「想法是真心的」又断言了对方的心意。",
+   "fix": "改成「也许有些事一直说等有空」，去掉小店、工具和真心的判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "材料买齐了，课也报了，画架还靠在墙边",
+   "why": "编用户的经历：断定买了材料、报了课、有画架。不画画的人对不上。",
+   "fix": "写成「有时准备得比玩的还多」这类倾向。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "它们留下的懊恼，如今正在变淡",
+   "why": "断定懊恼正在淡去。没赶上见最后一面、刚失恋的人读「没赶上的那些也许确实可惜」，等于被轻轻带过。",
+   "fix": "改成「也许还在，也许淡了些」，把可惜的对象限定在计划上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "因为它是真的，也不会一直等着",
+   "why": "扰动位应留余地，这里断定来了一个机会，还带催促。扰动也可能是坏消息，正遇变故的人读来完全对不上。",
+   "fix": "加「也许」，去掉催促。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "原以为到手的机会落了空，或者账单比预想的多出一截",
+   "why": "整段写成已经发生，没有余地。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "还有一份做砸过的经验",
+   "why": "断定用户做砸过。",
+   "fix": "改成「试过一次的经验」，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有人在招手，有地方可用，也有人肯先借你工具",
+   "why": "三件具体的好事都当成事实说，处境不顺的人会觉得对不上。",
+   "fix": "换成「可能」，留一件就够。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "后来的摇晃，多半是从这几处空当来的",
+   "why": "根基位说的是猜测，前面「钱没算细，该说定的也没说定」全是断言，读来像追究责任。",
+   "fix": "前半句加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友里有人正好缺你会的，也有人会你缺的",
+   "why": "群体位断定了朋友的情况；「缺你会的」「会你缺的」又绕，要读两遍。",
+   "fix": "加「也许」，改成「你会的和朋友会的，也许正好能凑到一起」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你们嘴上说着想安定下来",
+   "why": "关系位恋人、朋友、伙伴都用，「安定下来」「住处」只对得上恋人，套给合伙人或朋友说不通。英文 settling down 更是专指成家。",
+   "fix": "改成「说好要一起做的事」这类都适用的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "少赶一个热闹，可能替你省下一笔不该花的钱",
+   "why": "问的是走这条路能得到什么，这里写的是不去做某件事省下的钱，像在讲另一边；如果这个选择本身就是一个新机会，读来相反。",
+   "fix": "写这条路本身能得到的，如预算重算一遍后更实在。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "也是两笔不同的账",
+   "why": "已经说了「本钱能撑多久」，又加一件「花掉的和要花的分开记」，说明要求只提一件。",
+   "fix": "二选一。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "当时只图有个开始，往后的枝叶都从这里长出来",
+   "why": "正位「开头、头一步」出现在十五段以上（up.past、obstacle、support、other、bond、hopes、option、gain、common、conflict、persona、origin、shared、calling 等），种植的比方有九段（future、self、bond、environment、spirit、origin、roots、joy、community）。past「踏实的开头」和 bond「踏实的开头」连词都一样。",
+   "fix": "种植比方留三四处；几段改写物质基础、手艺、踏实这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "最有希望的那件分到的时间最少",
+   "why": "和 rev.daily「真正该做的那件总轮到最后」是同一句话。「摊得太散」这一层还有 rev.message、future、advice、body、mind、gravity，共八段。",
+   "fix": "daily 换成别的情形，散这一层减两三段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你收藏了许多课程和路线，打开看的没几个",
+   "why": "「买了、存了却没用」的例子用了四次：rev.horizons、joy「课也报了」、common「买了没拆封的工具」、resources「没用上的会员」。",
+   "fix": "留 resources 一处，其余换例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "望着那边的你和伸手摘果子的你",
+   "why": "和 up.whole 同一个意思、同一座城堡：一个看远处，一个顾眼前，两者是一个人。正逆位没有分开。",
+   "fix": "逆位只写错过和搁下的也算进来，不再用城堡和远近对照。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "钱花在哪儿，成了绕不开的话题",
+   "why": "和 up.conflict「钱该花在哪里、头一步谁来跑，都可能拌起嘴来」争的是同一件事，都是一个这么说、一个那么说。",
+   "fix": "正位只写先动手还是先算清楚，把钱留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "it could still come down to earth",
+   "why": "come down to earth 是「清醒过来、不再空想」，不是计划落地，意思错了。",
+   "fix": "改成 it could still get off the ground 或 take solid form。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "More than making wishes, a shared market stall or vegetable patch would suit you all",
+   "why": "开头的 making wishes 和主语 stall 对不上。",
+   "fix": "改成 Rather than making wishes, you might do better to start with a shared stall or vegetable patch。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Conditions around you are favorable",
+   "why": "美式拼写，同一张牌又用英式 recognises、practised，拼写不统一。",
+   "fix": "全站定一种拼写后统一。",
+   "resolution": "fixed"
+  }
+ ]
+}

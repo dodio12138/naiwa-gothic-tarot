@@ -1,0 +1,217 @@
+{
+ "card": "swords_14",
+ "read": 76,
+ "verdict": "逐段读完。画面准确，正位的公正和逆位的专断分得清，对方口吻守住了。主要问题是正位几乎段段都在讲规矩，逆位反复写「没人再开口」；逆位有几段把别人缺席、谁管钱这类情形当成事实。",
+ "issues": [
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一切是从立规矩开始的",
+   "why": "正位有十四段左右靠「规矩、标准、章程」撑着：up.message、past、future、advice、hidden、bond、environment、option、gain、persona、whole、origin、roots、joy、calling、community。牌义里的公正、清晰判断、统筹全局被挤到几段里。",
+   "fix": "减到八段左右，把 joy、persona、community、past 等改写成判断力、公平或看全局。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "提议的人便越来越少",
+   "why": "逆位「大家表面照办、不再开口」写了八九段：rev.message、past、future、obstacle、bond、cost、conflict、disturbance、community。bond「谁也不太想先提议了」和本段几乎同一句话。",
+   "fix": "保留 message、cost、disturbance 等几段，其余写冷淡、拿道理压人或规则不合理。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "就变成了非要别人承认你说得对",
+   "why": "和 rev.shadow「赢的感觉有时比公平更让你痛快」是同一层：想赢盖过了把事办好；rev.message 也从「讲赢了」写起。",
+   "fix": "gravity 换成另一种拉力，比如怕失去掌控。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有一方搬出规矩，另一方就搬出委屈",
+   "why": "和 up.conflict「一个拿原则说话，一个拿情况说话」骨架相同，都是一边讲规则一边讲别的，正逆位靠得太近。",
+   "fix": "逆位直接写用道理压住场面，不再用一方对一方的开头。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "什么事都是一个人说了算，理由听着充分，旁人只好照办",
+   "why": "断定用户从前处在被压着的环境里，还断定「遇事先怕犯错的习惯却还留着一点」。past 属于猜测，要留余地；在强势家庭长大的人会被直接戳中。",
+   "fix": "前半句加「也许」，后半句别断定留下了什么后果。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "目前没有坐在桌边",
+   "why": "断定有别人受影响、而且没被问过。只关系到自己的决定完全对不上；已经商量过的人会觉得被冤枉。后一句又把情况说死了。",
+   "fix": "改成一件可掂量的事：这个决定会落到谁身上，他们的看法你知道多少。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也都觉得自己是在为大局着想",
+   "why": "断言了对方心里怎么想，这个角色点名不许。英文 each believes it's for the greater good 同样。",
+   "fix": "只写看得到的共同习惯，如都很难改口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有人不再照办了，或者一条新规矩来得毫无商量",
+   "why": "扰动位应留余地，整段写成已经发生，还断定底下有「不情愿」。正位那段用了「可能是」，是合格的写法。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "大家觉得这样公道",
+   "why": "群体位断定了别人的看法，没有余地。",
+   "fix": "加「也许」，或只写你自己的愿望。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "钱和东西由谁掌管，成了说话算不算数的依据",
+   "why": "资源位问的是自己的钱、物和看重的东西，这里写的是两个人争谁管钱，正是 shared 在问的事，和 rev.shared「共有的东西全由一个人说了算」同一个意思。独自生活的人套不进去。",
+   "fix": "改写你怎样对待自己的钱和东西，如管得太死；争掌管权留给 shared。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "家务、开销、周末去哪儿，都要分出对错",
+   "why": "关系位恋人、朋友、伙伴都用，这三样只对得上同住的伴侣；后半句「谁也不太想先提议了」也替对方说了话。",
+   "fix": "换成任何两个人都会有的例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "挑出说得对的一处，改进方案里",
+   "why": "「改进方案」会先被读成一个词，整句断不开，要读两遍。英文 work it into the plan 才是原意。",
+   "fix": "改成「写进方案里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "写的时候别看答案",
+   "why": "前面没有提过「答案」，不知道指什么；英文是 the options。",
+   "fix": "改成「写的时候先别看选项」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "别人的理由还没说完之前",
+   "why": "「还没……之前」是重复否定的病句。",
+   "fix": "改成「别人说完理由之前」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "要往深里变，得先让出一块真正不过问的地方",
+   "why": "「往深里变」生硬，不知道变的是什么；英文 For things to change at depth 也不自然。",
+   "fix": "改成「想再亲近一些」，英文用 To grow closer。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "后来的信任和争执都踩在它上面",
+   "why": "争执「踩在」约定上，搭配不当。",
+   "fix": "改成「都从它而来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "everyone checks a certain face before saying",
+   "why": "「看脸色」照字面译成 checks a certain face，英文读者看不懂。",
+   "fix": "改成 everyone gauges one person's mood before saying。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "writing recipes out on cards",
+   "why": "说明提醒过 cards 会被读成塔罗牌；后面的 playmate 用在成年人身上也别扭。",
+   "fix": "用 recipe notes；playmate 换成 someone who plays by the same rules。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "when everything was either allowed or not",
+   "why": "中文是「什么能做、什么不能做，都有说法」，英文成了一句废话。",
+   "fix": "改成 when there was a rule for what was and wasn't allowed。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "too thick on the ground, shoes in a straight line, reasons required for being late to dinner, it's hard",
+   "why": "例子直接用逗号插在从句和主句之间，读到一半会断不开。",
+   "fix": "把例子单独成句，或放进括号。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "played favorites",
+   "why": "美式拼写（up.shadow 也有 favorites），同一张牌又用 judgement，拼写不统一。",
+   "fix": "全站定一种拼写后统一。",
+   "resolution": "fixed"
+  }
+ ]
+}

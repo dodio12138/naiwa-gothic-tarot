@@ -1,0 +1,92 @@
+{
+ "id": "pentacles_03",
+ "name": {
+  "zh": "星币三",
+  "en": "THREE OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "合作",
+   "手艺",
+   "被认可"
+  ],
+  "en": [
+   "Teamwork",
+   "Craftsmanship",
+   "Recognition"
+  ]
+ },
+ "upright": {
+  "zh": "石匠奶蛙在拱门上精雕细琢，另外两人拿着图纸讨论。专业能力被看见，团队合作带来好作品。",
+  "en": "Stonemason Naiwa carves the arch with care while two others study the plans. Skill is noticed; teamwork makes good work."
+ },
+ "reversed": {
+  "zh": "合作不顺、各说各话，或者手艺没被重视。",
+  "en": "Poor teamwork, everyone talking past each other, or skill undervalued."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把你擅长的那一部分做到最好。",
+   "en": "Do the part you're best at, and do it well."
+  },
+  "reversed": {
+   "zh": "先对齐图纸，再动锤子。",
+   "en": "Agree on the plan before picking up the hammer."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "两个人一起经营、规划未来，关系越来越踏实。",
+   "work": "专业得到认可，适合团队合作、拜师学艺。"
+  },
+  "reversed": {
+   "love": "彼此不配合，各自为政。",
+   "work": "沟通不畅、标准不一，或者努力没被看见。"
+  }
+ },
+ "picture": {
+  "zh": "温暖的午后花园里，奶蛙站在绳子绑成的木脚手架上，一手把铁锤抱在胸前、一手举着凿子，面前是一座雕满花叶的浅色石拱门，拱顶嵌着三枚呈三角形排列的金星币；下方两个穿棕色兜帽长袍的小奶蛙背对画面，展开一张画着哥特拱窗的图纸讨论，其中一个用手指着图。",
+  "en": "In a warm afternoon garden, Naiwa stands on a rope-lashed wooden scaffold, a hammer held against its chest in one hand and a chisel raised in the other, before a pale stone arch richly carved with foliage, three gold pentacles set in a triangle at its top; below, two small Naiwas in brown hooded robes, backs to the viewer, unroll a plan of a gothic window and discuss it, one pointing at the drawing."
+ },
+ "symbols_zh": [
+  "奶蛙站在脚手架上，画面左那只手把铁锤握在胸前，画面右那只手握着凿子，凿尖对着星币下方的卷叶雕花、几乎贴到石面，下面散着碎石屑；锤子没有在敲；眼睛望向右侧略偏上（拱门方向），嘴是一条平线",
+  "石拱门顶部的三角形饰板上嵌着三枚金星币，上一下二排成三角形",
+  "浅色石拱门，尖拱形，柱头是卷叶柱头，拱上雕满卷叶和花草",
+  "用麻绳绑扎的木脚手架，奶蛙站在上面的木板上",
+  "两个穿棕色兜帽长袍的小身影侧背对画面、面朝中间的图纸；左边那只露出黄色侧脸，右边那只露出黄色的手，看起来是两只小奶蛙",
+  "两只小奶蛙一起展开一张羊皮纸图纸，上面画着带花窗格的哥特双尖拱窗，右边那只用手指指着图",
+  "脚手架左边一只木箱里插着锤子、凿子等工具",
+  "脚手架上搭着一块绣金色花纹、带流苏的深绿布",
+  "左上角垂下一串紫葡萄和葡萄叶",
+  "拱门顶上、右侧和左侧开着暗红近黑的玫瑰",
+  "左下角开着白百合",
+  "拱门后面是一段爬满藤蔓和紫藤花的哥特拱廊",
+  "远处山坡上有梯田葡萄园、柏树和一座白色大宅"
+ ],
+ "light": {
+  "zh": [
+   "专业",
+   "协作"
+  ],
+  "en": [
+   "Skill",
+   "Collaboration"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "闭门造车",
+   "各说各话"
+  ],
+  "en": [
+   "Working in isolation",
+   "Talking past each other"
+  ]
+ },
+ "states": {
+  "lack": "手艺是有的，却不愿把作品拿出来给人看，也不肯听别人的意见，一个人闷头做。",
+  "balance": "各人做自己擅长的，图纸和凿子对得上，有分歧就摊开来商量，作品因此更扎实。",
+  "excess": "太在乎别人的认可，一处雕花改了又改，开会比动手还多，作品迟迟交不出去。",
+  "blocked": "想好好合作、好好做，可分工不清、资源不到位，或者手艺根本没人看见。"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "major_01",
+ "name": {
+  "zh": "魔术师",
+  "en": "THE MAGICIAN"
+ },
+ "keywords": {
+  "zh": [
+   "意志",
+   "创造",
+   "行动"
+  ],
+  "en": [
+   "Will",
+   "Creation",
+   "Action"
+  ]
+ },
+ "upright": {
+  "zh": "你手里已经握着四种元素。专注意志，把想法变成现实的时刻到了。",
+  "en": "All four elements are already in your hands. Focus your will — it is time to turn ideas into reality."
+ },
+ "reversed": {
+  "zh": "才能被分散或误用，小心空有技巧却缺少方向，或被话术迷惑。",
+  "en": "Talent scattered or misused. Beware of skill without direction, or of being dazzled by clever words."
+ },
+ "advice": {
+  "upright": {
+   "zh": "清点手上已有的东西，你比想象中更准备好了。",
+   "en": "Take stock of what you already hold — you're more ready than you think."
+  },
+  "reversed": {
+   "zh": "少说一点，多做一件。",
+   "en": "Say a little less; do one more thing."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "主动表达会得到回应。你有魅力，也有能力经营好这段关系。",
+   "work": "资源和能力都已到位，适合启动、提案、谈判。把想法落到第一步行动上。"
+  },
+  "reversed": {
+   "love": "小心甜言蜜语，也别用技巧代替真心。",
+   "work": "想法太多、精力分散，或者只停留在嘴上。挑一件事做到底。"
+  }
+ },
+ "picture": {
+  "zh": "哥特礼拜堂的红色玫瑰窗前，奶蛙站在石祭坛后，一手高举发光的权杖，头顶浮着发光的无限符号；祭坛上摆着权杖、圣杯、短剑和五芒星金币。",
+  "en": "Before a red rose window in a gothic chapel, Naiwa stands behind a stone altar raising a glowing wand, a glowing infinity sign above its head; a wand, chalice, dagger and pentacle coin lie on the altar."
+ },
+ "symbols_zh": [
+  "右手高举一根顶端闪着星光的权杖",
+  "头顶浮着发红橙光的无限符号",
+  "祭坛上依次摆着金色短杖、宝石圣杯、短剑和刻五芒星的金币",
+  "雕着哥特尖拱的石祭坛，搭着两条深红金纹布",
+  "另一只手张开向外下方伸出",
+  "祭坛前开着白百合",
+  "黑红色玫瑰与百合混在一起",
+  "身后是巨大的红色彩绘玫瑰窗",
+  "两侧各有点燃的金色烛台",
+  "右侧拱窗外可见满月与拱桥，左侧窗外是城堡"
+ ],
+ "light": {
+  "zh": [
+   "技巧",
+   "创造"
+  ],
+  "en": [
+   "Skill",
+   "Creation"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "操纵",
+   "欺骗"
+  ],
+  "en": [
+   "Manipulation",
+   "Deception"
+  ]
+ },
+ "states": {
+  "lack": "想法很多却停在脑中，手边的工具迟迟没有拿起，事情一直停在「也许可以」。",
+  "balance": "把知识、工具和意图对准同一处，让想法一步步落成看得见的东西。",
+  "excess": "技巧压过了目的，开始用话术和手段左右他人，把控制当成了创造。",
+  "blocked": "能力和方法都在，却缺少材料、条件或机会，手里的工具一时无处施展。"
+ }
+}

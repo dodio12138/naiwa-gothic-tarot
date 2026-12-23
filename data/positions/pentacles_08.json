@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_08",
+ "up": {
+  "message": {
+   "zh": "手上有一件事正在悄悄变熟练。留意它和上个月比，哪里少了一个停顿，哪里少返工了一次，这类进步没有人会来通报。",
+   "en": "Something you do is quietly getting easier. Notice where you hesitate less than you did last month, or where one fewer correction was needed; nobody announces progress of that kind."
+  },
+  "past": {
+   "zh": "同一件事，你也许曾经做了一遍又一遍，谈不上有趣。今天和昨天看不出差别，要把最早做的那一件翻出来摆在旁边，才会吓一跳。",
+   "en": "The same thing, over and over: that may have been your work once, and it was hardly exciting. One day looked like the last; you'd have to dig out the very first piece and set it alongside to get a surprise."
+  },
+  "present": {
+   "zh": "你正处在练习的中段：新鲜劲过了，离得心应手还有一截。每天看着都差不多，可桌上做好的已经不止一枚，你也许还没回头数过。",
+   "en": "You're in the middle stretch of practice, past the novelty and still short of ease. The days look alike, yet more than one finished coin already lies on the table, and you may not have looked back to count."
+  },
+  "future": {
+   "zh": "眼下要一步步盯着才做得对的事，往后也许不用再想步骤，心思可以留给分寸和成色。可能也就在那时候，你开始看不上早先做的几件，那多半是眼力先长了。",
+   "en": "What you now have to follow step by step may one day need no counting out, leaving your attention for the finer judgements. That could also be when your earlier pieces start to look poor to you, most likely because your eye has improved first."
+  },
+  "obstacle": {
+   "zh": "标准一再往上提，交出去的日子就一再往后挪。你埋头修一处别人看不出的毛边，该抬头和人对一对方向的时候，反倒错过了。",
+   "en": "Each time the standard goes up, the handover date slips back. You're smoothing an edge nobody else can see, and missing the moment to look up and check the direction with someone."
+  },
+  "advice": {
+   "zh": "从手上的活里挑一个最小的环节，比如开头那一段，或者收尾那一步，只把它重做三遍。比一比第一遍和第三遍，再决定要不要往下改。",
+   "en": "Choose the smallest part of what you're working on, an opening or a finishing step, and redo only that three times. Compare the first with the third before deciding whether to change anything else."
+  },
+  "support": {
+   "zh": "做好的几枚已经挂在柱子上了，抬头就看得见。手生、心烦的时候，看一眼自己从前做成的东西，比听十句夸奖更能让你坐下来。",
+   "en": "The finished coins already hang on the post, in plain view. When you're clumsy or fed up, one look at what you've made before does more to settle you back in your seat than ten compliments."
+  },
+  "hidden": {
+   "zh": "你练的也许不止手上这一门。坐得住，肯返工，做坏了再来一枚，这些习惯可能已经悄悄带到别的事情里去了，你还没把它们算作收获。",
+   "en": "You may be practising more than the craft in front of you. Sitting still, redoing, spoiling one and starting another: habits like these could already have slipped into the rest of your life, though you haven't counted them as gains."
+  },
+  "conscious": {
+   "zh": "你想把一样本事练到拿得出手，做出来的东西，一眼就看得出比上一件好。夸奖可有可无，你更想听内行指出还差在哪里。",
+   "en": "You want to get one skill good enough to show, with each piece visibly better than the last. Praise is optional; what you'd really like is someone who knows the craft telling you what still needs work."
+  },
+  "self": {
+   "zh": "看得到长进，你才安心，眼里也总是下一处要改的地方。你给自己派的活，常常没写做到哪里算完；要是先画好一条线，到了就收工，你会对自己客气些。",
+   "en": "You feel settled when you can see improvement, and your eye is always on the next thing to fix. The tasks you set yourself often come without a finishing line; draw one first, stop when you reach it, and you'd be kinder to yourself."
+  },
+  "other": {
+   "zh": "你看到的是一个做得比说得多的人：不太会讲好听的，答应修的东西倒是真的修好了。你有时也想知道，对方专心做事的时候，会不会想到你。",
+   "en": "You see someone who does more than they say: short on pretty words, yet whatever they promised to fix does get fixed. Sometimes you wonder whether you cross their mind while they're so absorbed."
+  },
+  "bond": {
+   "zh": "感情落在一件件小事上：记得关窗，下次少放一点盐，吵过之后换种说法再试。你们还在学怎么相处，不过你觉得，比开始时顺了一些。",
+   "en": "The affection here lives in small acts: closing the window, using less salt next time, trying other words after a quarrel. You're both still learning how to be together, though to you it goes more smoothly than at the start."
+  },
+  "environment": {
+   "zh": "你待的地方看重真功夫，东西做得好不好，一眼就能看出来。周围人各忙各的，少有闲话，也少有人想起来夸你一句。",
+   "en": "You're somewhere that values real skill, where good work and poor work are told apart at a glance. People keep to their own tasks; there's little gossip, and few remember to offer a word of praise."
+  },
+  "hopes": {
+   "zh": "手艺越细，你看得见的毛病就越多，好像永远差那么一点。你盼着有一天做完能不再回头改，又担心那只是因为眼睛先偷懒了。",
+   "en": "The finer your work gets, the more faults you can see, as if it were always a touch short. You look forward to finishing something and leaving it alone, and worry it might only mean your eye had got lazy."
+  },
+  "option": {
+   "zh": "同一个动作，一天可能要做上几十遍。顺的时候，抬头天已经暗了；闷的时候，也许全靠刚修好的那一小处撑着。",
+   "en": "You may repeat the same movement dozens of times a day. When it goes well, you look up and it's already dark; when it's dull, one small part you've just got right might be all that keeps you going."
+  },
+  "factor": {
+   "zh": "最后的成果先放一放，想想每天真正要做的那些步骤。其中有多少是你做着不厌的，这一点和报酬、前景同样有分量。",
+   "en": "Set the final result aside for a moment and picture the steps you'd actually be doing each day. How many of them you could do without growing weary counts as much as pay or prospects."
+  },
+  "gain": {
+   "zh": "手艺是背得走的。换了地方、换了同伴，它可能照样认得你；一件件做下来，哪里是你的长处，也许不用别人讲你就知道。",
+   "en": "A craft can be carried on your back. In a new place, among other people, it might still answer to you; and piece by piece, you could come to know where your strengths are without being told."
+  },
+  "cost": {
+   "zh": "晚上和周末可能都给了练习，聚会、闲逛、陪人吃饭，一样样往后排。头几个月也许看不到回报，只看得到桌上那堆做坏的。",
+   "en": "Evenings and weekends may go to practice, with parties, idle walks and dinners moved back one by one. For the first few months you might see no return, only the heap of spoiled pieces on the bench."
+  },
+  "common": {
+   "zh": "你们好像都信得过动手这件事：坏了就修，做得不好就再来一次。能一起攒下的，多半是些亲手弄成的小东西，留着几处返工的痕迹也不要紧。",
+   "en": "You both seem to trust in doing: mend it if it breaks, try again if it turns out badly. What you gather together is likely to be small handmade things, and it's fine if they show where they were redone."
+  },
+  "conflict": {
+   "zh": "「再弄一会儿就好」说到第三遍，饭已经凉了。埋头做事的时候不觉得久，桌边却一直有人在看钟，磕碰就出在这段没人算过的时间里。",
+   "en": "By the third “just a bit longer,” dinner has gone cold. Time passes unnoticed when you're bent over the work, while someone at the table watches the clock; the friction sits in that stretch nobody counted."
+  },
+  "communication": {
+   "zh": "夸人或者提意见，都落到具体的一处：哪个句子好，哪一步可以再早些。说得越细，别人越知道怎么接，也越不会听成是在评判人。",
+   "en": "Whether praising or correcting, point to one exact spot: which sentence works, which step could come sooner. The more precise you are, the easier it is to answer, and the less it sounds like a verdict on the person."
+  },
+  "body": {
+   "zh": "同一个姿势坐久了，肩和手会先提醒你。你的精力适合一段一段地用：做完一小节就起身，倒杯水，让眼睛看看远处的树。",
+   "en": "After a long spell in one position, your shoulders and hands are the first to remind you. Your stamina works best in sections: finish a small part, get up, pour some water, and let your eyes rest on a distant tree."
+  },
+  "mind": {
+   "zh": "你脑子里转的都是怎么改进：换个顺序，少一道工序，上次那个错这回从哪里避开。念头很实在，一件接一件，躺下了也还在排。",
+   "en": "Your thoughts keep turning on improvements: a different order, one step fewer, how to avoid last time's mistake. They're practical and come one after another, and they go on lining up after you've gone to bed."
+  },
+  "spirit": {
+   "zh": "专心做一件事的时候，时间过得没有声响，你觉得踏实。意义对你来说离得很近，就在手底下这一笔里，不必去远处找。",
+   "en": "When you're absorbed in one task, time passes without a sound and you feel grounded. Meaning is close at hand for you, in the very stroke you're making, with no need to go looking far away."
+  },
+  "persona": {
+   "zh": "你的门面就是那张旧工作台：碎屑没扫，工具按顺手的次序摆着。一件事开头，你先磨工具，磨到自己满意才下手，招牌倒一直忘了挂。",
+   "en": "Your shopfront is that old workbench, shavings unswept, tools laid out in the order you reach for them. You begin by sharpening until you're satisfied, and you keep forgetting to hang up a sign."
+  },
+  "shadow": {
+   "zh": "手艺这么熟了，你也许偶尔想乱来一回：不量尺寸，不打草稿，凭高兴刻一枚歪的。你把这个念头当成偷懒，赶紧又把凿子握正。",
+   "en": "Now that your hands know the work, you may sometimes want to misbehave: no measuring, no sketch, one crooked coin just for fun. You file the thought under laziness and straighten the chisel."
+  },
+  "whole": {
+   "zh": "有的日子你能为一个细节磨上半天，有的日子连碗都懒得洗。歇着的那一天也算在手艺里，许多新鲜主意，是手空下来以后才冒出来的。",
+   "en": "Some days you'll spend hours on a single detail; other days you can't be bothered to wash a bowl. The idle day belongs to the craft as well, since plenty of fresh ideas turn up only once your hands are empty."
+  },
+  "origin": {
+   "zh": "底子大概打得很朴素，像画里那张粗糙的旧木桌：几样工具，一块能坐下来的地方。后来的一切，都是从做完一个、再做下一个里长出来的。",
+   "en": "The foundation was probably plain, like the rough old table in the card: a few tools and a place to sit. Everything since has grown out of finishing one and starting on the next."
+  },
+  "disturbance": {
+   "zh": "可能是路过时看见一件做得更好的东西，只看了一眼。回到桌前，自己手里那件忽然处处要改；没有人说它不好，是你的眼睛先往前走了一步。",
+   "en": "Perhaps you passed something better made and gave it a single glance. Back at your table, your own piece suddenly needed work all over. Nobody had said it was bad; your eye had simply moved a step ahead."
+  },
+  "gravity": {
+   "zh": "让你一次次坐回桌前的，是「还能再好一点」这个念头。画里的木柱上已经挂了五枚星币，换作是你，手还是会伸向下一枚。",
+   "en": "What brings you back to the table again and again is the thought that it could be a little better. Five coins already hang on the post in the card, and in that chair you'd still be reaching for the next."
+  },
+  "resources": {
+   "zh": "手头要是有余钱，你多半先想到工具和学费，别处倒可以将就。手上最值钱的是练出来的熟练，它不占地方，别人借不走，用得越多越顺。",
+   "en": "If there's money to spare, you probably think of tools and lessons first and make do elsewhere. The most valuable thing you own is practised skill: it takes up no room, nobody can borrow it, and it improves with use."
+  },
+  "roots": {
+   "zh": "家对你来说，是那些每天重复也不嫌烦的小动作：烧水，擦桌子，把鞋摆正。做完这一套，心就落下来了，外面的事也跟着远了。",
+   "en": "Home, for you, is made of small actions you don't mind repeating: boiling water, wiping the table, setting the shoes straight. Once the round is done your mind settles and the outside world recedes."
+  },
+  "joy": {
+   "zh": "你会为一个小细节乐上半天：杯沿终于捏圆了，那一段终于不卡了。别人未必看得出差别，你自己知道，手上又多会了一点。",
+   "en": "A small detail can keep you happy for hours: the rim of the cup is round at last, that tricky passage finally flows. Others may not see the difference, but you know your hands have learned a little more."
+  },
+  "daily": {
+   "zh": "活排得清清楚楚，一件做完再拿下一件，这样的日子最合你的脾气。收工时桌上那一小堆金色卷屑，就是这一天的凭证。",
+   "en": "Tasks in clear order, one finished before the next is picked up: days like this suit your temperament. A little heap of golden shavings on the table at closing time is proof enough of the day."
+  },
+  "shared": {
+   "zh": "亲近在你这里像一门手艺，同一句早安说上几百遍，也许哪一遍就有了自己的味道。变化很小，小到隔半年回头，才看得出来。",
+   "en": "Closeness, with you, is something like a craft: say the same good morning a few hundred times, and at some point it may take on a flavour of its own. The change is so small that you only see it looking back after half a year."
+  },
+  "horizons": {
+   "zh": "去了别的地方，你会盯着人家的接缝看：桌腿怎么榫上的，石头怎么咬住的。道理在你眼里都有个做法，看懂了做法，才算看懂了道理。",
+   "en": "In a new place you find yourself studying the joints: how a table leg is fitted, how the stones grip each other. Every idea has a way of being made, as you see it, and you grasp the idea once you've grasped the making."
+  },
+  "calling": {
+   "zh": "东西上没有署名，熟悉的人也认得出是你做的，这大概就是你要的名声。它来得慢，不过中间那些重复的日子，你倒不觉得白过。",
+   "en": "A piece with no name on it that people who know your work can still tell is yours: that's probably the reputation you want. It comes slowly, though you don't feel the repetitive days in between are wasted."
+  },
+  "community": {
+   "zh": "你合得来的，是一起练功夫的人：交换做法，互相挑毛病，谁有进步都看得出来。对往后的愿望也不大，有这么一张长桌就很好。",
+   "en": "You get along with people who are practising too: trading methods, finding one another's flaws, noticing who has improved. Your wish for the years ahead is modest, a long table with company like that."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "工具还握着，眼睛没有落在活上：画里如此，你近来也许也有这样的时候。留意一下，自己是做得太赶，还是重复到忘了当初为什么开始。",
+   "en": "Tools in hand, eyes not on the work: so it is in the card, and so it may be with you at times lately. Notice whether you're rushing, or whether repetition has worn away the reason you began."
+  },
+  "past": {
+   "zh": "以前练东西，你也许多半靠自己摸索，做对做错都没人说一声。走过的弯路里，有几条是死胡同，也有一两条，让你碰巧摸到了没人教过的做法。",
+   "en": "In the past you may have had to work things out mostly alone, with nobody to say whether you had it right. Some of the detours were dead ends, and one or two happened to lead you to a method no one had taught you."
+  },
+  "present": {
+   "zh": "每天做的事差不多，量没有少，味道淡了。手停不下来，心思却常常飘到别处，做完一件，也没觉得离哪里更近了一点。",
+   "en": "The days are filled with much the same tasks, as many as ever, and the flavour has gone. Your hands keep going while your mind drifts elsewhere, and finishing one more doesn't feel like getting closer to anything."
+  },
+  "future": {
+   "zh": "再这样赶下去，返工也许会慢慢多起来，省下的时间又还了回去。若是中途肯停一停，换个练法，手感可能还会回来。",
+   "en": "If the rushing goes on, corrections may gradually pile up and take back the time you saved. Pause partway and try another method, and the feel for it could return."
+  },
+  "obstacle": {
+   "zh": "你想跳过枯燥的那一段，直接到会了的那一天。基础里有一步一直没弄扎实，每次做到那里就绕开，后面的东西也就跟着不稳。",
+   "en": "You'd like to skip the dull part and arrive at the day you can already do it. One basic step was never made solid; you go around it every time, and whatever rests on it wobbles."
+  },
+  "advice": {
+   "zh": "把那件做到麻木的活儿，从头教给一个没做过的人。讲到「为什么要这样」时卡住的那一步，就是可以先改的地方。",
+   "en": "Take the task you've gone numb to and teach it from the beginning to someone who has never done it. The step where you get stuck explaining why it's done that way is the one to change first."
+  },
+  "support": {
+   "zh": "做腻了，说明你已经熟到不用多想，这份熟练是现成的。拿它去应付必须交的部分，腾出来的心思可以用在真正想学的地方。",
+   "en": "Being bored with it means you can do it almost without thinking, and that fluency is ready to use. Let it carry the parts that must be delivered, and spend the attention you free up on what you want to learn."
+  },
+  "hidden": {
+   "zh": "味道变淡，也许是从标准换了主人开始的。起初你照自己的眼光做，后来可能慢慢改成照着能过关的样子做，哪一天换的，谁也没留意。",
+   "en": "The flavour may have started to go when the standard changed hands. At first you worked to your own eye; later, bit by bit, it could have become a matter of whatever would pass, and nobody noticed the day it switched."
+  },
+  "conscious": {
+   "zh": "你眼下的目标很简单：快点弄完。哪几处还欠火候，你心里有数，只是期限摆在那里，先顾着交得出去。",
+   "en": "Your aim at the moment is simple: get it finished. You know which parts could use more work, but the deadline is there, and having something to hand over comes first."
+  },
+  "self": {
+   "zh": "你有些厌烦，又怪自己不够用心。再加一把劲，也许只会更烦；停一停，看看手上这些哪些还是你想要的，你反而可能重新坐得住。",
+   "en": "You're rather fed up, and you blame yourself for not caring enough. Another push might only make it worse; pause and see which of these things you still want, and you may find you can settle to them again."
+  },
+  "other": {
+   "zh": "你看到的对方样样照做，问候有，陪伴也有，就是像在赶一张清单。你有时很想说句没头没尾的话，看看那边会不会抬起头来。",
+   "en": "You see someone who does everything that's expected, the greetings, the time together, as if working down a list. Sometimes you're tempted to say something completely random, just to see whether they'd look up."
+  },
+  "bond": {
+   "zh": "白天的耐心都给了手上的活，轮到彼此，常常只剩应付的几声。话是答了，人还在别处，这一点，你也许比谁都先觉出来。",
+   "en": "The day's patience goes to the work at hand, and what's left for each other is often a few absent-minded replies. The answers come, the attention is elsewhere, and you may have been the first to notice."
+  },
+  "environment": {
+   "zh": "周围催得紧，看的是数量和速度，慢工细活没人等。你跟着这个节奏走，难免把「过得去」当成了标准。",
+   "en": "People around you are in a hurry and count quantity and speed; nobody waits for careful work. Keeping up with that pace, it's easy to let “good enough” become the standard."
+  },
+  "hopes": {
+   "zh": "认真做了还是平平，是你最怕的结果，所以总留着一句「没太用心」当退路。可你一直惦记的，也正是放开手认真做一回。",
+   "en": "To try your hardest and still be ordinary is what you fear most, so you keep “I didn't really try” in reserve. And what stays on your mind is precisely that: giving it your all for once."
+  },
+  "option": {
+   "zh": "没有人盯着，也没有人带，做到几分全看当天的心情。有时你可能一上午都在原地打转，有时随手一试，倒试出一个自己的路数。",
+   "en": "With nobody watching and nobody teaching, how well it goes would hang on the day's mood. You might circle the same spot all morning, or try something offhand and hit on a method of your own."
+  },
+  "factor": {
+   "zh": "先看看这件事留了多少余地：有时间重做一遍，有人可以问，还是从头到尾只够赶完。同样的力气，放在这两种条件里，做出来的东西很不一样。",
+   "en": "Weigh how much room this leaves you: time to redo things and someone to ask, or only just enough to rush to the end. The same effort produces very different work under those two conditions."
+  },
+  "gain": {
+   "zh": "这条路要求不高，也许正好让你喘口气。没有人等着验收，你可能会重新摸到一点手感，做着做着，又觉得有意思了。",
+   "en": "This path asks little, which might be just the breather you could use. With nobody waiting to inspect the result, you may find your touch again and, somewhere along the way, start to enjoy it."
+  },
+  "cost": {
+   "zh": "将就着做久了，原先喜欢它的那股劲也许会磨薄。等到真有一个空下午，工具就在手边，你可能反而不想碰了。",
+   "en": "Make do for long enough and the fondness you started with may wear thin. When a free afternoon finally comes and the tools are right there, you might find you'd rather leave them alone."
+  },
+  "common": {
+   "zh": "你们看上去都是闲不住的人，坐着聊天，手里也要找点事做。碰上忽然空出来的半天，两个人反倒都有点不知道怎么过。",
+   "en": "You both seem to be people who can't sit idle, finding something for your hands to do even while you chat. Given an unexpected free afternoon, neither of you quite knows how to spend it."
+  },
+  "conflict": {
+   "zh": "小到洗碗，大到一趟旅行的安排，做到几分才算完，你们手里没有同一把尺。「随便弄弄就行」让人着急，「既然做就做好」也让人着急。",
+   "en": "From washing up to planning a trip, you don't share a measure for when a thing is done. “Any old way is fine” is exasperating, and so is “if we do it, let's do it properly.”"
+  },
+  "communication": {
+   "zh": "敷衍的回答多半听得出来。没空细说，就讲明什么时候有空；一连几声「嗯嗯」当时省事，事后往往要花更多话去解释。",
+   "en": "Half-hearted replies are usually recognised for what they are. If you can't talk properly now, say when you can; a string of “mm-hm” saves time in the moment and often takes more explaining afterwards."
+  },
+  "body": {
+   "zh": "手熟了，身子就容易被忘在一边：灯暗了也没去开，一抬头已经过了饭点。忙的又多是重复的活，一天下来很累，却说不出做成了什么。",
+   "en": "Once your hands know the work, the rest of you is easily forgotten: the room has gone dark, no lamp is on, and dinner time has passed. Much of it is repetition, so by the end of the day you're worn out and can't quite say what got done."
+  },
+  "mind": {
+   "zh": "做着做着，脑子就溜到别处去了：这样练到底有没有用，别人是不是早就会了。手还在动，心里已经给自己打了分，打得还偏低。",
+   "en": "Partway through, your mind slips off: whether this practice is any use, whether everyone else has long since got the hang of it. Your hands are still moving while you've already given yourself a mark, and a stingy one."
+  },
+  "spirit": {
+   "zh": "曾经让你入神的那件事，近来只剩下步骤。金色的卷屑散了一桌，看着热闹，你想找的是头一回做成一枚时的那点高兴。",
+   "en": "The thing that used to absorb you has lately shrunk to a list of steps. Golden shavings lie all over the table, a busy sight, and what you're looking for is the small delight of finishing your very first piece."
+  },
+  "persona": {
+   "zh": "「在忙」是你的门牌，挂久了，自己进出都要先看它一眼。新的活来敲门，你把手头的一件件数给它听，数着数着，它就走了。",
+   "en": "“Busy” is the sign on your door, and it's hung there so long that even you check it on the way in. When new work knocks, you list everything you already have, and before you've finished it has gone."
+  },
+  "shadow": {
+   "zh": "有几处你可能是糊弄过去的，外人看不出来，你每次路过都知道是哪几处。别人越夸，你越想把那件东西往里挪一挪。",
+   "en": "There may be a few spots you fudged. No one else can tell, but you know each one whenever you pass. The more people praise the piece, the more you want to push it further back on the shelf."
+  },
+  "whole": {
+   "zh": "你做过的东西摆成一排，大概有的收尾很急，有的边角磨了又磨，都认得出是你的手。急和细都算你的，抽走哪一种，那一排都会缺一块。",
+   "en": "Line up the things you've made, and some were probably finished in a hurry while others had their edges smoothed again and again, all recognizably yours. Take away either kind and the row would have a gap."
+  },
+  "origin": {
+   "zh": "底下可能是一份急着交的活：先做出来，好不好以后再说。那个「以后」一直没排上，赶工的做法倒留了下来，成了每天的样子。",
+   "en": "Underneath there may be a job that was due in a hurry: get it done, worry about quality later. That “later” never made it onto the schedule, while the rushed way of working stayed and became the everyday one."
+  },
+  "disturbance": {
+   "zh": "顺着惯性过的日子，可能是被一件小事打断的，比如一样用惯的工具坏了。活停下来，屋子忽然安静，你才有工夫看看自己平时都在忙什么。",
+   "en": "Days that ran on habit may have been interrupted by something small, such as a familiar tool breaking. With the work stopped and the room suddenly quiet, there was time to see what usually keeps you busy."
+  },
+  "gravity": {
+   "zh": "把你往前拽的是数目：再做一件，就凑够整数了。数字往上走，你心里就踏实一点，至于做的是哪一件，反倒不太要紧。",
+   "en": "What tugs you along is the count: one more and you'll reach a round number. Each time the figure goes up you feel a little more settled, and which piece it was hardly seems to matter."
+  },
+  "resources": {
+   "zh": "画里那只围裙口袋，只插着三把工具，你手边的大概比这多。样样都花过钱和工夫，真正在乎的或许只有一两样，看看哪一件磨得最旧。",
+   "en": "The apron pocket in the card holds only three tools, and you probably have more than that within reach. All of them cost money and effort, and you may truly care about only one or two; see which is the most worn."
+  },
+  "roots": {
+   "zh": "屋里的活也许成了另一份工，擦完这一遍，心里已经在排下一遍。可是灰落下来又擦掉，本来就没有交卷的那一天，歇在半当中也不算没做完。",
+   "en": "Housework may have turned into a second job, and as you finish one round you're already planning the next. But dust settles and is wiped away with no final deadline, so stopping in the middle doesn't count as leaving it undone."
+  },
+  "joy": {
+   "zh": "爱好一旦有了打卡和排名，就有点像上班。留一件不求长进的事给自己，比如乱弹几下琴，弹错了也没有下一遍要练。",
+   "en": "Once a hobby has streaks and rankings, it starts to feel like a job. Keep one thing you don't have to get better at, like messing about on a piano, with no second take when you hit a wrong note."
+  },
+  "daily": {
+   "zh": "一样的菜，一样的步骤，你已经能一边走神一边做完。错漏就是这时候溜进去的，盐放了两回，要等尝到嘴里，你才想起刚才没有留心。",
+   "en": "Same dish, same steps, and you can finish it while your mind is elsewhere. That's when mistakes slip in: the salt goes in twice, and only at the first taste do you remember that you weren't paying attention."
+  },
+  "shared": {
+   "zh": "两个人之间，有些付出已经成了默认：谁洗碗，谁订票，谁记着别人的生日。做的人做惯了，看的人看惯了，需要有人重新说一声谢谢。",
+   "en": "Between two people, some efforts have turned into defaults: who washes up, who books the tickets, who remembers the birthdays. Both have grown used to it, and someone needs to say thank you afresh."
+  },
+  "horizons": {
+   "zh": "你想弄懂的那门学问，门槛也许有点高：找不到人问，书也看得半懂不懂。退回最浅的那一本重新看起，离远处的那座山并没有变远。",
+   "en": "The subject you want to understand may have a high doorstep: nobody to ask, and books that only half make sense. Going back to the simplest one doesn't put the far mountain any farther away."
+  },
+  "calling": {
+   "zh": "你想早点被人叫一声行家，中间那段没人认得的日子，可能比活儿本身还难熬。招牌上的字你也许早就想好了，底下要摆什么，还在一件件做。",
+   "en": "You'd like to be called an expert sooner rather than later, and the stretch when nobody knows your name may be harder to bear than the work. The sign might already be worded; what goes beneath it is still being made."
+  },
+  "community": {
+   "zh": "你也许想和朋友多待一会儿，又总被手头的事绊住。对以后的愿望里若是有这些人，去坐半个钟头，什么成果都不带，也算到场。",
+   "en": "You may want more time with friends and keep getting held up by what's in hand. If they're part of the future you wish for, turning up for half an hour with nothing to show still counts as being there."
+  }
+ }
+}

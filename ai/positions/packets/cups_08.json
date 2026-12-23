@@ -1,0 +1,90 @@
+{
+ "id": "cups_08",
+ "name": {
+  "zh": "圣杯八",
+  "en": "EIGHT OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "离开",
+   "寻找意义",
+   "放下"
+  ],
+  "en": [
+   "Walking away",
+   "Seeking meaning",
+   "Letting go"
+  ]
+ },
+ "upright": {
+  "zh": "八只杯子码得整整齐齐，你却选择离开。不是它们不好，而是你需要去寻找更深的东西。",
+  "en": "Eight cups stacked neatly — and you walk away. Not because they're bad, but because you need something deeper."
+ },
+ "reversed": {
+  "zh": "想走却走不了，或走了又回头；也可能是害怕面对内心的空缺。",
+  "en": "Wanting to leave but unable, or leaving and coming back; perhaps fearing the emptiness inside."
+ },
+ "advice": {
+  "upright": {
+   "zh": "问问自己：你在找的到底是什么？",
+   "en": "Ask yourself: what are you really looking for?"
+  },
+  "reversed": {
+   "zh": "离开不是失败，是换个方向找。",
+   "en": "Leaving isn't failing — it's searching elsewhere."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段关系已经无法满足内心，选择离开或暂停。",
+   "work": "辞职、转行，或放下一个做得不错却没意义的项目。"
+  },
+  "reversed": {
+   "love": "明知不合适却舍不得走。",
+   "work": "反复横跳，迟迟下不了离开的决心。"
+  }
+ },
+ "picture": {
+  "zh": "深蓝紫色的夜里，天上一轮日食般的月亮只剩一弯亮边；奶蛙披着带金色刺绣的深紫破边短斗篷，右手拄一根顶端弯曲的木杖，沿湖边岩石小路向右走去，头侧向右。左下岩石上整齐排着两排、每排四只的银金圣杯。远处是雾中的群山、哥特城堡废墟和拱桥，前景有黑玫瑰、金色荆棘藤和白百合。",
+  "en": "On a deep blue-purple night, a moon like an eclipse shows only a thin bright rim; Naiwa, in a short ragged dark-purple cape with gold embroidery, leans on a crook-topped wooden staff in its right hand and walks right along a rocky lakeshore path, head turned to the right. On the rocks at lower left stand eight silver-gold cups in two neat rows of four. Misty mountains, gothic castle ruins and arched bridges lie in the distance, with black roses, gold thorny vines and white lilies in front."
+ },
+ "symbols_zh": [
+  "奶蛙背向杯子、朝画面右边沿岩石小路迈步走开，身体大半背对观者，头侧向右，看得到一只完整的眼睛和另一只眼的边缘，目光朝右前方，嘴是平线，看不出沮丧",
+  "深紫近黑、毛边破烂的短斗篷，边缘有金色卷纹刺绣，领口一枚金色圆扣，斗篷向后飘",
+  "右手拄着一根扭曲的深色木杖，杖顶弯成钩形",
+  "八只银金圣杯在岩石上排成两排、每排四只",
+  "天上一轮被黑影遮住的月亮，只剩左下一弯细亮边，周围是翻卷的云",
+  "雾中有几座尖峭的深色山峰",
+  "一片夜色湖面，月光在水上反射，右下漂着几片浮叶",
+  "左上崖上是亮着灯窗的哥特城堡和多孔拱桥，右侧山上也有亮灯的建筑",
+  "左上树枝、左侧和下方开着黑玫瑰，缠着金色荆棘藤",
+  "左侧和左下开着带露的白百合",
+  "小路边开着紫色小野花"
+ ],
+ "light": {
+  "zh": [
+   "放下",
+   "寻找"
+  ],
+  "en": [
+   "Letting go",
+   "Seeking"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "逃离",
+   "一走了之"
+  ],
+  "en": [
+   "Escape",
+   "Walking out on everything"
+  ]
+ },
+ "states": {
+  "lack": "明知这里已经不再滋养自己，却舍不得投入过的一切，日复一日地留着。",
+  "balance": "承认眼前的东西没有错，只是不再是自己要的，于是好好收拾，安静地走开。",
+  "excess": "一觉得不对劲就离开，什么都不收尾，换了很多地方，带着的空缺却还是同一个。",
+  "blocked": "心早已准备好离开，却被责任、经济或承诺绑着，只能在原地望着远处的山。"
+ }
+}

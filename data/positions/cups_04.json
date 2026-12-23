@@ -1,0 +1,311 @@
+{
+ "card": "cups_04",
+ "up": {
+  "message": {
+   "zh": "最近你说「没兴趣」的次数，可能比平时多。先不急着逼自己打起精神，也不急着下结论，也许真的不合胃口，也许只是累了。",
+   "en": "You may be saying “not interested” more often than usual. There's no need yet to push yourself into enthusiasm or to draw conclusions; perhaps it isn't to your taste, or perhaps you're simply tired."
+  },
+  "past": {
+   "zh": "以前你也许是来什么接什么，一样一样答应下来，到后来手里满满的，没几件是自己想要的。先停一停再伸手，大概就是那时学会的。",
+   "en": "You may once have taken whatever came, saying yes to one thing after another until your hands were full and little in them was what you wanted. That's probably when you learned to pause before reaching out."
+  },
+  "present": {
+   "zh": "可做的事摆着好几样，就是提不起劲，像画里那位，抱着手臂，面前整整齐齐三只杯子。左边云中的手还托着第四只，你也许没看见。",
+   "en": "There are several things you could do, and no appetite for any of them, like the figure in the card with folded arms and three cups lined up in front. The hand in the cloud holds a fourth, which you may not have seen."
+  },
+  "future": {
+   "zh": "这样歇下去，倦意也许会慢慢散开，想要的和不想要的又能分出来。也可能歇成了习惯，要等一件真正在意的事，才让你想站起身。",
+   "en": "With rest, the weariness may lift by degrees, and you could tell again what you want from what you don't. Or resting might turn into a habit, until something you truly care about makes you want to stand up."
+  },
+  "obstacle": {
+   "zh": "递来的东西，偏偏赶在你最没胃口的时候。究竟是它真的不合适，还是眼下什么都不合适，你也分不出来，两种「不要」听上去一模一样。",
+   "en": "What's on offer has arrived just when you have the least appetite. It's hard to tell whether it truly doesn't suit you or whether nothing would right now, since both kinds of no sound exactly the same."
+  },
+  "advice": {
+   "zh": "从最近推掉的事里挑一件，回头再看五分钟，不用答应什么。看完仍然没感觉，就放心地放下。",
+   "en": "Choose one thing you recently turned down and give it another five minutes, with no obligation to say yes. If you still feel nothing, put it aside with a clear conscience."
+  },
+  "support": {
+   "zh": "树荫底下没有人催你，这段时间可以用。三只杯子都在面前摆着，又不会跑，看清楚自己是没兴趣还是累了，再伸手也不晚。",
+   "en": "Nobody is hurrying you under the tree, and that time is yours to use. The cups are set out in front of you and won't run off; you can work out whether you're uninterested or just tired before reaching for one."
+  },
+  "hidden": {
+   "zh": "提不起劲的背后，可能是有个愿望落了空，你还没跟自己说起。旁边那些现成的东西再好，也填不进那个形状的空缺。",
+   "en": "Behind the lack of interest there may be a wish that came to nothing, one you haven't mentioned even to yourself. However good the other things on hand are, they don't fit a gap of that shape."
+  },
+  "conscious": {
+   "zh": "你知道自己厌倦了，也不打算装作有兴趣。在答应任何事之前，你想先弄明白，到底还缺了哪一样。",
+   "en": "You know you're bored with it all, and you don't intend to fake enthusiasm. Before saying yes to anything, you want to work out what exactly is missing."
+  },
+  "self": {
+   "zh": "你需要一段不用回应任何人的时间。眼下能拿出来的热情不多，你也清楚自己并不冷漠，只是想先留一点给自己。",
+   "en": "You need some time when nobody requires an answer. There isn't much warmth to hand out at present, and you know you aren't cold; you'd just like to keep a little for yourself first."
+  },
+  "other": {
+   "zh": "你兴冲冲讲一件事，对方多半只「嗯」一声。在你眼里，这个人很像画里抱着手臂坐在树下的那位，旁边递来什么，都先搁着不看。",
+   "en": "You tell a story with excitement and mostly get an “mm” in return. In your eyes this person is much like the figure under the tree with folded arms, leaving whatever is held out to them unlooked at for now."
+  },
+  "bond": {
+   "zh": "没有争吵，也没什么新鲜事，你们的来往成了例行公事。递过来的好意还摆在那里，久了，谁也没想起去碰一碰。",
+   "en": "There are no quarrels and nothing new either; seeing each other has become routine. Kind gestures are still set out between you, and after a while nobody thinks to pick them up."
+  },
+  "environment": {
+   "zh": "也许常有人把现成的安排、一句「你该试试」递到你面前。那是出于好意，只是多半看不出，你眼下最想要的是清静一会儿。",
+   "en": "People may often hold out ready-made plans to you, or a “you should try this.” They mean it kindly, and probably can't tell that what you'd like most just now is a little quiet."
+  },
+  "hopes": {
+   "zh": "你说什么都不想要，心里却留着一个位置，等一件能让你坐直身子的事。真来了又会为难，因为那就得离开树荫，再投入一次。",
+   "en": "You say you want nothing, yet you keep a place free for something that would make you sit up. Its arrival would be awkward too, since you'd have to leave the shade and commit yourself again."
+  },
+  "option": {
+   "zh": "最像一个没有安排的星期天下午，茶凉了再续一杯。如果你正缺觉，也许会待得很舒服；要是早就闲够了，可能一会儿就想起身。",
+   "en": "Picture a Sunday afternoon with nothing planned, topping up the tea when it goes cold. If you're short of sleep, it might feel lovely; if you've idled long enough already, you may soon want to get up."
+  },
+  "factor": {
+   "zh": "兴致低的时候，好坏都像一个味道，有些选项可能还没看清就先被推掉了。眼前摆出来比较的是不是全部，值得回头看一眼。",
+   "en": "When you're listless, good and bad taste much the same, and some options may have been waved away before you'd properly seen them. It's worth glancing back to check whether what you're comparing is everything there was."
+  },
+  "gain": {
+   "zh": "没有人催，也不必表态，一个下午就只是一个下午。坐着坐着，或许会想起自己原本喜欢的是什么，那样东西可能小得让你发笑。",
+   "en": "With no one hurrying you and no position to take, an afternoon could just be an afternoon. Sitting there, you might remember what you liked in the first place, and it may be small enough to make you laugh."
+  },
+  "cost": {
+   "zh": "你停下来，别的事不会跟着停。你可能会错过一两个邀请，也可能让关心你的人觉得，自己的话总是落空。",
+   "en": "You may stop, but other things don't stop with you. An invitation or two could pass you by, and those who care about you may feel that their words never land."
+  },
+  "common": {
+   "zh": "你们之间也许有几样老一套：常坐的位子，点过很多次的菜。新鲜是谈不上了，可谁先到，都会顺手把另一个人的那份也点好。",
+   "en": "There may be a few old routines between you: the usual seats, the dish you've ordered many times. It's hardly exciting any more, yet whoever gets there first orders for the other as well."
+  },
+  "conflict": {
+   "zh": "一个兴冲冲地拿来新主意，一个连眼皮都没抬。递的人觉得被泼了冷水，坐着的人觉得，自己连歇一会儿都不行。",
+   "en": "One arrives glowing with a new idea, the other barely glances up. The one offering feels rebuffed, and the one sitting there feels they can't even have a moment's rest."
+  },
+  "communication": {
+   "zh": "「再说吧」听起来像答应，也像关门。没兴趣就说没兴趣，想改天再谈就说改天，别人便不用猜你的意思。",
+   "en": "“We'll see” can sound like a yes and like a door closing. If you aren't interested, say so; if you'd rather discuss it another day, say that, and no one has to guess."
+  },
+  "body": {
+   "zh": "想坐着，想发呆，想靠着点什么，身体是在向你讨一个暂停。树荫下的半小时，看上去什么也没做，对它来说却是正经事。",
+   "en": "Wanting to sit, to stare into space, to lean on something: your body is asking for a pause. Half an hour in the shade of a tree looks like doing nothing, but to your body it's serious business."
+  },
+  "mind": {
+   "zh": "念头转得很慢。计划列了三条，哪条都不讨厌，哪条也都不想动，像在等一个还没出现的理由。",
+   "en": "Your thoughts turn slowly. There are three plans on the list, none of them unpleasant and none you feel like starting, as if you were waiting for a reason that hasn't shown up."
+  },
+  "spirit": {
+   "zh": "从前让你觉得有意思的事，最近像泡了太多遍的茶，淡得没味道。找不到新的寄托也不要紧，这块地方可以先空着。",
+   "en": "Things that used to mean something to you now taste like tea from leaves steeped too many times. It's all right not to have found a replacement; that place can stay empty for a while."
+  },
+  "persona": {
+   "zh": "别人打招呼，你点个头，手还抱在胸前。那姿势像挂了块「稍后再来」的牌子，其实你多半只是乏了，没有赶谁走的意思。",
+   "en": "Someone says hello and you nod, arms still folded. It looks like a “back later” sign, though most likely you're just worn out and not trying to send anyone away."
+  },
+  "shadow": {
+   "zh": "嘴上说「没事」，心里可能有点盼着有人多问一句。没人再问的时候，你也许会把那句「没事」再说一次，比刚才响一点。",
+   "en": "You say “I'm fine” while perhaps half hoping someone will ask one question more. When nobody does, you may say “I'm fine” a second time, slightly louder than before."
+  },
+  "whole": {
+   "zh": "你的兴趣像林子里那条小溪，有一段走在石头底下，看不见，水声还在。没劲的这一阵也算在河道里，不用另外记成空白。",
+   "en": "Your interest is like the little stream in the woods: for a stretch it runs under the stones, out of sight but still audible. This flat spell is part of the course, not a blank in it."
+  },
+  "origin": {
+   "zh": "最初也许是一种「够了」的感觉：日子平顺，不用多想，也很久没有盼过什么了。事情就是从这份平静里起头的，省力，也少了点劲头。",
+   "en": "It may have begun with a feeling of “enough”: life was smooth, there was no need to think much, and it had been a long time since you'd looked forward to anything. This started from that calm, easy and a little short of drive."
+  },
+  "disturbance": {
+   "zh": "也许就在很平常的一天，你忽然发觉手上的事都没了滋味。说不上是哪件事引起的，只是推着你往前走的那股劲停了，日子空出一块来。",
+   "en": "It may have been on a perfectly ordinary day that you noticed nothing you were doing had any flavour. You couldn't say what brought it on; the momentum that used to carry you simply stopped, and left a gap in the days."
+  },
+  "gravity": {
+   "zh": "算了，下次吧，就这样也行：有股往回坐的力气总在拉你。它带来的舒服是真的，所以每次要起身，都得多用一点劲。",
+   "en": "Never mind, next time, this will do: something keeps drawing you back into your seat. The comfort it offers is real, which is why getting up takes a little extra effort every time."
+  },
+  "resources": {
+   "zh": "眼下花钱不怎么管用：新的买回来，没两天就和旧的放在一起。好在不想要也有便利的地方，钱包和柜子都跟着歇了一季。",
+   "en": "Spending doesn't do much for you at present; a new thing is home two days and already sits with the old. There's some convenience in not wanting, though: your purse and your cupboards both get a season's rest."
+  },
+  "roots": {
+   "zh": "样样都在老地方，窝在里面很省心，家对你也许就是这样。待得太舒服时，它也可能只剩一个用处，就是不必见人。",
+   "en": "Everything in its usual place, a spot to curl up in without a care: home may be like that for you. When it gets too comfortable, though, it can be reduced to a single use, which is not having to see anyone."
+  },
+  "joy": {
+   "zh": "一时找不到想玩的，看别人玩得起劲，倒也愿意在旁边坐坐。当观众也算参与，看着看着，也许就知道自己想碰哪一样了。",
+   "en": "Nothing tempts you to play just now, though you don't mind sitting by while others enjoy themselves. Watching is a way of taking part, and as you watch, you may find out which thing you'd like to try."
+  },
+  "daily": {
+   "zh": "日程一格挨着一格，你带着倦意往下做，做得不算差，只是没有一样让你想多看一眼。有新活递过来，没听全是什么，你就先说了「放着吧」。",
+   "en": "The schedule is packed edge to edge and you work through it tired, not badly, though nothing in it makes you want to look twice. When something new is held out, you say “just leave it there” before hearing what it is."
+  },
+  "shared": {
+   "zh": "两个人共有的东西，日子久了可能变得平淡，有些心事你也一时不想分享。告诉对方你需要静一静，哪怕只说这一句，也比一直关着门亲近些。",
+   "en": "What two people share can go flat with time, and there may be things you don't feel like talking about yet. Telling the other person you need some quiet, even just that one sentence, is closer than keeping the door shut."
+  },
+  "horizons": {
+   "zh": "远方的照片看多了，哪里都像去过。大道理暂时听不进去，倒适合在近处坐久一点，想想自己到底对什么还好奇。",
+   "en": "You've seen so many pictures of far places that you seem to have been everywhere. Grand ideas don't sink in at present, so it suits you to sit somewhere near and consider what you're still curious about."
+  },
+  "calling": {
+   "zh": "这条路走到一半，你也许忽然不确定它还是不是自己想要的。就算做出了些成绩，也不怎么让你高兴，当初看重它的理由，值得再翻出来看看。",
+   "en": "Halfway along, you may suddenly be unsure this is still what you want. Even if there are results to show, they bring you little pleasure; your original reasons for caring are worth taking out for another look."
+  },
+  "community": {
+   "zh": "朋友叫你，你可能隔很久才回，人去了，也多半坐在边上。你对热闹没有意见，只是还没遇到一个话题，让你想把椅子往前挪。",
+   "en": "When friends call, you may take ages to reply, and if you do go, you mostly sit at the edge. You've nothing against the fun; no topic has yet made you want to pull your chair closer."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "胃口回来的时候，先回来的很少是大事。想吃点脆的，想换条路回家，想知道隔壁放的是什么歌，都算。",
+   "en": "When appetite returns, it seldom starts with the big things. Wanting something crunchy, wanting to walk home a different way, wondering what song is playing next door: all of it counts."
+  },
+  "past": {
+   "zh": "之前也许有人递过东西给你，你没抬眼，那份心意就搁在了旁边。那时是真的提不起劲，算不上错过；搁在那里的，有的可能到现在还没撤走。",
+   "en": "Someone may have held something out to you before, and you didn't look up, so it was set down beside you. You truly had no appetite then, and that isn't the same as missing out; some of it may still be there."
+  },
+  "present": {
+   "zh": "你已经坐够了，眼睛开始往四周看，答应的事也比前阵子多了一两件。动作还慢，那声「没意思」倒是说得少了。",
+   "en": "You've had enough of sitting; you've begun looking around, and you're saying yes a little more than before. You're still moving slowly, but “it's boring” comes up less these days."
+  },
+  "future": {
+   "zh": "顺着这点好奇走，你或许会喜欢上一件事，也可能接住一个原先没看上的机会。兴致时来时去，慢慢试，不必一口气全补回来。",
+   "en": "Following this curiosity, you might grow fond of something, or take up a chance you once overlooked. Interest may come and go, so try things gradually; you don't have to make up for it all at once."
+  },
+  "obstacle": {
+   "zh": "刚缓过来，你就想把错过的全追上，什么都答应，什么都想试。心思分给太多件事，哪一件都只沾了沾杯沿。",
+   "en": "Barely back on your feet, you want to catch up on everything you missed, agreeing to it all, trying it all. Spread over so many things, you only touch your lips to the rim of each."
+  },
+  "advice": {
+   "zh": "挑一个递到你面前的邀请，先答应一小次：听一节课，喝一杯咖啡，或者试做一天。尝过了，再决定要不要继续。",
+   "en": "Take one invitation that's in front of you and agree to a small dose: one class, one coffee, or a single day's trial. Decide about continuing after you've had a taste."
+  },
+  "support": {
+   "zh": "歇过一阵再回来，你身上是轻的：不用追着从前的成绩，也不用一上手就做好。这份轻，很适合拿来碰一件不熟的事。",
+   "en": "Coming back after a rest, you travel light: no old record to keep up, no need to be good at it straight away. That lightness suits trying something unfamiliar."
+  },
+  "hidden": {
+   "zh": "你也许还惦记着先前没接住的某个机会。眼前的新东西，可能被你悄悄拿去和它比，比着比着，脚步就慢了下来。",
+   "en": "You may still be thinking of some chance you didn't take. Without quite meaning to, you could be holding each new thing up against it, and slowing down as you compare."
+  },
+  "conscious": {
+   "zh": "这次你想试试看，也愿意把这话说出口。哪怕不确定会不会喜欢，你也不打算再隔着距离挑毛病了。",
+   "en": "You want to give it a try this time, and you're willing to say so aloud. Even without knowing whether you'll like it, you've decided to stop finding fault from a distance."
+  },
+  "self": {
+   "zh": "你觉得自己像刚睡醒，人是醒了，手脚还有点迟钝。你需要一个宽松的开头，可以边试边改，不用马上证明自己状态很好。",
+   "en": "You feel like someone just woken up, alert but still a little slow in the limbs. You need a gentle beginning, with room to adjust as you go and no demand to prove you're at your best."
+  },
+  "other": {
+   "zh": "在你看来，这个人最近有了变化，肯接话了，也会主动问起你的事。这变化是一时的还是会留下来，你还在看，慢一点再信也可以。",
+   "en": "This person strikes you as changed of late, picking up the conversation and asking about your life. You're still watching to see whether it lasts, and you can take your time about believing it."
+  },
+  "bond": {
+   "zh": "冷了一阵的来往像是在回温。有人先递了句话，有人接住了，虽然还有点生疏，你们之间又有了可以往下聊的东西。",
+   "en": "After a cool spell, things between you seem to be warming up. One of you offered a word and the other took it, and though it's still a little stiff, there's something to go on talking about again."
+  },
+  "environment": {
+   "zh": "身边的动静好像多了些：也许有人来问你要不要加入，也许有新的活可以看看。最近你也愿意搭腔了，先听听是什么就好。",
+   "en": "There seems to be more stirring around you: someone may ask if you'd like to join, or there may be new work to look at. You're readier to answer these days, and hearing what it is will do for a start."
+  },
+  "hopes": {
+   "zh": "有了盼头是件高兴的事，也让人心里发紧。没胃口的时候至少不会失望，现在想要了，手里就多了一样可能落空的东西。",
+   "en": "Having something to look forward to is a pleasure, and it makes you a little nervous. Without appetite you at least couldn't be disappointed; now that you want something, there's something to lose."
+  },
+  "option": {
+   "zh": "沉了一阵的好奇心可能先醒过来：路过一家店想进去，别人讲起什么也想多问两句。头几周容易贪多，一天过完了才想起没坐下过。",
+   "en": "Curiosity may be the first thing to wake: you'd want to step into shops you pass and ask one more question. The first weeks can get greedy, with whole days gone before you've sat down."
+  },
+  "factor": {
+   "zh": "有没有一个先试几天的做法，不合适还退得回来，这一点会改变整件事的轻重。只要能退，答应的时候就不必把往后全想完。",
+   "en": "Whether there's some way of trying it for a few days, with room to step back, changes how heavy the whole thing is. If you can still withdraw, you needn't have the entire future worked out when you say yes."
+  },
+  "gain": {
+   "zh": "你或许能再尝到投入的滋味，把一个差点错过的机会变成自己的事。就算最后没留下，也可能多摸清一样自己的口味。",
+   "en": "You might taste again what it's like to be absorbed, and make a nearly missed chance your own. Even if you don't stay, you could learn one more thing about what suits you."
+  },
+  "cost": {
+   "zh": "没人打扰的清静，可能得先交出去。还有头几周的手生，以及向从前回绝过的人再开一次口时，脸上那点热。",
+   "en": "The undisturbed quiet may have to go first. Then there are the clumsy early weeks, and the heat in your face when you go back to someone you once turned down."
+  },
+  "common": {
+   "zh": "你们之间也许正好凑齐两样东西：有人提起没去过的地方，有人肯先说一句「那去看看」。兴致刚回来，分量还不大，好在两边都有份。",
+   "en": "Between you there may be just the two things it takes: someone to mention a place you've never been, and someone to say “let's have a look, then.” The interest has only just returned and is still slight, but you both have a share in it."
+  },
+  "conflict": {
+   "zh": "刚有了兴致想约人，先碰上的可能是一句迟来的埋怨：「从前叫了那么多回都不来。」冷的那阵子谁都不好受，如今提起来，话里难免带点刺。",
+   "en": "Just as the wish to go out returns, it may run into a late complaint: “I asked so many times and you never came.” The cool spell wasn't easy on anyone, and talk of it now tends to come with a small barb."
+  },
+  "communication": {
+   "zh": "从前回绝过的话题，可以由你再接起来：「上次你说的那件事，现在还想听听。」不必解释当时为什么没兴趣，直接问下去就好。",
+   "en": "You can pick up a subject you once waved away: “That thing you mentioned last time, I'd like to hear about it now.” No need to explain your earlier lack of interest; just go on and ask."
+  },
+  "body": {
+   "zh": "歇了一阵的筋骨像是想动了，先是伸个长长的懒腰，接着想去有太阳的地方待着。胃口也挑起来，想吃点脆的、烫的，感官正一样一样醒过来。",
+   "en": "After a spell of rest your limbs seem to want to move: first one long stretch, then a wish to be somewhere sunny. Your appetite is getting choosy too, asking for something crisp or piping hot, as your senses wake one after another."
+  },
+  "mind": {
+   "zh": "念头像刚开过窗的屋子，有点凉，也有点新鲜。你开始留意哪家店换了招牌，别人周末都去了哪里，这样的闲心也许有些日子没见了。",
+   "en": "Your mind is like a room whose window has just been opened, a little chilly and a little fresh. You've begun noticing new shop signs and where people go at weekends, the sort of idle interest that may have been away for a while."
+  },
+  "spirit": {
+   "zh": "有意思的感觉从很小的地方回来：一段旋律让你停下脚步，一页书让你想抄下来。不急着给它起个大名目，在那里多停一会儿。",
+   "en": "The sense that things matter is coming back through small openings: a tune that stops you in your tracks, a page you want to copy out. Don't hurry to give it a grand name; linger there a little."
+  },
+  "persona": {
+   "zh": "你重新出门的头一步很小：回一条旧消息，去一趟楼下的店。先不宣布什么，等自己走顺了，再把灯一盏盏打开。",
+   "en": "Your first step back out is a small one: answering an old message, a trip to the shop downstairs. You don't announce anything. You find your stride, then switch the lights on one by one."
+  },
+  "shadow": {
+   "zh": "当初推掉那件事的是你，现在好奇的也是你，这可能让你有点难为情。于是悄悄地试，被人看见了，就说只是顺路来看看。",
+   "en": "You're the one who turned the thing down, and now you're curious about it, which may be a little embarrassing. So you give it a try on the quiet, and if anyone notices, you say you were only passing by."
+  },
+  "whole": {
+   "zh": "你歇够了会自己起来，没有人叫，也没有闹钟。认得出自己累不累、饱不饱，这份本事一直跟着你，下回靠着树坐下时也用得上。",
+   "en": "Once you've rested enough you get up by yourself, with nobody calling and no alarm. Knowing when you're tired and when you've had your fill goes with you everywhere, and it'll serve you next time you sit under a tree."
+  },
+  "origin": {
+   "zh": "最底下大概是一段长长的停顿，没有计划，也没什么指望。正因为歇够了，一点小小的兴趣才有地方落脚，事情由此起头。",
+   "en": "At the very bottom there is probably a long pause, without plans or much hope of anything. Because there had been rest enough, a small interest found somewhere to land, and that's where this began."
+  },
+  "disturbance": {
+   "zh": "旁边那样东西，也许早就在了，像画里云中那只手托着的杯子。这次你抬了头，看见了，原来那种坐着不动的日子就有些待不住。",
+   "en": "The thing beside you may have been there all along, like the cup held by the hand in the cloud. This time you looked up and saw it, and the old way of sitting still became hard to keep."
+  },
+  "gravity": {
+   "zh": "好奇心又有了力气，带着你往外走。你想知道第四只杯子里是什么味道，哪怕说不清理由，脚也已经往那边挪了。",
+   "en": "Curiosity has its strength back and is leading you outward. You want to know what the fourth cup tastes like, and even without a clear reason, your feet have begun edging that way."
+  },
+  "resources": {
+   "zh": "你开始清点手边的东西：闲置的工具，搁下的手艺，还愿意帮你的人。擦一擦灰，也许有几样能重新用起来。",
+   "en": "You've started taking stock of what's on hand: idle tools, a skill you'd set aside, people still willing to help. After a dusting, a few of them may be ready for use again."
+  },
+  "roots": {
+   "zh": "你对家的兴趣也许正慢慢回来：开始在意晚饭做什么，也会想着哪样东西该换个位置。想让自己安心些，就先从最近的一个角落收拾起。",
+   "en": "Your interest in home may be slowly coming back: you care what's for dinner again, and start thinking of moving something to a better spot. To feel more settled, begin with the nearest corner."
+  },
+  "joy": {
+   "zh": "手又痒了。搁下的画笔、没弹完的曲子、想约还没约的人，都让你有点雀跃；做得生疏也好玩，先玩起来再说。",
+   "en": "Your fingers are itching again. The abandoned paintbrush, the half-learned tune, the person you've been meaning to ask out: all of them give you a little thrill. Being rusty is fun too, so just start playing."
+  },
+  "daily": {
+   "zh": "你开始肯接新的活，早上起身也利索了些。给日程添一样没做过的就好，比如学个新工具，老习惯里便透进一点风。",
+   "en": "You're willing to take on new tasks, and getting going in the morning is easier. Add just one unfamiliar thing to the routine, such as learning a new tool, and some air gets into the old habits."
+  },
+  "shared": {
+   "zh": "收下别人的一份心意，有时就是不小的转变。让人帮一次忙，让人坐近一点，两个人的相处也许就从这里开始不一样。",
+   "en": "Accepting another person's kindness can be no small change. Let someone help once, let someone sit nearer; that may be where things between you begin to shift."
+  },
+  "horizons": {
+   "zh": "碰到陌生的道理，你愿意先听完，再说自己信不信。想去的地方也不必一次走到，先在近处住两晚，尝过了，再想更远的。",
+   "en": "When you meet an unfamiliar idea, you're willing to hear it out before saying whether you believe it. Places can be taken the same way: spend two nights somewhere near, get a taste, then think about going farther."
+  },
+  "calling": {
+   "zh": "要是有件没做过的活递过来，你这回多半愿意接住看看。也许是个新方向，也许是老本行里没碰过的一角，先试试手感，叫什么名头往后再说。",
+   "en": "If a job you've never done came your way now, you'd probably be willing to take hold of it. It could be a new direction or an untouched corner of your usual line. See how it feels in your hands first; the title can come later."
+  },
+  "community": {
+   "zh": "隔了一阵，你也许又想在朋友中间露露面，回几条拖着的消息，答应下次见面。大家聊起以后的打算，你发现自己也有一句想说。",
+   "en": "After some time away, you may feel like showing up among friends again, answering overdue messages, agreeing to meet. When talk turns to future plans, you find there's something you'd like to say too."
+  }
+ }
+}

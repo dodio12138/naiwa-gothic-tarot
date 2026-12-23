@@ -1,0 +1,87 @@
+{
+ "id": "cups_02",
+ "name": {
+  "zh": "圣杯二",
+  "en": "TWO OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "结合",
+   "互相吸引",
+   "伙伴"
+  ],
+  "en": [
+   "Union",
+   "Mutual attraction",
+   "Partnership"
+  ]
+ },
+ "upright": {
+  "zh": "两个人举杯相对，心意互通。爱情、友情或合作中出现了平等而真诚的连结。",
+  "en": "Two people raise their cups to each other, hearts in tune. A balanced, sincere bond in love, friendship or partnership."
+ },
+ "reversed": {
+  "zh": "关系失衡、沟通不顺，或者一方开始退缩。",
+  "en": "An imbalanced bond, poor communication, or one side pulling back."
+ },
+ "advice": {
+  "upright": {
+   "zh": "给对方一个平等的位置，也给自己。",
+   "en": "Give the other an equal place — and yourself too."
+  },
+  "reversed": {
+   "zh": "先说出自己的感受，而不是指责。",
+   "en": "Name your feelings rather than blaming."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "互相吸引、确认关系，或者旧日的误会和解。",
+   "work": "遇到合拍的搭档，合作建立在信任之上。"
+  },
+  "reversed": {
+   "love": "付出不对等，或者开始互相猜疑。",
+   "work": "合作出现裂缝、意见难以统一。"
+  }
+ },
+ "picture": {
+  "zh": "雾气淡紫的湖畔花园里，两只奶蛙面对面站在水边两块石头上，各自伸手握着一只银金圣杯的杯脚，两杯在中间几乎相碰；上方浮着一颗发光的带翼狮首，两条发光丝带从狮首下方交缠着垂到两杯之间。四周是哥特拱门废墟、瀑布、白百合和睡莲。",
+  "en": "In a misty lavender lakeside garden, two Naiwas stand facing each other on two rocks by the water, each reaching out and gripping a silver-gold cup by its stem, the cups nearly touching in the middle; above floats a glowing winged lion's head, with two glowing ribbons twisting down from it to between the cups. Gothic arch ruins, waterfalls, white lilies and water lilies surround them."
+ },
+ "symbols_zh": [
+  "两只一样大小的奶蛙面对面站在水边两块石头上，左边的望向右、右边的望向左，嘴都是一条平线",
+  "两只银金浮雕圣杯，各被一只奶蛙伸手握住杯脚，在两者之间几乎相碰，杯口冒出光点",
+  "一颗发着白金色光的狮子头，两侧张开一对大白翅膀",
+  "两条半透明发光、带金色纹饰的丝带从狮首下方交缠成螺旋，垂到两只杯上方",
+  "两只奶蛙之间和前方是一片水面，漂着白睡莲，远处接湖和瀑布",
+  "远处山崖上有几道瀑布",
+  "左侧是哥特尖拱门，右侧是石柱，右上远处崖上有残拱废墟，都爬着藤叶",
+  "画面两侧和下方开着许多白百合"
+ ],
+ "light": {
+  "zh": [
+   "平等",
+   "互信"
+  ],
+  "en": [
+   "Equality",
+   "Mutual trust"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "迎合",
+   "一头热"
+  ],
+  "en": [
+   "People-pleasing",
+   "One-sided ardour"
+  ]
+ },
+ "states": {
+  "lack": "习惯一个人扛着，别人一靠近就先退半步，关系总停在客气的距离。",
+  "balance": "你来我往，彼此看见也彼此回应，谁都不必讨好，两只杯在中间轻轻相碰。",
+  "excess": "急着把对方变成「另一半」，为了合拍一再让步，慢慢分不清哪些是自己想要的。",
+  "blocked": "两边都有心意，却被距离、身份或时机隔开，杯子伸出去了，就是碰不到一起。"
+ }
+}

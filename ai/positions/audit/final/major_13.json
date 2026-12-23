@@ -1,0 +1,484 @@
+{
+ "card": "major_13",
+ "issues": [
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "给要结束的事做一个小小的收尾：把东西归还，把文件归档，或者写几句道谢的话。做完这一步，就不再回头改它。",
+   "why": "死神牌上叫人归还东西、整理文件、写几句道谢、然后不再回头，合起来正是轻生前「料理后事、留字条」的样子。必须限定成一件日常小事，并且不写告别的话。",
+   "zh": "挑一件早就做完、却还摊在那里的小事，把它收好：一份该归档的旧文件，一本该还的书。一次只收一件，别的先放着，不急。",
+   "en": "Choose one small thing that was finished long ago but is still lying open, and put it away: an old file, a library book that's due. One at a time is plenty; the rest can wait.",
+   "resolution": "fixed",
+   "note": "改稿里仍有「该还的书」「收好」，还是归还和收拾；改成给一件小事换个做法，落在往后的日子上。",
+   "final_zh": "挑一件你一直照旧在做、其实早就不合适的小事，这个星期换个做法：换条路回家，或者换一天大扫除。只动这一件，别的照旧。",
+   "final_en": "Choose one small thing you've gone on doing the old way though it stopped suiting you long ago, and do it differently this week: another route home, another day for the big clean. Change just that one."
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "你有本事让一件事真正了结，这比听上去难得。那面黑旗上绣着白玫瑰，结束也可以办得干净、体面，不伤和气。",
+   "why": "「你有本事了结」「结束可以干净体面」（true finish / an ending can be clean, gracious）会被有轻生念头的人读成肯定。刚离婚、被欺骗的人则被要求「体面、不伤和气」。",
+   "zh": "你肯承认有些事已经和从前不一样了，这比听上去难得。认得出哪些变了、哪些还在，眼前这几天先顾什么，也就好排一些。",
+   "en": "You're able to admit that some things aren't as they were, which is rarer than it sounds. Knowing what has changed and what is still here makes it easier to see what to look after first in the next few days.",
+   "resolution": "fixed",
+   "note": "改稿可用，但牌面全没了；把白玫瑰接回来，说的是还在的东西。",
+   "final_zh": "你肯承认有些事已经和从前不一样了，这比听上去难得。黑旗上那朵白玫瑰，你也认得出来：哪些变了、哪些还在，看得清，眼前先顾什么就好排一些。",
+   "final_en": "You're able to admit that some things aren't as they were, which is rarer than it sounds. You can also make out the white rose on the black banner: seeing what is still here makes it easier to know what to look after first."
+  },
+  {
+   "at": "up.conscious",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "你想把这一段好好收个尾，该道谢的道谢，该交接的交接。往后不会再照老样子来",
+   "why": "和 up.advice 同一个问题：道谢、交接、不再继续，英文 bring this stretch to a proper close … You don't mean to go on 尤其危险。",
+   "zh": "你清楚老样子行不通了，也说得出哪几处要换。新的做法还在想，你打算先把眼前这一步做得像样，别的一样一样来。",
+   "en": "You know the old way no longer works, and you can say which parts need changing. The new one is still being worked out; you plan to do the step in front of you decently and take the rest one by one.",
+   "resolution": "fixed",
+   "note": "改稿的「新的做法还在想」和 present、future、self 是同一句话；改成说得出要换哪几处。",
+   "final_zh": "要换的是哪几处，你说得出来：哪套流程太旧，哪个习惯早就不顺手。你没打算一次换完，先把眼前这一步做得像样，别的一样一样来。",
+   "final_en": "You can name the parts you want changed: a routine that's out of date, a habit that stopped suiting you. You don't mean to do it all at once; the step in front of you comes first, and the rest one by one."
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "明知道该变了，日子还照旧过着，因为旧的虽然不好，至少熟悉。你可能没注意到，维持原样已经比改变更费力了。",
+   "why": "刚失去亲人的人还留着原来的过法，会读成「你该放下了」；被伴侣伤害的人会读成「明知该走，是你自己图熟悉」。",
+   "zh": "周围已经变了样，你还照老样子过着日子，因为照旧至少熟悉。一边记着旧的，一边应付新的，你可能比看上去累得多。",
+   "en": "Things around you have changed, and you still live your days the old way, because the old way is at least familiar. Remembering the old while dealing with the new may be tiring you more than it shows.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "也许有过一点变化的苗头，一则通知，或者一句提醒，你先把它放到了一边。",
+   "why": "家人因病去世、或自己查出病的人，最折磨的就是「当初有苗头，我没当回事」。死神牌上这样写，等于替他们坐实。",
+   "zh": "也许是一处小小的变动，一则改了时间的通知，或者一条忽然取消的老路线。日子照样在过，只是从那以后，心里没那么踏实了。",
+   "en": "It may have been some small alteration, a notice of new opening hours or an old bus route suddenly dropped. Life has gone on as before since then, only it doesn't feel quite so settled.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "拉着你往前的，是一种「不能再这样下去」的感觉。",
+   "why": "「不能再这样下去」是撑不住的人心里原本就有的话，死神牌说它在「拉着你往前」，方向会被读反。",
+   "zh": "拉着你的，是一点想换个样子的心思。它不吵也不催，只是每次照老路走，脚下都觉得别扭，眼睛会往旁边那条路上看。",
+   "en": "What draws you is a wish to do things differently. It's neither loud nor pushy; only, each time you take the old road it feels wrong underfoot, and your eyes go to the one beside it.",
+   "resolution": "fixed",
+   "note": "改稿「眼睛往旁边那条路上看」仍有点飘，落到想试试拐个弯。",
+   "final_zh": "拉着你的，是一点想换个样子的心思。它不吵也不催，只是每次照老路走，脚下都觉得别扭，忍不住想试试从哪儿拐个弯。",
+   "final_en": "What draws you is a wish to do things differently. It's neither loud nor pushy; only, each time you take the usual street it feels wrong underfoot, and you find yourself wanting to try another turning."
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "你看重的东西正在变少，留下的更要紧。",
+   "why": "当成事实说「看重的东西正在变少」，对刚失去亲人、或对什么都提不起劲的人是往伤口上按；英文收在 through to its end 也不好。",
+   "zh": "你看重的东西也许正在换样子。热闹和头衔不太能打动你了，反倒是把一件小事从头到尾做好，让你觉得踏实。",
+   "en": "What matters to you may be changing its shape. Bustle and titles don't move you much; what feels solid is doing one small thing well from start to finish.",
+   "resolution": "fixed",
+   "note": "改稿成立；「正在换样子」和 community 同句，换个说法。",
+   "final_zh": "你看重的东西，也许和从前不太一样了。热闹和头衔不太能打动你，反倒是把一件小事从头到尾做好，让你觉得踏实。",
+   "final_en": "What matters to you may not be quite what it was. Bustle and titles don't move you much; what feels solid is doing one small thing well from start to finish."
+  },
+  {
+   "at": "up.persona",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "桌子清空了，旧名单删了，头发也剪短了……问起来，你只说收拾了一下。",
+   "why": "清空桌子、删掉名单、别人问起就搪塞，和 up.advice 连着读像在隐瞒告别；被裁的人也会对「桌子清空了」一愣。又都写成了既成事实。",
+   "zh": "别人看你，是个说换就换的人：头发剪短了，桌子挪了个朝向。你开始一件事，常常先从身边的小处动手，有人问起，再慢慢说打算。",
+   "en": "People see someone who can change when it's time: shorter hair, the desk turned to face another way. You tend to begin with something small close at hand, and tell your plans bit by bit when asked.",
+   "resolution": "fixed",
+   "note": "改稿把剪头发、挪桌子写成了事实，英文 tell your plans 也有歧义。",
+   "final_zh": "在别人眼里，你说换就换：头发说剪就剪，桌子说挪就挪。你开始一件事，常常先从身边的小处动手，有人问起，才慢慢说想做什么。",
+   "final_en": "People see someone who can change on the spot: hair cut on a whim, the desk turned to face another way. You tend to begin with something small close at hand, and only when asked do you say what you're starting."
+  },
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "留下来的，也许比带走的要多",
+   "why": "刚失去亲人的人会读成「你失去的没有那么多」。后面切菜、看天的细节很好，只改第一句的比较。",
+   "zh": "有些东西也许留了下来，只是还没被你认出来：一种切菜的手法，一个出门前看天的习惯，可能早就长在你身上了。往后的日子里，说不定哪天又露一下面。",
+   "en": "Some things may have stayed without your recognizing them yet. A way of chopping vegetables, a habit of checking the sky before going out: they could have grown into you long ago, and might show themselves now and then in the days to come.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一些撑了很久的安排可能会退场，日子里多出几处空当",
+   "why": "正在陪护重病家人的人，「撑了很久的安排」就是陪护，退场、空出时间等于预告亲人去世。限定成做法就避得开。",
+   "zh": "一些早就不合用的做法可能会退场，一开始也许不太习惯。换成什么样子，眼下还看不出来，可能要等季节换过一轮才有点眉目。",
+   "en": "Some ways of doing things that no longer suit may fall away, and it could feel strange at first. What takes their place can't be seen yet, and it may take a turn of the seasons before it has a shape.",
+   "resolution": "fixed",
+   "note": "改稿的「做法」和 conscious、message 撞在一起，换成老规矩。",
+   "final_zh": "一些早就不合用的老规矩可能会退场，一开始也许不太习惯。换成什么样子，眼下还看不出来，可能要等季节换过一轮才有点眉目。",
+   "final_en": "Some old rules that no longer suit may fall away, and it could feel strange at first. What takes their place can't be seen yet, and it may take a turn of the seasons before it has a shape."
+  },
+  {
+   "at": "up.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "口味，说话的腔调，原来守着的几条界线。",
+   "why": "被伴侣控制的人，界线正是这样被一点点改掉的，这里把它写成亲近的正常代价。换掉这一项即可。",
+   "zh": "跟人走得近，自己也会被改掉一点：口味，说话的腔调，过周末的办法。你正经历的也许就是这样的变化，有些只属于自己的，慢慢愿意拿出来一起用。",
+   "en": "Being close to someone alters you a little: your tastes, your turns of phrase, how you spend a weekend. That may be the change you're going through, as a few things that were yours alone become ones you're glad to share.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许你怕的是，放下之后不知道自己是谁。",
+   "why": "丧偶、丧子的人会读成「你该放下，只是不敢」。怕的那层意思可以留，把「放下 / let go」换掉。",
+   "zh": "也许你怕的是，那一段过去之后，不知道自己是谁。那顶金冠已经落在地上，你可能还时不时低头去看它一眼。",
+   "en": "Perhaps what frightens you is not knowing who you are now that a certain stretch is over. The gold crown is already on the ground, and you may still be glancing down at it now and then.",
+   "resolution": "fixed",
+   "note": "中文照用；英文 a certain stretch is over 换成更平的说法。",
+   "final_zh": "也许你怕的是，那一段过去之后，不知道自己是谁。那顶金冠已经落在地上，你可能还时不时低头去看它一眼。",
+   "final_en": "Perhaps what frightens you is not knowing who you are now that a certain time is behind you. The gold crown is already on the ground, and you may still be glancing down at it now and then."
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "也知道这句「再等等」已经说过好几遍了。",
+   "why": "还没缓过来的人本来就常被催，末尾这句像在点破他拖延。",
+   "zh": "你的说法一直很明确：再等等，还不到时候。你想保住的是安稳，这句话说过好几遍，每一遍都是认真的。",
+   "en": "Your line has been consistent: wait a little, the time isn't right. Stability is what you're trying to keep, and however many times you've said it, you've meant it each time.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.cost",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "being sorry is natural, and it could last a good while",
+   "why": "中文是「舍不得」，being sorry 会读成「愧疚、抱歉」，刚失去亲人或刚离婚的人会以为在说他该内疚。",
+   "zh": "有些熟悉的东西，可能要真正道别，其中几样还带着感情。这扇门关上以后不太容易再推开，舍不得是自然的，也许会舍不得很久。",
+   "en": "Some familiar things may have to be said goodbye to in earnest, a few of them dear to you. Once this door is shut it might not open again easily; missing them is natural, and you could go on missing them a good while.",
+   "resolution": "fixed",
+   "note": "清单只改英文；中文「真正道别」「门关上不太容易再推开」同样是告别、不回头，一并改。",
+   "final_zh": "有些熟悉的东西可能没法原样留着，其中几样还带着感情。舍不得是自然的，也许会舍不得很久，而且往往是在最平常的时候想起来。",
+   "final_en": "Some familiar things might not stay as they are, a few of them dear to you. Missing them is natural and could last a good while, and it often comes at the most ordinary moments."
+  },
+  {
+   "at": "up.shadow",
+   "lang": "en",
+   "q": 1,
+   "severity": "低",
+   "quote": "it can go along with moving on",
+   "why": "moving on 是英文里对丧亲者最刺耳的一句催促，中文「往前走」没有这么重。",
+   "zh": "该办的事你一件没落下，也许是不想让人看见，自己其实还舍不得。舍不得不用藏，它和往前走并不冲突。",
+   "en": "You've let nothing slip that needed doing, perhaps so that no one would see how hard it still is to part with it. That reluctance needn't be hidden; you can carry it and still keep walking.",
+   "resolution": "fixed",
+   "note": "「该办的事一件没落下」近于收拾妥当，「往前走」也像催促。留住「舍不得不用藏」。",
+   "final_zh": "你也许照常做事，照常说笑，不想让人看见自己其实还舍不得。舍不得不用藏，平常的日子里容得下它，也可以说给人听。",
+   "final_en": "You may be working and joking as usual so that no one sees how hard it still is to part with something. That reluctance needn't be hidden; ordinary days have room for it, and you can tell someone about it too."
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "severity": "中",
+   "quote": "有件事已经走到头了，也许是一个早就不合用的习惯，也许是一桩该收尾的差事。留意自己提起它时，语气是不是已经像在说从前。",
+   "why": "「有件事已经走到头了」是泛指，情绪很低的人会往自己身上套；限定成老办法。",
+   "zh": "有个用了很久的老办法，也许已经走到头了，只是你还顺手在用。留意自己提起它时，语气是不是已经像在说从前。",
+   "en": "A way of doing things that you've used for years may have run its course, though you still reach for it. Notice whether you already talk about it as if it belonged to the past.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "severity": "中",
+   "quote": "有一段已经走到了头，往后是什么样子还看不出来，你正站在中间。地上那顶金冠，捡不捡都可以晚一点再说。",
+   "why": "「走到了头，往后什么样看不出来」在死神牌上像是没有以后；改成下一段已经露头。",
+   "zh": "旧的一段已经结束，下一段才露出一点边，你正站在中间。地上那顶金冠，捡不捡都可以晚一点再说。",
+   "en": "One chapter has closed, the next is only just beginning to show, and you're standing in between. The gold crown is there on the ground, and whether to pick it up can wait.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "severity": "中",
+   "quote": "熟悉的地方也许正在更换：一块招牌摘了，一个常打交道的人调走了。别人好像很快就习惯了，你慢一点也没什么，先认清新的门开在哪边。",
+   "why": "死神牌上的「新的门开在哪边」会被读成去往别处；换成新招牌。",
+   "zh": "熟悉的地方也许正在更换：一块招牌摘了，一个常打交道的人调走了。别人好像很快就习惯了，你慢一点也没什么，先把新挂上来的那块认熟就好。",
+   "en": "Familiar places may be changing over: a sign taken down, someone you often dealt with moved to another post. Others seem to adjust quickly; it's fine to take longer, and to start by getting used to the new sign.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "both",
+   "severity": "中",
+   "quote": "你怕这个阶段结束时，好的部分也跟着一起过去。你盼的其实不多：累人的能轻一点，珍惜的还留得住。",
+   "why": "陪护重病家人的人读到「阶段结束、累人的能轻一点」，像被说破盼着结束。改成怕变也盼变。",
+   "zh": "你怕变化一来，好的部分也跟着一起被换掉。你盼的其实也是变化：累人的老一套能改一改，珍惜的还留得住。",
+   "en": "You're afraid that when change comes, the good parts will be swept out with the rest. Change is also what you hope for: that the wearying old ways can be altered, and what you cherish can still be kept.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "both",
+   "severity": "高",
+   "quote": "撑了很久的场面，也许可以不用再撑。空出来的那块地方，一开始可能很静，静着静着，或许有一样从前顾不上的东西慢慢长进来。",
+   "why": "「可以不用再撑……空出来很静」对撑不住的人就是在点头，全查漏报。改成省下力气、长出新东西。",
+   "zh": "有些早就没人在意的排场，也许可以省掉了。省下来的时间和力气，说不定会慢慢长出一样从前顾不上的东西，比如一门你一直想学的手艺。",
+   "en": "Some formalities that nobody has cared about for years might be dropped. The time and strength you save could slowly grow into something you never got round to, such as a craft you've always wanted to learn.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.whole",
+   "lang": "both",
+   "severity": "高",
+   "quote": "每收好一样旧的，你身上总会留下点什么：一个习惯，一句口头禅，一种泡茶的办法。它们跟着你进了新的门，也一直是你的。",
+   "why": "「每收好一样旧的……跟着你进了新的门」是收拾加过门，又和 hidden 都在说留下的小习惯。",
+   "zh": "画里满园红玫瑰，右边也开着一丛白的。你能很快换一副样子，也会对着一只旧杯子舍不得半天，这两样长在同一个园子里，都是你。",
+   "en": "The garden in the card is full of red roses, and a white bush blooms on the right. You can change your ways quickly, and you can also linger over one old cup; both grow in the same garden, and both are you.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.origin",
+   "lang": "both",
+   "severity": "中",
+   "quote": "这件事也许是从一次结束开始的。前一段路走完，有些习惯和想法没法原样带过来，所以底子里一直有一点告别的味道。",
+   "why": "「一直有一点告别的味道」去掉告别，改成旧的结束、新的在上面搭起来。",
+   "zh": "这件事也许是从一次结束开始的。前一个阶段过去了，有些习惯和想法用不上了，新的就在那块空地上一点点搭起来，所以底子里新旧都有。",
+   "en": "This may have started from an ending. An earlier stage was over, some habits and ideas were no longer of use, and new ones went up bit by bit on the cleared ground, so there's both old and new in its foundations.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "severity": "高",
+   "quote": "你的一天里，收尾的活儿比开头的多：最后核一遍，签上字，交出去。这类事不起眼，做完一件就少惦记一件，晚上也能早点歇下。",
+   "why": "「最后核一遍，签上字，交出去，早点歇下」连起来像料理后事。改成新旧流程交替。",
+   "zh": "手边的活儿里，有些步骤也许正在换代：旧表格停用了，新的还没人用顺。手忙脚乱几天很平常，卡在哪一步，就先问一声。",
+   "en": "Some steps in your everyday work may be changing over: the old form has been withdrawn, and nobody is at ease with the new one yet. A few clumsy days are quite normal; where you get stuck, just ask.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "en",
+   "severity": "低",
+   "quote": "What home looks like may be shifting: the furniture has moved, the curtains are a new color, and it all takes some getting used to. Relearning where it feels right to put down your bag may take a while.",
+   "why": "统一英式拼写。",
+   "zh": "家的样子可能正在改：家具挪了位置，窗帘换了颜色，一时还有点不顺手。在哪里可以安心放下包，也许要花些时间重新认一认。",
+   "en": "What home looks like may be shifting: the furniture has moved, the curtains are a new colour, and it all takes some getting used to. Relearning where it feels right to put down your bag may take a while.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.joy",
+   "lang": "en",
+   "severity": "低",
+   "quote": "What delights you now is watching one thing turn into another: an old draft taken apart and rewritten, a shirt made into a bag, a sweater unraveled for a scarf. The result hardly matters; the making is the best of it.",
+   "why": "统一英式拼写。",
+   "zh": "眼下让你来劲的，是看着一样东西变成另一样：旧稿子拆开重写，衬衫改成布包，毛衣拆了织围巾。成品像不像样不要紧，动手的那会儿最开心。",
+   "en": "What delights you now is watching one thing turn into another: an old draft taken apart and rewritten, a shirt made into a bag, a jumper unravelled for a scarf. The result hardly matters; the making is the best of it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "severity": "中",
+   "quote": "从旧安排里拆下一样还有用的带走，一个做法、一本笔记或一件工具都行，其余的让它停在原地。手里有了要带的，别的就好放一些。",
+   "why": "「手里有了要带的，别的就好放一些」对丧亲的人仍是劝放下，也有打包带走的意思。",
+   "zh": "从旧安排里拆下一样顺手的，放进现在的日子里接着用：一个做法、一本笔记或一件工具都行。剩下的先留在原处，哪天想动了再动。",
+   "en": "Take one handy part out of the old arrangement and go on using it in your days as they are now: a method, a notebook, a tool. The rest can stay where it is until you feel like touching it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "en",
+   "severity": "低",
+   "quote": "The garden in the card is in ruins, and the roses are still in full bloom. Among the old things you've held on to, some still serve: a longtime friend, a practiced skill, a method you know by heart.",
+   "why": "统一英式拼写。",
+   "zh": "画里的园子荒了，玫瑰仍开得很满。守了这么久的旧东西里，也有还能用的：老朋友、老手艺、一套做惯了的办法，眼下都可以拿来搭把手。",
+   "en": "The garden in the card is in ruins, and the roses are still in full bloom. Among the old things you've held on to, some still serve: a longtime friend, a practised skill, a method you know by heart.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.self",
+   "lang": "both",
+   "severity": "高",
+   "quote": "你一半已经走了，一半还留在原地，像画里满月和太阳同在天上。两半都是你。也许你想要的，是暂时不用表决，让它们先一起待着。",
+   "why": "「你一半已经走了」（Half of you has left）对有轻生念头和刚丧亲的人都太险，全查漏报。",
+   "zh": "你一半想换个过法，一半还想照旧，像画里满月和太阳同在天上。两半都是你。也许你想要的，是暂时不用表决，让它们先一起待着。",
+   "en": "Half of you wants a change and half wants things as they were, like the full moon and the sun sharing the sky in this card. Both halves are you. Perhaps what you want is no vote for the time being, just room for the two side by side.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.option",
+   "lang": "both",
+   "severity": "中",
+   "quote": "走这边，你可能暂时不用面对告别，也许会松一口气。只是没了结的部分多半还跟着你，过些时候，说不定又要重新考虑一次。",
+   "why": "「不用面对告别，会松一口气」「没了结」会碰到丧亲和有轻生念头的人。",
+   "zh": "走这边，你可能暂时不用动那些旧的，心里会安稳一些。只是悬着的那部分多半还跟着你，过些时候，说不定又要重新想一遍。",
+   "en": "This way you might not have to disturb the old things for now, and that could feel steadier. The unsettled part would likely come along with you, though, and you may find yourself thinking it all through again later.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "severity": "高",
+   "quote": "你说就快动身了，日历上的旧安排却还一格一格照着走：老时间，老位置，老一套说法。它们没有拦你，只是每一样都先把明天占好了。",
+   "why": "「你说就快动身了」（You say you'll be off soon）在死神牌上像要离开，全查漏报。",
+   "zh": "你想把日子重新排一排，日历上的旧安排却还一格一格照着走：老时间，老位置，老一套说法。它们没有拦你，只是每一样都先把明天占好了。",
+   "en": "You'd like to rearrange your days, yet the old arrangements still march across your calendar: the usual time, the usual seat, the usual lines. None of them is blocking your way; each has simply booked tomorrow in advance.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "en",
+   "severity": "低",
+   "quote": "You're still working toward a goal you set long ago, though you can't say whether the present you wants it. What's hard to drop may be the fact that you once announced it to people.",
+   "why": "统一英式拼写。",
+   "zh": "你还在为一个从前定下的目标努力，只是说不清现在的自己还要不要它。放不下的，可能是当初向人宣布过的那句话。",
+   "en": "You're still working towards a goal you set long ago, though you can't say whether the present you wants it. What's hard to drop may be the fact that you once announced it to people.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "中文行：承认舍不得，没有说松了口气；只有英文 moving on 建议换，已列入清单（低）。"
+  },
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "贴合度够用：省下从头适应的力气，对还没缓过来的人也不刺。"
+  },
+  {
+   "at": "up.gain",
+   "ok": true,
+   "note": "说的是「场面」不用再撑，两句都有余地，没有把失去的人算成得到的东西。"
+  },
+  {
+   "at": "up.option",
+   "ok": true,
+   "note": "顺手去拿已经不在那里的东西，再把手收回来：丧亲的人会被碰到，但写的是体谅，没有催，建议保留。"
+  },
+  {
+   "at": "up.self",
+   "ok": true,
+   "note": "「旧称呼」会对号入座，但说的是慢一拍、先空着、不急着补，站在他这边，可以留。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "「不必今天就收」正合适，是这张牌里写得最稳的一段。"
+  },
+  {
+   "at": "rev.horizons",
+   "ok": true,
+   "note": "老街换门面写得平，末句没有劝放下。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "旧账没说完，不归罪谁；和 up.conflict、同牌 common 都不是一件事。"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "和别的牌意思近，但不伤人。"
+  },
+  {
+   "at": "up.hidden",
+   "ok": false,
+   "note": "换成小习惯的方向对，但第一句「留下来的也许比带走的多」仍把失去说轻，已列入清单；它和 up.whole 意思也近，改后分得开一些。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "改后只说走到头、还看不清，没有说轻。"
+  },
+  {
+   "at": "up.future",
+   "ok": false,
+   "note": "「撑了很久的安排退场、多出空当」对正在陪护的人像预告，已列入清单。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "哪样先停由日子分出来，不催。"
+  },
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "站在被催的人这边，不怪人。"
+  },
+  {
+   "at": "up.mind",
+   "ok": true,
+   "note": "「停在一样东西上很久」也算进去了，不再说想得少了。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "「习惯总比事情走得慢，这不算你糊涂」，丧亲的人读着是安慰。"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "旧东西留在身上，没有拿它和失去比大小。"
+  }
+ ]
+}

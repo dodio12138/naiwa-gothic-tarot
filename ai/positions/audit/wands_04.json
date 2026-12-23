@@ -1,0 +1,332 @@
+{
+ "card": "wands_04",
+ "read": 76,
+ "verdict": "画面、数量、位置都对得上，正位好牌落在阻碍和代价也写得成立。主要问题有两个：几段逆位凭空认定用户有一场延后的团聚或正在筹备的聚会，换个问题就接不上；全牌太依赖「人聚到一张桌上」和「没收拾完」两个母题。",
+ "issues": [
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "那场延后的团聚，或许会以小一点、晚一点的样子补上",
+   "why": "「那场」认定用户真有一次延后的团聚，是编经历。正在丧亲或刚分手的人读到「团聚可能补上」会被刺到。未来位被多个牌阵共用，问工作、学业时也接不上。",
+   "fix": "不预设有过团聚，写僵着的气氛可能松一点、想庆祝的事可能以较小的样子发生。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们也都有同一种和解的办法：过一会儿，端一盘水果出来",
+   "why": "把两个人具体怎么闹别扭、怎么和好写成既成事实，还默认住在一起。朋友、同事、异地的人都对不上。",
+   "fix": "只留「都不太会应付扫兴的场面」这层，加「也许」，去掉洗碗和水果。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "几个人私下各说各的，聚会的日子一改再改",
+   "why": "群体位应当留余地，这里把朋友背后议论、用户每次打圆场都写成事实，全段没有「也许」「可能」。",
+   "fix": "改成「圈子里也许有点小别扭」，后半写用户希望怎样和这群人相处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "不是人没凑齐，就是闹了点别扭",
+   "why": "过去位要写状态、留余地，这里断定往事里有几次没庆祝成，还只给了两种原因。放到「初始状态」也不像一种习惯了的平衡。",
+   "fix": "写成一种状态：高兴的事常被往后放，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "嘴上说着去哪里都行，看中的却总是搬起家来很麻烦的东西",
+   "why": "第一句有「也许」，第二句就把用户说过什么、总看中什么写成事实，等于编经历。",
+   "fix": "改成「可能」的口气，或只写一种会不自觉留意的东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "钱多半花在撑场面上，礼物、排场、回请",
+   "why": "断定用户爱撑场面，带指责；牌义和 states 里也没有铺张这层。意思还跟 wands_06 的 rev.resources 撞在一起。",
+   "fix": "写为大家的安稳花了钱和工夫却没被提起，去掉撑场面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你身边有愿意为你高兴的人，也有累了可以坐下的地方",
+   "why": "口气肯定。独居、刚失去亲人或正和家里疏远的人读到会觉得被否定。rev.support「还有人肯坐到同一张桌边」同样断定有一起吃饭的人。",
+   "fix": "收小到一两个可能的人或一处待得住的地方，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "家在你这里，是一个能把门敞开的地方，有人来，桌边就加一张椅子",
+   "why": "像在描述用户家的实情。说明要求不假设家庭情况。",
+   "fix": "改成「能让你安心的家，大概是……」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这群人肯为彼此的好事到场",
+   "why": "群体位没有余地，直接断定朋友都会到场。",
+   "fix": "改成「在你看来」或「你想要的是这样一群人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "手上的事难得都有了着落",
+   "why": "现状位也用在「问题解析」和「命运岔路」，用户正带着难题或在做选择，说样样都有着落会对不上。英文 for once everything on your plate is settled 更满。",
+   "fix": "收到「有一段已经落定」，别包下手上所有的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "那份名单和流程，你在心里改了又改",
+   "why": "「那份名单」前面没有交代，默认用户正在筹备聚会，身心灵牌阵里问精力、心情时接不上。up.mind「请谁来，坐哪里，房间怎么布置」是同一个问题，而且正逆位都是在心里排宾客名单。",
+   "fix": "正位写安顿下来的盘算，逆位写因为怕不完美而反复想，各换一个不靠聚会的例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "日子迟迟不敢定，是怕真到了那天，有人缺席，有人冷场",
+   "why": "默认有一个待定的日子，凯尔特十字问别的事时没有着落。「日子」又能读成过日子，要到第二句才明白。",
+   "fix": "改成盼着大家都满意、又怕自己张罗了没人响应，不写定日子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "把那顿一直没约成的饭改小",
+   "why": "默认真有一顿约不成的饭。建议本身很好用，只是开头替用户编了前提。",
+   "fix": "改成「想聚又一直没约，就约小一点」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "说到安定下来，你觉得对方有些犹豫，答应得不太干脆",
+   "why": "只适合谈婚论嫁或同居。对方位也会抽给朋友、家人、合作者。",
+   "fix": "把「安定下来」换成「说到以后的安排」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "要把两份生活并到一处，从钥匙到冰箱都得重新分配",
+   "why": "默认用户要和人同住，黄道第八宫任何人都会抽到。",
+   "fix": "改成「如果要把……」，或写共有的东西怎样让各自腾出一点地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "为它办一顿像样的饭，叫上出过力的人",
+   "why": "正位「人聚到一张桌上吃饭」撑了十几段：past、future、advice、conscious、self、hopes、factor、common、body、mind、spirit、roots、joy、whole，超过八段。落成、稳定、安于现状几层牌义被挤薄了。",
+   "fix": "吃饭和桌子留 advice、self、roots 三处左右，其余改写阶段落成、稳定的节奏、舍不得动。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "人要到齐，心情要对，屋子要收拾好",
+   "why": "逆位「人来不齐、日子定不下」用在 past、future、advice、conscious、hopes、mind、disturbance、community，加上本段九处。message「等全弄好再说」和本段又是同一个意思。",
+   "fix": "分出几段写家人对安定的期待不同、小摩擦、手续或距离卡住这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "没收拾好的那个你，同样有资格站到那道花环底下，不用先把自己打理整齐",
+   "why": "和 rev.self「在没收拾完的样子里也能坐得安稳」同义。「没弄完也可以」还出现在 message、hidden、option、gain、joy、origin。",
+   "fix": "self 留这层；whole 只写想家和想躲开家的两面，去掉收拾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一个稳当的落脚处，和几个能分享好消息的人",
+   "why": "和 up.support「愿意为你高兴的人，累了可以坐下的地方」几乎同一句。up.option「固定的人、固定的去处」与 up.origin「有固定的人，有固定的地方」也近乎照抄，past、gravity 同一骨架。",
+   "fix": "support 写人，option 写节奏，gain 写做成的东西留得住，origin 写四角撑得住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "低",
+   "quote": "一个想就此安顿，一个觉得还能再往前走走",
+   "why": "对「安定下来」期待不同是这张牌逆位的牌义，rev.other、rev.factor 也在写它，正位用了就和逆位分不开。",
+   "fix": "正位改写太想维持和气、小事没人肯提，或一方忙着张罗一方想清静。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有几处说好「以后再弄」，就一直留到了现在",
+   "why": "开头留了没弄好的地方、后来一有事就晃，和 major_06、pentacles_01、swords_10 的 rev.origin 是同一个骨架，也没有留余地。",
+   "fix": "改写起点上的归属感为什么没站稳，不用「以后再说」和「晃」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "每做完一段，花十分钟收拾桌面、道声辛苦，这一天就有了收尾",
+   "why": "前半说每做完一段，后半说这一天，时间对不上。",
+   "fix": "统一成「每天收工前」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "身体在要一次正经的歇息",
+   "why": "照搬英文 your body is asking for，中文不这么说。",
+   "fix": "改成「身体想好好歇一歇」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "做成的那些事还欠着一声像样的「辛苦了」",
+   "why": "没说清谁欠谁，和前一句把大家拢到一起也是两件事。",
+   "fix": "只留重新拢到一起这一个目标，或讲明是想对出力的人说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "still be moving at travelling speed",
+   "why": "「赶路时的劲头」直译，英文读着像车速。",
+   "fix": "改成 still be rushing along as if you weren't there yet。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "let your hands and feet be idle",
+   "why": "「手脚都闲下来」逐字译，英文不自然。",
+   "fix": "改成 let yourself do nothing for a while。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You want a completion people can see",
+   "why": "「落成」直译，a completion 不能这样单用。",
+   "fix": "改成 You want something finished that people can see。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "里面有人，有你的位置",
+   "why": "断定有一群人在等用户回去，正在丧亲或和家里疏远的人读到会难过。",
+   "fix": "改写成一种可以停下来的过法，不写屋里有人在等。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "意见可以晚点再提",
+   "why": "一段塞了三条建议，其中「感谢说得具体些」又和 wands_06 up.advice 相同。",
+   "fix": "只留先陪着高兴这一条。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不太愿意承认",
+   "why": "阴影开头全套扎堆（见 common_wands_04.md）。",
+   "fix": "换开头，意思不变。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "蜡烛点了，心没到",
+   "why": "断定用户心不在仪式上，正在丧亲的人读到像在说没好好纪念。",
+   "fix": "加「也许」，去掉蜡烛。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "靠得住的几个人",
+   "why": "断定用户身边有几个靠得住的人，孤单的人读到会对不上。",
+   "fix": "改成「也许还有一两个」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

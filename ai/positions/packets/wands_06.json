@@ -1,0 +1,88 @@
+{
+ "id": "wands_06",
+ "name": {
+  "zh": "权杖六",
+  "en": "SIX OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "胜利",
+   "认可",
+   "凯旋"
+  ],
+  "en": [
+   "Victory",
+   "Recognition",
+   "Triumph"
+  ]
+ },
+ "upright": {
+  "zh": "你骑着白马戴着桂冠回来了，大家在欢呼。努力被看见，此刻可以大方地接受掌声。",
+  "en": "You ride back on a white horse wearing laurels while people cheer. Your effort has been seen — accept the applause."
+ },
+ "reversed": {
+  "zh": "成功被延迟、没被认可，或者太在意别人的评价。也可能是骄傲让你跌了一跤。",
+  "en": "Success delayed or unrecognized, or too much concern for others' approval. Pride may also trip you up."
+ },
+ "advice": {
+  "upright": {
+   "zh": "好好庆祝，也记得感谢一起努力的人。",
+   "en": "Celebrate properly, and thank those who helped."
+  },
+  "reversed": {
+   "zh": "别把自我价值全押在掌声上。",
+   "en": "Don't stake all your worth on applause."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系被身边人祝福，或你在感情里重新找回自信。",
+   "work": "升职、获奖、项目被公开肯定。"
+  },
+  "reversed": {
+   "love": "太在意别人怎么看你们。",
+   "work": "功劳被抢，或成果迟迟得不到认可。"
+  }
+ },
+ "picture": {
+  "zh": "夕阳下的哥特小镇街道上，头戴桂冠的奶蛙骑着一匹白马走过，左手（画面右侧）高举一根顶端长成月桂环的权杖，右手握着缰绳；四周一群张嘴欢呼的小奶蛙高举五根发芽的权杖，后面站着模糊的人群，红色花瓣漫天飘落。",
+  "en": "On a gothic town street at sunset, Naiwa in a laurel wreath rides a white horse, its left hand (right of frame) raising a wand whose top grows into a laurel ring and its right holding the reins; cheering little Naiwas around it lift five sprouting wands, a blurred crowd stands behind, and red petals fall everywhere."
+ },
+ "symbols_zh": [
+  "奶蛙头戴绿色月桂冠骑在白马上，右手（画面左侧）握缰绳，眼睛直视观者，嘴是一条平线，表情平静",
+  "奶蛙左手（画面右侧）高举一根木权杖，杖顶分出两枝弯成一圈月桂叶环",
+  "一匹长鬃毛的白马，迈步向右前，披着暗红天鹅绒金绣马衣（绣月桂纹，带金流苏和金色圆形饰牌），戴棕色皮辔头",
+  "约七只小奶蛙在马两侧张嘴欢呼、举起手臂，其中五只各举一根发芽权杖",
+  "马两侧后方站着模糊的人形人群",
+  "背景是尖塔林立的哥特建筑和尖拱门",
+  "墙上挂着红色金边旗幡，上面绣金色月桂环",
+  "左上墙角爬着一丛红玫瑰",
+  "红色花瓣漫天飘落，铺在石板路上"
+ ],
+ "light": {
+  "zh": [
+   "大方",
+   "荣誉感"
+  ],
+  "en": [
+   "Graciousness",
+   "Pride in the work"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "虚荣",
+   "依赖掌声"
+  ],
+  "en": [
+   "Vanity",
+   "Needing applause"
+  ]
+ },
+ "states": {
+  "lack": "明明做到了却不敢说，别人夸一句就急着推开，让成果悄悄过去，没人知道。",
+  "balance": "坦然接受掌声，记得是谁一起举着杖，下了马回到队伍里也一样自在。",
+  "excess": "离不开欢呼，一安静下来就慌，开始为了被看见而做事，桂冠戴久了摘不下来。",
+  "blocked": "事情做成了，功劳却被记在别人名下，或者场合不允许公开，掌声迟迟没有来。"
+ }
+}

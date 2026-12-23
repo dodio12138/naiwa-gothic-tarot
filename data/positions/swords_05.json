@@ -1,0 +1,311 @@
+{
+ "card": "swords_05",
+ "up": {
+  "message": {
+   "zh": "话说到某一句，你可能已经不太关心事情本身，只想让对方认输。脸上未必看得出来，心里却是知道的，那一句值得记住。",
+   "en": "At a certain sentence you may stop caring about the matter itself and just want the other person to give in. It might not show on your face, but you can usually tell, and that sentence is worth remembering."
+  },
+  "past": {
+   "zh": "也许有过几次，道理在你这边，话也是你说到了最后。当时觉得赢了就完了，过了些时候才留意到，有人从此不太跟你争，也不太跟你说话了。",
+   "en": "There may have been a few times when you were in the right and had the last word too. Winning seemed to be the end of it, and only later did you notice that someone had stopped arguing with you, and mostly stopped talking."
+  },
+  "present": {
+   "zh": "场面上你占着理，该拿到的也拿到了，心里却没有多痛快。来来回回花掉的力气，好像比争到的东西还多，你这会儿大概只想坐下喝口水。",
+   "en": "You have the better argument and you got what you were after, yet it isn't very satisfying. The back and forth seems to have cost more than it brought in, and right now you'd probably just like to sit down with a glass of water."
+  },
+  "future": {
+   "zh": "这一场可能照你的意思收尾，之后的饭桌却安静了些。过几天气消了，你也许会想起其中一句，那时想说的话，和眼下想说的多半不一样。",
+   "en": "This round may end the way you want, and the table might be quieter afterwards. When the heat has gone in a few days, one line of it could come back to you, and what you'd like to say then may be quite different from what you want to say now."
+  },
+  "obstacle": {
+   "zh": "抓着对方说错的那一句不放，正题反倒没人谈了。你每赢一轮，事情就往后拖一截，因为输的那个人已经不想配合。",
+   "en": "You've seized on the one thing they got wrong, and the real subject has been dropped. Each round you win sets things back a little, because whoever lost no longer feels like cooperating."
+  },
+  "advice": {
+   "zh": "下回为一件具体的小事争到第三个来回时停一停，先用自己的话把对方在意的那一点说一遍，再讲你的理由。",
+   "en": "Next time a disagreement over some small, specific thing reaches its third round, pause and put the point the other person cares about in your own words. Then give your reasons."
+  },
+  "support": {
+   "zh": "该你的那一份，你开得了口去要，也说得出凭什么。这股硬气不必处处都使，留着守一件真正要紧的事，很靠得住。",
+   "en": "You can ask for what's yours and say on what grounds. That firmness needn't be used everywhere; kept for guarding one thing that truly matters, it's very dependable."
+  },
+  "hidden": {
+   "zh": "你争的也许已经换了东西。表面上是那笔账、那件活，底下可能是想听人说一句「你是对的」，而这句话也许很久没人说了。",
+   "en": "What you're fighting for may have changed. On the surface it's the bill or the task; underneath, you might want to hear someone say “you were right,” and it may be a long time since anyone has."
+  },
+  "conscious": {
+   "zh": "你的态度很清楚：这次不让。道理理得明明白白，凭据也留着，你要的是一个说法，不想再被人含糊过去。",
+   "en": "Your position is clear: you're not backing down this time. Your reasons are in order, you've kept the proof, and you want a straight answer rather than another vague one."
+  },
+  "self": {
+   "zh": "你把自己看成必须站住的那个人，好像退半步就全盘都输了。也许你更想待在一个不分输赢的地方，退了半步，也没有人记分。",
+   "en": "You see yourself as the one who has to stand firm, as if half a step back would lose everything. Perhaps you'd rather be somewhere without winners and losers, where a half step back isn't scored by anyone."
+  },
+  "other": {
+   "zh": "你眼中的对方寸步不让，句句都要占上风，占到了也不见松口。这是争执当中看到的样子，当时的火气多少会给它添几分颜色。",
+   "en": "In your eyes this person won't give an inch, needs the upper hand in every sentence, and doesn't ease off even after getting it. That's how they look mid-argument, and tempers colour the picture."
+  },
+  "bond": {
+   "zh": "近来像在记分，一句旧话也能翻出来加一分。在你看来，谁对谁错大致有了结果，可你们并肩走的时候明显少了。",
+   "en": "Lately it's as if the two of you are keeping score, and even an old remark can be dug up for a point. As you see it, who's right is more or less settled, but you walk side by side far less."
+  },
+  "environment": {
+   "zh": "身边的气氛有点紧，有人抢功，有人站队，话里带着刺。你还没决定要不要争，就已经被当成了其中一方。",
+   "en": "The air around you is tense: people claiming credit, people picking sides, remarks with thorns in them. Before you'd even decided whether to fight, you were counted as belonging to one camp."
+  },
+  "hopes": {
+   "zh": "所有人都无话可说，四周安静下来，这是你想象过的胜利。再往下想一点，你会注意到画面里没有别人，那份安静，可能只是人都走了。",
+   "en": "Everyone runs out of arguments and it goes quiet: that's the victory you've pictured. Look at the picture a little longer and you notice there's nobody else in it; the quiet might only mean they've all left."
+  },
+  "option": {
+   "zh": "每次开口都像要先站稳脚，据理力争可能成了家常便饭。争到手的那一份，你也许抱得很紧，走出门时，会留意身边还有谁在。",
+   "en": "You might have to plant your feet each time you speak, with arguing your case an everyday affair. You may hold tightly to whatever you win and, on the way out, notice who is still beside you."
+  },
+  "factor": {
+   "zh": "除了能不能赢，也把赢过之后的日子算进来：这些人你往后还要不要常见面。有的争执值这个价，有的未必。",
+   "en": "Besides whether you can win, count the days that come after: whether these are people you'll go on seeing often. Some disputes are worth that price, and some may not be."
+  },
+  "gain": {
+   "zh": "你可能会拿回本来属于自己的东西，也让人知道你的底线画在哪里。往后有人想随口打发你，也许会先掂量一下。",
+   "en": "This path could win back something that was yours and show people where your line is drawn. Anyone tempted to brush you off later might think twice."
+  },
+  "cost": {
+   "zh": "三把剑抱在怀里，就腾不出手去拉住谁。这条路要花掉的可能是几分交情，还有往后见面时那点说不出口的别扭。",
+   "en": "With three swords in your arms, there's no hand free to hold on to anyone. This path may cost you some goodwill, plus a certain awkwardness whenever you meet afterwards."
+  },
+  "common": {
+   "zh": "一局牌、一个路口该往哪拐，都能认真起来，好胜和好记性，你们大概一样不缺。这股劲头要是用在同一边，两个人是很难对付的搭档。",
+   "en": "A card game or a wrong turn can get serious; between you there's probably no shortage of competitive spirit or long memory. Pointed in the same direction, that drive makes you a formidable pair."
+  },
+  "conflict": {
+   "zh": "最后一句话该归谁，是你们反复争的东西。事情早就说完了，一个还要补一句，一个还要回一句，结果两边都闷着气走开。",
+   "en": "What you keep fighting over is who gets the last word. The matter was finished long ago, but one has to add something and the other has to answer, and both walk off fuming."
+  },
+  "communication": {
+   "zh": "讲事实的时候，别顺手捎上对人的评价。「报告晚了两天」和「你从来不守时」，听起来差得很远，前一句对方才接得住。",
+   "en": "When you state a fact, don't slip in a verdict on the person. “The report was two days late” and “you're never on time” land very differently, and only the first is easy to answer."
+  },
+  "body": {
+   "zh": "肩膀是端着的，牙关也咬着，一顿饭吃得像在赶路。人已经离开了争执，身体还停在迎风站着的姿势，要坐一会儿才松得下来。",
+   "en": "Your shoulders are up, your jaw is set, and you eat as if you were late for something. The argument is behind you, but your body is still braced against the wind and needs a while in a chair."
+  },
+  "mind": {
+   "zh": "嘴上停了，心里可能还在争，一遍遍想出更漂亮的反驳。脑子转得飞快，全用在已经说完的那几句话上。",
+   "en": "You've stopped talking, but the argument may still be running in your head, each round with a better comeback. Your mind is racing, and all of it is being spent on sentences that have already been said."
+  },
+  "spirit": {
+   "zh": "你心里有一条线，什么是公道，什么不能拿去交换，这让你有底气。它在护着某个人、某件事的时候，你觉得最有意义。",
+   "en": "There's a line inside you about what is fair and what can't be traded away, and it gives you backbone. It means the most to you when it is protecting someone or something."
+  },
+  "persona": {
+   "zh": "你上桌先亮牌，哪里不服，哪里不让，一条条说在前面。真没有人跟你争，你反而有点松劲，像使足了力气推一扇没锁的门。",
+   "en": "You show your cards as you sit down: what you dispute, where you won't give way. When nobody takes you on, you go a little slack, like someone who has put a shoulder to an unlocked door."
+  },
+  "shadow": {
+   "zh": "赢的时候，也许有那么一小会儿你是得意的，看见对方难堪也没有马上移开眼。这一小会儿你多半不跟人提，事后想起来，脸上有点热。",
+   "en": "When you win, there may be a brief moment when you enjoy it and don't look away at once from the other person's embarrassment. You probably never mention it, and remembering it later makes your face a little warm."
+  },
+  "whole": {
+   "zh": "就算刚吵完，你也可能一边在心里争辩，一边惦记对方有没有带伞。这点别扭不用理顺，肯为道理站住的人，也可以舍不得人。",
+   "en": "Even right after a quarrel, you may still be making your case in your head while wondering whether the other person took an umbrella. That tangle needs no straightening: someone who stands firm on principle can be soft about people too."
+  },
+  "origin": {
+   "zh": "最底下的，也许是一份对公平的在意：谁该得多少，谁说了算，你从一开始就看得很重。事情因此带着较量的味道，也没有被含糊过去。",
+   "en": "At the bottom of this there may be a concern for fairness: who is owed what and who gets to decide mattered to you from the start. That gave the whole thing the flavour of a contest, and kept it from being glossed over."
+  },
+  "disturbance": {
+   "zh": "大概是有人又说了一句「差不多就行了」，这回你没有笑着让过去。话顶了回去，屋里静了几秒，你占了理，也看见有人把椅子往后挪了挪。",
+   "en": "Perhaps someone said “that's good enough” once more, and this time you didn't smile and let it pass. You answered back and the room went quiet for a few seconds. You'd made your point, and you also saw a chair being moved away."
+  },
+  "gravity": {
+   "zh": "拽着你的是好胜心。旁人都劝算了，你自己也想过算了，可只要对面还有人不服，你就想再来一个回合，看看自己到底行不行。",
+   "en": "What's dragging at you is the will to win. People tell you to let it go, and you've told yourself the same, but as long as somebody across from you isn't convinced, you want one more round to see what you're made of."
+  },
+  "resources": {
+   "zh": "属于你的那一份，你看得很清，少一点都要问个明白。东西就算要得回来，花在讨要上的时间和心情，往往没有记进账里。",
+   "en": "You know exactly what's yours and you ask questions if any of it is missing. Even if you do get it back, the hours and good moods spent on claiming it often never make it into the accounts."
+  },
+  "roots": {
+   "zh": "再亲近的屋檐下，也可能争个高下：碗谁洗，灯谁关，谁说了算。你想要的是一个不用防着谁的地方，进了门，嘴上的刀剑就能放下。",
+   "en": "Even the closest households can have their contests: who washes up, who turns off the light, who gets the final say. You want a place with no need for a guard, where sharp words can be left at the door."
+  },
+  "joy": {
+   "zh": "有胜负的玩法最让你上瘾，下棋、看球赛、比谁先猜中结局。你喜欢被逼出真本事的那一刻，只是太想赢的时候，好玩的部分容易先不见。",
+   "en": "Games with a winner are the ones that hook you: chess, a match on television, guessing the ending first. You love the moment that forces out your best, though when you want the win too badly, the fun tends to slip away first."
+  },
+  "daily": {
+   "zh": "一天里耗神的不全是事情，还有谁抢了座、群里哪句话没说赢。到了晚上，小仗打赢了几场，真正想办的那件还没动。",
+   "en": "It isn't only the chores that wear you out, but who took the seat and which point in the group chat you didn't win. By evening you've won a few small battles, and the thing you meant to do hasn't been touched."
+  },
+  "shared": {
+   "zh": "一份钱、一间屋子、一份功劳，分的时候最见脾气，争久了眼里就只剩数字。怎么分，比分到多少更要紧；规矩讲在前头，人才亲近得起来。",
+   "en": "Money, a room, the credit for something: dividing them brings out tempers, and after enough arguing only the numbers are left. How you divide matters more than how much you get, and closeness comes easier once the rules are agreed."
+  },
+  "horizons": {
+   "zh": "你信的道理是辩出来的，听到不同的说法，先想到的是反驳。陌生的想法像画里悬崖上那座城堡，隔着海滩看，只看得见轮廓。",
+   "en": "Your beliefs were forged in debate, and your first response to a different view is a rebuttal. An unfamiliar idea is like the castle on the cliffs in the card: from across the beach you can only make out its outline."
+  },
+  "calling": {
+   "zh": "事业上你肯争，机会、署名、预算，都敢伸手。至于想让人记住什么，是赢过谁，还是做成过什么，你心里也许还没定下来。",
+   "en": "In your career you're willing to compete, and you reach for the opening, the credit, the budget. Whether you'd rather be known for whom you beat or for what you made may still be undecided."
+  },
+  "community": {
+   "zh": "和朋友争赢了一回，桌上也许安静得有点久。往后要一起做的事还多，有些话赢不赢没那么要紧，留一点余地，下次才好约。",
+   "en": "After you win an argument with friends, the table may stay quiet a little too long. There's plenty still to do together, and not every point needs winning; leave some room, and the next invitation comes easier."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "吵过一场的人，有时比没吵过的更清楚彼此的脾气。留下来的除了几句难听的话，可能还有一两件终于摆到桌上的事。",
+   "en": "People who have had a quarrel sometimes know each other's tempers better than those who never have. Besides a few harsh words, it may have left one or two things finally out on the table."
+  },
+  "past": {
+   "zh": "从前也许有过一场争执，到后来连争的是什么都模糊了，语气倒记得很清楚。你大概想过先开口，又觉得该由对方来，就这样搁了下去。",
+   "en": "There may once have been a quarrel whose subject has gone hazy, though you remember the tone quite clearly. You probably thought of speaking first, then felt it was the other person's turn, and so it was left."
+  },
+  "present": {
+   "zh": "吵得最凶的时候像是已经过去，只是还没人正式说一句算了。再提起这事时，你有时会替对方解释上两句。",
+   "en": "The worst of the arguing seems to be over, though nobody has officially called it off. When the subject comes up now, you sometimes find yourself putting in a word for the other side."
+  },
+  "future": {
+   "zh": "如果有人肯先递个台阶，这场僵局也许会慢慢化开，见面时能重新说几句闲话。未必和从前一样，换一种相处也是可能的。",
+   "en": "If someone offers an easy way out, the deadlock might gradually soften and small talk could become possible again. It may not be as it was before; a different way of getting along is possible too."
+  },
+  "obstacle": {
+   "zh": "「对不起」到了嘴边，又被换成一句「当时大家都有问题」。话没说错，只是听的人等的不是这个，事情就停在了这里。",
+   "en": "“I'm sorry” gets as far as your lips and turns into “we all had our part in it.” That isn't false, but it isn't what the listener was waiting for, and so things have stalled right there."
+  },
+  "advice": {
+   "zh": "要是有一件小事，你自己也觉得当时做得不妥，就单独为它道个歉。一句话就够，后面不要接「但是」，也不用把别的一起揽进来。",
+   "en": "If there's one small thing you yourself feel you handled badly, apologise for that alone. One sentence is enough, with no “but” after it, and no need to take on anything else along with it."
+  },
+  "support": {
+   "zh": "湿沙上的两把剑还躺在那里，没有谁非捡不可。争执到了这里可以停，少说一句的好处是，下回见面还有话可讲。",
+   "en": "The two swords are still lying on the wet sand, and nobody has to pick them up. The quarrel can stop here, and one remark fewer means there's still something to talk about when you next meet."
+  },
+  "hidden": {
+   "zh": "和好走得慢，也许是因为各人记得的是两个版本，连谁先停下来的，可能都对不上。没人去核对，就都以为对方在装糊涂。",
+   "en": "If making up is slow, there may be two versions of the quarrel in circulation, differing even on who stopped first. As long as nobody compares them, each side could be taking the other's for pretence."
+  },
+  "conscious": {
+   "zh": "你想把这件事翻过去，往后能好好说话，比谁对谁错排得更靠前。你在想的是由谁先开口，第一句从哪里说起。",
+   "en": "You want to turn the page; being able to talk normally from here on ranks higher for you than who was right. What you're thinking about now is who speaks first, and where that first sentence should begin."
+  },
+  "self": {
+   "zh": "你看得见自己那一份错，有时还会把别人的也一起揽过来。先低头，你做得到；只是你也想看见，另一边同样往前走半步。",
+   "en": "You can see your own share of the blame, and at times you pick up other people's as well. Bowing your head first is something you can do; you'd just like to see the other side come half a step forward too."
+  },
+  "other": {
+   "zh": "你觉得对方的口气软下来了，偶尔主动搭句话，像在试探还能不能好好聊。也可能是你很想和好，才把每个小动作都看成信号。",
+   "en": "You sense a softer tone from this person, who now and then speaks first, as if testing whether you can talk again. It may also be that you want peace so much that every small gesture looks like a sign."
+  },
+  "bond": {
+   "zh": "气氛缓下来了，和好的样子还有点笨拙：多倒一杯水，推过去，没说什么。你也许还拿不准，这杯水算不算一句道歉。",
+   "en": "The air has eased, and making up still looks a little clumsy: an extra glass of water poured and pushed across, nothing said. You may not be sure yet whether that glass counts as an apology."
+  },
+  "environment": {
+   "zh": "旁边的人都在劝和，有人传话，有人攒了饭局。这份好意让你容易下台，也可能催得急了些，你心里那口气还没顺完。",
+   "en": "People around you are urging peace, passing messages, arranging a dinner. Their kindness gives you a graceful way out, though it may be a bit hurried when you haven't quite finished being upset."
+  },
+  "hopes": {
+   "zh": "开场白练了几遍，见了面又咽回去。最怕对方客气地说一句「都过去了」，可你等的也是这几个字，只盼它是真心的。",
+   "en": "You've rehearsed an opening line and swallowed it each time you met. You dread a polite “it's all in the past”, and those are the very words you're waiting for, if only they're meant."
+  },
+  "option": {
+   "zh": "见面的头几分钟可能有点尴尬，两边都在找话说。面子先放下一点，话才接得起来，之后是走近，还是客气地各自安好，都说不准。",
+   "en": "The first few minutes of meeting may be awkward, with both sides hunting for something to say. Talk might come only after a little pride is set aside, and whether you'd then grow closer or stay politely apart is anyone's guess."
+  },
+  "factor": {
+   "zh": "争执里划下的那些界线，如今还有几条作数，值得清点一遍。有的仍然要紧，有的可能只是当时的火气。",
+   "en": "It's worth counting how many of the lines drawn during the quarrel still hold. Some of them remain important, and some may have been nothing more than the temper of the moment."
+  },
+  "gain": {
+   "zh": "当时喊出来的意思，也许有机会用平常的声音再讲一遍。关系未必回到原样，心里可能少搁一件事，在路上碰见，也不必绕开走。",
+   "en": "What was once shouted might get a second telling in an ordinary voice. Things may not go back to how they were, but you could have one less thing weighing on you, and no need to cross the street when you meet."
+  },
+  "cost": {
+   "zh": "收了手，那句憋了很久的反驳可能也得一起收起来，有些是非再也没有人来评。气氛缓和了，你心里也许还要不平一阵。",
+   "en": "Laying it down may mean giving up the comeback you've been saving, and accepting that nobody is ever going to rule on some of it. The mood could ease well before your own sense of unfairness does."
+  },
+  "common": {
+   "zh": "那个老笑话，你们也许都还记得，这边起头，那边就接得上。架吵到没力气的时候，它比谁对谁错更能让两个人坐到一起。",
+   "en": "You may both still remember that old joke: one of you starts it and the other can finish. When there's no strength left for arguing, it brings you to the same table faster than settling who was right."
+  },
+  "conflict": {
+   "zh": "和好以后，道歉成了一件要反复量的东西：够不够诚，算不算数，还要不要再提一次。面上已经平静了，卡住你们的，是「什么时候可以不说了」。",
+   "en": "Since you made up, the apology keeps being measured: whether it was sincere enough, whether it counted, whether it needs saying again. The surface is calm; what you're stuck on is when it can stop being mentioned."
+  },
+  "communication": {
+   "zh": "刚缓和的时候，话从不必争的地方说起：晚饭吃什么，路上看见了什么。等彼此的声音都放平了，再碰那件要紧的事，也更容易听进去。",
+   "en": "While things are only just easing, begin with what nobody needs to argue about: what's for dinner, what you saw on the way. Once both voices have levelled out, the important matter is easier to raise and easier to hear."
+  },
+  "body": {
+   "zh": "绷了许久的肩背开始放松，终于打得出一个长长的哈欠。吵架很耗人，松下来才觉得累，早睡几天，吃几顿热饭，都是应该的。",
+   "en": "Shoulders that were tight for ages are letting go, and at last you can manage a long yawn. Quarrels are tiring, and you only feel it once they're over; a few early nights and hot meals are well earned."
+  },
+  "mind": {
+   "zh": "你也许正把争过的事重走一遍，连对方的位置也站了站，有几句可能说重了，有几句你仍然觉得该说。现在担心的，是这时候再提会不会显得太迟。",
+   "en": "You may be retracing the quarrel, even standing for a moment where the other person stood. A few of your words might have been too harsh, and others you'd still say. Now you worry that it's too late to bring it up."
+  },
+  "spirit": {
+   "zh": "比起站在对的一边，你近来也许更看重能不能好好待人。能原谅的就原谅，还做不到的，你也不勉强自己，日子因此宽了一点。",
+   "en": "Being on the right side may matter less to you lately than treating people well. You forgive where you can and don't force it where you can't yet, and life is a little roomier for it."
+  },
+  "persona": {
+   "zh": "「听你的」成了你的开场白，像先递出去一把没有刃的剑。争执确实少了，只是真有主意的时候，别人也不太当回事了。",
+   "en": "“Whatever you say” has become your opening line, like handing over a sword with no edge. There are fewer quarrels, true. But when you do have a view, people no longer take much notice."
+  },
+  "shadow": {
+   "zh": "道歉也能用来争高下。抢先把错认了，好像就站到了更有风度的那一边，你心里可能还悄悄等着，对方也该认一份。",
+   "en": "An apology can be a contest too. Whoever owns up first gets to stand on the gracious side, and you may be quietly waiting for the other person to admit a share as well."
+  },
+  "whole": {
+   "zh": "错的那一份你认了，对的那一份也还在，道歉的时候不用把它一起交出去。分得清这两份，你站着的地方就比输赢宽一些。",
+   "en": "You've owned the part you got wrong, and the part you got right is still there. An apology needn't hand that over as well. Tell the two apart, and you have more ground to stand on than winning or losing."
+  },
+  "origin": {
+   "zh": "把事情带到这里的，可能是一句迟来的「那次是你对」，或者一只先伸出来的手。底子不算新，是补过的，补过的地方，往往比原来还厚一层。",
+   "en": "What brought things here may have been a late “you were right that time,” or a hand held out first. The foundation isn't new, it has been mended, and the mended places are often a layer thicker than before."
+  },
+  "disturbance": {
+   "zh": "绷得很紧的一场对峙，可能忽然就没人接着吵了。四周静下来，准备好的那些话没了用处，接下来怎么相处，反倒要从头想。",
+   "en": "A tense standoff may suddenly have had nobody left to keep it going. In the quiet, all the lines you'd prepared were no use, and how to get along from here became the thing to work out."
+  },
+  "gravity": {
+   "zh": "牵着你往回走的是惦记，也是不想再这样僵着。像湿沙上那串脚印，明知道人已经走开一段，你的目光还是会跟过去。",
+   "en": "You're being drawn back by the thought of someone, and by not wanting this stiffness to go on. It's like the footprints on the wet sand: whoever made them has walked some way off, and your eyes still follow."
+  },
+  "resources": {
+   "zh": "为争一口气花出去的，你开始心疼了：时间，交情，还有几顿没滋没味的饭。现在你更愿意少拿一点，换个清静。",
+   "en": "You're starting to regret what pride has cost you: time, goodwill, a few meals you barely tasted. These days you'd sooner take a little less and have some peace."
+  },
+  "roots": {
+   "zh": "吵过之后，有的家不说对不起，只端来一盘切好的水果，或者留一盏灯。这份心意收不收由你，没说出口的那句对不起，仍值得当面说一次。",
+   "en": "After a quarrel, some homes never say sorry; a plate of cut fruit appears, or a light is left on. Whether you accept the gesture is up to you, and the sorry that went unsaid still deserves saying, face to face."
+  },
+  "joy": {
+   "zh": "不计分的玩法让你重新笑得出来：合唱走调，两个人合画一张画，打牌只为聊天。刚和好的人，也适合先一起玩点傻的。",
+   "en": "Playing without a score gets you laughing again: singing off-key together, two people on one drawing, cards as an excuse to chat. Something silly is also a good place to start for people who've just made up."
+  },
+  "daily": {
+   "zh": "火药味也许淡了，气氛紧的时候搁下的小事，可以一件件捡起来：到期的书还掉，空了的米缸添上。手头清一点，做事就顺一点。",
+   "en": "The tension may have thinned, and the small jobs shelved while things were strained can be picked up again: the library book taken back, the empty rice jar refilled. As the pile shrinks, everything runs more smoothly."
+  },
+  "shared": {
+   "zh": "争过的东西，放下之后再看，也许没有当时那么要紧。手松开了，才好重新一起拿点什么：一笔共同的开销，一件两个人都想做完的事。",
+   "en": "Whatever was fought over may look less important once it's been put down. With your hands free, you can pick something up together again: a shared expense, a project you'd both like to finish."
+  },
+  "horizons": {
+   "zh": "你对输赢之外的道理有了兴趣，想弄明白和自己想法相反的人，是怎么一步步走到那里的。这个问题能读很多书，也能走很远的路。",
+   "en": "You've grown curious about more than who wins, and want to understand how people who think the opposite got there step by step. That question can fill many books and a good many miles."
+  },
+  "calling": {
+   "zh": "争位置的心思淡了，你更想让人觉得，和你共事是件舒服的事。若名声里有磕坏的一角，也可以靠一次次说到做到慢慢补上。",
+   "en": "The urge to compete for position has faded, and you'd rather be someone people are glad to work with. If your reputation has a chipped corner, it can be mended gradually by doing what you said you'd do."
+  },
+  "community": {
+   "zh": "之前闹僵的几个人里，也许有谁先发了张照片，有谁接了句玩笑。旧账未必算清了，大家好像都觉得，算到这里可以了。",
+   "en": "Among people who had fallen out, someone may have posted a photo and someone else replied with a joke. The old scores might not be settled, yet everyone seems to feel that this is far enough to count."
+  }
+ }
+}

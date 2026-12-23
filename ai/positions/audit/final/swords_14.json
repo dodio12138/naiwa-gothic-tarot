@@ -1,0 +1,116 @@
+{
+ "card": "swords_14",
+ "issues": [
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "rest only once the work is approved",
+   "why": "中文是「活干完了才批准自己休息」，英文成了「工作被批准之后才休息」，批准的对象错了。",
+   "zh": "你拿纪律管身体，困了要撑，饿了要等，休息也得做完事才批准。它不是你的下属，偶尔由它来定几点收工，你会轻松不少。",
+   "en": "You run your body by discipline: stay up when sleepy, wait when hungry, and approve rest only once the work is done. It isn't your subordinate, and letting it name the finishing hour now and then would be a relief.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你们都不爱认输，认定的理很难改口",
+   "why": "没有余地地断言对方；被强势的伴侣或家人压着的人，会觉得被说成「你们一样固执、势均力敌」。",
+   "zh": "你们也许都不爱认输，认定的理很难改口，连道歉都像在陈述事实。这一点要是两个人都看得见，僵住的时候，说不定还能一起笑一下。",
+   "en": "You may both dislike giving in and hold hard to your own reasoning, so that even an apology sounds like a statement of fact. If you can both see that, there might be room for a laugh in the middle of a standoff.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你也有判错的时候，有的改过来了，有的还压在心里。",
+   "why": "替重病亲人或宠物做过最后决定的人，会读成「你当时判错了」，正戳在最自责的地方。",
+   "zh": "你也有拿不准的时候。有些话后来改了口，有些事凭当时知道的，只能那样定。肯承认这一点的人，说话不会因此变轻，剑在这样的手里反倒让人放心。",
+   "en": "You're not always certain either. Some things you've gone back and changed; others could only be decided that way, with what you knew then. Admitting it doesn't make your word count for less. People feel safer when the sword is in that kind of hand.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，第二句指代不清，理顺。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "定的那方未必想压人，跟的那方也未必服气，只是当时没有人提。",
+   "why": "被伴侣或家人控制过的人，会读成在替对方开脱，又怪自己当时没说。",
+   "zh": "起头的时候，话语权可能就没有摆平，一方定，一方跟，久了便当成理所当然。跟的那方未必服气，也许当时没法说，也许说了没被当回事。",
+   "en": "From the outset the say may not have been evenly shared: one side decided, the other followed, and in time it seemed natural. The one following wasn't necessarily convinced; perhaps it couldn't be said then, or was said and not taken seriously.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "亲近的人之间，有些账是故意不算清的，糊涂一点，反而坐得近。",
+   "why": "被家人伤害过、或刚发现被伴侣欺骗的人，会读成「别计较了，糊涂点就过去了」。把可以糊涂的限定在小事上。",
+   "zh": "屋里要是连小事都得分出对错，输的那个也就不爱出房门了。鞋放歪了、菜咸了这一类，糊涂一点反而坐得近，真伤了人的事，才值得认真说清。",
+   "en": "If right and wrong get settled over every little thing at home, whoever loses stops coming out of their room. Crooked shoes or a salty dish can be left vague and everyone sits nearer; it's what really hurt someone that deserves to be talked through.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.support",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favorites",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "你能在一片吵嚷里保持公平，这是别人肯听你说话的原因。每一边都问过再下结论，哪怕结果不如人意，也少有人觉得你偏心。",
+   "en": "You can stay fair in the middle of an uproar, and that's why people listen to you. You ask every side before concluding, so even those who dislike the outcome rarely think you played favourites.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favorites, afterward",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "大家都当你冷静公正，你便不太好意思说自己也有偏爱。你也许偏心过，又替它补了不少道理，承认这一点，判断反而会更准。",
+   "en": "Everyone takes you for calm and impartial, so it's awkward to admit you have favourites. Perhaps you've leaned one way and supplied the reasons afterwards; owning up to it would only sharpen your judgment.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "找一个会受这决定影响的人，请人家先说五分钟，你只记不驳。听完以后，挑出说得对的一处，写进方案里。",
+   "en": "Find someone this decision affects and ask them to talk for five minutes while you take notes and don't rebut. Afterwards, pick one thing they got right and work it into the plan.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "两种读者都用「也许」接住了，被压着的人不会被当成定规矩的人，利大于弊。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "并列两种情形读得顺，没有归罪，留。"
+  }
+ ]
+}

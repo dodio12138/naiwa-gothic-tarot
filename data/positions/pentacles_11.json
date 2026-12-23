@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_11",
+ "up": {
+  "message": {
+   "zh": "刚入门的人，问的问题往往最好：这个为什么放在这里，那一步能不能省。你要是满脑子都是这种问题，正是好时候。",
+   "en": "People who have only just begun often ask the best questions: why this goes here, whether that step could be skipped. If your head is full of questions like these, you're at a good point."
+  },
+  "past": {
+   "zh": "你也许有过一段当学生的日子，未必在学校里，什么都新鲜，笔记记得很细。那时最高兴的，是终于弄懂一个小地方，没什么用处，可就是想讲给人听。",
+   "en": "There may have been a time when you were a student, not necessarily in any school, with everything new and your notes in fine detail. The best part was finally understanding some small point, of no real use, and wanting to tell someone."
+  },
+  "present": {
+   "zh": "事情还在很早的阶段，你捧着一个想法翻来覆去地看，像画里那双举着星币的手。你也许嫌它小，还没注意到身后的地已经犁好了。",
+   "en": "Things are at a very early stage, and you're turning an idea over and over, like the hands holding up the coin in the card. You may think it small, and not have noticed that the field behind you is already ploughed."
+  },
+  "future": {
+   "zh": "一点一点学下去，此刻觉得陌生的东西，过些时候或许就成了你的常识。它也可能把你带向一个具体的小计划，做不做，到时再定。",
+   "en": "Keep learning bit by bit, and what feels foreign now might in time become second nature. It may also lead you to a small, concrete plan, and whether to carry it out could be decided then."
+  },
+  "obstacle": {
+   "zh": "你习惯把自己放在学生的位置上，凡事先等人讲、等人点头。其实有些题目已经该由你来答了，再谦虚下去，别人也不知道你会什么。",
+   "en": "You tend to put yourself in the student's seat, waiting to be taught and given the nod. Some of the questions are already yours to answer, and if you stay this modest, nobody can tell what you know."
+  },
+  "advice": {
+   "zh": "把正在学的那一点，马上用到手边一件真东西上：新学的词写进一封信，新学的针法补一只袜子。用错了也好，错的地方最容易记住。",
+   "en": "Take the bit you've just been learning and use it straight away on something real: put the new word in a letter, mend a sock with the new stitch. Getting it wrong is fine, since mistakes are what stick best."
+  },
+  "support": {
+   "zh": "春天的地是松的，种子落下去就肯长。眼下有得学，有得问，做坏了损失也不大，这样的起步条件，往后未必常有。",
+   "en": "In spring the ground is loose and seeds take easily. Right now there are things to learn, people to ask, and little lost if you spoil something; starting conditions like these may not come round often."
+  },
+  "hidden": {
+   "zh": "这次的兴趣，也许比你说的更认真。你对外只讲「随便看看」，可能是怕说重了不好收场，心里倒已经替它腾出了一块地方。",
+   "en": "Your interest this time may be more serious than you let on. You tell people you're only looking, perhaps because anything stronger would be hard to take back, while privately you've already cleared a space for it."
+  },
+  "conscious": {
+   "zh": "你想学会一样实在的东西，学了能用，用了能见到结果。眼下的目标说得清楚：先入门，再求好，每周留出固定的时间。",
+   "en": "You want to learn something solid, something you can use and see results from. Your present aim is easy to state: get the basics first, improve later, and keep a fixed time for it each week."
+  },
+  "self": {
+   "zh": "你知道自己刚起步，并不觉得难堪。让你缩回去的是催促；只要容得下你说错、做砸几回，你自己就会一点点熟起来。",
+   "en": "You know you're just starting and aren't embarrassed by it. It's being hurried that makes you draw back; with room for a few wrong words and botched attempts, you find your feet by yourself."
+  },
+  "other": {
+   "zh": "你读到的对方认真、慢热，记得你随口提过的事，回应却总要隔一会儿。你把这份慢看成郑重，只是偶尔猜不出进度到了哪里。",
+   "en": "You see someone earnest and slow to warm up, who remembers what you mentioned in passing but takes a while to respond. You read the slowness as care, though now and then you can't guess how far things have come."
+  },
+  "bond": {
+   "zh": "你们还在互相认识的阶段，至少在你看来是这样；哪怕已经相处了很久，也总有新的一面要学。一个小约定守住了，再约下一个，信任就这样一格一格往上走。",
+   "en": "As you see it, you're still getting to know each other; even after a long time together there's another side to learn. One small promise is kept, then another is made, and trust climbs a step at a time."
+  },
+  "environment": {
+   "zh": "周围的条件像春天刚翻过的地，松软，空着，容得下试验。身边也有比你懂的人，多半愿意指点两句，只要你先把问题带过去。",
+   "en": "Conditions around you are like ground freshly turned in spring: loose, open, with room for experiments. There are people nearby who know more than you, most of them willing to give a pointer if you bring the question."
+  },
+  "hopes": {
+   "zh": "成绩单发下来之前的那种心情，你很熟：想知道自己行不行，又宁可晚一点知道。被人认真打分，是你躲着的，也是你等着的。",
+   "en": "You know the feeling of waiting for a grade: wanting to find out whether you're any good, and preferring to find out later. To be judged seriously is what you dodge, and also what you've been waiting for."
+  },
+  "option": {
+   "zh": "笔记本也许又用得勤了，问题比答案多，问完还要再问一遍。别人拿你当新手，你可能反倒松快：不会是应该的，弄懂一样就算一样。",
+   "en": "Your notebook might see regular use again, with more questions than answers, and some asked twice. Being treated as a beginner may come as a relief: not knowing is expected, and each thing you grasp counts."
+  },
+  "factor": {
+   "zh": "看看这件事里有多少是你真正想学的。结果有好有坏，学到手的那部分，不管最后怎样都还是你的，这一项也该列进去。",
+   "en": "Look at how much there is in this that you truly want to learn. Results can go either way, while whatever you've learned stays with you regardless, so it belongs on the list too."
+  },
+  "gain": {
+   "zh": "也许能得到一个扎实的开头：基本功，一两位愿意教你的人，还有看得见的小进步。往后想朝哪边长，这一段可能都用得上。",
+   "en": "You could get a solid beginning: the basics, one or two people willing to teach you, and small progress you can see. Whichever way you choose to grow afterwards, this stretch might prove useful."
+  },
+  "cost": {
+   "zh": "当学生总要付学费：可能是钱，可能是耐着性子做基础题的晚上，还有在内行面前露怯的那几回。原来擅长的事，也许得先放一放。",
+   "en": "Being a student has its fees: money perhaps, or evenings of patient basic exercises, and a few times looking clumsy in front of experts. Things you're already good at may have to wait."
+  },
+  "common": {
+   "zh": "你们看上去对新东西都有好奇心，一个看到有意思的，总会转给另一个。从不会做起也没什么好怕的，一起出糗，可能就是最愉快的部分。",
+   "en": "You both seem curious about new things, and whatever one of you finds interesting gets passed to the other. Starting out clueless holds no great fear, and making fools of yourselves together may be the best part."
+  },
+  "conflict": {
+   "zh": "节奏不同最容易起摩擦：一个还在看说明书，一个已经把零件装上了。慢的那个觉得被催，快的那个觉得被拖住，其实要装的是同一样东西。",
+   "en": "Friction comes most easily from pace: one is still reading the manual while the other has started fitting the parts. The slower one feels rushed and the quicker one held back, though you're putting together the same thing."
+  },
+  "communication": {
+   "zh": "学新东西，一次只弄懂一处，记下来，下回就从那里接着问。问题问得小，教你的人好回答，也看得见你在往前走。",
+   "en": "When you're learning, get one point clear at a time, write it down, and begin your next question from there. Small questions are easy to answer, and whoever is teaching you can see you moving forward."
+  },
+  "body": {
+   "zh": "你的精力适合一天用一点，细水长流。每天走同一小段路，看看树上的花开了多少，比周末一口气走很远更合你。",
+   "en": "Your stamina is best spent a little each day. A short walk along the same road, checking how far the blossom has opened, suits you better than one long march at the weekend."
+  },
+  "mind": {
+   "zh": "你脑子里有一张刚画好的草图，步骤列了一二三，旁边还留着问号。担心的事也很具体：时间够不够，方法对不对，有没有更好的入门书。",
+   "en": "There's a freshly drawn sketch in your mind, steps numbered one to three with question marks beside them. Your worries are concrete as well: whether there's time enough, whether the method is right, whether a better primer exists."
+  },
+  "spirit": {
+   "zh": "弄懂一样东西的那个瞬间，会让你觉得这一天没有白过。草地上一朵小野花，你也愿意蹲下来，数数它有几片花瓣。",
+   "en": "The moment something finally makes sense can make the whole day feel worthwhile to you. Even for a small wildflower in the grass, you'd crouch down to count its petals."
+  },
+  "persona": {
+   "zh": "你随身带着小本子，遇到不懂的词当场就抄。开始学一样东西，你喜欢坐第一排，笔削好，本子翻开，连问得很笨也先想好了不怕。",
+   "en": "You carry a small notebook and copy down unfamiliar words on the spot. When you start learning something you like the front row, pencil sharpened, page open, having already decided not to mind asking silly questions."
+  },
+  "shadow": {
+   "zh": "你可能有点怕被人看出来不懂，点头点得比听懂的快。不懂本来就是学东西的起点，这一点你对别人很宽容，对自己要严一些。",
+   "en": "You may be a little afraid of being caught not knowing, and you nod sooner than you understand. Not knowing is where learning starts; you're generous about that with other people and stricter with yourself."
+  },
+  "whole": {
+   "zh": "学会一样东西，你可能会用别人教你的口气讲给下一个人听，讲到一半，又发现自己还没全懂。边学边教，你一直站在这中间的一格。",
+   "en": "When you learn something, you may pass it on in your teacher's voice, and find halfway through that you don't quite understand it yet. Half pupil, half teacher: that middle step is where you live."
+  },
+  "origin": {
+   "zh": "起头的大概是一点单纯的好奇：想知道这东西是怎么回事。不必有大计划，也不必跟谁宣布，像顺手翻开一本书的第一页。",
+   "en": "It probably started with plain curiosity, a wish to know how the thing worked. It needed no grand plan and no announcement, much like opening a book to its first page."
+  },
+  "disturbance": {
+   "zh": "也许是一则消息，一份招生简章，或者有人随口说了句「你可以试试」。平平常常的日子里多了一样想弄明白的东西，安排就跟着挪动了。",
+   "en": "Perhaps it was a piece of news, a prospectus, or someone saying offhand that you could give it a try. An ordinary routine gained something you wanted to figure out, and the schedule began to shift around it."
+  },
+  "gravity": {
+   "zh": "把你往前带的是「想学会」。这股力气不大，胜在持久，哪怕忙了一天，你还是会翻开那一页，再看两行才睡。",
+   "en": "The wish to learn is what draws you on. It doesn't pull hard, but it lasts: even after a busy day you open to that page and read a couple of lines before bed."
+  },
+  "resources": {
+   "zh": "你想把钱和工夫用在能长出东西来的地方：一本好教材，一件称手的工具，一段没人打扰的时间。攒钱攒本事，你都有耐心。",
+   "en": "You like your money and effort to go where something can grow: a good textbook, a handy tool, an undisturbed hour. With savings and with skills alike, you have the patience to add slowly."
+  },
+  "roots": {
+   "zh": "一张能摊开书本的桌子，一个不嫌你问题多的人，有这两样，你就觉得是家。屋子可以慢慢布置，先养一盆好活的植物，也算安顿下来了。",
+   "en": "A table where you can spread out your books and a person who doesn't mind your questions: with those two, a place feels like home to you. The rooms can be furnished slowly, and one easy plant already counts as settling in."
+  },
+  "joy": {
+   "zh": "让你眼睛发亮的是初学的乐趣：第一次烤成的面包，第一首弹完整的短曲。喜欢一个人也像学一门新课，你会认真记下对方爱吃什么。",
+   "en": "What lights you up is the fun of being new at something: the first loaf that rises, the first short piece played to the end. Liking someone resembles a new subject too, and you make careful note of their favourite foods."
+  },
+  "daily": {
+   "zh": "每天留一小格学习的时间，放在同一个钟点，很合你的性子。活可以从最基础的做起，做完打个勾，月底再看，那一排勾很能鼓舞人。",
+   "en": "A small daily slot for learning, always at the same hour, suits your temperament. The tasks can be basic; tick each one off, and by the end of the month the row of ticks is encouraging to look at."
+  },
+  "shared": {
+   "zh": "和人分享一件还没成形的事，需要一点信任。你把刚起步的计划拿给人看，也把不会的地方露出来，这份肯露怯的坦然，本身就很亲近人。",
+   "en": "Sharing something that hasn't taken shape yet requires some trust. You show another person a plan barely begun, along with the parts you can't do, and being that open about it is a friendly thing in itself."
+  },
+  "horizons": {
+   "zh": "你对世界的兴趣是从近处长出去的：先认得路边的花，再想知道山那边种什么。一本入门书、一趟短途，都够你琢磨很久。",
+   "en": "Your interest in the world grows outward from close by: first the flowers along the road, then a wish to know what's planted over the hill. One introductory book or a short trip gives you plenty to think about."
+  },
+  "calling": {
+   "zh": "你还在挑自己想精通的那一样，不必急着印名片。别人将来怎么称呼你，可以晚些再想，眼下更像选种子，看哪一颗你愿意天天去浇水。",
+   "en": "You're still choosing the thing you'd like to master, and there's no hurry to print business cards. What people might call you can wait; for now it's more like picking seed, finding the one you'd gladly water every day."
+  },
+  "community": {
+   "zh": "和一群同样在学的人待在一起，你最自在：有人带路，有人陪着犯错。你对以后的愿望很朴素，谁先学会了，就回头教教后面的人。",
+   "en": "You're most at ease among others who are learning too, some leading the way, some making mistakes beside you. Your hope for later is simple: whoever learns it first turns round and teaches the next."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "学东西总有一段最没意思：新鲜劲过了，门道还没摸着。你若正提不起兴趣，未必是选错了，可能只是走到了这一段。",
+   "en": "Every kind of learning has a dull stretch, when the novelty is gone and the knack hasn't come. If you can't work up much interest just now, you may not have chosen wrongly; you may simply have reached that part."
+  },
+  "past": {
+   "zh": "学东西曾经可能更像一件差事：要交作业，要排名次，有没有意思倒没人问。那份厌倦现在也许淡了，只在听到「该学点什么」时，还会先叹一口气。",
+   "en": "Learning may once have felt more like a chore: work to hand in, rankings to mind, and nobody asking whether it was interesting. The weariness has perhaps faded, leaving a sigh whenever someone says you ought to study something."
+  },
+  "present": {
+   "zh": "开了头的东西停在半道，像一本书翻到一小半就搁着。当初的兴头退了一些，又没退到能痛快说「不学了」的地步，它就一直占着桌角。",
+   "en": "Something you began has stalled partway, like a book left open a third of the way through. The first excitement has faded, though not enough for you to say you're done with it, so it goes on taking up a corner of the desk."
+  },
+  "future": {
+   "zh": "这股兴趣可能会先搁一搁，课本合上，工具收进抽屉。过些日子再翻出来，也许你会发现记得的比以为的多，也可能坦然承认，它不是你要学的那一门。",
+   "en": "This interest may be set aside for now, the book closed, the tools in a drawer. When you take it out again you might find you remember more than you thought, or you could simply admit it isn't the subject for you."
+  },
+  "obstacle": {
+   "zh": "你总觉得还差一样才能开始：一本更好的书，一套更全的工具，一个整块的假期。条件一条条补上，门槛也跟着一寸寸变高。",
+   "en": "There's always one more thing you need before starting: a better book, a fuller set of tools, an unbroken stretch of holiday. As each condition is met, the threshold rises another inch."
+  },
+  "advice": {
+   "zh": "把开工的门槛拆低一点：工具摊在桌上不收，书翻到要看的那一页。明天从旁边经过，顺手就能往下做一点。",
+   "en": "Lower the step you have to climb to begin: leave the tools out on the table and the book open at the right page. When you walk past tomorrow, you can do a little more without having to start."
+  },
+  "support": {
+   "zh": "你这段时间东看西看，积下来的材料其实不少。它们像画里那只麻袋洒出的金色颗粒，散在地上也还能用，抓一把就够开个头。",
+   "en": "All that looking around has left you with quite a store of material. Like the golden grains spilling from the sack in the card, it's still usable even scattered on the ground, and one handful is enough to make a start."
+  },
+  "hidden": {
+   "zh": "拖着不动，也许是因为这个目标原本是别人替你看好的。你以为自己懒，可能只是心里没有真正点过头。",
+   "en": "You may be putting it off because this goal was one somebody else thought would suit you. You take it for laziness, when perhaps you simply never gave it a real yes."
+  },
+  "conscious": {
+   "zh": "你说得出一个很漂亮的目标，连三年后的样子都讲得清楚。你也知道中间空着一大段，被人问起下周做什么，就有点答不上来。",
+   "en": "You can describe a splendid goal, right down to how things should look in three years. You also know there's a large gap in the middle, and when asked what you're doing next week, you're a bit stuck."
+  },
+  "self": {
+   "zh": "你对自己有点不耐烦，觉得别人都在往前走，只有你还没迈开。旁边要是有个同样刚起步的人，两个人各学各的，你也许反倒坐得住。",
+   "en": "You're a little impatient with yourself, as if everyone else were moving ahead and only you hadn't set off. With another beginner nearby, each of you learning your own thing, you might find it easier to sit down and stay."
+  },
+  "other": {
+   "zh": "说起想学的、想做的，对方能讲上半天，你也听得有趣。看久了，你觉得这个人像站在门口挑鞋，每一双都好，就是还没出门。",
+   "en": "This person can talk for ages about what they'd like to learn and do, and you enjoy listening. After a while you picture someone at the front door choosing shoes: every pair is lovely, and nobody has gone out yet."
+  },
+  "bond": {
+   "zh": "「以后一起」这样的话，你们也许说了不少：一起学什么，一起去哪里。听着很甜，真正定下日子的还不多，关系好像也就停在了老地方。",
+   "en": "The two of you may have said “someday together” quite often: what you'd learn, where you'd go. It's sweet to hear, few of the plans have a date, and things between you seem to stay where they were."
+  },
+  "environment": {
+   "zh": "能教你的人说法各不一样，这一位要你从头来，那一位说直接上手。也许谁都没有错，只是这里缺一个看得见你走到哪一步的人。",
+   "en": "Those who could teach you all say something different: one wants you to start from the beginning, another says to dive straight in. Perhaps none of them is wrong; what's missing is someone who can see how far you've got."
+  },
+  "hopes": {
+   "zh": "你怕翻开第一页，才发现自己没有那么喜欢它，那样连「以后要做的事」也会少一件。眼下它还排在清单第一行，看见它，你多少觉得有个去处。",
+   "en": "You're afraid of opening the first page and finding you don't like it that much, which would leave you one “someday” short. For now it sits at the top of your list, and seeing it there gives you somewhere to head for."
+  },
+  "option": {
+   "zh": "资料可能越存越多，桌面也收拾好了，就是还没动手。时间宽松，一天很容易就过去，到了晚上，你也许会对自己说，明天再开始。",
+   "en": "The saved articles may pile up and the desk be nicely cleared, with nothing yet begun. When there's plenty of time a day slips by easily, and in the evening you might tell yourself you'd start tomorrow."
+  },
+  "factor": {
+   "zh": "想想你手上真正能用的时间，按平常的一周来算，别按最勤快的那一周。这个数字也许不太好看，拿来掂量各种打算倒是很准。",
+   "en": "Consider how much time you really have, going by an ordinary week rather than your most diligent one. The figure may not be flattering, but it's an accurate one to weigh your plans against."
+  },
+  "gain": {
+   "zh": "这条路也许留给你一段可以试错的时间，几样都碰一碰，不合适就放下。走走停停之间，可能会碰到一样让你忘了看钟的。",
+   "en": "This path might leave you time for trial and error, to touch several things and put down whatever doesn't fit. Somewhere in the stopping and starting, you may come across one that makes you forget the clock."
+  },
+  "cost": {
+   "zh": "报名也许又错过一期，买来的本子还停在第一页。听说别人已经做成时，心里会轻轻沉一下，这样的时候，可能越来越密。",
+   "en": "Another sign-up date may slip by, with the notebook you bought still on page one. When you hear that someone else has done it, your heart sinks a little, and such moments might come closer and closer together."
+  },
+  "common": {
+   "zh": "你们好像都有点怕起头：报名，开口打听，走进一间没去过的屋子，都想等另一个先动。知道彼此都这样，有时反而能笑出来。",
+   "en": "You both seem a little shy of beginnings: signing up, asking the first question, walking into an unfamiliar room, each hoping the other will go first. Knowing you're alike in this can sometimes make you laugh."
+  },
+  "conflict": {
+   "zh": "说好要去办的事，又往后挪了一天。催的话讲过几遍，已经像窗外的雨声，听见了也不动，真正让人泄气的，是开始拿不准说过的还作不作数。",
+   "en": "Something the two of you had agreed on has slipped by another day. The reminders have been repeated until they sound like rain outside the window. What really disheartens is no longer being sure that what's said still counts."
+  },
+  "communication": {
+   "zh": "少讲计划，多讲进度，哪怕只是「看了两页，卡在第三页」。说到这么具体，别人才知道能帮你什么，你自己也听得出走到哪了。",
+   "en": "Talk less about the plan and more about progress, even if it's only “read two pages, stuck on the third.” At that level of detail people can tell how to help, and you can hear how far you've come."
+  },
+  "body": {
+   "zh": "精力可能像零钱一样，东一点西一点就花完了，真想用的时候所剩不多。明明早上口袋还是满的，到晚上却想不起都花在了哪里。",
+   "en": "Your stamina may go like loose change, a bit here and a bit there, with little left when you really want it. Your pocket was full in the morning, and by night you can't recall what it was spent on."
+  },
+  "mind": {
+   "zh": "学费从哪来，时间怎么挤，该去问谁，你的计划多半卡在这些条件上。一条一条想都有道理，连在一起，就成了一圈绕不出去的路。",
+   "en": "The plans in your head mostly snag on conditions: where the fees would come from, how to squeeze out the time, whom to ask. Each point is reasonable alone; joined together, they make a loop with no way out."
+  },
+  "spirit": {
+   "zh": "你的好奇心近来有点没胃口，什么都知道一点，什么都没尝出味道。它也许没有走远，放下那些「应该学的」，看看你还会自己翻开哪一本。",
+   "en": "Your curiosity has little appetite lately: you know a bit of everything and have tasted none of it. It may not have gone far; set aside what you ought to learn and see which book you'd still open on your own."
+  },
+  "persona": {
+   "zh": "点子多，爱学习，谈起新计划头头是道，别人对你的印象大致如此。开始的仪式你做得很足，新本子、新软件、新书单，第二周就安静了。",
+   "en": "Full of ideas, keen to learn, fluent on your newest plan: that's roughly how people see you. You do the opening ceremony thoroughly, with new notebook, new app, new reading list, and by the second week it's quiet."
+  },
+  "shadow": {
+   "zh": "答应过自己的事没做，你也许只是悄悄把日期改到下周一。改得多了，你开始躲着那本日历，像躲一个催你还书的人。",
+   "en": "When you miss a promise to yourself, you may just quietly move it to next Monday. After enough Mondays you start avoiding the calendar, as you'd avoid someone who wants their book back."
+  },
+  "whole": {
+   "zh": "有人问起旧计划，你可能笑着说「早不弄了」，过几天又翻出来看两眼。放下的和舍不得的常是同一件，你本来就会绕着弯走路，绕的那几圈也算数。",
+   "en": "Asked about an old plan, you might laugh and say you gave it up ages ago, then take it out again a few days later. What you drop and what you can't part with are often the same thing; you travel by detours, and the detours count."
+  },
+  "origin": {
+   "zh": "最初的打算也许定得太大，像面对画里那一整片犁过的田，手边只有一只麻袋和一个周末。从那时起，「开始」两个字可能就带上了分量。",
+   "en": "The first plan may have been too large, like facing the whole ploughed field in the card with one sack and a single weekend. The word “begin” has perhaps carried some weight ever since."
+  },
+  "disturbance": {
+   "zh": "兴致可能是被一次不如意的结果打断的。东西还是那些东西，你再坐下来，先想起的却是成绩，学起来就有点提不起劲。",
+   "en": "One disappointing result may be what made your enthusiasm suddenly drop away. The subject hasn't changed, yet when you sit down to it again the score comes to mind first, and it's hard to work up any appetite."
+  },
+  "gravity": {
+   "zh": "新鲜感拉着你到处走，旧的还没放稳，下一个已经在招手。它给的快乐是真的，只是每次都在快要变难的地方把你带走。",
+   "en": "Novelty pulls you here and there, the next thing beckoning before the last is properly set down. The pleasure it gives is real, only it always leads you away just where things are about to get difficult."
+  },
+  "resources": {
+   "zh": "不管学哪样，头一笔钱总是花得最爽快：报名，买书，置办一套。后头要出的是每天半个钟头，这一项没人来催，也就一直欠着。",
+   "en": "Whatever you take up, the first payment is the easy one: the fee, the books, the full kit. What comes after is half an hour a day, and since nobody sends you a bill for that, it stays owing."
+  },
+  "roots": {
+   "zh": "怎样把日子过起来，你也许研究过不少：收纳的办法，好看的房间，别人家的早餐。看得越多越不敢动手，可你天天睡的那张床，早就是个开头了。",
+   "en": "You may have studied how to make a home: storage tricks, handsome rooms, other people's breakfasts. The more you look, the less you dare begin, though the bed you sleep in every night is already a beginning."
+  },
+  "joy": {
+   "zh": "你攒了许多想玩的，真玩起来又嫌自己玩得不够好。画里的野花粉紫黄白开成一片，没有名次，你也可以这样玩一个下午，不带成绩单。",
+   "en": "You've saved up plenty of things to try for fun, then find fault with how you do them. The wildflowers in the card bloom pink, purple, yellow and white with no ranking among them; you could spend an afternoon that way, without a report card."
+  },
+  "daily": {
+   "zh": "早上列的单子，晚上原样抄到第二天，有几项已经跟了你好几周。挑出抄得最久的那一项，要么划掉，要么排到明早第一件。",
+   "en": "The morning's list gets copied unchanged to the next day, and a few items have followed you for weeks. Take the one copied longest, and either cross it out or put it first tomorrow morning."
+  },
+  "shared": {
+   "zh": "和人一起学一样东西，你也许怕自己慢，就先不出声了。旁边的人可能也有卡住的地方，两个人把不懂的凑到一块儿，反倒容易往下走。",
+   "en": "Learning something together with another person, you may worry that you're slow and go quiet. They might be stuck somewhere too, and two sets of questions put side by side can make it easier to go on."
+  },
+  "horizons": {
+   "zh": "远方的事你知道得不少，多半是从屏幕上看来的。画里远处有树林和粉色的花树，想离它近一点，也许可以挑个晴天去走走，或者找个去过的人细细问一回。",
+   "en": "You know a fair amount about faraway things, most of it from a screen. There are woods and pink-blossoming trees in the distance in the card; to get a little closer to a place like that, you could pick a clear day and go, or ask someone who has been."
+  },
+  "calling": {
+   "zh": "你想成为的样子可能换过好几版，一版比一版远大，离眼下也越来越远。哪一版装得下你平常的日子，光想分不出来，也许要先去那一行里待上几天。",
+   "en": "Your picture of who you'd like to be may have gone through several versions, each grander and farther from the present. Thinking alone can't tell you which has room for your ordinary days; a few spent around that kind of work might."
+  },
+  "community": {
+   "zh": "在朋友和团体里，你也许多半在旁边看着，想说的话打好了又删掉。看得久了，谁擅长什么你倒可能很清楚，先回一条消息，也算进了门。",
+   "en": "Among friends and groups you may mostly watch from the side, typing something and deleting it again. Having watched so long, you might know very well who is good at what; replying to one message already counts as stepping in."
+  }
+ }
+}

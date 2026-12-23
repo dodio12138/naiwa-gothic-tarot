@@ -1,0 +1,118 @@
+{
+ "card": "major_07",
+ "issues": [
+  {
+   "at": "rev.hopes",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "有时你暗暗希望车干脆坏掉，好有个理由停下",
+   "why": "「盼着车坏掉好停下来」和「盼着出场车祸就能歇了」是同一种念头，想轻生的人会对号入座；刚查出病的人会读成「你其实盼着身体垮掉」。而且写成了用户的事实。",
+   "zh": "你盼着有谁说一声「先到这里吧」，好踏踏实实地歇一歇；真歇下来，又惦记别人已经走出多远。想歇和不敢歇，说的都是你太累了。",
+   "en": "You'd like someone to say “that's enough for now,” so you could take a proper break; once you do, you start wondering how far ahead the others have got. Wanting a rest and not daring to take one both say how tired you are.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「先到这里吧」仍有「到此为止」的余味，又是「你盼着」的老骨架，换成「先歇会儿吧」并改了开头。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你走不动，可能只是心里两边还没商量好往哪儿去，轮子没有坏。",
+   "why": "重病、行动不便或刚丧亲的人是真的走不动，「只是没商量好」「轮子没坏」读成「没那么严重」。",
+   "zh": "停在路口的车，和抛了锚的车，远远看去差不多。你眼下若是走得慢，也许是心里两边还没商量好往哪儿去，先别急着认定是自己不行。",
+   "en": "A carriage waiting at a crossroads and one that has broken down look much the same from afar. If you're moving slowly right now, perhaps two sides of you haven't agreed where to go; don't be quick to decide that you're the thing at fault.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "路上未必有什么拦着，真正耗力气的，是这两边谁也没说服谁。",
+   "why": "欠债、失业、生病的人路上明明有东西拦着，会读成「没人拦你，是你自己的问题」。",
+   "zh": "你一边使劲往前，一边心里有一半在往回拽，所以走得特别累。路好不好走先不说，光是这两边谁也没说服谁，就已经很耗力气。",
+   "en": "You're pushing forward while half of you pulls back, which is why it's so tiring. Whatever the road itself is like, having two halves that can't persuade each other is wearing enough.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "没有谁真的说过要下车，这一点倒是一直很齐。",
+   "why": "对方刚提出离开的人读到「从没有谁说过要走」会很痛，而且这是断言出来的事实。",
+   "zh": "你们可能在同一件事上都下了很大的力气，所以谁也不肯随便换方向。拌嘴归拌嘴，吵的多半是怎么走；想让它走得成，两个人倒是差不多。",
+   "en": "You may both have put a great deal into the same thing, which is why neither changes direction lightly. The bickering is mostly about how to get there; in wanting it to get there at all, you're probably much alike.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「想让它走得成」仍在断言对方想继续，改成只说两个人都肯使劲。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "饿了说再等等，困了说快到了，身体也真的听令。",
+   "why": "正在节食或有进食困难的人会读成夸奖：忍得住饿是意志强。英文 telling hunger to wait… your body does obey 更明显。",
+   "zh": "你可以靠意志走很远，困了说快到了，腿酸了说再走一段，身体也真的听令。它拉得动，不过拉车的也要吃饭喝水，别等到了站才想起来。",
+   "en": "You can go a long way on willpower, telling sleepiness you're nearly there and sore legs just a bit more, and your body does obey. It can pull the load, but whatever pulls a cart needs food and water before the last stop.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.past",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你曾经咬着牙把它们拢到了一处。",
+   "why": "整段没有余地，把一段具体的硬撑写成了用户的往事。",
+   "zh": "性子相反的人，互相冲突的要求，还有你自己的两种念头，也许有一阵子，都靠你咬着牙拢到一处。旁人多半只看见车跑得稳，没看见你攥得有多紧。",
+   "en": "Opposite temperaments, clashing demands, your own two minds: for a time you may have gritted your teeth and held them all together. People probably saw how steadily it ran and missed how tightly you were gripping.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "On the days you charge ahead, it's easy to watch only the road and forget to check who's keeping up.",
+   "why": "中文是「你们」，英文的 you 会读成只有用户一个人冲、把对方累坏了，变成归罪一方。",
+   "zh": "冲得太快的那几天，你们容易只顾赶路，忘了看旁边的人跟上没有。到了地方一回头，才看见一张累坏了的脸，高兴和抱歉挤在一起，谁也没心思庆祝。",
+   "en": "On the days the two of you charge ahead, either one can end up watching only the road and forget to check on the other. You arrive, look round and see an exhausted face; triumph and guilt get mixed, and nobody feels like celebrating.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "比如跟着一首歌把地擦完",
+   "why": "已经累坏的陪护者或病着的人，读到的建议是再去干一件全身的活。",
+   "zh": "身体也像被两头拉着：人已经累了，手脚还停不下来，肩膀端得高高的。找件轻的、只往一处使力的事，比如跟着一首慢歌把毛巾叠好，也许会松快些。",
+   "en": "Your body seems pulled two ways as well: tired, yet unable to keep still, shoulders held high. Something light that asks for one kind of effort, like folding towels to a slow song, may loosen you a little.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "写的是两个人的习惯，不再像编经历。"
+  },
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "落在「一开口就讲明要做成什么」和「停两秒」，是战车自己的话。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "现在是两头拉、共有的东西停在中间，和权杖二逆位说的不是一件事。"
+  }
+ ]
+}

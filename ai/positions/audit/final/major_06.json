@@ -1,0 +1,128 @@
+{
+ "card": "major_06",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "真心喜欢的事，做起来不大觉得累；勉强答应的，还没开始人就先困了。",
+   "why": "在陪护、生病或熬得很累的人会读成「你累，说明你不是真心」。",
+   "zh": "去见想见的人，脚步常会轻一点；勉强答应的约，出门前就开始磨蹭。留意这点轻重就够了，单单觉得累，说明不了你喜不喜欢。",
+   "en": "On the way to someone you want to see, your step is often a little lighter; for a plan you half agreed to, you dawdle before leaving. Noticing that difference is enough. Being tired, by itself, says nothing about how much you care.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「去见想见的人」会刺到见不着人的读者，换成「去做想做的事」。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你想靠近的也许还在那里，只是中间隔着别的东西",
+   "why": "刚分手或被骗的人会读成「他还在，再等等」，末句「不等于谁不够真心」又像在替对方开脱；丧亲的人读到「还在那里」会刺痛。",
+   "zh": "卡住你的，也许有一部分在外面：凑不到一处的时间，一段远路，或身边人不一样的看法。这些先按外面的难处算，别急着全记在自己头上。",
+   "en": "Part of what holds you up may lie outside you: hours that never line up, a long distance, or differing opinions around you. Count those as outside difficulties first, before putting all of it down to yourself.",
+   "resolution": "fixed",
+   "note": "成立。英文 holds you up 也有「支撑你」的意思，换成 holding you back。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "your body hangs in the air too",
+   "why": "hangs 和末句 it would just like to land 连着读，会让有轻生念头的人想到上吊或坠落，中文「悬着……只想早点落地」也近。另外「不挑答案」对等检查结果的人不成立。",
+   "zh": "有事没定，身体也跟着定不下来：坐不踏实，一顿饭吃完说不出是什么味道，选件外套也要换两回。先定下一件小事，它也许就跟着松一点。",
+   "en": "With something undecided, your body can't settle either: you shift about in your chair, a meal goes by untasted, even choosing a coat takes two tries. Decide one small thing first, and it may loosen a little.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "能和另一个人真心实意地连在一起，日子在你心里就有了分量。",
+   "why": "刚丧偶、刚分手或独居的人会反过来读：没有这个人，日子就没分量。英文 gives your days their weight 更绝对。",
+   "zh": "能和谁真心实意地靠近一会儿，日子在你心里就多一点分量。画里云上的天使张开双臂，你向往的大概也是这样不设防的亲近。",
+   "en": "Being sincerely close to someone, even for a while, adds a little weight to your days. The angel in the clouds holds its arms open, and the closeness you long for is probably just as unguarded.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "从前你以为合不来是常事，忍忍就过，有了这一回作比较，忍就变得明显了。",
+   "why": "「也许」只管住了前一句，后一句把「你一直在忍」写成了用户的事实。",
+   "zh": "也许是遇见了一个看重的东西跟你一样的人，聊起来毫不费力。从前若以为合不来是常事，忍忍就过，有了这一回作比较，忍就变得明显了。",
+   "en": "Perhaps you met someone who cares about the same things, and talking took no effort at all. If you used to think not quite fitting was normal and could be put up with, now that you can compare, the putting up shows.",
+   "resolution": "fixed",
+   "note": "成立。英文后半句绕口，重写得顺一些，意思同中文。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "第二个倒从没拿出来问过自己。",
+   "why": "断言用户从没想过，想过很多遍的人会觉得被冤枉。",
+   "zh": "摇摆里其实混着两个问题：选哪一个，和要不要选。你也许一直在答第一个，把两边比了又比，第二个还没单独拿出来问过自己。",
+   "en": "Two questions are mixed up in the wavering: which one to choose, and whether to choose at all. You may have kept working on the first, weighing one side against the other, without yet putting the second to yourself.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.self",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "哪怕只是一个人吃顿饭。",
+   "why": "独居、刚丧偶的人天天一个人吃饭，读到「最需要的是一个人吃顿饭」会刺一下。",
+   "zh": "为了配合别人，你的计划改了又改，连自己原本喜欢什么都说得含糊了。此刻最需要的，是先和自己重新熟起来，哪怕只是照自己的口味点一顿饭。",
+   "en": "You've rearranged your plans for others so often that you're vague about what you used to like. What you need most is to get reacquainted with yourself, even if it's only by ordering a meal to your own taste.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "手上的头衔和心里想做的事对不上。",
+   "why": "默认用户有职位，失业的人读着不对。",
+   "zh": "两条路你都走了一截，手上在做的和心里想做的对不上。旁人夸你哪样都行，你却答不出哪一样是非做不可的。",
+   "en": "You've gone part way down two roads, and what you're doing doesn't match what you want to do. People say you could manage either, yet you can't name the one you couldn't do without.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.gravity",
+   "ok": true,
+   "note": "两股力的说法读得顺，石榴的比方也落在「未必是你饿了」，不绕了。"
+  },
+  {
+   "at": "rev.bond",
+   "ok": true,
+   "note": "现在写的是用户自己拿不定，没有替对方下判断。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "「要一个准话」贴牌义，等结果的人读着也不刺。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "「先不选也是选项」没有偏向哪边，和 major_16 逆不会读成一段。"
+  },
+  {
+   "at": "up.whole / rev.whole",
+   "ok": true,
+   "note": "正位写不变的几样，逆位写潮水的节奏，两段分得开。"
+  }
+ ]
+}

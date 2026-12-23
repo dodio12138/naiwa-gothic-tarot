@@ -1,0 +1,11 @@
+# 写手自报没把握的段落：pentacles_02、03、04
+- pentacles_02.rev.shadow：说读者有点得意于自己忙、闲下来心虚，虽有「也许」，仍可能让真正辛苦的人觉得被说。
+- pentacles_02.up.common：说默契来自一次次互相调整，读者两人若刚认识会不贴。
+- pentacles_02.rev.joy：末句「砍掉两个」带建议口气，和 rev.advice 的放下一件相近。
+- pentacles_03.up.origin / rev.origin：说起头是几个人一起、或一个人做惯了，加了「大概」「也许」，仍接近替读者编经过。
+- pentacles_03.rev.other：印象偏负面（不太听得进话），靠末句「当面对一对」收住。
+- pentacles_03.rev.cost：同时写了返工和功劳被算给别人两样，可能不够集中。
+- pentacles_04.up.other / up.bond：对方「紧」、关系「闷」，口气可能偏重。
+- pentacles_04.up.whole：画面里有城墙，城门没有明写，是从城墙和集市引申的比喻。
+- pentacles_04.rev.gain：「两只手空着才接得住」略近套话。
+- pentacles_04 逆位：松手的意思占得多，留不住、花销失控只分到 self、origin、resources、environment 几段。

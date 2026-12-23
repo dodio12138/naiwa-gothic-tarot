@@ -1,0 +1,87 @@
+{
+ "id": "major_19",
+ "name": {
+  "zh": "太阳",
+  "en": "THE SUN"
+ },
+ "keywords": {
+  "zh": [
+   "快乐",
+   "清明",
+   "活力"
+  ],
+  "en": [
+   "Joy",
+   "Clarity",
+   "Vitality"
+  ]
+ },
+ "upright": {
+  "zh": "光明、成功与纯粹的快乐。一切都清晰起来了。",
+  "en": "Light, success and pure joy. Everything is becoming clear."
+ },
+ "reversed": {
+  "zh": "快乐被暂时遮蔽，或过度乐观。太阳仍在，只是需要等云散。",
+  "en": "Joy is briefly clouded, or you're over-optimistic. The sun is still there; wait for the clouds to pass."
+ },
+ "advice": {
+  "upright": {
+   "zh": "去晒晒太阳，做一件让自己开心的小事。",
+   "en": "Go get some sun, and do one small thing that makes you happy."
+  },
+  "reversed": {
+   "zh": "云挡住了太阳，但没有拿走它。",
+   "en": "Clouds hide the sun; they don't take it away."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "坦诚、温暖、充满活力。适合公开、表白、一起出游。",
+   "work": "成果被看见，事情顺利推进。自信地展示自己吧。"
+  },
+  "reversed": {
+   "love": "小摩擦让快乐打了折扣，或者期待太过理想化。",
+   "work": "进展比预期慢，或者有点过度乐观。脚踏实地就好。"
+  }
+ },
+ "picture": {
+  "zh": "金色阳光下，奶蛙披红斗篷、骑着毛茸茸的小白马，举着绣太阳纹的红旗走过花园石径；身后矮石墙上方长着高大的向日葵，天上一张温和的金色太阳脸，远处是哥特尖塔。",
+  "en": "In golden sunlight, Naiwa in a red cape rides a fluffy white pony along a garden path holding a red banner with a sun emblem; tall sunflowers rise above a low stone wall, a gentle golden sun face shines above, and gothic spires stand in the distance."
+ },
+ "symbols_zh": [
+  "放射光芒的金色太阳，带一张温和的人脸",
+  "骑着一匹毛茸茸的小白马",
+  "举着一面绣金色太阳纹的红旗",
+  "墙后高大的向日葵，金黄花瓣、深色花心",
+  "爬满藤蔓、带哥特拱饰的矮石墙",
+  "披着深红绣金斗篷",
+  "路边是红色花朵和白百合",
+  "远处的哥特尖塔与柏树"
+ ],
+ "light": {
+  "zh": [
+   "活力",
+   "坦诚"
+  ],
+  "en": [
+   "Vitality",
+   "Candour"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "自负",
+   "幼稚"
+  ],
+  "en": [
+   "Conceit",
+   "Childishness"
+  ]
+ },
+ "states": {
+  "lack": "把自己收着，热情与喜好都藏起来，只拿出别人期待的那一面。",
+  "balance": "坦然展示自己本来的样子，喜悦不加修饰，周围的人也跟着暖起来。",
+  "excess": "光太亮，只照见自己，需要一直被看见，听不进别的声音。",
+  "blocked": "想敞开地表达，却缺少一个安全的场合，热情只能暂时收住。"
+ }
+}

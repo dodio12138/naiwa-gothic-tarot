@@ -1,0 +1,311 @@
+{
+ "card": "cups_11",
+ "up": {
+  "message": {
+   "zh": "谁也料不到杯子里能跳出一条鱼。最近要是冒出点不合常理的小事，它未必是麻烦，也许只是来之前没打招呼。",
+   "en": "Nobody expects a fish to jump out of a cup. If something slightly absurd turns up around now, it may not be trouble at all, only a surprise that didn't knock first."
+  },
+  "past": {
+   "zh": "画几笔，写两句，唱走了调也接着唱，你大概有过这样不问好坏的时候。那时做东西没有观众，高兴在做的当中就已经到手了。",
+   "en": "A sketch, a line or two, a song sung on out of tune: there was probably a time when you never asked if it was any good. You had no audience then, and the pleasure arrived while you were still making the thing."
+  },
+  "present": {
+   "zh": "一个新点子或一份新好感刚刚露头，还说不出能拿它做什么。你也许正忙着看别处，像画里的侍从，银鱼就在肩旁跃出杯口，眼睛仍望着前方。",
+   "en": "A new idea or a new fondness has just surfaced, and you can't yet say what it's for. You may be looking elsewhere, like the page in the card, eyes forward while a silver fish leaps from the cup beside them."
+  },
+  "future": {
+   "zh": "这点新鲜劲若有人照看，也许会长成一件小作品，或者一段轻松的来往。它可能和你当初设想的不太一样，留一点空地给它就好。",
+   "en": "Looked after, this bit of freshness might grow into a small piece of work or an easygoing connection. It may not match what you first pictured, so leave it some room."
+  },
+  "obstacle": {
+   "zh": "新鲜的念头经不起太早的追问。刚冒头就有人问有什么用、能不能赚钱，你一时答不上来，也就跟着觉得它不值一提。",
+   "en": "A fresh idea doesn't stand up well to early questioning. Someone asks what it's for, or whether it pays, before it's a day old, and having no answer ready, you start to think it isn't worth mentioning either."
+  },
+  "advice": {
+   "zh": "把最近那个有点幼稚的念头照办一次：给植物起个名字，把信折成一条船，或者在寻常的日子穿得隆重些。不用讲出什么道理。",
+   "en": "Go along with that slightly childish idea for once: name a houseplant, fold a letter into a boat, or dress up on an ordinary day. You don't have to supply a reason."
+  },
+  "support": {
+   "zh": "好奇心还醒着，它会替你开路。多问的那一句，多翻的那一页，常常就翻出一条没人提过的门道，而且你不觉得累。",
+   "en": "Your curiosity is still awake, and it clears the way for you. One more question or one more page often turns up an opening nobody mentioned, and it doesn't even feel like work to you."
+  },
+  "hidden": {
+   "zh": "也许是你最近肯走神了，它才有机会冒出来。洗碗、等车、发呆的那几分钟，可能比你正经坐下来想的时候，替你做了更多事。",
+   "en": "It may be that this surfaced because you've been letting your mind wander. The minutes spent washing up, waiting for a bus or staring at nothing could be doing more for you than the hours you sit down to think."
+  },
+  "conscious": {
+   "zh": "你想试点新的，也说得出是哪一样：一门手艺，一种写法，或者认识一个有意思的人。眼下你图的是好玩，成绩可以往后放。",
+   "en": "You want to try something new and you can name it: a craft, a way of writing, getting to know someone interesting. What you're after is the fun of it; results can come later."
+  },
+  "self": {
+   "zh": "你把自己当新手，这让你自在，也让你有点脆。半成品拿给人看的时候，先听到哪里有趣，再听到哪里不对，顺序换一换，你就愿意接着做。",
+   "en": "You see yourself as a beginner, which leaves you free and also a little fragile. When you show half-finished work, the order matters: hear what's interesting before what's wrong, and you're glad to keep going."
+  },
+  "other": {
+   "zh": "在你看来，对方有点孩子气，心软，常带来些没什么用但很好玩的小东西。你有时不知道怎么接，又觉得这样的心意少见，想好好收着。",
+   "en": "To you, this person seems a little childlike and soft-hearted, forever turning up with small things that are no use and great fun. You don't always know what to say, but it's a rare sort of kindness and you want to keep it."
+  },
+  "bond": {
+   "zh": "你们之间有种刚认识似的新鲜，哪怕已经熟了很久。发一张路上拍的怪云，讲一个不好笑的笑话，亲近就是靠这些没用的小事添上去的。",
+   "en": "There's a just-met freshness between you, even if you've known each other for ages. A photo of an odd cloud, a joke that falls flat: closeness is growing out of these useless little things."
+  },
+  "environment": {
+   "zh": "周围也许有气氛比较松的角落，有人愿意听你讲还没成形的想法，也容得下你出点小错。消息和邀请来得零碎，有几条乍看不相干，其实可以细读。",
+   "en": "There may be a corner around you where the mood is relaxed, and people are willing to hear half-formed ideas and forgive small mistakes. News and invitations come in scraps, and a few that look irrelevant deserve a closer read."
+  },
+  "hopes": {
+   "zh": "要是一点意外都没有，你会觉得闷；真有意外敲门，你又担心它打乱刚理顺的事，新鲜几天就走。让你踮脚张望的，和让你想关窗的，是同一位不速之客。",
+   "en": "With no surprises at all, life feels flat to you; when one does knock, you worry it will upset what you've just put in order, or lose its shine in days. The visitor you watch for is the one you'd shut out."
+  },
+  "option": {
+   "zh": "选这边，日子也许会多出些岔路：本来只查一个词，结果读了半天深海鱼。计划常被好奇心带偏，你可能少了点条理，多了些想跟人讲的事。",
+   "en": "This way, your days might sprout side roads: you look up one word and end up reading about deep-sea fish all afternoon. Curiosity could pull plans off course, leaving you less orderly and with more to tell people."
+  },
+  "factor": {
+   "zh": "眼下这件事靠兴致就能往前走。值得掂量的是兴致不在的那些日子，你还肯分给它多少时间，是每天半小时，还是想起来才看一眼。",
+   "en": "For now, enthusiasm is enough to carry this along. What's worth weighing is how much time you'd still give it on the days when enthusiasm is missing: half an hour daily, or a glance whenever you remember."
+  },
+  "gain": {
+   "zh": "意外可能就藏在平常的杯子里：一门没想过会喜欢的手艺，一个聊得来的人。就算派不上用场，那股新鲜劲也许能带着别的事松快起来。",
+   "en": "The surprise might be hiding in an ordinary cup: a craft you never thought you'd like, someone who's easy to talk to. Even if it has no practical use, the freshness could loosen up other parts of life."
+  },
+  "cost": {
+   "zh": "别人问起你在忙什么，一时可能说不出个名堂。花了整个下午，桌上也许只多出半张涂改过的纸，被人笑两句不务正业，也只好跟着笑。",
+   "en": "When people ask what you're working on, you may not have much of an answer. A whole afternoon might leave you with half a scribbled page, and when someone teases you about it, all you can do is laugh along."
+  },
+  "common": {
+   "zh": "你们都对没见过的东西好奇，一家新开的小店，一门谁也不会的手艺，有一个人提起，另一个多半肯陪着去。一起不懂、一起出错，在你们这里不算丢人。",
+   "en": "You're both curious about whatever you haven't seen before: a shop that's just opened, a craft neither of you knows. When one suggests it, the other will usually come along, and being clueless together is nothing to be ashamed of."
+  },
+  "conflict": {
+   "zh": "玩笑挑错了时候，常是你们的导火线。那头正累着，这头端来一个怪点子，没有人笑，气氛有点下不来台，后面的话也跟着硬了。",
+   "en": "A joke at the wrong moment is often what sets you off. A silly idea turns up just when someone is worn out, nobody laughs, it's awkward for a second, and the words that follow come out stiffer."
+  },
+  "communication": {
+   "zh": "拿不准的想法，就照拿不准的样子说：「还没想好，先讲给你听。」这样开口，别人更愿意跟着一起想，也少一些挑错的心思。",
+   "en": "Share an uncertain idea as uncertain: “I haven't worked this out yet, but let me tell you.” Said that way, people are more inclined to think along with you than to pick holes."
+  },
+  "body": {
+   "zh": "你的感官近来挺灵，闻到雨味、尝到一口好吃的，都能高兴一会儿。只是兴头上来就忘了停，玩到很晚才想起还没吃晚饭。",
+   "en": "Your senses are keen at the moment: the smell of rain or one good mouthful can cheer you up. When you're absorbed, though, you forget to stop, and it's late before you remember dinner."
+  },
+  "mind": {
+   "zh": "脑子里不时蹦出些不相干的东西，开会想到一句歌词，洗碗想到一个开头。它们来得没有次序，手边放个小本子会省很多懊恼。",
+   "en": "Unrelated things keep popping into your head: a lyric during a meeting, an opening line over the dishes. They come in no order, and a small notebook nearby would save you some regret."
+  },
+  "spirit": {
+   "zh": "让你觉得活着有意思的，是还有事情能叫你惊讶。一本正经的大道理不太留得住你，礁石间一洼映着天光的水，倒可以让你看上半天。",
+   "en": "What makes life interesting to you is that something can still surprise you. Grand, serious principles don't hold you for long, while a shallow pool on the rocks, full of sky, can keep you there all afternoon."
+  },
+  "persona": {
+   "zh": "你给人的印象轻快、好说话，带点奇思妙想，像那顶别着白百合的软帽，看着就不严厉。开始一件事时，你常用「要不试试看」打头。",
+   "en": "You come across as light, approachable and a little whimsical, like that soft cap with a white lily pinned to it. When you begin something, your opening line is usually “let's just give it a try.”"
+  },
+  "shadow": {
+   "zh": "要是有人问你眼圈怎么红了，你可能会说是风大。玩笑和俏皮话常常赶在前头出场，好让后面那份又酸又软的心情有个地方躲。",
+   "en": "If someone asked why your eyes were red, you might blame the wind. Jokes tend to step out first, so that the sore, soft feeling behind them has somewhere to hide."
+  },
+  "whole": {
+   "zh": "画里的侍从举着跃出银鱼的杯子，脚下踩的是实实在在的礁石。你也可以这样过：账照算，会照开，路上碰见一只胖猫过马路，还是停下来看完。",
+   "en": "The page raises a cup with a fish leaping out of it, and stands on solid rock. You can live like that too: do the accounts, attend the meetings, and still stop to watch a fat cat cross the road."
+  },
+  "origin": {
+   "zh": "这件事多半是自己跳到你面前的，像画里那条从杯中跃出的鱼，你并没有特意去找。底子里有一半是意外，所以它不太守规矩，也一直有点好玩。",
+   "en": "This probably leapt up in front of you, like the fish out of the cup in the card, without your going to look for it. Half its foundation is accident, which is why it doesn't quite follow rules and has always been rather fun."
+  },
+  "disturbance": {
+   "zh": "也许是冒出了一个有点傻气的主意，像画里从杯中跃出来的那条鱼。你还没想好拿它怎么办，这个下午已经和别的下午不一样了。",
+   "en": "Perhaps a slightly silly idea popped up, like the fish leaping from the cup in the card. You hadn't worked out what to do with it, and already the afternoon was unlike other afternoons."
+  },
+  "gravity": {
+   "zh": "路上看见好玩的，你会停下来，哪怕已经迟了。没什么大道理，就是想蹲下去看个清楚，那一会儿，你忘了自己原本在赶什么。",
+   "en": "When something on the way catches your fancy, you stop, even if you're late. There's no grand reason; you just want to crouch down and look properly, and for that moment you forget what you were hurrying to."
+  },
+  "resources": {
+   "zh": "你的预算里留着一小格，专给没什么用的东西：一盒好看的信纸，一堂从没上过的课。这一格很小，好点子却常常从里头出来。",
+   "en": "Your budget has a small slot for things of no particular use: a box of pretty notepaper, a class in something you've never tried. It's a tiny slot, and good ideas often come out of it."
+  },
+  "roots": {
+   "zh": "一个允许把东西摊在地上的房间，最能让你放松。对你来说，有人肯听你讲一个没头没尾的梦，比屋子收拾得整齐更像家。",
+   "en": "You relax best in a room where you're allowed to spread things across the floor. To you, someone who'll listen to a rambling dream feels more like home than a tidy house does."
+  },
+  "joy": {
+   "zh": "你发光的地方在动手瞎试的时候：把两种不搭的颜色放一起，给朋友编一个荒唐的故事。这阵子灵感比较勤快，玩着玩着就有了东西。",
+   "en": "You shine when you're tinkering: putting two clashing colours together, making up an absurd story for a friend. Ideas are coming readily just now, and playing around tends to leave you with something."
+  },
+  "daily": {
+   "zh": "固定的日子里，你总能找到一点花样，换条路走，给闹钟起个好笑的名字。小改动让一天有滋味，只要别每天都从头发明一遍过法。",
+   "en": "You find small variations inside any routine: a different way home, a funny name for your alarm. They give the day flavour, as long as you don't reinvent the whole thing every morning."
+  },
+  "shared": {
+   "zh": "你愿意把还没想清楚的心事拿给亲近的人看，这比分享成果更难得。关系可能因此变一变，从互相客气，变成互相见过笨拙的样子。",
+   "en": "You're willing to show someone close a feeling you haven't sorted out, which is rarer than sharing a success. It may change things between you, from being polite to having seen each other's clumsy side."
+  },
+  "horizons": {
+   "zh": "你对远处的兴趣不太像求学，更像赶海，走到哪儿捡到什么算什么。学一门冷僻的语言，你也许先学会夸菜好吃，大道理等捡得多了再慢慢拼。",
+   "en": "Your interest in faraway things is less like study and more like beachcombing: you keep whatever you find. With an obscure language, you might first learn to praise the food and leave the big ideas to be pieced together later."
+  },
+  "calling": {
+   "zh": "你想做的事里得有新东西可以摸索，光重复已经会的，你容易坐不住。现在也许还叫不出一个头衔，先让人看到你做的小样，比解释自己更省力。",
+   "en": "Your work needs something new to explore; repeating what you already know makes you restless. You may not have a title for it yet, and showing people small samples takes less effort than explaining yourself."
+  },
+  "community": {
+   "zh": "你也许常是提怪主意的那个，有人笑，可能也有人真的跟着去。你想要的圈子，是不会把「这有什么用」挂在嘴边的。",
+   "en": "You may often be the one with the odd suggestion; some laugh, and some might actually come along. The circle you want is one where nobody keeps asking what use it is."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有一场对话，你也许在脑子里演过好几遍了，演得自己都有点累。留意它每次停在哪一句，真正要紧的话，可能就在那里。",
+   "en": "There may be a conversation you've rehearsed so many times in your head that it has worn you out. Notice which line it stops at each time; what really matters may be right there."
+  },
+  "past": {
+   "zh": "有些心意，你从前可能写好了又删，话到嘴边换成一句玩笑。对方未必知道，后来你也没再提，它们就留在草稿里，没有变坏，也没有寄出去。",
+   "en": "Some feelings you may once have written down and deleted, or turned into a joke at the last second. The other person may never have known, and you didn't raise it again, so they stayed as drafts, unspoiled and unsent."
+  },
+  "present": {
+   "zh": "你的心情这阵子换得快，别人一句平常话，能琢磨到晚上。觉得什么都行，和想全部推翻，中间可能只隔一顿饭，事情本身倒没怎么变。",
+   "en": "Your moods change fast lately; one ordinary remark can occupy you until evening. Feeling that anything is possible and wanting to scrap it all may be only a meal apart, while the thing itself has hardly changed."
+  },
+  "future": {
+   "zh": "心情可能还会晴一阵雨一阵，藏着的那句话也跟着在嘴边进进出出。说不定哪天它会借一件小东西露出来：一首转发的歌，一张随手画的画。",
+   "en": "Your mood may go on changing like the weather, with the unsaid thing coming to the tip of your tongue and going back. One day it might slip out through something small: a song you pass on, a quick drawing."
+  },
+  "obstacle": {
+   "zh": "你等着一个不会尴尬的时机，可这种时机几乎不存在。想法、请求、心意于是都留在草稿里，别人看到的是一片空白，自然也没法回应。",
+   "en": "You're waiting for a moment that won't be awkward, and such moments hardly exist. So ideas, requests and fond words all stay in drafts, and other people see a blank with nothing to respond to."
+  },
+  "advice": {
+   "zh": "挑一个让你放心的人，把藏着的那句话用最短的说法讲出来，十个字以内。说完可以马上换话题，不必守着看反应。",
+   "en": "Choose someone you feel safe with and say the hidden thing in its shortest form, ten words at most. You can change the subject right after; there's no need to stand and watch their reaction."
+  },
+  "support": {
+   "zh": "说不出口的部分，可以先交给写字、听歌、挑颜色，它们都装得下。这些小爱好平时看着不顶事，却能替你把话存着，等想说了再取。",
+   "en": "What you can't say aloud can go into writing, music or choosing colours for now; they have room for it. Such pastimes may look idle, but they can keep the words for you until you're ready to take them out."
+  },
+  "hidden": {
+   "zh": "画里的鱼张着嘴，旁边的侍从没有转头。你心里也许也有个声音嚷了好一阵，你当成是心情不好，没去听它具体想要什么。",
+   "en": "In the card the fish has its mouth open, and the page beside it hasn't turned to look. A voice in you may have been calling for a while too, and you've put it down to a bad mood without asking what it wants."
+  },
+  "conscious": {
+   "zh": "你想让自己稳一点，别被一时的心情带着走，该讲的事能平平静静讲完。你在意这个，是因为不想让真正要紧的话，被当成一阵脾气。",
+   "en": "You want to be steadier, less carried off by a passing mood, able to say what needs saying calmly to the end. It matters to you because you don't want the important things mistaken for a fit of temper."
+  },
+  "self": {
+   "zh": "别人的想法在你这里都有分量，自己的却一律算孩子气，还常常抢先拿它开玩笑。你很想被当真一回，哪怕话说得并不漂亮。",
+   "en": "Other people's ideas carry weight with you, while your own all count as childish, and you're often the first to make fun of them. You'd love to be taken seriously for once, even if it comes out clumsily."
+  },
+  "other": {
+   "zh": "在你眼里，对方的心情写在脸上，理由却不写。你看到的是晴一阵阴一阵，猜多了也累，宁可听到一句直白的「现在不太高兴」。",
+   "en": "In your eyes, this person's moods are written on their face and the reasons aren't. You see sun, then cloud, then sun, and guessing wears you out; you'd sooner hear a plain “I'm not very happy right now.”"
+  },
+  "bond": {
+   "zh": "在你感觉里，两个人的心情像在轮班，这边刚晴，那边又阴了。热络起来可以聊到半夜，冷下来又客气得像刚认识，中间怎么转的弯，你也说不上来。",
+   "en": "To you it feels as if your moods work in shifts, one clearing just as the other clouds over. When it's warm you can talk past midnight, when it's cool you're polite as strangers, and you can't say where it turned."
+  },
+  "environment": {
+   "zh": "你讲一个想法，也许常换来一句「真可爱」，话题就这样过去了。这里不太认得还没长成的东西，想让它被认真看一眼，可能得换个房间去讲。",
+   "en": "You share an idea and may often get “how sweet” in return, and the talk moves on. This place isn't good at recognising things that are still growing; to have it looked at seriously, you might need a different room."
+  },
+  "hopes": {
+   "zh": "有一段话，你也许写好了存在草稿里，一直没有发。不发，就没有人会笑你；可每次翻到它，你还是会改一两个字，像是它迟早要寄出去。",
+   "en": "There may be a message you've written and left in your drafts. Unsent, it can't be laughed at. Still, whenever you come across it you change a word or two, as if it were going to be posted one day."
+  },
+  "option": {
+   "zh": "往这边走，开头几步可能像踩在画里的湿礁石上，想象跑得很快，脚下有些滑，心情也一天一变。或许得有个人常来问你做到哪了。",
+   "en": "The first steps on this side might feel like the wet rocks in the card: your imagination races ahead, your footing slips, and your mood changes daily. It could help to have someone regularly ask how far you've got."
+  },
+  "factor": {
+   "zh": "你对这件事的了解，一部分是亲眼见过的，一部分是自己补上去的。两样目前混在一起，各占多少，会影响你怎么看它。",
+   "en": "Some of what you know about this you've seen firsthand, and some you've filled in yourself. The two are mixed together at present, and the proportion affects how it looks to you."
+  },
+  "gain": {
+   "zh": "兴头上来先停一停，看它是灵感还是一时兴起，这个小停顿也许会慢慢变成习惯。留下来的点子可能少了，却多半是你真想做的。",
+   "en": "Pausing when a mood takes over, to see whether it's inspiration or a passing whim, might gradually become a habit. Fewer ideas may be left, but they'd mostly be ones you actually want to make."
+  },
+  "cost": {
+   "zh": "藏着不说也要花力气。你可能得时时留心自己的表情，绕开某些话题，还得一个人消化那些本来可以分给别人一半的情绪。",
+   "en": "Keeping things hidden takes effort too. You may have to watch your face, steer around certain topics, and deal alone with feelings you could have halved with someone."
+  },
+  "common": {
+   "zh": "你们都容易想得远，聊着聊着就能多出一座岛、一间店、一整套将来。真要动手又都有点发怵，爱做梦和怕麻烦，倒是两个人共有的。",
+   "en": "You both tend to dream far ahead; one chat can turn up an island, a shop, a whole future. When it's time to start, you both hesitate. The dreaming and the dread of bother are things you share."
+  },
+  "conflict": {
+   "zh": "一方把一句话想出了好几层意思，一方只记得自己随口说过。争到后来，一个气对方装糊涂，一个觉得被冤枉，两边说的像是两个不同的晚上。",
+   "en": "One of you finds several layers in a single remark; the other only remembers saying it offhand. By the end one is angry at being fobbed off, the other feels wrongly accused, and you seem to be describing two different evenings."
+  },
+  "communication": {
+   "zh": "说不出口就换个法子：写张便条，发一首歌，画个小图都行，但要附一句大白话。光给暗示，别人接到的可能是另一个意思。",
+   "en": "If you can't say it aloud, try another way: a note, a song, a little drawing. Just add one plain sentence, because a hint alone may arrive with a different meaning."
+  },
+  "body": {
+   "zh": "委屈的时候，你可能会缩成一团，窝在椅子里半天不动。先不急着起来，盖条毯子，喝口热的；等有了点力气，再去窗边晒几分钟太阳。",
+   "en": "When you're hurt you may curl up in a chair and not move for hours. There's no hurry to get up; pull a blanket over you and have something warm, and when a little strength returns, sit by the window in the sun for a few minutes."
+  },
+  "mind": {
+   "zh": "有些事刚开了头，你在脑中可能已经续写了很多集，有争吵，有和解，还有落泪的结局。现实那头还停在第一集，后面怎么演，谁都还不知道。",
+   "en": "Something may have only just begun, and in your head it has already run to many episodes, with a quarrel, a reconciliation and a tearful finale. Reality is still on episode one, and nobody knows yet how the rest will go."
+  },
+  "spirit": {
+   "zh": "让你心里亮起来的东西可能换得很勤，每一样都像这回是真的。兴致退下去以后，还会让你想起来的那一两样，也许就是你能靠着歇一歇的地方。",
+   "en": "What lights you up may change often, and each time it seems like the real thing. The one or two that still come to mind after the excitement has gone could be where you're able to lean and rest."
+  },
+  "persona": {
+   "zh": "你在人前摆出平平淡淡的样子，像画里那张嘴抿成直线的脸，旁边水花四溅也不作声。刚认识的人常以为你没兴趣，其实你只是慢热。",
+   "en": "In company you keep a neutral face, like the straight-lined mouth in the card with water splashing right beside it. New acquaintances often think you're not interested, when you're simply slow to warm up."
+  },
+  "shadow": {
+   "zh": "手机备忘录里，可能躺着几行你半夜写下的句子。白天再看，脸有点热，删又舍不得删，就往下划到看不见的地方。",
+   "en": "There may be a few lines in your phone that you wrote in the middle of the night. By day they make your face warm, but you can't delete them, so you scroll until they're out of sight."
+  },
+  "whole": {
+   "zh": "你说正经话时，心里也许有个小声音在编笑话、配插图。偶尔把它编的念出来一句，听的人会松一口气，正经话也不会因此变轻。",
+   "en": "While you're saying something serious, a small voice inside may be making up jokes and drawing pictures in the margin. Read one of its lines aloud now and then; listeners relax, and the serious part loses none of its weight."
+  },
+  "origin": {
+   "zh": "最开始那一下，可能是一阵心软，或者一阵委屈，心情来了，事情也就跟着来了。底子既然是心情，晴雨都会传上来，晃动的时候，未必是事情本身不牢。",
+   "en": "The first push may have been a moment of tenderness, or of hurt; the mood came and this came along with it. With a mood at its base, all weather travels upward, and when it sways, the thing itself isn't necessarily unsound."
+  },
+  "disturbance": {
+   "zh": "也许是一句玩笑开重了，或者一个小点子被当场否掉。你脸上可能没露出来，兴致却一下子缩了回去，后面几步也走得犹犹豫豫。",
+   "en": "Perhaps a joke landed too hard, or a small idea was turned down on the spot. You may not have let it show, but your enthusiasm shrank back at once, and the next few steps have been hesitant."
+  },
+  "gravity": {
+   "zh": "有一处幻想总拉着你往里躲，那里没人笑你，事情也都顺。外面越是让你难为情，它就越有吸引力，一坐下来就是一个晚上。",
+   "en": "A daydream keeps drawing you in, a place where nobody laughs at you and everything goes smoothly. The more embarrassing things are outside, the stronger its pull, and a whole evening disappears."
+  },
+  "resources": {
+   "zh": "想象里的花费，总比实际的省。画具多少钱你算过，学费和晾画的地方也许没算进去；真要开始，得先把这两行补上。",
+   "en": "In imagination it always costs less. You've priced the paints, perhaps without counting the lessons or somewhere for the pictures to dry; making a real start means writing those two lines in as well."
+  },
+  "roots": {
+   "zh": "在最熟悉的地方，情绪也许更藏不住，一点小事就写在脸上。让你安心的可能很小：一扇可以关的门，和门外有人不追问。",
+   "en": "In the most familiar place your feelings may be hardest to hide, and small things show on your face. What settles you may be quite small too: a door that closes, and someone outside who doesn't press."
+  },
+  "joy": {
+   "zh": "你给自己定了个奇怪的规矩：没把握就不许玩。在喜欢的人面前也一样，越在意越板着脸。其实做得不好的那几次，往往最好笑，也最尽兴。",
+   "en": "You've set yourself an odd rule: no playing unless you're sure you'll be good at it. It's the same around people you like; the more you care, the stiffer you get. Yet the bad attempts are often the funniest, and the most fun."
+  },
+  "daily": {
+   "zh": "灵感来的晚上你能做到半夜，第二天又什么都不想碰。做出来的东西因此忽冷忽热，好的几份让人惊喜，其余的看得出是硬挤的。",
+   "en": "On an inspired night you carry on until the small hours, then can't face anything the next day. What you make runs hot and cold: a few pieces delight people, and the rest show how hard they were squeezed out."
+  },
+  "shared": {
+   "zh": "亲近的人问你怎么了，你说没事，转过身又觉得没人懂。要往深处走，得先交出一点小小的真话，哪怕只是「刚才那句，听了有点难受」。",
+   "en": "Someone close asks what's wrong, you say nothing's the matter, then turn away feeling nobody understands. Getting closer means handing over one small truth first, even just “that remark stung a bit.”"
+  },
+  "horizons": {
+   "zh": "你把远方想得像童话，翻到签证、学费、早班车那一页就合上了书。真想弄懂那边的世界，也许得从这些不好看的页码读起。",
+   "en": "You picture faraway places like a fairy tale and shut the book at the page with visas, fees and the early bus. To really understand that world, you may have to start with the unlovely pages."
+  },
+  "calling": {
+   "zh": "你想成为的样子，眼下也许只有自己知道。对外讲的是稳妥的那一套，真正想做的事只当玩笑提过，机会自然不太往那边来。",
+   "en": "Right now you may be the only one who knows what you want to become. In public you list the safe things and mention the real ambition only as a joke, so chances seldom come from that direction."
+  },
+  "community": {
+   "zh": "你冒出来的小心愿，也许怕人说幼稚，在朋友面前总用玩笑带过。可以先画下来、写下来，等碰到一个不急着笑的人，再拿出来。",
+   "en": "You may turn your small wishes into jokes in front of friends, in case someone finds them childish. Draw them or write them down for now, and bring them out when you meet a person who isn't quick to laugh."
+  }
+ }
+}

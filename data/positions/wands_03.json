@@ -1,0 +1,311 @@
+{
+ "card": "wands_03",
+ "up": {
+  "message": {
+   "zh": "该寄出的已经寄出了，留意那些细小的回音：一封短短的回信，一个经人介绍找来的人。它们不响亮，但说明东西正在往外走。",
+   "en": "What needed sending has been sent. Notice the small echoes coming back: a brief reply, someone who heard of you through someone else. They aren't loud, but they show that things are travelling outward."
+  },
+  "past": {
+   "zh": "那时你花了不少力气，把东西往外送：作品、手艺、好意。当时没等到多少动静，有几样大概已经走得很远，影响还在，只是不再归你管了。",
+   "en": "Back then you put real effort into sending things out: work, skill, goodwill. There was little response at the time, but some of it has probably gone a long way. The effects remain, only they're no longer yours to manage."
+  },
+  "present": {
+   "zh": "该做的你差不多都做了，现在是船在海上、人在岸上的时段。手忽然闲下来，你有点不习惯，隔一会儿就想看看有没有消息。",
+   "en": "You've done most of what was yours to do; now the ships are at sea and you're on shore. With your hands suddenly idle you feel a bit lost, and every so often you want to check for news."
+  },
+  "future": {
+   "zh": "先前放出去的事，往后可能会陆续有回音，有的大，有的小，先后也未必照你想的来。手上留一点空，也许正好接得住。",
+   "en": "What you set going earlier may bring replies one after another, some large, some small, and not necessarily in the order you imagine. If you keep a little room free, you might be well placed to catch them."
+  },
+  "obstacle": {
+   "zh": "你望得太远，近旁的事就疏忽了。该回的话、该修的东西、该歇的觉，都被一句「以后再说」压着；外头铺得越大，手边攒得越多。",
+   "en": "You're looking so far ahead that what's near gets neglected. Messages to answer, things to mend, sleep to catch up on are all held under one word, “later.” The wider your plans spread, the higher the pile at hand."
+  },
+  "advice": {
+   "zh": "给等待定个规矩：每天只在固定的一个钟点查看消息，其余时候把那个页面关掉。先照这样试一个星期。",
+   "en": "Give your waiting a rule: check for news at one fixed hour each day, and keep that page closed the rest of the time. Try it this way for a week."
+  },
+  "support": {
+   "zh": "你先前下的功夫正在替你办事，哪怕你此刻坐着没动。用过你东西的人、听过你名字的人，都可能在别处帮你说上一句话。",
+   "en": "The work you did earlier is running errands for you, even while you sit still. Anyone who has used what you made or heard your name might be putting in a word for you somewhere."
+  },
+  "hidden": {
+   "zh": "你想把东西送远，也许不止为了成果。里面可能还有一点小小的心思：盼着某个不认识的人看见它，点点头，说一句做得不错。",
+   "en": "Your wish to send things far may be about more than results. It could hold a smaller hope too: that someone you've never met might see what you made, nod, and say it was well done."
+  },
+  "conscious": {
+   "zh": "你想把做成的事推得更远，让原来圈子以外的人也用得上。你也清楚这需要时间，所以正学着按月来看进展，不按天。",
+   "en": "You want to take what you've made further, so that people beyond your usual circle can use it too. You know that takes time, and you're learning to look at progress by the month instead of by the day."
+  },
+  "self": {
+   "zh": "你需要一个看得见大局的位置，也需要别人信得过你的判断。把事情放手交出去以后，你觉得自己沉稳了些，心也悬高了些。",
+   "en": "You need a spot from which the larger picture is visible, and you need people to trust your judgement. Since handing things over, you feel a little steadier in yourself, and a little more on tenterhooks."
+  },
+  "other": {
+   "zh": "在你的印象里，对方的心思常放在很远的地方。画里那个背影面朝大海，你看到的对方也有点这样，站得不远，脸不大转过来。",
+   "en": "Your impression is of someone whose thoughts are often far away. The figure in the card stands with its back to us, facing the sea, and you see something similar here: a person close by who seldom turns around."
+  },
+  "bond": {
+   "zh": "你们之间有一段距离要靠耐心来填，可能是两座城市，也可能是两种节奏。消息一来一回地走，每一次都带来一点新的了解。",
+   "en": "There's a distance between you that patience has to fill, perhaps two cities, perhaps two different rhythms. Messages go back and forth, and with each one you know each other slightly better."
+  },
+  "environment": {
+   "zh": "外面的路子也许正在打开：有人愿意谈谈合作，有人可以替你牵线，连不常联系的地方也可能传来问询。你站的地方看得见动静，哪一条值得接，可以慢慢认。",
+   "en": "Routes may be opening up around you: people willing to talk about working together, people who could make introductions, perhaps even enquiries from places you rarely hear from. You can see what's moving from where you stand, and take your time deciding which to answer."
+  },
+  "hopes": {
+   "zh": "每次手机一亮，你既想它是那个回音，又宁愿再晚一会儿。消息来了，努力就有了着落，也就有了评语；悬着的时候，怎么想都还行。",
+   "en": "Each time your phone lights up you want it to be the reply, and you'd also like it to hold off a little. An answer gives your effort a landing place and a verdict; until then, any version is possible."
+  },
+  "option": {
+   "zh": "手上的事未必多，心里却装着好几处，有的在路上，有的刚出发。窗边那个位置可能会变成你的老地方，一有动静，先想是不是有消息回来了。",
+   "en": "You might not have much in your hands, yet several places on your mind, some things on their way and some just setting out. The seat by the window may become your usual spot, each stir raising hopes of news."
+  },
+  "factor": {
+   "zh": "考虑一下你等得起多久。有些结果按周算，有些按年算，把这段空档里的开销和心情也估进来，和结果本身放在一起看。",
+   "en": "Consider how long you can afford to wait. Some results are counted in weeks, others in years. Estimate what the gap in between would take in expenses and in patience, and view that alongside the result itself."
+  },
+  "gain": {
+   "zh": "你的东西可能走到自己没去过的地方，碰上原本碰不到的人。回来的也许不只一份回报，还有几条以后能接着用的路。",
+   "en": "What you make might reach places you've never been and people you'd otherwise never meet. Besides a return, it may bring back a few routes you can go on using afterwards."
+  },
+  "cost": {
+   "zh": "东西放出去，就不全由你说了算。别人可能会改它、转手它，用成你没想到的样子；你要让出一部分掌控，也得忍住不去一一纠正。",
+   "en": "Once something is out, it's no longer entirely yours to decide. Others may change it, pass it on, or use it in ways you never pictured. You'd have to give up some control and resist correcting every detail."
+  },
+  "common": {
+   "zh": "你们大概都不满足于守着眼前这一小块，愿意把东西拿给更多人看。一个人的门路有限，两个人认识的人加在一起，能去的地方就多了。",
+   "en": "Neither of you seems content to keep to one small patch; you like letting more people see what you make. One person's contacts go only so far, and with both of yours combined there are more places to go."
+  },
+  "conflict": {
+   "zh": "摊子铺开以后，你们各忙各的，也各自练出了一套做法。再坐到一处，连「怎样算办完」都对不上，谁也没偷懒，只是离开同一张桌子有点久了。",
+   "en": "As things spread out, you've each been busy elsewhere and worked out your own methods. Back together, you can't even agree on what counts as finished. Nobody has slacked; you've just been away from the same table for a while."
+  },
+  "communication": {
+   "zh": "隔得远，话就要说得完整一点：进行到哪里，下一次什么时候联系。问出去的问题也给些时间，有的回答要过两天才想得清楚。",
+   "en": "Across a distance, messages need to be more complete: how far things have got, when you plan to be in touch again. Allow time for the questions you ask, too; some answers take a couple of days to think through."
+  },
+  "body": {
+   "zh": "站到开阔的地方，你的呼吸自己就长了，肩膀也往后打开。天天对着一面墙，人容易蔫；眼前有远处可看，精神就有地方去。",
+   "en": "Out in the open your breath lengthens by itself and your shoulders settle back. Facing the same wall every day makes you droop, and a distance to look into gives your spirits somewhere to go."
+  },
+  "mind": {
+   "zh": "脑子里有一张大表，哪件事到了哪一步，你大致都有数。想得远是你的长处，有时也因此同时惦记三处，没有一处想得踏实。",
+   "en": "There's a big chart in your head, and you know roughly where each thing has got to. Thinking far ahead is your strength, though sometimes you have your mind on three places at once and settle on none."
+  },
+  "spirit": {
+   "zh": "做过的事能在看不见的地方继续起作用，这个念头让你心里安定。像夕阳在海面铺开的那条光带，你不必走上去，也知道它伸得很远。",
+   "en": "It steadies you to think that what you've done goes on working in places you can't see. It's like the band of light the setting sun lays on the water: you needn't walk along it to know that it reaches far."
+  },
+  "persona": {
+   "zh": "事情交给别人时，你只说要到哪里，很少说怎么走。头一回和你共事的人会有点慌，不知道这份放心是夸奖，还是考题。",
+   "en": "When you hand something over, you say where it has to get to and seldom how. People working with you for the first time feel a bit nervous, unsure whether your trust is a compliment or a test."
+  },
+  "shadow": {
+   "zh": "说着「不着急」的时候，你可能已经在心里怪别人慢了。放手也许只放了一半，另一半还攥着绳子，隔一阵就想拽一拽。",
+   "en": "While saying there's no rush, you may already be blaming others for being slow. Perhaps you've only half let go, with one hand still on the rope, wanting to give it a tug now and then."
+  },
+  "whole": {
+   "zh": "你看得远，也记得岸上还有日子要过。远处的信刚寄出去，你回头就把厨房的灯打开，给自己热一碗汤，这两件事之间只隔了几步路。",
+   "en": "You see a long way out, and you remember there's a life to be lived on shore. The letter overseas has barely gone when you turn round, switch on the kitchen light and warm yourself some soup. It's only a few steps between them."
+  },
+  "origin": {
+   "zh": "事情大概起于一次放手：东西做好了，没有留着自己欣赏，就送了出去。后来的往来，多半是从那次肯让它离开手边开始的。",
+   "en": "This probably began with letting go: something was finished and, instead of being kept for private admiration, it was sent out. Most of the exchanges that followed started from that willingness to let it leave your hands."
+  },
+  "disturbance": {
+   "zh": "可能是第一封回信到了，比你想的早，问得也比你想的细。你以为送出去就能歇一歇，这才知道，远处真的有人在认真看。",
+   "en": "Perhaps the first reply arrived, sooner than you'd expected and with closer questions. You'd thought that once it was sent you could rest a little; now you knew that someone far away was really reading."
+  },
+  "gravity": {
+   "zh": "你被海平线那头牵着走。已经送出去的东西像一根线，一端系在远处，另一端系着你，哪怕坐在家里，心思也朝着那个方向。",
+   "en": "Something beyond the horizon leads you on. What you've already sent out is like a thread, one end tied far away and the other to you, so that even sitting at home, your thoughts face in that direction."
+  },
+  "resources": {
+   "zh": "你的东西也许有一部分在外面流转：借出去的书，搭进去的工夫，给出去的人情。你看重的是往来不断，东西有去有回。",
+   "en": "Part of what you have may be out in circulation: books lent, time put in, favours done. What you value is that the exchange keeps moving, with things going out and things coming back."
+  },
+  "roots": {
+   "zh": "能让你安心的地方像一处码头，未必是哪间屋子，走多远你都认得它的方向。你也常想，怎样让那里的日子，和你在外面忙的那些事，不至于隔得太开。",
+   "en": "The place that settles you is like a harbour, and not necessarily a particular house; however far you go, you know which way it lies. You also think about how to keep life there from drifting too far from all that you're busy with outside."
+  },
+  "joy": {
+   "zh": "把作品拿给陌生人看，让你又忐忑又痛快。歌传到没去过的城市，信寄给喜欢的人，东西离开手的一瞬间，你整个人都亮了。",
+   "en": "Showing your work to strangers makes you nervous and delighted at once. A song that reaches a city you've never visited, a letter posted to someone you like: the instant it leaves your hand, you light up."
+  },
+  "daily": {
+   "zh": "手头的事多半在等别人的环节：等回信，等到货，等人家腾出空。该寄的都寄了，着急也催不快，不如趁这空当把下一件要用的东西备好。",
+   "en": "Much of what's on your plate is waiting on someone else's part: a reply, a delivery, a free hour. What needed sending has been sent, and fretting won't hurry it, so the gap can go to getting things ready for the next job."
+  },
+  "shared": {
+   "zh": "你和别人合着放出去的东西，已经不在谁一个人手里了。共有就意味着，结果好坏一起担，中途也容许彼此变一变，走完这一程，未必还是原来的样子。",
+   "en": "What you and others launched together is no longer in any one person's hands. Sharing means carrying the outcome together, good or bad, and allowing each other to change along the way. You may not come out of it quite the same."
+  },
+  "horizons": {
+   "zh": "远处那条线让你着迷：那边说什么话，信什么道理，怎样看同一片海。你想学的东西，常要隔一段距离、过一段日子，才慢慢看出轮廓。",
+   "en": "That line in the distance fascinates you: what language they speak over there, what they believe, how they see the same sea. What you want to learn often shows its outline only from afar and after some time."
+  },
+  "calling": {
+   "zh": "画里三艘船都朝着远方去，你想做的事也不止于自己门口。做过的东西能被外面的人用上，这一点比头衔更让你满足。",
+   "en": "All three ships in the card are heading for the distance, and what you want to do also reaches past your own doorstep. Having your work used by people out there satisfies you more than a title does."
+  },
+  "community": {
+   "zh": "你的朋友也许散在各处，平时各忙各的，真有事又能接上头。你放出去的心愿也像这样，这里托一句，那里问一声，隔些日子有了回音也说不定。",
+   "en": "Your friends may be scattered and busy, yet quick to reconnect when something comes up. The wishes you send out work the same way: a word here, a question there, and in a while there might be a reply."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "消息还没来，留意你用什么来填这段空白。刷新，猜测，改口说其实也没多想要，每一样都在透露，这件事对你有多重。",
+   "en": "The news hasn't come. Notice what you fill the gap with: refreshing the page, guessing, saying you didn't want it that much anyway. Each of these gives away how much the matter weighs with you."
+  },
+  "past": {
+   "zh": "等待，大概占去过你很多日子。说好的事一拖再拖，你也从天天去看，变成隔几天看一次，再变成别人提起才想起来。",
+   "en": "Waiting probably took up a great many of your days at one time. Things promised kept slipping, and you went from checking daily to every few days, and then to remembering only when someone mentioned it."
+  },
+  "present": {
+   "zh": "事情卡在半路，既没失败，也没进展。回信迟迟不到，合作的那头没了声响，你一时拿不准，该催、该等，还是先去忙别的。",
+   "en": "Things are stuck partway, neither failed nor moving. The reply is long overdue, the other end of the project has gone quiet, and you can't quite tell whether to chase it, wait, or get on with something else."
+  },
+  "future": {
+   "zh": "回音可能比原来想的晚，也可能小一号。若肯在中途调一调方向，这一趟也许还会有收获，只是样子和出发时画的那张图不太一样。",
+   "en": "The reply may come later than you'd thought, and may be smaller than you hoped. If you're willing to adjust course midway, the trip could still bring something back, though it might not match the picture you drew at the start."
+  },
+  "obstacle": {
+   "zh": "一口气铺开了太多条线，哪条都要人盯，哪条都只分到一点工夫。进展一慢，你就再开一条新的来安慰自己，人手于是更紧。",
+   "en": "You've run out too many lines at once; each needs watching and each gets only a scrap of attention. When progress slows, you comfort yourself by opening another, and your hands are fuller still."
+  },
+  "advice": {
+   "zh": "给等得最久的那件事发一封简短的询问，写清你想知道什么、希望哪天前得到答复。发完就先去做别的。",
+   "en": "Pick the matter you've waited on longest and send a short enquiry, stating what you'd like to know and by which day you hope for an answer. Once it's sent, turn to something else."
+  },
+  "support": {
+   "zh": "慢下来的这段空档，可以拿来用。船还没回港，账可以重对，漏掉的一环可以补上；换作一帆风顺的时候，你未必腾得出手。",
+   "en": "This slack period is something you can use. While the ships are still out, there's time to go over the accounts and mend the link you missed. With a fair wind behind you, you might never have had a free hand for it."
+  },
+  "hidden": {
+   "zh": "让你烦躁的，也许不全是结果来得慢。手上一空，原先被忙碌压着的别的心事就可能浮上来，它们和这件事未必有什么关系，只是挑了这个安静的时候。",
+   "en": "Your irritation may not come only from slow results. With your hands empty, other worries that being busy had kept down might be surfacing. They may have little to do with this matter; they simply picked a quiet moment."
+  },
+  "conscious": {
+   "zh": "原来的预期定得偏高，你正在往下调：晚几周可以，少一些也可以。方向你没打算换，还想着哪条航线能再试一次。",
+   "en": "Your first expectations were on the high side, and you're bringing them down: a few weeks late is fine, a little less is fine. You don't plan to change direction, and you're thinking about which route might be worth another try."
+  },
+  "self": {
+   "zh": "你觉得自己被晾在了一边，使得上的力气都使完了。这时候，按时吃的一顿饭，当天就能做完的一件小事，都让你踏实一点，因为它们不用等谁回音。",
+   "en": "You feel left on the sidelines, with all your useful effort spent. Just now a meal eaten on time or a small task finished the same day steadies you a little, because neither has to wait for anyone's reply."
+  },
+  "other": {
+   "zh": "你注意到对方回应得慢，有时干脆没有下文。这份沉默在你心里已经有了好几种解释，它们都是你的猜想，可以先放在「还不知道」那一格。",
+   "en": "You notice that this person is slow to respond, and sometimes there's no follow-up at all. You already have several explanations for the silence. They're all guesses, and can sit under “not known yet” for now."
+  },
+  "bond": {
+   "zh": "最近话稀了，等的那头不知道该不该再问一句，也可能两头都以为轮到对方开口。真聊上几句，在你看来，也多半花在说明为什么回晚了。",
+   "en": "Word comes less often lately. Whoever is waiting doesn't know whether to ask again, or perhaps each thinks it's the other's turn. When you do talk, it seems to you that most of it goes on explaining why the reply was late."
+  },
+  "environment": {
+   "zh": "外面的回信走得慢，托出去的事也许还在别人桌上排着队。你这头样样都备好了，也只能先按「还没有消息」来过眼前这几天。",
+   "en": "Replies from outside travel slowly, and what you've sent off may still be waiting its turn on someone's desk. Everything is ready at your end, yet for now these days have to be lived on the footing of “no news so far”."
+  },
+  "hopes": {
+   "zh": "改过的那一版就在手边，你想再送出去一次，又想干脆收起来。再试一回，也许有人接住，也可能又是一阵安静，你捏着信封，两样都想到了。",
+   "en": "The revised version lies at hand, and you'd like to send it out again and also to put it away for good. Another try might find someone to receive it, or might meet the same quiet. You hold the envelope and think of both."
+  },
+  "option": {
+   "zh": "说好的日子可能往后挪，挪了一次又一次。你多半得在没有准信的时候照常做事，偶尔刷新一下页面，再把它关掉，去煮自己的晚饭。",
+   "en": "Agreed dates may slip, and then slip again. You'd probably have to carry on without firm news, refreshing the page now and then, closing it, and going off to cook your own dinner."
+  },
+  "factor": {
+   "zh": "看看原来的估算有没有把耽搁和意外算进去。假如时间多出一半，回报少掉三成，这件事在你心里还占多大位置，值得先想一想。",
+   "en": "Check whether your original estimate allowed for delays and surprises. It's worth considering beforehand how much this would still matter to you if it took half as long again and returned a third less."
+  },
+  "gain": {
+   "zh": "路上的耽搁可能逼出一套更结实的做法：备用的人选，宽一些的日期，更小的批次。这些本事也许比第一趟的收成用得更久。",
+   "en": "Delays along the way might force you into sturdier methods: a backup person, looser dates, smaller batches. Those skills could stay useful longer than whatever the first voyage brings in."
+  },
+  "cost": {
+   "zh": "你可能要搭上额外的时间，还有反复解释「为什么还没好」的口舌。铺出去的摊子一时收不拢，别的打算也得跟着往后排。",
+   "en": "You may have to put in extra time, plus the breath spent explaining again and again why it isn't ready. What you've spread out can't be gathered in quickly, so other plans have to move back as well."
+  },
+  "common": {
+   "zh": "门口、信箱、手机，两个人也许都朝同一处张望过，等的是同一个回音。空等很磨人，你们有个伴一起等，时间说不定能短一点。",
+   "en": "The door, the letterbox, the phone: you may both have been looking the same way, waiting for the same reply. Waiting with empty hands wears a person down, and since there are two of you, the time might feel a little shorter."
+  },
+  "conflict": {
+   "zh": "事情一耽搁，就容易开始算谁的责任：谁催得不够，谁当初说没问题。真正扯着你们的是那段空等，它让每句平常话都带了刺。",
+   "en": "When something is delayed, it's easy to start tallying blame: who didn't push enough, who said it would be fine. What's really pulling at you both is the empty waiting, which puts a barb on every ordinary remark."
+  },
+  "communication": {
+   "zh": "催人的时候，只讲事实和日期，别把积了几天的闷气一起寄过去。收到含糊的答复，就把自己的理解复述一遍，请对方确认。",
+   "en": "When you chase someone, stick to facts and dates, and don't post several days of bottled-up annoyance along with them. If the answer is vague, repeat back what you understood and ask them to confirm it."
+  },
+  "body": {
+   "zh": "等消息的日子里，时间归耳朵管：门铃，提示音，楼下的车声，一响你就抬头。守着不敢走开，本身就是一件很累的事，哪怕看上去只是坐着。",
+   "en": "While you wait for news, your ears run the day: the doorbell, a notification, a car downstairs, and up goes your head. Not daring to step away is tiring work in itself, even if it only looks like sitting."
+  },
+  "mind": {
+   "zh": "你在心里一遍遍重走来路，找是哪一步出了岔子。复盘有用，走到第五遍就只剩懊恼了；有些延误像天气，和谁做得好不好无关。",
+   "en": "You keep retracing your steps in your head, looking for the one that went wrong. Reviewing helps, but by the fifth time only vexation is left. Some delays are like weather and have nothing to do with how well anyone did."
+  },
+  "spirit": {
+   "zh": "「付出总有回音」这句话，你一直是信的，最近打了点折扣。也许可以换个想法：没有回音时，这件事里还有哪一部分让你觉得值得。",
+   "en": "You've always believed that effort gets an answer, and lately that belief has been marked down a little. Perhaps there's another way to look at it: which part of this still feels worthwhile when no answer comes."
+  },
+  "persona": {
+   "zh": "你在人前说「都在推进」，把耽搁讲得轻描淡写。开始新的事时，你又容易把话说满，后面只好一次次出来改日期。",
+   "en": "In public you say that everything's moving along and make light of the delays. When you start something new, you tend to promise too much, and then have to come out time after time to change the date."
+  },
+  "shadow": {
+   "zh": "摊子铺得这么大，也许有一部分是为了让人看见。如今慢下来，一句「还没成」，你可能要先在心里演练几遍，才跟人说得出口。",
+   "en": "Perhaps part of the reason you spread so wide was to be seen. Now that things have slowed, telling people it hasn't worked out yet may take a few rehearsals in your head first."
+  },
+  "whole": {
+   "zh": "你等得急，也许是因为早早看见了后面的样子。旁人还在说眼前，你的心思已经到了下一程；急躁和远见常常一起来，少了哪一样都不太像你。",
+   "en": "You may be impatient because you saw early on what could come after. While others are still discussing the present, your mind is already at the next stage. The impatience and the foresight tend to arrive together, and you'd hardly be yourself without either."
+  },
+  "origin": {
+   "zh": "起步时也许把路上的时间算漏了，以为东西一放出去就会有人接。人手、心意、货色都备得很足，缺的偏偏是最不起眼的那一样：等。",
+   "en": "The time on the road may have been left out at the start, on the belief that whatever was sent out would be caught at once. Help, goodwill and quality were all well supplied; what was short was the plainest item, waiting."
+  },
+  "disturbance": {
+   "zh": "也许到了约好的日子，什么也没有来。没有坏消息，也没有解释，你把手上的事照常做完，又去看了一次，才承认自己一直在等。",
+   "en": "Perhaps the agreed day came and nothing arrived, no bad news and no explanation. You finished your work as usual, went to check once more, and only then admitted that you'd been waiting all along."
+  },
+  "gravity": {
+   "zh": "已经花出去的力气拉着你，让你舍不得掉头。越是没回音，越想再等一等、再添一点，仿佛停下来，前面那些就白费了。",
+   "en": "The effort you've already spent holds you and makes it hard to turn around. The longer the silence, the more you want to wait and add a bit more, as though stopping would make all of it go to waste."
+  },
+  "resources": {
+   "zh": "花出去的可能比预计的多，进来的又比预计的晚，中间这段空当得自己垫着。你开始一样样问：哪些可以晚点付，哪些可以先不买，哪些东西旧的还能再用一阵。",
+   "en": "More may have gone out than you planned, and what's due is coming in late, so you have to cover the gap. You've begun asking, item by item, what can be paid later, what needn't be bought yet, and which old things will do a while longer."
+  },
+  "roots": {
+   "zh": "心思在外头久了，近处的小事可能容易被放过。画里崖顶的草间开着小白花，离那个背影不远；让你安下心的，往往也在这样近的地方。",
+   "en": "When your mind has been elsewhere for a long time, small things close by may be easily passed over. Small white flowers grow in the clifftop grass of this card, not far from the figure. What settles you is often that near."
+  },
+  "joy": {
+   "zh": "作品发出去要是没什么人回应，难免就不太想碰下一个。可做的时候那份高兴，不归看的人管，它在第一个读者出现之前就有了。",
+   "en": "When something you've made goes out to little response, it's hard to feel like touching the next one. But the pleasure of making it was never in the audience's hands; it was there before the first reader turned up."
+  },
+  "daily": {
+   "zh": "日程里满是「待定」，人也跟着走不远，电话一响就去看。等来的常是别的事，处理完了，你又回到那把等消息的椅子上。",
+   "en": "Your schedule is full of “to be confirmed,” and you don't stray far, reaching for the phone each time it rings. It's usually about something else, and once that's dealt with you're back in the chair where you wait."
+  },
+  "shared": {
+   "zh": "一起等的事迟迟没有回音，两个人等的样子可能不一样：一个天天去看，一个干脆不提。认出这点不同，也许就能商量着等，不用各等各的。",
+   "en": "When something you're both waiting for sends no word, you may wait in different ways: one checks every day, the other stops mentioning it. Once you recognise that, you might agree on how to wait, instead of each doing it alone."
+  },
+  "horizons": {
+   "zh": "远行可能改了期，也可能学到一半才发现，那门学问比想的深得多。画里的夕阳低低挂在海面上，看着不远；你想弄懂的道理也是这样，走近了才知道还隔着一大段。",
+   "en": "A trip may have been postponed, or a subject may have turned out, halfway in, far deeper than expected. The sun in the card hangs low over the sea and looks close. What you want to understand is like that too, with a long way still between."
+  },
+  "calling": {
+   "zh": "名声走得比你预想的慢，做了不少，知道的人不多。你想成为的样子没有变，该查看的是航线，原先选的那条，未必是唯一通得过去的。",
+   "en": "Your name is travelling more slowly than you expected; you've done a lot and few people know it. Who you want to be hasn't changed. It's the route that needs checking, since the first one you chose may not be the only way through."
+  },
+  "community": {
+   "zh": "你也许为身边的人铺过路、牵过线，眼下还看不到回音，难免有点泄气。消息走得慢，不等于没人收到，愿望可以先不撤回来。",
+   "en": "You may have opened doors for people around you or introduced them to each other, and no answer has come yet, which is a little discouraging. Slow news can still have been received; your wish needn't be called back."
+  }
+ }
+}

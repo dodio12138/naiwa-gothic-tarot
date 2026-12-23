@@ -1,0 +1,311 @@
+{
+ "card": "swords_02",
+ "up": {
+  "message": {
+   "zh": "有一件事，你已经绕开它好几次了。留意自己是在哪一刻把话题岔开的，也留意岔开之后，心里是松了还是更紧了。",
+   "en": "There's something you've stepped around several times now. Notice the exact moment you change the subject, and notice whether you feel looser afterwards or a little tighter."
+  },
+  "past": {
+   "zh": "那段日子里，你习惯先按兵不动，两边都不得罪，也两边都不答应。它替你换来过安静，也许还留下了一两件一直没定的事。",
+   "en": "Back then your habit was to hold still, offending neither side and promising neither. It bought you some peace, and it may also have left one or two matters that were never decided."
+  },
+  "present": {
+   "zh": "你停在两个选择中间，表面很平静，日子也照常过。维持这份平静其实一直在花力气，像画里那双始终握着剑柄的手，也许你已经习惯得忘了。",
+   "en": "You've stopped between two choices, calm on the surface, with life going on as usual. Keeping that calm takes constant effort, like the hands in the card gripping both hilts, and you may be so used to it that you've forgotten."
+  },
+  "future": {
+   "zh": "如果继续这样等，平静可能还会维持一阵，能选的却也许慢慢变少。哪天多了一条新消息，或者你愿意先看看其中一边，局面就可能松动。",
+   "en": "If the waiting goes on, the calm may last a while, though the choices could slowly narrow. A new piece of information, or your being willing to look at one side first, might loosen things."
+  },
+  "obstacle": {
+   "zh": "两边都有道理，也都有舍不得，你就对自己说再等等。每次快要碰到那个问题，你便先去忙别的，它一直原样摆在那里。",
+   "en": "Both sides make sense and both would hurt to lose, so you tell yourself to wait a bit longer. Whenever you come close to the question you find something else to do, and it stays exactly where it was."
+  },
+  "advice": {
+   "zh": "把两个选项各说一遍，出声地说，像在向一个不了解情况的人介绍。这一步只管听清楚，不用当场就选。",
+   "en": "Describe each of the two options out loud, as if to someone who knows nothing about it. The only task at this stage is to hear them properly; you don't have to choose on the spot."
+  },
+  "support": {
+   "zh": "眼睛闭着的时候，耳朵往往更灵。先不急着比较，静下来听一听，两边的理由里，哪一个是你自己的声音，多半分得出来。",
+   "en": "With your eyes closed, your ears are often sharper. Leave the comparing for now and listen; among the reasons on both sides, you can probably tell which one is in your own voice."
+  },
+  "hidden": {
+   "zh": "你也许已经偏向其中一边了，只是还没对自己说破。看上去是两难，真正让你为难的，可能是怎么向另一边交代。",
+   "en": "You may already lean towards one side without having said so to yourself. It looks like a dilemma, but the hard part could be how to explain yourself to the other side."
+  },
+  "conscious": {
+   "zh": "眼前有两条路，这你很清楚，也说得出各自的好处和坏处。你想找的是一个谁都不伤的办法，所以迟迟没有开口。",
+   "en": "You're well aware of the two roads in front of you and can list what's good and bad about each. You've been looking for a way that hurts nobody, and that's why you haven't spoken yet."
+  },
+  "self": {
+   "zh": "你总把自己当成那个不添乱的人，因此连为难也不太说出来。两边都来问你意见的时候，你最想听到的是「先不用答」，好把门关上，让心静一静。",
+   "en": "You see yourself as the one who doesn't make trouble, so you rarely mention that you're torn. When both sides want your opinion, what you'd most like to hear is “no need to answer yet,” so you can close the door and let your mind go quiet."
+  },
+  "other": {
+   "zh": "你觉得对方把自己护得很紧，问到要紧处就沉默，脸上又看不出什么。你也许已经换了一种问法，先不问选哪边，只问吃过饭没有。",
+   "en": "You sense that this person is well guarded, going silent when a question matters and showing little on their face. Perhaps you've changed the way you ask by now: not which side they'd choose, only whether they've eaten."
+  },
+  "bond": {
+   "zh": "你们处在一种客气的僵持里：该聊的日常照聊，那件事谁也不先提。两个人都守着自己那一边，气氛不坏，只是不往前走。",
+   "en": "The two of you are in a polite standoff: everyday talk goes on, and nobody raises that one subject first. Each keeps to their own side, and the mood isn't bad; it just doesn't move."
+  },
+  "environment": {
+   "zh": "身边的意见分成两派，各说各的好，都在等你表态。偏偏还缺一两条关键的消息，谁也说不准，你夹在中间，就先不作声。",
+   "en": "Opinion around you has split into two camps, each praising its own side and waiting for you to take one. A key fact or two is still missing and nobody is sure, so you stay quiet in the middle."
+  },
+  "hopes": {
+   "zh": "有时你也许盼着，能有个人替你把这件事定下来，省得自己开口。可真由别人定了，又正是你最不甘心的那种结果。",
+   "en": "At times you may wish somebody would settle this for you, so you wouldn't have to be the one to speak. Yet having it decided by someone else is exactly the outcome you'd find hardest to accept."
+  },
+  "option": {
+   "zh": "走这一边，你可能会先得到一段安静，暂时不必对谁交代。心里那个问题也许还在，隔一阵就会来敲一次门。",
+   "en": "This side might bring you a quiet spell first, with no one to answer to for now. The question itself may still be there, though, and could come knocking every so often."
+  },
+  "factor": {
+   "zh": "你迟迟没睁眼去看的，也许不是选项本身，是选了之后要跟谁开口。那场谈话有多难，也压在这杆秤上，只是还没人把它说出来。",
+   "en": "What you haven't yet opened your eyes to may be less the options themselves than the person you'd have to tell afterwards. How hard that talk would be is on the scales too, though nobody has said so."
+  },
+  "gain": {
+   "zh": "不急着证明什么，有些慌忙中才会犯的错，可能就免了。心情先平下来，想说的话也许还能挑过再说，用不着回头去补。",
+   "en": "With nothing to prove in a rush, you may be spared some of the mistakes that come from haste. You might calm down first and choose your words, and have nothing to go back and mend."
+  },
+  "cost": {
+   "zh": "平静要靠不看、不问来换，时间长了，人会有些木然。你可能还得接受别人的误解，被当成对这件事不上心。",
+   "en": "The calm is paid for by not looking and not asking, and over time that can leave you a bit numb. You may also have to put up with being misread as someone who doesn't care."
+  },
+  "common": {
+   "zh": "你们都不喜欢把场面弄僵，火气上来时，宁可先静一会儿再说。在你看来，这份克制是两个人共有的本事，难听的话因此少说了不少。",
+   "en": "Neither of you likes a scene; when tempers rise, you'd both rather go quiet for a while first. As you see it, that restraint is a skill you share, and it has kept a good many harsh words from being said."
+  },
+  "conflict": {
+   "zh": "一个想现在就有答复，一个想再考虑几天。等的人觉得被晾着，拖的人觉得被逼着，说到后来，争的成了日子，那件事本身倒没谈上几句。",
+   "en": "One wants an answer now; the other wants a few more days to think. The one waiting feels left hanging, the one delaying feels cornered, and before long you're arguing about the date and have hardly touched the matter itself."
+  },
+  "communication": {
+   "zh": "说不出决定的时候，就把「还没决定」这件事说出来，再给一个答复的日子。一直沉默，别人就只好自己猜。",
+   "en": "When you can't give a decision, say that you haven't decided and name a day when you'll answer. If you stay silent, all anyone else can do is guess."
+  },
+  "body": {
+   "zh": "你的肩膀和手可能一直绷着，坐了半天才发现没换过姿势。保持平衡看着像没动，其实很费力气，难怪什么都没做也会累。",
+   "en": "Your shoulders and hands may have been tight all along, and only after hours do you notice you haven't shifted. Keeping balance looks like stillness but takes real effort, so no wonder you tire without having done anything."
+  },
+  "mind": {
+   "zh": "你脑子里有一架天平，这边加一点，那边就补一点，永远差不多平。想得越公道，越没有哪一个念头能占上风。",
+   "en": "There's a pair of scales in your head: add a little here and you top up the other pan, so it always comes out nearly level. The fairer your thinking, the less any one thought can win."
+  },
+  "spirit": {
+   "zh": "安静对你来说有分量。平静的夜海，水面上铺开的一道月光，让你暂时不必回答任何问题；心里的分寸，常常是在这种时候找回来的。",
+   "en": "Quiet means a great deal to you. A calm sea at night with a strip of moonlight on the water asks you no questions for a while, and it's often then that you recover your sense of proportion."
+  },
+  "persona": {
+   "zh": "你总在门口多站一会儿，不进去，也不说为什么。这张平静的脸很管用，争执的两边都把你当自己人，你也就得把两边的话都听完。",
+   "en": "You always stand a little longer at the door, neither going in nor saying why. That calm face works well: both sides of a quarrel think you're theirs, so you end up hearing all of it, twice."
+  },
+  "shadow": {
+   "zh": "不表态，有时也许是你的一种办法：别人先着急了，难做的那一步就有人替你做。你可能只是累了，不想总当说「不」的那个人。",
+   "en": "Saying nothing may sometimes be your way of coping: someone else gets impatient and takes the hard step for you. Perhaps you're simply tired of always being the one who has to say no."
+  },
+  "whole": {
+   "zh": "在月光下闭着眼坐一会儿，也是照看自己的一种办法。冷静是真的，为难也是真的，承认了为难，冷静也不会因此变少。",
+   "en": "Sitting for a while in the moonlight with closed eyes is one way of looking after yourself. Your composure is real and so is your uncertainty, and owning up to one doesn't take anything from the other."
+  },
+  "origin": {
+   "zh": "最底下的，也许是两份舍不得：两边都有你看重的东西，放下哪一边都像少了一块。于是先让它们平着，平得久了，就成了习惯。",
+   "en": "At the bottom there may be two attachments: each side holds something you value, and letting go of either would leave a gap. So you kept them level, and after long enough that became a habit."
+  },
+  "disturbance": {
+   "zh": "可能有人说了句「礼拜五之前给个话」。两边你都想过，也都没往下想，反正可以放着；有了这个日子，闭着眼坐在那里，也听得见钟在走。",
+   "en": "Perhaps someone said, “Let me know by Friday.” You'd considered both sides and pursued neither, since it could always wait. With a date attached, even sitting there with your eyes closed, you can hear the clock."
+  },
+  "gravity": {
+   "zh": "两股力量差不多大，一边是想要的，一边是应该的，你被拉在正中间，看上去就像没有动。哪边稍微松一点，你都会察觉。",
+   "en": "Two forces of nearly equal strength, what you want and what you ought to do, hold you in the exact middle, so it looks as if you aren't moving. If either slackens slightly, you feel it."
+  },
+  "resources": {
+   "zh": "有一笔该花的钱，也许你在两个用处之间摆了很久，哪边都没动。放着不花看似稳当，可这两样里头，有一样的价钱或期限可能正在变。",
+   "en": "There may be some money you've held between two uses for a long time without touching either. Leaving it there looks safe, though for one of the two the price or the deadline may be shifting meanwhile."
+  },
+  "roots": {
+   "zh": "家里若有两种意见，你也许习惯站在中间，谁来问都说「都有道理」。屋里因此太平，只是到了夜里，那两边的话，还在你脑子里接着讲。",
+   "en": "If there are two opinions at home, you may be used to standing in the middle and telling each side it has a point. That keeps the peace, though at night both of them go on talking in your head."
+  },
+  "joy": {
+   "zh": "两样喜欢的消遣摆在面前，一样稳当，一样新鲜，你怕挑了这个就冷落了那个。玩这件事可以不必做决定，各试一个下午也行。",
+   "en": "Two pastimes you like are in front of you, one dependable and one new, and you're afraid that picking one means neglecting the other. Play doesn't require a decision; give each of them an afternoon."
+  },
+  "daily": {
+   "zh": "有几条消息你看过，又标成了未读。日子没有停，停的是需要你拍板的那几件，它们每天都原封不动地挪到第二天。",
+   "en": "There are a few messages you've read and marked unread again. The days haven't stopped; what has stopped are the items that need your decision, which get moved to the next day, every day, untouched."
+  },
+  "shared": {
+   "zh": "两个人共有的事，也许正卡在需要一起拿主意的地方。你们各自握着一半的理由，先摊开哪一半都行；胸前的剑，等你觉得安心了再放低，也不迟。",
+   "en": "What the two of you share may be stuck at the point where you need to decide together. Each holds half of the reasons, and either half can go on the table first. The swords in front of your chest can come down later, once you feel safe."
+  },
+  "horizons": {
+   "zh": "两种道理你都读过，都觉得有几分对，于是哪一种也没有真信。画里的海很平，礁石都露在水面上；先挑一种走近些看，也许比远远地比较更明白。",
+   "en": "You've read both schools of thought, found some truth in each, and so believed neither. In the card the sea is calm and the rocks stand in plain view; going closer to one may tell you more than comparing from afar."
+  },
+  "calling": {
+   "zh": "两个方向你都能做，旁人也都说好，于是你一直没对外说要走哪一条。你想做个考虑周全的人，这个名声有时反倒让你更难定下来。",
+   "en": "You could do well in either direction and people approve of both, so you've never announced which you'll take. You want to be known as thorough, and at times that reputation makes it harder to commit."
+  },
+  "community": {
+   "zh": "朋友之间有分歧时，你多半两头都听，两头都不传话。轮到你自己需要人帮着拿主意，你也许又会说没什么事。",
+   "en": "When friends disagree, you tend to listen to both sides and carry tales to neither. When you're the one who could use help deciding, you may tell them it's nothing."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "眼睛睁开之后，看见的也许没那么好看。留意你的第一反应：想伸手做点什么，或者又想把眼睛闭上。",
+   "en": "Once your eyes are open, what you see may not be very pretty. Notice your first reaction, whether you want to reach out and do something or would rather shut them again."
+  },
+  "past": {
+   "zh": "起先你也许是不看，后来斜着看一眼，再后来才肯正着看。这中间大概隔了不少日子；肯睁开眼，本来就不是一下子的事。",
+   "en": "At first you may not have looked at all, then only sideways, and finally straight on. There were probably a good many days in between; being willing to open your eyes was never going to happen all at once."
+  },
+  "present": {
+   "zh": "你开始正眼看这件事了，可一睁眼，涌进来的东西比预想的多。各种说法一层叠着一层，真正要选的是哪几样，得多看一会儿才认得出来。",
+   "en": "You've begun to look at this squarely, but once your eyes were open, more came in than you expected. The accounts lie one on top of another, and it takes a while to make out what the choice really is."
+  },
+  "future": {
+   "zh": "接下来，事情可能会一点点摊开，有些地方未必好看。等最初那阵眼花过去，哪件要先看，哪件可以晚一点，你也许就慢慢分得出来了。",
+   "en": "From here things may be laid open bit by bit, and parts of it might not be pretty. When the first dazzle passes, you could slowly start to tell what needs looking at first and what can be left for later."
+  },
+  "obstacle": {
+   "zh": "你问了一圈，得到的建议彼此打架，听完反而更不敢动。每多一份意见，就多一个需要交代的人，这个选择也就越来越沉。",
+   "en": "You've asked around, the advice contradicts itself, and now you're even less willing to move. Every extra opinion is one more person you feel you owe an explanation, and the choice keeps getting heavier."
+  },
+  "advice": {
+   "zh": "闲聊来的意见先停一停；该请教懂行的人，该找人帮忙，都照样去。然后把已经知道的从头看一遍，只留心一样：哪一个，是你愿意自己担着的。",
+   "en": "Give casual opinions a rest for now, but keep asking those who really know, and anyone who can help. Then go over what you already know from the top, looking for one thing only: which choice you'd be willing to carry yourself."
+  },
+  "support": {
+   "zh": "最费劲的那一下，也就是睁开眼，你已经做过了。先前悬着心、猜来猜去的力气，现在省了下来，正好拿去应付眼前的事。",
+   "en": "The hardest part was opening your eyes, and you've done that. The effort that used to go into worrying and guessing has been freed up, and you can spend it on what's actually in front of you."
+  },
+  "hidden": {
+   "zh": "你不断找更多资料，看着像谨慎，底下可能是想找一个能一起担责任的人。选错这件事，你也许比自己以为的更怕。",
+   "en": "You keep gathering more material, and it looks like caution. Beneath it there may be a wish for somebody to share the responsibility; you might be more afraid of choosing wrongly than you realise."
+  },
+  "conscious": {
+   "zh": "你已经决定不再躲了，哪怕看到的不合心意，也想先知道全部。你给自己定的目标很直接：这次要由自己来选。",
+   "en": "You've decided to stop hiding from it. Even if you won't like what you see, you want the whole of it first, and the goal you've set is simple: this time the choice should be your own."
+  },
+  "self": {
+   "zh": "你刚把戒备放下来，人有点晃，看什么都觉得刺眼。你需要一次只面对一件事，也需要旁边的人先别再添新的说法。",
+   "en": "You've only just let your guard down; you feel unsteady, and everything looks too bright. You need to face one thing at a time, and you need the people nearby to hold back any new theories for now."
+  },
+  "other": {
+   "zh": "忽然肯谈了，话一下子很多，前后又不太一致，这是你看到的对方。你听着很想插嘴更正，又觉得能说出来已经不容易，就先让它乱着。",
+   "en": "You see this person suddenly willing to talk, with a lot to say and not all of it consistent. You itch to correct a detail, then feel it can't have been easy to say at all, and let it stay messy for now."
+  },
+  "bond": {
+   "zh": "对这段关系，你看见的忽然比从前多：哪里合得来，哪里一直在迁就。一下子涌来这么多，有点乱也正常，不必当天就得出一个结论。",
+   "en": "You suddenly see more of this relationship than before: where you match, where one of you has been making allowances all along. With so much arriving at once it's natural to feel muddled, and no conclusion is due the same day."
+  },
+  "environment": {
+   "zh": "从前替你挡着的东西撤了，外面的情况一下子全到了眼前，有点晃眼。大家好像默认你已经都清楚了，其实你才刚开始看，要一点时间并不过分。",
+   "en": "Whatever used to screen you has been taken away, and everything outside is suddenly in view, a little dazzling. People seem to assume you know it all already, when you've only just begun to look; needing time is fair."
+  },
+  "hopes": {
+   "zh": "睁开眼的时候，你希望两条路里有一条明显更好。最怕它们真的差不多，那样就没有道理可以帮忙，得由你自己说一声「就它了」。",
+   "en": "When you open your eyes, you hope one of the two roads will be plainly better. What you dread is finding them much alike, with no argument to help you, so that you simply have to say “this one.”"
+  },
+  "option": {
+   "zh": "先前绕开的几件事，可能会一起摆到眼前。开头多半手忙脚乱，问你意见的、给你意见的都在说话，过一阵子，你也许才听得见自己那一句。",
+   "en": "Several things you'd been walking around may land in front of you together. It might be a scramble at first, with everyone asking or giving opinions, and some time could pass before you hear your own."
+  },
+  "factor": {
+   "zh": "看看你手上的那些意见，各自出自谁的处境。给建议的人不用过你选出来的日子，这会影响每句话该占多少分量。",
+   "en": "Look at whose circumstances each opinion comes from. The people advising you won't be living the life you choose, and that affects how much weight each of their words should carry."
+  },
+  "gain": {
+   "zh": "你可能会重新拿回主动：事情由你选定，也由你照看，不用再等谁先表态。僵了很久的几件事，或许能跟着动一动。",
+   "en": "You might get the initiative back: the choice made by you and looked after by you, without waiting for anyone else to speak first. A few things that have long been stuck could start to shift as well."
+  },
+  "cost": {
+   "zh": "看清楚之后，就很难再回到不知道的时候了。你可能要亲口回绝一些人，也要自己担着选完之后偶尔冒出来的后悔。",
+   "en": "Once you've seen it plainly, it's hard to go back to not knowing. You may have to turn some people down in person, and carry whatever regret turns up now and then after choosing."
+  },
+  "common": {
+   "zh": "你们可能都怕选错，也都宁愿慢一点，不愿意事后互相埋怨。在你看来，这份小心就是两个人的底子，哪怕它有时让事情定得很慢。",
+   "en": "You may both be afraid of choosing wrongly, and would both go slower to avoid blaming each other afterwards. To you, that care is the ground you share, even if it sometimes makes deciding a long business."
+  },
+  "conflict": {
+   "zh": "话匣子一打开就收不住，去年的、上个月的、早上的，全摆到了桌上。东西太多，看不清哪件最要紧，谁想先挑一件来谈，都像在躲别的。",
+   "en": "Once the lid is off, everything comes out: last year's, last month's, this morning's. With so much on the table it's hard to see what matters most, and choosing one thing to begin with looks like dodging the rest."
+  },
+  "communication": {
+   "zh": "把要谈的事写成一张短单子，当着面一条一条划掉。对方说得又多又急时，可以请那人先挑出最要紧的一句。",
+   "en": "Put what needs discussing on a short list and cross the items off together, one by one. If the other person is saying a great deal very fast, ask them to pick out the one sentence that matters most."
+  },
+  "body": {
+   "zh": "涌进来的东西太多，感官就有点麻：菜是咸是淡没留意，窗外下过雨也不知道。眼睛忙了一天，真正看进去的没几样。",
+   "en": "With so much pouring in, your senses have gone a little numb: you didn't notice if the food was salty, or that it had rained. Your eyes were busy all day and really took in only a few things."
+  },
+  "mind": {
+   "zh": "两边的理由你都背熟了，夜里还会自己接着往下编。太多东西一起涌进来，脑子分不出哪条要紧，只好让每一条都亮着灯。",
+   "en": "You know the arguments on both sides by heart, and at night they go on composing themselves. With so much coming in at once, your mind can't tell which point matters, so it leaves the light on for all of them."
+  },
+  "spirit": {
+   "zh": "你渐渐不满足于表面的平静了，宁可心里起点波澜，也想活得诚实一些。这份诚实不必说给谁听，自己知道，就很有分量。",
+   "en": "Calm on the surface no longer satisfies you; you'd rather have some unrest inside and live more honestly. You don't need to tell anyone about it. Knowing it yourself is enough, and it counts for a lot."
+  },
+  "persona": {
+   "zh": "你把犹豫挂在脸上，刚说定的事，转个身又探头回来改一句。和你约时间的人学会了用铅笔记，倒也没有谁真的生气。",
+   "en": "Your hesitation shows on your face. You settle something, turn to go, then put your head back round the door to change it. People have learned to write your appointments in pencil, and no one's really cross."
+  },
+  "shadow": {
+   "zh": "决定也许已经做了，你还悄悄给自己留着反悔的余地，没有告诉别人。对选中的那一边，你自己可能也还没有完全点头。",
+   "en": "The decision may be made, yet you've quietly kept room to change your mind and told no one. It could be that you haven't fully said yes, even to yourself, to the side you picked."
+  },
+  "whole": {
+   "zh": "睁开眼的头几分钟，看什么都晃，你就先认近处的：自己的手，坐着的石凳，脚下的台阶。这样慢慢来的清楚，也很像你。",
+   "en": "For the first few minutes after opening your eyes, everything swims, so you start with what's near: your hands, the stone bench, the steps below. Clarity that arrives slowly is very like you."
+  },
+  "origin": {
+   "zh": "这件事的根子里，也许有一个当时没做的选择。那会儿先放着，可能有放着的道理；如今你看得比当时多，问题本身也和当初不太一样了。",
+   "en": "At the root of this there may be a choice that wasn't made at the time. Leaving it might have made sense then; you can see more now than you could, and the question itself is no longer quite the same."
+  },
+  "disturbance": {
+   "zh": "可能是一下子涌来太多说法，各有各的道理。闭着眼的时候至少安静，眼睛一睁，光和声音一起到了，要过一阵才分得出远近。",
+   "en": "Perhaps too many accounts came in at once, each with its own logic. With your eyes shut it was at least quiet; when they opened, light and sound arrived together, and it took a while to tell near from far."
+  },
+  "gravity": {
+   "zh": "是左是右，你已经不太在意了，只想快点从中间走出去。这股力能帮你动起来，也可能让你一把抓住最先递过来的那个答案。",
+   "en": "Left or right hardly matters to you now; you just want to be out of the middle. That urge can get you moving, and it can also make you grab the first answer anyone holds out."
+  },
+  "resources": {
+   "zh": "比价的页面开了一排，评价看了又看，东西还没买，时间倒花了不少。你真正看重的可能只有一两项，其余都是别人替你加上去的。",
+   "en": "You have a row of price comparisons open and you've read the reviews again and again. Nothing is bought, and plenty of time is gone. Perhaps only one or two points matter to you; others added the rest."
+  },
+  "roots": {
+   "zh": "家里也许有什么话题刚被摊开，一时不太安静。你想要的是一个能歇歇眼睛的角落，门虚掩着，等自己想谈了再出来。",
+   "en": "Some subject may have just been opened up at home, and it isn't very quiet for now. What you want is a corner to rest your eyes in, door ajar, until you feel ready to come out and talk."
+  },
+  "joy": {
+   "zh": "一段时间只玩一样，你会玩得格外深：一张唱片从头听到尾，和一个人从傍晚聊到打烊。其余的没有丢，只是先排在后面。",
+   "en": "When you stick to one thing at a time, you go deep into it: a record played from first track to last, a conversation with one person from dusk until closing. The rest isn't lost, only further down the queue."
+  },
+  "daily": {
+   "zh": "挡了很久的那摞事终于摊开来看，有几件过了日子，有几件根本不归你管，剩下的才要一件件来。一次全看见，眼睛会累，先挑哪件都算开了头。",
+   "en": "The pile you've kept at arm's length is finally spread out on the desk: a few items are past their date, a few were never yours, and the rest can be taken one by one. Seeing it all at once is tiring; whichever you pick first, it's a start."
+  },
+  "shared": {
+   "zh": "那件一直没去看的共同的事，睁开眼以后，也许会从一团影子变成具体的几样。能指着它说「就是这里」，两个人就不用再各猜各的了。",
+   "en": "The shared matter you hadn't been looking at may turn, once your eyes are open, from a shadow into a few definite things. If you can point and say “it's here”, neither of you has to go on guessing."
+  },
+  "horizons": {
+   "zh": "两边的书你都读到了底，终于觉得其中一种说法更像自己的经验。没有谁来说服你，是你自己看够了；往后遇到反例，也还可以再改。",
+   "en": "You've read both sides to the end, and one account finally seems closer to your own experience. Nobody persuaded you; you'd simply seen enough. If a counterexample turns up later, you can still revise it."
+  },
+  "calling": {
+   "zh": "也许你终于肯承认，有一条路自己其实不太想走，哪怕它一直很受旁人看好。说起另一条时，你的话比较短，也比较肯定。",
+   "en": "Perhaps you can finally admit there's a road you don't much want to take, however well others think of it. When you talk about the other one, your sentences are shorter and more certain."
+  },
+  "community": {
+   "zh": "你可能想在朋友面前亲口说出决定，又有点怕说了就不好反悔。有一两个人听过、记得，这件事就有了见证，走起来也许踏实些。",
+   "en": "You may want to say your decision aloud to friends, and be slightly afraid that you couldn't easily take it back. If one or two people have heard it and remember, it has witnesses, and that might make the going steadier."
+  }
+ }
+}

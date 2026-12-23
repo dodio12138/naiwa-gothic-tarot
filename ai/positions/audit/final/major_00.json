@@ -1,0 +1,209 @@
+{
+ "card": "major_00",
+ "issues": [
+  {
+   "at": "up.factor",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "悬崖有多高，和你想不想往前走，是两个分开的问题。",
+   "why": "有轻生念头的人会把它读成在掂量悬崖跳不跳得；英文 The height of the cliff and your wish to go forward 更直接。",
+   "zh": "有一件事值得先量清楚：万一走不通，退回来要花多少工夫。回头的路好不好走，和你想不想试，是两个分开的问题。",
+   "en": "One thing to measure first: if this doesn't work out, how much effort it would take to come back. How easy the way back is and how much you want to try are two separate questions.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许有人在旁边望着你，像画里崖边仰着头的小狗，这目光你可以当作关心。",
+   "why": "被前任或家人盯着、跟踪、管控过的人，会读成「有人在看着你，你该当成关心」；英文 Someone may be watching you 尤其像被监视。",
+   "zh": "四周没人替你划好路线，规矩松，试一试的成本也不高。也许有人会留意你走到哪了，像画里崖边仰着头的小狗，是关心还是好奇，由你来认。",
+   "en": "Nobody around you has drawn up a route; the rules are loose and trying things costs little. Someone may take an interest in how you get on, like the small dog gazing up from the cliff edge; whether that's care or curiosity is yours to judge.",
+   "resolution": "fixed",
+   "note": "成立。改稿「留意你走到哪了」仍像行踪被盯着，改成有人问起、答不答由你。"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "这份不知情可能正帮着你：要是样样都先打听清楚，这一步未必迈得出来。",
+   "why": "在等检查结果或刚确诊的人会读成「你轻松是因为还不知道有多糟」，还像在劝人别去问清楚。",
+   "zh": "你觉得轻快，也许有一半是因为还没顾上去数难处。起头的时候，这帮了你一把；往后碰上一样弄清一样，也不算晚。",
+   "en": "Part of your lightness may come from not having counted the hard parts yet. That could have helped you begin, and it isn't too late to look into each one as you come to it.",
+   "resolution": "fixed",
+   "note": "成立。用改稿，中文补上英文已有的「可能」。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你的家当不多，一只布包袱就装得下。开销小，胆子也就大",
+   "why": "欠债、失业的人被当面断定「你没什么钱」，还说开销小、胆子大，和处境正相反。",
+   "zh": "你手里能动用的也许不多，像一只布包袱就装得下。东西少，挪动起来方便；真碰上要押金、要担保的时候，也会觉得为难。",
+   "en": "What you have to draw on may not be much, about as much as one cloth bundle would hold. Having little makes it easier to move, and harder when someone asks for a deposit or a guarantee.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "一个随时能打的电话",
+   "why": "刚失去亲人、或没有人可打的独居者，读到「随时能打的电话」正好戳到。",
+   "zh": "家对你来说可以很小，小到能系在木棍上带走：几样旧物、一道会做的菜、一首听惯了的歌。有了这些，换到哪里都睡得着。",
+   "en": "Home can be small for you, small enough to tie to a stick: a few old things, a dish you know how to cook, a song you've heard a hundred times. With those, you can sleep anywhere.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你坐不住，脚总想往外走。换一条没走过的路散散步",
+   "why": "重病、卧床或行动不便的人，被断定坐不住、该出门走走。",
+   "zh": "你也许有点坐不住，总想看点新鲜的。换一条没走过的路，或者只是换一扇窗，看看陌生的店招和树，比对着同一面墙更能让你提起精神。",
+   "en": "You may be restless and hungry for something new to look at. A street you've never used, or simply a different window, with unfamiliar shopfronts and trees, may perk you up more than the same four walls.",
+   "resolution": "fixed",
+   "note": "成立。改稿「对着同一面墙」对卧床的人仍刺眼，去掉了比较。"
+  },
+  {
+   "at": "rev.option",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "如果本来就想躲开什么，那件事说不定也会跟着上路。",
+   "why": "正想离开伤害自己的伴侣或家人的人，会读成「逃也没用，它会跟来」。",
+   "zh": "这一路也许走得很急，许多细节得边走边补，前一阵子或许手忙脚乱。要是心里还有没想清楚的事，路上也得给它留点空。",
+   "en": "You might set off in a rush and have to fill in the details on the way, with a scrambling first stretch. If something is still unsettled in your mind, it could need some room on the road as well.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "比如一条没回的消息、一样没还的东西。它很小，却可能一直在催你。",
+   "why": "刚失去亲人的人，「没回的消息」可能就是逝者发来的那条，后面还说「它很小」；欠债的人看到「没还的东西」也刺眼。",
+   "zh": "如果你总急着往前赶，原因也许不在前面，在手边某件还没了结的小事，比如一张填了一半的表、一个没收拾的抽屉。它很小，却可能一直在催你。",
+   "en": "If you're always in a hurry to get going, the reason may lie less ahead than close at hand, in some small unfinished matter: a form half filled in, a drawer left in a mess. Small as it is, it could be what keeps pushing you.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「填了一半的表」和 major_04 逆位 hidden 撞，换了例子。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "哪些是真不够，哪些是心里没底，你可能还没分开数过",
+   "why": "真的欠债、手头紧的人会读成「你其实不缺钱，是没胆量」。",
+   "zh": "想动身的时候，先冒出来的往往是「钱不够、时间不够」。这话多半是实情，只是偶尔也替心里没底开了口，看重的东西就一直排在后头。",
+   "en": "When you think of setting out, the first thing to come up is often “not enough money, not enough time.” That's usually the plain truth, though now and then it may be nerves talking too, and what you value keeps waiting its turn.",
+   "resolution": "fixed",
+   "note": "成立。用改稿的意思，中文「替心里没底开了口」不顺，理顺了。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "远处有个地方一直在叫你，手边的责任也牢牢牵着你。",
+   "why": "情绪很低的人可能读成「那边在叫你，只有责任还拴着你」；英文 Somewhere distant keeps calling 更模糊。",
+   "zh": "有个想去看看的地方一直勾着你，手边的责任也牢牢牵着你。两头都是你在意的，所以你往外走两步，又被拽回来两步。",
+   "en": "There's a place you'd love to go and see, and it keeps tempting you, while the duties close at hand hold you just as firmly. You care about both, so you take two steps out and are drawn two steps back.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "想起某件事的时候……用不着等到出发那天才算。",
+   "why": "没说是什么事，有轻生念头的人会读成「想到那件事就轻松了，等着出发那天」。",
+   "zh": "想起一件想试试的新鲜事，你的脚步也许先轻了一下。做不做得成是另一回事，这一点轻快已经是真的，用不着等到动手那天才算。",
+   "en": "When you think of something new you'd like to try, your step may grow lighter for a second. Whether it would work out is another matter; that lightness is already real and doesn't have to wait for the day you start.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "和 up.factor 同类：把「某件事」「出发那天」写明是想试的新事。"
+  },
+  {
+   "at": "rev.future",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "也许还会有一次说走就走，或者又一次走到跟前缩回来。两种你可能都会再碰上",
+   "why": "配着悬崖的画面，有过轻生经历的人会读成「还会再有一次」；英文 get right up to it and draw back 更直接。",
+   "zh": "往后碰上想学的、想去的，也许有一回当场就报了名，又有一回填到一半缩了回来。两种你可能都会再碰上，次数多了，就摸得出自己是在哪一步开始慌的。",
+   "en": "With something you'd like to learn or somewhere you'd like to go, you may sign up on the spot one time and back out halfway through the form the next. After a few rounds of both, you could begin to recognise where the nerves set in.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "和 up.factor 同类：换成报名这种具体小事，意思不变。"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "看到有人说走就走，你一边替人家捏把汗，一边有点羡慕。",
+   "why": "「走」可以指去世，刚失去亲人或有轻生念头的人会读成羡慕走了的人。",
+   "zh": "看到别人当天买票、当天就出门玩，你一边替人家捏把汗，一边有点羡慕。换到自己身上也一样：收不了场是你怕的，那股不管不顾的痛快，你又舍不得说不要。",
+   "en": "When someone buys a ticket and is off on a trip the same day, you worry for them and envy them a little. With you it's the same: you dread a mess you can't put right, yet you'd be sorry to pass up that headlong delight.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "和 up.factor 同类：写明是出门玩，英文去掉 ups and goes、give up。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "先把最坏的一种情况说给自己听，再接一句到时怎么收场",
+   "why": "在等检查结果的人会照着把最坏的结果想一遍；「收场」配上动身也容易往坏处读。",
+   "zh": "动身之前，先挑出最可能出岔子的一处，想好到时怎么补。想得出就继续，想不出就先把这一处备好。",
+   "en": "Before you set off, pick out the one spot most likely to go wrong and think how you'd patch it. If you can see how, carry on; if you can't, get that part ready first.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "自己多改的：保留「先看清再动身」，不再让人把最坏的情况说一遍。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "有「也许」，只说「先试试」的搭法，没有编具体往事"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "「可能」兜住了，只说变动来得急，丧亲的人读也稳"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "两头都留着，没有替人决定"
+  },
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "写的是查了资料没定日期，和别的牌已分开"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "和 major_05 逆位都有「两个声音」，内容不同，可留"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "外部阻碍「先问做过没有」贴牌义，不伤人"
+  }
+ ]
+}

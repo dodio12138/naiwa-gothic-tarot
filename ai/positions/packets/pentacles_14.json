@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_14",
+ "name": {
+  "zh": "星币国王",
+  "en": "KING OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "成功",
+   "稳固",
+   "财富掌控"
+  ],
+  "en": [
+   "Success",
+   "Stability",
+   "Mastery of wealth"
+  ]
+ },
+ "upright": {
+  "zh": "坐在刻着公牛头的王座上，长袍绣满葡萄，一手星币一手权杖。事业有成、财务稳固，有能力照顾好身边的人。",
+  "en": "On a bull-carved throne, robe embroidered with grapes, coin in one hand and sceptre in the other. Success, financial security, and the means to care for those around him."
+ },
+ "reversed": {
+  "zh": "贪婪、固执，或者用金钱衡量一切。",
+  "en": "Greed, stubbornness, or measuring everything by money."
+ },
+ "advice": {
+  "upright": {
+   "zh": "用你拥有的，去照顾值得的人。",
+   "en": "Use what you have to care for those who matter."
+  },
+  "reversed": {
+   "zh": "财富是工具，不是全部。",
+   "en": "Wealth is a tool, not everything."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "成熟可靠、能给对方安稳生活的伴侣。",
+   "work": "事业成熟、投资有成，适合管理资源与团队。"
+  },
+  "reversed": {
+   "love": "太看重物质，或用金钱代替陪伴。",
+   "work": "固执守旧、贪多求稳，错失变化。"
+  }
+ },
+ "picture": {
+  "zh": "金色夕照下，戴镶绿宝石金冠的奶蛙端坐在哥特石王座上，椅背两角各雕一个长角公牛头；它披着绣满金葡萄叶和紫葡萄串的墨绿天鹅绒斗篷，胸前两枚狮头金扣连着金链，右手按着靠在身侧的一枚大金星币，左手握一根镶绿宝石的金权杖。四周开满深酒红色玫瑰，远处山顶是哥特城堡，右侧有拱廊废墟和柏树。",
+  "en": "In golden sunset light, Naiwa in a gold crown set with green gems sits upright on a gothic stone throne whose back is carved at each top corner with a long-horned bull head; it wears a dark green velvet cloak embroidered with gold grape leaves and purple grape clusters, fastened by two lion-head gold clasps joined by a chain, its right hand resting on a large gold pentacle propped at its side and its left holding a gold sceptre set with a green gem. Deep wine-red roses bloom all around, a gothic castle stands on a distant hilltop, and arcade ruins and cypresses lie to the right."
+ },
+ "symbols_zh": [
+  "奶蛙端坐在王座上，披墨绿天鹅绒斗篷，绣满金色葡萄叶和紫葡萄串，胸前两枚狮头金扣，中间连着一道扭绳状金链",
+  "奶蛙眼睛直视前方，嘴是一条平线，表情平静；脸是黄色",
+  "一顶金冠，冠尖是百合花饰，镶着几颗绿宝石",
+  "左手握着一根金权杖，杖头是百合花形金饰托着一颗椭圆形深绿宝石，顶上是金色洋葱形尖顶",
+  "一枚大金星币竖靠在奶蛙右腿外侧，币面刻五角星和一圈月桂叶纹，奶蛙右手按在币顶",
+  "石王座高椅背左右两角各雕一个长角公牛头",
+  "王座椅背是哥特尖拱镂空花饰，长着青苔",
+  "王座前三级长青苔的石阶",
+  "画面四周开满深酒红色玫瑰，带刺枝条伸到前景",
+  "远处山顶一座尖塔林立的哥特城堡，山坡上有柏树",
+  "右侧爬满藤叶的石拱廊废墟"
+ ],
+ "light": {
+  "zh": [
+   "稳固",
+   "担当"
+  ],
+  "en": [
+   "Stability",
+   "Responsibility"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "贪婪",
+   "用钱衡量一切"
+  ],
+  "en": [
+   "Greed",
+   "Putting a price on everything"
+  ]
+ },
+ "states": {
+  "lack": "有资源却管不好，账目糊涂、决定一拖再拖，身边依靠它的人也跟着没底。",
+  "balance": "把钱、人和事安排得稳稳当当，赚得来也守得住，还有余力照顾依靠自己的人。",
+  "excess": "什么都拿价格来衡量，越掌握越想掌握，把稳固变成控制，身边的人只剩下用处。",
+  "blocked": "有能力也有经验去管，可权限、资金或大环境不给机会，王座还在，手上却没有能调动的东西。"
+ }
+}

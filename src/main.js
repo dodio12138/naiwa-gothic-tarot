@@ -13,6 +13,7 @@ import { t, getLang, setLang, titleCase } from './i18n.js';
 import { sayStage, hush, setEnabled as setNaiwa } from './naiwa.js';
 import { openGame, closeGame, isGameOpen, relabelGame } from './game.js';
 import { layers } from './reading.js';
+import { loadPositions, positionText } from './positions.js';
 
 /* ════════ 语言 ════════ */
 const isEn = () => getLang() === 'en';
@@ -973,6 +974,7 @@ async function afterPick() {
   const { W, H } = vp();
   audio.gather();
   if (!S.replay) sayStage('gather');
+  loadPositions(S.picked.map((c) => c.data.id));
   // 剩余牌收拢并沉没
   await gsap.timeline()
     .to(rest.map((c) => c.el), { x: W / 2, rotation: 0, duration: 0.5, ease: 'power3.in', stagger: { each: 0.01, from: 'edges' } })
@@ -1114,6 +1116,12 @@ function placeSigil(d = 1.1) {
 }
 
 /* ════════ 解读面板 ════════ */
+// 这张牌在它的牌位上的解读；还没加载到时用通用牌义
+const roleOf = (c) => SPREADS[S.key].roles[c.slot];
+function readingText(c) {
+  const d = cardText(c.data);
+  return positionText(d.id, c.reversed, roleOf(c), isEn()) || (c.reversed ? d.rev : d.up);
+}
 function readingHTML() {
   return `
     <div class="r-head">
@@ -1132,8 +1140,8 @@ function readingHTML() {
           <div class="r-pos">${posName(c.slot)}<span class="r-pm">${spreadText(S.key).meanings[c.slot]}</span></div>
           <div class="r-name">${cardName(d)}<small>${d.num}${isEn() ? '' : ` · ${d.en}`}</small>
             <span class="badge ${c.reversed ? 'rev' : 'up'}">${t(c.reversed ? 'reversed' : 'upright')}</span></div>
-          <p class="r-text">${c.reversed ? d.rev : d.up}</p>
-          <p class="r-advice"><b>${t('fAdvice')}</b>${lore(d)[c.reversed ? 'rev' : 'up'].advice}</p>
+          <p class="r-text">${readingText(c)}</p>
+          ${roleOf(c) === 'advice' ? '' : `<p class="r-advice"><b>${t('fAdvice')}</b>${lore(d)[c.reversed ? 'rev' : 'up'].advice}</p>`}
           <p class="r-whisper"><span class="wl">${t('whisper')}</span>${whisperOf(c)}</p>
         </div>
       </div>`;
@@ -1184,6 +1192,14 @@ function openReading() {
   audio.pad();
   const { sheet } = vp();
   readingInner.innerHTML = readingHTML();
+  // 牌位解读通常在收牌时就加载好了；万一还没到，到了再补上
+  loadPositions(S.picked.map((c) => c.data.id)).then(() => {
+    if (!S.readingOpen) return;
+    for (const c of S.picked) {
+      const p = readingInner.querySelector(`.r-item[data-slot="${c.slot}"] .r-text`);
+      if (p && p.textContent !== readingText(c)) p.textContent = readingText(c);
+    }
+  });
   reading.hidden = false;
   reading.scrollTop = 0;
   const tl = gsap.timeline();
@@ -1588,7 +1604,7 @@ async function openShare() {
       return {
         id: d.id, num: d.num, en: d.en, name: cardName(d), pos: posName(c.slot), reversed: c.reversed,
         badge: t(c.reversed ? 'reversed' : 'upright'), keys: d.keys,
-        text: c.reversed ? d.rev : d.up, whisper: t('whisper') + whisperOf(c),
+        text: readingText(c), whisper: t('whisper') + whisperOf(c),
       };
     });
     const abs = (u) => new URL(u, document.baseURI).href;

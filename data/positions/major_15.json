@@ -1,0 +1,311 @@
+{
+ "card": "major_15",
+ "up": {
+  "message": {
+   "zh": "有样东西，你一想到就往那边偏。留意它给你的满足，也留意它跟你要走了什么；两样都是真的，可以分开来看。",
+   "en": "There's something you lean towards the moment you think of it. Notice the satisfaction it gives you, and notice what it takes in return; both are real, and you can look at them separately."
+  },
+  "past": {
+   "zh": "曾经有样东西在你心里占着最大的位置，别的都得给它让路。它给过你劲头和痛快，这不必否认，让出去的那些，也许要等它小下去一点，才重新看得见。",
+   "en": "Something once took up the largest place in your mind and everything else made way for it. It gave you drive and pleasure, no need to deny that; what stepped aside may only come back into view once it shrinks a little."
+  },
+  "present": {
+   "zh": "你正被一样很想要的东西牵着走，心思和时间都往那边流。画里地上的镣铐是张开的；你这边哪一处能松一点，可以慢慢找，也可以请人一起找。",
+   "en": "Something you badly want is leading you along, and your thoughts and hours all run that way. The shackles on the ground in the card lie open; where yours might loosen a little can be looked for slowly, and with someone's help."
+  },
+  "future": {
+   "zh": "想要的可能会越添越多，每次满足的时间却越来越短。也许哪天拆开一个包裹，你想不起当初为什么那么想要它，那一刻的清醒，可能正好够你停一停。",
+   "en": "The wants may multiply while each satisfaction lasts a shorter time. Then one day you might open a parcel and be unable to recall why you wanted it so badly, and that clear moment could be just enough to make you pause."
+  },
+  "obstacle": {
+   "zh": "麻烦在于它当场就给甜头。把难办的事推到明天，马上就轻松了，代价要隔几天才看得见，这杆秤一开始就是歪的。",
+   "en": "The trouble is that it pays out on the spot. Push a hard task to tomorrow and the relief is immediate, while the price takes days to show; the scales are tilted before you've even begun to weigh."
+  },
+  "advice": {
+   "zh": "手又要伸过去的时候，先换个地方待十分钟：倒杯水，或者给信得过的人发条消息。这十分钟里，什么都不用决定。",
+   "en": "When your hand starts to go out to it again, spend ten minutes somewhere else first: pour a glass of water, or message someone you trust. Nothing has to be decided in those ten minutes."
+  },
+  "support": {
+   "zh": "你想要一样东西的时候，力气大得惊人，也不怕别人说。把这股不肯罢休的劲放到一件你看重的事上，它能撑着你走很远。",
+   "en": "When you want something, your strength is remarkable and other people's remarks don't stop you. Put that refusal to quit behind something you value, and it can carry you a long way."
+  },
+  "hidden": {
+   "zh": "也许有几次你伸手，只是怕落在别人后面，和喜欢没什么关系。画里的火炬是倒着拿的，火焰朝下；你的力气，可能也有一部分用反了方向。",
+   "en": "Now and then you may be reaching for something only because you're afraid of falling behind, and liking has little to do with it. The torch in the card is held upside down, flame towards the ground, and some of your effort could be pointed the wrong way too."
+  },
+  "conscious": {
+   "zh": "想要什么，你一点也不糊涂：要那份刺激，要那样东西，要被放在第一位。你也知道它不便宜，值不值，心里正在一笔一笔地算。",
+   "en": "You're under no illusion about what you want: the thrill, the thing itself, to come first with someone. You know it isn't cheap, and you're working out, item by item, whether it's worth it."
+  },
+  "self": {
+   "zh": "你需要痛快，也需要有人不因此看低你。你常怪自己管不住自己，其实可能是平时绷得太紧，才总在同一个地方松开。",
+   "en": "You need pleasure, and you need someone who won't think less of you for it. You often blame yourself for lacking control, when perhaps you're wound so tight the rest of the time that you always come loose in the same place."
+  },
+  "other": {
+   "zh": "在你眼里，对方很有分量，一句话、一个脸色，你都很难不放在心上。跟这个人待在一起，你的心情好像常常由那边来定，这一点值得自己记下。",
+   "en": "In your eyes this person carries a lot of weight, and a single remark or look is hard for you to shrug off. When you're with them, your mood often seems to be set from their side, and that's worth noting for yourself."
+  },
+  "bond": {
+   "zh": "有股很强的拉力拴着你们，走远几步就会被扯一下。是喜欢，是习惯，还是怕少了对方不行，在你这里，眼下缠成了一团，不太好分。",
+   "en": "There's a strong pull tying the two of you, and a few steps away you feel the tug. Fondness, habit, the fear of not managing without each other: for you they're knotted together just now and hard to tell apart."
+  },
+  "environment": {
+   "zh": "周围有几样东西好像很懂你的口味，总在你最累的时候出现，一伸手就有。摆在近处的东西，拉力往往最大，这和你意志强不强没多大关系。",
+   "en": "A few things around you seem to know your tastes very well, turning up when you're most tired, an arm's length away. Whatever sits nearest usually pulls hardest, which has little to do with how strong your will is."
+  },
+  "hopes": {
+   "zh": "那样总牵着你走的东西，你盼着它哪天能松手，又怕它真松了手，日子会空出一大块。这两样都不丢人，常常还是同一个晚上想到的。",
+   "en": "Something keeps leading you about. You hope it might loosen its hold one day, and you fear that if it did, a large piece of your life would stand empty. There's no shame in either feeling; they often turn up on the same evening."
+  },
+  "option": {
+   "zh": "走这边，日子可能会过得很浓，心思大半都在那一样东西上。热闹的时候也许不觉得，静下来才想起，别的事已经搁了好一阵；门在哪一边，得自己记着。",
+   "en": "Here life might be intense, with most of your thoughts on that one thing. While it's lively you may not notice, and only in a quiet moment recall how long the rest has been waiting. You'd need to keep in mind where the door is."
+  },
+  "factor": {
+   "zh": "这个决定里，有多少是想得到，有多少是怕失去。两种心情都会让人伸手，东西到手之后的滋味却很不一样。",
+   "en": "Consider how much of this decision is wanting to have something and how much is fear of losing it. Both make a person reach out, but the thing feels quite different once it's in your hand."
+  },
+  "gain": {
+   "zh": "这条路可能让你头一回大方承认，自己想要的比嘴上说的多。承认了，有些东西也许就能摆到明处去谈，比如一句该得的夸奖，一次早该轮到你的机会。",
+   "en": "This path might let you admit openly, for the first time, that you want more than you've been saying. Once that's admitted, some things could be asked for in plain view, such as praise you've earned or a turn that's overdue."
+  },
+  "cost": {
+   "zh": "它可能要你拿自由来付，而且是分期的：这次一个晚上，下次一条原则。每一笔都不大，所以不容易察觉加起来有多少。",
+   "en": "It may ask to be paid in freedom, and by instalments: an evening this time, a principle the next. No single payment is large, so the total is easy to miss."
+  },
+  "common": {
+   "zh": "你们被同一类东西吸引：深夜的聊天，出格的计划，明知不该还是笑着一起做了的事。这种同谋的感觉很亲，也让人懒得喊停。",
+   "en": "You're drawn to the same sort of thing: late-night talk, outrageous plans, things you knew you shouldn't do and did together, laughing. Being partners in crime feels close, and it makes neither of you inclined to call a stop."
+  },
+  "conflict": {
+   "zh": "「真在乎就会答应」这种话，一出口就把人拴住了。答应了不痛快，不答应又像不够在乎，到头来，连那一声「好」听着也不像真心的。",
+   "en": "“If you really cared, you'd say yes” ties a person up the moment it's spoken. Agreeing feels bad, and refusing looks like not caring enough, so in the end even the yes doesn't sound as though it's meant."
+  },
+  "communication": {
+   "zh": "想要什么就直说想要，别拿「为你好」来包着。话里给人留一个能说「不」的空当，得到的答应才算数。",
+   "en": "If you want something, say that you want it, without wrapping it in “it's for your own good.” Leave people room to say no, and then their yes means something."
+  },
+  "body": {
+   "zh": "你的身体很懂享受，也很会讨价还价：再听一首，再看一集，再晚半小时。它要的都不过分，只是总挑该睡觉的时候来要。",
+   "en": "Your body knows how to enjoy itself, and how to bargain: one more song, one more episode, another half hour. None of it is unreasonable; it just always asks at bedtime."
+  },
+  "mind": {
+   "zh": "你正想着别的，那本看到一半的小说又插进来，替自己说几句好话：就一章，正到要紧处。由它在边上说，你手上的事也还能接着做。",
+   "en": "You're busy with something else when that half-read novel cuts in to plead its case: just one chapter, right at the good part. Let it chatter in the corner, and you can still get on with what's in your hands."
+  },
+  "spirit": {
+   "zh": "你喜欢一样东西就要喜欢到底，这份热烈让日子有滋味。偶尔也认一认，是你在守着这份热爱，还是它在看着你，不许你走开。",
+   "en": "When you love something you love it all the way, and that heat gives your days their flavour. Now and then, check whether you're the one keeping this passion, or whether it's keeping you and won't let you leave."
+  },
+  "persona": {
+   "zh": "你知道怎样让人多看两眼：半真半假的一句玩笑，恰到好处的一点停顿。明明像在提醒人小心，对面的人倒越坐越近。",
+   "en": "You know how to earn a second look: a joke that's half true, a pause held just long enough. It ought to sound like a warning, and yet people keep moving their chairs closer."
+  },
+  "shadow": {
+   "zh": "有些想要的东西，你觉得说出来不体面：想出风头，想占着，想被人羡慕。藏着的时候它们显得很大，其实多半只是普通人的胃口。",
+   "en": "There are wants you find undignified to mention: to show off, to possess, to be envied. Hidden away they look enormous, though most of them are simply the appetites of an ordinary person."
+  },
+  "whole": {
+   "zh": "画里那对弯角是戴在发箍上的，看着唬人，摘得下来。你那些不好意思的念头也差不多，可以认下来，不必当成全部的自己。",
+   "en": "The curved horns in the card are on a headband: alarming to look at, and quite removable. The thoughts you're ashamed of are much the same. You can own them without taking them for the whole of you."
+  },
+  "origin": {
+   "zh": "最早也许是有一样很吸引人的东西，亮在那里，让人没法当作没看见。往后的几步多半是朝着它去的，它给了劲头，也定了方向。",
+   "en": "It may have started with something very attractive, shining where it couldn't be ignored. Most of the steps since have probably been towards it, and it has supplied both the drive and the direction."
+  },
+  "disturbance": {
+   "zh": "可能是路过橱窗时多看的那一眼。回到住处，样样照旧，那样东西却像跟着你进了门，吃晚饭的时候还在想它。",
+   "en": "Perhaps it was one extra glance as you passed a shop window. Back where you live everything was as before, except that the thing seemed to have followed you in, and you were still thinking about it over supper."
+  },
+  "gravity": {
+   "zh": "拉着你的是渴望，又直接又沉。它很会挑时候，总在你累了、闲了、没人说话的时候加一把劲；认得出是这几个钟点，就能提前给自己安排点别的。",
+   "en": "What pulls you is desire, blunt and heavy. It picks its moments well, tugging harder when you're tired, idle or have no one to talk to. Know those hours when they come round, and you can arrange something else for yourself beforehand."
+  },
+  "resources": {
+   "zh": "钱和好东西对你有很实在的吸引力，手里有一点，心就安一点。它们像画里胸前那条金链，好看，也有分量，偶尔可以摘下来掂一掂。",
+   "en": "Money and fine things have a very real attraction for you, and having a little in hand settles your mind. They're like the gold chain in the card, handsome and heavy, worth taking off now and then to feel the weight."
+  },
+  "roots": {
+   "zh": "一个地方把人留住，有时靠暖和，有时靠走不开。你想到家的时候，可能两种滋味都有，想被人惦记，又想从里面把门锁上。",
+   "en": "A place can keep people by being warm, or by being hard to leave. When you think of home you may feel some of both, wanting to be fussed over and wanting to lock your door from the inside."
+  },
+  "joy": {
+   "zh": "你玩起来是真投入，做手工能忘了时间，喜欢上谁就满脑子都是。这样的尽兴很难得；到了该收的时候，由你自己说一声「散了」，快乐就还是你的。",
+   "en": "When you play, you really play: you lose track of time making things, and when you fall for someone they fill your head. Such abandon is rare, and it stays yours as long as you're the one who says “that's enough for now.”"
+  },
+  "daily": {
+   "zh": "几个小习惯牢牢占着你的一天：坐下先刷半小时，累了就点同一份外卖。它们各有来由，合在一起，倒像是它们在给你排日程。",
+   "en": "A few small habits have a firm hold on your day: half an hour of scrolling when you sit down, the same takeaway when you're tired. Each has its reasons, but together they seem to be writing your schedule."
+  },
+  "shared": {
+   "zh": "越亲近，越容易想要全部：全部的时间，全部的秘密。想要是一回事，给不给是另一回事；两个人各有一块不必交出来，靠近时也许更踏实。",
+   "en": "The closer people get, the easier it is to want everything: all the time, all the secrets. Wanting is one thing and being given is another. When each has a part that needn't be handed over, closeness may feel more secure."
+  },
+  "horizons": {
+   "zh": "画里石台上刻的那种唬人图案，你看了不躲，倒想查清楚它从哪里来，是谁先画的，又从什么时候起叫人害怕。越没人肯细说，你越坐得住。",
+   "en": "Faced with an alarming emblem like the one carved on the stone in the card, you don't look away; you want to know where it came from, who drew it first and when people began to fear it. The less anyone explains, the longer you'll read."
+  },
+  "calling": {
+   "zh": "你有野心，想被看见，也想要配得上的回报，这些不必遮掩。画里那座石台坐着气派，也硌人；值得想想的是，你要那个座位，还是要坐在那里能做的事。",
+   "en": "You're ambitious; you want to be seen and properly rewarded, and there's no need to hide it. The stone seat in the card looks grand and can't be comfortable. It's worth asking whether you want the seat or what you could do from it."
+  },
+  "community": {
+   "zh": "要是一屋子人都戴着小弯角来，你也许一下子就放松了，怪一点也不用解释。你喜欢有人陪着一起疯，也想留几样只有自己懂的趣味。",
+   "en": "If a whole room turned up in little headband horns, you might relax at once, with no need to explain your oddities. You love company in your wildness, and you'd also like to keep a few tastes that are yours alone."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "路过那家店没有进去，别人提起时没有接话，哪怕过后还惦记了一阵。松开常常就是这样，没有哪一天特别像个大日子。",
+   "en": "You pass the shop without going in, you let the subject drop when someone raises it, even if it stays on your mind for a while afterwards. Loosening is often like that, with no single day that looks like the big one."
+  },
+  "past": {
+   "zh": "往外走的那段日子，你也许学会了先说「不」，再慢慢看。这份谨慎可能一直留到了现在：遇到喜欢的东西，手会先往回缩一下，看清了再伸出去。",
+   "en": "In the days when you were making your way out, you may have learned to say no first and look later. That caution might still be with you: when you come across something you like, your hand draws back, and goes out again once you've had a good look."
+  },
+  "present": {
+   "zh": "你正处在半松不松的时候：旧习惯还会叫你，你有时答应，有时不答应。空出来的那点时间怎么用，还在摸索，手有点不知道往哪儿放。",
+   "en": "You're half loose and half held. The old habit still calls, and sometimes you answer and sometimes you don't. You're still working out what to do with the time that's come free, and your hands aren't sure where to go."
+  },
+  "future": {
+   "zh": "再走一段，那个老习惯在你日子里占的地方可能会小下去。中间也许还要反复，又犯了一两次，不等于前面的都不算。",
+   "en": "Further along, the old habit may come to take up less room in your life. There might be some back and forth on the way, and slipping once or twice wouldn't cancel the distance you've covered."
+  },
+  "obstacle": {
+   "zh": "东西放下了，力气还有不少花在防着它上头：见到旧招牌要绕路，听见熟悉的声响要分神。这份提防很有用，也很累人，别的事就排到了后面。",
+   "en": "You've put it down, yet much of your strength still goes into keeping watch: a detour round the old sign, a moment's distraction at a familiar sound. The watchfulness is useful, and it's tiring, so other things get pushed back."
+  },
+  "advice": {
+   "zh": "给那个总把你拉回去的旧习惯加一道门槛：卸载那个应用，拉黑那个号码，或者请朋友替你管着。多一道麻烦，手就慢一点；一个人挡不住的时候，就找人帮忙。",
+   "en": "Put one hurdle in front of the old habit that keeps drawing you back: uninstall the app, block the number, or ask a friend to keep an eye on it for you. A little inconvenience slows the hand; when it's too much to hold off alone, ask for help."
+  },
+  "support": {
+   "zh": "它的那几句说辞，你已经听熟了：就这一次，反正都这样了。它刚开口，你就知道下一句是什么，拒绝起来，也就没从前那么费劲。",
+   "en": "You know its lines by heart: just this once, it's too late now anyway. It has barely opened its mouth and you know what comes next, so turning it down takes less effort than it used to."
+  },
+  "hidden": {
+   "zh": "有些小安排也许还在给旧习惯留位子，比如到了某个钟点，总要找点事把手占住。松开这件事，可能还在你没留意的地方慢慢进行。",
+   "en": "Some of your small arrangements may still be keeping a seat for the old habit, such as always finding something to occupy your hands at a certain hour. The letting go could still be under way in places you haven't looked."
+  },
+  "conscious": {
+   "zh": "你想要的是自己说了算。哪些东西不能再让它们牵着走，你列得出来，也打算一样一样收回来，不求一夜之间办完。",
+   "en": "You want to be the one who decides. You could list the things that mustn't lead you around again, and you plan to take them back one by one, without expecting to finish overnight."
+  },
+  "self": {
+   "zh": "你对自己的看法，正一点点从那件事里搬出来，这感觉还有点新。你不想一被提起就只剩这一件，盼着有人也问问你别的。",
+   "en": "The way you see yourself is moving out of that one thing's shadow, bit by bit, and the feeling is still new. You don't want to be known only for it, and you hope people will ask about the rest of you too."
+  },
+  "other": {
+   "zh": "你觉得对方正从什么东西里往外挣，有时想靠着你，有时又要一个人待着。你看着，想帮，也会觉得累，这两种心情都算数。",
+   "en": "You sense that this person is working free of something, sometimes wanting to lean on you, sometimes needing to be alone. Watching, you'd like to help, and you also get tired; both feelings count."
+  },
+  "bond": {
+   "zh": "你感觉抓得很紧的那股劲好像松了些，查问少了，各自的时间多了。正好看看，没有拉扯的时候，你们之间还剩什么，你自己又自不自在。",
+   "en": "To you it seems the tight grip has eased a little: fewer questions about where you've been, more time apart. It's a chance to see what's left between you when nobody is pulling, and whether you yourself feel at ease."
+  },
+  "environment": {
+   "zh": "你想换个活法，身边的旧场合还在原处，熟人照样喊你「就这一回」。他们未必有坏心，只是还按从前的你来招呼你。",
+   "en": "You want to live differently, but the old haunts are still there and people still call out, “Just this once.” They may mean no harm; they're simply greeting the person you used to be."
+  },
+  "hopes": {
+   "zh": "时间怎么花，钱怎么用，都由自己来定，这样的日子你想了很久。真要轮到自己定，又有点发怵：从前那样习惯替你填满的空当，往后得自己安排。",
+   "en": "Deciding for yourself how your time and money are spent is something you've wanted for a long while. Actually having to decide is a bit daunting too: the gaps that old habit used to fill would now be yours to arrange."
+  },
+  "option": {
+   "zh": "少了一样习惯，晚上可能会显得特别长。有几晚也许难熬，要看好几次钟，不必一个人撑着；再往后，这些变长的时间，说不定会慢慢有了别的用处。",
+   "en": "With one habit gone, evenings may seem unusually long. Some could drag, with many glances at the clock, and you wouldn't have to sit through them alone; later on, those longer hours might slowly find other uses."
+  },
+  "factor": {
+   "zh": "做这个决定时，把中途可能动摇也算进去。值得放在心上的是，到了很累、很想回头的那个晚上，有谁、有什么能接住你。",
+   "en": "In making this decision, allow for the chance that you'll waver partway. What's worth keeping in mind is the evening when you're worn out and longing to turn back, and who or what could catch you then."
+  },
+  "gain": {
+   "zh": "你可能会拿回一些自己的晚上，自己的钱，还有说「不用了」时的平静。它们一开始也许不起眼，用着用着才觉出宽敞。",
+   "en": "You might get back some of your evenings, some of your money, and the calm of saying “no, thanks.” They may not look like much at first, and feel roomier the more you use them."
+  },
+  "cost": {
+   "zh": "离开一样熟悉的快乐，中间多半有段没滋没味的日子。一些只在那种场合见面的人，可能也会跟着淡掉，想来难免舍不得。",
+   "en": "Leaving a familiar pleasure usually means a flat stretch in between. People you only ever met in that setting may drift off too, and it's natural to miss them."
+  },
+  "common": {
+   "zh": "想改的小毛病，你们可能一人有一样，比如熬夜，比如乱买东西，也都见过对方破例。能笑着说一句「又来了」，再一起重新开头，是你们之间很结实的一部分。",
+   "en": "You may each have a small habit to change, staying up late, say, or impulse buying, and each have seen the other slip. Laughing, saying “here we go again” and starting over together is one of the sturdiest things between you."
+  },
+  "conflict": {
+   "zh": "摩擦常出在提醒上。一句「说好不碰了的」，说的人是担心，听的人觉得被盯着；话一赶话，就只剩下谁管谁了。",
+   "en": "Friction often comes from reminders. “You said you'd given that up” is meant as concern and heard as surveillance, and a few sentences later it's only about who gets to police whom."
+  },
+  "communication": {
+   "zh": "拒绝的时候，把「不能」换成「不想」试试，话会稳得多，也不用再编理由。对方要是接着劝，原样再说一遍就好。",
+   "en": "When you refuse, try “I don't want to” in place of “I can't.” It stands more firmly and needs no excuse. If the other person keeps coaxing, simply say it again in the same words."
+  },
+  "body": {
+   "zh": "你的身体在重新开口说话，困了、闷了、想动一动，各有各的声音。听得久了，这些差别也许会清楚起来；该歇就歇，该吃就吃。",
+   "en": "Your body is speaking up again, and sleepy, bored and restless each have a sound of their own. With practice the differences may become plainer; rest when it asks for rest, and eat when it asks for food."
+  },
+  "mind": {
+   "zh": "从前绕着一件事打转的脑子，近来偶尔会有空位了。你开始想些不相干的：换条路回去，学一道菜，找个地方坐坐。这样的念头比较轻，转起来不费劲。",
+   "en": "Your mind used to circle around one thing, and lately there's an empty seat in it now and then. You've started thinking about unrelated matters: another way home, a dish to learn, somewhere to sit for a while. Such thoughts are light and turn easily."
+  },
+  "spirit": {
+   "zh": "你也许曾把一样东西供得很高，比如别人的掌声，现在看它的眼光平了些。让你踏实的换成了更近的事：晒干的衣服，一顿自己做的饭。",
+   "en": "You may once have put something on a very high shelf, other people's applause, say, and now you look at it more levelly. What steadies you has moved closer: washing dried in the sun, a meal you cooked yourself."
+  },
+  "persona": {
+   "zh": "新的事情摆到面前，你会先问自己是真想要，还是习惯了伸手。多了这一问，你动身比从前慢一点，答应下来的也少一点。",
+   "en": "When something new is put in front of you, you ask whether you want it or are just used to reaching. That one question makes you slower to set off than before, and you agree to a little less."
+  },
+  "shadow": {
+   "zh": "走出来之后，你可能有点瞧不上还在里面的人。也许是怕他们让你想起，自己也在那里待过；那时的你，其实已经在尽力了。",
+   "en": "Having got out, you may look down a little on those still inside. Perhaps you're afraid they'll remind you that you were there once too; and the person you were then was already doing what they could."
+  },
+  "whole": {
+   "zh": "松开一样东西以后，你还是那个喜欢起来不管不顾的人，只是这股劲如今由你来挑地方用。它本来就是你最热闹的一部分。",
+   "en": "Having let go of one thing, you're still someone who loves without holding back. The difference is that you now choose where it goes. It was always the liveliest part of you."
+  },
+  "origin": {
+   "zh": "事情大概始于你不想再被拴着的那一刻。它不算响亮，可能只是一次没去赴的约，后来的改变都踩在那一小块地上。",
+   "en": "It probably goes back to the moment you no longer wanted to be tied. It made little noise, perhaps only an invitation you didn't take up, and every change since has stood on that small patch of ground."
+  },
+  "disturbance": {
+   "zh": "可能是某个晚上，你忙着修一样东西，回头才发现，那个天天要玩的消遣一整晚没想起来。从前觉得少不了，一下子没那么理所当然了。",
+   "en": "Perhaps one evening you were busy mending something and realised you hadn't once thought of the game you play every night. What had seemed indispensable was no longer quite a matter of course."
+  },
+  "gravity": {
+   "zh": "前面的日子在拉你，它不出声，也不催。吸引你的也许很平常：醒来先伸个懒腰，不急着去看什么，出门往左往右都行。",
+   "en": "The days ahead are drawing you, without a sound and without hurrying you. What attracts you may be quite ordinary: a long stretch on waking with nothing you must check, and being free to turn left or right at the door."
+  },
+  "resources": {
+   "zh": "从前一时兴起就花出去的钱，现在也许有一部分留了下来。数目未必大，你一时还不知道该拿它做什么，只是多看了几眼，觉得有点新鲜。",
+   "en": "Some of the money that used to go on a whim may now be staying with you. It needn't be much; you don't quite know yet what to do with it, and you look at it now and then just for the novelty."
+  },
+  "roots": {
+   "zh": "家也可以重新约定：哪条老规矩到你这里就停，哪扇门可以关上。你想要一个来去自由的地方，走开的时候不用编理由。",
+   "en": "Home can have its terms rewritten: which old rule stops with you, which door may be closed. You want a place you can come and go from freely, without inventing a reason when you leave."
+  },
+  "joy": {
+   "zh": "玩得不带愧疚，对你是件新鲜事。披上深红斗篷闹一个晚上，闹够了叠好放回柜子，快乐不必非得大到收不住。",
+   "en": "Having fun without guilt is a novelty for you. Put on a crimson cape and be outrageous for an evening, then fold it away when you've had enough. Pleasure doesn't have to be so big that it runs away with you."
+  },
+  "daily": {
+   "zh": "日程松出了一块，哪几点归工作，哪几点归自己，可以重新排。排得宽一点，别把好不容易空出来的地方，又变成一副新的锁。",
+   "en": "Your schedule has some slack in it, and you can rearrange which hours belong to work and which to you. Leave the margins wide, so that the space you've worked to clear doesn't turn into a new kind of lock."
+  },
+  "shared": {
+   "zh": "你们共有的东西里，有的是绑着，有的是连着，现在正好拆开来看。说不清的人情，欠来欠去的账，理顺一样，亲近就少靠一分亏欠。",
+   "en": "Among the things you share, some bind and some connect, and this is a good time to pull them apart. With each vague favour or running debt you sort out, closeness depends a little less on owing."
+  },
+  "horizons": {
+   "zh": "你开始怀疑一些从前不敢碰的大道理，想知道它凭什么管着你。换一座城市，同一件事也许就有另一套规矩，人们照样吃饭逛街，你很想去看看。",
+   "en": "You've begun to doubt certain grand principles you never dared touch, and to ask what gives them authority over you. In another city the same thing may go by quite different rules, and people still shop and have dinner; you'd like to go and see."
+  },
+  "calling": {
+   "zh": "你不太愿意再为一个好听的头衔，把自己押在那里了。想成为什么样的人，正由你重新写，少一点证明给谁看，多一点自己乐意。",
+   "en": "You're less willing now to pawn yourself for an impressive title. You're rewriting who you'd like to become, with less in it to prove to anyone and more that you're simply glad to do."
+  },
+  "community": {
+   "zh": "有些圈子里，你不跟着一起喝、一起玩，就像扫了大家的兴，你也许有点累了。你向往的朋友，是听你说「我喝茶就行」，便顺手把茶壶推过来的那种。",
+   "en": "You may be a little tired of circles where not joining in seems to spoil everyone's fun. The friends you'd like are the kind who hear “just tea for me” and simply slide the teapot over."
+  }
+ }
+}

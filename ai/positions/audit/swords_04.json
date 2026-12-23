@@ -1,0 +1,255 @@
+{
+ "card": "swords_04",
+ "read": 76,
+ "verdict": "画面引用全部对得上，逆位没有写成画变了，预测和对方口吻守得住，没有高级别问题。主要毛病是两个方向各被一个母题占满（正位「没人打扰的安静屋子」、逆位「坐下了还在回消息」），另有几处替用户写实了往事和近况。",
+ "issues": [
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也愿意让彼此回自己屋里待一会儿",
+   "why": "正位有十来段落在「退到没人说话的安静处」：past 少见人少说话、obstacle 消息不回、self 没人来找、other 关进石头屋子、hopes 没人来找、spirit 没有人说话、gravity 关上门没人说话的屋子、roots 能关上的门、common 回自己屋里、conflict 独自待着、persona 话少、community 安心缺席。其中门和屋子反复出现 8 段，超过同一层意思八段的上限。",
+   "fix": "留五六段，其余改用这张牌别的几层：仗已打完、收兵养力气、节奏放慢、过度停滞。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你就会想起还有一封信没回",
+   "why": "逆位约二十段都是「停不下来、还在忙」，而且例子也重：message 手还在回消息、body 拇指还在滑屏幕、mind 明天要回的话、gravity 还有一封信没回、environment 深夜往群里发文件、daily 键盘旁吃午饭、roots 床头充着电脑。「歇够了重新出发」和「冷静太久变冷漠」两层明显偏少。",
+   "fix": "「人停了手没停」留两三段，其余挪给「歇够了想出门」和「安静久了生分」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "他们做的，正是你不准自己做的事",
+   "why": "和 rev.self「你觉得自己是不能停的……准许自己把事情做到七分就收工」是同一个意思：不准自己休息。遮住位置名，自我和阴影分不开，英文也同是 permission / allow yourself。",
+   "fix": "self 保留「不准自己停」，shadow 换另一面，例如用忙来避开人，或靠忙显得重要。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一个说只是需要空间",
+   "why": "和 up.conflict「一个累了就想独自待着……后一个觉得吃了闭门羹，两边需要的时间对不上」是同一场冲突：一方要独处，一方被晾着，争的都是时间。正逆位分不开。",
+   "fix": "逆位换成别的摩擦，例如一方歇够了想动、另一方还没缓过来，或谁都不肯先说累。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那时日子安静、规律，外面的声音传不太进来",
+   "why": "起源讲的是用户的过去，整段全是断言（「待惯了」「也在那儿成形」），没有一处「也许」，等于替用户编了一段来历。",
+   "fix": "加余地，并写成垫在底下的状态，少写当时的生活细节。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "群里的热闹你最近看得多、说得少",
+   "why": "写作说明要求 community 按猜测写，这里把用户在朋友群里的近况写成事实。",
+   "fix": "前半句加「也许」或改成条件说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你退到安静处有一阵子了",
+   "why": "同上：断言用户已经离群一段时间，还「最近开始想念」，没有余地。",
+   "fix": "加「也许」「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "是两个人慢慢磨出来的规矩",
+   "why": "断言两个人的往事和对方的意愿（「也愿意让彼此」），没有「也许」；和用户实际关系不符时会很突兀。",
+   "fix": "写成「你们也许都……」，去掉磨合经过。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "若是已经躺了好些天，它想要的也可能是出门走走",
+   "why": "正在生病或陪护的人读到，像在说躺着的人其实该出门了，也替身体下了判断。",
+   "fix": "去掉「躺了好些天」，改成歇得久了、手脚有点发僵这类不沾病的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "歇着的时候，本事也没有离开你",
+   "why": "和 up.self「本事都还在，只是暂时不想上场」是同一句话。「能打的你和想躺下的你」也正是写作说明点名别扎堆的句式。",
+   "fix": "whole 换掉「本事还在」这层，并换句式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "等脑子清爽了再谈",
+   "why": "「先静一静再谈会更好」一共说了四次：support、bond「留出一点空，话也许更好说」、common「静过了再回到桌边」、communication「先歇一晚，明早接着聊」。",
+   "fix": "留 communication 一处，support 写收兵本身的用处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许就从这里活动开",
+   "why": "和 rev.option「手脚终于活动开了」用词、意思都一样，决策类位置紧挨着读会撞。",
+   "fix": "其中一处换说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "底下也许还有一场早就打完的仗，心里有一处一直没撤下来",
+   "why": "「还有一场早就打完的仗」自相矛盾，「没撤下来」又没有主语（谁没撤），要读两遍；英文 still be manning a post 是清楚的，中文没交代出来。",
+   "fix": "直说仗早就打完了，心里也许还有一处在守着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "没发觉眼下并没有什么非办不可",
+   "why": "「没有什么非办不可」缺宾语，加上「没发觉」是双重否定，读着绊。",
+   "fix": "改成「眼下其实没有非办不可的事」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "都合身体的意",
+   "why": "搭配生硬，通常说「合心意」，没有「合身体的意」。",
+   "fix": "换成「身体都会喜欢」一类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "small stops like these hold the day up",
+   "why": "hold up 紧跟 stops，会先读成「耽误这一天」，和中文「一天靠这几处停顿撑着」正相反。",
+   "fix": "改用 keep the day going / carry you through the day。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "手机关了半天，再打开时一条消息也没有",
+   "why": "把没人来找写成已经发生的事，独居或刚失去亲近的人读来偏刺，也是在替用户编经历。",
+   "fix": "改成想过、怕过的假设。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你连歇着的时候都在想事情",
+   "why": "同属逆位「停不下来」这个撑满的母题，又是对过去的断言。",
+   "fix": "改写「退得太久、重新见人有点生疏」一层，并留余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都不太会歇着",
+   "why": "把两个人的相处习惯写成既成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "原本说好各自静一静",
+   "why": "「说好」是没交代过的前提，等于编了一次约定。",
+   "fix": "改成「原本只想」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意自己是从哪一刻开始觉得累的",
+   "why": "启示一律以「留意」开头，见 common_swords_04.md 第 4 条；逆位同。",
+   "fix": "正逆位都换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一个计划暂停了，也许是你自己冒出",
+   "why": "扰动「也许是……也许是……」骨架，见 common_swords_04.md 第 2 条；逆位同。",
+   "fix": "正逆位都改成一个情形。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "催你上路的声音和拉你躺下的声音，都是你的",
+   "why": "自性「X 和 Y 都是你的」骨架，见 common_swords_04.md 第 1 条。",
+   "fix": "从具体的日子写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "后来的吃力，也许有一部分是从那儿带来的",
+   "why": "起源收在「后来的……从那里来」，见 common_swords_04.md 第 3 条。",
+   "fix": "写垫在底下的那份心气，不推后果。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

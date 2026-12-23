@@ -1,0 +1,103 @@
+{
+ "card": "major_04",
+ "issues": [
+  {
+   "at": "rev.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许两边争的都是一点自主，只是一个用命令来争，一个用不吭声来争。",
+   "why": "被伴侣或家人控制过的人，会读成「他命令你也只是想要一点自主，你们一样」。",
+   "zh": "一个人越催，另一个人越拖；拖得越久，催得越凶。不吭声的那个也许很在意，只是觉得说了不算数，才拿拖延给自己留一点余地。",
+   "en": "The more one pushes, the more the other stalls, and the longer the stalling, the harder the push. The silent one may care a great deal, and stall only to keep a little room when speaking up doesn't seem to count.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "它替你挡了不少风雨，也给你划了线",
+   "why": "还住在强势、管控的家里的人，会读成「管你是为你好，你该领情」。",
+   "zh": "你待的地方讲规矩、看层级，什么事都有流程要走。它也许替你省了些麻烦，也给你划了线；哪些线护着你，哪些只是拦着你，可以分开来看。",
+   "en": "You're somewhere that runs on rules and rank, with a procedure for everything. It may spare you some trouble, and it also draws lines around you; which of them protect you and which only hold you back can be looked at separately.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你很清楚被人管得太紧是什么滋味，所以轮到你定规矩时，知道哪里该给人留口气。",
+   "why": "把被管控的经历写成事实；真有过的人，还会读成「那段苦让你学到了东西」。",
+   "zh": "一套规矩紧在哪里、松在哪里，你看得出来，轮到你来定时，知道哪里该给人留口气。有这份分寸，一套散了的安排也能重新有人愿意照做。",
+   "en": "You can see where a set of rules is too tight and where it's too slack, so when you set the terms you can tell where people need room to breathe. That sense of proportion can make even a collapsed arrangement worth following again.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "它也确实顶得住。",
+   "why": "重病的人读到「你的身体确实顶得住」，和处境相反。",
+   "zh": "你想把身体管得像一支队伍，几点开饭、几点熄灯都有章程。只是队伍不会自己喊累，要等你回头清点，才发现大家都坐下了。",
+   "en": "You'd like to run your body like a troop, with set hours for meals and lights out. But troops don't complain of being tired; you find out when you turn to count them and they're all sitting down.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.option",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "Whether you can stay might depend on … how much you're willing to let go",
+   "why": "英文 stay 和 let go 连着用，情绪很低的人会往坏处读；中文「待不待得住」也像在考被伤害的人能忍多少。",
+   "zh": "早上说好的，到晚上可能就不算数了，凡事现定现改。合不合你的性子，也许要看你受得了多少乱，又肯放开多少手。",
+   "en": "What's agreed in the morning may no longer hold by evening, with everything decided and changed on the spot. Whether it suits you might depend on how much disorder you can stand and how far you're willing to loosen your grip.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "自己多改的：「待不待得住」换成「合不合性子」，英文去掉 stay、let go。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "和 major_07 的撞句不影响这张牌的意思，不伤人"
+  },
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "盼人没大没小地喊外号，温和，可留"
+  },
+  {
+   "at": "rev.other",
+   "ok": true,
+   "note": "长官和空椅子两种印象用「弄不清」接住了，读得通"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "末句「你脚下的地方还在」是安抚，稍虚但不误导"
+  },
+  {
+   "at": "up.disturbance",
+   "ok": true,
+   "note": "钥匙和传话是日常小事，有「可能」，不像在说真实经历"
+  },
+  {
+   "at": "rev.advice",
+   "ok": true,
+   "note": "交出一件小事，不针对陪护，可留"
+  },
+  {
+   "at": "up.persona",
+   "ok": true,
+   "note": "只写这副样子的用处和代价，和 shadow 没撞"
+  }
+ ]
+}

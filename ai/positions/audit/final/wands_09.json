@@ -1,0 +1,383 @@
+{
+ "card": "wands_09",
+ "issues": [
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "终点可能比感觉上近",
+   "why": "重病的人或陪护临终家人的人，在「未来」位读到「终点可能比感觉上近 / The end may be closer than it feels」，会读成死期将近；有轻生念头的人也会往那边读。",
+   "zh": "能坐下来歇的地方可能比感觉上近，也可能还要再拐一个弯。越到后面，撑住你的也许越是些小东西：一顿热饭，一个问你「到哪儿了」的人。",
+   "en": "A place to sit down and rest may be nearer than it feels, or there might be one more bend before it. The further you go, the more you could be carried by small things: a hot meal, someone asking how far you've got.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "Something long and drawn-out seems to be in its later stages",
+   "why": "英文 later stages 是病情晚期的说法，接着又是 How much remains is hard to say；中文「走到了后段」「还剩多少路不好说」也一样。重病的人和陪护者会读成剩下的日子。",
+   "zh": "一件事拖了很久，你靠着一点余力撑着，像画里那样把重量交给身前的木杖。后面还有多少要做不好说，已经做过的那些，是实实在在的。",
+   "en": "Something has dragged on for a long while, and you're getting by on what strength you have, with your weight on the staff like the figure in the card. How much is left to do is hard to say; what you've already done is real.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你先前守下来的东西都还在",
+   "why": "刚失去亲人、失业或刚分手的人，守着的恰恰没守住，读到「都还在」是假话，也戳伤口。",
+   "zh": "像画里那排立在身后的权杖，你先前撑过的那些日子，也能在背后给你一点依靠。往前这一程哪里容易出事，你心里大致有数，不用从头摸索。",
+   "en": "Like the row of staffs standing behind the figure, the days you've already come through can give you something at your back. You know roughly where trouble tends to come on the stretch ahead, and you needn't work it out from scratch.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "谁都等着收尾",
+   "why": "陪护临终家人的人会读成「大家都在等这件事结束」，英文 everyone is waiting for it to be over 更直白。",
+   "zh": "身边的人看你一直撑得住，就把最后几桩难办的也留给了你。气氛偏紧，各人都顾着手上的事，没几个人问你是怎么撑过来的。",
+   "en": "The people around you see that you always manage, so the last few awkward jobs have been left to you too. The mood is tense, everyone has their own hands full, and few ask how you've kept going.",
+   "resolution": "fixed",
+   "note": "采用改稿，另去掉「最后几桩」，陪护者仍会往临终上读。"
+  },
+  {
+   "at": "up.communication",
+   "lang": "en",
+   "q": 2,
+   "severity": "中",
+   "quote": "When you can't go on, “let's stop here for now” is better than forcing your way to the end.",
+   "why": "can't go on 是「活不下去」的常用说法，后面接 stop here 和 forcing your way to the end，情绪低落的人会读成放弃生命。中文有「谈完」管着，只顺手把「撑不住」改明确。",
+   "zh": "先承认累，再谈事情，旁人就不会把你的短句听成生气。谈不动的时候，说一声「先到这儿」，比硬着头皮谈完要好。",
+   "en": "Admit you're tired before you get to the subject, and people won't mistake your short sentences for anger. When you're too tired to talk any more, “let's leave it here for now” is better than forcing your way through the conversation.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "其中大半早就处理过了，只是你还没舍得把它们划掉",
+   "why": "等检查结果或欠债的人，睡前反复想的事并没有处理掉。这句把猜测写成事实，读起来是「没那么严重，是你自己放不下」。",
+   "zh": "你心里有一张单子，列着所有可能出错的地方，睡前还要再点一遍。里面也许有几样已经处理过了，先划掉它们，剩下的就不必每晚都从头点起。",
+   "en": "You keep a mental list of everything that could go wrong and count through it again before sleep. A few items may have been dealt with already; cross those off, and you needn't start from the top every night.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "en",
+   "q": 2,
+   "severity": "中",
+   "quote": "you want to see for yourself what it's like on the far side of this stretch",
+   "why": "the far side 接近「彼岸、那一边」，又写成被好奇心拉过去，有轻生念头的人会读错；陪护临终家人的人读中文「走完这一段究竟是什么样子，你想亲眼看看」也刺人。",
+   "zh": "拉着你往前的也许有一点好奇：拐过前面那个弯是什么样子，你想亲眼看看。另一股力气来自责任，你总觉得还有人指望着你。",
+   "en": "Part of what draws you on may be curiosity: you want to see for yourself what's round the next bend. The other pull is duty, a feeling that somebody is still counting on you.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「拐弯」和 up.future 撞，换了说法；责任一句补「可能」。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "多存一点，多备一份",
+   "why": "欠债、手头紧的人没有多存一点的余地，写成你的习惯就不是在说他。",
+   "zh": "你习惯留一手，东西不多也要匀出一份来备着。你手上最宝贵、又最少去清点的，是剩下的那点精神。",
+   "en": "You like to keep something in reserve, setting a little aside even when there isn't much. The most precious thing you have, and the one you count least often, is whatever stamina remains.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "和人挨得近了，它可能会一点点改",
+   "why": "被同住的人伤害过、现在仍不安全的人，会读成「住在一起久了就不怕了」。补上警觉有来由、对方信得过这两个前提。",
+   "zh": "你也许还留着一份警觉，听见动静就先站起来，它自有来由。和信得过的人挨得近了，它可能会一点点改：先认出是谁的脚步声，再决定要不要起身。",
+   "en": "You may still keep an old watchfulness, not without reason, and be on your feet at the first noise. Living close to someone you trust could change it bit by bit: first you recognise whose footsteps they are, then you decide whether to get up.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "感情是结实的",
+   "why": "刚被欺骗、正闹离婚或在受伤害的人抽到，「感情是结实的」是替用户下的判断。去掉这半句，牌义不丢。",
+   "zh": "从你这边看，两个人好像都有点乏了。眼下各站各的岗，少了一点并排坐下、什么也不防的时候。",
+   "en": "From where you are, you both seem a little weary. Each of you is standing at your own post just now, and there's not much time spent sitting side by side with nothing to guard against.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "你想停一停，关上门好好睡一天，日子都挑好了",
+   "why": "「想停、关上门睡、日子都挑好了、只等有人接手」，连起来和轻生计划的样子重合，英文 You want to stop, shut the door ... you've even picked the day 尤其明显。",
+   "zh": "你想给自己放一天假，关掉闹钟睡到自然醒，连早饭吃什么都想好了。手上这件还没找到人接，所以那一天先用铅笔写着。",
+   "en": "You want a day off, with no alarm and a long lie-in, and you've even decided what to have for breakfast. Nobody has been found yet to take over what you're holding, so for now it's written in pencil.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "想停的念头本身就够了",
+   "why": "有轻生念头的人读到 Wanting to stop is reason enough 会当成许可；前半句「等着出点差错，好有个理由停下来」，陪护重病家人的人会读成自己在盼着出事。",
+   "zh": "也许有一部分的你在等一个说得过去的理由，才准自己歇一歇。累了就可以歇，用不着先撑坏了什么，才算有资格。",
+   "en": "Part of you may be waiting for a respectable excuse before you let yourself have a rest. Being tired is reason enough to take one, and nothing has to break first to earn you the right.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "你防着的，也许和眼前这个人、这件事都没有关系",
+   "why": "正被伴侣或家人伤害、欺骗的人，会读成「是你多心，对方没问题」，等于劝人不要信自己的警觉。",
+   "zh": "你防着的，可能不全是眼前的事。也许有一部分是一次旧的失望，换了件外套走过来；另一部分，说不定是你真的看出了什么。",
+   "en": "What you're guarding against may not all be in front of you. Part of it could be an old disappointment that has turned up in a different coat, and part of it may be that you've noticed something real.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "旧账有它的用处，只是算不得新的证据",
+   "why": "被骗过、被打过，正在想要不要回头的人，会读成「以前的事不算数，再给一次机会」，还偏向了一边。",
+   "zh": "你现在的顾虑，有几成来自眼前，有几成来自上一次，值得分开来称一称。旧账也算数，它记着什么样的事伤过你；再看眼前这一份，有没有同样的苗头。",
+   "en": "It's worth weighing separately how much of your hesitation comes from what's in front of you and how much from last time. The old account still counts, since it records what hurt you; then see whether anything here looks the same.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "累的正是这份提防",
+   "why": "受过伴侣伤害的人会读成「问题出在你太防备」。补一句提防有来由。",
+   "zh": "你心里那道栅栏也许还立着，有人走近一步，你会先看看来意。它大概有它的来由，守着也确实累人：哪怕有人在旁边，你也很少真的靠上去歇一会儿。",
+   "en": "That fence of yours may still be up, and when someone comes a step closer you look for the reason first. It's probably there for a cause, and guarding it is tiring all the same: even with a person beside you, you seldom lean over and rest.",
+   "resolution": "fixed",
+   "note": "中文照用；英文 reason / for a cause 重复又别扭，改顺。"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "能走到跟前来陪你的，也就是能碰疼你的，这两样分不开",
+   "why": "被家人或伴侣伤害过的人，会读成「亲近的人伤你是难免的」。",
+   "zh": "有人朝你走近，你会一边高兴，一边数着步子，随时准备退后。你盼着有人走到跟前来陪你，也怕离得这么近，那些怕疼的地方就露在外面了。",
+   "en": "When someone comes closer you're glad, and you count their steps, ready to back away. You'd like a person near enough to keep you company, and you fear that at such a distance your sore places would be out in the open.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "很多时候，第二遍里就没有那根刺了",
+   "why": "常被言语伤害的人，会读成「话没问题，是你听歪了」。改成两种可能都留着。",
+   "zh": "带着戒心去听，好话有时也会变味。碰到让你刺了一下的句子，先请人再说一遍：也许是听岔了，也许那根刺真的在，听清了再决定怎么答。",
+   "en": "With your guard up, even kind words can turn sour. When a sentence stings, ask the person to say it once more: you may have misheard, or the sting may really be there, and once you're sure you can decide how to answer.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "第二天早上再数一数，真正出了岔子的有几样",
+   "why": "陪护病人的人没法「什么都不守」，真出了岔子就是事故，还要自己来数。范围收到能等的事上。",
+   "zh": "挑一个晚上，把能等的都放一放：没回的就让它没回，没做完的就让它没做完。第二天早上再看，大多还在原处等着你。",
+   "en": "Pick one evening and put off whatever can wait: let the unanswered stay unanswered and the unfinished stay unfinished. In the morning, see how much of it has simply stayed where you left it.",
+   "resolution": "fixed",
+   "note": "成立。改稿末句「在原处等着你」像又一堆活压过来，改成放一晚也没坏。"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "如今再说给自己听，已经不太灵了",
+   "why": "正靠「撑一下就过去了」撑着的人，读到的是这句话已经没用，后面什么也没接上。留个出口。",
+   "zh": "打底的也许是一句「撑一下就过去了」。这句话本来只够用几天，你靠着它走了很远，如今光说给自己听也许不够了，可以找个人听你说说。",
+   "en": "Underneath it all there may be a phrase: “just hold on, it'll pass.” It was only meant to last a few days, and you've come a long way on it. Saying it to yourself may no longer be enough, and you could let someone else hear how it's been.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "这个念头来过几次，你还没有答应它",
+   "why": "接在「力气快见底」后面，「念头来过几次，还没答应」单看像在说轻生的念头，英文 haven't said yes to it yet 还带着迟早会答应的意思。写明是想歇一歇。",
+   "zh": "你还站在岗位上，力气已经快见底了，心里也开始想，这身防备是不是可以放一放。想歇一歇的念头来过几次，都被你推开了。",
+   "en": "You're still at your post with your strength nearly gone, and you've begun to wonder whether this guard could come down for a bit. The wish for a rest has come by several times, and you've waved it away.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "其实多半是累在说话",
+   "why": "身体不舒服的人，会把怕光、怕烫都归成「只是累」而不去看。去掉「其实多半」。",
+   "zh": "累积得久了，人会变得容易被小事惹着：水太烫，灯太亮，椅子太硬，样样都像在作对。这可能是累在说话，也可能是身体在请你多留意它一下。",
+   "en": "When tiredness has piled up, small things get to you: the water's too hot, the light too bright, the chair too hard, all of it against you. It may be the tiredness talking, or your body asking you to pay it some attention.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "那人也许就在隔壁坐着",
+   "why": "独居、没有伴的人没有「隔壁那人」，读到会空一下。",
+   "zh": "嘴上说着不用陪，你也许并不讨厌有人待在不远处，各做各的事。戒备放下来往往没有声音，可能只是某个下午，你在别人旁边打起了瞌睡。",
+   "en": "You say you don't need company, though you might not mind someone being nearby, each of you busy with your own things. A guard comes down without a sound; perhaps one afternoon you just doze off beside someone.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你一直是那个不请假的人",
+   "why": "失业或正病休的人读到是反的。加「可能」。",
+   "zh": "你可能一直是那个不肯歇的人，名声和疲惫长在了一起，拆不开。想成为什么样的人，这道题值得在睡饱之后重新答一次。",
+   "en": "You may always have been the one who won't take a break, and your reputation and your tiredness have grown into each other. Who you want to be is a question worth answering again after a proper night's sleep.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.cost",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "最后这一程",
+   "why": "和 up.future 同类：中文「送最后一程」就是送终，陪护临终家人的人会直接对上。",
+   "zh": "往前这一程，你可能要拿睡眠、周末和好脾气去换。还有一样不太显眼：防备久了，别人递来的好意，也许要隔着一层才摸得到。",
+   "en": "You may pay for the stretch ahead with sleep, weekends and good temper. There's a less obvious price too: after long guardedness, other people's kindness might only reach you through a layer of something.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "只求最后这一段不出岔子",
+   "why": "同类：病人和陪护者会把「最后这一段」读成剩下的日子。",
+   "zh": "你心里只有一句话：都走到这里了，要把它做完。你不求漂亮，只求后面不出岔子，对得起前面花掉的工夫。",
+   "en": "You have just one sentence in mind: having come this far, you'll see it done. It needn't be handsome, as long as nothing slips from here on and the work already spent isn't wasted.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "日子像进了最后冲刺",
+   "why": "同类：重病的人读「日子进了最后」会往剩下的时间上想。",
+   "zh": "日子过得像一场冲刺，闹钟、清单、没收完的尾巴排成一排。你每天都还能再挤出一点，这个本事好用，也最容易被你自己用过头。",
+   "en": "Your days go by like a sprint, with alarms, lists and loose ends lined up in a row. You can always squeeze out a little more, a handy talent and one you're quite likely to overuse.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "up.common",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "这份交情，比说过的好听话更经得起用",
+   "why": "和 up.bond「感情是结实的」同类：刚被欺骗或正闹离婚的人，这是替用户下判断。只留「彼此了解」。",
+   "zh": "你们大概一起熬过几段不轻松的日子，有些事不用从头解释。彼此吃力时是什么样子，两个人都见过，这份了解不靠好听话也立得住。",
+   "en": "You've probably got through a few hard stretches together, and some things need no explaining from the beginning. Each of you has seen the other struggle, and what you learned from that stands without any nice words to prop it up.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "路过十件好事，眼睛只盯着一件可疑的",
+   "why": "和 rev.hidden 同类：正被欺骗或在等结果的人，会读成「是你疑心重，才走不远」。",
+   "zh": "最坏的那种可能，也许一直在吸着你：路过十件好事，眼睛还是先去找可疑的那一件。这样心里比较有准备，只是那十件好事长什么样，回头常常说不上来。",
+   "en": "The worst possibility may keep drawing you in: you pass ten good things, and your eyes still go first to the one that looks suspicious. It feels like being prepared, though afterwards you can seldom say what the ten good things were like.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "「也许是一句答应过的话，对别人，或者对自己」，留了余地，没有编具体往事。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "现在是「大概一起熬过几段」，不再断言。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "和 rev.obstacle 已分开：正位是不会停还怪自己，逆位是累得判断不准、把帮忙推走。"
+  },
+  {
+   "at": "rev.body",
+   "ok": false,
+   "note": "已不像建议，但「其实多半是累在说话」会让身体不舒服的人不当回事，见 issues（低）。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": false,
+   "note": "「等着出差错」「想停的念头本身就够了」仍偏重，且会被读成轻生，见 issues（高）。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "「谁更累」成了比赛，两边都没归罪。"
+  },
+  {
+   "at": "up.advice",
+   "ok": true,
+   "note": "交给人守两个钟头，具体、做得到。"
+  }
+ ]
+}

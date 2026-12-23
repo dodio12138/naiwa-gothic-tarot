@@ -1,0 +1,185 @@
+{
+ "card": "wands_05",
+ "issues": [
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "可在你心里，这个人也不算难相处，像画里围成一圈的那几位，抵得用力，没有谁被打到。",
+   "why": "正被伴侣或家人动手、恐吓的人读到「也不算难相处」「没有谁被打到」，等于替对方开脱、说没那么严重；英文 nobody is struck 更直接",
+   "zh": "你看到的对方句句不让，随时摆着架势，像画里围成一圈的那几位，脚下扎得很稳。那份力气是冲着事情，还是冲着你，在你眼里有时不太分得清。",
+   "en": "You see someone who never yields a point and is always in stance, feet planted like the figures in the card. Whether all that force is meant for the matter or for you isn't always clear from where you stand.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "有时笑不出来，差别也许只在当天累不累",
+   "why": "常被吵架伤到的人，会读成「你笑不出来只是因为累」，把问题说没了",
+   "zh": "拌嘴在你们之间大概不稀奇，一件小事也能来回好几句。有时吵到一半自己先笑了，有时笑不出来，笑不出来的那几回，也许才是真有事要谈。",
+   "en": "Bickering is probably nothing unusual between you; even a trifle can go back and forth a few times. Sometimes you end up laughing halfway through and sometimes you can't, and the times you can't may be the ones with something real to discuss.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "有人隔着房间喊话，桌上什么都拿来辩，只要吵完了门还是开着的",
+   "why": "在吼声里长大的人，会读成家里大声吵也没关系；缺一句「不用怕」",
+   "zh": "能让你安心的家，不一定安静。可以有人抢遥控器，桌上什么都拿来辩，只要谁开口都不用害怕，吵完了门还是开着的。",
+   "en": "A home that settles you doesn't have to be quiet. People can fight over the remote and debate anything at the table, as long as nobody is afraid to speak and the door is still open afterwards.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你的本钱是精力和主意，两样都不缺",
+   "why": "重病或长期陪护的人最缺的就是精力，「不缺」说得太实",
+   "zh": "你的本钱是主意和肯较真的劲，只是散在好几处互相抢地方。钱和时间也一样，几件事都伸着手，哪件都没给够。",
+   "en": "Your capital is ideas and a readiness to take things seriously, only they're scattered and jostling for room. Money and time are the same: several things hold out their hands, and none gets enough.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "会上的意见也合不拢。忙得热火朝天，下班前一数",
+   "why": "默认在上班、要开会；没有工作的人会觉得隔着一层",
+   "zh": "一天里总有几件事撞在一起，这边刚起头，那边又来催，次序怎么排都有人不满意。忙得热火朝天，收工时一数，做完的没有想象中多。",
+   "en": "Things keep colliding in your day: you've just begun one when another starts calling, and no order seems to please everyone. It's all very lively, but counted up at the end, less got finished than you'd thought.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "对面大概早就散场了，你还在原地摆着架势。",
+   "why": "每日一签最常见到；刚被欺骗、刚分手或被伤害过的人，会读成「人家早过去了，就你还放不下」",
+   "zh": "场面大概已经静了一些，你可能还随时准备着接下一句。留意那些暂时没人要你回应的时刻，哪怕只有几分钟，也够你喘一口气。",
+   "en": "Things have probably gone a little quieter, and you may still be braced for the next remark. Notice the moments when nobody needs an answer from you; even if they last only a few minutes, there's room to catch your breath.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "不过待在一处，已经不用像先前那样提着劲了",
+   "why": "吵完或动手之后的平静期，受伤的一方会读成「他已经变好了」；也默认两人还待在一处",
+   "zh": "吵声停了，人还没完全坐回来。你觉得两边都把话放短了些，怕再碰出火星。想到要见面，你是松一口气，还是又提起了劲，这个感觉值得算数。",
+   "en": "The arguing has stopped, though you haven't quite settled back into your seats. It seems to you that both of you keep your sentences short for fear of new sparks. Whether you relax or brace yourself at the thought of meeting is a feeling worth counting.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；「提起了劲」会读成有兴致，改成「绷了起来」，和 brace 对上",
+   "final": {
+    "zh": "吵声停了，人还没完全坐回来。你觉得两边都把话放短了些，怕再碰出火星。想到要见面，你是松一口气，还是又绷了起来，这个感觉值得算数。",
+    "en": "The arguing has stopped, though you haven't quite settled back into your seats. It seems to you that both of you keep your sentences short for fear of new sparks. Whether you relax or brace yourself at the thought of meeting is a feeling worth counting."
+   }
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "把你往后拉的是「算了吧」三个字。有时是真的看开，有时只是累",
+   "why": "情绪低落的人会把「算了吧」「只是累」读成轻生的念头；英文 let it go / letting go / only tired 更容易。落到「争」上就没有歧义",
+   "zh": "把你往后拉的是「不争了」三个字。有时是真的看开，有时只是眼下懒得再辩，这两种不争，后面要做的事不太一样。",
+   "en": "What pulls you back is the phrase “not worth arguing.” Sometimes you truly see it that way, and sometimes you just can't face another round of debate for now, and the two call for rather different next steps.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "然后去烧一壶水，水开的时候也就消了",
+   "why": "有正当怒气的人（被欺骗、被伤害）会读成气一壶水的工夫就该消；也把脾气写成了事实",
+   "zh": "你的火气大概有一条自己的路线：先急，再说重，然后去烧一壶水，人才慢慢坐下来。有时一壶不够，要烧上好几壶；认得这条路，你就不用怕它。",
+   "en": "Your temper probably has a route of its own: flustered, then too harsh, then off to put the kettle on, and only then do you sit down. Some days one kettle isn't enough and it takes several. Once you know the road, you needn't be afraid of it.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "得先吵出一套用法……许多默契却是从讨价还价里长出来的",
+   "why": "和 up.other 同类：被伴侣或家人压着的人，会读成吵得难看也是为了感情好；补上两边都能开口这个前提",
+   "zh": "两个人共用一样东西，得先争出一套用法：钱怎么分，时间归谁。磨合的样子不太好看，只要两边都开得了价，默契多半就从这些讨价还价里长出来。",
+   "en": "Sharing something means first arguing out how to use it: how the money is split, whose time is whose. The adjusting isn't pretty, but as long as you both get to name your terms, a good deal of understanding can grow out of that haggling.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Perhaps everyone started talking at once, each sure that their way was better. You'd meant just to listen, until someone got your point exactly backward, and then you were on your feet as well.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "可能是大家同时开了口，谁都觉得自己的办法更好。你本来打算听听就算了，听到一半，有人把你的意思说反了，这下你也站了起来。",
+   "en": "Perhaps everyone started talking at once, each sure that their way was better. You'd meant just to listen, until someone got your point exactly backwards, and then you were on your feet as well.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.advice",
+   "ok": true,
+   "note": "放进关系牌阵也说得通，约时间、约只争一件都能用在两个人之间"
+  },
+  {
+   "at": "up.bond",
+   "ok": false,
+   "note": "「大概」已经有了，但末句把笑不出来归给累，已列"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "有「也许」，没替对方说心思，不像编经历"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "两边都说到了，没有偏向"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "手攥着、肩耸着是紧张的姿势，算不上症状，也没说成毛病"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "院子的比方读一遍就懂"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "比喻稍绕但能懂，「不玩了」指退出较劲，不会读成别的"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "说的是没人催着接话，独居的人读来不刺"
+  }
+ ]
+}

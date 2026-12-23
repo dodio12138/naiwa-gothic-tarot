@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_06",
+ "name": {
+  "zh": "星币六",
+  "en": "SIX OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "给予",
+   "分享",
+   "互惠"
+  ],
+  "en": [
+   "Generosity",
+   "Sharing",
+   "Give and take"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙一手拿着天平，一手把金色光点洒给需要的人。有给有收，资源在流动中变得公平。",
+  "en": "Naiwa holds a balance in one hand and scatters golden sparkles with the other. Giving and receiving keep resources flowing fairly."
+ },
+ "reversed": {
+  "zh": "给予带着条件，或者付出与回报严重失衡。",
+  "en": "Strings attached to giving, or a badly lopsided give-and-take."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天帮一个人，也接受一次帮助。",
+   "en": "Help someone today, and accept help once too."
+  },
+  "reversed": {
+   "zh": "给之前，先看看自己的口袋。",
+   "en": "Before giving, check your own pockets."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "互相照顾、付出对等的关系。",
+   "work": "得到资助、奖金，或适合做公益与分享。"
+  },
+  "reversed": {
+   "love": "一方一直给，一方一直拿。",
+   "work": "借钱不还、付出不被认可，或带着控制的施舍。"
+  }
+ },
+ "picture": {
+  "zh": "阳光明亮的哥特庭园里，戴羽饰绿天鹅绒软帽、披墨绿绣金斗篷的奶蛙站在石阶上，左手提着一架金色天平，右手掌心朝下伸向前方，洒下一串金色光点；阶下两只披破麻布的小奶蛙跪在石地上，举起双手去接。头顶空中呈倒三角悬着六枚金星币，四周是黑玫瑰、常春藤石拱廊和远处的哥特尖塔。",
+  "en": "In a sunlit gothic garden, Naiwa in a feathered green velvet cap and a dark green gold-embroidered cloak stands on stone steps, holding a gold balance scale in its left hand and stretching its right hand forward palm-down, letting fall a stream of golden sparkles; below the steps two small Naiwas in ragged burlap kneel on the paving, raising their hands to catch them. Six gold pentacles float overhead in an inverted triangle, surrounded by black roses, an ivy-covered stone arcade and distant gothic spires."
+ },
+ "symbols_zh": [
+  "六枚金星币悬在空中，排成倒三角（3-2-1），发着金光",
+  "奶蛙站在石阶上，披墨绿天鹅绒斗篷、绣金色卷叶，米白内衬围巾，胸前一枚花瓣纹金圆扣；头戴墨绿天鹅绒软帽，帽箍上有金饰和一根米白长羽毛；眼睛直视前方，没看小奶蛙，嘴是一条平线",
+  "奶蛙左手提着一架金色天平，两只秤盘空着，左右持平",
+  "奶蛙右手掌心朝下伸向前方，手下洒落一串金色光点，落向小奶蛙；手里没有拿星币",
+  "两只小奶蛙披着打补丁的破麻布，跪在石阶下的石板地上，都仰头举起双手伸向光点和奶蛙；左边那只嘴是一条略往下撇的短线，神情有点愁",
+  "奶蛙脚下是几级长着青苔的石阶",
+  "两侧是爬满常春藤的哥特尖拱石拱廊和石柱",
+  "远处是哥特教堂的尖塔",
+  "几棵高耸的柏树",
+  "左侧一丛开白色小花的玫瑰",
+  "右上角、右侧、右下、左侧白玫瑰丛旁和左下角都开着黑玫瑰，缠着带刺的藤"
+ ],
+ "light": {
+  "zh": [
+   "慷慨",
+   "公平"
+  ],
+  "en": [
+   "Generosity",
+   "Fairness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "施恩图报",
+   "居高临下"
+  ],
+  "en": [
+   "Giving with strings",
+   "Looking down on others"
+  ]
+ },
+ "states": {
+  "lack": "手里有余力也不太舍得给，或者不知道怎么给；别人伸手帮忙时，自己也不好意思接。",
+  "balance": "有余就给，有需要就收，看清对方真正缺什么，给得恰当，也不让对方觉得矮一截。",
+  "excess": "给得太多太勤，把付出当成被需要的证明，或者借给予悄悄换来感激和话语权。",
+  "blocked": "真心想帮，手里却没有多余的，或者对方不愿接受，资源卡在半路，流不过去。"
+ }
+}

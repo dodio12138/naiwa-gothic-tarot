@@ -1,0 +1,88 @@
+{
+ "id": "wands_01",
+ "name": {
+  "zh": "权杖王牌",
+  "en": "ACE OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "灵感",
+   "创造",
+   "新的热情"
+  ],
+  "en": [
+   "Inspiration",
+   "Creation",
+   "New passion"
+  ]
+ },
+ "upright": {
+  "zh": "一束新的火苗刚刚点燃。灵感、勇气和想做点什么的冲动都在这里，抓住它，先动起来。",
+  "en": "A new spark has just caught. Inspiration, courage and the urge to make something are all here — seize it and start moving."
+ },
+ "reversed": {
+  "zh": "火点着了却烧不起来：拖延、方向不清，或热情被泼了冷水。先找回你为什么想做这件事。",
+  "en": "The spark won't catch: delay, unclear direction, or enthusiasm doused. Remember why you wanted to do this."
+ },
+ "advice": {
+  "upright": {
+   "zh": "把脑子里的念头写下来，今天就做第一件小事。",
+   "en": "Write the idea down and do the first small thing today."
+  },
+  "reversed": {
+   "zh": "先别急着找更大的火，护住手里这一点。",
+   "en": "Don't hunt for a bigger fire yet — protect the little one you have."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段关系里出现了新的火花，或你重新燃起了心动的感觉。",
+   "work": "新项目、新点子、创业的念头都很有生命力，值得马上起个头。"
+  },
+  "reversed": {
+   "love": "热度来得快去得也快，或者心里想但迟迟不敢表达。",
+   "work": "点子很多却始终没开始，或者被现实打击了积极性。"
+  }
+ },
+ "picture": {
+  "zh": "金色光芒中，一只巨大的手从右上方发光的云里伸出，握着一根长出绿叶的木权杖；奶蛙站在山坡岩石上，伸出一只手朝权杖够去。两侧是爬满红叶和暗红玫瑰的哥特拱门废墟，远处山上有哥特城堡。",
+  "en": "In golden light, a huge hand reaches from a glowing cloud at upper right, holding a wooden wand sprouting green leaves; Naiwa stands on a hillside rock, stretching one hand toward the wand. Gothic arch ruins draped in red leaves and dark red roses frame both sides, with a gothic castle on a distant hill."
+ },
+ "symbols_zh": [
+  "一只巨大、发着金光的人手从右上方翻涌的亮云里伸出",
+  "手里握着一根扭曲带疙瘩的木权杖，枝上长出十余片嫩绿叶子，杖头和杖底发光",
+  "奶蛙站在山坡岩石上，一只手臂高高伸向权杖、五指张开，指尖几乎碰到发光的杖底但没碰到；另一只手搭在身侧；头微侧向右，眼睛看向前方略偏右，头没有仰起，嘴是一条平线",
+  "手和权杖后面放出大片金色光芒和光点",
+  "左侧和右下方是爬满藤蔓红叶的哥特尖拱石柱废墟",
+  "左侧拱柱上和前景开着几朵暗红近黑的大玫瑰，带长刺的枝条",
+  "画面四周是橙红色的秋叶藤蔓",
+  "远处山上的尖塔哥特城堡，连着拱形引水桥",
+  "奶蛙脚边草地里有几朵白色小雏菊"
+ ],
+ "light": {
+  "zh": [
+   "灵感",
+   "行动力"
+  ],
+  "en": [
+   "Inspiration",
+   "Momentum"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "冲动",
+   "空等火花"
+  ],
+  "en": [
+   "Impulsiveness",
+   "Waiting for the perfect spark"
+  ]
+ },
+ "states": {
+  "lack": "想法在脑子里转了很多圈，总觉得还没准备好，迟迟不肯做第一件小事。",
+  "balance": "抓住刚冒出来的念头，马上做一件小事让它落地，不急着把全部想清楚。",
+  "excess": "一个点子还没扎根，又被下一个点子吸走，手边堆满了只开了头的东西。",
+  "blocked": "火已经点着，却没有时间、钱或许可去让它烧起来，只能先护着这点火苗。"
+ }
+}

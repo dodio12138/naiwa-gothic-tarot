@@ -1,0 +1,275 @@
+{
+ "card": "swords_05",
+ "read": 76,
+ "verdict": "画面基本准确，道理讲得具体，也没有替用户判输赢。主要问题在逆位：十来段都在说认错道歉，bond / common、hidden / shadow 撞了意思；另有几处把用户的过错或朋友间的事写成事实。",
+ "issues": [
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "事后对着空荡荡的沙滩有些后悔的也是你",
+   "why": "画面里沙滩并不空：两个披斗篷的身影还在沿浪边走，湿沙上还躺着两把剑。这句明显借了牌面场景，写成了人已走光的样子。",
+   "fix": "改成看着走远的两个背影，或不用画面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "两样都是你做得出来的事",
+   "why": "「做得出来」在中文里多带贬义（这种事你也做得出来），接在「你会说出伤人的话」后面，读着像指责。英文 both are in you 没有这个味道。",
+   "fix": "换成中性的说法，如「两样都在你身上」，伤人的话也留点余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你开始补那些因为赌气搁下的活儿",
+   "why": "断言用户因赌气耽误了工作、扣着别人要的资料，是编出来的过错。",
+   "fix": "改成「气氛紧的时候搁下的活儿」，不写动机。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "圈子里分了边，几次争论下来，来的人越来越少",
+   "why": "community 要求按猜测写，这里把朋友间的分裂写成既成事实，没有「也许」。",
+   "fix": "加余地，或改成条件说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "和朋友之间的别扭正在松开，先是点个赞，再是问一句近况",
+   "why": "同上：断言用户和朋友闹过别扭，连和好的经过都写了出来。",
+   "fix": "加「也许」，或写成「若有过别扭」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "家里也有争高下的时候",
+   "why": "roles.json 要求不假设家庭情况，这句会读成用户家里正在争；英文 Homes have their contests too 是泛指，中英也不一致。rev.roots 用「若有过硬话」就合适。",
+   "fix": "中文改成泛指或条件句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "从前有过一段僵持，谁也不肯先低头",
+   "why": "写作说明要求 past 写状态不写事件，这里断言发生过一场互不低头的僵局。",
+   "fix": "写成那阵子的状态，如说话总带着劲、不太肯先让。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你一进场就让人觉得不好惹",
+   "why": "毫无余地地替别人下了判断，听着像批评。",
+   "fix": "从用户自己的角度写，或加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "那口气其实一直垫在底下",
+   "why": "和 rev.origin「事情起于一次让步……让出去的那一块，一直没有人重新提起」是同一件事：当时有人咽下了，表面平静，问题留在底下。正逆位分不开，两段也都是断言。",
+   "fix": "正位写比高下的习惯或对公平的在意，把「让步没再提」留给逆位，两段都加余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "近来谁也不碰那根刺，这就算是一点默契",
+   "why": "和 rev.bond「绕开那个话题走，都怕碰坏刚缓下来的气氛」说的是同一件事：避开不谈。共同基础和关系分不开。",
+   "fix": "common 只留「还记得不争时怎么说笑」，去掉避而不谈。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "心里并没有真的服气",
+   "why": "和 rev.hidden「你以为早就不计较了，心里也许还留着一本小账」同意：表面和好、底下有怨、会从别处漏出来，连收尾都一样（语气冷半度／从别的地方冒出来）。",
+   "fix": "hidden 保留小账，shadow 换成别的，例如靠先道歉占住道理，或不好意思承认自己还想赢。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "先讲自己做错的部分",
+   "why": "逆位有十来段落在认错、道歉：obstacle「对不起」说不出、advice 单独道歉、support 认得了错、self 总由你低头、cost 先低头、conflict 道歉太轻、communication 先讲做错的、shadow 认错很快、whole 回头道歉、disturbance 看到自己错在哪里、mind 说重了、shared 各自认下过头。",
+   "fix": "留五六段，其余写「争执平息」这一层：气氛缓和、重新共事、收手后的轻松。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一起玩的人可能就先收拾东西回家了",
+   "why": "正位约十段收在「赢了，人却走了／少了」：present 话变少、future 愿意谈的人少几个、hopes 人都走了、option 留下多少、factor 还要不要常见面、cost 几分交情、bond 并肩少了、joy 先回家、community 来的人越来越少、whole 走远的人。",
+   "fix": "这一层留六段左右，其余写守住立场、争的耗神、得不偿失的其他样子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可一想到这件事没个说法",
+   "why": "和 up.conscious「你要的是一个说法，不想再被人含糊过去」同意同词；hidden 想听一句「你是对的」、self 想有人听完，也都挨着这层。",
+   "fix": "gravity 写好胜或责任的拉力，说法留给 conscious。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "想更亲近些，先说好怎么分，比分到多少更要紧",
+   "why": "三个短句挤在一起，「想更亲近些」和后面的比较句接不上，要回头重读。",
+   "fix": "拆成两句，先说怎么分比分多少要紧，再说这样才容易亲近。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "湿沙上躺着两把剑，看见了也可以不捡",
+   "why": "前面在讲认错，忽然出现沙上的剑，没交代是牌面，读者会愣一下；英文同样没有 in the card。",
+   "fix": "加上「画里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "they've walked some way off, and your eyes still follow",
+   "why": "they 前面唯一的复数名词是 footprints，读成脚印自己走远了；中文说的是人走开了。",
+   "fix": "把 they 换成 whoever left them / the person who made them。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "now and then a remark offered first",
+   "why": "不自然，看不出是「主动搭句话」。",
+   "fix": "改成 now and then they speak first 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在心里把那场争论重打了好几遍",
+   "why": "「那场」没有交代过，等于替用户编了一次争吵。",
+   "fix": "不指某一场，加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "从那场争执里挑出",
+   "why": "同上，「那场争执」没有交代；没吵过架的人单抽到会对不上。",
+   "fix": "改成「挑一件做得不妥的小事」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "把那场争执重走一遍",
+   "why": "同上。",
+   "fix": "改成「争过的事」，说重话一句留余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "凡事都像在比高低",
+   "why": "past 按口径是猜测，前半句是断言。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都好胜，记性也都好",
+   "why": "替两个人下了判断，没有余地。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意话说到哪一句时",
+   "why": "启示一律以「留意」开头，见 common_swords_04.md 第 4 条；逆位同。",
+   "fix": "正逆位都换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是有人多占了一份还不认，也许是你忽然不想再忍",
+   "why": "扰动「也许是……也许是……」骨架，见 common_swords_04.md 第 2 条。",
+   "fix": "改成一个情形。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "有一点不好意思，说明你心里有分寸",
+   "why": "阴影说破之后总跟一句安抚，跨牌雷同。",
+   "fix": "停在那个情形上，不开解。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

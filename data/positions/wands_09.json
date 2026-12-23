@@ -1,0 +1,311 @@
+{
+ "card": "wands_09",
+ "up": {
+  "message": {
+   "zh": "你也许比自己说的要累一些。留意那些已经不需要盯着、你却还在盯着的地方，也留意自己上一次靠下来歇口气，是在什么时候。",
+   "en": "You may be a little more tired than you say. Notice the spots that no longer need watching and that you're still watching, and notice too when you last leaned on something and caught your breath."
+  },
+  "past": {
+   "zh": "你大概熬过一段不太好走的日子，那时能站着就算不错。旁人也许只夸你坚强，真正撑住你的，可能是些很小的东西：一顿饭，一句话，一根能靠一靠的木头。",
+   "en": "You probably came through a rough stretch when simply staying on your feet was good enough. People may have praised your strength, while what held you up was something quite small: a meal, a word, a piece of wood to lean on."
+  },
+  "present": {
+   "zh": "一件事拖了很久，你靠着一点余力撑着，像画里那样把重量交给身前的木杖。后面还有多少要做不好说，已经做过的那些，是实实在在的。",
+   "en": "Something has dragged on for a long while, and you're getting by on what strength you have, with your weight on the staff like the figure in the card. How much is left to do is hard to say; what you've already done is real."
+  },
+  "future": {
+   "zh": "能坐下来歇的地方可能比感觉上近，也可能还要再拐一个弯。往后这段路，也许不必全由你一个人走：有人替你拎一会儿东西，有人问你一句「到哪儿了」。",
+   "en": "A place to sit down and rest may be nearer than it feels, or there might be one more bend before it. You might not have to do all of what's left alone: someone could carry your bag for a while, or ask how far you've got."
+  },
+  "obstacle": {
+   "zh": "你撑惯了，已经不太会停。该歇的时候觉得还能再走一段，真走不动了，又怪自己不够争气，剩下的路就这样越走越沉。",
+   "en": "You're so used to holding out that you've half forgotten how to stop. When it's time to rest you think you can manage a bit further, and when you can't, you blame yourself, so the road ahead keeps getting heavier."
+  },
+  "advice": {
+   "zh": "找个人替你守一班，哪怕只有两个钟头。告诉那个人要留心哪一两样，然后去晒会儿太阳，发会儿呆，到点再回来换班。",
+   "en": "Get someone to take one watch for you, even if it's only two hours. Tell them the one or two things to look out for, then go and sit in the sun, let your mind wander, and come back when your turn comes round."
+  },
+  "support": {
+   "zh": "像画里那排立在身后的权杖，你先前撑过的那些日子，也能在背后给你一点依靠。往前这一程哪里容易出事，你心里大致有数，不用从头摸索。",
+   "en": "Like the row of staffs standing behind the figure, the days you've already come through can give you something at your back. You know roughly where trouble tends to come on the stretch ahead, and you needn't work it out from scratch."
+  },
+  "hidden": {
+   "zh": "你可能把「放松」和「出事」悄悄连在了一起，一轻松就觉得哪里不对。事情越接近完成，你反倒越不敢信，也许就是这个缘故。",
+   "en": "You may have quietly linked relaxing with something going wrong, so that ease itself feels suspicious. That could be why, the closer this gets to being finished, the less you dare to believe it."
+  },
+  "conscious": {
+   "zh": "你心里只有一句话：都走到这里了，要把它做完。你不求漂亮，只求后面不出岔子，对得起前面花掉的工夫。",
+   "en": "You have just one sentence in mind: having come this far, you'll see it done. It needn't be handsome, as long as nothing slips from here on and the work already spent isn't wasted."
+  },
+  "self": {
+   "zh": "你觉得自己总是最后一个放下手里活的人，有点骄傲，也有点委屈。你需要有人看出你也磕碰过，问一声疼不疼，再接过你手里的东西。",
+   "en": "You think of yourself as the one who is always last to put the work down, a bit proud and a bit hurt about it. You need someone to see that you've taken some knocks too, ask if it's sore, and take what you're holding."
+  },
+  "other": {
+   "zh": "这个人在你看来是带着旧伤来的，话说到某处就收住，手也抱得紧。你觉得那排栅栏未必是为你立的，只是你刚好站在了外面。",
+   "en": "This person strikes you as someone who arrived with old bruises, stopping short at certain points, arms folded tight. You sense the fence wasn't necessarily put up because of you; you just happen to be standing outside it."
+  },
+  "bond": {
+   "zh": "从你这边看，两个人好像都有点乏了。眼下各站各的岗，少了一点并排坐下、什么也不防的时候。",
+   "en": "From where you are, you both seem a little weary. Each of you is standing at your own post just now, and there's not much time spent sitting side by side with nothing to guard against."
+  },
+  "environment": {
+   "zh": "身边的人看你一直撑得住，就把难办的几桩也留给了你。气氛偏紧，各人都顾着手上的事，没几个人问你是怎么撑过来的。",
+   "en": "The people around you see that you always manage, so the awkward jobs have been left to you as well. The mood is tense, everyone has their own hands full, and few ask how you've kept going."
+  },
+  "hopes": {
+   "zh": "栅栏围得严严实实，谁也碰不着你，这是你最安心的样子。可围得太好，好消息也进不来，所以你有时会故意留一道缝，听听外面的动静。",
+   "en": "A fence with no gaps, where nothing can reach you, is what reassures you most. But a fence that good keeps out the welcome news as well, so now and then you leave a chink on purpose and listen for what's outside."
+  },
+  "option": {
+   "zh": "这种吃力你并不陌生，哪里该靠，哪里该咬牙，多半心里有数。话可能会变少，有人拍拍你的肩，你也许要过一会儿才反应过来。",
+   "en": "This kind of strain is no stranger to you, and you'd probably know where to lean and where to grit your teeth. You may talk less, and if someone pats your shoulder, it might take you a moment to notice."
+  },
+  "factor": {
+   "zh": "把恢复的时间也算进来。你现在的力气有一部分是撑出来的，做完决定之后还剩多少，和决定本身一样要紧。",
+   "en": "Count the time you'd need to recover as well. Part of your present strength comes from sheer holding on, and how much is left after the decision matters as much as the decision does."
+  },
+  "gain": {
+   "zh": "把一件难事扛到底，你可能会得到一份不需要别人鼓掌的踏实。以后再碰上吃力的时候，心里也许就有了底：更长的路也走完过。",
+   "en": "You might gain the solid sense of having carried it through, which doesn't need much applause. When something hard comes up later, you could have this to fall back on: you've walked a longer road before."
+  },
+  "cost": {
+   "zh": "往前这一程，你可能要拿睡眠、周末和好脾气去换。还有一样不太显眼：防备久了，别人递来的好意，也许要隔着一层才摸得到。",
+   "en": "You may pay for the stretch ahead with sleep, weekends and good temper. There's a less obvious price too: after long guardedness, other people's kindness might only reach you through a layer of something."
+  },
+  "common": {
+   "zh": "你们大概一起熬过几段不轻松的日子，有些事不用从头解释。彼此吃力时是什么样子，两个人都见过，这份了解不靠好听话也立得住。",
+   "en": "You've probably got through a few hard stretches together, and some things need no explaining from the beginning. Each of you has seen the other struggle, and what you learned from that stands without any nice words to prop it up."
+  },
+  "conflict": {
+   "zh": "撑得太久，连劝你歇一歇的人，看起来都有点像来拦路的。只差几步的时候，劝的和被劝的都咬着牙，担心化成了火气，谁也不肯先松。",
+   "en": "When you've held out this long, even someone telling you to rest can look like an obstacle. With only a few steps left you're both gritting your teeth, the worry turns to temper, and neither will ease off first."
+  },
+  "communication": {
+   "zh": "先承认累，再谈事情，旁人就不会把你的短句听成生气。谈不动的时候，说一声「先到这儿」，比硬着头皮谈完要好。",
+   "en": "Admit you're tired before you get to the subject, and people won't mistake your short sentences for anger. When you're too tired to talk any more, “let's leave it here for now” is better than forcing your way through the conversation."
+  },
+  "body": {
+   "zh": "你是靠惯性站着的，腿比你先知道累了。画里的身影双臂搭在杖顶上，把重量交了出去；你也可以隔一阵就找样东西靠一会儿。",
+   "en": "You're standing out of habit, and your legs knew you were tired before you did. The figure in the card folds both arms over the staff and lets it take the weight; you can lean on something every so often too."
+  },
+  "mind": {
+   "zh": "你心里有一张单子，列着所有可能出错的地方，睡前还要再点一遍。里面也许有几样已经处理过了，先划掉它们，剩下的就不必每晚都从头点起。",
+   "en": "You keep a mental list of everything that could go wrong and count through it again before sleep. A few items may have been dealt with already; cross those off, and you needn't start from the top every night."
+  },
+  "spirit": {
+   "zh": "快没力气的时候还能留着一点温和，这对你来说很要紧。画里撑着身子的那根权杖，中段长着一小枝叶，你也想在累的日子里留住这么一点绿。",
+   "en": "Keeping some gentleness when your strength is nearly gone matters a good deal to you. The staff that takes the weight in the card has a small leafy sprig halfway up, and you'd like to keep that much green in your own tired days."
+  },
+  "persona": {
+   "zh": "到了新地方，你先看哪里能靠一靠，再问最坏能坏到哪里，问完了，才把行李放下。老手的样子就是这么来的：好听的话不先说，也不先告辞。",
+   "en": "In a new place you look for something to lean on, ask how bad it could get, and only then put down your bags. That's what makes you look like an old hand: slow with the pleasant words, and never the first to say goodnight."
+  },
+  "shadow": {
+   "zh": "从前怎么挨过来的，你也许讲得很熟了，一讲出来，别人就不再劝。那些都是真的，只是它有时也替你挡住了几句好话。",
+   "en": "You may know the story of what you've come through by heart, and once you tell it, people stop advising you. It's all true. It just turns away a few kind words as well."
+  },
+  "whole": {
+   "zh": "你走得慢了些，可哪块石头松，哪段路背风，你都知道。后来的人愿意跟着你，看中的是这个，和你还剩多少力气没多大关系。",
+   "en": "You walk more slowly now, but you know which stone is loose and which stretch is out of the wind. That's why others are glad to follow you, and it has little to do with how much strength you have left."
+  },
+  "origin": {
+   "zh": "最底下的，也许是一句答应过的话，对别人，或者对自己。你把它看得很重，哪怕后来没人再提起，你也还替它留着位置。",
+   "en": "At the very bottom there may be a promise, made to someone else or to yourself. You take it seriously, and even if nobody has mentioned it since, you still keep a place for it."
+  },
+  "disturbance": {
+   "zh": "离收尾只差一点的时候，也许有人告诉你，前面还有一段。你把鞋带又系了系；晃了一下的，是那句一直撑着你的「快到了」。",
+   "en": "When you were very nearly done, someone may have told you there was one more stretch. You retied your laces. What wobbled was the “almost there” that had been holding you up."
+  },
+  "gravity": {
+   "zh": "拉着你往前的也许有一点好奇：路再往前会是什么样子，你想亲眼看看。另一股力气可能来自责任，你总觉得还有人指望着你。",
+   "en": "Part of what draws you on may be curiosity: you want to see for yourself what the road looks like further along. The other pull could be duty, a feeling that somebody is still counting on you."
+  },
+  "resources": {
+   "zh": "你习惯留一手，像在斗篷里多缝了一个口袋，东西不多也要匀出一份放进去。你手上最宝贵、又最少去清点的，是剩下的那点精神。",
+   "en": "You like to keep something in reserve, as if you'd sewn an extra pocket into your cloak and always put a little aside in it. The most precious thing you have, and the one you count least often, is whatever stamina remains."
+  },
+  "roots": {
+   "zh": "一个地方能不能住，你也许先看门锁牢不牢，邻居可不可靠，半夜有事能敲谁的门。这些都有了着落，你才肯真正躺平。",
+   "en": "When you judge whether a place can be lived in, you may look first at the lock, the neighbours, and whose door you could knock on at midnight. Only with those settled do you really let yourself lie down."
+  },
+  "joy": {
+   "zh": "累了这么久，玩也得挑不费力的：重看一部熟悉的电影，和老朋友吃碗面。喜欢一个人时你慢热，要试过几次水温，才肯放声笑。",
+   "en": "After being tired so long, you need fun that asks little: a film you know by heart, noodles with an old friend. In love you warm up slowly, testing the water several times before you laugh out loud."
+  },
+  "daily": {
+   "zh": "日子过得像一场冲刺，闹钟、清单、没收完的尾巴排成一排。你每天都还能再挤出一点，这个本事好用，也最容易被你自己用过头。",
+   "en": "Your days go by like a sprint, with alarms, lists and loose ends lined up in a row. You can always squeeze out a little more, a handy talent and one you're quite likely to overuse."
+  },
+  "shared": {
+   "zh": "你也许还留着一份警觉，听见动静就先站起来，它自有来由。和信得过的人挨得近了，它可能会一点点改：先认出是谁的脚步声，再决定要不要起身。",
+   "en": "You may still keep an old watchfulness, not without reason, and be on your feet at the first noise. Living close to someone you trust could change it bit by bit: first you recognise whose footsteps they are, then you decide whether to get up."
+  },
+  "horizons": {
+   "zh": "你信的是自己试过的道理，书上的话要先打个问号。难走的路教了你不少，剩下的那些，也许得向没吃过这份苦的人去学。",
+   "en": "You trust what you've tested yourself and put a question mark beside what's in books. The hard road has taught you a lot; the rest may have to be learned from people who never had to walk it."
+  },
+  "calling": {
+   "zh": "再乱的局面，到你手里总能理出个头绪，哪里松了就缠上一圈布条，善后的差事也就总来找你。你希望人们提起你时，除了能撑，还说得出点别的。",
+   "en": "However messy things are, you can find the thread, and where something's loose you bind it with a strip of cloth, so the clearing up always comes to you. When people mention your name, you'd like them to have more to say than that you can take it."
+  },
+  "community": {
+   "zh": "朋友们也许习惯了把你当成最后一道防线，出了事先想到你。你向往的是一群能围着火轮流守夜的人，轮到你睡的时候，也有谁替你醒着。",
+   "en": "Friends may have got used to treating you as the last line of defence, the first one they think of when something goes wrong. What you'd like is a group that takes turns keeping watch round a fire, so that while you sleep somebody else is awake."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "「没事」这两个字，你最近也许说得太顺口了。留意它出口之前那一小下停顿，那里面常有更实在的答案。",
+   "en": "You may have been saying “I'm fine” a little too smoothly of late. Notice the tiny pause before it comes out, since a more honest answer is often sitting there."
+  },
+  "past": {
+   "zh": "有些日子，你可能把自己用得太狠，来帮忙的人也被挡在了外头。那声「不用」说得太快，也许连你自己都没听出来，里面有一半是「快来」。",
+   "en": "There were days when you may have driven yourself too hard and kept offers of help outside. You said “no need” so quickly that perhaps even you didn't hear that half of it meant “please come.”"
+  },
+  "present": {
+   "zh": "你还站在岗位上，力气已经快见底了，心里也开始想，这身防备是不是可以放一放。想歇一歇的念头来过几次，都被你推开了。",
+   "en": "You're still at your post with your strength nearly gone, and you've begun to wonder whether this guard could come down for a bit. The wish for a rest has come by several times, and you've waved it away."
+  },
+  "future": {
+   "zh": "往后也许是你先开口说撑不动了，也可能是周围的人慢慢接过去一些。身上的防备或许会一件件卸下来，先从最重的那件开始。",
+   "en": "Later on you might be the one to say you can't keep this up, or others may gradually take over a part of it. The armour could come off piece by piece, perhaps starting with the heaviest."
+  },
+  "obstacle": {
+   "zh": "你累得没法好好判断了，每件小事看着都像麻烦。有人伸手来帮，你先想背后有什么条件，于是人走了，活还在你手上。",
+   "en": "You're too tired to judge well, and every small thing looks like trouble. When someone offers a hand you look for the catch, so they leave and the work is still yours."
+  },
+  "advice": {
+   "zh": "挑一个晚上，把能等的都放一放：没回的就让它没回，没做完的就让它没做完。第二天早上再看，它们多半还好好地待在原处。",
+   "en": "Pick one evening and put off whatever can wait: let the unanswered stay unanswered and the unfinished stay unfinished. In the morning you'll probably find most of it just where you left it, none the worse for waiting."
+  },
+  "support": {
+   "zh": "累到这个地步，逞强的力气也没了，这倒帮了你：话说得直了，要求也提得小了。小的请求好开口，别人也容易答应。",
+   "en": "You're so tired that you've no strength left for bravado, and that helps: you speak more plainly and ask for smaller things. A small request is easy to make, and easy for someone to say yes to."
+  },
+  "hidden": {
+   "zh": "你防着的，可能不全是眼前的事。也许有一部分是一次旧的失望，换了件外套走过来；另一部分，说不定是你真的看出了什么。",
+   "en": "What you're guarding against may not all be in front of you. Part of it could be an old disappointment that has turned up in a different coat, and part of it may be that you've noticed something real."
+  },
+  "conscious": {
+   "zh": "你想给自己放一天假，关掉闹钟睡到自然醒，连早饭吃什么都想好了。手上这件还没找到人接，所以那一天先用铅笔写着。",
+   "en": "You want a day off, with no alarm and a long lie-in, and you've even decided what to have for breakfast. Nobody has been found yet to take over what you're holding, so for now it's written in pencil."
+  },
+  "self": {
+   "zh": "你对自己的要求还是当初那一套，精神却没有当初那么足了。你要的是重新量一次：照现在的力气，做到哪里就算好。",
+   "en": "You're holding yourself to the original standard though you're no longer as fresh as when you set it. What you want is a new measurement: with the strength you have now, how much counts as good."
+  },
+  "other": {
+   "zh": "跟对方靠近，你觉得像走近一只竖着耳朵的猫，快一步就退开，停下来又没走远。你也许已经不追了，把椅子挪近一点，坐着就好。",
+   "en": "Getting closer to this person feels to you like approaching a cat with its ears up: one quick step and it backs off, stop and it hasn't gone far. Perhaps you've given up chasing, and just move your chair a bit nearer and sit."
+  },
+  "bond": {
+   "zh": "你心里那道栅栏也许还立着，有人走近一步，你会先看看来意。它大概有它的来由，守着也确实累人：哪怕有人在旁边，你也很少真的靠上去歇一会儿。",
+   "en": "That fence of yours may still be up, and when someone comes a step closer you check what they want first. It's probably there for good reason, and guarding it is tiring all the same: even with a person beside you, you seldom lean over and rest."
+  },
+  "environment": {
+   "zh": "周围没有人来换你，或者说，没有人知道该换你了。身边的人好像也都绷着，凡事先留一手，你想松一松，又怕只有自己松了。",
+   "en": "Nobody around is coming to relieve you, or perhaps nobody knows it's time. The people near you seem tense as well, always holding something back, and you'd like to ease off but worry you'd be the only one."
+  },
+  "hopes": {
+   "zh": "有人朝你走近，你会一边高兴，一边数着步子，随时准备退后。你盼着有人走到跟前来陪你，也怕离得这么近，那些怕疼的地方就露在外面了。",
+   "en": "When someone comes closer you're glad, and you count their steps, ready to back away. You'd like a person near enough to keep you company, and you fear that at such a distance your sore places would be out in the open."
+  },
+  "option": {
+   "zh": "这么走，你可能会走一段，歇一段，不再样样都亲自盯着。起初也许不大习惯，手空着不知往哪儿放，走久了，步子或许会轻一些。",
+   "en": "Along here you might walk a stretch and rest a stretch, and stop watching over every single thing yourself. It could feel strange at first, not knowing what to do with empty hands, and in time your step may get lighter."
+  },
+  "factor": {
+   "zh": "你现在的顾虑，有几成来自眼前，有几成来自上一次，值得分开来称一称。旧账也算数，它记着什么样的事伤过你；再看眼前这一份，有没有同样的苗头。",
+   "en": "It's worth weighing separately how much of your hesitation comes from what's in front of you and how much from last time. The old account still counts, since it records what hurt you; then see whether anything here looks the same."
+  },
+  "gain": {
+   "zh": "你可能会学会在倒下之前先坐下，听着是小事，许多能扛的人一直没学会。歇过来以后，栅栏外面站着的，也许有几个是朋友。",
+   "en": "You might learn to sit down before you fall down, which sounds minor, yet many tough people never manage it. Once you're rested, some of those outside the fence may turn out to be friends."
+  },
+  "cost": {
+   "zh": "要放下防备，你可能得先当面说一句自己撑不住了，这句话对你不便宜。原先一手把着的事，换了人做，也许不全合你的意。",
+   "en": "To lower your guard you may first have to tell someone to their face that you can't keep it up, and that sentence doesn't come cheap for you. The things you used to control might not be done quite your way by someone else."
+  },
+  "common": {
+   "zh": "你们大概都不太习惯靠着别人，如今也都在学着少防一点。有时昨天放下了，今天又拿起来，这种反复，两个人倒是都懂。",
+   "en": "Neither of you, probably, is used to leaning on people, and you're both learning to be a little less guarded. Sometimes what was put down yesterday is picked up again today, and that back and forth is something you both understand."
+  },
+  "conflict": {
+   "zh": "谁做得多、谁更累，成了一场绕不开的比赛。一个刚喊累，另一个就搬出自己的，结果两份疲倦都没有被听见。",
+   "en": "Who does more and who is more tired has become a contest you can't get around. One of you mentions being worn out, the other counters with their own, and neither tiredness gets heard."
+  },
+  "communication": {
+   "zh": "带着戒心去听，好话有时也会变味。碰到让你刺了一下的句子，先请人再说一遍：也许是听岔了，也许那根刺真的在，听清了再决定怎么答。",
+   "en": "With your guard up, even kind words can turn sour. When a sentence stings, ask the person to say it once more: you may have misheard, or the sting may really be there, and once you're sure you can decide how to answer."
+  },
+  "body": {
+   "zh": "累积得久了，人会变得容易被小事惹着：水太烫，灯太亮，椅子太硬，样样都像在作对。这可能是累在说话，也可能是身体在请你多留意它一下。",
+   "en": "When tiredness has piled up, small things get to you: the water's too hot, the light too bright, the chair too hard, all of it against you. It may be the tiredness talking, or your body asking you to pay it some attention."
+  },
+  "mind": {
+   "zh": "别人的每句话，你都要翻过来看看背面藏着什么。翻得太勤，脑子也磨钝了，连先洗碗还是先收衣服这种小事，都定不下来。",
+   "en": "You turn over everything people say to check what's written on the back. Doing it so often has blunted your mind, and even a small matter like whether to do the dishes or the laundry first won't get settled."
+  },
+  "spirit": {
+   "zh": "撑到后来，守的是什么可能都说不出了，只剩下「不能倒」三个字。歇几天也好，真正在意的东西，往往是闲下来才浮上来的。",
+   "en": "After so long you may no longer be able to say what you're guarding, only that you mustn't fall. A few days off might do some good, since what you truly care about often surfaces when you're idle."
+  },
+  "persona": {
+   "zh": "你把戒备穿在外面：话少，没什么表情，问什么都说不用。有新的事情找上门，你先摆手，隔了一夜才承认自己有点想去。",
+   "en": "You wear your caution on the outside: few words, a blank face, “no need” to every offer. When something new comes knocking you wave it off, and only the next morning admit you'd rather like to go."
+  },
+  "shadow": {
+   "zh": "也许有一部分的你在等一个说得过去的理由，才准自己歇一歇。累了就可以歇，用不着先撑坏了什么，才算有资格。",
+   "en": "Part of you may be waiting for a respectable excuse before you let yourself have a rest. Being tired is reason enough to take one, and nothing has to break first to earn you the right."
+  },
+  "whole": {
+   "zh": "斗篷的边破了，也还是那件绣着金纹的斗篷。你也一样，磨旧的地方和原来的花样连在一起，才是你穿着合身的那一件。",
+   "en": "The cloak has a frayed edge and it's still the cloak with the gold embroidery. You're much the same: the worn parts and the original pattern belong together, and that's the one that fits you."
+  },
+  "origin": {
+   "zh": "打底的也许是一句「撑一下就过去了」。这句话本来只够用几天，你靠着它走了很远，如今光说给自己听也许不够了，可以找个人听你说说。",
+   "en": "Underneath it all there may be a phrase: “just hold on, it'll pass.” It was only meant to last a few days, and you've come a long way on it. Saying it to yourself may no longer be enough, and you could let someone else hear how it's been."
+  },
+  "disturbance": {
+   "zh": "也许是有人什么也没说，就在你旁边坐了下来。备好的那几句硬话没有用上，绷着的肩膀先松了，松了才知道绷了多久。",
+   "en": "Perhaps someone said nothing at all and just sat down beside you. The hard words you had ready weren't needed; your shoulders dropped first, and only then did you know how long you'd been holding them up."
+  },
+  "gravity": {
+   "zh": "最坏的那种可能，也许一直在吸着你：路过十件好事，眼睛还是先去找可疑的那一件。这样心里比较有准备，只是那十件好事长什么样，回头常常说不上来。",
+   "en": "The worst possibility may keep drawing you in: you pass ten good things, and your eyes still go first to the one that looks suspicious. It feels like being prepared, though afterwards you can seldom say what the ten good things were like."
+  },
+  "resources": {
+   "zh": "你把东西看得很紧，借出去一把伞也要惦记几天。越觉得不够，越舍不得用，新被子一直收在柜子里，人还盖着旧的。",
+   "en": "You keep a tight hold on things, and even a lent umbrella stays on your mind for days. The less there seems to be, the less you'll use it: the new quilt is in the cupboard and you sleep under the old one."
+  },
+  "roots": {
+   "zh": "回到住处，你也许还像在值夜，灯一盏盏地查，躺下了也留意着门外。能让你松下来的，可能只是有个信得过的人，拿着你的备用钥匙。",
+   "en": "Back at your place you may still be on night duty, checking lamp after lamp, listening for the door even in bed. What would let you relax could be as simple as someone you trust having your spare key."
+  },
+  "joy": {
+   "zh": "玩之前，你也许会先算一算值不值得费这个劲，算完就算了。兴致像受了潮的火柴，不必使劲划，先放在干爽的地方晾着。",
+   "en": "Before any fun you may work out whether it's worth the effort, and by the time you've finished the sum you've let it go. Your zest is like a damp match: there's no need to strike it hard, just leave it somewhere dry for now."
+  },
+  "daily": {
+   "zh": "你每天都在预支明天的力气，早上一睁眼就已经欠着。待办删掉三分之一，多半没有人发现，你却能准时吃上晚饭。",
+   "en": "Every day you borrow strength from the next, so you wake up already in debt. If a third of the list were cut, hardly anyone would notice, and you could have dinner on time."
+  },
+  "shared": {
+   "zh": "嘴上说着不用陪，你也许并不讨厌有人待在不远处，各做各的事。戒备放下来往往没有声音，可能只是某个下午，你在别人旁边打起了瞌睡。",
+   "en": "You say you don't need company, though you might not mind someone being nearby, each of you busy with your own things. A guard comes down without a sound; perhaps one afternoon you just doze off beside someone."
+  },
+  "horizons": {
+   "zh": "没去过的地方，你先想到麻烦；没听过的说法，你先想到陷阱。等歇够了再看一眼，它们也许就像一扇爬满红叶的旧花窗，只是陌生，算不上危险。",
+   "en": "Of places you haven't been, you think first of the bother; of ideas you haven't heard, you think first of the trap. Look again when you're rested, and they may be like an old window covered in red leaves, unfamiliar and not dangerous."
+  },
+  "calling": {
+   "zh": "你可能一直是那个不肯歇的人，名声和疲惫像画里的玫瑰和荆棘，长在了一处。想成为什么样的人，这道题值得在睡饱之后重新答一次。",
+   "en": "You may always have been the one who won't take a break, and your reputation and your tiredness have grown together like the roses and thorns in the card. Who you want to be is a question worth answering again after a proper night's sleep."
+  },
+  "community": {
+   "zh": "聚会你也许去得少了，去了也坐在靠门的位子。你仍想要这样一群人：在他们中间，你可以背对着门，安心把一顿饭吃完。",
+   "en": "You may be going to fewer gatherings, and sitting near the door when you do. You'd still like a group among whom you could sit with your back to it and finish a meal in peace."
+  }
+ }
+}

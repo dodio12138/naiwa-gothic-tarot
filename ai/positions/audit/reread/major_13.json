@@ -1,0 +1,132 @@
+[
+ {
+  "at": "up.message",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "有个用了很久的老办法，也许已经走到头了，只是你还顺手在用。留意自己提起它时，语气是不是已经像在说从前。",
+  "new_zh": "有一套办事的老法子，比如什么都先记在纸上再誊一遍，也许已经不合用了，只是手还照着来。留意自己提起它时，语气是不是已经像在说从前。",
+  "old_en": "A way of doing things that you've used for years may have run its course, though you still reach for it. Notice whether you already talk about it as if it belonged to the past.",
+  "new_en": "Some working method, such as writing everything on paper and then copying it out, may no longer suit, though your hands still follow it. Notice whether you already talk about it as if it belonged to the past.",
+  "why": "长期服药的人会读成「用了很久的药走到头了，可以停」。换成具体的办事步骤"
+ },
+ {
+  "at": "up.disturbance",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "也许有一样一直都在的东西停了，比如一份固定的安排，或者一个以为不会变的想法。它一停，周围的事都得重新找位置。",
+  "new_zh": "也许是一样你以为不会动的安排变了，比如一个固定的碰头时间，或者一条大家一直照着走的规矩。它一变，周围的事都得重新找位置。",
+  "old_en": "Something that had always been there may have stopped, such as a regular arrangement or an idea you thought was permanent. With it gone, everything around it has to find a new place.",
+  "new_en": "An arrangement you thought was fixed may have changed, such as a regular meeting time or a rule everyone had always gone by. With that altered, everything around it has to find a new place.",
+  "why": "死神牌上写「一直都在的东西停了」，刚流产（胎停）或刚丧亲的人会直接对号"
+ },
+ {
+  "at": "rev.cost",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "花费一开始可能看不出来。旧样子要靠不断修补来维持，这周一点，下周一点，等你想换的时候，手里剩下的力气也许不多了。",
+  "new_zh": "花费一开始可能看不出来。为了让旧安排还转得动，这周多跑一趟，下周多解释一句，等你想换的时候，手里剩下的力气也许不多了。",
+  "old_en": "The expense may not show at first. Keeping the old shape means constant patching, a bit this week, a bit the next, and by the time you want a change you might have little strength to spare.",
+  "new_en": "The expense may not show at first. Keeping an old arrangement going takes an extra errand this week, another explanation the next, and by the time you want a change you might have little strength to spare.",
+  "why": "「旧样子要靠不断修补来维持」落在做决定的牌阵里，重病或长期服药的人会读成继续治疗只是白费力气"
+ },
+ {
+  "at": "up.bond",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你可能觉得，你们之间有一种旧的相处方式走到头了，比如谁总让步、谁总拿主意。结束的是这套默契，往后怎么相处，可以重新商量。",
+  "new_zh": "你可能觉得，你们之间有一种旧的相处方式走到头了，比如谁总让步、谁总拿主意。结束的是这个老样子，往后怎么相处，两个人都愿意的话，可以重新商量。",
+  "old_en": "You may feel that an old way of being together has run out between you, such as who always gives in and who always decides. That arrangement is what's ending; how you go on from here can be talked over afresh.",
+  "new_en": "You may feel that an old way of being together has run out between you, such as who always gives in and who always decides. That pattern is what's ending; how you go on from here can be talked over afresh, if you both want to.",
+  "why": "把「谁总让步」叫作两人的「默契」，长期被压着让步的人会读成自己也同意过；商量也要双方都愿意"
+ },
+ {
+  "at": "up.body",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "旧的作息正在失效，熬夜、硬撑这些老办法不像从前那样管用了。这段时间宜多睡，日程空一点，让身体慢慢换到新的步调。",
+  "new_zh": "旧的作息和现在的日子不太合拍了，熬夜、硬撑也不再划算。这段时间宜多睡，日程空一点，让身体慢慢换到新的步调。",
+  "old_en": "The old routine is wearing out, and staying up or pushing through doesn't work as it once did. Extra sleep and an emptier schedule suit this stretch, while your body settles into a new rhythm.",
+  "new_en": "Your old hours don't quite match your days any more, and staying up or pushing through isn't worth what it costs. Extra sleep and an emptier schedule suit this stretch, while your body settles into a new rhythm.",
+  "why": "死神落在身体位，「失效」、wearing out 会被生病的人读成身体在垮"
+ },
+ {
+  "at": "rev.support",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "画里的园子荒了，玫瑰仍开得很满。守了这么久的旧东西里，也有还能用的：老朋友、老手艺、一套做惯了的办法，眼下都可以拿来搭把手。",
+  "new_zh": "画里的园子荒了，玫瑰仍开得很满。守了这么久的旧东西里，也有还能用的：老朋友、老手艺、一套做惯了的办法，眼下都可以拿来搭把手。",
+  "old_en": "The garden in the card is in ruins, and the roses are still in full bloom. Among the old things you've held on to, some still serve: a longtime friend, a practised skill, a method you know by heart.",
+  "new_en": "The garden in the card is in ruins, and the roses are still in full bloom. Among the old things you've held on to, some can lend a hand now: a longtime friendship, a practised skill, a method you know by heart.",
+  "why": "英文漏了「眼下都可以拿来搭把手」，没落到助力"
+ },
+ {
+  "at": "up.persona",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "在别人眼里，你说换就换：头发说剪就剪，桌子说挪就挪。你开始一件事，常常先从身边的小处动手，有人问起，才慢慢说想做什么。",
+  "new_zh": "别人先看到的是你的利落，说换就换，一点不拖。走近了才发现细处另有讲究，像画里那件黑斗篷绣着金玫瑰；你开始一件事，也是先把小地方打点好。",
+  "old_en": "People see someone who can change on the spot: hair cut on a whim, the desk turned to face another way. You tend to begin with something small close at hand, and only when asked do you say what you're starting.",
+  "new_en": "People notice first how briskly you make a change. Up close they find the detail, like the gold roses embroidered on the black cloak in the card, and when you begin something you see to the small parts first.",
+  "why": "补画面：斗篷上的金玫瑰；原来的「桌子说挪就挪」和家位的挪家具重复"
+ },
+ {
+  "at": "up.gravity",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "拉着你的，是一点想换个样子的心思。它不吵也不催，只是每次照老路走，脚下都觉得别扭，忍不住想试试从哪儿拐个弯。",
+  "new_zh": "拉着你的，是一点想换个样子的心思。它不吵也不催，只是点菜时手指会停在从没吃过的那一行，路过理发店也要多看两眼。",
+  "old_en": "What draws you is a wish to do things differently. It's neither loud nor pushy; only, each time you take the usual street it feels wrong underfoot, and you find yourself wanting to try another turning.",
+  "new_en": "What draws you is a wish to do things differently. It's neither loud nor pushy; only, your finger stops at the dish you've never ordered, and you look twice when you pass the hairdresser's.",
+  "why": "「照老路走、拐个弯」和建议位的「换条路回家」重复，换成具体生活场景"
+ },
+ {
+  "at": "up.community",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "圈子也许正在换样子，若有朋友渐渐淡了，未必是谁做错了什么。对还常来往的几位，你可能会想让他们认识现在的你。",
+  "new_zh": "圈子也许正在换样子，若有朋友渐渐淡了，未必是谁做错了什么。对还常来往的人，哪怕只有一位，你可能会想让对方认识现在的你：新迷上的歌，新学会的一道菜。",
+  "old_en": "Your circle may be changing shape, and if some friendships have thinned, it needn't be anyone's fault. With the people you still see, you might find yourself wanting them to know you as you are now.",
+  "new_en": "Your circle may be changing shape, and if some friendships have thinned, it needn't be anyone's fault. With whoever you still see, even just one person, you might want them to know you as you are now: the song you're hooked on, the dish you've just learned.",
+  "why": "补生活细节；「还常来往的几位」默认有朋友，改成一位也算"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你还在为一个从前定下的目标努力，只是说不清现在的自己还要不要它。放不下的，可能是当初向人宣布过的那句话。",
+  "new_zh": "你还在为一个从前定下的目标努力，像举着画里那面破了边的旗，白玫瑰还看得清，要不要接着举却说不准。放不下的，可能是当初向人宣布过的那句话。",
+  "old_en": "You're still working towards a goal you set long ago, though you can't say whether the present you wants it. What's hard to drop may be the fact that you once announced it to people.",
+  "new_en": "You're still working towards a goal you set long ago, as if holding up the tattered banner in the card: the white rose is clear, but whether to go on carrying it isn't. What's hard to drop may be the fact that you once announced it to people.",
+  "why": "补画面：破了边的旗和白玫瑰，正好接「向人宣布过」"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你向往的远方，有一部分也许只留在书里了，写到的那条老街，早就换了门面。真到了那里，看见的是它现在的样子，那也值得一看。",
+  "new_zh": "你向往的远方也许总带点旧：断了半截的石柱，爬满玫瑰的老墙，让人想知道它从前什么样。不妨也打听一下，那附近现在有什么好吃的。",
+  "old_en": "Part of the faraway place you long for may exist only in books by now; the old street they describe has had new shopfronts for years. Go there and you'd see it as it is today, which is worth seeing too.",
+  "new_en": "The faraway places you long for may all be a little old: broken columns, walls grown over with roses, the kind that make you wonder what they once were. You could also ask what's good to eat round there now.",
+  "why": "补画面：断柱和玫瑰；原来的老街换门面和环境位的换招牌重复"
+ },
+ {
+  "at": "rev.common",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你们也许守着同一份旧回忆，也守着几条没人再细想的老规矩。它们让你们觉得亲，也让人不太好开口，说有些地方已经不合适了。",
+  "new_zh": "你们也许守着同一份旧回忆，也守着几样年年照办的安排。它们让你们觉得亲，也让人不太好开口，说有些地方已经不合适了。",
+  "old_en": "You may share the same old memories, along with a few long-standing rules nobody examines now. They make you feel close, and they also make it awkward to say that some parts no longer fit.",
+  "new_en": "You may share the same old memories, along with a few things you do the same way every year. They make you feel close, and they also make it awkward to say that some parts no longer fit.",
+  "why": "「老规矩」全牌四处，这里换掉"
+ },
+ {
+  "at": "rev.mind",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "脑子里还按从前的样子排日子：周末怎么过，东西放在哪边，想到一半才记起已经不一样了。习惯总比事情走得慢，这不算你糊涂。",
+  "new_zh": "脑子里还按从前的样子排日子：几点出门，东西放在哪边，想到一半才记起已经不一样了。习惯总比事情走得慢，这不算你糊涂。",
+  "old_en": "Your mind still arranges life the old way, how the weekend goes, which side things are kept on, and halfway through you remember it's different now. Habits always lag behind events; it doesn't mean you're muddled.",
+  "new_en": "Your mind still arranges life the old way, what time to leave the house, which side things are kept on, and halfway through you remember it's different now. Habits always lag behind events; it doesn't mean you're muddled.",
+  "why": "「周末怎么过」全牌三处，这里换掉"
+ }
+]

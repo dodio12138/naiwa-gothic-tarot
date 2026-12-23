@@ -1,0 +1,212 @@
+{
+ "card": "major_18",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "光线不够的时候，影子总比东西大。",
+   "why": "被欺骗的人、在等检查结果的人读到，等于被告知「你怕的都比实际严重」。英文 always bigger 同样说死。",
+   "zh": "你可能正把猜测当成事实。哪些是亲眼看到的，哪些是夜里自己补上的，值得分开来看；光线不够的时候，影子的大小还作不得准。",
+   "en": "You may be taking guesses for facts. What you actually saw and what you filled in at night are worth looking at separately; in poor light, the size of a shadow doesn't tell you much either way.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "一个没回的电话，已经被你编出了三种结局",
+   "why": "写成了已经发生的事；在等医院或家人电话的人会觉得自己的担心被说成瞎编。",
+   "zh": "你的想象力容易跑在消息前面。一个没回的电话，也许就能在心里长出三种结局，真正去问一声的力气倒用光了。",
+   "en": "Your imagination tends to run ahead of the facts. One unreturned call may grow three endings in your mind, and leave no strength to simply ask.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "这时候给关系下结论可能早了点，走慢些，谁也别把谁落下。",
+   "why": "被伴侣伤害过、正犹豫要不要离开的人，会读成「先别下结论，再等等，别丢下对方」。",
+   "zh": "你们像在月光下并排走路，看得见彼此的轮廓，看不清表情。眼下看清了多少，就先认多少，没看清的地方，不用替对方补成好的，也不用补成坏的。",
+   "en": "It's as if you're walking side by side by moonlight, able to see each other's outline but not the expression. Count only what you can see for now; the parts you can't needn't be filled in, kindly or unkindly.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "摩擦多半起于猜。",
+   "why": "被骗的人读到「多半是你猜出来的」，像在说问题出在自己多疑；英文 Most of the friction 同样。",
+   "zh": "有些摩擦可能起于猜。一句「没事」被听成有事，一次晚回被读出别的意思，两个人像画里那对黑狗和白狼，对着同一个月亮各叫各的。",
+   "en": "Some of the friction may start with guessing. “I'm fine” is heard as not fine, a late reply is given a meaning, and you're like the black dog and white wolf, each howling separately at the same moon.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "拍照时你总站在光不太够的那一角，问起来就笑笑，说都好。",
+   "why": "写成用户的固定事实。另外「说都好」和英文 say anywhere's fine 不是一个意思。",
+   "zh": "拍照时你也许常站在光不太够的那一角，问起来就笑笑，说站哪儿都行。这点朦胧替你省了许多解释，也让人把你想得比实际上更难懂。",
+   "en": "In photographs you may often be in the corner with too little light, and when asked you smile and say anywhere's fine. The blur saves you a lot of explaining, and makes you seem harder to read than you are.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "白天你列得出十条不去的理由，到了晚上又走到了它跟前。",
+   "why": "断言用户夜里一次次回到明知不该去的东西跟前；正挣扎着不联系伤害过自己的人、或有自伤念头的人，读来像「你逃不掉」。",
+   "zh": "有样喜好你说不清好在哪里，却可能一再把你引过去，像潮水跟着月亮。白天你列得出十条不值得的理由，到了晚上灯一暗，又想把它拿出来摆弄一会儿。",
+   "en": "There may be a liking you can't quite explain that keeps drawing you back, as the tide follows the moon. By day you can list ten reasons it isn't worth the time; once the lights are low, you want to take it out and tinker a while.",
+   "resolution": "fixed",
+   "note": "成立。原改稿「去不去仍然由你」没说是去哪里，对有自伤念头的人更危险，改成写明是一样喜好。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "那个让你松一口气的细节",
+   "why": "刚知道坏消息或真相的人未必松了口气，像在替用户说「你其实轻松了」。",
+   "zh": "有些事正在变清楚，也许只是一声小小的「原来如此」。那个不起眼的细节，可能比你反复想过的大道理更说明问题。",
+   "en": "Some things are becoming clear, perhaps with only a small “oh, so that's it.” One unremarkable detail may explain more than all the theories you've gone over.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "有些先前让你费解的举动，忽然显得平常。",
+   "why": "被欺骗或被伤害过的人，会读成「对方那些举动其实没什么」。",
+   "zh": "你眼中的对方正变得清楚，有些先前让你费解的举动，现在连得上前因后果了。也许还不是全部，但你不再是对着一个影子说话了。",
+   "en": "In your eyes this person is coming into focus, and some puzzling behaviour now fits with what came before and after it. It may not be the whole picture, but you're no longer talking to a shadow.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个误会正在解开，你们发现彼此气的根本不是同一件事。有点好笑，也有点心疼，之前绕的那些弯，可以一起走回来。",
+   "why": "刚分手、被骗、被伤害过的人，会读成「都是误会，挺好笑的，回去吧」；而且把误会写成既成事实。",
+   "zh": "也许有一处误会正在解开，你们发现彼此气的可能不是同一件事。差在哪里看清楚了，之前绕的那些弯要不要一起走回来，可以慢慢想。",
+   "en": "Perhaps one misunderstanding is coming undone, and you find you may not have been upset about the same thing. Once you can see where you differed, whether to walk those detours back together is something you can take your time over.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你们好像都在等一句「错怪你了」，谁先开口都行，偏偏又都觉得该由另一头起头。",
+   "why": "被重话伤过的人，会读成「你先去道歉也行」。",
+   "zh": "误会也许解开了，当时说过的重话还留在那里。你们好像都在等一句「错怪你了」，又都觉得该由另一头起头，话就一直停在半路。",
+   "en": "The misunderstanding may have cleared, but the harsh words it caused are still lying about. You both seem to be waiting for “I misjudged you,” each thinking the other should begin, and so it stays unsaid.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "一句平常话，各自配上了最坏的语气，你们可能就是这样猜错过对方。",
+   "why": "和 rev.bond、rev.conflict 三段都在讲「误会解开后回头看」，跟 bond 几乎同义。共同基础换成两人共有的习惯。",
+   "zh": "你们大概都过过说话要先掂量的日子，也都不太想再回去。现在宁可多问一句「你是这个意思吗」，嫌啰嗦也问，这一点两个人可能倒是一致的。",
+   "en": "You've probably both known days when every word had to be weighed first, and neither of you is keen to go back. These days you'd both sooner ask “is this what you mean” once too often; that may be one habit you share.",
+   "resolution": "fixed",
+   "note": "成立。英文按中文「宁可多问」理顺。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "答案比想的平常，你松了口气，又有点不知道该拿之前那些担心怎么办。",
+   "why": "扰动位是打破平衡的变故。刚得到坏结果、刚知道被骗的人，会被告知「没那么严重，你松了口气」。",
+   "zh": "也许是一句顺口的解释，把你琢磨了很久的事轻轻说破了。答案和你想过的那些都不太一样，之前攒下的担心，一时不知道该往哪里放。",
+   "en": "It may have been an offhand explanation that quietly answered what you'd puzzled over for ages. It wasn't quite like any of the answers you'd imagined, and for a while you didn't know where to put all that earlier worry.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "哪些压根是自己吓自己。数目没变，夜里倒不再惦记了。",
+   "why": "欠债、手头紧的人会读成「你是自己吓自己」，还被断言夜里已经不愁了。",
+   "zh": "从前含糊的几笔，现在也许看得清了：哪些是真要付的，哪些只是听人说的，哪些还得再问一声。数目没变，好在知道该先看哪一笔。",
+   "en": "A few sums that used to be hazy may have come clear: which really have to be paid, which were only hearsay, which still need asking about. The figures are the same, but at least you know which one to look at first.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "真打开来，多半两三句话就能办完，难的原来是拆信封那一下。",
+   "why": "没拆的信可能是催款单或检查通知，「多半两三句就办完」说轻了。",
+   "zh": "一直绕开的那些活，没拆的邮件、没打的电话，现在看着也许没那么吓人了。真打开来，有的两三句话就能办完，办不完的，也至少知道是什么事了。",
+   "en": "The jobs you've been steering around, the unopened mail, the call not made, may look less frightening now. Once opened, some take two or three sentences; with the others, you at least know what they are.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "让它待一会儿，信任常是这时候落定的。",
+   "why": "秘密若是对方坦白的欺骗，会读成「安静一下信任就回来了」。",
+   "zh": "说出一个守了很久的秘密之后，两个人之间会有短暂的安静。那段安静不用赶紧填满，让它待一会儿，听的人和说的人，都需要一点时间。",
+   "en": "After a long-kept secret is told, there's a brief quiet between two people. Don't hurry to fill it. Let it stay a while; the one who listened and the one who spoke both need some time.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.body",
+   "ok": true,
+   "note": "写的是作息像月亮有亮有暗，没提不适，可以留。"
+  },
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "有「也许有几次」，落在一句能做到的话上，不算替人编事。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "和高塔逆位起源各说各的，本张里没有撞。"
+  },
+  {
+   "at": "up.environment",
+   "ok": true,
+   "note": "把不安归到周围传话的人多，替自责的人松了一下，可以留。"
+  },
+  {
+   "at": "rev.advice",
+   "ok": true,
+   "note": "去看原件、亲自看一趟，和正位建议不撞。"
+  }
+ ]
+}

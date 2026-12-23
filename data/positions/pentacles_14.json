@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_14",
+ "up": {
+  "message": {
+   "zh": "留意你手上已经能做主的事，可能比你平时说的要多。一段时间，一笔预算，一句推荐，放在哪里，哪里就会好办一些。",
+   "en": "Notice how much is already yours to decide; it may be more than you usually let on. An hour, a budget, a word of recommendation: wherever you place them, things get a little easier."
+  },
+  "past": {
+   "zh": "也许你曾花了很大力气把局面稳下来，定规矩，担责任，事事心里有数。大家记得的多半是后来的安稳，中间那些算到很晚的夜，可能只有你自己知道。",
+   "en": "You may once have worked hard to steady things, setting the rules and carrying the responsibility. What people remember is probably the calm that followed; the nights you sat up late working it out may be known only to you."
+  },
+  "present": {
+   "zh": "总有一块地方，你说话是有分量的，事情到了你这里，多半能定下来。那里的规矩已经立好，眼下更多是守住和微调，不必样样从头来。",
+   "en": "There's some area, large or small, where your word carries weight and most things get settled once they reach you. The rules there are in place, so it's mostly a matter of keeping and fine-tuning, with little need to start from scratch."
+  },
+  "future": {
+   "zh": "顺着走，你手里的东西可能会更成规模，要照看的人和事也跟着多起来。做到多大算合适，也许会慢慢变成你自己要画的一条线。",
+   "en": "If things continue this way, what you hold may grow to a fair size, with more people and matters to look after. How large is large enough could gradually become a line for you to draw."
+  },
+  "obstacle": {
+   "zh": "有些事用钱能办，顺手的时候，就容易样样都想这么办。东西可以送得周全，坐下来待一个钟头却没有价钱，账上不写，也就容易往后排。",
+   "en": "Some things can be settled with money, and when that comes easily it's tempting to settle everything that way. Gifts can be generous, but an hour of company has no price, never shows up in the accounts, and tends to be put off."
+  },
+  "advice": {
+   "zh": "用你手上的位置替一个人开一扇门：写一封推荐，引见一位朋友，或者在饭桌上把话头递给还没开口的那一位。",
+   "en": "Use your position to open one door for somebody: write a recommendation, make an introduction, or, at the table, pass the conversation to the person who hasn't spoken yet."
+  },
+  "support": {
+   "zh": "你有实打实的家底：经验，信誉，处理过麻烦的手。画里那张王座的靠背很高，你背后也有这样一块可以倚着的东西。",
+   "en": "You have real reserves: experience, a good name, hands that have dealt with trouble before. The throne in the picture has a tall back, and you too have something solid to lean against."
+  },
+  "hidden": {
+   "zh": "你的沉着底下，也许有一份不敢出错的压力。大家都当你有办法，你可能也就没提过，有些决定其实是咬着牙做的。",
+   "en": "Beneath your composure there may be some pressure never to get it wrong. Everyone assumes you know what to do, so perhaps you've never mentioned that a few of those decisions took all the nerve you had."
+  },
+  "conscious": {
+   "zh": "你要的是一份守得住的成果，养得活自己，也照应得到身边的人。你会把它拆成数目和期限，一项一项去落实。",
+   "en": "You want an achievement that lasts, enough to support yourself and look out for those around you. You break it down into figures and deadlines and work through them one by one."
+  },
+  "self": {
+   "zh": "你习惯做兜底的那个人，也为此自豪。最让你上火的，是坏消息拖到最后才讲；早一点把实话告诉你，在你看来就是信得过你的判断。",
+   "en": "You're used to being the one who catches what falls, and you take pride in it. Nothing annoys you like bad news saved till last; being told the truth early is, to you, what trust in your judgement looks like."
+  },
+  "other": {
+   "zh": "你看到的对方成熟，有担当，遇事不慌。你去商量一件小事，出来时多半带着一整套办法，虽然有时候，你原本只是想抱怨两句。",
+   "en": "You see someone mature and responsible who doesn't panic. You go in with a small problem and mostly come out with a complete plan, even though there are times when you only wanted to grumble a little."
+  },
+  "bond": {
+   "zh": "在这段关系里，你觉得有靠：真遇上事，心里知道可以找谁。日子有了余裕，偶尔一起做件不划算的事，坐很远的车去吃碗面，也很添趣味。",
+   "en": "This is a relationship you feel you can lean on: when something comes up, you know whom to turn to. With that much steadiness to spare, an impractical outing now and then, a long ride just for a bowl of noodles, adds some fun."
+  },
+  "environment": {
+   "zh": "你打交道的地方，看上去有规模、有章法，说了算的人也看重成绩。拿得出实在的东西，在这里就比较容易说上话。",
+   "en": "The places you deal with seem well established and well run, and those in charge care about results. If you can put something solid on the table, it's fairly easy to be heard here."
+  },
+  "hopes": {
+   "zh": "你想象过什么都不缺的那一天，到时终于可以歇下来。你也隐约担心，有了那么多要守的东西，反而再也没有哪天能歇。",
+   "en": "You've imagined the day when nothing is lacking and you can finally rest. You also half suspect that with so much to guard, there might never be a day for resting again."
+  },
+  "option": {
+   "zh": "来问你意见的人可能变多，电话里常听见一句「还是得你定」。你也许话说得慢些了，手边能调动的多，玩笑倒未必还能随便开。",
+   "en": "More people might come for your opinion, and “it's really up to you” could become a familiar phrase on the phone. You may speak more slowly, with more at your disposal and less freedom to joke about it."
+  },
+  "factor": {
+   "zh": "这件事做大以后，你还愿不愿意天天跟它打交道，也要掂一掂。规模一上去，内容会变样，从亲手做，变成看账、见人、替人拿主意。",
+   "en": "Weigh whether you'd still want to deal with this every day once it had grown. With size the work itself changes, from making things with your own hands to reading accounts, seeing people and deciding on their behalf."
+  },
+  "gain": {
+   "zh": "好的材料，合适的人，对的时候，你也许都等得起，不必样样从最省的选起。身边有人遇到难处时，你可能也拿得出东西来帮。",
+   "en": "Good materials, the right people, the right moment: you might be able to afford to wait for them all instead of starting from the cheapest. When someone near you is in difficulty, you could also have something to offer."
+  },
+  "cost": {
+   "zh": "要管的账、要见的人、要负的责任，可能一直跟到饭桌上。有人来找你，你也许会先想一想，对方是来看你，还是来办事。",
+   "en": "Accounts to manage, people to see and duties to answer for may follow you to the dinner table. When someone comes to visit, you might catch yourself wondering whether they've come for you or on business."
+  },
+  "common": {
+   "zh": "你们大概都习惯先把账付了、把人安顿好，再坐下来喝自己那杯。两个都爱照应场面的人碰到一起，常常要抢着买单。",
+   "en": "You probably both settle the bill and see to everyone else before sitting down to your own drink. When two people who like looking after the table meet, there's often a tussle over who pays."
+  },
+  "conflict": {
+   "zh": "两个人可能都习惯做主，小到买哪张桌子，也会变成谁说了算。各有各的经验和道理，难的是轮着来：这回听一个人的，下回听另一个的。",
+   "en": "You may both be used to being in charge, so even choosing a table can turn into a question of who decides. Each has experience and good reasons; the hard part is taking turns: one person's way this time, the other's the next."
+  },
+  "communication": {
+   "zh": "给别人的话留出空来，听完再接。先问意见，再说决定，顺序一换，对方听到的就是商量，不像通知。",
+   "en": "Leave room for what others have to say, and answer only when they've finished. Ask for opinions first and give your decision second; in that order, it sounds like a discussion instead of an announcement."
+  },
+  "body": {
+   "zh": "你吃得出好坏，也知道一顿饭慢慢吃才香。事情一多，最先省掉的往往就是这份从容；身体很认这个，能留住一顿是一顿。",
+   "en": "You can taste what's good, and you know a meal is better taken slowly. When there's a lot to do, that ease is often the first thing dropped; your body notices, and even one unhurried meal counts."
+  },
+  "mind": {
+   "zh": "你想问题先看全局：进多少，出多少，万一不成怎么收场。来来去去的担心其实就一件，接手的人够不够可靠。",
+   "en": "You look at the whole picture first: what comes in, what goes out, how to wind things up if it fails. The worry that keeps coming back is really a single one, whether the people taking over can be relied on."
+  },
+  "spirit": {
+   "zh": "你喜欢东西经得起用，也喜欢人经得起处：椅子坐了多年不晃，谈好的事不改口。看着身边的人因为你心里有底，你自己也就踏实了。",
+   "en": "You like things that stand up to use and people who stand up to time: a chair that hasn't wobbled in years, an agreement that isn't revised. When those around you feel sure of their footing because of you, you feel settled too."
+  },
+  "persona": {
+   "zh": "价钱你只报一次，报完就喝茶。对面的人看你不慌不忙，往往自己先把数字又算了一遍，发现确实公道。",
+   "en": "You name your price once and then drink your tea. Seeing you in no hurry, the person opposite usually goes over the figures again and finds that they're fair."
+  },
+  "shadow": {
+   "zh": "你也许不太习惯花钱买高兴。为一束过几天就谢的花付账，你会先在心里替它找个用处，找不到，就说是顺手带的。",
+   "en": "You may not be used to spending money on pleasure alone. Paying for flowers that last a few days, you look for a use for them first, and if there isn't one, you say you just happened to be passing."
+  },
+  "whole": {
+   "zh": "你算得清一笔账，也会为一句软话多给一点；拿得定主意，也有睡前反复想的时候。稳重不必滴水不漏，留着这些缝，你更像你自己。",
+   "en": "You can add up any account, and a kind word still gets a little extra out of you; you can make up your mind, and still turn it over before sleep. Being steady doesn't mean being watertight, and with these gaps left in, you're more yourself."
+  },
+  "origin": {
+   "zh": "难的那部分，也许早就有人做完了，可能是前人，也可能就是早几年的你：地界划清，账目理顺，门也装牢。后来的人和事，都是在这圈墙里安顿下来的。",
+   "en": "The hard part may have been done long ago, by those before you or by you some years back: boundaries drawn, accounts in order, a solid gate hung. Everyone and everything since has settled inside those walls."
+  },
+  "disturbance": {
+   "zh": "可能有人没照你定的规矩来，事情居然也办成了。你嘴上说「这回运气好」，过后却把那几条规矩翻出来，一条条想当初为什么定。",
+   "en": "Perhaps someone ignored the rules you'd set, and it worked out all the same. You called it a stroke of luck, and later you got those rules out and went through them one by one, trying to recall what each was for."
+  },
+  "gravity": {
+   "zh": "好东西对你有一股拉力：用料扎实的，做工讲究的，经营得井井有条的。看到了，你就想走近弄清它是怎么做成的，也想自己手里出一件。",
+   "en": "Good things pull at you: solid materials, careful workmanship, a place that's well run. When you see one, you want to go closer and learn how it was done, and to have something like it come from your own hands."
+  },
+  "resources": {
+   "zh": "在你看来，钱最好用的时候，是替在意的人挡掉一点麻烦。手头宽也好，紧也好，你更看重说话算数。",
+   "en": "To you, money is most useful when it spares someone you care about some trouble. Whether there's plenty or little of it, you set greater store by keeping your word."
+  },
+  "roots": {
+   "zh": "在你心里，家也许像一片要撑起来的屋顶，结实，不漏，底下的人淋不着雨。别忘了你自己也住在下面，不只是一根柱子。",
+   "en": "In your mind, home may be like a roof to be held up, sturdy and sound, keeping the rain off everyone below. Remember that you live under it too, and aren't only a pillar."
+  },
+  "joy": {
+   "zh": "你懂得享受：一块好木料，一瓶存了几年的酒，一桌请来的朋友。做东让你高兴，亲手做点不计成绩的小东西，也能让你玩得像个新手。",
+   "en": "You know how to enjoy things: a fine piece of wood, a bottle kept for years, a table of invited friends. Hosting makes you happy, and making some small thing with no thought of results lets you play like a beginner."
+  },
+  "daily": {
+   "zh": "一天里大大小小的事，多半要你来拍板：哪件先做，花多少，几点收工。日程排得有序，中间若留出一格空白，好主意常常就从那里冒出来。",
+   "en": "Large or small, most of the day's decisions fall to you: what comes first, how much to spend, when to stop. Your schedule is orderly, and when there's a blank square in it, that's often where the good ideas appear."
+  },
+  "shared": {
+   "zh": "你的安稳，也许会让挨着的人也跟着踏实，敢去试一些原来不敢试的事。共有的好处常常这样起作用：没有写进账里，却在别人身上长了出来。",
+   "en": "Your steadiness may make those close to you feel safe enough to try things they hadn't dared to. The good in sharing often works like this: it's entered in no ledger, and it grows in somebody else."
+  },
+  "horizons": {
+   "zh": "走得再远，你关心的也是一个地方怎么运转：靠什么吃饭，路由谁来修。你想弄懂的道理，是一样东西凭什么能立上一百年。",
+   "en": "However far you go, what interests you is how a place runs: what people live on, who mends the roads. The larger thing you'd like to understand is what allows something to stand for a hundred years."
+  },
+  "calling": {
+   "zh": "成绩单之外，你心里还有一本账：谁跟着你学到了本事，谁已经能独当一面。撑得起一摊人，对你来说，比数字再涨一截更有分量。",
+   "en": "Besides the results sheet you keep another account in your head: who has learned a skill beside you, who can now stand on their own. Being able to hold up a whole group of people weighs more with you than another rise in the numbers."
+  },
+  "community": {
+   "zh": "朋友拿不定主意时，也许常来问你，你也乐意帮着牵个线。自己那份站稳以后，往后的心愿里，可能渐渐添上了别人的名字。",
+   "en": "When friends can't decide, they may often come to you, and you're glad to make an introduction. Once your own footing is steady, other people's names may gradually find their way into your wishes."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "价钱写得清楚的东西，最容易拿来比较。陪人闲坐的一个下午标不出价，算账的时候，就常常被当成了零。",
+   "en": "Things with a clear price are the easiest to compare. An afternoon spent sitting with someone carries no figure, so when the sums are done it often gets counted as zero."
+  },
+  "past": {
+   "zh": "也许有过一段没人拿主意的日子，个个都说再等等，事情拖到不能再拖才定。最后定的是什么，你可能记不清了，记得的是等在那里的那种没底。",
+   "en": "There may have been a time when nobody would decide and everyone said to wait a bit longer, until it couldn't wait any more. You may not recall what was settled in the end, only how uncertain the waiting felt."
+  },
+  "present": {
+   "zh": "你有经验，也有办法，可眼下能调动的不多：权限不在手里，或者预算没有着落。有劲使不出，人就容易在小事上较真。",
+   "en": "You have the experience and the know-how, but little you can move just now: the authority isn't yours, or the budget hasn't come through. With nowhere to put that strength, it's easy to become fussy over small things."
+  },
+  "future": {
+   "zh": "规矩可能会越立越细，事情照你的意思走，主动来找你说话的人却未必多。哪天外面的情形变了，也许正好是重新商量的时候。",
+   "en": "The rules may grow ever more detailed, and things might go your way without many people coming to talk to you of their own accord. If circumstances change someday, that could be a good moment to discuss it all afresh."
+  },
+  "obstacle": {
+   "zh": "定下的事你不许再动，别人提个意见，你听成了挑战。外面的情形换了几轮，你的规矩还停在当初最管用的那一版。",
+   "en": "Once you've settled something, nobody may touch it, and a suggestion sounds to you like a challenge. Circumstances have changed several times over, while your rules are still the version that worked best back then."
+  },
+  "advice": {
+   "zh": "这周做一件没有回报的事：教人一点本事，或者白白陪上一个钟头。做完不提，也不等对方道谢。",
+   "en": "Do one thing this week that brings nothing back: teach somebody a bit of what you know, or simply give an hour of company. Afterwards, don't mention it, and don't wait to be thanked."
+  },
+  "support": {
+   "zh": "账本翻开来，哪里漏了，哪里撑得太满，一笔笔都看得见。数目不会哄你，也不会数落你；先认清最大的那一处，心里也许就没那么悬着了。",
+   "en": "Open the books and you can see, item by item, where things leak and where they're stretched too thin. Figures don't flatter, and they don't scold either; once you know which gap is the largest, there may be a little less to dread."
+  },
+  "hidden": {
+   "zh": "不停地攒，也许是因为心里有个声音在说「万一哪天不够」。数目涨上去了，那个声音可能并没有变小，只是被忙碌盖住了。",
+   "en": "Perhaps you keep accumulating because something in you says there may come a day when it isn't enough. The figures have gone up, and that voice may be no quieter, only drowned out by how busy you are."
+  },
+  "conscious": {
+   "zh": "你想赢，想要更多，也想让事情照你的意思来。代价你看得见一些，只是眼下还觉得付得起。",
+   "en": "You want to win, you want more, and you want things done your way. You can see some of the price; for now you think you can afford it."
+  },
+  "self": {
+   "zh": "数字好看，你就挺直了腰；不好看，就不太想见人。你也许一直想确认一件事：把成绩和家底都放到一边，照样有人愿意陪你走一段路。",
+   "en": "When the numbers look good you stand tall, and when they don't you'd rather not see people. Perhaps there's one thing you've long wanted to be sure of: that with results and assets set aside, someone would still walk with you."
+  },
+  "other": {
+   "zh": "你问对方好不好，听到的是这个月忙成了什么、又办成了什么。你看到的是一份很长的成绩单，心里想要的，也许是一个什么都不办、只坐着说话的下午。",
+   "en": "You ask how this person is and hear what they've been busy with and what they've brought off this month. What you see is a long list of results, when what you'd like may be an afternoon of doing nothing but talk."
+  },
+  "bond": {
+   "zh": "东西添得勤，坐下来说话的时候少。从你这边看，忙不过来就送一份礼，拌了嘴就请一顿贵的，情分像是都折成了价钱，反倒不好再问别的。",
+   "en": "Things get bought often, and time to sit and talk is scarce. From your side, being busy is made up for with a present and a quarrel with an expensive meal, as if the fondness had been turned into prices, which makes it awkward to ask for anything else."
+  },
+  "environment": {
+   "zh": "你身边的风气看重数字和位置，谁有用，谁就坐得近。待得久了，你也容易先掂量一个人能带来什么，再决定聊多久。",
+   "en": "The climate around you favours numbers and position; the more useful someone is, the closer they sit. Stay in it long enough and you too may start weighing what a person can bring before deciding how long to talk."
+  },
+  "hopes": {
+   "zh": "别人劝你改一改，你当场不应，回头又会想一遍。你怕一改就等于认了从前不对，可你在等的，也许正是一个能说服你的人。",
+   "en": "When someone urges you to change course, you don't respond, and later you go over it again. You're afraid that changing would mean admitting you were wrong before, yet what you're waiting for may be someone who can convince you."
+  },
+  "option": {
+   "zh": "走这边，你可能会拿到更多好处，也更容易被它们占住。或许有一阵子，你见谁都像在谈条件，连吃顿饭也惦记着结果。",
+   "en": "This way you might come into more advantages and find yourself more taken up with them. For a while, every meeting could feel like a negotiation, and even over dinner you may be thinking of the outcome."
+  },
+  "factor": {
+   "zh": "有些东西标不出价，所以总在比较里排到最后，比如一个人的信任，一段不用赶的黄昏。它们不会自己开口，得由你替它们占个位置。",
+   "en": "Some things carry no price tag and so come last in every comparison: a person's trust, an evening with no hurry in it. They won't speak up for themselves, and it falls to you to keep them a place."
+  },
+  "gain": {
+   "zh": "开价的时候声音不发虚，这一点也许能练出来。如果你一向太好说话，先硬气一阵，可能刚好把自己那一份补回来。",
+   "en": "Naming your price without a wobble in your voice might be something you pick up here. If you've always been too accommodating, a spell of firmness could bring your own share back to you."
+  },
+  "cost": {
+   "zh": "可能要拿人情去换。事事讲价，得到的会列得很清楚，少掉的不容易列出来：几个肯说真话的人，几次不为什么的聚会。",
+   "en": "It may be paid for in goodwill. When everything is bargained over, the gains are easy to list and the losses aren't: a few people who'd tell you the truth, a few evenings together for no reason at all."
+  },
+  "common": {
+   "zh": "你们可能都要强，也都习惯用目标来推着自己走。一起拼的时候很合拍，等到闲下来，反倒不知道聊什么。",
+   "en": "You may both be competitive and used to driving yourselves with targets. When there's something to strive for you're well matched, and when things go quiet you hardly know what to talk about."
+  },
+  "conflict": {
+   "zh": "付钱的时候，最容易看出谁说了算。菜单递给谁，最后听了谁的，都是些小动作，看在眼里却有分量；钱花得越多，有些话反倒越不好开口。",
+   "en": "Paying is when it shows who's in charge. Who gets handed the menu, whose choice it ends up being: small gestures, but they register. The more money has been spent, the harder certain things become to say."
+  },
+  "communication": {
+   "zh": "谈钱的话和谈心的话，分开来说。账单摊在桌上的时候，再软的句子也像在报价；先把数目定完，收起来，别的事换个地方慢慢讲。",
+   "en": "Keep talk about money apart from talk about feelings. With the bill lying open, even a gentle sentence sounds like naming a price; settle the figures, put them away, and take the rest somewhere else, slowly."
+  },
+  "body": {
+   "zh": "吃饭时谈事，睡觉也算着时间，身体有时被当成一台该出活的机器，这未必都由得你。它想要一段什么都不产出的时候，靠着椅背发一会儿呆就很好。",
+   "en": "Business over meals, sleep by the clock: your body sometimes gets treated like a machine, and that may not be all your doing. It would like some time that yields nothing, like leaning back in a chair and letting your mind drift."
+  },
+  "mind": {
+   "zh": "你的心思多半在防：防吃亏，防失手，防别人占了先。防得越严，越难分神去想，这件事你本来喜不喜欢。",
+   "en": "Most of your thinking goes into guarding: against a bad deal, against a slip, against someone getting there first. The tighter the guard, the harder it is to spare a thought for whether you liked this to begin with."
+  },
+  "spirit": {
+   "zh": "目标达到了一个又一个，高兴却维持不了几天。你想要的寄托也许不在「更多」里，在某件没人给钱、你还是会做的事情里。",
+   "en": "You reach one target after another, and the gladness lasts only a few days. The meaning you're after may not lie in having more, but in something you'd do even if nobody paid you."
+  },
+  "persona": {
+   "zh": "像画里的玫瑰，花开得很浓，带刺的枝条伸在最前面，想靠近的人难免先停一停。你开始一件事时，也常常先立规矩，再打招呼。",
+   "en": "Like the roses in the picture, richly in bloom with thorny stems reaching to the front, you make people pause before coming closer. When you start something, too, the rules often arrive before the greeting."
+  },
+  "shadow": {
+   "zh": "管惯了的事真要交出去，你心里也许会空一下。被人需要和说了算，有时挨得很近，不容易分；觉出自己有一点舍不得，也很寻常。",
+   "en": "Handing over something you've long been in charge of may leave you feeling a little empty. Being needed and having the say can lie so close that they're hard to tell apart, and it's quite ordinary to notice some reluctance."
+  },
+  "whole": {
+   "zh": "椅背两角的公牛头看着很硬，斗篷上绣的倒是葡萄和叶子。你说硬话的时候，心里也许正替人着急；让人看见后面这一半，不会折损你的分量。",
+   "en": "The bull heads on the throne look hard, while the cloak is embroidered with grapes and leaves. When you speak harshly, you may be worrying about someone underneath; letting that other half show takes nothing away from your standing."
+  },
+  "origin": {
+   "zh": "起点上摆着的，可能是一个数目：要赚到多少，要做到多大，才算成。数目好记，也好用，只是别的理由说不成数，慢慢就不大有人提起了。",
+   "en": "What stood at the start may have been a figure: how much to make, how big to grow before it counted. A figure is easy to remember and to use, but the other reasons couldn't be put into numbers, and people gradually stopped mentioning them."
+  },
+  "disturbance": {
+   "zh": "可能是一笔账忽然对不上，也可能是一样你以为出价就能办到的事，对方摇了头。靠钱和规矩稳住的局面，有一角不听使唤了。",
+   "en": "It may have been an account that suddenly didn't add up, or something you assumed could be had for the right price, and the answer was no. One corner of a situation held steady by money and rules stopped obeying."
+  },
+  "gravity": {
+   "zh": "走到哪里，你先看见的都是价钱：值多少，赚多少，亏不亏。这样算很少出错，只是脚步也跟着它走，没标价的地方，你就很少拐进去了。",
+   "en": "Wherever you go, the first thing you see is the price: what it's worth, what it would make, whether you'd lose. The sums are rarely wrong, but your feet follow them too, and you seldom turn in where nothing has a tag."
+  },
+  "resources": {
+   "zh": "手里的东西多也好，少也好，也许都还缺一本说得清的账：钱去了哪里，答应过谁什么。真正贵重的那几样，反而从来没有写进去。",
+   "en": "Whether you have much or little, what may be missing is a clear set of books: where the money went, what was promised to whom. The few items that are truly precious to you have never been entered at all."
+  },
+  "roots": {
+   "zh": "能置办的也许都置办了，住处还是差一点让人松下来的味道。让你安心的未必是更大的地方，或许只是一张从来不用来谈事的桌子。",
+   "en": "You may have bought everything a home needs, and the place still lacks whatever lets a person relax. What would settle you might not be more space, just a table where business is never discussed."
+  },
+  "joy": {
+   "zh": "玩也要玩得值，票价，排名，收藏涨了多少，你都记着。快乐被算过一遍就淡了，喜欢一样不会升值的东西，也许更尽兴。",
+   "en": "Even fun has to be worth it: you remember the ticket price, the ranking, how much the collection has gone up. Pleasure fades once it's been calculated, and you might enjoy yourself more with something that never gains value."
+  },
+  "daily": {
+   "zh": "几件该拍板的事一直悬着，几种办法摆在面前，看来看去又觉得哪里都不对。一天也许过得很忙，改来改去，回电话，真正定下来的没有一两件。",
+   "en": "Several decisions have been left hanging: a few options lie in front of you, and none of them seems right however you look. The day may be full of revisions and calls, and hardly one or two things actually get settled."
+  },
+  "shared": {
+   "zh": "什么都折成数目以后，人情也容易被标上价，收的人不自在，给的人也未必痛快。有几样东西也许可以不算，比如陪着走的那段路。",
+   "en": "Once everything is turned into figures, kindness easily gets a price tag too, and neither the one receiving nor the one giving feels quite right. A few things might go uncounted, such as the walk you took together."
+  },
+  "horizons": {
+   "zh": "你去过的地方，读过的书，容易变成谈资和筹码。换一个头衔不顶用、谁也不认识你的地方待几天，看到的可能会很不一样。",
+   "en": "The places you've been and the books you've read easily turn into talking points and bargaining chips. A few days somewhere your title means nothing and nobody knows you might show you something quite different."
+  },
+  "calling": {
+   "zh": "你想成为的样子没有变小，只是眼前这个位置施展不开。先把手上这一小块管得漂亮，比起等一张更大的椅子，也许更见你的本事。",
+   "en": "What you want to become hasn't shrunk; the position you have simply doesn't give you room. Running this small patch beautifully may show your ability better than waiting for a larger chair."
+  },
+  "community": {
+   "zh": "在一群人里，你可能习惯坐主位，话题也跟着你走。哪天坐到边上去听，也许会发现，有人一直留着一个好主意，没找到空讲。",
+   "en": "In a group you may be used to the head of the table, with the talk following your lead. Sit at the edge and listen some day, and you might find that somebody has been saving a good idea and never found an opening."
+  }
+ }
+}

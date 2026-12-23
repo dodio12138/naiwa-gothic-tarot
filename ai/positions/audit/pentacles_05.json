@@ -1,0 +1,255 @@
+{
+ "card": "pentacles_05",
+ "read": 76,
+ "verdict": "76 段中英文都逐段读过，并对照了牌面。画面无误，没有预测和吓人的话，多数段落具体、克制。主要问题是重复：正位靠「省着用」和「嘴上说没事」撑了大半，逆位靠「人情怎么还」和「省惯了松不下来」；另有几段把用户家里、两个人的过去写成了事实。",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "得省着烧",
+   "why": "「东西少、省着用」撑了约十二段：past「学会了省」、future「照这样省着、撑着」、support「一点东西能分成几份」、conscious「哪些可以先不买」、other「像在省着用」、option「都得省着用」、gain「把少的东西用好」、cost「精打细算」、body「得省着烧」、origin「得省着走」、resources「再省也不愿意省」、shared「悄悄省着」。其中四段几乎是同一个「得省着 X」的说法。超过同一层意思八段左右的上限。",
+   "fix": "留 body、cost、resources、origin 等四五段，其余换到这张牌的别的层：被冷落、相依的韧性、门关着进不去（states.blocked 几乎没用）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "别人听见的只有「没事」",
+   "why": "「嘴上说没事、不开口」撑了约九段：past「学会了不开口」、obstacle「没事」、hidden「先替人家拒绝了自己」、hopes「还行」、persona「还过得去」、shadow「不用了」、communication「没事」、daily「很少提哪里该添一把手」、calling「把它说小一点」。hopes / persona / shadow / obstacle 四段连手法都一样：引一句搪塞话，再点破。",
+   "fix": "obstacle、hidden 保留；persona、shadow、hopes 里至少两段换掉引语和意思，daily 可改写资源不足本身。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把几份人情慢慢还上",
+   "why": "「受了帮助要怎么还」撑了约七段：present「盘算怎么赶紧还上」、obstacle「会欠下多少」、advice「不用当场想好怎么还」、option「习惯欠一点人情」、cost「几份人情慢慢还上」、spirit「不必原路还回去」、shared「不必算成债」。present、obstacle、advice 三段合起来就是同一段话。",
+   "fix": "保留 obstacle、advice、spirit，其余改写恢复的节奏、重新安排生活、找到新的支持。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有些只是还没改掉的习惯",
+   "why": "「省惯了、不敢松」的同一个场景反复出现：past「省惯了的手还有些紧」、hidden「备用的东西也囤得比需要的多」、hopes「付钱的那一刻你还是停住了手」、resources「花起来仍然小心」、conflict「还想再存一点」。past、hopes、resources 三段换位置也通。",
+   "fix": "past 改写那段日子留下的别的东西（比如更会看人、更懂分轻重），hopes 换一个不涉及付钱的动作。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那个位置你可能有点舍不得",
+   "why": "对刚丧亲、失恋或病后恢复的人，这句等于说「你其实喜欢难过时被迁就的待遇」。虽然有「可能」，仍会伤人，也带一点责怪。",
+   "fix": "换成不愿承认自己还没全好，或怕别人以为已经没事、期待一下子全回来；不说舍不得那段难处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "冷清过的地方又有了烟火气",
+   "why": "当成事实写用户家里「冷清过」、现在「桌边多了一把椅子」，没有余地。角色要求不假设家庭情况；家里刚少了一个人的人读到会很刺。英文同样是断言。",
+   "fix": "改成说什么样的地方会让人重新安心，加「也许」，去掉「冷清过」和多出一把椅子的既成事实。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们有一段一起熬过来的日子",
+   "why": "把两个人的共同经历写成事实；抽到的人可能刚认识对方，或难处根本不是一起过的。英文「a rough stretch that you got through together」同样断言。",
+   "fix": "加「也许」，或改写成现在看得到的共同习惯，如碰到麻烦会先商量。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "条件差，靠着一点帮衬才立住",
+   "why": "与 up.origin 撞意思：正位「人少，东西少，一上来就得省着走……紧一点成了你熟悉的常态」，逆位「条件差……最先学会的是求稳……总先看站不站得牢」，都是「起步条件差，于是养成谨慎的习惯」。只换了说法，看不出逆位。",
+   "fix": "逆位的重点放在「有人帮过一把，事情才起头」，后半句写这份帮衬带来的影响，不再落到谨慎。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "that first thought of “never mind”",
+   "why": "中文是「见到好东西先想『算了』」，英文漏了「见到好东西」这个前提，“never mind” 没头没尾，读者不知道在说什么。",
+   "fix": "补上情境，如 when you see something nice, your first thought is still “I'd better not”。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "在人群里你常站在边上",
+   "why": "群体属于猜测类角色，这里整句断言，没有余地。意思也和 up.self 相近：self「站在热闹外面……别人的话题总是接不上」，community「站在边上……聊的话题，都让你觉得隔着一层」。",
+   "fix": "加「可能」，并去掉话题接不上这一点，只写花费或时间让人难以常去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "眼下你可能正缺这样一个落脚处",
+   "why": "替用户判断家里没有安心处。有「可能」，但对刚分开或刚失去家人的人仍重，且角色要求不假设家庭情况。",
+   "fix": "停在「就算家了」，或改成说这样的地方可以很小、也可以在别人那里。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有人肯和你靠在一起",
+   "why": "断言用户身边有人。这张牌说的正是被冷落，独自一人的人读到会觉得说的不是自己。rev.support「已经有几只手伸了过来」同样断言。",
+   "fix": "改成「要是有人肯……」，或把重点放到后半句用户自己会过日子的本事上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "哪些可以先不买",
+   "why": "这个角色用在自我探索和凯尔特十字，问感情或人际时也会抽到，「先不买」把目标限在钱上，套进去别扭。",
+   "fix": "例子换成不限于花钱的，如哪些事可以先放一放。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "只给你挪个位子",
+   "why": "「让个位子、进来坐坐」在逆位连着出现：disturbance「过来坐坐」「有人让出位置」、roots「多了一把椅子」「请人来坐坐」、community「挪个位子」。正位 gravity 也是「进去坐坐」。",
+   "fix": "只留一处，community 换成别的小举动。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You needn't show only the unworn side",
+   "why": "“unworn” 说衣服时常指「没穿过」，读者要停一下才明白是「没磨破」；也和「完好的那面」有偏差。",
+   "fix": "改成 the side that's still whole 一类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "start by walking one extra stop",
+   "why": "「多走一站路」直译，英文里 walking one stop 不成说法。",
+   "fix": "改成 get off a stop early and walk the rest。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意那些你已经默认「没有」的东西",
+   "why": "正逆位的启示都以「留意」开头，和多数牌一样。",
+   "fix": "两段都换掉开头，逆位顺带加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "身边还有人和你站在同一场雪里",
+   "why": "断言用户身边有人，独自一人的人读来不对，和 up.support 同一个毛病。",
+   "fix": "去掉有人在旁边的断言，只写眼下的处境。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们正一起过一段不好过的日子",
+   "why": "把两个人的处境写成事实。up.common「你们都会先问一句够不够」同样。",
+   "fix": "bond 加「从你这边看」，common 加「也许」，例子写成「比如」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "事情是从「不够」开始的",
+   "why": "起因写成事实，没有余地。",
+   "fix": "加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "窟窿未必大",
+   "why": "替用户评变故的大小，对刚失去什么的人是说轻了。",
+   "fix": "去掉评大小的话，加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "已经有几只手伸了过来",
+   "why": "断言有人在帮，和正位助力同一个毛病。",
+   "fix": "改写成用户自己肯借力。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有几件也许还能笑着讲",
+   "why": "断言低谷已过，对还在难受的人太轻。",
+   "fix": "改成从用户这边看，语气软了一些，慢慢讲。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "重新攒起的那一份也许更合用",
+   "why": "丢掉的换成更合用的，丧亲、失恋的人读来是把失去说轻。",
+   "fix": "改成少了的未必补得回，但日子可以重新安排。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

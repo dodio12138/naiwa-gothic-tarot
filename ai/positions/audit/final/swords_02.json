@@ -1,0 +1,167 @@
+{
+ "card": "swords_02",
+ "issues": [
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "先不问新的人了。",
+   "why": "在决定要不要手术的病人、想离开施暴者的人照字面做，就是不再问医生、不再求助。英文 Stop asking new people 更硬。",
+   "zh": "闲聊来的意见先停一停；该请教懂行的人，该找人帮忙，都照样去。然后把已经知道的从头看一遍，只留心一样：哪一个，是你愿意自己担着的。",
+   "en": "Give casual opinions a rest for now, but keep asking those who really know, and anyone who can help. Then go over what you already know from the top, looking for one thing only: which choice you'd be willing to carry yourself.",
+   "resolution": "fixed",
+   "note": "成立；改稿只留了「请教」，想离开伤害自己的人时更需要的是求助，补上"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "事情要是能自己有个结果，你会松一口气。",
+   "why": "家人病危、在陪护的人会读成「等人走了你就松口气」，后面又有「时间替你定了」（time running out）。去掉时间，改成盼着有人替自己拿主意。",
+   "zh": "有时你也许盼着，能有个人替你把这件事定下来，省得自己开口。可真由别人定了，又正是你最不甘心的那种结果。",
+   "en": "At times you may wish somebody would settle this for you, so you wouldn't have to be the one to speak. Yet having it decided by someone else is exactly the outcome you'd find hardest to accept.",
+   "resolution": "fixed",
+   "note": "成立；「收场」/ending 再换成「结果」/outcome，陪护的人不至于想到别处"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 5,
+   "severity": "中",
+   "quote": "你们各有各的立场，也都讲得很客气，正因为客气，反倒听不出哪里可以商量。",
+   "why": "和 up.bond（客气的僵持，各守一边，不往前走）是同一件事。冲突改成「要答复」和「要时间」。",
+   "zh": "一个想现在就有答复，一个想再考虑几天。等的人觉得被晾着，拖的人觉得被逼着，说到后来，争的成了日子，那件事本身倒没谈上几句。",
+   "en": "One wants an answer now; the other wants a few more days to think. The one waiting feels left hanging, the one delaying feels cornered, and before long you're arguing about the date and have hardly touched the matter itself.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "等你先把胸前的剑放低一点，另一半或许才看得见",
+   "why": "被伴侣或家人伤害过的人会读成「先放下防备的该是你」。",
+   "zh": "两个人共有的事，也许正卡在需要一起拿主意的地方。你们各自握着一半的理由，先摊开哪一半都行；胸前的剑，等你觉得安心了再放低，也不迟。",
+   "en": "What the two of you share may be stuck at the point where you need to decide together. Each holds half of the reasons, and either half can go on the table first. The swords in front of your chest can come down later, once you feel safe.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "真正能选的比想象中少，也因此简单一些",
+   "why": "重病的人或家属等治疗方案时读到「能选的比你想的少，所以简单」，很冷。",
+   "zh": "接下来，事情可能会一点点摊开，有些地方未必好看。等最初那阵眼花过去，哪件要先看，哪件可以晚一点，你也许就慢慢分得出来了。",
+   "en": "From here things may be laid open bit by bit, and parts of it might not be pretty. When the first dazzle passes, you could slowly start to tell what needs looking at first and what can be left for later.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "就不能再拿「不知道」当理由了",
+   "why": "刚发现被骗的人会读成「你以前说不知道是借口」。",
+   "zh": "看清楚之后，就很难再回到不知道的时候了。你可能要亲口回绝一些人，也要自己担着选完之后偶尔冒出来的后悔。",
+   "en": "Once you've seen it plainly, it's hard to go back to not knowing. You may have to turn some people down in person, and carry whatever regret turns up now and then after choosing.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "有几件早就过了日子，有几件根本不归你管。麻烦比想象中少",
+   "why": "攒着账单、催款信的人会读成「没你想的那么严重」，而他手里过期的正是最麻烦的。",
+   "zh": "挡了很久的那摞事终于摊开来看，有几件过了日子，有几件根本不归你管，剩下的才要一件件来。一次全看见，眼睛会累，先挑哪件都算开了头。",
+   "en": "The pile you've kept at arm's length is finally spread out on the desk: a few items are past their date, a few were never yours, and the rest can be taken one by one. Seeing it all at once is tiring; whichever you pick first, it's a start.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许比想象的小，也比想象的具体",
+   "why": "刚发现欺骗或共同债务的人会读成「没那么严重」。留「具体」就够了。",
+   "zh": "那件一直没去看的共同的事，睁开眼以后，也许会从一团影子变成具体的几样。能指着它说「就是这里」，两个人就不用再各猜各的了。",
+   "en": "The shared matter you hadn't been looking at may turn, once your eyes are open, from a shadow into a few definite things. If you can point and say “it's here”, neither of you has to go on guessing.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你不再装作没有这件事了，可一睁眼，涌进来的东西比预想的多。让你更乱的，可能是问了太多人；其实要选的，始终只有那两样。",
+   "why": "和 rev.advice、rev.cost 同类：「不再装作」怪刚发现被骗的人，「问了太多人」让求助的人觉得不该问，「始终只有那两样」也是断言",
+   "zh": "你开始正眼看这件事了，可一睁眼，涌进来的东西比预想的多。各种说法一层叠着一层，真正要选的是哪几样，得多看一会儿才认得出来。",
+   "en": "You've begun to look at this squarely, but once your eyes were open, more came in than you expected. The accounts lie one on top of another, and it takes a while to make out what the choice really is.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "最费劲的那一下，也就是睁开眼，你已经做过了。先前用来装作没看见的力气，现在省了下来，正好拿去应付眼前的事。",
+   "why": "和 rev.cost 同类：「先前用来装作没看见的力气」，刚发现被骗的人会读成你早就知道、一直在装",
+   "zh": "最费劲的那一下，也就是睁开眼，你已经做过了。先前悬着心、猜来猜去的力气，现在省了下来，正好拿去应付眼前的事。",
+   "en": "The hardest part was opening your eyes, and you've done that. The effort that used to go into worrying and guessing has been freed up, and you can spend it on what's actually in front of you.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "You keep gathering more material, and it looks like caution. Beneath it there may be a wish for somebody to share the responsibility; you might be more afraid of choosing wrongly than you realize.",
+   "why": "英文直引号或美式拼写",
+   "zh": "你不断找更多资料，看着像谨慎，底下可能是想找一个能一起担责任的人。选错这件事，你也许比自己以为的更怕。",
+   "en": "You keep gathering more material, and it looks like caution. Beneath it there may be a wish for somebody to share the responsibility; you might be more afraid of choosing wrongly than you realise.",
+   "resolution": "fixed",
+   "note": "只统一英式拼写和弯引号，意思没动",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "末句「可能只是累了」把指责收住了，可以。"
+  },
+  {
+   "at": "rev.roots",
+   "ok": true,
+   "note": "「也许有什么话题」有余地，可以。"
+  },
+  {
+   "at": "rev.calling",
+   "ok": true,
+   "note": "「也许终于肯承认」略偏一边，但说的是用户自己的口气，没有替人选。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "两头之间就是牌义，也写出了维持平静要花力气。"
+  },
+  {
+   "at": "up.option",
+   "ok": true,
+   "note": "有「可能」「也许」，不偏向哪边。"
+  }
+ ]
+}

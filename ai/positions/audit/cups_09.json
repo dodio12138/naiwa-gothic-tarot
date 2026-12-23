@@ -1,0 +1,192 @@
+{
+ "card": "cups_09",
+ "read": 76,
+ "verdict": "画面准确，沟通、因素、起源、逆位自性写得好。最大的问题是吃喝撑满全牌，正逆位各有十几段落在食物和味道上，画里并没有吃的；逆位有两对角色撞意思，正位「启示」有一句会误伤人。",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没念叨，多半是因为已经有了",
+   "why": "人不再提一个愿望，也常是因为落空了、失去了。正在丧亲、失恋或刚放弃一件事的人读到「多半已经有了」会受伤；这段又是每日一签和单抽共用，读到的人最多。英文 you've probably gone quiet because you already have them 同样。",
+   "fix": "去掉这句推断，只请人留意手边有哪样曾经是愿望。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "眼睛还没歇，还在找第十只杯子该放哪里",
+   "why": "正位说的是满足、坐下来享受，这段后半句写成得到了仍不满足，正是逆位的牌义；和 rev.conscious「一直在追下一样东西」、rev.mind 也撞。",
+   "fix": "后半句回到享受本身，例如这一刻不必急着接下一件。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "好吃的，好看的，能让人坐下就不想走的",
+   "why": "吃喝的例子撑满了正位：advice（加道菜）、support（热汤）、conscious（吃得香）、bond（吃什么）、common（小馆子）、body（慢慢嚼的一餐）、spirit（这一口滋味）、persona（饭桌上）、shadow（夹菜）、gravity、resources（尝得到）、roots（饭菜偏热）、daily（午饭）、horizons（小摊）、community（吃到了什么），共十五段。几张位置连着读像在讲美食，而画面里并没有食物。",
+   "fix": "食物最多留五六段（body、daily、common 等），其余换成完成一件事、被认可、闲下来、庭院和水声这类满足。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "独自满足你已经会了",
+   "why": "放在讲亲密的位置，后面又接「再多一点」，「独自满足」很容易读出性暗示，不是原意。英文引号里 a bit more of it 也不自然。",
+   "fix": "换掉「独自满足」，例如「让自己高兴你已经会了」；英文改成 I'd love more of this。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "画里那张长椅，两种坐姿都容得下",
+   "why": "前面说的是「能拼」和「能躺」，拼不是一种坐姿，「两种坐姿」接不上，读者会找不到指什么。",
+   "fix": "改成椅子前后都有位置，或去掉坐姿，直接说两种样子都是你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "留意舒服在哪一口达到最满",
+   "why": "「舒服」「达到最满」搭配不当，像从英文 peak 译来的。",
+   "fix": "改成「留意吃到哪一口最舒服」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你的胃口和兴致都不错",
+   "why": "直接断言身体状况，胃口正不好的人（生病、伤心时常见）读来刺眼。",
+   "fix": "改写成喜欢什么样的舒服，不判断胃口好坏。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "很少说哪一样真正对胃口",
+   "why": "逆位同样被吃喝占满：present（没什么胃口、吃不出味道）、future（有了滋味）、self（一顿饭慢慢吃完）、bond（吃饭）、environment（好吃好玩）、hopes（没认真尝过）、gain（真的尝了）、cost（口味养刁）、common（吃点好的）、body（重口味）、spirit（端上来的容易腻）、persona（点菜）、shadow（忘了吃）、whole（胃口大）、shared、roots（煮一锅粥），共十六段。",
+   "fix": "留 common、whole、cost 等五六段，其余改用攒东西、赶场、名声、闲不下来的情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "再来一点就好",
+   "why": "「再要一点、追下一样」撑了太多段：message、past（「再来一点」）、future（「多来一点」）、conscious（追下一样）、option、hopes（多备几份）、mind（清单又长出两条）、shadow（先占住）、gravity，共九段，past、future、gravity 还用了同一句话。",
+   "fix": "这句引语只留在 gravity；past 和 future 换说法，option 或 mind 换一层意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每次享受完，你可能都要再忙一阵来抵账",
+   "why": "和 rev.obstacle「一歇着就觉得欠了谁的，或者想起还有人比你更拼」同一件事：歇着就愧疚、拿忙来还。阻碍和潜在影响分不开。",
+   "fix": "愧疚留给一处；hidden 改写没察觉的比较，或高兴总要经过别人点头才算数。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它多半是怕下回没有了，见到好的先占住，占住了又忘了吃",
+   "why": "和 rev.hopes「怕那点高兴会用完，所以总想多备几份……几乎没有一份认真尝过」意思和次序完全一样：怕没有、多占、没尝。",
+   "fix": "shadow 改写不愿承认的另一面，例如明明不快乐却怕显得不知好歹。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "一个嫌对方怎么都不够",
+   "why": "有歧义：先读成「嫌对方不够好」，和本意「嫌对方永远不满足」正好相反，英文 nothing is ever enough for the other 才对。",
+   "fix": "改成「一个觉得怎么做对方都不满意」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "群里的约会你也许很少缺席",
+   "why": "「约会」通常指两人恋爱约会，和「群里」搭不上。",
+   "fix": "改成「群里约的局」或「聚会」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那段日子你过得知足",
+   "why": "「那段日子」没交代过，又是断言（common 第 6 条）。",
+   "fix": "改成「你也许有过」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都懂得享受",
+   "why": "共同基础是猜测，没有余地。",
+   "fix": "加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "身边好吃好玩的一场接一场",
+   "why": "除了吃喝，和 bond、persona、community、joy 同写赶场，只换掉吃的会让赶场变成新母题。",
+   "fix": "改写周围劝人多要的声音。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许只是一次小小的扫兴",
+   "why": "「扰动」扎堆用「也许」起头（common 第 4 条）。",
+   "fix": "余地挪到句中。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都喜欢用「吃点好的」来打发坏心情",
+   "why": "共同基础是猜测，没有余地。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

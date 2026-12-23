@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_03",
+ "up": {
+  "message": {
+   "zh": "别人谈起你的手艺时，有些话说得很具体：哪一处好，哪一处没看懂。这样的话值得多听两遍，比一句「不错」有用得多。",
+   "en": "When people talk about your work, some of what they say is quite specific: which part is good, which part they couldn't follow. Those remarks deserve a second hearing, being far more useful than a simple “nice.”"
+  },
+  "past": {
+   "zh": "有些本事，你大概是跟在别人身边一点点学来的：看一遍，做一遍，错了再改。教过你的人也许已经少有联系，那次被纠正的手势，你的手还记得。",
+   "en": "Some of what you can do was probably learned bit by bit at someone's side: watch it, try it, get it wrong, fix it. You may seldom hear from whoever taught you, but your hands remember being corrected."
+  },
+  "present": {
+   "zh": "事情正处在几个人一起搭的阶段，各管一块，你那一块做得扎实。别人开始按你的进度来安排，你手上这一步，比看上去更要紧。",
+   "en": "Things are at the stage where several people are building together, each with a part, and yours is solid. Others have begun to plan around your progress, so the step in your hands matters more than it looks."
+  },
+  "future": {
+   "zh": "各人手上的那一块，可能会慢慢接到一处，接缝也越来越看不出来。做完那天，也许有人指着其中一处说好，而你清楚，那里改过多少遍、听过谁的意见。",
+   "en": "The parts each of you is working on may gradually join up until the seams are hard to find. On the day it's done someone might admire one particular spot, and you could be the one who knows how often it was redone and on whose advice."
+  },
+  "obstacle": {
+   "zh": "人一多，每个人都以为另一个人在管。图纸有三份，改动记在三个地方，活做得再细，也可能细在一张旧图上。",
+   "en": "With several people involved, each assumes someone else has it in hand. There are three copies of the plan with changes noted in three places, so however fine the work is, it may be following an old drawing."
+  },
+  "advice": {
+   "zh": "把做到一半的东西拿给一个懂行的人看，只请教一个问题：哪一处最该改。听完先改那一处，别的留到下一轮。",
+   "en": "Show something half finished to one person who knows the field, and ask only which part most needs changing. Fix that part first and leave the rest for the next round."
+  },
+  "support": {
+   "zh": "你身边大概有可以一起干活的人，各有各的专长。不懂的地方开口请教就行，你手上那门手艺，说不定也正是别人想请教你的。",
+   "en": "There are probably people around you to work with, each good at something. Where you're unsure you can simply ask, and your own skill may be just what others would like to ask you about."
+  },
+  "hidden": {
+   "zh": "作品立得住，也许还靠着没人夸的那几处，像脚手架上的绳结，和有人提前备好的料。你留意的多半是雕花，撑着雕花的可能是它们。",
+   "en": "What holds the work up may be the parts nobody praises, like the knots on the scaffold and the materials someone got ready beforehand. It's the carving that catches your eye, and these could be what the carving stands on."
+  },
+  "conscious": {
+   "zh": "你要把手上这一样做好，做到内行挑不出大毛病。光靠一个人不够，这你也清楚，所以愿意坐下来一起商量。",
+   "en": "You mean to do this piece well, well enough that an expert would find no serious fault. You know one person isn't enough for that, so you're willing to sit down and plan together."
+  },
+  "self": {
+   "zh": "你把自己看成还在学的人，有些底气，也肯听意见。让你不踏实的是含糊：谁担哪一块，做到什么样算好，讲明白了，你就能安心把心思花下去。",
+   "en": "You see yourself as someone still learning, with some confidence and an ear for other views. Vagueness is what unsettles you: once it's clear who takes care of what and what counts as good, you can put your heart into it."
+  },
+  "other": {
+   "zh": "在你眼里，对方做事靠谱，说好的部分总能交出来。你觉得和这样的人一起做点什么，心里不慌，哪怕谈的多半是正事。",
+   "en": "To you this person is dependable and always delivers their part. You feel at ease building something with someone like that, even if most of what you talk about is practical."
+  },
+  "bond": {
+   "zh": "你们像在合盖一座房子，一个想着样子，一个想着怎么立住，话题常常落到下个月、明年。踏实是这样来的，一块一块往上垒。",
+   "en": "It's as though you're building a house together, one thinking of how it looks, the other of how it stands, and talk often turns to next month or next year. That's where the solidity comes from, stone by stone."
+  },
+  "environment": {
+   "zh": "你待的地方看重真本事，也有人愿意教。标准定得不低，规矩讲得清楚，不懂的地方问得到人，手生一点也有时间慢慢练。",
+   "en": "You're somewhere that respects real ability, and there are people willing to teach. The bar is fairly high and the rules are clear; there's someone to ask when you're stuck, and time to practise if you're new to it."
+  },
+  "hopes": {
+   "zh": "完工那天，你盼着大家拍拍门框，说一声「我们做的」。在那之前你一直留着心，怕自己负责的那一截，正好是往后最先裂开的地方。",
+   "en": "On the day it's finished, you'd love to see everyone pat the frame and say “we made this.” Until then you keep a careful eye out, afraid that your section will be the first to crack."
+  },
+  "option": {
+   "zh": "墙上贴着图纸，有人提意见，有人等你这一块做完才好接手。你可能一天要说不少话，也会因为谁看懂了那处细节，暗暗高兴一会儿。",
+   "en": "Drawings on the wall, someone offering comments, someone waiting for your part before starting theirs. You may do a lot of talking in a day, and be quietly pleased when somebody notices that one detail."
+  },
+  "factor": {
+   "zh": "你最拿手的那一样，在这个决定里用不用得上，关系到起步有多费劲。用不上也不是不行，只是从头学起的时间也要算进来。",
+   "en": "Whether this decision would make use of what you do best affects how hard the start is. It needn't rule anything out if it doesn't, but the time it takes to learn from scratch belongs in the sum."
+  },
+  "gain": {
+   "zh": "手艺也许会在别人的一句指点里，忽然细了一层。完工那天，那东西上可能有你的名字，也有几个你服气的人的名字。",
+   "en": "A single remark from someone else might make your craft a shade finer. When it's finished, the piece may carry your name, alongside the names of a few people whose work you respect."
+  },
+  "cost": {
+   "zh": "你最得意的那个设计，可能会为了整体被改掉，改的人还说得有道理。开会、对图、等人，一天下来，真正握着凿子的时间也许没有多少。",
+   "en": "The design you're proudest of might be changed for the sake of the whole, and by someone with good reasons. After the meetings, the drawings and the waiting, there may not be many hours left with the chisel in your hand."
+  },
+  "common": {
+   "zh": "你们好像都看重把事情做像样，东西歪了一点，都忍不住要去扶正。一起忙得多了，大概说半句话，就知道下一步该谁来。",
+   "en": "You both seem to care about doing things properly, and neither can easily walk past something crooked. The more you've worked side by side, the more half a sentence is probably enough to know whose turn is next."
+  },
+  "conflict": {
+   "zh": "两个人都有自己的专业，也都觉得自己那套更对。摩擦常出在细节上：一个嫌图纸不切实际，一个嫌手上的活走了样。",
+   "en": "Each of you has your own expertise and believes in your own method. Friction tends to come over details: one finds the plan unrealistic, the other finds that the work has strayed from it."
+  },
+  "communication": {
+   "zh": "说事情时把图摊开：拿出草稿、样品，或者指着具体的一行来讲。画里那两位对着同一张图纸，意见不同也有个着落。",
+   "en": "Put the plan on the table when you talk: bring a draft or a sample, or point to the exact line. The two figures in the card face the same sheet, which gives a difference of opinion somewhere to land."
+  },
+  "body": {
+   "zh": "手上有活、身边有人搭伙的时候，你的精神比较好，一递一接就有了节拍。木头、泥土、布料这类摸得着的东西，也容易让你踏实下来。",
+   "en": "You're at your brightest with something in your hands and someone working beside you; passing things back and forth sets a beat. Wood, clay, cloth, anything you can touch, tends to steady you too."
+  },
+  "mind": {
+   "zh": "你想事情像看图纸，先有整体，再一格一格往里填。最近琢磨的多半是怎么配合：这一步谁来做，哪里得先问过别人。",
+   "en": "You think the way one reads a plan, the whole first and then each square filled in. Lately much of it is about coordination: who does this step, and where someone needs to be asked first."
+  },
+  "spirit": {
+   "zh": "你在意那些不大有人看的角落。画里拱上雕满了卷叶，很少有人会一片一片看过去，可雕的人自己知道，你敬重的正是这种知道。",
+   "en": "You care about corners that few people look at. The arch in the card is covered in carved leaves, and hardly anyone would study them one by one, but the carver knows, and that kind of knowing is what you respect."
+  },
+  "persona": {
+   "zh": "你的工具会先替你说话：磨好的凿子，卷了边的图纸，口袋里总有一支铅笔。看过的人，也许会先跟你聊起手艺，再想起来问资历。",
+   "en": "Your tools speak for you first: sharpened chisels, dog-eared drawings, always a pencil in the pocket. People who've seen them may start talking about the work before they think to ask about your background."
+  },
+  "shadow": {
+   "zh": "一起做事的人手脚粗一点，你说「没事，挺好」，心里可能已经想拆了重做。这份挑剔你不大提起，它和你的认真，也许是同一个来处。",
+   "en": "When someone you work with is a little rough, you say, “It's fine, looks good,” and may already be wanting to take it apart and redo it. You don't mention this fussiness much, though it perhaps comes from the same place as your care."
+  },
+  "whole": {
+   "zh": "一件东西从头到尾都有你：蹲着画线的，退远了眯眼看的，最后拿扫帚收碎屑的。手艺里装得下你的耐心，也装得下你的嘀咕。",
+   "en": "You're there from start to finish: crouching to mark the line, stepping back to squint, sweeping up the chips at the end. The craft has room for your patience, and for your muttering as well."
+  },
+  "origin": {
+   "zh": "这件事大概是几个人一起起的头，有人出图，有人出力，一开始就说好了各做各的那份。底子打得正，是因为那时肯坐下来把话讲明。",
+   "en": "Several people probably began this together, some bringing the plan and some the labour, each with an agreed part. The groundwork is solid because back then everyone was willing to sit down and spell things out."
+  },
+  "disturbance": {
+   "zh": "可能有个外行随口问起，为什么非得这样做。你张嘴要答，发现自己只是一直这样做；手还在动，心思已经绕回了图纸上。",
+   "en": "Perhaps an outsider casually asked why it had to be done this way. You opened your mouth to answer and found you'd simply always done it so. Your hands kept working, while your mind had gone back to the drawings."
+  },
+  "gravity": {
+   "zh": "有人等着接你这一截，你就放不下手。图纸摊在那里，别人的活连着你的活，本想早点走，眼睛扫到那个接口，又坐了回去。",
+   "en": "When someone is waiting for your part, you can't put it down. The plan lies open, their work joins on to yours, and just as you mean to leave early, your eye falls on the joint and you sit back down."
+  },
+  "resources": {
+   "zh": "手艺换来的不只有钱：有人肯教，有好工具可以借，名字能和一件像样的东西放在一起。它们抵不了工钱，算收成的时候，也值得另记一笔。",
+   "en": "A craft can bring in more than money: someone willing to teach you, good tools to borrow, your name beside a decent piece of work. They don't stand in for fair pay, but when you add up what you've gained, they deserve a line of their own."
+  },
+  "roots": {
+   "zh": "一个家能转起来，靠的是各人出一份手艺：有人会修东西，有人记得日子，有人负责把大家叫到一处。你也许正占着其中一角，自己未必觉得有多要紧。",
+   "en": "A home keeps running because each person brings a craft: one mends things, one remembers the dates, one gets everybody together. You may be holding up one of those corners without thinking it matters much."
+  },
+  "joy": {
+   "zh": "你喜欢能做出东西来的快乐，拼一件模型，排一出小戏，几个人一起烤坏一炉面包也算。有人搭伙，你会玩得更起劲。",
+   "en": "You enjoy fun that produces something: building a model, putting on a little play, even several people ruining a batch of bread together. Company makes you play with more spirit."
+  },
+  "daily": {
+   "zh": "你的一天里处处有别人的手艺：鞋跟是修鞋铺补的，刀是师傅磨的，你接过来，把自己那一段也做扎实。谁用了心，东西一到手就知道。",
+   "en": "Your day is full of other people's craft: a heel mended at the cobbler's, a knife somebody sharpened, and then you take over and do your own part just as soundly. When someone has taken care, you can tell as soon as the thing is in your hands."
+  },
+  "shared": {
+   "zh": "和人共有的，是一样一起做出来的东西：一个小项目，或者一套过日子的办法。肯把自己的想法交出去让人改，这份信任不小，亲近也会在里面加深。",
+   "en": "What you hold in common with someone is something made together, a small project or a way of running daily life. Letting another person revise your ideas takes real trust, and closeness can deepen through it."
+  },
+  "horizons": {
+   "zh": "你信的是做中学，道理要在手里过一遍才算懂。跟一位好师傅学上一阵，或去看看别处的老手艺，都能让你的眼界宽一些。",
+   "en": "You believe in learning by doing; an idea isn't understood until it has passed through your hands. Time with a good teacher, or a look at old crafts in another place, would widen your view."
+  },
+  "calling": {
+   "zh": "同行路过你做的东西，肯停下来多看两眼，这比一句客气的夸奖更让你受用。名声在你这里是一件件活垒起来的，最上面那一块总是最后才放。",
+   "en": "When people in your trade stop for a second look at what you've made, it pleases you more than any polite compliment. Reputation, as you see it, is built one piece of work at a time, and the top stone goes on last."
+  },
+  "community": {
+   "zh": "你喜欢有事可做的圈子，一起排练，一起办展，一起把一间旧屋子收拾出来。在这样的朋友中间，你的本事有用处，话也自然多起来。",
+   "en": "You like groups with something to do: rehearsing, putting on a show, fixing up an old room together. Among friends like these your skills are of use, and conversation comes easily."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "画里拿凿子的在架子上，看图纸的在架子下。留意你和一起做事的人是不是也隔着这么一层，都以为另一边已经知道了。",
+   "en": "In the card, the one with the chisel is up on the scaffold and the ones with the plan are down below. Notice whether there's a similar gap between you and the people you work with, each side assuming the other already knows."
+  },
+  "past": {
+   "zh": "有过一阵子，你出的力不少，提起的人不多。那点委屈也许已经淡了，留下的习惯是：与其跟人磨合，不如自己做完。",
+   "en": "There was a stretch when you put in a lot and few people mentioned it. The hurt may have faded, but a habit stayed: finishing things yourself seems easier than working them out with others."
+  },
+  "present": {
+   "zh": "活在做，人也在忙，拼到一起时总对不上。问题未必出在谁不够用心，也许一开始看的就不是同一张图。",
+   "en": "Work is being done and everyone's busy, yet the pieces don't fit. That may have little to do with anyone's lack of care; perhaps you never started from the same plan."
+  },
+  "future": {
+   "zh": "各做各的可能还会持续一段，直到两块东西拼不上，大家才围到同一张桌子前。那场谈话也许不太轻松，却可能是这件事头一回有了统一的尺寸。",
+   "en": "Everyone may carry on separately until two pieces refuse to fit and you all end up around one table. That talk might not be comfortable, yet it could be the first time the work has a single set of measurements."
+  },
+  "obstacle": {
+   "zh": "好手艺没被看见，你就懒得多说了。别人不知道这一步有多费工夫，排期时只给了半天，赶出来的样子又让人更觉得不过如此。",
+   "en": "Good work went unnoticed, so you stopped bothering to explain it. Nobody knows how long this step takes, so the schedule allows half a day, and the rushed result makes it look even less of a skill."
+  },
+  "advice": {
+   "zh": "动手之前，找合作的人把「做完是什么样」各自写一句，放在一起比一比。先补上两句话之间的差别，再开工。",
+   "en": "Before starting, ask whoever you're working with to write one sentence each on what “finished” looks like, and lay them side by side. Close the gap between them, then begin."
+  },
+  "support": {
+   "zh": "你的手艺是真的，有没有人夸都不会少一分。眼下看的人少，正好可以安静地练，把从前赶工留下的毛病补一补。",
+   "en": "Your skill is real and doesn't shrink for lack of praise. With fewer people watching just now, you can practise in peace and mend the faults that rushing left behind."
+  },
+  "hidden": {
+   "zh": "也许大家都在迁就同一处不合理，谁都以为别人知道原因。活做得别扭，可能就是从这里来的，只是没人提，怕显得自己外行。",
+   "en": "Perhaps everyone is working around the same awkward spot, each assuming somebody else knows the reason for it. That could be where the friction comes from, and it may go unmentioned because no one wants to look like a beginner."
+  },
+  "conscious": {
+   "zh": "你想先把话对齐，谁做哪一段、做到什么样算完，都落到纸上。有了这个，你才愿意接着往下做，省得白忙一场。",
+   "en": "You want everyone on the same page first, with who does which part and what counts as finished set down in writing. Once that's there you'd be glad to carry on, without the worry of working for nothing."
+  },
+  "self": {
+   "zh": "会的没处使，出的力也没怎么被提起，你有点像画里那把握在胸前、没有在敲的锤子。夸奖倒在其次，你想要的是有一块真正归你来做。",
+   "en": "With your abilities unused and your effort seldom mentioned, you're a bit like the hammer in the card, held to the chest and not striking. Praise comes second; what you want is a part that's truly yours to do."
+  },
+  "other": {
+   "zh": "你觉得对方总按自己的一套来，商量过的事转头又变了样。最让你没办法的是，做出来往往还不错，你那句「说好的不是这样」就更难开口。",
+   "en": "You feel this person always does things their own way, and what you agreed on changes shape soon after. The maddening part is that the result is often quite good, which makes “that isn't what we said” even harder to bring out."
+  },
+  "bond": {
+   "zh": "两个人都没少出力，拼到一起却对不上缝。你在意的那一处，对方像是没留意；对方忙了半天的，你也常常事后才看见。",
+   "en": "You're both putting in plenty of work, and the pieces still don't meet at the joins. The part you care about seems to go unnoticed, and what the other person has laboured over you often only see afterwards."
+  },
+  "environment": {
+   "zh": "这里看重成品，不太过问是怎么做出来的。时间不够、工具不齐，往往要等出了问题才有人听见，你手上的难处就常常没人知道。",
+   "en": "The finished piece is what counts here, and few ask how it got made. Too little time or missing tools are usually heard about only once something goes wrong, so the difficulties on your side often go unknown."
+  },
+  "hopes": {
+   "zh": "你把不满意写成了建议，写得很客气，等着有人读出来。真改了，往后还能一起做；要是没人提起，你怕自己下一回连建议也懒得写。",
+   "en": "You've turned your complaints into suggestions, politely worded, and you're waiting for someone to read between the lines. If things improve, you can go on working together; if nobody mentions it, you fear you won't bother next time."
+  },
+  "option": {
+   "zh": "同一件事，可能三个人有三种说法，你夹在中间来回问。习惯一个人做的话，多半会觉得被拖慢，有几次也许干脆想自己全做了。",
+   "en": "Three people might describe the same job three ways, with you going back and forth between them. If you're used to working alone it may feel slow, and now and then you might want to do the whole thing yourself."
+  },
+  "factor": {
+   "zh": "看看谁负责、谁拍板、做到什么程度算完，这几样有没有说明白。若还有没讲明的地方，它本身也要算进这个决定里。",
+   "en": "Look at whether it has been spelled out who is responsible, who decides, and what counts as finished. If anything is still unsaid, that belongs in the decision too."
+  },
+  "gain": {
+   "zh": "没人盯着的时候，做法可以全由你定。那件从头到尾按自己法子做的东西，也许不太合别人的尺寸，却可能正合你的手。",
+   "en": "With nobody watching, the method could be entirely yours. The thing you make your own way from start to finish might not fit other people's measurements, but it may fit your hand exactly."
+  },
+  "cost": {
+   "zh": "返工可能是最大的一笔开销：做好了又拆，拆了再等人点头。你也许还要忍一阵子，眼看自己的主意被算到别人名下。",
+   "en": "Redoing things may be the biggest expense: you finish it, take it apart, then wait for someone's approval again. You might also have to put up, for a while, with your idea being credited to somebody else."
+  },
+  "common": {
+   "zh": "你们都有本事，好像也都有点倔，碰到问题先各自想办法，很少一起坐下来。相像的地方在这里，错过彼此的地方也在这里。",
+   "en": "You're both capable and, it seems, both a bit stubborn; when a problem comes up, each goes off to solve it, and you seldom sit down together. That's where you're alike, and also where you miss each other."
+  },
+  "conflict": {
+   "zh": "一个说「早就讲过了」，一个说「从来没听过」，有时两边讲的都是实话。也许当时一个在讲大方向，一个在问今晚谁做，没落到同一件事上。",
+   "en": "One says, “I told you ages ago,” the other says, “I never heard that,” and sometimes both are telling the truth. One may have been talking about the big picture while the other was asking who was doing it tonight."
+  },
+  "communication": {
+   "zh": "提意见时，先说你看见对方做了什么，再说想改哪里：「这一段花了不少工夫，接口还差一点」。前半句有了着落，后半句才听得进去。",
+   "en": "When you have a criticism, say first what you can see the other person has done, then what you'd change: “A lot of work went into this part, and the join is still a little off.” The first half makes the second easier to hear."
+  },
+  "body": {
+   "zh": "你常常跟一处细节较劲到忘了吃饭，肩膀一直端着。几个人的活若是对不上节拍，最先乱的也是饭点，一个等一个，谁都没吃好。",
+   "en": "You wrestle with one detail until you've forgotten to eat, shoulders hunched the whole time. When people working together fall out of step, mealtimes are the first thing to go: each waits for the other and nobody eats properly."
+  },
+  "mind": {
+   "zh": "你在心里反复打草稿替自己辩护：这一步是谁改的，那句话是谁说的。证据越理越齐，原本要做的那件事倒搁下了。",
+   "en": "In your head you keep drafting a defence: who changed this step, who said that line. The evidence gets neater and neater, while the thing you meant to do sits waiting."
+  },
+  "spirit": {
+   "zh": "做事的意思，被催进度和改要求磨掉了一些。也许可以找一件不用交给谁的小活，慢慢做，做完自己看着高兴就行。",
+   "en": "Deadlines and changing demands have worn away some of the meaning in your work. You might find one small task that needn't be handed to anyone, do it slowly, and simply enjoy looking at it."
+  },
+  "persona": {
+   "zh": "你把术语摆在最前面，像在门口立了一排脚手架，里头在修什么，外人看不清。有几处你其实正缺人手，只是没挂牌子。",
+   "en": "You put the technical terms up front like scaffolding across a doorway, and no one can see what's being built inside. In a few places you could do with more hands. You just haven't put up a sign."
+  },
+  "shadow": {
+   "zh": "你也许最受不了样样都要插手的人，一提起来就皱眉。气头过了再想想，你手里那张图纸，好像也没让谁改过一笔。",
+   "en": "You may have no patience with people who must have a hand in everything, and frown at the mention of them. Later it occurs to you that no one has been allowed to change a line of your own plan either."
+  },
+  "whole": {
+   "zh": "脚手架边的木箱里，插着的不只一把锤子。你也不只有手艺这一样：会教人，会听人说话，也会做砸了笑一笑，别人没看见的时候，它们也都在。",
+   "en": "The wooden box by the scaffold holds more than a hammer. You have more than your craft, too: you can teach, listen, and laugh when something goes wrong, and all of that is there even when nobody is looking."
+  },
+  "origin": {
+   "zh": "这件事底下，也许是一套一个人做惯了的做法：自己定，自己改，自己验收。后来人多了，做法还没换过来，怎么配合就得从头学。",
+   "en": "Underneath this there may be a habit of working alone: decide it, fix it, sign it off yourself. More people have joined since, the habit hasn't changed over, and working together has to be learned from the beginning."
+  },
+  "disturbance": {
+   "zh": "原本配合得还行，同一件小事也许忽然有了两种说法。可能是要求换过一次，有人没听说，分好的工就对不上了。",
+   "en": "Things had been fitting together well enough, and then there may suddenly have been two versions of the same small matter. Perhaps a requirement changed without someone hearing of it, and the division of work no longer matched."
+  },
+  "gravity": {
+   "zh": "有一股不服气可能正拽着你：想把东西做出来，让没看好你的人再看一眼。这股劲能推你多做一版，也容易让你的眼睛老盯着那几个人。",
+   "en": "What pulls you may be a kind of defiance: wanting to finish the thing and make those who doubted you look again. It can push you through one more version, and it also tends to keep your eyes fixed on those few people."
+  },
+  "resources": {
+   "zh": "你花的工夫和拿到的回报对不太上，用在返工上的时间也没人算过。你真正看重的，也许是有人承认这门手艺值这个价。",
+   "en": "What you put in and what you get back don't quite match, and nobody has counted the hours spent redoing things. What you really value may be having someone acknowledge that the skill is worth its price."
+  },
+  "roots": {
+   "zh": "撑起一个住处的活，多半是不出声的：换灯泡，倒垃圾，记得交水费。这些事很少有人夸，也许连你自己都忘了算，安稳就是这样一天天垫起来的。",
+   "en": "Much of the work that keeps a home going is silent: changing a bulb, taking out the rubbish, remembering the water bill. It's rarely praised, and you may forget to count it yourself, but that's how a settled place gets built up day by day."
+  },
+  "joy": {
+   "zh": "你想和人一起做点好玩的，凑到一块却各唱各的调，有人要快，有人要精。先不用凑成一支乐队，也许找一个搭子，两个人把一首短歌唱完就很好。",
+   "en": "You'd like to make something fun with others, but everyone brings a different tune: one wants it quick, another wants it perfect. It needn't be a whole band yet. One partner and one short song, sung to the end, may be plenty."
+  },
+  "daily": {
+   "zh": "托人做的事，常常你说的是一个样，对方听成另一个样：架子钉得很牢，只是高了一截。手艺并不差，只是花了最多工夫的那一处，未必是你想要的那一处。",
+   "en": "When you ask someone to do a job, you often say one thing and they hear another: the shelf is fixed firmly, only a little too high. The craft is sound, but the part that took the most care isn't always the part you wanted."
+  },
+  "shared": {
+   "zh": "两个人合着做的事，最近像两段没接上的半边拱。各自那半都花了心思，要接上，得有人先说「这边可以改」。",
+   "en": "What the two of you are making lately resembles two halves of an arch that don't meet. Care has gone into each half, and for them to join, someone has to be the first to say, “My side can change.”"
+  },
+  "horizons": {
+   "zh": "你学了不少方法，多半是一个人闷头学的，像只盯着眼前那块石头。画里远处还有梯田、柏树和一座白房子，找个同路的人一起看，眼界会宽些。",
+   "en": "You've picked up plenty of methods, mostly alone with your head down, as if staring at the one stone in front of you. In the card there are terraces, cypresses and a white house in the distance; a fellow learner could help you look up."
+  },
+  "calling": {
+   "zh": "你会做的，比一个头衔写得下的多，别人介绍你时只说得出一半。想被当成什么样的人，也许得由你先说出来，光等作品开口太慢了。",
+   "en": "You can do more than any title would hold, and people introducing you get only half of it. You may have to say first how you'd like to be known, since waiting for the work to speak is slow."
+  },
+  "community": {
+   "zh": "一群有主意的人凑在一起，可能每次都热闹，每次都没定下来。你若渐渐不想出声，也许是因为提过的建议总没有下文。",
+   "en": "When people full of ideas get together, every meeting may be lively and nothing gets settled. If you've grown less inclined to speak up, perhaps it's because your suggestions never seem to lead anywhere."
+  }
+ }
+}

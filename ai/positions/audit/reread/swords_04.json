@@ -1,0 +1,92 @@
+[
+ {
+  "at": "up.gravity",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "看见椅子，你就想坐；有人约你，你先问几点散。这不算冷淡，也用不着向谁解释，眼下你就是更想待在安静的地方。",
+  "new_zh": "看见有软靠垫的椅子，你就想坐；有人约你，你先问几点散。这不算冷淡，也用不着向谁解释，眼下你就是更想待在安静的地方。",
+  "old_en": "You see a chair and want to sit; someone invites you out and you ask when it ends. That isn't coldness, and you don't have to account for it to anyone. Right now you'd simply rather be somewhere quiet.",
+  "new_en": "You see a chair with a soft cushion and want to sit; someone invites you out and you ask when it ends. That isn't coldness, and you don't have to account for it to anyone. Right now you'd simply rather be somewhere quiet.",
+  "why": "补牌面的靠垫"
+ },
+ {
+  "at": "up.daily",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "手上的事，也许有一两件可以放慢，新的也晚一天再接。中午离开座位走一圈，晚上有一段时间不看消息，一天就靠这几处停顿撑着。",
+  "new_zh": "手上的事，也许有一两件可以放慢，新的也晚一天再接。中午离开座位走一圈，下午挑个有太阳的窗边坐十分钟，一天就靠这几处停顿撑着。",
+  "old_en": "One or two of the things on your hands may be able to slow down, and anything new can wait a day. A walk away from your seat at noon, a stretch of the evening without messages; small pauses like these carry you through the day.",
+  "new_en": "One or two of the things on your hands may be able to slow down, and anything new can wait a day. A walk away from your seat at noon, ten minutes by a sunny window in the afternoon; small pauses like these carry you through the day.",
+  "why": "「手机、消息」全牌出现七次，拆开，换成牌面的窗和光"
+ },
+ {
+  "at": "up.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "远门可以晚些出，书也可以只读半页。你在安静里琢磨的大概是同一个问题：人停下来的时候，心里那些事是怎么自己理顺的。",
+  "new_zh": "远门可以晚些出，书也可以只读半页。看窗格的影子从桌角挪到墙边，你琢磨的大概是同一个问题：人停下来的时候，心里那些事是怎么自己理顺的。",
+  "old_en": "The long trip can wait, and half a page of a book is enough. In the quiet you're probably turning over one question: how the things on a person's mind manage to sort themselves out once they stop.",
+  "new_en": "The long trip can wait, and half a page of a book is enough. Watching the shadow of the window lattice move from the table to the wall, you're probably turning over one question: how the things on a person's mind sort themselves out once they stop.",
+  "why": "补牌面的花格窗和斜光"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "名声这阵子由它去，把招牌翻到「休息中」也没什么。不少人是在停下来的时候，才想起自己原本想做什么，你也可以慢慢想。",
+  "new_zh": "画里的桂叶没有戴在头上，绣在了靠垫上。名声这阵子也可以这样用，先拿来垫着歇一会儿；原本想做成什么样的人，不急，慢慢想。",
+  "old_en": "Let reputation look after itself for now; there's no harm in hanging up a “back soon” sign. Plenty of people only remember what they meant to do once they've stopped, and you can take your time over it too.",
+  "new_en": "In the card the gold laurel isn't worn on anyone's head; it's stitched on a cushion. Your reputation can serve the same way for now, as something to lean back on, while you take your time remembering who you meant to become.",
+  "why": "补牌面的桂叶靠垫，换掉通用的「休息中」招牌"
+ },
+ {
+  "at": "rev.obstacle",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "休息的条件其实不太够：消息随时会响，手边放着没做完的活，躺下也像在候命。周围没有一个地方，是专门留给你什么都不做的。",
+  "new_zh": "休息的条件其实不太够：手边放着没做完的活，椅背上搭着明天要穿的衣服，躺下也像在候命。周围没有一个地方，是专门留给你什么都不做的。",
+  "old_en": "The conditions for rest aren't really there: messages can ping at any hour, unfinished work sits within reach, and lying down feels like being on call. Nowhere around you is set aside for doing nothing.",
+  "new_en": "The conditions for rest aren't really there: unfinished work sits within reach, tomorrow's clothes are laid over the chair, and lying down feels like being on call. Nowhere around you is set aside for doing nothing.",
+  "why": "「消息」在 message、obstacle、hidden 连出三次"
+ },
+ {
+  "at": "rev.gain",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "久没碰的工具，久没见的人，也许一样样又接上了。歇过的手脚起初有点僵，活动开以后，那种「还能行」的感觉可能很让人高兴。",
+  "new_zh": "久没碰的工具，久没去的那家店，也许一样样又熟起来了。歇过的手脚起初有点僵，活动开以后，那种「还能行」的感觉可能很让人高兴。",
+  "old_en": "Tools you haven't touched and people you haven't seen for a while might come back into reach one by one. Rested limbs are stiff at first, but once they loosen, that feeling of “I can still do this” could be a real pleasure.",
+  "new_en": "Tools you haven't touched and a shop you haven't been to for a while might become familiar again one by one. Rested limbs are stiff at first, but once they loosen, that feeling of “I can still do this” could be a real pleasure.",
+  "why": "刚丧亲的人读到「久没见的人又接上了 / come back into reach」会被扎一下"
+ },
+ {
+  "at": "rev.communication",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "很久没说话的人，开头不用写得周全，一句「最近怎么样」就能把门推开一条缝。回得短也先别往坏处想，慢慢接着聊。",
+  "new_zh": "很久没说话的人，你要是想找，开头不用写得周全，一句「最近怎么样」就能把话头接上。回得短也先别往坏处想，慢慢接着聊。",
+  "old_en": "After a long silence, the first message needn't be thorough; a simple “thought I'd say hello” is enough to open the door a crack. If the reply is short, don't assume the worst, just keep the thread going.",
+  "new_en": "If there's someone you'd like to reach after a long silence, the first message needn't be thorough; a simple “thought I'd say hello” is enough to begin. If the reply is short, don't assume the worst, just keep the thread going.",
+  "why": "断了联系的也可能是伤害过自己的人，原文默认该去恢复联系，加上「你要是想找」；也拆开反复的「门」"
+ },
+ {
+  "at": "rev.roots",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "家是歇脚的地方，待得太久也会觉得小。你也许还是喜欢它，只是开始想出门走走，心里知道晚上有地方可以回来。",
+  "new_zh": "再舒服的屋子，待得太久也会觉得小。你也许还是喜欢它，只是开始想出门走走，心里知道晚上有地方可以回来。",
+  "old_en": "Home is where you rest, though it can feel small after too long inside. You may be as fond of it as ever and still want to be out and about, knowing there's somewhere to come back to at night.",
+  "new_en": "Even a comfortable room can feel small after too long inside. You may be as fond of it as ever and still want to be out and about, knowing there's somewhere to come back to at night.",
+  "why": "「家是歇脚的地方」对在家里受伤害的人不成立"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "行程排得太满，课也报了好几门，学完看完只记得累。也可能是你在原地待久了，远处又开始吸引你，想出去看看的心思是真的。",
+  "new_zh": "行程排得太满，看过的拱顶和花窗叠在一起，最后只记得脚酸。也可能是你在原地待久了，远处又开始吸引你，想出去看看、学点什么的心思是真的。",
+  "old_en": "The itinerary is packed, the courses pile up, and all you remember afterwards is being tired. Or perhaps you've stayed put long enough that distant places are tempting again, and that wish to go is real.",
+  "new_en": "The itinerary is packed, the vaulted ceilings and tracery windows blur together, and all you remember afterwards is sore feet. Or perhaps you've stayed put long enough that distant places are tempting again, and that wish to see and learn is real.",
+  "why": "补牌面的拱顶和花窗"
+ }
+]

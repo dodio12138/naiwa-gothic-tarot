@@ -1,0 +1,207 @@
+{
+ "card": "major_08",
+ "issues": [
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "两个人的脾气一碰就响，过后又都悄悄替对方留着饭。这样的根基吵是吵，倒也压得住。",
+   "why": "被家人或伴侣伤害过的人，熟悉的正是「发作完又对你好」的循环，这段等于说「吵归吵，这家还是稳的」。独居或家人不在了的人也对不上。",
+   "zh": "在住的地方，你也许还端着，怕一松下来就收不住。能让你安心的，大概是一个可以不坚强的角落，哪怕只有一张椅子那么大。",
+   "en": "Even where you live, you may stay braced, afraid that once you loosen you won't be able to stop. What settles you is probably a corner where you don't have to be strong, even one the size of a single chair.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「怕收不住」和逆位 shadow、joy 撞了，英文 won't be able to stop 也偏重，换掉这半句。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你喜欢的家不必整齐，要容得下人发脾气，也容得下人哭完再吃饭。",
+   "why": "在家里受过伤的人会读成「家就该容得下发脾气，有破损也值得留」，英文 it can be damaged and still make you want to stay 尤其像劝人留下。",
+   "zh": "你喜欢的家不必整齐，心情不好不用装没事，哭完了还有热饭吃。像画里那座爬满玫瑰的旧园子，旧一点、乱一点都不要紧，待着不用提心吊胆就好。",
+   "en": "The home you like needn't be tidy; nobody has to hide a bad mood, and there's warm supper after a cry. Like the old garden overgrown with roses, it can be worn and a little wild, as long as you never feel on edge there.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "遇到顶着来的局面，这一手很管用。",
+   "why": "身边有人动粗或长期冲自己发火的人，会读成「你能把他安抚下来」，等于把责任交给受伤的人。",
+   "zh": "难缠的人到了你面前，比较容易放松下来。像画里轻按在黑狮额头的那只手，用不着多大力气；至于值不值得为谁伸这只手，由你说了算。",
+   "en": "Difficult people find it easier to relax around you. Like the hand resting lightly on the black lion's forehead, it takes no great force; and whether anyone is worth holding that hand out for is up to you.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "人也好，难题也好，越是难亲近，你越想多留一会儿。",
+   "why": "被伴侣伤害过的人会读成「你离不开，是因为你就爱这种人」。",
+   "zh": "把硬的慢慢捂软，对你有种说不出的吸引。人也好，难题也好，越是难亲近，你越想多留一会儿。不过难亲近和待你不好，是两回事。",
+   "en": "Slowly warming what is hard has a pull on you that you can't quite explain. Person or problem, the more difficult it is to get near, the longer you want to stay. Being hard to get near, though, isn't the same as treating you badly.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "话本身未必有多厉害，只是碰巧和你自己的怀疑对上了。",
+   "why": "被伴侣或家人用话伤过的人，听到的正是「我又没说什么，是你自己多心」。",
+   "zh": "也许是谁的一句话，正好碰到你没把握的地方，平时的从容一下子没了。旁人听着可能很平常，它落在你身上有多重，只有你清楚。",
+   "en": "Perhaps something somebody said touched the very spot where you felt unsure, and your usual poise was gone. It may have sounded ordinary to others; only you know how heavily it landed.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "放着不管，过一阵它倒可能自己靠过来。",
+   "why": "身体真的不对劲、一直没力气的人，会读成「不用管，过阵子就好」，等于劝人别去看。",
+   "zh": "力气不大听使唤，该用的时候找不着，该歇的时候又不肯走。越是硬拽，它躲得越远；这阵子可以少排几件事，别拿平时的量来要求自己。",
+   "en": "Your strength isn't taking orders: missing when you need it, refusing to leave when it's time to rest. The harder you drag at it, the further off it stays. You can plan fewer things for now, without holding yourself to the usual amount.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "帮手就这样被挡在门外",
+   "why": "没有朋友、没人可求的人会读成「没人帮你，是你自己把人挡走的」。",
+   "zh": "明明已经没什么力气，有人问起，你也许还是说「还行」。别人不知道你缺一把手，剩下的办法好像只有更用力，偏偏这一招现在最不管用。",
+   "en": "You've hardly any strength left, and if someone asks, you may still say “I'm all right”. Nobody learns that you could use a hand, and the only method remaining seems to be pushing harder, which is what works least now.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "开口之前，你会先在心里试一遍轻重，有时试着试着，就什么也没说。",
+   "why": "身处让人害怕的关系里，这正是每天的样子；写得太平，像是相处里的小麻烦。",
+   "zh": "你感到对方最近一碰就炸，或者干脆不出声。开口之前，你总要先在心里试一遍轻重，有时就什么也没说。老得这样提着心，是很累人的。",
+   "en": "You sense that this person lately either blows up at a touch or goes silent. Before you speak, you test the weight of the words in your head, and sometimes you say nothing at all. Having to be that careful all the time is exhausting.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你此刻的底气偏低，看什么都会难上几分，这一点该算进去。",
+   "why": "直接断定用户现在没底气，没留余地。",
+   "zh": "底气低的时候，看什么都会难上几分，眼下若是这样，这一点该算进去。同一道题，睡足之后的你也许会给出不同的分数。",
+   "en": "When confidence is low, everything looks harder, and if that's how it is for you now, it belongs in the reckoning. You might score the same question differently after a good night's sleep.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "数目都不大，它们记下的是你那几天有多乏。",
+   "why": "手头紧的人，多付的每一笔都不小，「数目都不大」是替他们说轻了。英文 that week 也和「那几天」对不上。",
+   "zh": "人一累，对钱的把握也跟着松：该问的价没问，该退的没退，多付了也没力气去要。这几笔账记下的，是你那几天有多乏。",
+   "en": "When you're worn out, your grip on money slackens too: prices not asked, returns not sent, an overcharge you hadn't the strength to dispute. What those entries really record is how tired you were in those days.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "你最厚的家底是耐心和信用。",
+   "why": "「信用」和花钱写在一起，会读成信用记录，欠债的人看了刺眼；英文说的是说话算话。",
+   "zh": "你最厚的家底是耐心，还有说话算话。花钱也不冲动，想要的东西搁一阵还想要，才去买；真正看重的，你肯花时间慢慢养。",
+   "en": "Your best assets are patience and being someone whose word holds. You don't spend on impulse; if you still want it after a while, you buy it. What you truly value, you're willing to tend slowly.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "nobody has to behave",
+   "why": "中文是「不用装乖」，英文会读成「谁都可以乱来」。",
+   "zh": "你盼望的圈子，也许是有脾气的人都能来，来了不用装乖。碰上要紧的事，你愿意在人前把话说出来，语气不重，哪怕一开始附和的人不多。",
+   "en": "The circle you hope for may be one where people with tempers are welcome and nobody has to pretend to be good. When it matters you're willing to speak up in front of others, without harshness, even if few agree at first.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你们大概都要强，受了委屈宁可摔门，也不肯说一句「难过」。毛病凑成了一对，也正因为这样，你们最有可能听懂那声门响。",
+   "why": "和 rev.roots 同类：被家人或伴侣伤害过的人听到摔门声是怕的，这里却写成两个人的默契。",
+   "zh": "你们大概都要强，受了委屈宁可把碗洗得很响，也不肯说一句「难过」。毛病凑成了一对，也正因为这样，你们最有可能听懂那阵响声。",
+   "en": "You're probably both proud, and would sooner wash the dishes loudly than say “that hurt”. It's a matching fault, and for that very reason you're each well placed to understand all that clatter.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "闹脾气的时候，总有一个人先软下来，过后也不拿它说事。有这份包容垫着，你才敢在对方面前露出不好看的样子。",
+   "why": "和 rev.roots 同类：总是自己先软下来的人会读成「忍着、过后不提，就是感情好」。写成两边轮着来。",
+   "zh": "闹脾气的时候，先软下来的有时是你，有时是对方，过后也不拿它说事。有这份包容垫着，你才敢在对方面前露出不好看的样子。",
+   "en": "When tempers rise, sometimes you soften first and sometimes the other does, and it isn't brought up later. With that forbearance underneath, you dare to show your less flattering sides too.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.bond",
+   "ok": true,
+   "note": "「在你看来」已经兜住，写的是互相等，没有断言对方。"
+  },
+  {
+   "at": "rev.roots",
+   "ok": false,
+   "note": "不只是偏重，会像在替家里的发作打圆场，已列为高。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": false,
+   "note": "「你此刻的底气偏低」仍没留余地，已列为低。"
+  },
+  {
+   "at": "rev.other",
+   "ok": false,
+   "note": "对害怕对方的人确实写得太平，已列为低，补了一句体谅。"
+  },
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "写了用户敢露出不好看的一面，语气是好的，刚认识的人读着略满但不伤人。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "写伸手前的那点怕，和 past 的「试过硬来才学会耐心」是两件事。"
+  }
+ ]
+}

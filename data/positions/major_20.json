@@ -1,0 +1,311 @@
+{
+ "card": "major_20",
+ "up": {
+  "message": {
+   "zh": "也许有样想做出来的东西，你想起它不止一次了，洗碗时想起，走路时又想起。留意这回先想到的是哪一部分，一直惦记着的，往往值得给它留点时间。",
+   "en": "There may be something you'd like to make that has come to mind more than once, while you were washing up and again on a walk. Notice which part of it you think of first this time; what you keep coming back to often deserves an hour of your day."
+  },
+  "past": {
+   "zh": "也许有过一段认真回头看的日子，旧信、旧日记、说过的话，你都重新过了一遍。有的认了，有的放过了，有的当时没有答案，先折了个角留在那里。",
+   "en": "There may have been a time when you truly looked back, going over old letters, old diaries, things you'd said. Some you owned, some you let pass, and some had no answer then, so you folded down the corner and left them."
+  },
+  "present": {
+   "zh": "你正站在一个该回头看看的当口，走过的路、做过的决定，一件件排在面前。有几件要认，有几件本来就不该算在你头上，接下来怎么走，也等着你回话。",
+   "en": "You've come to a point that asks for a look back, with the roads you took and the choices you made laid out before you. Some are yours to own, some were never your fault, and what comes next is waiting for your answer."
+  },
+  "future": {
+   "zh": "从前散落的经历可能会串到一起，几件当时看不出用处的事，也许正好拼成现在要的本事。下回碰上想接的活，你或许不用想那么久，就知道自己做得来。",
+   "en": "Scattered experiences may begin to connect, and things that seemed useless at the time might add up to just the skill you need now. The next time some work appeals to you, you could know more quickly that you're able to do it."
+  },
+  "obstacle": {
+   "zh": "你总想先把从前的账全部理清，再走下一步。旧事一件牵着一件，理完一笔又翻出一笔，眼前那件等你答复的事就一直搁着。",
+   "en": "You want every old account settled before you take the next step. But one thing leads to another, each cleared item turns up a new one, and the matter that needs your reply today keeps waiting."
+  },
+  "advice": {
+   "zh": "那个你一直想参加的活动，或者想报的课，这一回先迈一小步：报个名，占个位子，或者问清楚哪天开始。准备得够不够，报了名再想。",
+   "en": "For the class or gathering you've long wanted to join, do something small this time: put your name down, save a place, or find out when it starts. Whether you're ready enough can be thought about after that."
+  },
+  "support": {
+   "zh": "从前绕过的弯，如今是一张现成的地图：哪条路不必再走，哪个路口当时看漏了，上面都标着。照着它起步，就不算从头来。",
+   "en": "The detours you once took now make a ready map: which roads needn't be walked again, which turning you missed at the time, it's all marked. Setting out by it, you aren't starting from nothing."
+  },
+  "hidden": {
+   "zh": "你可能早就想换一种做法了，只是把它当成一时兴起，没跟自己认真说过。最近做老一套的事有点坐不住，也许就是因为它。",
+   "en": "You may have wanted to do things differently for some time and dismissed it as a passing whim. If you've been restless with the usual routine lately, that could be the reason."
+  },
+  "conscious": {
+   "zh": "你想把走过的这些年好好理一理，挑出真正在意的，往后多花些时间在上面。「以后再说」这样的话，你不太想再用了。",
+   "en": "You want to look over these past years properly, pick out what really matters to you, and give it more of your time from now on. “Some other time” is a line you'd rather not use any more."
+  },
+  "self": {
+   "zh": "你对从前的选择有了不同的理解，正在重新认识自己。你需要一次公平的评估，功劳和过失都写上，最后由你自己来签字。",
+   "en": "You understand your old choices differently now, and you're getting to know yourself again. What you need is a fair review, with credit and fault both written down and your own signature at the bottom."
+  },
+  "other": {
+   "zh": "你觉得对方最近像是想明白了些什么，说话比从前认真，也愿意提起以往。是不是真的变了，你还在看；你原先下过的结论，不用急着改。",
+   "en": "This person strikes you as having come to see something lately, more serious in what they say and more willing to mention the past. You're still watching to see whether the change is real, and there's no hurry to revise the verdict you once reached."
+  },
+  "bond": {
+   "zh": "旧话题又回到你们中间，这一次说得比从前心平气和。当时没讲清的，现在能补上一句；补完以后要不要重新开始，可以另外再想。",
+   "en": "An old subject has come back between you, and this time the talk is calmer. What was left unsaid can be added now; whether you begin again after that is a separate question."
+  },
+  "environment": {
+   "zh": "周围像是到了年底总结的时候：可能有人要你写小结，有人问起你的打算，久没联系的人也发来一句近况。话从几个方向过来，都等着你表个态。",
+   "en": "It feels like the end-of-year review around you: someone may want a summary, someone may ask about your plans, and a person you haven't heard from in ages may get in touch. From several sides, a response is expected of you."
+  },
+  "hopes": {
+   "zh": "像上课时被点到名字，你想大声答应，又想躲到前排的人后面去。站起来，就有机会把想了很久的话说出来，也得让大家都看着你说完。",
+   "en": "It's like hearing your name in class: you want to answer loudly, and also to slip down behind the person in front. Standing up gives you the chance to say what you've long been thinking, and it means saying it with everyone looking at you."
+  },
+  "option": {
+   "zh": "这个选择可能会让你把过去认真看一遍，再换一种做法过日子。你也许觉得清醒，又有一点紧张，像开学的头一个早晨。",
+   "en": "This choice might have you look squarely at the past and then go about your days differently. You could feel clear-headed and slightly nervous, as on the first morning of a new school term."
+  },
+  "factor": {
+   "zh": "值得放在心上的，是过一阵子回头看，你还愿意认的那个理由。此刻显得很充分的道理，放久了未必站得住，这一点可以和眼前的得失一起算。",
+   "en": "Think about which of your reasons you'd still stand by when you look back later. An argument that seems ample now may not keep, and that can be reckoned in along with the immediate pros and cons."
+  },
+  "gain": {
+   "zh": "旧成绩和旧过错，也许都不再替你说话，你有机会用现在的样子重新报一次名字。那句等了很久的肯定，可能最后是你自己说给自己的。",
+   "en": "Old successes and old mistakes might both stop speaking for you, leaving room to introduce yourself as you are now. The approval you've waited on for so long could turn out to be your own."
+  },
+  "cost": {
+   "zh": "你可能得先面对一些没了结的事：欠下的道歉，当初放弃的理由，别人对你的老印象。想法变得比身边的人快，也许还有一段没人懂的日子。",
+   "en": "You may first have to face a few unfinished matters: an apology owed, the reasons you gave something up, the picture others still have of you. If you change faster than those around you, there could be a stretch when few understand."
+  },
+  "common": {
+   "zh": "说起从前，你们大概都记得同一段日子，只是细节对不上：一个说那天下雨，一个说是晴天。谁也没争赢过，这段日子倒是越说越清楚。",
+   "en": "When the past comes up, you probably both remember the same days, only the details don't match: one says it rained, the other says it was fine. Nobody has ever won the point, but the days themselves get clearer with each telling."
+  },
+  "conflict": {
+   "zh": "一个想把旧事讲明白才肯往前，一个觉得既然重来就别再提。两种想法碰在一起，就成了「你又翻旧账」和「你总是躲」。",
+   "en": "One of you needs the past explained before moving on; the other thinks a fresh start means leaving it alone. When the two meet, it comes out as “not that again” and “you always dodge.”"
+  },
+  "communication": {
+   "zh": "有事要说，就一次讲清，像吹号那样短而响亮。开了口就别再往回收，加上一串「也没什么」，听的人反而不知道该不该应。",
+   "en": "When you have something to say, say it once and clearly, short and bright like a trumpet call. Don't take it back halfway; add a string of “oh, it's nothing really,” and people can't tell whether to answer."
+  },
+  "body": {
+   "zh": "你的感官可能正一样样醒过来，早晨的光、饭菜的味道都清楚了些。哪天闹钟没响就醒了，不妨先在床上躺一会儿，听听外面的声音。",
+   "en": "Your senses may be waking one by one, with morning light and the taste of food each a little more distinct. If you're awake before the alarm some day, lie there a while and listen to the sounds outside."
+  },
+  "mind": {
+   "zh": "你在脑子里给过去做总结，也许看得出一点规律：到了差不多的路口，人会先走熟悉的那条。认出它以后，接下来的打算也可以跟着变一变。",
+   "en": "You're summing up the past in your head, and you may see something of a pattern: at similar crossroads, people tend to take the familiar road first. Once you recognise it, your plans for what comes next can change a little too."
+  },
+  "spirit": {
+   "zh": "你觉得日子里要有一件值得你去回应的事，或者一份心愿。只要是为了它，连琐碎的准备工作你都做得很有滋味。",
+   "en": "You feel that life needs something worth answering to, a piece of work or a long-held wish. When it's for that, even the fiddly preparation has some savour for you."
+  },
+  "persona": {
+   "zh": "要做一件事，你会站起来说，声音不高，屋子却静了。你很少讲「打算」，讲的是「从周一起」，听的人就知道不用再劝。",
+   "en": "When you're going to do something, you stand up to say it, not loudly, and the room goes quiet. You rarely say “I'm planning to”. You say “from Monday”, and no one bothers to argue."
+  },
+  "shadow": {
+   "zh": "你或许常在心里给人打分，也给自己打，分数从不说出口。旁边若能再添一句体谅的话，看人看己，大概都会宽一点。",
+   "en": "You may often grade people in your head, yourself included, and never mention the marks. With a kind remark written beside each score, you might see everyone, you too, a little more generously."
+  },
+  "whole": {
+   "zh": "画里那对翅膀上白下黑，长在同一副肩上。从前的你答应过的事，现在的你还在认账；从前没学会的，现在也可以慢慢补上，两样都是你。",
+   "en": "The wings in the card are white above and black below, on one pair of shoulders. You still honour what an earlier you promised, and what that one never learned, you can pick up now; both of them are you."
+  },
+  "origin": {
+   "zh": "事情也许是从一次回头看开始的。你把走过的路重新想了一遍，觉得该换个活法，那股想明白了的劲头，现在还垫在最底下。",
+   "en": "It may have started with looking back. You thought over the road behind you and concluded that you should live differently, and the clear resolve of that moment still lies underneath everything."
+  },
+  "disturbance": {
+   "zh": "可能是读到了一段话，像是专门写给你的。没有谁要求你做什么，你却坐直了，像清早窗帘忽然被拉开，翻来覆去也睡不回去。",
+   "en": "Perhaps you read a few lines that seemed to have been written for you. Nobody was asking you to do anything, yet you sat up, as if the curtains had been drawn back at dawn and there was no getting back to sleep."
+  },
+  "gravity": {
+   "zh": "拉着你的，可能是想把自己会的东西拿出来用的心思：教给别人，或者做成一件用得上的东西。它讲不出多少道理，可你每次绕开它去忙别的，心里都还惦着。",
+   "en": "What pulls you may be a wish to put what you know to use, by teaching it to someone or making something people need. It can't offer much of an argument, but whenever you go around it to do something else, it stays on your mind."
+  },
+  "resources": {
+   "zh": "你正在给手里的东西重新估价，从前抢着要的，有些已经不那么想要了。有几样值得接着用下去，比如一门手艺，一份慢慢攒下来的好口碑。",
+   "en": "You're putting a new value on what you have, and some things you once scrambled for matter less now. A few are worth going on with: a skill, say, or a good name built up slowly."
+  },
+  "roots": {
+   "zh": "说起自己从哪里来，你的看法也许和从前不同了：有些事看得出缘由，有些事你仍然不认同。能用自己的话把这段来历讲一遍，你就安心些。",
+   "en": "You may see where you come from differently than you used to: some things you can now explain, and some you still don't agree with. Being able to tell that history in your own words is what settles you."
+  },
+  "joy": {
+   "zh": "丢下很久的爱好，近来又让你手痒：积了灰的小号，写到一半的故事，从前爱跳的舞。头几声吹跑了调也好玩，说不定还多了从前没有的味道。",
+   "en": "You're itching to get back to hobbies you dropped long ago: a dusty trumpet, a half-written story, a dance you used to love. A few wrong notes at the start are fun too, and you might bring something to it that wasn't there before."
+  },
+  "daily": {
+   "zh": "工作到了复盘的当口，哪些做法留着，哪些到此为止，翻翻记录大致就有答案。读到自己从前写的批注，你也许会愣一下，那时的做法和现在已经很不一样。",
+   "en": "Your work has reached a point for review: which methods stay and which stop here, the records can mostly tell you. Your own old notes in the margin may give you pause, so different is the way you do things now."
+  },
+  "shared": {
+   "zh": "你们共有的那些东西，也许到了可以重新商量的时候：钱怎么管，事情怎么分，哪些旧约定还合身。人变了，约定跟着改一改，等于重新认识一回。",
+   "en": "What you share may be due for a fresh discussion: how money is handled, who does what, which old agreements still fit. People change, and revising the terms together is a way of getting to know each other again."
+  },
+  "horizons": {
+   "zh": "画里有雪山，也有旧拱廊，哪一处都让人想走近看看。你学过的东西也这样散在各处，不妨边走边留意，它们合起来能用在哪里。",
+   "en": "There are snowy mountains in the card, and old arcades too, each of them worth a closer look. What you've learned lies scattered in the same way; as you go, keep an eye out for where it might all be put to use together."
+  },
+  "calling": {
+   "zh": "你想做的那件事，像画里那支金号角，得你自己来吹才响。你说得出它看重什么、不做什么，照着去挑手上的活，有些头衔也就没那么要紧了。",
+   "en": "The work you want to do is like the golden trumpet in the card: it only sounds when you play it yourself. You can say what it stands for and what it won't do, and when you choose your tasks by that, some titles matter rather less."
+  },
+  "community": {
+   "zh": "你认识的人里，也许有人正张罗着一件新的事，旗子都挂出去了，还缺一双手。比起坐着怀旧，你更想和他们一起，把从前只在嘴上说说的愿望试着做出来。",
+   "en": "Among the people you know there may be someone getting something new off the ground, the banner already up and a pair of hands still wanted. More than sitting around reminiscing, you'd like to try out with them a wish you've only ever talked about."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "同样的错，朋友犯了，你大概会说一句「难免的」，轮到自己，用的就成了审问的口吻。听听这两种语气，中间差了多少。",
+   "en": "If a friend made the same mistake you'd probably say “it happens,” but when it's yours, you sound like an interrogator. Listen for how far apart those two voices are."
+  },
+  "past": {
+   "zh": "那时候，你也许只顾往前赶，没什么工夫回头。一路经过的事来不及细想就过去了，如今步子慢下来，有些片段才渐渐想起来。",
+   "en": "For a while you may simply have pressed on, with little time to look back, and things went by before you could think about them. Now that you move a bit slower, some of those moments are coming back."
+  },
+  "present": {
+   "zh": "新的一页已经翻开，你的笔还停着。也许有人在等你的答复，也许只是你自己在等，话快要成形了，又想再斟酌一下。",
+   "en": "The new page is open and your pen hasn't moved. Someone may be waiting for your answer, or perhaps only you are; each time the words have nearly taken shape, you want to weigh them once more."
+  },
+  "future": {
+   "zh": "如果你肯对从前的自己松一松口，眼前的事也许就没这么沉了。先做完一小段，不急着回头挑错，往后的步子或许会轻一点。",
+   "en": "If you can go a little easier on the person you were, what's in front of you may stop feeling so heavy. Do one small stretch without going back to look for faults, and the steps after that might be somewhat lighter."
+  },
+  "obstacle": {
+   "zh": "你给自己立了一道门槛：先证明自己配得上，才准重新开始。证据怎么攒都嫌不够，你就一直站在门外，其实那扇门并没有人把守。",
+   "en": "You've set yourself a condition: prove you deserve it, then you may begin again. The evidence never seems sufficient, so you stay outside the door, though in fact nobody is guarding it."
+  },
+  "advice": {
+   "zh": "找一件你反复怪自己的小事，把当时的条件写下来：知道什么，不知道什么，有多少时间。对着那张单子，重新给自己一句公道的评语。",
+   "en": "Take one small thing you keep blaming yourself for and write down the conditions at the time: what you knew, what you didn't, how long you had. With that list in front of you, write a fairer verdict."
+  },
+  "support": {
+   "zh": "你要求高，记性也好，许多细节都记得一清二楚。少骂自己两句，这份细致用在手上的事情上，是很靠得住的本事。",
+   "en": "You have high standards and a good memory, and you can recall the details exactly. Take out the scolding, and that same care, turned to the work in front of you, is something to rely on."
+  },
+  "hidden": {
+   "zh": "也许你一直把某一句评语带在身上，时间久了，听着就像自己的声音。做决定时那阵没来由的心虚，可能就是它在旁边插话。",
+   "en": "You may have carried some remark about yourself for so long that it now sounds like your own voice. That unexplained loss of nerve when you're deciding could be the remark, speaking up from the side."
+  },
+  "conscious": {
+   "zh": "你想按自己的意思重新安排日子，也知道第一步在哪里。眼下拿不定的，是怎么跟那些习惯了旧日子的人开口。",
+   "en": "You want to arrange your life on your own terms, and you know where the first step is. What you haven't settled is how to raise it with people who are used to things as they were."
+  },
+  "self": {
+   "zh": "画里那圈光环在头的后面，戴着它的人自己看不见。你看自己时，先数的也是没做到的那几项，你需要有人把做到的念给你听。",
+   "en": "The halo in the card sits behind the head, where its wearer can't see it. When you look at yourself you count what you failed to do first, and you need someone to read you the rest of the list."
+  },
+  "other": {
+   "zh": "你觉得对方还在为从前的事过意不去，说话总带着几分小心。也可能是你自己还惦记着那件事，就把平常的客气听成了内疚。",
+   "en": "You sense that this person still feels bad about something in the past; there's a certain caution in how they talk. Or the matter may still be on your own mind, and you hear guilt in ordinary politeness."
+  },
+  "bond": {
+   "zh": "像有一份迟迟没有宣布的结果搁在你们中间，从前的事算不算过去了，谁也没有明说。在你看来，两个人说话都留着点小心，生怕又被记上一笔。",
+   "en": "It's as if a result between you was never announced: nobody has said whether the old matter is over. As you see it, you both speak a little carefully, wary of having one more thing held against you."
+  },
+  "environment": {
+   "zh": "身边有人记得你从前的样子，也总拿那个样子来衡量你。你刚想换个活法，就听见一句「你向来不是这种人」，脚步便慢了下来。",
+   "en": "Some people around you remember how you used to be and keep measuring you by it. You've barely begun to live differently when someone says “that's not like you,” and your steps slow."
+  },
+  "hopes": {
+   "zh": "有张报名表，你也许填好了又夹回书里。你盼着被选上，怕的也正是被选上：那样一来，就没法再说自己其实没认真试过。",
+   "en": "There may be an application form you filled in and then tucked back inside a book. You hope to be chosen, and being chosen is also what frightens you, because then you could no longer say you hadn't really tried."
+  },
+  "option": {
+   "zh": "旧日的评价可能还会在耳边响一下：太磨蹭，太较真。你也许走走停停，正因为慢，才分得出哪些意见用得上，哪些只是回声。",
+   "en": "Old verdicts may still sound in your ear: too slow, too fussy. You might go in fits and starts, and that very slowness could let you tell the comments worth using from mere echoes."
+  },
+  "factor": {
+   "zh": "你估自己的本事时，手可能偏紧，十分的把握只敢报六分。换成一个朋友处在同样的条件里，你说不定会报得宽一些。",
+   "en": "You may be sparing when you estimate what you can do, claiming six parts confidence when you have ten. For a friend in the very same circumstances, you might well name a kinder figure."
+  },
+  "gain": {
+   "zh": "跟从前那个手忙脚乱的自己，也许能坐下来讲和。那时的糗事再被提起，你可能笑一笑，平平常常地接上一句，然后继续吃饭。",
+   "en": "You might sit down and make peace with the flustered person you once were. If some old blunder of yours comes up again, you could smile, add an ordinary remark, and go on with your dinner."
+  },
+  "cost": {
+   "zh": "每走一步都要先挑自己的错，可能很费力气。兴致会一点点磨薄，有些本来轻松的事，也许做着做着就像在考试。",
+   "en": "Checking every step for your own mistakes could take a lot out of you. Your interest may wear thin by degrees, and things that used to be light might start to feel like sitting an exam."
+  },
+  "common": {
+   "zh": "夸你们一句，两个人大概都会先摆手，说没什么；可那句话，回去的路上多半都还记着。这点不好意思，是你们共有的。",
+   "en": "Praise either of you and you'd probably both wave it away as nothing, then both remember it all the way home. That bit of shyness is something you have in common."
+  },
+  "conflict": {
+   "zh": "你们也许对自己都不太宽松，这份严格就容易漏到对方身上。一句随口的提醒，听着像宣判，于是急着辩解，三分钟能说完的事成了一场答辩。",
+   "en": "You may both be hard on yourselves, and some of that strictness leaks onto each other. A casual reminder sounds like a verdict, someone rushes to explain, and a three-minute matter turns into a formal defence."
+  },
+  "communication": {
+   "zh": "道歉说一遍就够，讲清楚是哪件事、以后怎么做。不归你的那部分，不用一并揽过来；话短一些，对方反而听得清。",
+   "en": "One apology is enough, if it says what it's for and what you'll do differently. There's no need to take on the parts that aren't yours; kept short, it's easier to hear."
+  },
+  "body": {
+   "zh": "身体叫过你几回了：打哈欠，坐不住，一行字看了三遍还没读进去。你总说等忙完这一段，今晚不妨先应它一声，早点把灯关掉。",
+   "en": "Your body has called you a few times already: yawning, fidgeting, reading the same line three times over. You keep saying after this busy patch, but you could answer it tonight and turn the light off early."
+  },
+  "mind": {
+   "zh": "也许有样想重新拾起来的爱好，每隔几天就在脑子里冒一次头。你记得每回往后推的那套话：太忙，手生，等下个月。话越说越熟，它倒不催，隔几天又来问你有没有空。",
+   "en": "There may be a hobby you'd like to take up again that crosses your mind every few days. You know by heart the reasons for putting it off: too busy, out of practice, maybe next month. They get smoother each time, and it never presses; it just asks again whether you're free."
+  },
+  "spirit": {
+   "zh": "有件更大的事，你一直放在心上，平日里却很少走近。画里的城堡在山顶，远归远，抬头就望得见，寄托有时候也可以这样远远地放着。",
+   "en": "There's something larger you've long held dear, though you seldom go near it on ordinary days. The castle in the card is far off on its hilltop, yet in plain view, and what you live by can sometimes sit at that distance too."
+  },
+  "persona": {
+   "zh": "还没开始，你就先把丑话说在前头，像把号角举到嘴边，又放下来补一句「吹得不好，多包涵」。旁人听到的是谦虚，也许没看出来，你其实准备得很充分。",
+   "en": "Before you've even begun, you give the disclaimer, like someone who raises a trumpet, then lowers it to say “I'm not very good, please bear with me.” People hear modesty, and may miss how thoroughly you've prepared."
+  },
+  "shadow": {
+   "zh": "你也许悄悄想过对自己宽一点，又觉得还不够格。这件事不用一次想通，先让哪个轻松的下午从头到尾都轻松着，也行。",
+   "en": "You may have thought, in private, of going easier on yourself, then felt you hadn't earned it. That needn't be settled all at once; for a start, let one easy afternoon stay easy to the end."
+  },
+  "whole": {
+   "zh": "你把从前犯过错的自己单独锁在一个抽屉里，像是另一个人。可你现在的谨慎和体谅，有不少正是从那时学来的，那个抽屉，也许不必再锁着了。",
+   "en": "You keep the self who made mistakes locked in a drawer, as though that were someone else. Yet much of your present care and understanding was learned back then, and perhaps the drawer needn't stay locked."
+  },
+  "origin": {
+   "zh": "最底下也许有一样你早就喜欢的东西，当时只当是消遣，没把它算作正事。后来绕来绕去做的，倒有不少跟它沾着边。",
+   "en": "Right at the bottom there may be something you liked early on and treated as a pastime, never as proper work. Yet a good many of the things you've done since, by whatever roundabout way, have something to do with it."
+  },
+  "disturbance": {
+   "zh": "可能有人无意间提起了旧事，也可能只是翻到一张老照片。你以为早就过去了，心里还是咯噔一下，原本的平静就从那里破开。",
+   "en": "Someone may have mentioned an old matter in passing, or perhaps you just came across an old photo. You thought it was long behind you, yet something in you jolted, and the calm broke open there."
+  },
+  "gravity": {
+   "zh": "往后拽你的，也许是从前受过的夸奖。那件事你做得好，大家至今还提，于是每次想试点新的，手又伸回熟的那一样。",
+   "en": "What tugs you back may be praise you once had. You were good at that thing and people still mention it, so each time you mean to try something new, your hand goes back to the one you know."
+  },
+  "resources": {
+   "zh": "柜子里也许有几样一直留着没用的：一套好茶具，一本舍不得写的本子，说是等个配得上的场合。挑个平常日子用上一回，看看合不合手。",
+   "en": "There may be things in the cupboard you've kept unused: the good tea set, a notebook too nice to write in, all saved for an occasion that deserves them. Use one on an ordinary day and see how it suits you."
+  },
+  "roots": {
+   "zh": "你是个什么样的人，熟人之间也许有一套老说法，一回到他们中间，你就自动站进那个位置。能安心的地方，容得下你已经变了。",
+   "en": "People who know you well may have a standing version of who you are, and among them you step into it automatically. A place where you can rest easy has room for the fact that you've changed."
+  },
+  "joy": {
+   "zh": "刚画两笔就想撕掉，刚唱一句就嫌难听，心里那位评委来得太早。快乐需要一段没人打分的时间，哪怕只有一首歌那么长。",
+   "en": "Two strokes in and you want to tear up the drawing; one line in and you hate your singing. The judge in your head arrives too early, and joy needs some unscored time, even just the length of a song."
+  },
+  "daily": {
+   "zh": "该回的消息，你看过就放下，想着找个完整的时间好好回，一放就是几天。先回短短两句，往往比一封迟到的长信更管用。",
+   "en": "You read the message and set it aside, meaning to reply properly when you have a clear hour, and days go by. Two short lines now are often more use than a long letter that comes late."
+  },
+  "shared": {
+   "zh": "有件旧事，你也许一直觉得是自己欠下的，跟人走近时总先想起它。对方记着的可能是另外一些：哪天一起吃了什么，你说过什么好笑的话。",
+   "en": "There may be an old matter you've always counted as your debt, and it comes to mind first when you're close to someone. What they've kept could be quite different: a meal you had together, something funny you said."
+  },
+  "horizons": {
+   "zh": "想去学的、想去看的，你心里也许有一张名单，有几项被划到了「别人的事」那一栏。拿出来重看一遍，说不定有一两项，是当初顺手划错的。",
+   "en": "You may have a list in mind of things to learn and places to see, with some of them filed under “for other people.” Look it over again; one or two may have been put there by mistake."
+  },
+  "calling": {
+   "zh": "你知道自己想往哪里去，旧头衔却像一件厚外套，脱下来怕冷。别人的期待也缝在上面，哪几针是你自己缝的，可以慢慢拆开看。",
+   "en": "You know where you want to go, but the old title is like a heavy coat, and you're afraid of the cold without it. Other people's expectations are stitched in too; you can unpick it slowly and see which stitches are yours."
+  },
+  "community": {
+   "zh": "朋友的聚会，你也许推掉过几次，怕人问起近况，也怕人提起从前。你可能以为大家都还记着什么，其实多半的人也许只想知道你来不来。",
+   "en": "You may have begged off a few times when friends got together, wary of being asked how things are or reminded of how they were. You might suppose they all still remember something, when most of them may only want to know if you're coming."
+  }
+ }
+}

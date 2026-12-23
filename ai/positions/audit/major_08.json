@@ -1,0 +1,247 @@
+{
+ "card": "major_08",
+ "read": 76,
+ "verdict": "画面准确（手按额头、闭眼黑狮、宝石项圈、无限符号、满月、石阶），正逆位的大方向也分得开。最重的是逆位过去一句容易让人联想到自伤；其次是逆位「发脾气」和正位「难缠的人被你安抚」各撑了十段上下。",
+ "issues": [
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "那时对自己下手有点重",
+   "why": "「对自己下手」「重」连在一起会让人想到自伤，正处在低谷的人读到会受伤；英文 rather hard on yourself 没有这层意思。整段也没有给这段经历留余地。",
+   "fix": "改成「那时对自己有些苛刻」，前半句加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "自己有时会用脾气换来别人的让步",
+   "why": "断言用户拿脾气操控别人，后面还说「管用归管用」，没有「也许」，像在指责；「你不太愿意让人知道」也是阴影的老句式。",
+   "fix": "加余地，换开头，改写成怕被看轻才先硬起来之类不带罪名的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "收得太整齐，连自己都以为没有",
+   "why": "断言用户有自己不知道的怒气，全段没有「也许」「可能」。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "这个说法你信了很久",
+   "why": "替用户编了一个长期信念，而且是不太好听的一个。",
+   "fix": "改成「也许你听过一种说法」，不说用户信它。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一点小事就能点着",
+   "why": "发脾气这一层在逆位撑了十几段：message、present、advice、hidden、other、environment、hopes、cost、common、conflict、communication、shadow、roots 等。其中 message「小事忽然惹出大火气」、present、future「为一件不相干的事发作出来」几乎是同一段话，单看时间类牌阵会连着读到。",
+   "fix": "present 或 future 改写自我怀疑、硬撑，把发火集中到五六段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "难缠的人到了你面前，比较容易放松下来",
+   "why": "「难对付的人或事被你安抚下来」在正位出现在 present、future、support、gain、gravity、daily、shared、community 等十段左右，daily「难缠的客人……到你手上总能安静下来」、community「你一坐下，大家的嗓门都小了」几乎是同一句。",
+   "fix": "保留 support、gravity，其余改写对自己情绪的自制、勇气、坚持。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "闹过之后还能坐回一张桌子吃饭",
+   "why": "和 up.bond「闹脾气的时候，总有一个人先软下来，过后也不拿它说事」同义，关系和共同基础分不开；up.roots、up.community 也在说容得下人发脾气。",
+   "fix": "共同基础改写两人都在意的事或共同的做事节奏。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你也许一直把害怕藏在生气里",
+   "why": "rev.obstacle「一怀疑自己，你就想用更硬的态度盖过去」、rev.persona「你对外摆出的样子比心里硬……其实很紧张」和这段是同一个意思：用硬盖住怕。",
+   "fix": "三段只留一段，obstacle 可写硬撑不肯认累，hidden 换另一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你老盯着没做好的那几处",
+   "why": "和 rev.mind「脑子里有个声音专挑你的错」同义，改法也一样（换口气、不搭腔）；rev.daily、rev.calling 又各说一遍自我否定。",
+   "fix": "mind 改写担心失控或反复预演争吵，自责留给 self。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "在外面忍住的火，可能一进家门就漏了出来",
+   "why": "和 rev.environment「整天绷着应付，回到自己屋里也难一下子软下来」是同一个场面。",
+   "fix": "环境只写外面的火药味，不写回家。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "看看对方还会不会回来",
+   "why": "和 rev.bond「改用冷脸和沉默来试」同是试探对方；末句劝人「说一句『别走』……有用得多」，刚分开的人读来像在说当初没开口留人。",
+   "fix": "shared 改写共有的事里不敢示弱，去掉「别走」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "大家的眼光已经往你这边看了",
+   "why": "「眼光……看」搭配不当。",
+   "fix": "改成「大家的目光已经落到你这边」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "who never leaned on people",
+   "why": "lean on people 通常是「依靠别人」，读者会理解成从不求助，和「待人不压人」不是一回事。",
+   "fix": "改成 never threw their weight around。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "only able to bear someone losing their temper, or crying and then having dinner",
+   "why": "句子不自然，像是在忍受别人哭和吃饭；末句 still be a place to stay 是「能住的地方」，漏了「照样让人想待着」。",
+   "fix": "拆成两句，写成 has room for…，末句用 still make you want to stay。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你不搭腔，它也说不了多久",
+   "why": "把反复自责说得一不理就会停，正难受的人试了没用，会觉得是自己不行。",
+   "fix": "改成「不搭腔的时候，它的声音也许会小一点」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "能力也许够用",
+   "why": "本想安慰，听来却像在怀疑用户的能力；前一句「先替别人把自己否了」也没有余地。",
+   "fix": "直接写缺的是在众人面前站稳，不评能力。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一句不重的话正好戳在你没把握的地方",
+   "why": "开头写成已经发生的事，余地只留给了原因。",
+   "fix": "开头加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没有谁逼过谁",
+   "why": "断言了事情开头各方的情形，用户的实际经历可能正相反。",
+   "fix": "加「也许」，只写用户自己的做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你的体力是耐久的那种",
+   "why": "断言用户体力好，还推荐慢跑，正在生病或体力差的人读来不对。",
+   "fix": "改写匀着使劲的节奏，不评价体力。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "若身边有能让你喘口气的人或时间",
+   "why": "「身边有……时间」搭配不当。",
+   "fix": "改成「若有人搭把手，或留得出喘口气的时间」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你相信柔软的东西可以很久",
+   "why": "「可以很久」缺动词。",
+   "fix": "改成「可以留得很久」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "这份耐得住",
+   "why": "「耐得住」当名词用，不顺；后半句「更能让人走得久」也偏格言。",
+   "fix": "改成「这份耐性」，去掉比较。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "patience and good faith",
+   "why": "信用在这里是说话算话、让人信得过，good faith 是「善意、诚意」。",
+   "fix": "改成 patience and being someone whose word holds。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "气头上打的字，先存着别发",
+   "why": "和 rev.advice「再去回那条让你冒火的消息」是同一个情形、同一条建议。",
+   "fix": "沟通改写当面说话时怎么说、怎么听。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "cups_09",
+ "name": {
+  "zh": "圣杯九",
+  "en": "NINE OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "满足",
+   "愿望成真",
+   "享受"
+  ],
+  "en": [
+   "Contentment",
+   "Wish fulfilled",
+   "Pleasure"
+  ]
+ },
+ "upright": {
+  "zh": "俗称「愿望牌」。九只杯子摆成一排，你满意地坐着——想要的东西大多已经得到，好好享受吧。",
+  "en": "Known as the 'wish card'. Nine cups in a row and you sit contentedly — most of what you wanted is here. Enjoy it."
+ },
+ "reversed": {
+  "zh": "得到了却仍不满足，或者过度沉溺于享乐。",
+  "en": "Having it all yet still unsatisfied, or indulging too much."
+ },
+ "advice": {
+  "upright": {
+   "zh": "允许自己享受，不必立刻追求下一个目标。",
+   "en": "Let yourself enjoy it before chasing the next goal."
+  },
+  "reversed": {
+   "zh": "想想什么才是真正让你满足的。",
+   "en": "Think about what truly satisfies you."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "感情甜蜜满足，心愿成真。",
+   "work": "达成目标、收获回报，生活舒适。"
+  },
+  "reversed": {
+   "love": "表面满足，心里却空落落的。",
+   "work": "过度消费、贪多，或满足来得太浅。"
+  }
+ },
+ "picture": {
+  "zh": "傍晚金色暖光下的花园里，奶蛙坐在铺着暗红锦缎坐垫的雕花木长椅上，双手交叠放在圆肚子上，直视前方；面前铺深蓝丝绒桌布的弧形长桌上排着九只金银圣杯，身后是三层喷泉和睡莲池，再远是哥特拱廊和山上的哥特城堡。",
+  "en": "In a garden at warm golden evening light, Naiwa sits on a carved wooden settee with dark red brocade cushions, hands folded on its round belly, looking straight ahead; nine gold-and-silver cups stand on an arc-shaped table draped in dark blue velvet in front of it, with a three-tiered fountain and a water-lily pond behind, gothic arcades and a gothic castle on a hill beyond."
+ },
+ "symbols_zh": [
+  "奶蛙没有穿衣，坐在雕花木长椅上，双脚朝前伸在坐垫上，身体放松后靠",
+  "两只短手上下交叠放在圆鼓鼓的肚子上",
+  "眼睛直视前方，嘴是一条平直的线，看不出明显笑意",
+  "九只金银圣杯沿弧形桌沿排开，杯口透出金光",
+  "奶蛙面前一张弧形长桌，铺着垂到地面的深蓝丝绒桌布，桌布下摆绣着金色卷叶纹",
+  "深色雕花木长椅，扶手卷曲，铺暗红金纹锦缎坐垫和靠枕，带金色流苏",
+  "一座三层石喷泉在喷水，水落进下面的池子",
+  "喷泉下的水池里浮着睡莲叶，开着几朵白睡莲，水面映着金光",
+  "奶蛙身后是带尖拱和镂空花窗的哥特石拱廊",
+  "拱廊外远处山上是尖塔林立的哥特城堡",
+  "拱廊之间可见几棵细高的柏树",
+  "左上方爬满暗红近黑的玫瑰，前景两角也有",
+  "前景左右两角开着白百合",
+  "喷泉周围有开粉红、红色小花的花丛"
+ ],
+ "light": {
+  "zh": [
+   "知足",
+   "享受"
+  ],
+  "en": [
+   "Contentment",
+   "Enjoyment"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "自满",
+   "贪享"
+  ],
+  "en": [
+   "Complacency",
+   "Overindulgence"
+  ]
+ },
+ "states": {
+  "lack": "想要的大多已经到手，却总在数还差什么，坐不下来好好享受一会儿。",
+  "balance": "看着桌上排开的杯，承认「够了」，放松地靠在椅背上，享受这得来不易的一刻。",
+  "excess": "满足变成停不下的享乐，或者陷在舒适里不想再动，把手里拥有的当成永远不变。",
+  "blocked": "该有的都有了，却因为忙碌、愧疚或在意别人的眼光，没法安心坐下来享用。"
+ }
+}

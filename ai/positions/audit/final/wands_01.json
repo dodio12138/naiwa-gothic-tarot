@@ -1,0 +1,191 @@
+{
+ "card": "wands_01",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "多半是手心发热、饭都忘了吃的那股劲。",
+   "why": "把忘了吃饭写成最值得怀念的状态，正在节食或进食有困难的人会当成夸奖。英文 the forgotten meals 同样。",
+   "zh": "那些日子里，你大概对什么都好奇，见了没试过的东西就想上手摸一摸。做坏的也许比做成的多，如今记得的，多半是手心发热、天黑了都没发觉的那股劲。",
+   "en": "In those days you were probably curious about everything, and anything untried made you want to pick it up. You may have spoiled more than you finished; what you remember is most likely the warm hands, and not noticing it had got dark.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "相处里多了新的火花。",
+   "why": "断言两人之间有了新火花，刚分开或关系正僵的人读来不是事实。英文 There's a fresh spark 同样。",
+   "zh": "相处里可能正多出一点新的火花。也许是你们头一回聊到半夜，也许是认识多年后忽然想一起学样东西，气氛比往常活，话也多了。",
+   "en": "There may be a fresh spark between you. Perhaps you talked past midnight for the first time, or after many years you suddenly want to learn something together. The air feels livelier, and there's more to say.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "有人张罗新项目，有人拉你入伙",
+   "why": "失业、独居的人被断言有人来拉入伙。",
+   "zh": "身边可能有新东西在冒头：谁在张罗一个新项目，谁贴出了招人的告示，常听见的一句话是「要不试试」。这种氛围推着你，让动手变得容易。",
+   "en": "New things may be sprouting around you: someone is setting up a project, someone has put up a notice looking for people, and “why not try it” is in the air. The mood nudges you along and makes starting easier.",
+   "resolution": "fixed",
+   "note": "成立，用改稿，英文理顺。"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "桌子乱着，饭也许忘了吃，累是累，眼睛倒是亮的。",
+   "why": "同 up.past，把不吃饭写成投入的美好样子。",
+   "zh": "醒得可能比闹钟早，因为昨晚想到的那个法子还没试。桌子乱着，茶也许放凉了，累是累，眼睛倒是亮的。",
+   "en": "You might wake before the alarm because last night's idea hasn't been tried yet. The desk may be a mess and the tea gone cold; you'd be tired, and bright-eyed all the same.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你们吵的多半是快慢，去不去倒没什么分歧。",
+   "why": "常被伴侣逼着做事的人，说过「不想」，这里却说「去不去没分歧，只是你慢」。",
+   "zh": "快的那个已经在穿鞋，慢的那个还在问去干什么。话赶话时，急的觉得被泼冷水，稳的觉得被拽着跑。有时吵的是快慢，有时是有人并不想去，两样得分开说。",
+   "en": "One is already putting on shoes while the other is still asking what the trip is for. In the heat of it, one feels doused and the other dragged along. Sometimes the quarrel is about pace, and sometimes one of you doesn't want to go; those need talking about separately.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你精神头来得快，一有感兴趣的事，困意就没了。",
+   "why": "重病、长期陪护、累垮了的人被断言精神好。",
+   "zh": "碰上感兴趣的事，你也许会忽然有了精神，困意也退了。白天适合多动动手脚，晚上给自己留个收工的钟点，别让兴头把觉挤掉。",
+   "en": "When something interests you, you may find yourself suddenly awake and the sleepiness gone. Daytime is good for moving about; at night, keep a fixed hour for stopping so that excitement doesn't crowd out sleep.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你愿意把钱花在开工上：一套工具，一门入门课，一块好木料。",
+   "why": "手头紧、欠债的人被写成有闲钱添工具。",
+   "zh": "手头能动用的，你愿意先紧着开工：借来的工具，一门入门课，一块捡来的好木料。在你心里，能变成作品的东西，比摆着好看的值钱。",
+   "en": "Whatever you can spare, you'd sooner put towards getting started: borrowed tools, a beginners' class, a good piece of salvaged timber. In your eyes, things that can be turned into work are worth more than things that look nice on a shelf.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "问得都对，火苗也跟着矮了下去",
+   "why": "在钱上被伴侣管着、压着的人，会读成「对方问得都对，是你不服气」。",
+   "zh": "想法刚冒头，就被问到钱和时间。问得也许有道理，火苗还是跟着矮了下去；几次以后，新鲜事不再往这边讲，安静里头藏着一点不服气。",
+   "en": "An idea has barely surfaced when the questions come about money and time. They may be reasonable, and still the flame sinks a little with each. After a few rounds new things are no longer shared, and there's some defiance in the quiet.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "早点关灯，先连着睡几个整觉，劲头要一点点攒。",
+   "why": "夜里要陪护、睡不着的人做不到「连着睡几个整觉」，读来像没做好。",
+   "zh": "你像是没睡够就被叫起来的人，心里想动，身子还沉着。能早点关灯就早点关，整觉一时凑不齐，零碎睡一会儿也算，劲头要一点点攒。",
+   "en": "You're like someone woken before they've had enough sleep, willing in mind but still heavy in body. Put the lights out early when you can; if a full night isn't possible yet, short stretches count too. Vigour is saved up bit by bit.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "别人一泼冷水，你也许当场就笑着附和，说本来也没当真。",
+   "why": "和 rev.persona（「随便弄弄」，其实最上心）几乎同一件事：嘴上说不在意，手里攥着。阴影换成没说出口的火气，也更贴这张牌。",
+   "zh": "被泼了冷水以后，你也许不只是泄气，还有一点火气，觉得说出来显得小气，就没提。那点火气不难看，会生气，多半是因为真的在意。",
+   "en": "After a dousing you may feel more than deflated; there might be some anger too, which you kept to yourself because it seemed petty. There's nothing ugly in it. People mostly get angry over things they care about.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "这个念头也许不是头一回来了，前前后后亮过几次，每次又暗下去。",
+   "why": "没说是什么念头。反复有轻生念头的人，会读成「灭了还会再来，自有它的道理」。写明是想做的一件事。",
+   "zh": "想动手做这样东西，也许不是头一回了，前前后后热过几次，每次又凉下去。真要找根基，可能就在这里：放下了还会再捡起来的手艺，多半是真心喜欢。",
+   "en": "This may not be the first time you've wanted to make something like this; you've perhaps warmed to it several times and cooled again each time. If there's a foundation to be found, it may be here: a craft you put down and keep picking up is usually one you love.",
+   "resolution": "fixed",
+   "note": "成立。原改稿中文开头「想做这件事，不是头一回」单看仍会误读，开头就写明是动手做东西。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "说的人恐怕早忘了，它在你这里还有分量",
+   "why": "被家人或伴侣用话伤过的人，会读成「人家早忘了，就你还记着」。",
+   "zh": "刚有点兴头，那句泼过来的冷话又响起来，手上跟着就慢了。它在你这里还有分量，这不奇怪，只是每次都要把你往回带两步。",
+   "en": "Just as you warm to it, that discouraging remark sounds again and your hands slow down. It still weighs something with you, which is no surprise, and each time it draws you back two steps.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "讲方向没定，和 hidden 分得开。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "讲怕做出来普通，和 obstacle 分得开，也有余地。"
+  },
+  {
+   "at": "up.daily",
+   "ok": true,
+   "note": "略像建议，不妨碍，可以留。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "「可能是」开头，看手机是小场景，可以留。"
+  },
+  {
+   "at": "rev.resources",
+   "ok": true,
+   "note": "已有「也许」，不断言欠了谁。"
+  },
+  {
+   "at": "up.message",
+   "ok": true,
+   "note": "写明是刚冒头的主意怕被泼冷水，不会读成别的念头。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "和别的牌都有「没人催」，本张里不撞，可以留。"
+  },
+  {
+   "at": "rev.gravity",
+   "ok": false,
+   "note": "「说的人恐怕早忘了」伤被话伤过的人，已给改法。"
+  }
+ ]
+}

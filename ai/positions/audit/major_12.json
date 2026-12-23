@@ -1,0 +1,237 @@
+{
+ "card": "major_12",
+ "read": 76,
+ "verdict": "画面全部对得上（对照过牌图），没有诊断，预测都留了余地，正位语气平静。主要问题在逆位：二十段都在讲「一直让步」，连着读像在反复数落一个人；其中几段直接指责，或对正在陪护、丧亲、失恋的人会很重。正位则几乎每段都落在「换个角度看」。",
+ "issues": [
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "肩膀又会松下来一点，因为那样就可以走了",
+   "why": "写作说明点名不许暗示「其实松了口气」。正在陪护病人或刚失去亲人的人读到「不用等了……就可以走了」，等于被说盼着结束；而且写成每次都如此的事实。",
+   "fix": "保留「怕白等」这一面，盼的那面换成「终于有个准信」，不写松口气、可以走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你一句「你不明白」就挡了回去",
+   "why": "开头就是「你不肯换个看法」，再编出一个顶撞别人的场面，整段是指责，没有余地。",
+   "fix": "写成理由讲久了自己也难再动它，去掉「不肯」和顶回旁人的场面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "解释不通就归给运气",
+   "why": "断言用户认死理、听不进别的说法，「读完再摇头也不迟」带嘲讽；意思也和 rev.obstacle 重复。",
+   "fix": "写成一个信了很久的说法最近有点解释不通，加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "给你在等的那个人发条短消息",
+   "why": "建议位什么问题都会用到，这里假定一定有「那个人」。问工作拖延、自己的决定时落不下来；失恋的人会读成去找对方要答复，还要替对方定日子。",
+   "fix": "把期限定在自己这边，如给这件悬着的事在日历上圈一个日子，到那天重新看一次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "没有人当你在生气，也没有人走过来问你怎么了",
+   "why": "把用户的家写成既成事实（角色要求不假设家庭情况）。家里气氛紧张的人对不上，独居或刚失去家人的人读「没有人走过来问你」会难受。",
+   "fix": "改成偏好：「能让你安心的，也许是一个可以发呆的地方」，去掉后面两个「没有人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "眼下的来往更像一条单行道",
+   "why": "把朋友间的付出不对等当事实说，等于告诉用户朋友不回报他；群体位要求按猜测写。",
+   "fix": "加「也许」，只写自己的难处少说，不评朋友。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你担的那份悄悄变多了",
+   "why": "逆位约二十段是同一个意思「你一直在让、在多担」：message、past、hidden、self、bond、environment、option、factor、cost、common、conflict、persona、shadow、whole、origin、resources、roots、shared、calling、community，远超八段。牌义里的「拖延、空等」「放不下的执念」只分到几段。",
+   "fix": "「让步」留七八段，其余分给拖着不定、没有期限、守着旧理由不放这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "倒着画一张画",
+   "why": "正位约十四段落在「换个角度、反过来看」：message、past、present、future、obstacle、bond、option、gain、mind、persona、joy、daily、horizons、community；其中「倒着、反着、从最后一步往前、从结尾讲起」同一个花样出现在 mind、joy、daily 三段，joy 一段里就有三个例子。",
+   "fix": "joy、daily、persona、community 换成停下来本身的好处：空白、不赶、不表态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "让步的好像总是同一边",
+   "why": "和 rev.conflict「一方觉得自己牺牲了很多」是同一件事，和 rev.common「两个人都在让」又互相打架；三个关系角色都只讲让步，分不开。",
+   "fix": "bond 写两人之间悬着没说定的状态，conflict 留牺牲，common 换成共同的耐性或共同拖着的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有时可能是你拿来挡一个该做的决定的",
+   "why": "和 rev.hidden「自己那个难做的决定，就可以先不碰」同义，和 up.obstacle 也同一骨架（引一句口头禅「再等等看」「还在考虑」，再说它在拖）。正位的阴影写成了逆位的拖延。",
+   "fix": "阴影改写不愿承认的另一层，如停下来时怕被人看低，或羡慕那些敢动的人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "替自己找不动的理由",
+   "why": "会先读成「找不动」，要回头再断一次句才知道是「不动的理由」。",
+   "fix": "改成「替自己找留在原地的理由」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "看吧，还是你最肯牺牲。这点心思人人都有",
+   "why": "长期照顾家人的人会读成付出是为了得意；「人人都有」是替所有人下断语，像说教。",
+   "fix": "写成也许盼着有人看见这份付出，去掉「得意」和「人人都有」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没有谁存心为难，只是你一直没说过不方便",
+   "why": "替周围人的用意作保，又把原因归到用户没开口。",
+   "fix": "只写临时的事常落到你这里，不判断别人存心与否，也不归因。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你还在惦记谁要什么、哪里没弄好",
+   "why": "假设用户和人同住、回家还要照应人，没有余地；独居的人对不上。",
+   "fix": "加「也许」，例子换成一个人也成立的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这阵子身体更想动一动，出门走二十分钟",
+   "why": "断言身体想动，并给了定量。生病或行动不便的人抽到会别扭。",
+   "fix": "改成换个姿势、到窗边站一会儿这类谁都做得到的，去掉「更想」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你可能也比自己以为的更情愿",
+   "why": "因生病或失业被迫停下的人，会读成「是你自己想停的」。虽有「也许」，两句连着加重了同一个意思。",
+   "fix": "留前一句的「有一部分」，去掉「更情愿」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你没有马上换路，先站住看了看",
+   "why": "把一件具体经过当事实写，全段没有余地；逆位起源就用了「大概」。",
+   "fix": "加「也许」，写成状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "就会想起来问问你",
+   "why": "断言朋友怎么看用户、会来找他；群体位要求留余地。",
+   "fix": "改成你在一群人里的习惯，朋友那半句加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "肯为别人停下的你，和早就不耐烦了的你",
+   "why": "和 up.whole「赶路的你和肯停下来的你」同一个句式，写作说明点名要避开。",
+   "fix": "逆位从「只有一只脚被系住」起笔，不并列两个「你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是又一次延期，也许是有人随口说了句",
+   "why": "正逆位都是「也许是……也许是……，从那以后」，连后半句「从那以后／可从那之后」也一样。",
+   "fix": "留一段，另一段只写一个具体的起因。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "好让自己从这件事里下来",
+   "why": "「从一件事里下来」搭配不成立，像是直译 climb down。",
+   "fix": "改成「好让自己从这件事里退出来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "a presentable reason to climb down from it",
+   "why": "presentable 不这样修饰 reason；climb down 在英文里是认错让步，中文没有这层。",
+   "fix": "改成 a decent reason to step away from it。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "结果吃了一顿谁也没真正想吃的饭",
+   "why": "本是打比方，却写成真发生过的一顿饭，前后接得突然，还像在编两人的经历；英文是习惯性的说法，没这个问题。",
+   "fix": "改成「结果常常选了一样谁也不真想要的」。",
+   "resolution": "fixed"
+  }
+ ]
+}

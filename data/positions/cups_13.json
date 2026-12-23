@@ -1,0 +1,311 @@
+{
+ "card": "cups_13",
+ "up": {
+  "message": {
+   "zh": "房间里有些话没人说出口，你大概已经听见了：谁的声音低了，谁笑得有点勉强。你接收到的心情里，也有几样本来就是你自己的，别漏掉。",
+   "en": "Some things in the room are going unsaid, and you've probably heard them: whose voice has dropped, whose smile is a little forced. Among the moods you've picked up, a few were yours to begin with; don't miss those."
+  },
+  "past": {
+   "zh": "从前你大概常是听人说话的那个，别人的心事放在你这里很稳妥。那样的时候或许已经少了，练出来的细心，和别人对你的信任，多少还留着。",
+   "en": "You were probably often the one people talked to, and their confidences were safe with you. There may be fewer of those talks now, but the attentiveness you learned, and the trust you earned, are still around."
+  },
+  "present": {
+   "zh": "你这阵子感觉很灵，谁情绪不对，一进门就知道。旁人说出口的、没说出口的，你都收了一些进来，一天下来心里装了不少，要静一会儿才放得下。",
+   "en": "Your senses are sharp these days; if someone's out of sorts, you know as you walk in. You take in some of what people say and some of what they don't, and by evening you're carrying a fair amount and need a quiet while to put it down."
+  },
+  "future": {
+   "zh": "顺着这样的相处，身边的人或许会慢慢愿意多说一些，关系可能变得更深、更安静。有些话也许不用等谁先问，就自然地讲了出来。",
+   "en": "If things go on like this, people may gradually tell you more, and a connection could grow deeper and quieter. Some things might get said quite naturally, without anyone having to ask first."
+  },
+  "obstacle": {
+   "zh": "你太会体谅人了，别人还没解释，你已经替人家想好了理由。该提的要求因此一再咽下去，事情就停在「算了，都不容易」这一步。",
+   "en": "You're so good at making allowances that you've found people's excuses before they offer any. So the request you ought to make gets swallowed again, and things stall at “never mind, it's hard for everyone.”"
+  },
+  "advice": {
+   "zh": "听人倾诉之前，先看看自己还剩多少力气，剩得不多就直说「今晚只能陪你二十分钟」。时间讲明了，这二十分钟反而能全给对方。",
+   "en": "Before you sit down to listen, check how much you have left, and if it isn't much, say so: “I've got twenty minutes tonight.” With the limit out in the open, those twenty minutes can be wholly theirs."
+  },
+  "support": {
+   "zh": "你的直觉是攒了很多次观察才有的，靠得住。画里那只圣杯掀开了盖，里面的水在发光，你心里的那份明白，也是打开来就能看的。",
+   "en": "Your intuition is built on a great deal of watching, and you can lean on it. The cup in the card has its lid lifted on glowing water; what you know inside is just as available when you care to look."
+  },
+  "hidden": {
+   "zh": "你待人的那份细，也许正悄悄把人引到你这儿来，有些话，他们可能只在你面前说得出口。你听过就放下了，没想过它们在你心里也占着地方。",
+   "en": "The care you take may be quietly drawing people to you; there could be things they find easy to say only when you're there. You listen and set them aside, and perhaps haven't considered how much room they take up in you."
+  },
+  "conscious": {
+   "zh": "把身边的人照顾好，让他们在你这里能松口气，是你看重的事。做得对不对，你看的是对方脸上的神色，不太看事情办得多漂亮。",
+   "en": "Looking after the people around you, and giving them somewhere to breathe out, is what matters to you. You judge how it's going by their faces more than by how neatly the thing was done."
+  },
+  "self": {
+   "zh": "你把自己看成能兜住事的人，这话不假。可你也需要一段不用懂事的时间，有人问起时，可以直接说累，不必先顾及气氛。",
+   "en": "You see yourself as someone who can hold things together, and you can. You also need time when you don't have to be considerate, when you can say you're tired without first thinking of the mood."
+  },
+  "other": {
+   "zh": "在你眼里，对方很会听，你话没说完，那边已经点头了。和这个人说话，你也许会不自觉多讲几句，过后又纳闷，自己没说的那些，是不是也被听了去。",
+   "en": "To you, this person is a fine listener, nodding before you've finished. You may find yourself telling them more than you meant to, and wonder afterwards whether they've also heard the parts you didn't say."
+  },
+  "bond": {
+   "zh": "你们照顾起人来都很安静：一杯水放到手边，灯调暗一点，谁也不多问。对你来说，这样被人放在心上，比听到多少句好话都踏实。",
+   "en": "You look after each other quietly: a glass of water set within reach, a lamp turned down, no questions asked. To you, being kept in mind like this is more reassuring than any number of kind words."
+  },
+  "environment": {
+   "zh": "你待的地方里，也许有那么一处对心情比较宽容，有人红了眼圈，不会马上被岔开。在那里凭感觉说话不算丢分，你平时藏着的敏锐也就有了用处。",
+   "en": "Somewhere in the places you spend your time, there may be a corner that's fairly tolerant of feelings; if someone's eyes redden, nobody rushes to change the subject. Speaking from instinct costs you nothing there, and the sensitivity you usually hide comes in useful."
+  },
+  "hopes": {
+   "zh": "有人来靠着你的肩膀，你心里是暖的，也会悄悄掂量还撑不撑得住。盼着被依靠，和担心被压得太重，说的是同一副肩膀。",
+   "en": "When someone leans on you, you feel warmed, and you quietly wonder how long you can hold up. Hoping to be leaned on and dreading the weight of it concern the very same shoulder."
+  },
+  "option": {
+   "zh": "许多决定你可能说不清理由，心里倒有数。说话会慢下来，别人讲到一半停住，你多半也不催，就陪着坐一会儿。",
+   "en": "Many of your decisions might come without a reason you could give, though you'd feel sure enough of them. Conversation could slow down; when someone stops halfway, you may simply sit there with them."
+  },
+  "factor": {
+   "zh": "听完一个人诉苦再想这件事，和自己静静想一遍，得出的答案可能不一样。你容易把别人的心情带进来，拿主意时，别漏了这一层。",
+   "en": "Thinking this over just after hearing someone's troubles may give you a different answer from thinking it over in quiet. Other people's feelings come in with you easily, and that layer shouldn't be left out when you decide."
+  },
+  "gain": {
+   "zh": "一个终于不用解释太多的地方，也许就在这一边。你听人说话的本事可能越用越细，反过来，或许也有人耐着性子听你把话说完。",
+   "en": "A place where you finally don't have to explain much might be on this side. Your gift for listening could grow finer with use, and in turn someone may have the patience to hear you out."
+  },
+  "cost": {
+   "zh": "别人的秘密存在你这里，可能越存越沉。陪着熬过几个夜，等大家都安顿好了，你自己那件事也许还原封不动地放着。",
+   "en": "Other people's secrets, left with you, may grow heavier as they pile up. After sitting through a few nights with them and seeing everyone settled, you might find your own matter still lying there untouched."
+  },
+  "common": {
+   "zh": "你们好像都替人守得住话，谁讲过的难处，不会在别的饭桌上再听见。这份嘴严从没特意约定过，在你看来，却是两个人之间很牢靠的一块地。",
+   "en": "You both seem able to keep a confidence; a trouble someone told you doesn't turn up again at another table. Nobody ever made it a rule, yet to you that discretion is very firm ground between the two of you."
+  },
+  "conflict": {
+   "zh": "你从对方脸上读出了不高兴，得到的回答却是「没有啊」。读得准不准先不论，被人一眼看穿会不自在，看得出又问不出来，也一样磨人。",
+   "en": "You read displeasure on the other person's face and are told there isn't any. Whether or not you read it right, being seen through is uncomfortable, and so is noticing something and getting no answer."
+  },
+  "communication": {
+   "zh": "你常听得出话底下的情绪，只是听出来了，未必要当场说破。留一句「想聊的时候说一声就好」，门开着，进不进来由对方决定。",
+   "en": "You often hear the feeling under the words, and hearing it doesn't mean you have to name it on the spot. Say something like “just tell me if you feel like talking,” leave the door open, and let them decide about coming in."
+  },
+  "body": {
+   "zh": "人多的地方待久了，你会比别人先觉得累，回家要安静一阵才缓得过来。你和水很合得来，泡泡脚、游个泳，或者去河边慢慢走一段。",
+   "en": "After a long time in company you tire sooner than others and need a quiet spell at home to recover. Water suits you: soaking your feet, a swim, a slow walk by the river."
+  },
+  "mind": {
+   "zh": "你的念头多半绕着人转：那句话是什么意思，那个人晚饭吃了没有。讲道理的部分也在，只是常常感觉先到，理由过一会儿才跟上。",
+   "en": "Your thoughts mostly circle around people: what that remark meant, whether so-and-so has eaten. The reasoning is there too; the feeling usually arrives first and the reasons catch up a little later."
+  },
+  "spirit": {
+   "zh": "有人在你面前终于肯哭一场，或者笑出声来，那一刻你觉得没有白白待在这里。你的寄托就在这样的陪伴里，安静，也不用留名。",
+   "en": "When somebody finally lets themselves cry or laugh aloud in front of you, you feel your being there has counted. You find meaning in that sort of company, quiet and unsigned."
+  },
+  "persona": {
+   "zh": "你看上去温和、安静，眼神很专注，让人一坐下就想多聊几句。要起头做点什么，你会先摸清在场的人各是什么心情，第一句话也照着这个来挑。",
+   "en": "You look gentle and quiet, with an attentive gaze that makes people want to stay and talk. Before beginning something you get a sense of everyone's mood, and you choose your first words accordingly."
+  },
+  "shadow": {
+   "zh": "你也许很会猜别人的心思，猜错的那几回却不大提。有时人家只是困了，你已经替人家难过了一整个下午。",
+   "en": "You may be very good at guessing how people feel, and quieter about the times you guess wrong. Now and then someone is merely sleepy, and you've spent the whole afternoon being sad for them."
+  },
+  "whole": {
+   "zh": "听人说难处时跟着红了眼，到了点又起身说「先聊到这儿」，在你身上可以是同一个晚上的事。画里的王座也这样，海水漫上了台阶，石头还是石头。",
+   "en": "Tearing up at someone's troubles, then standing at a set hour to say “let's leave it there,” can both belong to one evening of yours. The throne in the card is like that: sea water covers its steps, and the stone is still stone."
+  },
+  "origin": {
+   "zh": "底子里也许是一份体谅，或者一种说不清的感觉，觉得这里头有什么值得多看一眼。后来的许多决定，可能都是从这份在意里长出来的。",
+   "en": "At the bottom there may be a kind of consideration, or a feeling you couldn't explain that something here deserved a second look. Many of the later decisions could have grown out of that caring."
+  },
+  "disturbance": {
+   "zh": "先动的也许是你的直觉：没人说什么，可你就是觉得哪里变了。可能是语气，可能是一次迟到的回复，平静就从那里开始晃。",
+   "en": "Your intuition may have moved first. Nobody said anything, yet you sensed a change; it could have been a tone of voice or a late reply, and that's where the calm began to sway."
+  },
+  "gravity": {
+   "zh": "牵动你的是别人的需要。谁皱一下眉，你就不自觉地往那边挪，哪怕手里正忙着。这股拉力很暖，也常常改掉你原本要去的方向。",
+   "en": "Other people's needs pull at you. Someone frowns and you shift towards them without thinking, even with your hands full. It's a warm pull, and it often alters where you were going."
+  },
+  "resources": {
+   "zh": "钱也好，心思也好，你常花在让人舒服的小处：一杯热茶，一条软和的旧毯子，有人来时多添的一双筷子。你最看重的家当，是别人对你的信任。",
+   "en": "Your money or your care tends to go on small comforts: a hot cup of tea, a soft old blanket, an extra place at the table when someone comes. The possession you prize most is the trust people place in you."
+  },
+  "roots": {
+   "zh": "能让你安心的地方，大概是不用时时留意谁脸色的。心情像潮水，在那里涨了退了都没关系，一盏灯，一杯热水，不必马上向谁解释。",
+   "en": "The place that settles you is probably one where you needn't keep watching anybody's face. Moods can come in and go out there like the tide; there's a lamp, something hot to drink, and no need to explain yourself right away."
+  },
+  "joy": {
+   "zh": "你的快乐很细：听懂一段音乐，给在意的人挑中一样东西。做东西的时候照着自己的感受来，先别管给谁看，出来的往往最动人。",
+   "en": "Your pleasures are fine-grained: really hearing a piece of music, finding the right thing for someone dear. When you make something, follow your own feeling before thinking of an audience; that's often your most moving work."
+  },
+  "daily": {
+   "zh": "你做事顺手，靠的是细：谁这会儿不想被打扰，哪句话该换个语气，动手前你就看出来了。先看人再看事，替你的日常省下了不少返工。",
+   "en": "Your days run smoothly because you notice things: who'd rather not be interrupted, which message needs a different tone, all before you begin. Reading the person before the task saves you a good deal of redoing."
+  },
+  "shared": {
+   "zh": "你懂得怎样让人放下防备，亲密在你这里长得很自然。接下来要学的，可能是让对方也看看你杯子里的水，不只由你来盛他们的。",
+   "en": "You know how to help people lower their guard, and closeness grows naturally around you. The next thing to learn may be letting them see the water in your own cup, instead of only holding theirs."
+  },
+  "horizons": {
+   "zh": "你学东西靠的是设身处地，一段历史里要先有个具体的人，你才进得去。你对远方的向往像画里雾中的海岬，朦朦胧胧，你也不急着看清。",
+   "en": "You learn by putting yourself in someone's place; a stretch of history opens once there's a particular person in it. Your longing for far places is like the misty headland in the card, and you're in no hurry for it to clear."
+  },
+  "calling": {
+   "zh": "和你聊过的人，走的时候也许肩膀会松一点，这份本事很难写进简历。你想做的事大概绕不开人：先听懂他们，再想办法让他们好过一些。",
+   "en": "People may leave a talk with you with their shoulders a little lower, which is hard to put on a CV. The work you want probably has people at its centre: understanding them first, then finding ways to make things easier."
+  },
+  "community": {
+   "zh": "谁上次随口提过要搬家、要考试，你也许都还记着，见面先问这个。一群人能久处，常靠这种不起眼的惦记，你也当得起别人同样问一句。",
+   "en": "You may remember who mentioned a move or an exam last time, and ask about it first. Groups often last on this kind of unshowy attention, and you deserve to be asked in the same way."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "画里那只杯子配了盖，眼下是掀开的。你的那一只最近也许常合着，旁人只觉得杯子好看，不知道里面已经装了多少。",
+   "en": "The cup in the picture has a lid, and it's lifted. Yours may have been kept shut lately; people admire the cup and have no idea how full it is."
+  },
+  "past": {
+   "zh": "从前别人一难过，你大概也跟着沉下去，觉得这样才算在乎。如今你也许看得出，陪着一个人和替一个人难过是两件事；那时候两样一起扛，难怪会那么累。",
+   "en": "When someone was sad you probably used to sink along with them, thinking that was what caring meant. Perhaps you can see now that keeping a person company and carrying their sorrow are separate things. You carried both; no wonder you were so tired."
+  },
+  "present": {
+   "zh": "你手里接着好几个人的情绪，分不太清哪一份是自己的。看起来还应付得来，只是电话一响，你会先叹一口气，这口气你自己可能都没听见。",
+   "en": "You're carrying several people's moods at once and can't quite tell which is yours. You seem to be coping, but when the phone rings you sigh first, and you may not even have heard yourself do it."
+  },
+  "future": {
+   "zh": "如果继续谁来都接，你可能会在某个小地方忽然没了耐心，把自己也吓一跳。早一点说「这次帮不上」，后面或许能好好地帮很久。",
+   "en": "If you go on taking on everyone's troubles, you might suddenly lose patience over something small and startle yourself. Saying “I can't this time” a bit earlier could let you help well for longer."
+  },
+  "obstacle": {
+   "zh": "别人的心情太容易漏进你这里。屋里有一个人不高兴，你就没法专心，先要弄清是不是自己的缘故，手上的事只好从头再来。",
+   "en": "Other people's moods leak into yours too easily. One unhappy person in the room and you can't concentrate until you've worked out whether it's because of you, and then your own task has to start over."
+  },
+  "advice": {
+   "zh": "给自己定一条小规矩：晚上过了某个钟点，倾诉的消息留到第二天再回，真有急事的除外。先试一周，看看有几条其实等得起。",
+   "en": "Set one small rule: after a certain hour at night, messages full of troubles wait until morning, except for anything truly urgent. Try it for a week and see how many of them could wait after all."
+  },
+  "support": {
+   "zh": "画里的圣杯带着盖，敞开还是合上，由拿着它的人决定。你也有这样一个盖子可用：说一句「今晚先不聊了」，并不等于不关心。",
+   "en": "The cup in the card comes with a lid, and whoever holds it decides when it's open. You have a lid like that as well: saying “not tonight” doesn't mean you don't care."
+  },
+  "hidden": {
+   "zh": "你近来的烦躁，也许不全是自己的。可能是从谁那里带回来的，一路没有放下，你还在为它找一个属于自己的理由。",
+   "en": "Your recent irritability may not be entirely your own. You could have carried it home from someone and never set it down, and you're still looking for a reason of your own to explain it."
+  },
+  "conscious": {
+   "zh": "你想给自己划一条线：几点以后不接电话，哪些忙只帮到一半。线画在哪里已经想好了，犯难的是怎么说出口，才不让人觉得你变冷了。",
+   "en": "You want to draw yourself a line: no calls after a certain hour, some favours only so far. You've worked out where it goes; the hard part is saying so without seeming to have turned cold."
+  },
+  "self": {
+   "zh": "你常拿自己帮了多少忙，来算自己值多少。什么忙也没帮的那天，你坐下来吃饭会有点心虚；能把这点心虚放下，对你就是很好的休息。",
+   "en": "You tend to measure your worth by how much help you've given. On a day when you've helped nobody, you sit down to dinner feeling slightly guilty, and being able to drop that guilt would be a real rest for you."
+  },
+  "other": {
+   "zh": "在你眼里，对方的情绪像涨潮，一来就漫到你脚边。你忙着看水位，自己那天过得怎么样，常常就忘了讲。",
+   "en": "To you, this person's moods come in like the tide, right up to your feet. You're so busy watching the water level that you often forget to say how your own day went."
+  },
+  "bond": {
+   "zh": "这段关系里，照顾的分工有些固定了：一个总在安慰，一个总被安慰。你也许还没想过喜不喜欢这样，只是一到那种时候，就自动站到了老位置上。",
+   "en": "The roles between you have grown rather fixed, one always comforting, the other always comforted. You may not have asked yourself whether you like it; when the moment comes, you simply step into your usual place."
+  },
+  "environment": {
+   "zh": "身边的人把你当成树洞，来的时候满脸愁，走的时候轻松了。看起来没人想为难你，只是也没人算过，你这里一天要接几场。",
+   "en": "The people around you bring you all their secrets and worries, arriving gloomy and leaving lighter. Nobody seems to mean to burden you; it's just that no one has counted how many sessions you take in a day."
+  },
+  "hopes": {
+   "zh": "你怕哪天管得少了，就不再有人来找你。可你梦里的好日子，恰恰是电话整天没响，你一个人在海边坐到太阳落下去。",
+   "en": "You're afraid that if you did less, nobody would come to you any more. Yet the good day you dream of is precisely one when the phone stays silent and you sit by the sea until sunset."
+  },
+  "option": {
+   "zh": "手机一亮，心可能先提起来，猜这回又是谁需要你。一天下来，每个人的事你都记得清楚，唯独想不起自己中午吃了什么。",
+   "en": "When the phone lights up, your heart may jump, guessing who needs you this time. By evening you could recall everybody's troubles in detail, yet not what you had for lunch."
+  },
+  "factor": {
+   "zh": "这个决定里，有一部分是不忍心，有一部分是真的想。两样都算正当的理由，只是声音大小不同，掂量时可以分开来听。",
+   "en": "Part of this decision is not having the heart to refuse, and part is genuine wanting. Both are legitimate reasons, but they don't speak at the same volume, so it's worth hearing them separately."
+  },
+  "gain": {
+   "zh": "你的心情也许能慢慢回到自己手里：别人难过，你陪着，晚上回家照样睡得着。帮到哪里为止由你来定，关系可能反而更长久。",
+   "en": "Your mood might slowly come back into your own hands: someone is sad, you keep them company, and you still sleep that night. With you deciding where helping stops, the relationship could even last longer."
+  },
+  "cost": {
+   "zh": "常跟着别人的心情走，自己的判断可能会变软，本来看得清的事也拿不准了。等情绪散了再回头看，有些答应下来的，也许并不是你想答应的。",
+   "en": "Following other people's moods could soften your own judgement, until things you once saw clearly become hard to call. Looking back once the feeling has passed, you may find you agreed to some things you never wanted."
+  },
+  "common": {
+   "zh": "一个叹气，另一个的脸色也暗了，你们好像都容易把对方的天气穿在自己身上。这样很近，难处是常常分不清，原本是谁在难过。",
+   "en": "One sighs and the other's face clouds too; you both seem to put on each other's weather rather easily. It keeps you close, and the hard part is that it's often unclear whose sadness it was to begin with."
+  },
+  "conflict": {
+   "zh": "坏心情在你们中间传得很快，一张沉着的脸进了门，整间屋子都跟着沉下去。到后来分不清是谁先不高兴的，只觉得该有人来哄哄自己。",
+   "en": "A bad mood travels fast between you: one gloomy face comes through the door and the whole room sinks with it. Before long you can't tell who was upset first, only that somebody ought to be doing some comforting."
+  },
+  "communication": {
+   "zh": "轮到自己难受时，别只说「没事」。用「有点累」「有点失望」这样的小词照实讲，别人才有机会知道，该在哪里停一停。",
+   "en": "When you're the one who's upset, don't stop at “I'm fine.” Small honest words like “a bit tired” or “a bit let down” give people a chance to know where to pause."
+  },
+  "body": {
+   "zh": "你像一间总开着门的屋子，谁的动静都传得进来，躺下了还在想别人的事。夜里让手机静下来，要紧的来电除外，灯也调暗，给这一天一个真正的结尾。",
+   "en": "You're like a house with the door always open, every noise coming in, still thinking of others once you've lain down. Let only the calls that matter ring at night and dim the lights, so the day gets a proper end."
+  },
+  "mind": {
+   "zh": "听完这一个，觉得这边有理，听完那一个，又觉得那边也对，一天下来你换了三回立场。哪个念头是自己的，要等屋里安静了才认得出来。",
+   "en": "Hear one person and they seem right; hear the next and so do they, and by evening you've changed sides three times. Which thought is your own only becomes recognisable once the room is quiet."
+  },
+  "spirit": {
+   "zh": "帮人原本让你觉得有意义，最近更像一份推不掉的差事。哪天空得出一两个钟头，什么忙也不帮，看看还有什么能让你安静地高兴。",
+   "en": "Helping used to feel meaningful; lately it's closer to a chore you can't refuse. When you can free an hour or two, help with nothing at all, and see what still makes you quietly glad."
+  },
+  "persona": {
+   "zh": "你总把平稳的一面给人看，像画里那张戴着珍珠小冠、不露声色的脸。别人放心地靠过来，很少想到先问问你方不方便。",
+   "en": "You always show people your steady side, like the composed face under the small pearl crown. They lean on you without worry and seldom think to ask if it's a good moment."
+  },
+  "shadow": {
+   "zh": "听人诉苦听到一半，你心里可能冒出过「能不能先别说了」，然后马上觉得自己心硬。照顾人也会有烦的时候，这句话你也许还没对谁讲过。",
+   "en": "Halfway through someone's troubles, you may have thought “could we stop for now,” and at once felt hard-hearted. Looking after people does get wearing at times, and perhaps you haven't said so to anyone yet."
+  },
+  "whole": {
+   "zh": "心软的你常被推到前面，会生气的那个一直关在后头。生气的那个知道你的底线在哪儿，请它也坐到桌边来，你会完整一些。",
+   "en": "Your soft-hearted side is always sent to the front while the angry one is kept at the back. The angry one knows where your limits are; give it a seat at the table and you're more complete."
+  },
+  "origin": {
+   "zh": "照顾人的那个位置，可能是一点点变成你的：先是顺手，再是习惯，后来大家都当它本来如此。它也许从没被认真谈过，现在谈也不算晚。",
+   "en": "The caretaker's place may have become yours little by little: a favour first, then a habit, then something everyone took as given. Perhaps it was never properly talked over, and it isn't too late to do so now."
+  },
+  "disturbance": {
+   "zh": "也许有人提了个过线的要求，或者你累得接不住了，原来的安排晃了一下。你心里可能冒出一句「凭什么」，听着刺耳，倒是条有用的消息。",
+   "en": "Someone's request may have gone over the line, or you were too tired to catch what came, and the old arrangement wobbled. A “why should I” may have risen in you, harsh to the ear but useful news."
+  },
+  "gravity": {
+   "zh": "拉住你的也许是内疚。刚想为自己留个周末，就会想起谁可能需要你，于是又折了回去。那些需要有的是真的，只是内疚说话太响，常把你自己的那份盖住。",
+   "en": "What holds you may be guilt. You're about to keep a weekend for yourself when you remember who might need you, and you turn back. Some of those needs are real, but guilt speaks so loudly that it often drowns out your own."
+  },
+  "resources": {
+   "zh": "好的那份你常先给别人，轮到自己，鞋总想着再撑一季。手头宽紧是一回事，时间和心力也是你的家当，给出去的那些，也该记在账上。",
+   "en": "The better share often goes to someone else first; when it comes to you, the shoes can always last another season. However much or little money there is, your time and care are assets too, and what you give away belongs in the accounts."
+  },
+  "roots": {
+   "zh": "在家里，你也许是大家默认的那个接电话的人，好消息坏消息都先到你这里。安稳要是只压在一个人身上，撑得也吃力，有些消息可以让别人先听。",
+   "en": "At home you may be the one everybody assumes will pick up the phone, so good news and bad reach you first. Peace that rests on a single person is heavy to hold up; some news could go to someone else first."
+  },
+  "joy": {
+   "zh": "你总在给别人的快乐打下手，拍照的是你，收拾的也是你。挑一样只为自己高兴的事，画得难看、唱得跑调，都不必拿给人看。",
+   "en": "You're always assisting at other people's fun, taking the photos and doing the clearing up. Keep one thing purely for your own pleasure; the ugly drawing or off-key singing needn't be shown to anyone."
+  },
+  "daily": {
+   "zh": "你的待办里混进了许多别人的待办，自己的那几条总在最底下。每天先做一件属于自己的，哪怕只有十五分钟，再去应别人的门。",
+   "en": "Other people's tasks have crept into your to-do list, with your own always at the bottom. Do one thing of your own first each day, even fifteen minutes' worth, before answering anybody else's knock."
+  },
+  "shared": {
+   "zh": "亲近对你来说很容易变成不分彼此，对方的难题成了你的难题。画里海水漫上台阶，座位还在高处；再亲密，也可以留这样一块地方。",
+   "en": "Closeness easily turns into no separation at all, and their problem becomes yours. In the card the sea covers the steps while the seat is higher up; even intimacy can keep a place like that."
+  },
+  "horizons": {
+   "zh": "你对远方的兴趣有时可能是跟着别人来的，朋友迷上哪里，你也跟着心动，过后又说不出为什么。自己反复翻过的那几页，也许才有你想弄懂的事。",
+   "en": "Your interest in faraway places may sometimes be borrowed: a friend falls for somewhere, you're taken with it too, and later can't say why. The pages you keep turning back to on your own may hold what you want to understand."
+  },
+  "calling": {
+   "zh": "你的好名声里，也许有一半是靠随叫随到换来的。想成为的样子可以没那么全能，选定两三样愿意被人记住的，其余的做得普通也无妨。",
+   "en": "Perhaps half your good name was earned by always being available. The person you'd like to become can be less all-purpose; choose two or three things you want to be remembered for, and let the rest be ordinary."
+  },
+  "community": {
+   "zh": "大家聚在一起时，你有时可能忙着照看每个人，谁没说话，谁杯子空了，自己倒没聊尽兴。少了你张罗一次，大家多半也还是会聚的。",
+   "en": "When people get together, you may sometimes be busy looking after everyone, who's gone quiet, whose glass is empty, and miss out on a proper talk yourself. The group would probably still meet if you skipped organising once."
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "swords_11",
+ "name": {
+  "zh": "宝剑侍从",
+  "en": "PAGE OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "好奇",
+   "警觉",
+   "求知"
+  ],
+  "en": [
+   "Curiosity",
+   "Vigilance",
+   "Eagerness to learn"
+  ]
+ },
+ "upright": {
+  "zh": "站在风大的山丘上，握剑警觉地望着前方。思维敏锐、求知欲强，适合学习、调查和提问。",
+  "en": "On a windy hill, sword in hand, watching ahead alertly. A sharp, curious mind — good for learning, investigating and asking questions."
+ },
+ "reversed": {
+  "zh": "说话尖刻、爱八卦，或者只有想法没有行动。",
+  "en": "Sharp-tongued, gossipy, or all ideas and no action."
+ },
+ "advice": {
+  "upright": {
+   "zh": "多问一个「为什么」。",
+   "en": "Ask one more 'why'."
+  },
+  "reversed": {
+   "zh": "先查证，再开口。",
+   "en": "Check before you speak."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "对对方充满好奇，聊天聊得很投机。",
+   "work": "适合学习、写作、调研，或接到新的信息。"
+  },
+  "reversed": {
+   "love": "话太直、伤人，或者喜欢打听别人的事。",
+   "work": "空谈多于行动，或被流言影响。"
+  }
+ },
+ "picture": {
+  "zh": "风很大的白天，奶蛙披着带金色叶纹的深石板蓝斗篷，站在长满被风吹倒的长草的山坡岩石上，双手在胸前握着一把斜向上的银剑，眼睛望向前方；右上方一群灰鸟飞过，羽毛在空中飘，两侧云海中的峭壁顶上是哥特拱门废墟。",
+  "en": "On a windy day Naiwa, in a deep slate-blue cape with gold leaf embroidery, stands on a rock on a hillside of wind-flattened long grass, holding a silver sword angled upward in both hands at its chest and looking ahead; a flock of grey birds flies past at upper right, feathers drift in the air, and gothic arch ruins top the cliffs rising from a sea of cloud on both sides."
+ },
+ "symbols_zh": [
+  "奶蛙双手在胸前握住一把银剑，剑身斜指右上方，护手中央一颗蓝宝石",
+  "奶蛙稳稳站在草坡上一块灰色岩石上，没有走动",
+  "眼睛睁圆望向前方（略朝观者），嘴是一条平线，没有回头去看飞鸟",
+  "深石板蓝短斗篷，镶金色月桂叶纹边，用一枚金色星形圆扣扣在肩头，被风吹向左侧扬起",
+  "约 7 只灰色的鸟从右上方飞过（5 只较清楚，2 只很小很远）",
+  "深灰和白色的云被风扯成一缕缕，露出几块蓝天",
+  "山坡上的长草被风吹得朝一个方向倒伏",
+  "几根白羽毛在风中飘着",
+  "两侧云海中高耸的峭壁，顶上是哥特尖拱门废墟",
+  "前景岩石旁有好几朵黑玫瑰和金色荆棘藤"
+ ],
+ "light": {
+  "zh": [
+   "好奇",
+   "敏锐"
+  ],
+  "en": [
+   "Curiosity",
+   "Sharpness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "爱打探",
+   "光说不做"
+  ],
+  "en": [
+   "Prying",
+   "All talk"
+  ]
+ },
+ "states": {
+  "lack": "听到什么就信什么，不追问来源，也不好意思问「为什么」，脑子里的问号很快就消失了。",
+  "balance": "对不懂的事认真问、认真查，握着问题站稳，先听清楚、看清楚，再下结论。",
+  "excess": "什么都想打听，消息越收越多却很少核实，问题一个接一个，从来不落到行动上。",
+  "blocked": "很想弄清楚，可资料拿不到、问了没人回，或者身份不方便开口，只能先把问题攒着。"
+ }
+}

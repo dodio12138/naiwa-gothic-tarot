@@ -1,0 +1,89 @@
+{
+ "id": "pentacles_12",
+ "name": {
+  "zh": "星币骑士",
+  "en": "KNIGHT OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "稳重",
+   "可靠",
+   "坚持"
+  ],
+  "en": [
+   "Reliability",
+   "Steadiness",
+   "Persistence"
+  ]
+ },
+ "upright": {
+  "zh": "骑着一匹纹丝不动的黑色重挽马，手捧星币望着犁好的田。不急不躁，一步一个脚印，最可靠的骑士。",
+  "en": "On a stock-still black draft horse, holding a coin and gazing at ploughed fields. Unhurried, step by step — the most dependable knight."
+ },
+ "reversed": {
+  "zh": "太过保守、固执，或者因为太慢而错过时机。",
+  "en": "Too cautious, stubborn, or so slow you miss the moment."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天不求快，只求把它做完。",
+   "en": "Don't aim for fast today — just finish it."
+  },
+  "reversed": {
+   "zh": "偶尔让马走两步也不错。",
+   "en": "Let the horse take a few steps now and then."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "慢热但忠诚可靠，给人安全感。",
+   "work": "稳扎稳打的工作阶段，适合长期执行与维护。"
+  },
+  "reversed": {
+   "love": "太闷、太固执，关系缺少新鲜感。",
+   "work": "停滞不前、墨守成规，错过机会。"
+  }
+ },
+ "picture": {
+  "zh": "午后暖阳里，穿墨绿金纹铠甲、披墨绿长斗篷的奶蛙骑在一匹静立的黑色长鬃挽马上，双手把一枚大金星币竖举在脸的右侧，眼睛望向右前方；头顶是橡树枝叶，右边是一垄垄刚出苗的犁田，远处有冒炊烟的石砌农舍、柏树和树林，前景草地开着小白花。",
+  "en": "In warm afternoon sun, Naiwa in dark green gold-patterned armour and a long dark green cloak sits on a still black draft horse with a long wavy mane, holding a large gold pentacle upright beside the right of its face with both hands and looking ahead to the right; oak boughs hang overhead, furrowed fields with young sprouts stretch to the right, a stone farmhouse with a smoking chimney, cypresses and woods lie beyond, and small white flowers dot the grass in front."
+ },
+ "symbols_zh": [
+  "奶蛙骑在马上，穿墨绿底金色橡叶纹的布面/皮面铠甲，护臂、护腿同纹样，腰系皮带和小皮包，肩披墨绿天鹅绒长斗篷，金色橡叶刺绣带流苏；没有戴头盔",
+  "双手把一枚大金星币竖着举在脸的右侧，约与脸齐高，币面朝外，刻五角星和月桂叶环",
+  "奶蛙眼睛望向右前方，没有看手里的星币，嘴是一条平直的线，表情平静",
+  "一匹黑色挽马，长而卷的鬃毛和尾巴，四蹄有白色长距毛，四脚站定不动，头朝右，戴镶金星徽的皮笼头和胸带",
+  "马背垫着墨绿底金色橡叶纹的马衣，带金流苏",
+  "一垄垄整齐的褐色犁田，田里冒出成排嫩苗",
+  "头顶一棵老橡树，树干在左侧，橡叶枝条铺满画面上方",
+  "远处一座石砌红瓦农舍，烟囱冒着炊烟",
+  "农舍旁几棵柏树，后面是树林覆盖的山坡",
+  "草地上开着小白花，左下一块石头"
+ ],
+ "light": {
+  "zh": [
+   "可靠",
+   "坚持"
+  ],
+  "en": [
+   "Reliability",
+   "Persistence"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "固执",
+   "迟缓"
+  ],
+  "en": [
+   "Stubbornness",
+   "Sluggishness"
+  ]
+ },
+ "states": {
+  "lack": "事情一开头就拖，今天的推到明天，没有固定的步调，答应的事常常落空。",
+  "balance": "定好步骤，按部就班地做完，不求快也不偷懒，别人知道交给它就可以放心。",
+  "excess": "只认自己那套节奏，情况变了也不肯调整，稳过了头，时机已经从身边走过去。",
+  "blocked": "愿意一点点干下去，可工具、资金或许可总不到位，马站在田边，迈不开步。"
+ }
+}

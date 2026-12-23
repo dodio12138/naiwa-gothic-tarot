@@ -1,0 +1,86 @@
+{
+ "id": "major_14",
+ "name": {
+  "zh": "节制",
+  "en": "TEMPERANCE"
+ },
+ "keywords": {
+  "zh": [
+   "调和",
+   "节制",
+   "疗愈"
+  ],
+  "en": [
+   "Harmony",
+   "Moderation",
+   "Healing"
+  ]
+ },
+ "upright": {
+  "zh": "在两端之间找到平衡。耐心调和，事情会慢慢变好。",
+  "en": "Find balance between the extremes. Blend patiently, and things will slowly get better."
+ },
+ "reversed": {
+  "zh": "失衡、过度或急躁。放慢倒水的速度。",
+  "en": "Imbalance, excess or impatience. Pour a little more slowly."
+ },
+ "advice": {
+  "upright": {
+   "zh": "每样东西放一点点，刚刚好就好。",
+   "en": "A little of each — just enough is enough."
+  },
+  "reversed": {
+   "zh": "倒水要慢，杯子才不会满出来。",
+   "en": "Pour slowly so the cup doesn't overflow."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "相处平和、互相迁就，节奏刚刚好。争执也能慢慢调和。",
+   "work": "协调、整合、慢工出细活。不必一步到位，稳定推进最好。"
+  },
+  "reversed": {
+   "love": "忽冷忽热，或者一方太多、一方太少。重新找回节奏。",
+   "work": "急于求成、过度劳累，或者资源分配失衡。"
+  }
+ },
+ "picture": {
+  "zh": "月夜水池边，奶蛙背着一对白色羽翼、披白色绣金长袍，一只脚踏进水里、一只脚踩在岸石上，把银色的水从一只杯倒进另一只杯；远处蜿蜒小路通向群山间的太阳。",
+  "en": "By a moonlit pool, Naiwa with white feathered wings and a white gold-embroidered robe has one foot in the water and one on a rock, pouring silvery water from one cup into another; a winding road leads to a sun among distant mountains."
+ },
+ "symbols_zh": [
+  "从一只铜杯把发光的银色水流倒进另一只高脚杯",
+  "一只脚踩在水里，一只脚踏在岸边石上",
+  "背后一对白色羽翼",
+  "小路蜿蜒穿过山林，通向群山间的太阳",
+  "两侧开着白百合",
+  "白色绣金长袍，胸前三枚金色星纹圆扣",
+  "泛着涟漪和光点的水池",
+  "一轮满月",
+  "爬满开白花藤蔓的残破拱门"
+ ],
+ "light": {
+  "zh": [
+   "平衡",
+   "整合"
+  ],
+  "en": [
+   "Balance",
+   "Integration"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "过度妥协"
+  ],
+  "en": [
+   "Over-compromise"
+  ]
+ },
+ "states": {
+  "lack": "几股力量各行其是，只顾着一头，另一头被晾在一边，彼此接不上。",
+  "balance": "在不同的需要之间慢慢调配，一点点试比例，让它们融成可用的整体。",
+  "excess": "一味求稳求和，每一边都让一点，最后谁的需要都没被真正满足。",
+  "blocked": "知道该怎样调和，却缺少时间或空间慢慢去试，只能先维持原状。"
+ }
+}

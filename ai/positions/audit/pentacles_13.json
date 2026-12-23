@@ -1,0 +1,242 @@
+{
+ "card": "pentacles_13",
+ "read": 76,
+ "verdict": "画面细节（白兔、黑玫瑰、石塔、星币抱法）都对，逆位写得体贴，少有越界。主要问题是正位二十多段都绕着吃饭和厨房，「我的需要」写成了物件清单，放进关系阵不成立；逆位「轮不到自己」和「杂事挡住远处」各重复多次。",
+ "issues": [
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "高",
+   "quote": "用得趁手的东西，一张干净的桌子，一点余钱",
+   "why": "self 也是关系阵的「你在这段关系里的状态与需要」和双人阵的「你在这段关系里真正需要的」。回答成趁手的东西、干净桌子和余钱，套进去答非所问。",
+   "fix": "写人的需要：付出有回应，被踏实地对待，也有人照顾到你；对事、对关系都要成立。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "顺手，干净，闭着眼也知道放在哪里",
+   "why": "和 up.self「用得趁手的东西，一张干净的桌子……心才定得下来」是同一句意思。余钱、不慌也在 conscious（要用钱的时候不慌）、self（一点余钱）、gain（手里有余、心里不慌）重复，其中 conscious 和 self 会同时出现在凯尔特十字里。",
+   "fix": "roots 保留，self 按上一条重写，gain 去掉「有余、不慌」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "知道哪家的菜新鲜",
+   "why": "正位二十来段都落在吃喝和厨房：message、present、obstacle、advice、support、conscious、other、bond、factor、gain、common、conflict、communication、body、spirit、persona、resources、roots、joy、daily、horizons、community。牌阵里翻到哪个位置都是饭桌。",
+   "fix": "饮食留八段以内，其余写打理、理财、手艺、种养、空间和分寸。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也是先记住对方的口味",
+   "why": "「记得口味」用了三次：other（记得你的口味）、joy、community（记得谁不吃辣）。",
+   "fix": "留一处，另两处换别的细节。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你也先把大家安顿舒服，再谈正题",
+   "why": "和 up.communication「先把人安顿好再谈事」几乎同句，up.support「先让大家吃饱坐定，再看缺什么」也是同一个做法。",
+   "fix": "communication 保留，persona 写你给人的第一印象，support 写理顺和分派。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "就是这样有人惦记、够吃够用的日子",
+   "why": "和 up.past「东西有人添，冷暖有人问」是同一段内容；凯尔特十字里过去和根基并存，两个角色没有分开。",
+   "fix": "origin 只写最初那份细心怎样成了基础，不再写被人惦记的日子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "一起买菜，一起算账",
+   "why": "bond 要适用于恋人、朋友、伙伴，也用于合作。买菜、算账加上「厨房里那点声响」，默认两个人同住一屋，朋友和合作关系套不进去。",
+   "fix": "换成不住在一起也成立的实际照应。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "眼下的作息很合它的意",
+   "why": "直接断定读者现在吃得好、睡得好、身体舒服。正生病或睡不好的人读来不符，也刺人。",
+   "fix": "只写身体喜欢哪些朴素的舒服，不评价眼下的状况。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许你还没注意到，有人是因为你在",
+   "why": "正逆位的 present 都以「也许你还没注意到／还没发现」收尾（rev：也许你还没发现，给自己倒的那杯水）。roles.json 写明不必每段都写这一半。",
+   "fix": "至少一段去掉这个收尾，直接写处境。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "perhaps a set of rooms",
+   "why": "「一间屋子」译成 a set of rooms，不自然，意思也变成了一套房间。",
+   "fix": "改成 a room of your own 或 a place to live 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "东西坏了也懒得修",
+   "why": "「懒得」是在责备。那段日子可能是因为生病、丧亲或太累，英文 whatever broke stayed broken 就没有这层责备。",
+   "fix": "改成「东西坏了就那么放着」一类的中性说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这不全是你的问题",
+   "why": "本意是宽慰，读起来却等于说有一部分是你的问题。",
+   "fix": "直说是条件有限，去掉归责的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "轮到给自己买一样像样的，总要犹豫半天",
+   "why": "「都给了别人，轮不到自己」撑了八段以上：message（你自己排在第几行）、advice、support（一向用在别人身上，掉个头）、factor（为自己还是为别人）、resources、joy（只做给自己玩的）、calling（替别人补漏，自己名下写不出几行）、shared，other 也用了「轮到你」。",
+   "fix": "留五六段，resources 多写囤物和看重物质，calling 换一层意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每次想抬头看看远处，你又低下头，先清掉眼前这一堆",
+   "why": "和 rev.horizons「每次都被手边的杂事绊住」、rev.mind「真正想琢磨的大事倒一直挤不进来」是同一句意思；present、daily 也在讲琐事不断却没有结果，body 的「二十分钟」和 daily 的「完整的一个钟头」又是同一个需要。",
+   "fix": "gravity 写被需要的拉力或对物的舍不得，mind 和 horizons 留一段讲杂事挡路。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "轮到你只剩一点零头。你觉得被照顾到了",
+   "why": "前一句说你只分到零头，后一句说你被照顾到了，前后打架。",
+   "fix": "前句改成「事事替你办好，陪你的时间只剩零头」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "没回的单子",
+   "why": "搭配含混，不知道是订单、表格还是账单；英文写的是 forms to send back。",
+   "fix": "改成具体的东西，如「没填完的表」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you'll lose your place",
+   "why": "lose your place 通常指读书读到哪里忘了，或排队丢了位置，传不出「在别人那里没了位置」。",
+   "fix": "改成 there'd be no place for you 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你的温柔里同样夹着脾气、盘算和倦意",
+   "why": "正逆位 whole 都是「先描一处画面，再说你也这样」（rev：画里那枚星币抱在怀中……你也可以），骨架相同。",
+   "fix": "改一段，从具体情形写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一个不停地张罗，一个慢慢习惯了等着",
+   "why": "直接断定两个人的相处，没有写成读者的角度。",
+   "fix": "以「在你看来」起头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都习惯说一声「没关系，放着吧」",
+   "why": "把两个人的习惯写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许最开始就没说好谁来做，你看见了，就先做了",
+   "why": "和 cups_13 逆位 origin 几乎同一段，又是「起头没弄好，后来的麻烦从这来」。",
+   "fix": "改写起步时样样都紧、习惯了精打细算。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "早一点放开一两样，气氛和你自己也许都会松下来",
+   "why": "和 14 逆位 future 几乎同句（见 common_pentacles_12 第 6 条）。",
+   "fix": "换掉「松开就会好」的骨架。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也不避讳说",
+   "why": "把「说得出口」抄进正文（见 common_pentacles_12 第 4 条）；up.conscious「你说起来从不觉得俗气」同样。",
+   "fix": "正逆位都直接写目标。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "card": "pentacles_09",
+ "read": 76,
+ "verdict": "画面数量、颜色、位置基本都对，正位写得具体、好认。最大的毛病在逆位：过半段落都在说「撑体面、给别人看」，过度依赖他人这一面偏少；正逆位的阻碍写成了同一件事。",
+ "issues": [
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "高",
+   "quote": "你不愿让人看出自己需要帮忙，话到嘴边就成了「没事，都挺好」",
+   "why": "和 up.obstacle「求助的话就越难说出口」是同一个卡点（开不了口求助，只好一个人撑），正逆位混了。",
+   "fix": "逆位改写依赖他人或花钱撑场面怎样把人卡住，求助难留给正位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你在意别人怎么看",
+   "why": "逆位 38 段里约 20 段落在体面、门面、给别人看、别人的目光（past、future、support、conscious、option、factor、cost、common、body、mind、persona、gravity、resources、joy、daily、horizons 等），换个位置也通。",
+   "fix": "最多留七八段，其余写依赖他人、花钱失度、用东西填空缺、想自立但条件没跟上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "也许你一直在等谁来确认你的价值",
+   "why": "和 rev.conscious「你在意别人怎么看，这一点你自己其实是知道的」讲同一件事：一个说没看清，一个说早知道。两者在自我探索和凯尔特十字里会成对出现。",
+   "fix": "hidden 换成没留意到的依赖，或用买东西代替陪伴。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "不太需要别人点头",
+   "why": "和 up.conscious「不必看谁的脸色」同义，遮住位置名分不开；「自己做主」在正位还用在 future、hopes、factor、conflict。",
+   "fix": "conscious 写在追求的目标，self 只写需要（有人先敲门、有人懂分寸）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "不细看就会错过",
+   "why": "带刺的藤在画面底部和两侧又粗又显眼，尖刺看得很清楚，牌义资料也写「四角和两侧」。用户看着牌就知道这句不对。",
+   "fix": "改成藤和葡萄、金币挨在一起，刺就在旁边。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你心里那杆秤已经有点歪",
+   "why": "中文「心里的秤歪了」是说用户自己有偏心，英文写的是两边失衡，意思不一样；而且一段里并列了「少说话」和「付出不均」两个卡点。",
+   "fix": "只留一个卡点；若留付出不均，改成「你觉得两头已经不太平」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "能打电话说句泄气话的人不多",
+   "why": "断言用户没几个可以说话的朋友，孤单的人读来很伤，「先有一个就够了」对一个也没有的人更重。",
+   "fix": "写成用户习惯不说，如「泄气的话，你多半留到散场以后自己消化」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "the cards, the gear, the setting",
+   "why": "在塔罗网站上 the cards 会被读成塔罗牌；中文是名片。",
+   "fix": "改成 business cards。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "又确实是你一直想过的",
+   "why": "「想过的」有歧义：可读成「曾经想到过」，也可读成「想要过的日子」。",
+   "fix": "改成「又确实是你一直想要的」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "能自己做主的那部分，值得留个位置",
+   "why": "考虑因素不该暗中偏向某一边，这句明显偏向更独立的选项。",
+   "fix": "停在「还能不能照自己喜欢的方式过日子」，去掉末句的倾向。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "能接受到哪一步，值得先想好",
+   "why": "这是「考虑因素」的话；这个角色只问选了之后会处在什么状态。",
+   "fix": "末句改写那种状态里的感受。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "其中有几项只是为了显得忙",
+   "why": "直接指责用户装忙，没有余地。",
+   "fix": "加「也许」，改成有几项其实可有可无。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都爱面子",
+   "why": "替对方下了断语，「爱面子」又是贬义；放在共同基础里像在挑错。",
+   "fix": "改成「你们都习惯把好的一面拿出来」，并加「在你看来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你已经分得出来",
+   "why": "同 cups_12、major_13 的 rev.support，都落在「你分得清」上，写作说明明确要求避开。",
+   "fix": "从这张牌里找别的：有手艺、有审美、知道什么是好东西。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "心里知道，待人就多一分体谅",
+   "why": "收在一句劝人的话上，有点说教。",
+   "fix": "停在承认比较和得意这一层即可。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "再看剩下的有多少是你愿意承担的",
+   "why": "前面说的是想要的结果，剩下的也是结果，「承担」接不上。",
+   "fix": "改成「剩下的那些你还想不想要」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the short-of-money you",
+   "why": "生造的定语，不自然。",
+   "fix": "改成 the you who's short of money。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the other finds the wanted thing missing",
+   "why": "逐字翻，别扭。",
+   "fix": "改成 the other feels that what they wanted isn't there。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "card": "wands_06",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "事情做成了，消息正在传开",
+   "why": "断言刚成功；失业或正难的人抽到，第一句就对不上，不再往下读",
+   "zh": "也许有件事你做成了，消息正在传开，周围看你的眼光有了些变化。你可能还在适应这个高度，看得远了，和人说话却得低一低头。",
+   "en": "You may have pulled something off, with word spreading and people looking at you a little differently. Perhaps you're still getting used to the height: the view is longer, but you have to lean down to talk to anyone.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围的人在为你叫好，愿意替你说话",
+   "why": "独居、没有朋友的人读到「周围都在为你叫好」是反的",
+   "zh": "周围也许有人在为你叫好，愿意替你说话，门也比往常好敲一点。场面一热，客气话和真承诺听起来差不多，你得费点心才分得开。",
+   "en": "There may be people around you cheering and speaking up for you, and doors that open a little more easily than usual. In a warm crowd, politeness and real promises sound alike, and it takes some care to tell them apart.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "没有人存心忘记，只是一句「多亏有你」迟迟没说出来",
+   "why": "长期付出没被看见的人，会读成「人家又不是故意的」；也替对方断言了心思",
+   "zh": "掌声常常只落在站在前头的那位身上。后面跑腿、熬夜的那一份，要是一句「多亏有你」都没等到，心里就空了一块，再说起别的事，口气也跟着硬了。",
+   "en": "Applause usually lands on whoever is standing at the front. If the errands and late nights behind it never hear so much as “I couldn't have done it without you,” that leaves a hollow, and the tone hardens when other matters come up.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "q": 2,
+   "severity": "中",
+   "quote": "wanting nothing but a long sleep then is perfectly normal",
+   "why": "情绪低落的人会把「什么都不想要，只想长睡」读成轻生的念头还被说成正常；中文「只想睡个长觉」也有点像，一起改",
+   "zh": "你可能走路带风，累了也因为在兴头上没觉出来。这股精神有一半是借的，热闹散了就要还，到时候早点睡，周末赖一会儿床，都很正常。",
+   "en": "You may have a spring in your step, too elated to notice you're tired. Half of that vigour is on loan and falls due when the celebration ends; early nights and a lazy weekend morning are perfectly normal then.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 4,
+   "severity": "中",
+   "quote": "信用是你这时候最好用的本钱",
+   "why": "放在「资源」里，「信用」容易读成信用卡、借贷额度，再加「攒得慢，花得快」，欠债的人会读成可以动用信用；英文是 good name，意思不同。末句「比进账要紧」对手头紧的人也不对",
+   "zh": "别人对你的信任，是你这时候最好用的本钱，有人肯信你，事情就好开头。它攒得慢，丢得快，你把它看得和进账一样要紧。",
+   "en": "People's trust in you is the most useful asset you have at the moment; when somebody believes in you, things get started easily. It's slow to build and quick to lose, and you hold it as important as the money coming in.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "被人仰着头看，你其实挺享受，只是可能从来没说过。喜欢就喜欢，不用硬说成谦虚",
+   "why": "和 up.self（心里认账、嘴上「运气好」、不用马上谦虚）几乎是同一件事，up.message 的「哪里哪里」也是；「其实挺享受」还说得太实",
+   "zh": "安静下来的晚上，你也许会把那些夸奖的话翻出来再读一遍。想多听几句并不丢人，只是读到第三遍，手边的茶可能已经凉了。",
+   "en": "On a quiet evening you may take out the kind words and read them over again. There's no shame in wanting a few more; it's just that by the third reading, the tea beside you may have gone cold.",
+   "resolution": "fixed",
+   "note": "成立，重点核对过：落在「依赖掌声」上，和 up.self 的当面推辞分得开；英文 kind words 改成 compliments，和「夸奖」对上",
+   "final": {
+    "zh": "安静下来的晚上，你也许会把那些夸奖的话翻出来再读一遍。想多听几句并不丢人，只是读到第三遍，手边的茶可能已经凉了。",
+    "en": "On a quiet evening you may go back to the compliments and read them over again. There's no shame in wanting a few more; it's just that by the third reading, the tea beside you may have gone cold."
+   }
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你也许先怪路不平，过一阵才肯说是自己估高了",
+   "why": "刚被裁、欠债或离婚的人，会读成「别怪别的，是你高估了自己」",
+   "zh": "跌了一跤之后，你也许会笑着说没事，回头又一个人去看那段路。有一部分可能是路不平，有一部分可能是自己走急了，各占多少，不用当众分清。",
+   "en": "After a stumble you may laugh and say it's nothing, then go back alone to look at that stretch of road. Part of it could be the uneven ground and part of it your own hurry; how much of each needn't be settled in front of people.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "起头时可能把自己估高了一点",
+   "why": "同一牌里 rev.shadow、rev.persona 也在说估高、说满，连着读像三次责备；失败中的人会当成结论",
+   "zh": "起头时可能把这件事想得容易了一点，话也先放了出去。底子里有这份胆气，也有一段得边走边补的功课。",
+   "en": "This may have looked a little easier at the start than it was, and something was said out loud before it was ready. There's nerve in that foundation, and also some homework to be made up along the way.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；英文 before it was ready 是中文没有的意思，改回「话先放了出去」",
+   "final": {
+    "zh": "起头时可能把这件事想得容易了一点，话也先放了出去。底子里有这份胆气，也有一段得边走边补的功课。",
+    "en": "At the start this may have looked a little easier than it was, and you may have announced it early. There's nerve in that foundation, and also some homework to be made up along the way."
+   }
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "握着绳子的，也许早就是你自己",
+   "why": "正被伴侣或家人控制的人，会读成「勒着你的其实是你自己」；绳子、勒住、握在自己手里连在一起，也不是好的联想",
+   "zh": "你常被「别人会怎么看」牵着走。它像画里的缰绳，平时不觉得，一想拐弯就紧一下。有时那头确实有人在拉，有时只是走惯了，脚自己跟了过去。",
+   "en": "You're often led by “what will people think.” It's like the reins in the card, unnoticed until you try to turn, when they tighten a little. Sometimes somebody really is pulling at the other end, and sometimes it's habit, and your feet simply follow.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "有些钱花在了让自己看着像成功的样子上，过后又心疼。",
+   "why": "欠债的人会读成「钱是你撑面子花掉的」，而且写成了事实",
+   "zh": "想让自己看着体面一点，有时也要花钱，过后难免心疼，这很平常。你真正攒下的是手艺和耐性，摆不出来，用的时候才知道有多厚。",
+   "en": "Looking presentable can cost money, and it's common enough to wince at it afterwards. What you've really saved up is skill and patience; they can't be displayed, and you only learn how much there is when you use them.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "汇报时说到「大家的努力」，你低头喝了口水，没有接话。",
+   "why": "编了一个具体场景当成用户的事，还默认有工作、有汇报；在家照护的人也常抽到，对不上",
+   "zh": "你做的多是看不见的活，出了错有人找，不出错没人提。听见一句「大家都辛苦了」，你也许想说点什么，又觉得不值得开口。",
+   "en": "Much of your work is invisible: people come when it goes wrong and say nothing when it doesn't. When you hear “everyone's worked so hard,” you may want to say something, then decide it isn't worth it.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Your last success may be doing more of the steering than you realise. When choosing a next step, you might drift toward whichever one looks most like it, even though this is a different matter.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "上一次的成功，可能比你以为的更会指路。挑下一步时，你也许会不知不觉选了最像上回的那条，哪怕眼前已经是另一件事。",
+   "en": "Your last success may be doing more of the steering than you realise. When choosing a next step, you might drift towards whichever one looks most like it, even though this is a different matter.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "You want recognition, and the honest kind: your name on it, a result behind it, visible to all. You treat it as a goal, and each of your steps has been laid out toward it.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "你想被认可，而且要堂堂正正的那种：有名字，有结果，大家都看得到。你把它当作目标，一步一步都是照着它排的。",
+   "en": "You want recognition, and the honest kind: your name on it, a result behind it, visible to all. You treat it as a goal, and each of your steps has been laid out towards it.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  },
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Keeping up a front is tiring; your back is stiff and so is your smile. Only when you get in and take off the expression along with the coat do you realize you hadn't let your breath out the whole way.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "一直撑着很累，背是绷的，笑也是绷的。要等回到住处，外衣和表情一起卸下来，你才发觉，刚才那一路都没有好好松过一口气。",
+   "en": "Keeping up a front is tiring; your back is stiff and so is your smile. Only when you get in and take off the expression along with the coat do you realise you hadn't let your breath out the whole way.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.past",
+   "ok": true,
+   "note": "有「大概」「也许」，写的是状态，不是往事"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "「要是一起做成过什么」是假设，不算编经历"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「可能你们都这样」留了余地，不限同住"
+  },
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "略有倾向，但末句把名次、头衔也算作条件，拉平了"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "「也许」到位，落选的失望写得准，没有责备"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "和 wands_13 逆已经分开，读来不重"
+  },
+  {
+   "at": "up.shadow",
+   "ok": false,
+   "note": "「得意」是牌义，但和同牌 up.self 撞成一件事，已列"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "「掌声」正位仍有八段左右，是这张牌的主意象；up.shadow 换掉后少一处，可以接受"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "说的是没人催进度，独居的人读来不算刺"
+  }
+ ]
+}

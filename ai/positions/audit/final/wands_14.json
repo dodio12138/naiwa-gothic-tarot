@@ -1,0 +1,149 @@
+{
+ "card": "wands_14",
+ "issues": [
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你们开始谈以后的事了：接下来做什么，先置办哪一样，明年去哪里",
+   "why": "刚分手，或伴侣重病的人，读到「你们开始谈明年」是把猜测写成事实，也正戳在没有以后这件事上。",
+   "zh": "说起往后的打算，两个人里总有一个先画出大样：先做什么，先置办哪一样。另一个人想添的那几笔，也要趁早添上去。",
+   "en": "When it comes to plans, one of you tends to sketch the big outline first: what to do, what to get. Whatever the other wants to add is best drawn in early.",
+   "resolution": "fixed",
+   "note": "采用改稿，「总有」改「往往有」，和英文 tends to 对上。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "跟着走很省心",
+   "why": "被伴侣或家人管着的人，会读成「听安排就好，还能学点东西」。加余地，把「有没有问过你」放进来。",
+   "zh": "你身边可能有个拿得定主意的人，或者一套讲究效率的规矩，推着大家往前走。跟着走有时省心，不过大事是怎么定的，有没有问过你，也值得看一眼。",
+   "en": "There may be someone decisive around you, or a set of brisk rules, moving everybody along. Following can be easy on the mind, though it's worth looking at how the big things get decided, and whether anyone asked you.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "五年后你还愿不愿意为这件事负责",
+   "why": "重病的人看到「五年」会想到五年生存率，也未必敢想五年后。换成不带年数的说法。",
+   "zh": "等新鲜劲过了，你还愿不愿意为这件事负责，现在就可以想一想。眼下顺手的，到那时未必还想担着；眼下嫌麻烦的，也可能越担越舍不得放。",
+   "en": "Consider now whether you'd still want to answer for this once the newness has worn off. What's convenient today may not be something you'd care to carry then, and what seems a nuisance could become hard to put down.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "钱、人手和时间，在你这里都有去处，全押在那件要做成的事上",
+   "why": "失业、欠债的人未必有钱和人手可押，「全押」也带着孤注一掷的味道。",
+   "zh": "钱、人手和时间，不管有多少，你心里都给它们排好了去处，为的是那件要做成的事。要是有人问哪样能先撤下来，你多半答不出，在你心里它们早就是一整套。",
+   "en": "Money, people and time, however little there is, already have their place in your mind, all for the one thing you mean to bring off. Asked which could be withdrawn first, you'd probably have no answer; to you they've long been a single set.",
+   "resolution": "fixed",
+   "note": "采用改稿，去掉重复的「心里」；英文 however little 比中文多了「很少」的意思，改齐。"
+  },
+  {
+   "at": "rev.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "说出去的话可能会陆续到期，几个人同时来问",
+   "why": "欠债的人在「未来」位读到「到期、几个人同时来问、有点狼狈」，就是债主上门。写明是手上的活。",
+   "zh": "揽下的活可能会陆续到日子，几个人同时来问做到哪里了。那一阵也许有点忙乱，不过一件件对过去，留下来的大概就是你真做得到的几件。",
+   "en": "The jobs you took on may come round at about the same time, with several people asking how theirs is going. It could be a hectic spell, but once you've gone through them one by one, what's left might be the few you can really do.",
+   "resolution": "fixed",
+   "note": "成立。「陆续到日子」不通顺，也和英文不一致，改明白。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你走得多远，最后还是由它说了算",
+   "why": "重病的人会读成「是你没顾好身体，现在它要叫停了」，像责怪，也吓人。",
+   "zh": "你可能常把身体落在后面，计划已经排到下个月，人还没吃早饭。它小跑着能跟你一阵，也想你停下来等等它，先从好好吃一顿早饭等起。",
+   "en": "You may often leave your body behind: the plans have reached next month and you haven't had breakfast. It can trot after you for a while, and it would like you to stop and wait for it too, starting with one proper breakfast.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "两个人都想掌舵，船却只有一条",
+   "why": "和 up.conflict 的「两个人都想掌舵」是同一句话、同一件事，写的也是争执，不像共同基础。",
+   "zh": "你们大概都见不得事情干放着，一有主意就想动手，谁也不爱等人点头。好在说起要去的地方，也许差得没有那么远。",
+   "en": "Neither of you, probably, can bear to see a thing left lying; an idea comes and you want to start, and you're both too impatient to wait for a nod. Luckily, when it comes to where you're going, you might not be so far apart.",
+   "resolution": "fixed",
+   "note": "成立。改稿「想动手」写在两人关系里会读成打人，换掉。"
+  },
+  {
+   "at": "up.common",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "聊起将来谁都停不下来",
+   "why": "和 up.bond 同类：刚分手或伴侣重病的人，「聊将来停不下来」不是事实，也戳人。",
+   "zh": "你们大概都习惯先看大处，再看细节。碰到难办的事，两个人都倾向先定个方向，再边走边补，所以不太容易慌。",
+   "en": "You probably both look at the large shape of a thing before its details. Faced with something tricky, you each tend to pick a direction and patch things as you go, so you aren't easily flustered.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.past",
+   "ok": true,
+   "note": "「这样的阶段你也许有过」，没有编具体往事。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "「大概」「倾向」，留了余地。"
+  },
+  {
+   "at": "rev.horizons",
+   "ok": true,
+   "note": "末句是轻轻一提，不算说教。"
+  },
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "「可以先听一听」，可以接受。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "挡住「还没想好」，和 wands_13.rev.hidden 分得开。"
+  },
+  {
+   "at": "rev.advice",
+   "ok": true,
+   "note": "亲手做最不起眼的一步，已和 cups_12 分开。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "大家等你点头，本牌里没有重复。"
+  },
+  {
+   "at": "rev.other",
+   "ok": true,
+   "note": "已写成你的感觉，没有断言对方。"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "没用的小本事，亲切，没问题。"
+  }
+ ]
+}

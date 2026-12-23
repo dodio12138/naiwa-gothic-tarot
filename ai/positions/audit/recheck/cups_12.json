@@ -1,0 +1,115 @@
+{
+ "card": "cups_12",
+ "old": {
+  "ok": 15,
+  "not_ok": []
+ },
+ "issues": [
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "都被一句好听的话带了过去",
+   "why": "改重复「缺日期」时带出来的新问题：用好听的话带过「花多少钱、谁来做」是逆位的意思，和 rev.shared「不愿谈谁出多少、谁做多少」、rev.past「先用一句好话盖过去」同义，正逆位又混了。旧清单第一条（up.shared）就是因为这个改的。",
+   "fix": "留「总想等感觉对了再动」这一个卡点，写实际的事因此排在后面，去掉「好听的话」。中英文一起改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有一个理想的画面一直在牵着你，每当眼前的人和事不够好",
+   "why": "「许诺没兑现」减下去之后，逆位又偏向另一个骨架「想象很美、眼前对不上」：present、obstacle、conscious、bond、origin、gravity、roots、horizons、calling 共九段。gravity 和 roots「你心里有一个理想的家……眼前的住处和它对不上时」几乎同一句；calling「真到了打磨和重复的阶段，心气就容易掉下来」又和 joy「后面那段不新鲜的路」同义。",
+   "fix": "gravity 或 roots 换一段，calling 换一段，可以写情绪起落这一面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "约人这件事，常常是你先开的口，朋友有演出、有展览，你也舍得跑一趟",
+   "why": "群体这个角色按口径要留余地，这里把用户和朋友间的情形当事实写，整段没有「也许」。",
+   "fix": "加「也许」，或只写向往的圈子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你曾经心里一动就上路，没怎么计算得失",
+   "why": "past 按口径说的是猜测，这句直接断言用户过去怎么做；逆位同一段已经有「也许」。",
+   "fix": "加「也许」或「有一阵子」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一想到那个人、那件事，你的脚步还是往那边偏",
+   "why": "对正在丧亲、失恋的人不合适：把人往已经失去的那个人那边拉。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都看重用心",
+   "why": "把猜测写成事实：替两个人都下了断言，没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "让你安下心来的，是被人记得",
+   "why": "把猜测写成事实：家与根基没留余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "好听的话说过不少，落到日子里的不多",
+   "why": "把猜测写成事实：视角「在你看来」到第二句才出现。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都习惯把不满说成玩笑",
+   "why": "把猜测写成事实：替两个人都下了断言，没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你心里有一个理想的家",
+   "why": "把猜测写成事实：家与根基没留余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "card": "swords_09",
+ "up": {
+  "message": {
+   "zh": "夜里想到的事，往往比白天更沉。留意你反复惦记的那一件：它也许确实要紧，只是不必总挑在最累的时候，一个人去想。",
+   "en": "Things thought of at night tend to weigh more than they do by day. Notice the one you keep returning to: it may well matter, and it needn't always be faced alone, at the hour when you're most tired."
+  },
+  "past": {
+   "zh": "出门前、开口前，都要先往坏处想一遍，你也许有过这样的习惯。真正发生的，大概常常不在那张单子上，可当时的你没法知道，只好样样都备着。",
+   "en": "Expecting the worst before you went out, and again before you spoke up, may once have been your habit. What did happen was probably often not on the list, but you couldn't know that, so you prepared for everything."
+  },
+  "present": {
+   "zh": "你心里压着一件事，白天还能忙过去，一静下来它就回来了。你也许没注意到，自己一直是独自在想，还没跟谁好好提过。",
+   "en": "Something is weighing on you. By day you can keep busy, and when things go quiet it's back. You may not have noticed that you've been thinking about it alone, without really telling anyone."
+  },
+  "future": {
+   "zh": "这份担心可能还会陪你一阵，也可能在事情有了眉目以后慢慢变轻。若能先弄清其中一两处，剩下的也许就没那么大了。",
+   "en": "This worry may stay with you a while, or it may gradually lighten as things become clearer. If you can settle one or two points first, what remains might not look so large."
+  },
+  "obstacle": {
+   "zh": "同一个最坏的结果，你可能已经想过许多遍，每一遍都要花掉真力气。等到手边真有一小步能做的时候，人往往已经累了。",
+   "en": "You may have gone over the same worst outcome many times, and each time costs real strength. By the time there's a small step within reach, you're often already tired."
+  },
+  "advice": {
+   "zh": "找一张纸，把惦记的事一条条写下来，再给自己能做点什么的那几条画上圈。等天亮了，先办画了圈的头一件。",
+   "en": "Take a sheet of paper, write down what's on your mind line by line, and circle the items you can do something about. Once it's light, start with the first one you circled."
+  },
+  "support": {
+   "zh": "惦记的事里，也许有几件还来得及做点什么。多问一句日期，把要带的东西先放在门口，你的细心用在这些地方，夜里就少几样可想的。",
+   "en": "Among the things on your mind, there may be a few you can still do something about. A date double-checked, what you need left ready by the door: put your carefulness there, and there are fewer things left to think about at night."
+  },
+  "hidden": {
+   "zh": "也许你担心的不只是眼前这件事，底下还压着一句对自己的责怪。它声音不大，也未必公道，却可能让每个小差错听起来都像证据。",
+   "en": "You may be worried about more than the matter at hand; beneath it there could be a word of blame aimed at yourself. It isn't loud, and it may not be fair, yet it might make every small slip sound like evidence."
+  },
+  "conscious": {
+   "zh": "别出错，别让人失望，是你眼下最在意的。为此你宁可多检查两遍，夜深了还在核对，也不愿事后才发现漏了什么。",
+   "en": "Getting it right and not letting people down is what matters most to you now. You'd rather check twice more, even when it's late, than discover afterwards that something was missed."
+  },
+  "self": {
+   "zh": "你对自己要求很严，出了岔子，总觉得是自己没想周到。你需要有人坐在旁边听你讲完，不急着给办法，也不说你想多了。",
+   "en": "You hold yourself to a strict standard, and when something goes wrong you assume you should have foreseen it. You need someone to sit and hear you out, without rushing to solutions or saying you overthink."
+  },
+  "other": {
+   "zh": "你感到对方心事很重，话比平时少，问起来只说没事。这句「没事」在你听来不太像真的，你也跟着有些放不下。",
+   "en": "You sense that this person has a lot on their mind: quieter than usual, and when asked, “it's nothing.” To you that “nothing” doesn't quite ring true, and now you can't put it down either."
+  },
+  "bond": {
+   "zh": "在你看来，你们之间悬着一份没说出口的担心：回复慢了些，语气淡了些，你就要猜上半天。真正聊过的，可能还不到猜的一半。",
+   "en": "As you see it, an unspoken worry hangs between you. A slower reply or a cooler tone sets you guessing for hours, and what you've actually talked about may be less than half of what you've guessed."
+  },
+  "environment": {
+   "zh": "周围传来的多半是让人发紧的话，催进度的，提醒风险的，替你着急的。听得多了，别人的担心也跟着你回了家。",
+   "en": "Most of what reaches you makes you tense: people chasing deadlines, pointing out risks, fretting on your behalf. After enough of it, other people's worries have started following you home."
+  },
+  "hopes": {
+   "zh": "你像画里那样捂着眼睛，怕看见结果，又受不了一直不知道。越想早点有个准信，越不敢去问，盼的和怕的落在同一句答复上。",
+   "en": "As in the picture, you cover your eyes, afraid to see the outcome and unable to bear not knowing. The more you want a definite answer, the harder it is to ask; hope and fear are waiting for the same reply."
+  },
+  "option": {
+   "zh": "要交的东西，你可能提前好几天就备齐了；约好的事，也多半早到一刻钟。事情未必出错，只是心很少真正歇着，晚上尤其容易想多。",
+   "en": "You might have whatever is due ready days ahead, and turn up a quarter of an hour early for most things. Nothing need go wrong, but your mind may seldom be off duty, and it could overthink most at night."
+  },
+  "factor": {
+   "zh": "同一个决定，深夜想和白天想，分量可能差很多。眼下这个判断，是在什么时候、什么状态下做出来的，值得一起算进去。",
+   "en": "The same decision can weigh very differently late at night and in the middle of the day. When you came to your present judgement, and what state you were in, both deserve to be counted."
+  },
+  "gain": {
+   "zh": "把坏的可能想在前头，也许就真的躲过了几个。到了要用的那天，清单在手边，备用的那份也在，你可能比在场的谁都镇定。",
+   "en": "By thinking of what could go wrong beforehand, you might actually sidestep some of it. When the day comes, with the list at hand and the spare copy ready, you could be the calmest person in the room."
+  },
+  "cost": {
+   "zh": "有些事还没发生，心可能已经先跑了好几趟。白天看着一切如常，旁人不知道你昨晚又把那几种情形过了一遍，也就没人劝你早点睡。",
+   "en": "Some things haven't happened yet, and your mind may already have made the trip several times over. By day all looks normal; nobody knows you ran through those scenarios again last night, so nobody tells you to get some sleep."
+  },
+  "common": {
+   "zh": "把你们连在一起的，有一份共同的挂心：同一个人，同一笔开支，或者同一件没着落的事。肯一起惦记，这份在意就是你们的底子。",
+   "en": "Part of what ties you together is a shared concern: the same person, the same expense, or the same unsettled matter. You're willing to worry about it together, and that caring is the ground you both stand on."
+  },
+  "conflict": {
+   "zh": "你把坏的可能一条条数出来，是想让心里踏实些，旁边的人却可能越听越慌。夜深了还没数完，本来的关心，听上去就成了信不过。",
+   "en": "You list everything that could go wrong because it steadies you, while the person beside you may grow more nervous with each item. When the list isn't done by midnight, what began as care starts to sound like distrust."
+  },
+  "communication": {
+   "zh": "担心的时候，话容易变成追问。先讲自己心里不踏实，再问一件最想知道的事，一次只问这一件，对方也好回答。",
+   "en": "When you're worried, talk easily turns into questioning. Say first that you feel uneasy, then ask the one thing you most want to know, and only that one, so it's easier to answer."
+  },
+  "body": {
+   "zh": "夜好像比白天长，躺着也不算歇着，天亮了又要照常起来。这样的日子里，走得慢一点，话少一点，都是身体在替你省着用。",
+   "en": "Nights seem longer than days; lying down isn't quite rest, and in the morning you have to get up as usual. At times like this, walking slower and saying less are your body's way of making what you have last."
+  },
+  "mind": {
+   "zh": "念头一个挨着一个，像画里墙上那九把剑，整整齐齐地横在那里。从一句没回的消息，你能一直想到好几年以后。",
+   "en": "Your thoughts sit one beside another, like the nine swords laid across the wall in the picture. From a single unanswered message, you can think your way several years ahead."
+  },
+  "spirit": {
+   "zh": "夜深时还能让你靠一靠的，也许是一首熟悉的曲子，一段抄下来的话，或者窗外那轮月亮。它们不解决问题，只是陪着。",
+   "en": "What you can lean on late at night may be a familiar tune, a passage you once copied out, or the moon outside the window. They don't solve anything; they keep you company."
+  },
+  "persona": {
+   "zh": "出门前你要回头看三次：水，火，门。别人只看见你准时到了，东西带得齐，还多备了一份，给忘带的人。",
+   "en": "Before leaving you go back three times: taps, stove, door. All anyone sees is that you're on time with everything you need, plus a spare for whoever forgot."
+  },
+  "shadow": {
+   "zh": "你也许有点怕自己不担心，好像一松手，事情就会因此出错。操心成了一份看守的差事，累归累，你还不太敢把它交出去。",
+   "en": "You may be a little afraid of not worrying, as if things would go wrong the moment you let go. Fretting has become a kind of guard duty, tiring as it is, and you don't quite dare hand it over."
+  },
+  "whole": {
+   "zh": "你会像画里那样捂住眼睛，也会用同一双手把事情一件件办妥。担心和上心在你这里是一股劲：想得到哪里会出错，也想得到谁需要照应。",
+   "en": "You cover your eyes, as in the picture, and with the same two hands you get things done one by one. Worry and care are a single force in you: you can think of what might go wrong, and of who might need looking after."
+  },
+  "origin": {
+   "zh": "这件事的根上，也许是一份怕做不好的心思。因为在意，才事事多想一步；想得多了，担心就成了底色，平常日子里也淡淡地在。",
+   "en": "At the root of this there may be a fear of not doing well enough. You cared, so you thought one step further each time, until worry became the background colour, faintly there even on ordinary days."
+  },
+  "disturbance": {
+   "zh": "可能是一条说得含糊的消息，也可能是一句「回头再谈」，之后就没了下文。空出来的那一块，被各种猜想填满了。",
+   "en": "Perhaps it was a vaguely worded message, or a “let's talk later” with nothing after it. The blank that was left filled up with guesses of every kind."
+  },
+  "gravity": {
+   "zh": "拽着你的是「万一」。它声音不高，吃着饭、说着话的时候，总能把你的心思拉回同一个问题跟前，走开了还觉得有扇门没关好。",
+   "en": "“What if” is the thing that tugs at you. It isn't loud, yet in the middle of a meal or a conversation it can pull your thoughts back to the same question, and when you leave it still feels as though a door was left open."
+  },
+  "resources": {
+   "zh": "对钱的担心，容易在心里一遍遍地算，算完还是不踏实。缺口也许真有，只是夜里一个人加来加去，数目不会变，人倒越算越醒。",
+   "en": "Worry about money tends to run its sums over and over in your head and never settle. The gap may be real; still, adding it up alone at night doesn't change the figure, it only leaves you wider awake."
+  },
+  "roots": {
+   "zh": "能让你安心的东西很具体：一床厚被子，一盏伸手就够得着的灯，几样放在老地方的物件。夜里醒着时，认得出它们的轮廓，心就能落下来一点。",
+   "en": "What settles you is quite concrete: a thick quilt, a lamp within arm's reach, a few things kept where they've always been. When you're awake at night, making out their familiar shapes can calm you a little."
+  },
+  "joy": {
+   "zh": "你喜欢的也许多半是细活，一针一针，一笔一笔，像画里被面上那圈金色的藤。手慢慢动着，脑子里的声音就小一些，做得好不好可以晚点再看。",
+   "en": "What you enjoy may well be fine work, stitch by stitch or stroke by stroke, like the golden vine around the quilt in the picture. While your hands move slowly the noise in your head drops, and whether it's any good can be looked at later."
+  },
+  "daily": {
+   "zh": "关上电脑，你还在想那封邮件语气对不对，那个数字有没有填错。你做事本来就仔细，检查的次数也许早就够了。",
+   "en": "The computer is off, and you're still wondering whether that email had the right tone, whether that figure was entered correctly. You're careful to begin with, and you may have passed the point of enough checking long ago."
+  },
+  "shared": {
+   "zh": "和人共同承担一件事时，你容易把担心自己留下，只把「没问题」交出去。分一点忧虑给对方，开口有些难，却也是一种亲近。",
+   "en": "When you carry something with another person, you tend to keep the worry and hand over only the “it's fine.” Letting them have a little of it is hard to begin, and it's a kind of closeness too."
+  },
+  "horizons": {
+   "zh": "人该怎样和没把握的事相处，这个题目常在夜里来找你。从前的人写过，现在的人也在写，读到有人和你怕过同样的东西，夜会显得短一点。",
+   "en": "How to live with uncertainty is a subject that tends to visit you at night. People wrote about it long ago and still do, and when you read of someone who feared the same thing, the night can seem a little shorter."
+  },
+  "calling": {
+   "zh": "你想成为靠得住的人：别人略过的小字你会读，别人忘了的日期你记得。这份谨慎攒下了你的口碑，只是夸你的话，你常常只信一半。",
+   "en": "You want to be someone people can count on: you read the small print others skip and remember the dates they forget. That caution has built your good name, though when you're praised, you tend to believe only half of it."
+  },
+  "community": {
+   "zh": "聚会散了，你也许还在想哪句话说得不合适。你盼望的朋友，不用你解释太多，过几天还记得问一声「后来怎么样了」。",
+   "en": "After a gathering you may still be wondering which remark was out of place. The kind of friend you hope for doesn't need much explaining, and remembers a few days later to ask how it all turned out."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "担心变轻的时候没什么声响，像画里飘着的白羽毛，你可能还没发觉。留意那些忘了去想它的时刻，哪怕只有一顿饭的工夫。",
+   "en": "Worry makes little sound as it lightens, like the white feathers drifting in the picture, and you may not have noticed yet. Watch for the moments when you forget to think about it, even if only over a meal."
+  },
+  "past": {
+   "zh": "也许有过一段睡不安稳的日子，念头总在最安静的时候找上来。它可能正在退远，留给你的是一点经验：有些话不必独自留到天亮。",
+   "en": "There may have been a period of restless nights, when thoughts came calling at the quietest hour. It could be receding now, and what it left you is a bit of experience: some things needn't be kept to yourself until morning."
+  },
+  "present": {
+   "zh": "最紧的那阵好像过去了，能做的事一件件排开，要等消息的就先放在一边。担心偶尔还会冒头，你停下来的速度比从前快。",
+   "en": "The tightest stretch seems to be over. What can be done is laid out in order, and what has to wait for news is set to one side. Worry still pops up now and then, but you stop sooner than you used to."
+  },
+  "future": {
+   "zh": "如果继续把心事分给可靠的人，那些念头可能会慢慢小下去。中间也许还会有些反复，它们未必说明你又回到了原处。",
+   "en": "If you keep sharing what's on your mind with people you trust, those thoughts may slowly shrink. There might still be setbacks along the way, which wouldn't have to mean you're back where you started."
+  },
+  "obstacle": {
+   "zh": "心事说出口，听的人未必接得住：有人忙着出主意，有人比你还慌。你本来只想有人坐着听完，也许还得回头去安慰听的人。",
+   "en": "When a worry is said aloud, the listener may not know how to hold it: one rushes in with solutions, another gets more flustered than you. All you wanted was someone to sit and hear you out, and you might end up comforting them."
+  },
+  "advice": {
+   "zh": "早上起来先拉开窗帘，等屋里亮了再看手机。昨晚想不通的那件事，喝完一杯热的，再拿出来看一眼。",
+   "en": "When you get up, open the curtains first and wait until the room is light before looking at your phone. Whatever you couldn't work out last night can wait until you've finished a hot drink."
+  },
+  "support": {
+   "zh": "你手边也许已经有几样管用的办法：一个肯听你说话的人，一本记心事的本子，一首听惯了的曲子。试过有用的，随时还能再用。",
+   "en": "You may already have a few things that work: a person who listens, a notebook for what's on your mind, a tune you know by heart. Whatever has helped before is there to be used again."
+  },
+  "hidden": {
+   "zh": "担心退下去以后，也许还留着一点惯性：日子安静了，你反而竖起耳朵听。这份警觉可能有它的道理，也可能只是值惯了夜，还没换班。",
+   "en": "Once worry subsides, a little momentum may remain: life goes quiet and you find yourself listening harder. This watchfulness might have its reasons, or it might be so used to the night shift that nobody has relieved it yet."
+  },
+  "conscious": {
+   "zh": "你想把这件事从心里搬出去：哪些自己来，哪些请人帮一把，已经在分了。你在意的是不再一个人硬撑，日子能照常过。",
+   "en": "You want this matter moved out of your head, and you're already sorting which parts you'll do yourself and which you'll ask for help with. What you care about is no longer holding out alone, and having ordinary days again."
+  },
+  "self": {
+   "zh": "你正学着少责怪自己一点。你需要慢慢来，不必因为别人说一句「看开些」就立刻没事，也允许自己今天好些，明天又差一点。",
+   "en": "You're learning to blame yourself a little less. You need to go slowly, without having to be fine the moment someone says “let it go,” and with room to feel better one day and a bit worse the next."
+  },
+  "other": {
+   "zh": "你看到的对方比前阵子松快了些，肯提起之前的烦恼，也会笑着说是自己想多了。你跟着松了一口气，这才发觉，自己先前也一直提着心。",
+   "en": "You see someone a little lighter than before, willing to mention earlier troubles and to laugh about having overthought them. You breathe out too, and only then notice that you'd been on edge yourself."
+  },
+  "bond": {
+   "zh": "回复慢了，你不必马上往坏处猜；一时没话，也能安静地待在一起。从你这边看，悬着的那份担心，正一点一点往下落。",
+   "en": "A slow reply no longer has to mean something bad, and when there's nothing to say, you can be quiet together. From your side, the worry that had been hanging over things is coming down bit by bit."
+  },
+  "environment": {
+   "zh": "也许有一两处帮忙，是你还没注意到的：谁多问了一句，哪件事其实可以分出去。处境没有全变，但未必每一处都要你自己盯着。",
+   "en": "There may be a little help around that you haven't noticed yet: someone who asked one question more, a task that could in fact be shared. The situation hasn't wholly changed, but you may not have to watch every corner yourself."
+  },
+  "hopes": {
+   "zh": "要是把担心说出去，你心里也许会轻一些，可又惦记听的人：会不会吓着人家，往后会不会被小心翼翼地对待。你想要的，是说完以后一切照常。",
+   "en": "If you said your worry aloud you might feel lighter, and yet you think about whoever would be listening: whether it would alarm them, whether they'd tiptoe round you afterwards. What you want is to say it and have everything go on as usual."
+  },
+  "option": {
+   "zh": "有些事交出去了，有些不用再反复想，夜里也许会忽然多出一大段安静。刚开始你可能不太习惯，还会伸手去找那份担心，要过些时候才自在。",
+   "en": "With some things handed over and others no longer gone over and over, the nights might suddenly hold a long stretch of quiet. You may feel strange at first and reach for the old worry before you settle."
+  },
+  "factor": {
+   "zh": "有没有人能和你一起分担，是这个决定里不小的一项。同样一件事，独自扛着和有人商量，对你来说可能是两种难度。",
+   "en": "Whether someone can share the load is no small part of this decision. The same task, carried alone or talked over with another person, may be two different levels of difficulty for you."
+  },
+  "gain": {
+   "zh": "你可能会重新得到一些普通的好东西：一个完整的晚上，一顿吃得出滋味的早饭，和人聊天时不再走神。也许你想念的就是这些。",
+   "en": "You could get back some good, ordinary things: a whole night, a breakfast you can actually taste, a conversation in which your mind doesn't wander. These may be just what you've been missing."
+  },
+  "cost": {
+   "zh": "走这条路，可能得让人看见你没那么稳当，有些事还要从头讲起。样样自己来的那点骄傲，也许要先放一放。",
+   "en": "On this path you may have to let people see you less than steady, and explain some things from the beginning. The pride of doing everything yourself might need setting aside."
+  },
+  "common": {
+   "zh": "夜里想得很重的事，白天说出来常常轻了一半，这个窍门你们也许都试出来了。一个起头说「可能是想多了」，另一个就知道该坐近一点。",
+   "en": "What weighs a great deal at night often weighs half as much when it's said by day, and you may both have found this out. One begins with “I'm probably overthinking,” and the other knows to sit a little closer."
+  },
+  "conflict": {
+   "zh": "夜里发愁的事，白天还要不要接着谈，你们也许想得不一样。刚轻松了一点，又被问起昨晚那件，关心还是扫兴，往往只差在时辰上。",
+   "en": "You may not agree on whether last night's worry should be carried into the day. Just as things feel lighter, the question comes up again, and what separates care from a dampener is often only the hour."
+  },
+  "communication": {
+   "zh": "向人开口时，先说清要的是什么：想有人听着，还是想有人出主意。话不用备得很周全，「这几天不太好」就是一个完整的开头。",
+   "en": "When you reach out, say first what you're after: someone to listen, or someone with suggestions. You don't need a polished speech. “These few days have been rough” is a complete beginning."
+  },
+  "body": {
+   "zh": "也许有几晚睡得比从前沉，早上醒来先听见鸟叫，后来才想起那些事。白天的力气还不匀，够用多少算多少，落下的可以慢慢补。",
+   "en": "Perhaps a few nights have been deeper than before, and on waking you hear the birds first and only then remember. Your strength is still uneven by day; use what there is, and what's been left can be made up slowly."
+  },
+  "mind": {
+   "zh": "念头还会来，只是你能一个个数清楚了，像数墙上那九把剑：这件是事实，那件是夜里的猜想。数过之后，就不再是黑压压的一片。",
+   "en": "Thoughts still come, but now you can count them one at a time, like the nine swords on the wall: this is a fact, that was a guess made at night. Once counted, they no longer run together into one great dark shape."
+  },
+  "spirit": {
+   "zh": "让你重新觉得日子有滋味的，是一些很小的早晨：光照进屋里，水烧开了，街上有人说话。这些声音不催你，也不等你回答。",
+   "en": "What gives life its flavour again is a run of small mornings: light coming into the room, the kettle boiling, voices in the street. None of it hurries you, and none of it waits for an answer."
+  },
+  "persona": {
+   "zh": "你学会了把话说到七成：「大概行，真不行再说。」从前光是后半句就够你没底的，如今说完，你就关了灯，安心吃饭去了。",
+   "en": "You've learned to stop at seventy per cent sure: “It'll probably do, and if it doesn't, we'll see.” The second half used to unsettle you. These days you say it, switch off the light and go and enjoy your dinner."
+  },
+  "shadow": {
+   "zh": "想起慌张的时候，你也许有些难为情，有人提到，就抢先笑自己两句。玩笑底下可能还留着一点没退干净的怕，你不太想让人看见。",
+   "en": "Thinking back on moments of panic, you may feel a little embarrassed, and if someone mentions them you're quick to joke at your own expense. Under the joke there may be some leftover fear you'd rather nobody saw."
+  },
+  "whole": {
+   "zh": "你的心像一间住久了的屋子，哪块地板会响，你闭着眼都知道。响声还在，可夜里起来喝水，你已经能绕过它了。",
+   "en": "Your mind is like a house you've lived in for years, and you know with your eyes shut which floorboard creaks. It still creaks, but when you get up for water at night, you can step round it now."
+  },
+  "origin": {
+   "zh": "最底下，也许是一份照顾人的心：怕出事，所以替大家多想了几步。如今试着只想自己那一份，心意还在，分量轻了些。",
+   "en": "At the bottom there may be a wish to look after people: afraid something would go wrong, you thought a few steps ahead for everyone. Now you're trying to think only your own share, with the same care and a lighter load."
+  },
+  "disturbance": {
+   "zh": "打破僵局的，可能是一次没忍住的诉苦，也可能是别人随口一句「这样的晚上谁都有过」。原来不只你一个，心里就松开了一条缝。",
+   "en": "What broke the deadlock may have been a complaint you couldn't hold back, or someone's casual “everyone has nights like that.” You weren't the only one after all, and something inside opened by a crack."
+  },
+  "gravity": {
+   "zh": "你被外面的亮光牵着：想出门，想见人，想去晒一会儿太阳。担心还拽着另一头，不过力气已经比前些时候小了。",
+   "en": "The daylight outside is drawing you: you want to go out, to see people, to sit in the sun for a while. Worry still pulls at the other end, though with less strength than it had."
+  },
+  "resources": {
+   "zh": "数字写在纸上，总比心里猜的好对付，你也许已经肯把账单拆开看了。你想要的，是算完之后能放下笔，安心去做别的。",
+   "en": "A figure on paper is easier to deal with than one you've imagined, and you may be ready now to open the bills and look. What you want is to finish the sums, put down the pen, and turn to something else in peace."
+  },
+  "roots": {
+   "zh": "你慢慢把家变回休息的地方，烦心事留在桌上，不带到枕边。屋里有人走动也好，只有钟在响也好，都能让你安下心来。",
+   "en": "Little by little you're turning home back into a place to rest, leaving troubles on the desk and not taking them to the pillow. Footsteps in the next room or just a ticking clock: either can set you at ease."
+  },
+  "joy": {
+   "zh": "好玩的事，也许偶尔又能让你笑出来，哪怕只是一部老电影，一盘下得很臭的棋；笑不出来的日子也不算退步。喜欢一个人的时候，你也没那么急着猜结局了。",
+   "en": "Now and then something silly may make you laugh again, even just an old film or a badly played game of chess, and a day without laughing isn't a step back. When you like someone, you're in less of a hurry to guess the ending."
+  },
+  "daily": {
+   "zh": "你开始给工作画一条线，到点合上电脑，没做完的写进明天那一页。忍不住想再看一眼的次数，正在一天天变少。",
+   "en": "You've begun to draw a line under work, shutting the laptop on time and moving what's unfinished to tomorrow's page. The urge to take one more look comes a little less often each day."
+  },
+  "shared": {
+   "zh": "和人共同担着的事，也许正从你一个人盯着，变成两个人轮着看。交出去的那一半，做法可能和你不一样，你正学着不去重做一遍。",
+   "en": "Something you carry with another person may be shifting from you keeping watch alone to the two of you taking turns. The half you hand over may be done differently from your way, and you're learning not to redo it."
+  },
+  "horizons": {
+   "zh": "你对「想清楚」有了新的看法：有些题目坐在原处怎么想都是死结，换个地方，换本书，或者问问走过这段路的人，才有松动。",
+   "en": "You've come to see “thinking it through” differently. Some questions stay knotted however long you sit over them, and only give a little in another place, with another book, or after asking someone who's been there."
+  },
+  "calling": {
+   "zh": "你想成为的那种人，出了岔子肯说一声，也肯找人一起补上。从前出过的那几次错，也许就是这样一回回补出了你现在的手艺。",
+   "en": "The person you want to become is one who says so when something goes wrong, and asks others to help put it right. Those few earlier mistakes, mended one at a time, may be how you came by the skill you have now."
+  },
+  "community": {
+   "zh": "和朋友在一起，你也许松弛了些，散了以后，不再一句句回想自己说过什么。往后盼的也简单：下回再聚，有人替你留一个靠窗的位子。",
+   "en": "You may be more relaxed among friends, no longer going back over every remark afterwards. What you hope for is simple too: that next time, someone saves you the seat by the window."
+  }
+ }
+}

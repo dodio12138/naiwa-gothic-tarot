@@ -1,0 +1,280 @@
+{
+ "card": "wands_03",
+ "issues": [
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "该回的话、该修的东西、该陪的人，都被一句「以后再说」压着",
+   "why": "刚失去亲人的人读到「该陪的人被你一拖再拖」，就是在说没陪够是你的错；英文 people to spend time with 同样",
+   "zh": "你望得太远，近旁的事就疏忽了。该回的话、该修的东西、该歇的觉，都被一句「以后再说」压着；外头铺得越大，手边攒得越多。",
+   "en": "You're looking so far ahead that what's near gets neglected. Messages to answer, things to mend, sleep to catch up on are all held under one word, “later.” The wider your plans spread, the higher the pile at hand.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "外面的路子正在打开，有人愿意合作，有人替你牵线",
+   "why": "失业、欠债的人读到「路子正在打开」「你也等得起」，既不是事实，又像说他的急不算急；中英文都没有留余地",
+   "zh": "外面的路子也许正在打开：有人愿意谈谈合作，有人可以替你牵线，连不常联系的地方也可能传来问询。你站的地方看得见动静，哪一条值得接，可以慢慢认。",
+   "en": "Routes may be opening up around you: people willing to talk about working together, people who could make introductions, perhaps even inquiries from places you rarely hear from. You can see what's moving from where you stand, and take your time deciding which to answer.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；英文改成英式拼写",
+   "final": {
+    "zh": "外面的路子也许正在打开：有人愿意谈谈合作，有人可以替你牵线，连不常联系的地方也可能传来问询。你站的地方看得见动静，哪一条值得接，可以慢慢认。",
+    "en": "Routes may be opening up around you: people willing to talk about working together, people who could make introductions, perhaps even enquiries from places you rarely hear from. You can see what's moving from where you stand, and take your time deciding which to answer."
+   }
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "也记得岸上谁在等饭",
+   "why": "默认家里有人等着吃饭；独居、刚丧偶或刚分开的人读到会被刺一下",
+   "zh": "你看得远，也记得岸上还有日子要过。远处的信刚寄出去，你回头就把厨房的灯打开，给自己热一碗汤，这两件事之间只隔了几步路。",
+   "en": "You see a long way out, and you remember there's a life to be lived on shore. The letter overseas has barely gone when you turn round, switch on the kitchen light and warm yourself some soup. It's only a few steps between them.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "家在你心里像一处码头，走多远都知道往哪儿回",
+   "why": "断言家是能回去的地方；被家人伤害过、或亲人刚走的人，这句正好相反",
+   "zh": "能让你安心的地方像一处码头，未必是哪间屋子，走多远你都认得它的方向。你也常想，怎样让那里的日子，和你在外面忙的那些事，不至于隔得太开。",
+   "en": "The place that settles you is like a harbor, and not necessarily a particular house; however far you go, you know which way it lies. You also think about how to keep life there from drifting too far from all that you're busy with outside.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；harbour 改成英式拼写",
+   "final": {
+    "zh": "能让你安心的地方像一处码头，未必是哪间屋子，走多远你都认得它的方向。你也常想，怎样让那里的日子，和你在外面忙的那些事，不至于隔得太开。",
+    "en": "The place that settles you is like a harbour, and not necessarily a particular house; however far you go, you know which way it lies. You also think about how to keep life there from drifting too far from all that you're busy with outside."
+   }
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你的东西有一部分眼下在外面流转：借出去的书，垫下去的款子，给出去的人情。",
+   "why": "把借书、垫钱写成了用户的事实，手头紧的人未必有东西在外面",
+   "zh": "你的东西也许有一部分在外面流转：借出去的书，搭进去的工夫，给出去的人情。你看重的是往来不断，东西有去有回。",
+   "en": "Part of what you have may be out in circulation: books lent, time put in, favors done. What you value is that the exchange keeps moving, with things going out and things coming back.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；favours 改成英式拼写",
+   "final": {
+    "zh": "你的东西也许有一部分在外面流转：借出去的书，搭进去的工夫，给出去的人情。你看重的是往来不断，东西有去有回。",
+    "en": "Part of what you have may be out in circulation: books lent, time put in, favours done. What you value is that the exchange keeps moving, with things going out and things coming back."
+   }
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你倒不着急，该寄的都寄了",
+   "why": "默认有工作，还替人断言不着急；投了简历在等回音的人读来不真，也和同牌 up.present「隔一会儿就想看看」相反",
+   "zh": "手头的事多半在等别人的环节：等回复，等审核，等到货。该寄的都寄了，着急也催不快，不如趁这空当把下一批的箱子备好。",
+   "en": "Much of what's on your plate is waiting on someone else's part: a reply, an approval, a delivery. What needed sending has been sent, and fretting won't hurry it, so the gap can go to getting the next lot of boxes ready.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你就隐约觉得哪里没弄妥，只是当时没说",
+   "why": "家人重病、流产或在等检查结果的人，会读成「你早就觉得不对，却没说」，坐实自责；意思也和 rev.mind 的「找是哪一步出了岔子」挨着",
+   "zh": "让你烦躁的，也许不全是结果来得慢。手上一空，原先被忙碌压着的别的心事就可能浮上来，它们和这件事未必有什么关系，只是挑了这个安静的时候。",
+   "en": "Your irritation may not come only from slow results. With your hands empty, other worries that being busy had kept down might be surfacing. They may have little to do with this matter; they simply picked a quiet moment.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "在你看来，心意还在路上，只是没有按时送到。",
+   "why": "刚分手、被骗或被冷处理的人，会读成「他心里还有你，再等等」",
+   "zh": "最近话稀了，等的那头不知道该不该再问一句，也可能两头都以为轮到对方开口。这段安静是什么意思，从你这边还看不出来，不必急着替它下结论。",
+   "en": "Word comes less often lately. Whoever is waiting doesn't know whether to ask again, or perhaps each thinks it's the other's turn. What the quiet means can't be seen from your side yet, and there's no hurry to decide it.",
+   "resolution": "fixed",
+   "note": "成立；改稿末句和同牌 rev.other「都是你的猜想，先放着」是同一个意思，另写了末句，不给指望也不下结论",
+   "final": {
+    "zh": "最近话稀了，等的那头不知道该不该再问一句，也可能两头都以为轮到对方开口。真聊上几句，在你看来，也多半花在说明为什么回晚了。",
+    "en": "Word comes less often lately. Whoever is waiting doesn't know whether to ask again, or perhaps each thinks it's the other's turn. When you do talk, it seems to you that most of it goes on explaining why the reply was late."
+   }
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你未必做了多少事，累是累在一直没敢走开。",
+   "why": "陪护的人正是整天守着门铃和电话，「未必做了多少事」会把他的累说轻",
+   "zh": "等消息的日子里，时间归耳朵管：门铃，提示音，楼下的车声，一响你就抬头。守着不敢走开，本身就是一件很累的事，哪怕看上去只是坐着。",
+   "en": "While you wait for news, your ears run the day: the doorbell, a notification, a car downstairs, and up goes your head. Not daring to step away is tiring work in itself, even if it only looks like sitting.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "哪些其实能借",
+   "why": "接在付款、垫钱后面，欠债的人容易读成「可以去借钱」；英文 what could simply be borrowed 同样两可",
+   "zh": "花出去的可能比预计的多，进来的又比预计的晚，中间这段空当得自己垫着。你开始一样样问：哪些可以晚点付，哪些可以先不买，哪些东西旧的还能再用一阵。",
+   "en": "More may have gone out than you planned, and what's due is coming in late, so you have to cover the gap. You've begun asking, item by item, what can be paid later, what needn't be bought yet, and which old things will do a while longer.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "作品发出去没什么人回应，你就不太想碰下一个了。",
+   "why": "写成发生过的具体往事，英文 went out 更实；没发过作品的人对不上",
+   "zh": "作品发出去要是没什么人回应，难免就不太想碰下一个。可做的时候那份高兴，不归看的人管，它在第一个读者出现之前就有了。",
+   "en": "When something you've made goes out to little response, it's hard to feel like touching the next one. But the pleasure of making it was never in the audience's hands; it was there before the first reader turned up.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "远行改了期，或者学到一半才发现",
+   "why": "改期、学到一半都写成了既成事实，中英文都没留余地",
+   "zh": "远行可能改了期，也可能学到一半才发现，那门学问比想的深得多。画里的夕阳低低挂在海面上，看着不远；你想弄懂的道理也是这样，走近了才知道还隔着一大段。",
+   "en": "A trip may have been postponed, or a subject may have turned out, halfway in, far deeper than expected. The sun in the card hangs low over the sea and looks close. What you want to understand is like that too, with a long way still between.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你为这个圈子铺过的路，介绍过的人",
+   "why": "断言用户有圈子、替人牵过线；没有朋友群的人对不上",
+   "zh": "你也许为身边的人铺过路、牵过线，眼下还看不到回音，难免有点泄气。消息走得慢，不等于没人收到，愿望可以先不撤回来。",
+   "en": "You may have opened doors for people around you or introduced them to each other, and no answer has come yet, which is a little discouraging. Slow news can still have been received; your wish needn't be called back.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Waiting for nothing wears a person down",
+   "why": "「空等」是干等，Waiting for nothing 会读成「白等一场」，等检查结果的两个人读来像已经判了没有结果",
+   "zh": "门口、信箱、手机，两个人也许都朝同一处张望过，等的是同一个回音。空等很磨人，你们有个伴一起等，时间说不定能短一点。",
+   "en": "The door, the letterbox, the phone: you may both have been looking the same way, waiting for the same reply. Waiting with empty hands wears a person down, and since there are two of you, it might feel a little shorter.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；it 指代不清，改成 the time",
+   "final": {
+    "zh": "门口、信箱、手机，两个人也许都朝同一处张望过，等的是同一个回音。空等很磨人，你们有个伴一起等，时间说不定能短一点。",
+    "en": "The door, the letterbox, the phone: you may both have been looking the same way, waiting for the same reply. Waiting with empty hands wears a person down, and since there are two of you, the time might feel a little shorter."
+   }
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "认出这点不同，也许就不会把对方的沉默当成不在乎",
+   "why": "和 rev.bond 同类：被冷处理的人会读成「他不说话不代表不在乎」",
+   "zh": "一起等的事迟迟没有回音，两个人等的样子可能不一样：一个天天去看，一个干脆不提。认出这点不同，也许就能商量着等，不用各等各的。",
+   "en": "When something you're both waiting for sends no word, you may wait in different ways: one checks every day, the other stops mentioning it. Once you recognise that, you might agree on how to wait, instead of each doing it alone.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "What needed sending has been sent. Notice the small echoes coming back: a brief reply, someone who heard of you through someone else. They aren't loud, but they show that things are traveling outward.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "该寄出的已经寄出了，留意那些细小的回音：一封短短的回信，一个经人介绍找来的人。它们不响亮，但说明东西正在往外走。",
+   "en": "What needed sending has been sent. Notice the small echoes coming back: a brief reply, someone who heard of you through someone else. They aren't loud, but they show that things are travelling outward.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  },
+  {
+   "at": "up.gain",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "What you make might reach places you've never been and people you'd otherwise never meet. Besides a return, it may bring back a few routes you can go on using afterward.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "你的东西可能走到自己没去过的地方，碰上原本碰不到的人。回来的也许不只一份回报，还有几条以后能接着用的路。",
+   "en": "What you make might reach places you've never been and people you'd otherwise never meet. Besides a return, it may bring back a few routes you can go on using afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Pick the matter you've waited on longest and send a short inquiry, stating what you'd like to know and by which day you hope for an answer. Once it's sent, turn to something else.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "给等得最久的那件事发一封简短的询问，写清你想知道什么、希望哪天前得到答复。发完就先去做别的。",
+   "en": "Pick the matter you've waited on longest and send a short enquiry, stating what you'd like to know and by which day you hope for an answer. Once it's sent, turn to something else.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Your name is traveling more slowly than you expected; you've done a lot and few people know it. Who you want to be hasn't changed. It's the route that needs checking, since the first one you chose may not be the only way through.",
+   "why": "美式拼写，全站英文用英式",
+   "zh": "名声走得比你预想的慢，做了不少，知道的人不多。你想成为的样子没有变，该查看的是航线，原先选的那条，未必是唯一通得过去的。",
+   "en": "Your name is travelling more slowly than you expected; you've done a lot and few people know it. Who you want to be hasn't changed. It's the route that needs checking, since the first one you chose may not be the only way through.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.persona",
+   "ok": true,
+   "note": "写手担心和 rev.shadow 近：一段写话说满、反复改日期，一段写想被看见、说不出「还没成」，分得开"
+  },
+  {
+   "at": "rev.body",
+   "ok": false,
+   "note": "「耳朵」意象没问题，问题在「未必做了多少事」把陪护的累说轻，已列"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「也许」到位，不像编往事；只改英文一处歧义"
+  },
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "停在半途是牌义本身，等结果的人读来贴切，不刺人"
+  }
+ ]
+}

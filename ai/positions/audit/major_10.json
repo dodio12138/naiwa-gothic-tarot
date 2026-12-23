@@ -1,0 +1,257 @@
+{
+ "card": "major_10",
+ "read": 76,
+ "verdict": "例子具体，变化这个主题写得活，四角和蛇、胡狼头、狮身兽的位置都对。主要毛病是逆位在「老毛病又绕回来」和「守住你能管的」两个意思上来回转，另有一处让画里的齿轮动了起来，几处英文有错。",
+ "issues": [
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "高",
+   "quote": "可像轮盘里的齿轮，动了一个，连着的几个也跟着转",
+   "why": "直接指画中轮盘的齿轮，给它加了转动。写作说明规定比喻里的动作归给「你」，不归给画。英文 one moves and its neighbors follow 同样。",
+   "fix": "改成「轮盘里齿轮一个咬着一个，你的安排也是这样连着的」，动的是安排。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一个没料到的消息拨动了原来排好的次序",
+   "why": "扰动位是猜测，这里断定已经来过一个消息。rev.disturbance「说好的事临时变卦」同样没留余地。",
+   "fix": "加「可能」「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们一起经过几次起落，好的时候在，乱的时候也在",
+   "why": "编了两个人的共同经历。刚认识的人、刚搭档的同事抽到就对不上。",
+   "fix": "写共有的倾向：你们好像都习惯边走边改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "几次计划落空之后，这种小心成了共同的习惯",
+   "why": "同样编了共同往事，还断言两人都因此变得小心。",
+   "fix": "去掉「几次计划落空」，加「在你看来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "想去的地方因故没去成，想学的东西开了几次头",
+   "why": "编了两件具体经历，没有余地。",
+   "fix": "改成「也许有个想去的地方一直没成行」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有人忙着新生活，你还照着从前的日子过",
+   "why": "群体位写成既成事实，而且把用户说成被落下的人，对刚失恋或搬家的人偏伤。",
+   "fix": "加「可能」，只说步调不同，不比谁停在原地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友来了一拨又换一拨",
+   "why": "断定用户的朋友换了好几拨，群体位要求留余地。",
+   "fix": "改写成你喜欢流动的圈子，去掉事实陈述。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有一点不服气你没跟人说：怎么偏偏是别人碰上了",
+   "why": "阴影位直接断定用户在嫉妒，没有「也许」。",
+   "fix": "句首加「也许」，后半句的体谅可以保留。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "后来的反复多半从那里来",
+   "why": "断定开头条件没谈妥，并把后来的不顺归到那里。骨架和 major_09、major_11 的 rev.origin 一样。",
+   "fix": "写成可能，去掉归因句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "日程会被打乱，说好的事要重谈",
+   "why": "对还没发生的选择用了「会」，没有余地。",
+   "fix": "改成「日程可能会被打乱」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "结果颜料干了，琴也落了灰",
+   "why": "断定用户有颜料和琴、而且放着没碰，不画画不弹琴的人对不上。",
+   "fix": "用「比如」带出来，或换成谁都有的例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "也不想再被抛一次",
+   "why": "本意是被轮子甩下来，但前面没提轮子，「被抛」读成被抛弃，刚失恋的人读到会刺痛。",
+   "fix": "改成「也不想再颠一次」一类不带歧义的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "那一格早就转过去了，手边这一格还空着",
+   "why": "前面说的是倒带，忽然变成「格」，中文没交代是轮盘的格，要读两遍。英文补了 slot on the wheel，两边不一致，画里的轮盘也没有空格。",
+   "fix": "顺着倒带说完，或直接说那个时候已经过去、眼前这一步还没走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "是另一笔账",
+   "why": "「另一笔账」通常指另一回事，和「要掂量的是」正好相反。",
+   "fix": "改成「值得单独算一算」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "同样的争执隔一阵又回来，连台词都快背熟了",
+   "why": "后半和 rev.conflict「同一件事吵了好几回，每次都停在差不多的地方」重复，前半「一个有空，另一个正忙」又和 rev.communication 的时机不对重复。整段也没有「在你看来」。",
+   "fix": "bond 只写错过这一层并换个例子，反复争吵留给 conflict。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "倒可能让你摸到那个老毛病是从哪一步开始的",
+   "why": "逆位「同样的事又绕回来，因为旧习惯」用了七处：future、hidden、gain、bond、conflict、gravity、shared，其中 hidden 和 gain 几乎一样。「那个老毛病」前面没有交代，像已经认定用户有毛病。",
+   "fix": "gain 换成低谷里能得到的别的东西，比如看清哪些条件不靠运气也在。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你需要的是一小块由你说了算的地方",
+   "why": "和 rev.present「每天里都有一小处是你说了算的」几乎同句。「守住能管的、基本的几样」还在 advice、support、daily、body、cost 出现，正位 up.daily、up.roots 也是留几件不变的小事。",
+   "fix": "present 只写处境，把「你说了算」留给 self；daily 换一层意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "所以你一直把它算在运气头上",
+   "why": "和 up.hidden「你觉得最近的变化是碰巧，其中也许有一部分是自己早先埋下的」同一个结构：以为是运气，其实有自己的份。rev.message、up.shadow 也是这个意思。",
+   "fix": "正逆位的 hidden 改掉一个。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "手头时松时紧",
+   "why": "和 up.resources「有时宽裕，有时紧一点」是同一个开头。",
+   "fix": "逆位换个切入，直接写真正看重什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "一成不变会让你闷",
+   "why": "和 up.conscious「你想要的是一次改变」、up.gravity 被新的可能吸引靠得很近，遮住位置名不容易分开。",
+   "fix": "self 多写怎么看自己，保留「怕被当成没定性」那一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Look at what has “just happened” lately",
+   "why": "just happened 会读成「刚刚发生」，丢了「刚好、碰巧」的意思。",
+   "fix": "改成 the small coincidences lately，或沿用牌义里的 “just so”。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "That low tide has gone out",
+   "why": "退潮本来就是水往外走，low tide has gone out 自相矛盾，也不表示低谷过去。",
+   "fix": "改成 That low spell is well behind you。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "with one plan last week and fresh news the next",
+   "why": "last week 和 the next 对不上，语法不通。",
+   "fix": "改成 one plan one week and fresh news the next。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "about what has already shifted, you aren't reconciled yet",
+   "why": "reconciled 要接 to，这里的 about 不成立。",
+   "fix": "改成 you aren't yet reconciled to what has already shifted。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you've been charging it to luck",
+   "why": "charge to 是记账付款的说法，搭配不自然。",
+   "fix": "改成 putting it down to luck。",
+   "resolution": "fixed"
+  }
+ ]
+}

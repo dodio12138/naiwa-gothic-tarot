@@ -1,0 +1,202 @@
+{
+ "card": "major_13",
+ "old": {
+  "ok": 21,
+  "not_ok": []
+ },
+ "issues": [
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "让你松口气的和让你舍不得的，是同一场结束",
+   "why": "直接断言结束让用户松了口气。丧亲、尤其是长期照顾过病人的人抽到死神会被刺到；写作说明明写不暗示「其实松了口气」，旧清单 up.shadow 也因此改过，这一段漏了。英文是 The relief you hope for，说的是盼望，中英意思也不一致。",
+   "fix": "改成盼的和怕的：盼着累人的部分过去，又怕好的部分一起过去；不说用户已经松口气。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "圈子在换人，有的朋友渐渐淡了，没有谁做错什么",
+   "why": "把朋友疏远当成既成事实告诉用户，后面「留下来的几位……也在重新认识现在的你」还替朋友下了判断。群体这个角色按口径要留余地，整段没有「也许」。",
+   "fix": "加「也许」「可能」，留下来的朋友改从用户的感受写。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "老朋友的聚会还在，聊的总是从前那几件事",
+   "why": "同上，直接断言用户有一群老朋友、聚会聊什么，没有余地。另外聚会还在，却说「你想念这群人」，前后不顺；英文是 You're fond of them，意思也不同。",
+   "fix": "加「也许」，「想念」改成「喜欢」或「舍不得」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "少了些身份和安排，你也慢慢适应了",
+   "why": "替用户断定已经适应了，刚经历失去的人未必如此；「少了些身份」搭配也别扭。英文 yet you slowly got used to them 同样是断言。",
+   "fix": "改成「也许在慢慢适应」，「身份」换成「少了些熟悉的角色和安排」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "变化敲过门，你没有去开",
+   "why": "扰动按口径是猜测，这句先断言再在后面补「也许」，加上「没那么理直气壮了」，读来有点责怪。",
+   "fix": "把「也许」提到第一句，末句改成中性的感受，如「没那么踏实了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "自己已经不那么需要它了",
+   "why": "对正在丧亲、失恋的人不合适：刚失去亲人的人会读成「你没那么需要他们」。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一些舍不得扔的，其实只是占着地方；真正想留下的没有几样",
+   "why": "对正在丧亲、失恋的人不合适：留着遗物的人会被刺到。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "空下来的几个晚上",
+   "why": "对正在丧亲、失恋的人不合适：把少了人陪的晚上算成得到的东西。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "留下一块空地，后来的人和事才有地方落脚",
+   "why": "对正在丧亲、失恋的人不合适：像在说失去是为了给后来的人腾位置；开头也没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "根还在，你只是要重新认一认",
+   "why": "对正在丧亲、失恋的人不合适：替人断定根还在，「只是」又把变动说轻了。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们共有的，是一起经过的变化",
+   "why": "把猜测写成事实：替两个人编了共同经历。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们之间有一种旧的相处方式走到头了",
+   "why": "把猜测写成事实：没有写成用户的角度。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有一样一直都在的东西停了",
+   "why": "把猜测写成事实：第一句没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也是你最不敢试的",
+   "why": "对正在丧亲、失恋的人不合适：对回不去的人来说，「试」是说错了。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "挑一样旧东西……到了那天就放手",
+   "why": "对正在丧亲、失恋的人不合适：留着遗物的人会读成被催着处理掉。改成只说不合用的安排。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有一阵子，事情停在半路",
+   "why": "把猜测写成事实：第一句没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们守着同一份旧回忆",
+   "why": "把猜测写成事实：没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "事情的底子，是一套曾经很管用的老办法",
+   "why": "把猜测写成事实：没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

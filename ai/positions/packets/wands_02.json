@@ -1,0 +1,90 @@
+{
+ "id": "wands_02",
+ "name": {
+  "zh": "权杖二",
+  "en": "TWO OF WANDS"
+ },
+ "keywords": {
+  "zh": [
+   "规划",
+   "远见",
+   "抉择"
+  ],
+  "en": [
+   "Planning",
+   "Vision",
+   "Decision"
+  ]
+ },
+ "upright": {
+  "zh": "你站在城墙上，手里捧着整个世界，远处还有更大的天地。机会在远方，现在是规划路线、决定要不要出发的时候。",
+  "en": "You stand on the battlements with the world in your hands and a wider one stretching beyond. Opportunity lies far off; now is the time to plan the route and decide whether to go."
+ },
+ "reversed": {
+  "zh": "害怕离开熟悉的地方，或计划做了一半就停住。舒适区很安全，但也很小。",
+  "en": "Afraid to leave the familiar, or a plan stalled halfway. The comfort zone is safe — and small."
+ },
+ "advice": {
+  "upright": {
+   "zh": "在地图上画出第一段路线，而不是只盯着远方。",
+   "en": "Draw the first leg of the route instead of only staring at the horizon."
+  },
+  "reversed": {
+   "zh": "别把规划当成行动的替代品。",
+   "en": "Don't let planning stand in for doing."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "开始认真考虑这段关系的未来，比如要不要一起去一个新地方。",
+   "work": "适合做长期规划、拓展市场或考虑换城市发展。"
+  },
+  "reversed": {
+   "love": "因为害怕改变而原地踏步。",
+   "work": "计划很大，执行很少；或者明明想走却被眼前的安稳拖住。"
+  }
+ },
+ "picture": {
+  "zh": "阳光明亮的城堡城垛平台上，奶蛙右手把一只黄铜架小地球仪抱在胸前，左手握着一根发芽的木权杖立在地上，面朝前方略偏右；左边石墙上用金色托架固定着另一根权杖，右侧远方是海湾、海岸小城和两艘帆船。",
+  "en": "On a sunlit castle battlement, Naiwa hugs a small brass-mounted globe to its chest with its right hand and holds a sprouting wooden wand standing on the floor in its left, facing forward, turned slightly right; a second wand is fixed to the stone wall at left by a gold bracket, and a bay with a coastal town and two sailing ships stretches away to the right."
+ },
+ "symbols_zh": [
+  "奶蛙站在城垛平台上，右手（画面左侧）把一只黄铜支架的小地球仪抱在胸前",
+  "左手（画面右侧）握着一根缠藤的扭曲木权杖，杖头长绿叶，杖底立在平台地面上，没有搭在垛口上",
+  "左边石墙上竖着固定一根细长权杖，中段被金色雕花托架扣住，顶端几片绿叶",
+  "奶蛙身体和脸略转向画面右侧，眼睛看向前方（观者方向）略偏右，嘴是一条平线；没有回头望向右后方的海面",
+  "石砌城垛平台，右侧是一排垛口",
+  "右侧远方是蓝色海湾、蜿蜒海岸线和连绵山峦，海岸上有带塔楼的小城",
+  "海上两艘张帆的帆船",
+  "奶蛙身后是哥特尖拱和石柱，爬满红黄秋叶",
+  "一幅暗红天鹅绒金绣挂幔垂在左上墙边，另一幅搭在右下垛口上，金线绣藤叶纹",
+  "左下角几朵暗红近黑的大玫瑰，夹着红叶",
+  "画面上方和左侧垂着橙红秋叶藤蔓"
+ ],
+ "light": {
+  "zh": [
+   "远见",
+   "筹划"
+  ],
+  "en": [
+   "Foresight",
+   "Strategy"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "犹豫",
+   "画地为牢"
+  ],
+  "en": [
+   "Hesitation",
+   "Staying inside the walls"
+  ]
+ },
+ "states": {
+  "lack": "只顾眼前这一小块地方，没想过往外走，机会来了也不知道要不要接。",
+  "balance": "清点手里已经有的东西，看看远处想去哪里，再画出第一段真能走的路线。",
+  "excess": "地图越画越细，方案改了又改，迟迟不动身，计划本身成了躲着不出发的地方。",
+  "blocked": "路线已经想清楚，却被眼下的合约、家务或资金拴在城墙里，只能先等。"
+ }
+}

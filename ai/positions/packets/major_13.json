@@ -1,0 +1,88 @@
+{
+ "id": "major_13",
+ "name": {
+  "zh": "死神",
+  "en": "DEATH"
+ },
+ "keywords": {
+  "zh": [
+   "终结",
+   "转化",
+   "新生"
+  ],
+  "en": [
+   "Endings",
+   "Transformation",
+   "Rebirth"
+  ]
+ },
+ "upright": {
+  "zh": "一个阶段正在结束，为新生腾出空间。不必害怕，这是蜕变。",
+  "en": "A chapter is ending to make room for new life. Don't be afraid — this is transformation."
+ },
+ "reversed": {
+  "zh": "抗拒结束，困在旧模式里。放手才能重生。",
+  "en": "Resisting the end, stuck in old patterns. Let go in order to be reborn."
+ },
+ "advice": {
+  "upright": {
+   "zh": "好好告别，然后转身。",
+   "en": "Say a proper goodbye, then turn around."
+  },
+  "reversed": {
+   "zh": "枯掉的花，就别再浇水了。",
+   "en": "Stop watering the flowers that have already withered."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段关系或一种相处模式走到了尽头，结束是为了更好的开始。",
+   "work": "告别旧岗位、旧项目、旧习惯。转型虽然不舒服，但方向是对的。"
+  },
+  "reversed": {
+   "love": "舍不得放手，反复回头。困在过去里，会错过眼前。",
+   "work": "明知该变却一直拖着，停滞让你越来越累。"
+  }
+ },
+ "picture": {
+  "zh": "满月下的玫瑰废园里，奶蛙披着金纹黑色兜帽斗篷，骑白马、举着绣白玫瑰的黑色破旗；地上落着一顶金冠和红色花瓣，右侧两座哥特尖塔之间，太阳贴着地平线。",
+  "en": "In a moonlit ruined rose garden, Naiwa in a gold-trimmed black hooded cloak rides a white horse holding a tattered black banner with a white rose; a gold crown and red petals lie on the ground, and the sun sits on the horizon between gothic spires to the right."
+ },
+ "symbols_zh": [
+  "举着一面绣白玫瑰的黑色破边旗帜",
+  "骑着一匹鬃毛卷曲、佩金饰马具的白马",
+  "披着绣金玫瑰纹的黑色兜帽斗篷",
+  "地上倒着一顶金冠",
+  "两座哥特尖塔之间，太阳贴着地平线发出橙光",
+  "四周爬满红玫瑰，地上散落红花瓣",
+  "右侧背景有一丛白玫瑰",
+  "一轮满月",
+  "爬满玫瑰的哥特拱门与断柱废墟"
+ ],
+ "light": {
+  "zh": [
+   "放下",
+   "转化"
+  ],
+  "en": [
+   "Letting go",
+   "Transformation"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "毁灭",
+   "抗拒改变"
+  ],
+  "en": [
+   "Destruction",
+   "Resisting change"
+  ]
+ },
+ "states": {
+  "lack": "该结束的事一拖再拖，旧形式已经空了仍被留着，新的东西进不来。",
+  "balance": "承认一个阶段已经走完，好好收尾，把空出的位置留给接下来的东西。",
+  "excess": "一不顺就推倒重来，切断得太快太彻底，连还有用的部分也一起舍去。",
+  "blocked": "已经准备好结束，外在条件却迟迟不允许，人悬在旧与新之间。"
+ }
+}

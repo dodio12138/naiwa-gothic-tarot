@@ -1,0 +1,88 @@
+{
+ "id": "swords_03",
+ "name": {
+  "zh": "宝剑三",
+  "en": "THREE OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "心碎",
+   "悲伤",
+   "释放"
+  ],
+  "en": [
+   "Heartbreak",
+   "Sorrow",
+   "Release"
+  ]
+ },
+ "upright": {
+  "zh": "三把剑穿过一颗心，大雨落下。心碎是真实的痛，但哭出来也是疗愈的开始。",
+  "en": "Three swords pierce a heart as rain falls. Heartbreak is real pain — but letting it out is where healing begins."
+ },
+ "reversed": {
+  "zh": "伤口在慢慢愈合，开始原谅和放下；也可能是一直压着不肯哭。",
+  "en": "The wound is slowly healing, forgiveness beginning — or tears you still refuse to shed."
+ },
+ "advice": {
+  "upright": {
+   "zh": "允许自己难过，给眼泪一个出口。",
+   "en": "Let yourself be sad; give the tears a way out."
+  },
+  "reversed": {
+   "zh": "伤疤可以留着，痛可以放下。",
+   "en": "Keep the scar; let go of the pain."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "失恋、背叛，或一句话深深刺痛了你。",
+   "work": "被否定、被批评，或合作中出现伤人的冲突。"
+  },
+  "reversed": {
+   "love": "慢慢走出伤痛，学会原谅。",
+   "work": "从打击中恢复，重新振作。"
+  }
+ },
+ "picture": {
+  "zh": "大雨倾盆的暴风天，一颗暗红色、表面带裂纹和鳞片状纹理的大心悬在乌云前，被三把银剑刺入；奶蛙站在左下湿漉漉的岩石上，右手撑着一把带金色卷纹边饰的黑伞，抬眼望向右上方的心，表情平静；右侧远处是悬崖、瀑布和哥特拱桥。",
+  "en": "In a pouring storm, a large dark red heart with cracks and a scale-like surface hangs before black clouds, pierced by three silver swords; Naiwa stands calmly on wet rock at lower left holding a black umbrella with gold scrollwork trim, eyes raised toward the heart at upper right, with cliffs, waterfalls and a gothic arched bridge in the distance at right."
+ },
+ "symbols_zh": [
+  "一颗暗红色的大心悬在空中，表面有鳞片状纹理和几道深裂纹，像石雕，带着雨水",
+  "三把银剑刺入心：中间竖直穿透，剑尖从心底露出；左右两把斜着刺进心的上部",
+  "大雨从上往下斜落，地面积水反光",
+  "深灰色乌云翻滚，右上方有一束光从云缝透下",
+  "奶蛙站在湿岩上，右手（画面左侧那只）撑着一把黑伞，伞面边缘有金色卷纹边饰，挂满雨珠和水滴；细长金属伞杆，弯钩把手呈银灰色；另一只手垂在身侧",
+  "奶蛙眼珠偏向右上，视线朝右上方悬着的心，头略向右转、没有明显仰起；嘴是一条平线，表情平静",
+  "右侧是陡峭的黑色悬崖和几道瀑布",
+  "悬崖上方一座哥特式多孔拱桥",
+  "左下和右下角有金色荆棘藤和黑玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "真实面对",
+   "释放"
+  ],
+  "en": [
+   "Emotional honesty",
+   "Release"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "沉溺",
+   "压抑"
+  ],
+  "en": [
+   "Wallowing",
+   "Bottling it up"
+  ]
+ },
+ "states": {
+  "lack": "明明受了伤，却说「没事」，把眼泪往回咽，痛没有消失，只是换了个地方疼。",
+  "balance": "允许自己难过，哭一场、说出来，承认这件事确实伤人，然后慢慢让它过去。",
+  "excess": "反复回到那个场景，一遍遍重读那些话，伤口一直不让它结痂，痛成了每天的日常。",
+  "blocked": "很想好好哭一场，可眼下的处境不允许，还得撑着工作、照顾别人，只能先把伤收起来。"
+ }
+}

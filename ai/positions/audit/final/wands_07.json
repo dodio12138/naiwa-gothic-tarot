@@ -1,0 +1,303 @@
+{
+ "card": "wands_07",
+ "issues": [
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "就说「听你的」，把力气省给圈出来的那件",
+   "why": "在强势或伤人的伴侣、家人面前，「听你的」是在劝他继续顺从；说「先不争」就够了",
+   "zh": "写下你正在争的几件事，只圈出一件非守不可的。下次有人提起其他几件，就说「这个先不谈」，把力气省给圈出来的那件。",
+   "en": "List the things you're currently fighting over and circle the single one you must keep. When any of the others comes up, say “not that one for now,” and save your strength for the one you circled.",
+   "resolution": "fixed",
+   "note": "成立；改稿「这个先不谈」和 rev.advice「先不谈了，周末再说」重了，改成不接话",
+   "final": {
+    "zh": "写下你正在争的几件事，只圈出一件非守不可的。下次有人提起其他几件，可以不接这个话，把力气省给圈出来的那件。",
+    "en": "List the things you're currently fighting over and circle the single one you must keep. When any of the others comes up, you can leave it unanswered, and save your strength for the one you circled."
+   }
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "从你这边看，两个人背靠背站着，比各自去跟人争辩省力。",
+   "why": "被伴侣伤害的人，身边人的担心会被读成「闲话」，还要和对方站到一起，更孤立",
+   "zh": "你们这段来往也许正被旁人评头论足，合不合适、值不值得，谁都能说上两句。哪些只是闲话，哪些说中了你自己也在想的事，你大概听得出来。",
+   "en": "Other people may be passing comment on the two of you, on whether it suits or whether it's worth it. You can probably hear which of it is only talk, and which touches something you've been wondering about yourself.",
+   "resolution": "fixed",
+   "note": "成立；改稿末句「你大概听得出来」和同侧 past、resources 的「心里有数」是一个模子，换了写法，意思不变",
+   "final": {
+    "zh": "你们这段来往也许正被旁人评头论足，合不合适、值不值得，谁都能说上两句。有的你听过就算，有的会在心里多留一会儿，也许因为你自己也问过同样的话。",
+    "en": "Other people may be passing comment on the two of you, on whether it suits or whether it's worth it. Some of it you let go by, and some stays with you a while, perhaps because you've asked the same thing yourself."
+   }
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你占着一个不错的位置，也正因为这样",
+   "why": "失业、欠债、重病的人读到「你位置不错」「地势对你有利」，会觉得在说风凉话",
+   "zh": "你脚下有一块站得住的地方，因为没有退，意见从好几头一起来，像岩石下竖着的那六根权杖。一一回应很费神，先答哪一个，可以由你自己挑。",
+   "en": "You have a piece of ground that holds, and because you haven't stepped back, opinions come at you from several sides, like the six wands standing below the rock. Answering them all is tiring, and which to take first is yours to pick.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "再守一阵子，质疑的声音也许会慢慢少下来",
+   "why": "在伤人的关系或撑不住的处境里，会读成「再熬一阵就好了」；加上「要是你还想守」就不是劝人硬撑",
+   "zh": "要是你还想守下去，质疑的声音也许会慢慢少下来，剩下几个真正要谈的问题。也可能换一批新的对手上来，到那时，这块地方你大概比现在更熟。",
+   "en": "If you still want to hold this ground, the objections may thin out and leave a few questions worth discussing. New challengers could turn up too, and by then you'd probably know the place better than you do now.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "一笔应急的钱，几个不加班的晚上",
+   "why": "断言手上有应急的钱、有班可加；欠债、失业的人读到会刺眼",
+   "zh": "对看重的东西，你会先划出一块不许动的，哪怕很小：一个留给自己的晚上，一件不外借的旧物。别人来借、来占，哪些能给，哪些不能，你心里有数。",
+   "en": "You ring-fence what you value, however small the patch: an evening kept for yourself, an old thing you never lend. When people come to borrow or to claim, you know which parts can be given and which can't.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "走得近了，难免碰到你守得最紧的那扇门，开多大，可以一点一点试。",
+   "why": "写的是亲密；被伤害过的人会读成「迟早要开，一点点适应」，边界该由自己定",
+   "zh": "两个人共有一样东西，总要说清哪些归「我们」，哪些仍归各自。走得近了，难免碰到你守得最紧的那扇门，开不开、开多大，由你说了算。",
+   "en": "When two people share something, they have to say what is “ours” and what stays separate. Closeness is bound to reach the door you guard most tightly, and whether to open it, and how far, is up to you.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；「由你说了算」和 up.roots 重了，改成「由你自己定」",
+   "final": {
+    "zh": "两个人共有一样东西，总要说清哪些归「我们」，哪些仍归各自。走得近了，难免碰到你守得最紧的那扇门，开不开、开多大，都由你自己定。",
+    "en": "When two people share something, they have to say what is “ours” and what stays separate. Closeness is bound to reach the door you guard most tightly, and whether to open it, and how far, is up to you."
+   }
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "有几次你让得很快，让完了又在心里惦记。",
+   "why": "写成了发生过的事，英文还多出 lately；每日一签最常见到，留点余地更稳",
+   "zh": "有些事你也许让得很快，让完了又在心里惦记。过后还放不下的那一件，可能比你点头的时候以为的更要紧。",
+   "en": "Some things you may give way on quickly and then keep thinking about. The one you still can't put down afterwards may matter more than you supposed when you nodded.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许会发现真正冲着你来的，没有感觉上那么多",
+   "why": "被家人、同事针对过的人，会读成「没那么严重，是你多心」",
+   "zh": "挑战的声音可能还没散，只是你接招的时候少了，有些话听过就算了。到那时再看这块高地，也许更容易分清，哪些真是冲着你来的，哪些只是路过喊了一句。",
+   "en": "The challenges may not be over, though you might answer fewer of them and let some remarks simply go by. Looking round your patch of high ground then, it could be easier to tell which were truly aimed at you and which were shouted in passing.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "还有一个没说出口的疑问：你如今还想不想要它",
+   "why": "长期陪护的人会读成「你其实不想要这个人了」，自己重病的人会读成「你还想不想撑下去」；都往伤口上戳",
+   "zh": "让你疲倦的也许不全是外面的压力。可能很久没有人问过你累不累，你也就当成不必说的事，自己咽了下去；这份没处说的累，往往比反对的声音更耗人。",
+   "en": "Outside pressure may not be the whole reason you're tired. Perhaps nobody has asked in a long while how you're holding up, so you took it as not worth mentioning and swallowed it. Tiredness with nowhere to go can wear you out more than any objection.",
+   "resolution": "fixed",
+   "note": "成立，重点核对过；改稿「没人问过你累不累、自己咽了」和 rev.conscious「你直说自己累了」相反，独居的人读到也会疼，另写成一直没卸下的戒备",
+   "final": {
+    "zh": "让你疲倦的也许不全是外面的压力。没有人来的时候，你可能也还在留神听下一声，于是安静的日子也没真的歇到。",
+    "en": "Outside pressure may not be the whole reason you're tired. Even when nobody comes, part of you might still be listening for the next voice, so that the quiet days haven't given you much rest either."
+   }
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "可夜里想得最舒服的画面，偏偏也是松手：手机静音，谁的质问都不用回。",
+   "why": "撑到精疲力尽的人，会把「夜里最舒服的画面是松手，谁也不用回」读成轻生的念头；英文 let go / letting go / most comfortable picture at night 更明显",
+   "zh": "你怕一坐下，别人就说你到底还是认输了。可你盼着的偏偏也是坐下来：手机静音一个下午，喝完一杯热茶，谁的质问都留到明天再回。",
+   "en": "You're afraid that if you sit down, people will say you gave in after all. Yet sitting down is also just what you look forward to: phone on silent for one afternoon, a hot drink finished, everyone's questions left until tomorrow.",
+   "resolution": "fixed",
+   "note": "成立；用改稿的一个下午、明天再回，把「坐下」换成「歇」，免得和 up.hopes「终于可以坐下了」重",
+   "final": {
+    "zh": "你怕一歇下来，别人就说你到底还是认输了。可你盼着的偏偏也是歇一歇：手机静音一个下午，喝完一杯热茶，谁的质问都留到明天再回。",
+    "en": "You're afraid that if you take a break, people will say you gave in after all. Yet a break is also just what you look forward to: phone on silent for one afternoon, a hot drink finished, everyone's questions left until tomorrow."
+   }
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "往下的力气在拉你：别争了，让给他们吧。往上拉你的是舍不得，毕竟站了这么久。你在中间晃",
+   "why": "画面是站在高岩顶上，再写往下拉、别争了、在中间晃，情绪低落的人会读成站在高处要往下掉；英文 pulls you down / stop fighting / hate to leave / sway 更重",
+   "zh": "两头都在牵着你：一头说别跟他们争了，让出去算了；另一头是舍不得，毕竟花了这么多工夫。你来回地想，有一半的累就是这样想出来的。",
+   "en": "Two things are tugging at you. One says to stop arguing and let them have it; the other is reluctance, after all the work you've put in. You go back and forth between them, and half your tiredness comes from that.",
+   "resolution": "fixed",
+   "note": "成立；改稿「有一半的累就是这样想出来的」会读成累是自己想出来的，「算了」也去掉，补明让的是位置",
+   "final": {
+    "zh": "两头都在牵着你：一头说别跟他们争了，位置让出去就是；另一头是舍不得，毕竟花了这么多工夫。这样来回地想，本身就很费力气。",
+    "en": "Two things are tugging at you. One says to stop arguing and let them have the spot; the other is reluctance, after all the work you've put in. Going back and forth like that is tiring in itself."
+   }
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "前一样会让人安静，后一样只让人累",
+   "why": "陪护、守着病人或一段婚姻的人正累着，会读成「你累，说明你只是不想认输」；也和 rev.factor「对的事一样会累人」相反",
+   "zh": "守着一件事太久，你有点说不清自己是还信它，还是只是不想认输。两样常常长得很像，也可以同时都在；累的时候分不清很平常，歇过来再看也不迟。",
+   "en": "You've held on to one thing so long that you can't quite say whether you still believe in it or just don't want to lose. The two look alike and can both be there. It's hard to tell when you're tired; it can wait until you've rested.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "两个人嘴上都说过算了，手上又都没有真的松开",
+   "why": "刚分手或离婚的人，会读成「他也没放下，对你还有分量」，生出不该给的指望；也替对方断言了心思",
+   "zh": "你们大概守过同一样东西，出的力气未必一样多，用的办法也不一样。如今各自怎么看它，也许已经不同，但一起使过劲的那一段，两个人都在场。",
+   "en": "There's probably something the two of you once guarded together, not always with equal effort, and not in the same way. How each of you sees it now may differ, but for the stretch when you pulled together, you were both there.",
+   "resolution": "fixed",
+   "note": "成立，重点核对过：不再暗示对方没放下；末句「都在场」太干，改成「都有份」",
+   "final": {
+    "zh": "你们大概守过同一样东西，用的办法不一样，出的力气也未必一样多。如今各自怎么看它，也许已经不同，一起使过劲的那段日子，还是两个人都有份。",
+    "en": "There's probably something the two of you once guarded together, each in your own way and not always with equal effort. How each of you sees it now may differ, but the stretch when you pulled together belongs to you both."
+   }
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "剩下的几十遍是你替他们说的",
+   "why": "被家人长期否定的人，会读成「是你自己在折磨自己」",
+   "zh": "别人的质疑在你脑子里反复重放，放到最后，声音都变成了你自己的。里面有些话原本只是别人的看法，待得久了，才听着像是你说的。",
+   "en": "Other people's doubts keep replaying in your mind until the voice becomes your own. Some of it was only ever somebody else's opinion, and it has stayed so long that it sounds like something you said.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "让一让也没关系，这里不是阵地，退半步，屋子还是你的屋子。",
+   "why": "在家里受伤害的人，会读成在家就该让一让；对他来说家正是阵地。也默认了家里有别人要争",
+   "zh": "在外面守了一整天，回到能歇脚的地方，你也许一句解释都不想再给。那就先不给，窗开还是关，灯留几盏，都可以照你舒服的来。",
+   "en": "After holding your ground outside all day, you may not want to give one more explanation once you're somewhere you can rest. Then don't, for now; window open or shut, how many lamps on, it can all be the way you find comfortable.",
+   "resolution": "fixed",
+   "note": "成立；改稿的「灯留几盏照你舒服的来」和 up.roots 撞，「不想再解释」同侧已有四处，另写",
+   "final": {
+    "zh": "守了一整天，你也许只想找个不用站得那么稳的地方。它不必是一整间屋子，一把坐惯了的椅子，也能算是你的根。",
+    "en": "After a whole day of holding your ground, you may only want somewhere you needn't stand so firm. It doesn't have to be an entire house; a chair you're used to sitting in can count as your roots."
+   }
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "头衔还在，劲头已经不太跟得上",
+   "why": "刚被裁或正待业的人，「头衔还在」正好说反，会刺一下",
+   "zh": "想做的事还在那里，劲头却不太跟得上，你偶尔会怀疑当初要争的是不是这个位置。名声可以先搁着，你更想弄明白自己还愿意为哪部分辛苦。",
+   "en": "What you wanted to do is still there but the drive is lagging, and now and then you wonder if this was the place you meant to fight for. Reputation can wait; you'd rather know which part you're still willing to work hard at.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "守着它花的力气越来越多，它带给你的好像越来越少，你正在掂量这笔账",
+   "why": "和 rev.gravity 同类：没说守的是什么，又站在高处退了半步，情绪低落的人会读成在掂量还值不值得撑下去；陪护的人会读成在算照顾家人划不划算",
+   "zh": "你还守着原来那个位置，劲头已经退了半步。来问的人没见少，你答得一次比一次短，心里在挑哪几句可以不答。",
+   "en": "You're still holding the same position, though your drive has taken half a step back. No fewer people come with questions, your answers get shorter each time, and you're picking out which ones can go unanswered.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "你可以在石头边坐着发一会儿呆，也可以明天再上去",
+   "why": "石头边会读成坐在高岩边上发呆，明天再上去也不合适；换成平地",
+   "zh": "画里的身影一直站在石顶上，你不必。你可以找块平地坐下来发一会儿呆，歇够了再站回去，站得高不高，你的分量都一样。",
+   "en": "The figure in the card is always up on the rock; you needn't be. You can sit on level ground and let your mind wander, and take up your place again once you're rested. High or low, you count for just as much.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "走到自己观点的边上，看看外面还有什么",
+   "why": "这张牌的画面就是高岩顶，「走到边上看看外面有什么」、walk to the edge ... see what lies beyond 会被读成走到崖边",
+   "zh": "你坚信的一些道理开始松动，这让人不安，也腾出了地方。可以把它当成一次远行，找个没到过的地方听听，那里的人怎么说同一件事。",
+   "en": "Some of the ideas you were sure of are working loose, which is unsettling and also makes room. You could treat it as a trip: go somewhere you haven't been and hear how people there talk about the same thing.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "「不守了会怎样」这个念头",
+   "why": "没说不守的是什么，单独看像另一种念头；补上「这件事」",
+   "zh": "一向支持你的人，这回也许没有作声。谁也没反对什么，只是静了一下，「这件事不守了会怎样」，这个念头可能就从那时起留了下来。",
+   "en": "Someone who normally backs you may have stayed silent this time. Nobody objected; there was only a pause, and the thought of what would happen if you stopped defending this one thing might have stayed with you since.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的同类说法"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "有「也许」，写的是接手的方式，不算往事"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "「大概」已补，说的是做事认真，不是心思"
+  },
+  {
+   "at": "rev.horizons",
+   "ok": true,
+   "note": "略像建议，但说的是看道理的方式，读得通"
+  },
+  {
+   "at": "up.spirit",
+   "ok": true,
+   "note": "替不在场的人说话，丧亲的人读来也不突兀"
+  }
+ ]
+}

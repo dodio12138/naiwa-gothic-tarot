@@ -1,0 +1,323 @@
+{
+ "card": "wands_06",
+ "read": 76,
+ "verdict": "掌声、眼光、功劳几层写得具体，建议和资源两类位置好用，画面基本准确。问题集中在逆位：酸、嘴硬、撑面子写成了断言；「没人看见」和「看别人脸色」占去大半篇幅，正逆位的希望与恐惧、冲突几乎是同一段。",
+ "issues": [
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你对这件事忽然没了兴趣，原因可能不在事情上",
+   "why": "先断定用户没了兴趣，后面的「也许」只管原因。用户若正热心，整段落空；若真是累了，又被说成赌气。",
+   "fix": "改成「如果最近提不起劲，也许……」，或直接写一份没说出口的期待。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你说自己不在乎名声，这可能也是真的",
+   "why": "编了用户说过的话，再暗示口是心非。up.conscious 又写用户明说想被认可，两段对不上。",
+   "fix": "去掉「你说」，只写也许比自己以为的更留意有没有回应。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都好强，受了冷落都说没关系，隔天又都忍不住提起",
+   "why": "替对方认定性格，还编了隔天又提起的经过；共同基础不能断言对方的想法。",
+   "fix": "改成「你们也许都不太会开口要一句肯定」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "等到两个人独处，反倒不知道聊点什么",
+   "why": "断定这段关系表面好看、私下没话。牌义只说太在意别人怎么看，没到这一步，正为感情难过的人会当真。朋友和合作者也没有挑合照这回事。",
+   "fix": "留在意外人眼光这层，加「有时」「你觉得」，去掉独处没话说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "进了门，照样叫你先去洗手",
+   "why": "默认家里有个长辈一样的人在等。失去亲人或和家里疏远的人读到会难过，也违反不假设家庭情况。",
+   "fix": "写让你安心的地方不看名次就够，不写谁在门里说话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "答应人家的那封感谢信倒还空着",
+   "why": "编出一封答应过却没写的信，顺带说用户怠慢了人。",
+   "fix": "改成「可能还没顾上想该谢谢谁」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你就更不好说进度落后，只能笑着说快了",
+   "why": "前面断定用户常把话说满，这里又写成瞒着进度，像在揭短。",
+   "fix": "加「有时」，写你想先让人放心，话就容易说大。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你周围这阵子爱看热闹，谁风头大就围着谁",
+   "why": "把身边人说得势利，没有「在你看来」。",
+   "fix": "改成「你觉得眼下的注意力都在别处」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "近来你对自己是满意的，说话前不再垫一句「可能不太对」",
+   "why": "断定用户近来的感受和口头习惯。自我位若抽给正不自信的人会对不上，和 up.message 里把夸奖推开的人也相反。",
+   "fix": "改成需要的口气：你想在开口前少垫一句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "你像画里后排那些看不清的人影，手拍着，心里有点空",
+   "why": "画里后排只是站着的模糊人群，看不出在拍手，更看不出心里空。英文 one of the blurred figures at the back of the card, clapping and a little hollow 直接把动作和心情安到了画上。",
+   "fix": "拆开写：你觉得自己像画里后排看不清的人影；拍手、心里空另起一句归给你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "一直端着架子很累",
+   "why": "「端着架子」在中文里是摆谱、看不起人，读着像指责；英文 Keeping up a front 说的是硬撑门面，两边意思不同。",
+   "fix": "改成「一直撑着很累」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它能给出肯定，也能看出不足",
+   "why": "和 up.hopes「被看见了，就没法再悄悄出错」同一个意思，都是想被看见又怕被看出毛病，正逆位没有分开。",
+   "fix": "逆位换成盼着有个公道的说法，又怕真去问了才知道自己确实差一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "功劳怎么算，成了两个人之间的疙瘩",
+   "why": "和 up.conflict「一边觉得也该提到自己，一边觉得已经谢过」同一件事，rev.shared「名头怎么挂、好处怎么分」又写一次。三段都默认两人一起做出过成果，恋人和朋友抽到会别扭。",
+   "fix": "正位留掌声落在一个人身上；逆位写一方太在意外人评价，另一方觉得没被放在前面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也不过如此",
+   "why": "和 rev.hidden「你就先说自己不想要了」都是得不到就说不稀罕，rev.common 的「嘴硬」是第三次。cups_01、pentacles_04 的 rev.shadow 也是这个意思。",
+   "fix": "hidden 或 shadow 换成骄傲那层：吃了亏却不肯说自己也有估错的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "被人仰着头看，你其实挺享受，只是可能从来没说过",
+   "why": "和 up.hidden「说不在乎名声，却会多看几次有没有人回应」同义，都是嘴上谦虚、心里想要。",
+   "fix": "hidden 改写成功带来的惯性：下一步可能在不知不觉中照着上次的样子选。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你被「别人会怎么看」牵着走",
+   "why": "看别人眼光定自己，已在 rev.past、obstacle、self、bond、origin、mind 写过；「做了没人看见」又占了 message、present、conscious、option、cost、environment、conflict、community、daily、calling、horizons、roots。两个意思撑起近二十段，骄傲跌跤只有 persona、whole 两处。",
+   "fix": "各留六到八段，其余写认可来得晚但事情还在走、高估自己后怎么收回来、不靠掌声的做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "没什么人围观，你或许能把一件事做得更合自己的心意",
+   "why": "和 rev.support「没有人盯着，是一种难得的自由，可以慢慢改」是同一个好处。",
+   "fix": "gain 只留「交到几个不冲着成绩来的朋友」这层，或写手艺攒厚了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "想安安静静试错，会比从前难一点",
+   "why": "up.option「做得不好也容易被看见」、up.hopes「没法再悄悄出错」都是这层。",
+   "fix": "代价改写应付场合占掉的时间，或得一直保持水准。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "报喜的时候，把一起出力的人名也念出来",
+   "why": "和 up.advice 当面谢一位帮过忙的人同一条建议；后半「大方说声谢谢」又是 up.message。wands_04 up.communication「感谢也说得具体些」也在说这个。",
+   "fix": "沟通改写怎么讲成果：说清做了什么，再问问对方那边怎样。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "像先把绣金的旗幡挂上墙，再回头去做事",
+   "why": "和 up.persona「喜欢先把旗号打出来」是同一个动作、同一个旗子的比方。",
+   "fix": "正位只写亮相的样子，把旗幡留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你把一件好玩的事做成了比赛",
+   "why": "和 wands_05、wands_12、major_07、swords_14 的 rev.joy 同一条，结尾都是换个不计分的玩法。",
+   "fix": "改写没人叫好时也不想停手的那件事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有些钱花在了让自己看着像成功的样子上",
+   "why": "和 wands_04 rev.resources「钱多半花在撑场面上」几乎同义，up.resources「肯为体面花点钱」也接近。",
+   "fix": "保留这段，改 wands_04；本牌正位去掉花钱买体面，只写信用。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "后来的信心从这里长出来，后来的包袱也是",
+   "why": "和 wands_05 up.origin「后来的活力和麻烦都从这里来」、pentacles_04 up.origin、wands_09 up.origin 同一个收尾：好的坏的都出自这里。",
+   "fix": "停在「期待也跟着来了」，不再总结后来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "takes it off to queue for vegetables",
+   "why": "「排队买菜」逐字译，英文读着像物资配给。",
+   "fix": "改成 takes it off to stand in line at the grocer's。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "This side is the more visible kind of life",
+   "why": "句子别扭，中文只是「这一边比较显眼」，more visible 又带出和另一边的比较。",
+   "fix": "改成 On this side you'd be quite visible。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友们喊得比你自己还响",
+   "why": "断定朋友都会来喝彩，正觉得孤单的人读到会对不上。",
+   "fix": "改成用户盼着朋友来喊几声。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "提起一起做成的那几件事",
+   "why": "「那几件事」没交代过，默认两人一起做成过什么。",
+   "fix": "改成「要是一起做成过什么」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们正处在很有光彩的一段",
+   "why": "把关系的状态和朋友的反应写成事实。",
+   "fix": "改成「从外面看」，加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意有人夸你时",
+   "why": "启示开头「留意……」全套扎堆。",
+   "fix": "换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "听到批评先放一晚",
+   "why": "一段塞了两条建议。",
+   "fix": "只留直接开口要一句肯定。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你可能会带回住的地方接着等",
+   "why": "和改后的 rev.hidden「在等一句话」撞上。",
+   "fix": "改写能说出「没做成」的地方。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

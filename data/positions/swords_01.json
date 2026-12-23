@@ -1,0 +1,311 @@
+{
+ "card": "swords_01",
+ "up": {
+  "message": {
+   "zh": "真想明白的事，往往一句话就讲完了。最近若有哪件事忽然变短，不用铺垫，也不用举例，那里的云大概已经散开。",
+   "en": "What you've truly worked out can often be said in one sentence. If some matter has suddenly become short, needing no preamble and no examples, the clouds there have probably parted."
+  },
+  "past": {
+   "zh": "有一阵子，你习惯先把事情想明白再动身，靠分清主次站稳脚跟。那份利落留到了现在，只是当时下的一些结论，也许已经没那么合用了。",
+   "en": "For a while your habit was to think a thing through before you moved, and knowing what mattered most kept you on your feet. That crispness has stayed, though some conclusions from then may no longer fit."
+  },
+  "present": {
+   "zh": "乱了一阵的事情正在理出头绪，你已经知道问题卡在哪一处。剩下的疑问里，也许有几个并不影响下一步，有几个还得再问问。",
+   "en": "Something that was tangled for a while is sorting itself out, and you can now point to where the problem lies. Of the questions left, a few may not affect your next step, and a few still need asking."
+  },
+  "future": {
+   "zh": "顺着这条思路往下走，一些缠在一起的事可能会慢慢分开，变成几件能单独处理的小事。有个决定也许会因此好做些，只要你仍听得进新的情况。",
+   "en": "If you follow this line of thought, matters that are knotted together may slowly separate into smaller ones you can handle singly. A decision might get easier, provided you stay open to new facts."
+  },
+  "obstacle": {
+   "zh": "结论来得太快，别人还在听第一句，你已经下完了判断。事情也许还有第三种、第四种可能，可它们还没轮到开口，就被划掉了。",
+   "en": "You reach the answer so fast that you've concluded while others are still on your first sentence. There may be a third or fourth possibility, but it gets crossed out before anyone can raise it."
+  },
+  "advice": {
+   "zh": "拿一张纸，左边只写发生了什么，右边只写你的感受和猜测。写完先看左边那一栏，再决定要说什么。",
+   "en": "Take a sheet of paper. On the left write only what happened; on the right, only your feelings and guesses. Read the left column first, and then decide what you want to say."
+  },
+  "support": {
+   "zh": "有一句话已经很清楚了，就先拿它当把手。后面的枝节可以慢慢谈，只要这一句不动，绕远了也能顺着它回来。",
+   "en": "One sentence is already clear, so use it as your handle. The side issues can be talked over in time; as long as that sentence holds, you can follow it back whenever things wander."
+  },
+  "hidden": {
+   "zh": "想清楚之后的那阵轻松，也许比答案本身更吸引你。结论一到手，心就定了，于是有些对不上的小地方，可能被你顺手略过。",
+   "en": "The relief of having worked it out may draw you even more than the answer does. With a conclusion in hand you feel settled, so a few small details that don't fit could have been quietly skipped."
+  },
+  "conscious": {
+   "zh": "你要把这件事弄清楚，然后给出一个干脆的决定。排在最前面的，是从一堆说法里拣出真正的问题，把它写成一句话。",
+   "en": "You want to get this straight and then make a clean decision. At the top of your list is picking the real question out of everything that's been said, and putting it into a single sentence."
+  },
+  "self": {
+   "zh": "你需要一个明白的答复，行就是行，不行就是不行。你把自己看成头脑清楚的人，有了准话，就能自己往下安排，不用谁再多解释。",
+   "en": "You need a straight answer, yes or no. You think of yourself as clear-headed, and once you have a definite word you can arrange the rest on your own, without further explanation."
+  },
+  "other": {
+   "zh": "你看到的对方很直接，想到什么就说什么，道理也讲得清楚。这让你觉得可靠，有时也觉得有点凉，像清早迎面来的风。",
+   "en": "The person you see is direct, says what comes to mind, and argues it well. To you that feels dependable, and at times a little cold, like an early morning wind in your face."
+  },
+  "bond": {
+   "zh": "你们之间有些含糊了很久的事，也许正在有个明白的说法。话挑明的那一刻，气氛可能会先紧一下，但在你这边，总算不用再靠猜了。",
+   "en": "Some things that stayed vague between you for a long time may be getting put plainly. The air could tighten for a moment as they're said, but on your side, at least, the guessing can stop."
+  },
+  "environment": {
+   "zh": "周围的人讲究效率和依据，一开口就问重点在哪。这样的环境把你的想法磨得更利落，也让你不太好意思说「还没想好」。",
+   "en": "The people around you like efficiency and evidence, and ask for the point straight away. It sharpens your thinking, and it also makes you a bit shy of admitting you haven't worked something out yet."
+  },
+  "hopes": {
+   "zh": "那句话一说，事情就清楚了，屋里大概也会静一下。前一半是你想要的，后一半让你迟疑，你还在找一个说得准又不扎人的讲法。",
+   "en": "Once you say it, things will be clear, and the room will probably go quiet. You want the first part and hesitate over the second, and you're still looking for a way to be exact without being sharp."
+  },
+  "option": {
+   "zh": "含糊的话，你可能会越来越听不下去，总想追问一句「具体是指哪一样」。脑子清醒，做事利落，能拖一拖、混一混的地方也许就少了。",
+   "en": "You may lose patience with vague talk and keep wanting to ask what exactly is meant. Your head would be clear and your work brisk, with perhaps fewer corners left for stalling or muddling through."
+  },
+  "factor": {
+   "zh": "十几条枝节里，真正左右这个决定的往往只有一条，别的都跟着它变。先认出是哪一条，其余的轻重自然会排开。",
+   "en": "Among a dozen side issues there's often just one that truly governs the decision, and the others shift along with it. Once you've recognised which it is, the rest tend to fall into order."
+  },
+  "gain": {
+   "zh": "为什么做这件，为什么不做别的，一两句话也许就讲得明白。心里有这么一句清楚的话，半途遇到质疑，可能也不至于乱了脚步。",
+   "en": "Why this and not something else might take only a sentence or two to explain. With one clear sentence like that in mind, being questioned halfway may not throw you off your stride."
+  },
+  "cost": {
+   "zh": "有些话一说出来就收不回去，有些人可能因此和你疏远一点。走这条路，你也许要放下「谁都不得罪」的打算。",
+   "en": "Some words can't be taken back once they're out, and a few people may keep more distance because of them. This path could cost you the hope of never offending anyone."
+  },
+  "common": {
+   "zh": "讲不明白就再讲一遍，你们之间好像有这样的耐心。在你看来，两个人中间最靠得住的，是说过的话彼此都当真。",
+   "en": "If it isn't clear, you go over it again; there seems to be that kind of patience between you. As you see it, the most dependable thing you have is that what's been said is taken seriously."
+  },
+  "conflict": {
+   "zh": "两个人都有理，也都想把理说赢。一个要的是对错，一个要的是被听懂，拿着不同的尺子量同一件事，量多少次也对不上。",
+   "en": "You both have a point, and you both want to win with it. One wants to settle who's right, the other wants to be understood; with two different rulers, the measurements never match."
+  },
+  "communication": {
+   "zh": "学一样新东西，先抓住主干，用一句话讲得出来，再去补枝叶。跟人说事也照这个顺序，对方先看见你要去哪里，路上的细节才听得进去。",
+   "en": "When you learn something new, get hold of the trunk first, until you can put it in one sentence, then fill in the branches. Explain things to people in the same order; once they see where you're going, the details make sense."
+  },
+  "body": {
+   "zh": "你脑子清醒的时候，身体也跟着轻快，早晨那一两个钟头尤其好用。洗把脸，下楼到开阔一点的地方走走，也许比再来一杯咖啡提神。",
+   "en": "When your head is clear your body feels lighter too, and the first hour or two of the morning is especially good. Washing your face and taking a walk somewhere open might refresh you more than another coffee."
+  },
+  "mind": {
+   "zh": "一个新想法正占着你的脑子，别的念头都自动往后排。你在心里给它列了提纲，连反对的人会怎么问、你要怎么答，也过了一遍。",
+   "en": "A new idea has taken over your mind, and everything else has moved down the queue. You've outlined it in your head, right down to what critics might ask and how you'd reply."
+  },
+  "spirit": {
+   "zh": "你信的东西要经得起问，问到底还站得住的，才肯放进心里。画里满天乌云，只有一处发亮，你看重的大约也是这样的一小块清楚。",
+   "en": "What you believe in has to stand up to questions, and only what's still standing at the end gets let in. The card's sky is all storm cloud with a single bright patch, and it's probably a small clearness like that you value."
+  },
+  "persona": {
+   "zh": "别人讲了十分钟，你用一句话说完，屋里会静一下。有人松了口气，有人觉得被抢了话，而你已经在想下一步了。",
+   "en": "Someone talks for ten minutes, you put it in a single sentence, and the room goes quiet. Some are relieved, some feel cut off, and you're already on to the next step."
+  },
+  "shadow": {
+   "zh": "把人驳倒的那一刻，你也许有点享受。道理是对的，那点痛快也是真的，两样混在一起，话就容易比需要的更锋利。",
+   "en": "There may be a moment, just as you win an argument, that you rather enjoy. Your point is sound and the thrill is real, and with both in the mix your words can come out sharper than they need to be."
+  },
+  "whole": {
+   "zh": "画里那截尖刃套着一圈桂叶，硬的和软的挨在一起。你讲得清道理，也有些东西说不出理由，就是舍不得，它们用不着先解释通，才算是你的。",
+   "en": "In the card the blade's tip passes through a ring of laurel, hard beside soft. You can argue a case well, and there are things you hold on to without being able to say why; they needn't be explained to belong to you."
+  },
+  "origin": {
+   "zh": "转折大概在一句话上：有人把事情说破了，或者你自己忽然想通了。之前也有过许多铺垫，可真要往前追，你会指着那一刻，说清楚是从这里开始的。",
+   "en": "It probably turned on one sentence: someone put it plainly, or it suddenly made sense to you. There had been a long lead-up, yet if you traced it back, you'd point to that moment as the place where things became clear."
+  },
+  "disturbance": {
+   "zh": "可能是一句很短的实话，短到没法误会。像屋里忽然开了灯，你先是眯起眼，看见满桌的灰，过一会儿才看见路。",
+   "en": "It may have been a very short truth, too short to misunderstand. It was like a lamp switched on in a dark room: first you squinted, then you saw the dust on the table, and only after a while the way out."
+  },
+  "gravity": {
+   "zh": "拉着你的是想知道真相的念头，像画里那双望向长剑的眼睛。线索只要还缺一块，你就忍不住往回翻，直到前后对得上为止。",
+   "en": "What pulls you is the wish to know the truth, like the eyes in the card turned towards the sword. As long as one piece is missing, you keep going back through it all until the story adds up."
+  },
+  "resources": {
+   "zh": "钱花在哪、为什么花，你都要心里有数。一本清楚的账、几件用得顺手的工具，带给你的安稳胜过一柜子说不出用处的东西。",
+   "en": "You like to know where the money goes and why. Tidy accounts and a few tools that fit your hand give you more security than a cupboard full of things you couldn't name a use for."
+  },
+  "roots": {
+   "zh": "自己从哪里来，你也许想问个明白：名字是谁取的，当初为什么搬到这里，老照片上站在边上的是谁。多知道一点，脚下就实一点。",
+   "en": "You may want clear answers about where you come from: who chose your name, what first brought people here, who that is at the edge of the old photograph. Each thing you learn makes the ground a little firmer."
+  },
+  "joy": {
+   "zh": "你的快乐来得很安静：解开一道难题，写出一个准确的句子，和人聊到忘了时间。会心的那一下，对你来说胜过热闹一整晚。",
+   "en": "Your pleasures are quiet ones: cracking a hard puzzle, writing one exact sentence, talking with someone until you lose track of time. That click of understanding beats a whole evening of noise."
+  },
+  "daily": {
+   "zh": "你做事喜欢先问清楚再动手，消息写得短，出门前就想好要买哪几样。清单缩到三行的那些日子，往往是你过得最利落的时候。",
+   "en": "You like to get things clear before you start, you write short messages, and you know what you're buying before you go out. The days when your list is down to three lines are often the ones that run best."
+  },
+  "shared": {
+   "zh": "共有的东西需要一套说清楚的规矩：谁出多少，谁来决定，什么情况要先问一声。讲得越明白，两个人越能放心靠近，不必时时提防。",
+   "en": "What you hold in common needs rules that have been spoken aloud: who puts in what, who decides, when to ask first. The plainer they are, the easier it is to come close without staying on guard."
+  },
+  "horizons": {
+   "zh": "你想弄懂的道理，像画里远处覆雪的山峰，轮廓看得见，路还隔着一段。别人转述的说法满足不了你，你宁愿自己去读原书，去现场看一眼。",
+   "en": "The thing you want to understand is like the snowy peaks far off in the card: you can see the outline, with some distance still to cover. Secondhand accounts don't satisfy you; you'd rather read the original or go and look."
+  },
+  "calling": {
+   "zh": "一个缠了很久的问题，被你一句话点破，这大概是你最像自己的时刻。你想做的事，总离不开把乱的理清，把站不住的挑出来。",
+   "en": "A long-tangled problem comes undone with one sentence of yours, and that's probably when you're most yourself. The work you want always involves putting confusion in order and picking out what doesn't stand up."
+  },
+  "community": {
+   "zh": "大家说得热闹又绕来绕去时，你可能一句话点到要处，方向就清楚了。轮到自己的愿望，也值得用同样的办法，写成一句不带「大概」的话。",
+   "en": "When talk is lively and going in circles, you may land on the point in one sentence and clear the way. Your own wish deserves the same treatment: one line, without the word “roughly”."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "越想越乱的时候，也许是一个问题里混进了两件事。看看自己反复在问的那一句，和最初想知道的，还是不是同一回事。",
+   "en": "When thinking only makes it murkier, two separate matters may have got mixed into one question. Look at the one you keep asking, and see whether it's still what you first wanted to know."
+  },
+  "past": {
+   "zh": "那时候消息太多，说法太乱，你也许在没看清的时候就得下判断。其中一些后来改过来了，没改的那些，可能到现在还被你当成事实。",
+   "en": "Back then there was too much news and too many versions, and you may have had to make calls without a clear view. Some you corrected later; the rest you might still be treating as fact."
+  },
+  "present": {
+   "zh": "你手里的信息越攒越多，重点却越来越模糊，同一件事早上信、晚上疑。听着像好几种说法，其中几条也许出自同一个源头。",
+   "en": "The more information you gather, the blurrier the point becomes; you believe a thing in the morning and doubt it by night. What sounds like several accounts may, in part, come from a single source."
+  },
+  "future": {
+   "zh": "脑子里可能还会吵上几天，今天觉得是这样，明天又被一句话推翻。也许要等某个不相干的时候，洗着碗，或者在等车，那句最简单的说法才自己冒出来。",
+   "en": "It may stay noisy in your head for a few more days, sure of one thing today and talked out of it tomorrow. The simplest way of putting it might turn up at some unrelated moment, while you're washing up or waiting for a bus."
+  },
+  "obstacle": {
+   "zh": "话说得太利，正事就谈不下去了。你想讲的是道理，别人先感到的是那根刺，后面说得再对，也很难有人听进去。",
+   "en": "When words come out too sharp, the real business stalls. You mean to make a point, but people feel the sting first, and after that even your best argument has trouble getting in."
+  },
+  "advice": {
+   "zh": "要说要紧的话之前，先问一句对方现在方不方便听。等人坐定了再开口，你的话也会跟着慢下来，落得准一些。",
+   "en": "Before you say something important, ask whether this is a good time to listen. Once the other person has settled, your own words slow down too, and land closer to where you meant them."
+  },
+  "support": {
+   "zh": "没想明白，就照实说「还没想明白」。这句话挡得住来得太快的结论，也让旁人比较敢把不一样的情况告诉你。",
+   "en": "If you haven't worked it out, say just that. The sentence holds off conclusions that arrive too fast, and makes others a little braver about telling you what doesn't fit."
+  },
+  "hidden": {
+   "zh": "你想就事论事，底下也许还压着一点没说出来的火气。它未必没有来由，只是有它在场，刺眼的那几条会先跳出来，别的要晚一点才看得见。",
+   "en": "You mean to stick to the facts, and there may be some unspoken anger underneath. It could well have its reasons, but while it's in the room the glaring points jump out first, and the others take longer to see."
+  },
+  "conscious": {
+   "zh": "你想把脑子里这团线理顺，先求一条站得住的结论，好让自己歇一歇，不用天天推翻重来。为它你查了不少，也问了不少，还在往里添。",
+   "en": "You want to untangle the knot in your head and reach one conclusion that stands, so you can rest instead of starting over every day. You've looked things up and asked around for its sake, and you're still adding more."
+  },
+  "self": {
+   "zh": "你对自己说的话，可能比对谁说的都重，脑子越乱，越逼自己快点讲清楚。你想要的是一段可以打草稿的时间，说了不算，改口也没人笑。",
+   "en": "The harshest things you say may be the ones you say to yourself, and the more muddled you are, the harder you press for clarity. You'd like some time for rough drafts, when nothing is final and nobody laughs if you revise."
+  },
+  "other": {
+   "zh": "在你听来，对方的话带着刺，有时前后也对不上。你会把其中一句反复想上好几遍，想弄清那是一时说重了，还是真有这个意思，想到后来也没个准。",
+   "en": "To you, this person's words have an edge, and they don't always add up. You turn one sentence over many times, trying to work out whether it came out too strong or was truly meant, and you still can't be sure."
+  },
+  "bond": {
+   "zh": "你们之间近来可能误会偏多，你开口前总要先想想，会不会又被听岔。话一变少，猜的就多了，有些小事也跟着变得郑重。",
+   "en": "There may have been more misunderstandings than usual between you lately, and you stop to wonder if you'll be misheard again. Fewer words mean more guessing, and small matters start to feel weighty."
+  },
+  "environment": {
+   "zh": "你身边说法很多，转述的、猜测的、只听了一半的，混在一起传到你这里。待在这样的地方，很难不被带着走，哪怕你一向自认清醒。",
+   "en": "There are many versions going around you: retold, guessed at, half heard, all reaching you in one bundle. In a place like this it's hard not to be swept along, even if you think of yourself as level-headed."
+  },
+  "hopes": {
+   "zh": "最怕听到的那句话，和最想问清楚的，是同一句。于是你绕着它打转，问了许多旁的问题，就是没有问那一个。",
+   "en": "The sentence you most dread hearing is the same one you most want confirmed. So you circle it, asking all sorts of other questions, everything except that one."
+  },
+  "option": {
+   "zh": "今天听来一个说法，明天又换一个，哪句算数可能得自己分辨。习惯边走边弄明白的人，也许不觉得难受；非得先有准话的话，多半睡不踏实。",
+   "en": "You might hear one version today and another tomorrow, and have to judge for yourself which holds. If you like working things out as you go, it may not bother you; if you need a firm word first, you could sleep badly."
+  },
+  "factor": {
+   "zh": "有多少是你还不知道的，这本身就该算进去。消息的新旧、来源的远近，会让同一个选项看起来很不一样。",
+   "en": "How much you don't yet know deserves to be counted too. How fresh the news is, and how close its source, can make the same option look very different."
+  },
+  "gain": {
+   "zh": "旧的判断站不稳，也许反倒是件好事：问题可以拆开来重新问。说不定换一个问法，答案就从你没看过的那一面露出来了。",
+   "en": "An old judgement that won't stand up might be a good thing after all, since the question can be taken apart and asked again. Put differently, it could show an answer on the side you never looked at."
+  },
+  "cost": {
+   "zh": "这条路上可能要多走几段回头路：按不准的消息定了主意，就得再改一遍，再向人解释一遍。单看每次都不大，加起来也许很占心力。",
+   "en": "This path may mean doubling back a few times: decide on inaccurate news, and you have to redo it and explain it all again. Each round is small on its own, but together they could take a lot out of you."
+  },
+  "common": {
+   "zh": "你们可能都爱把一句话拆开来想，一个「嗯」字也能琢磨出好几种意思。累是累，知道彼此都有这个毛病，有些猜测倒可以拿出来当笑话讲。",
+   "en": "You may both be the kind to take a sentence apart, finding several meanings in a one-word reply. It's tiring, but once you know you share the habit, some of the guesses can be brought out and laughed about."
+  },
+  "conflict": {
+   "zh": "摩擦多半出在谁的判断算数。你们手里的消息不一样多，对同一件事得出的结论也不同；各按各的来，做到一半才发现对不上。",
+   "en": "The friction is mostly over whose judgement counts. You don't have the same information, so you reach different conclusions about the same thing, each go ahead with your own, and find halfway that they don't fit."
+  },
+  "communication": {
+   "zh": "听到刺耳的话，先把你理解的意思复述一遍，请人确认，再作回答。有些火气，是对着一句谁也没说过的话发的。",
+   "en": "When something sounds harsh, repeat back what you understood and ask if that's right before you answer. A fair amount of anger is aimed at sentences nobody actually said."
+  },
+  "body": {
+   "zh": "脑子像开了一天的风扇，断了电还在转，人就又累又清醒。这种累不在腿上，躺着未必能解，手里有点不用想的活，反倒会慢慢停下来。",
+   "en": "Your head is like a fan that's been on all day and keeps turning after the switch is off, so you're tired and wide awake together. Lying down may not cure that; some thoughtless task for the hands may let it slow."
+  },
+  "mind": {
+   "zh": "念头像画里的白羽毛，满天都是，一片也没落到手里。你反复比较的几种说法，有些细节已经记混了，担心也就跟着多起来。",
+   "en": "Your thoughts are like the white feathers in the card, all over the sky with none in your hand. You've compared the versions so often that some details have blurred, and the worries have multiplied."
+  },
+  "spirit": {
+   "zh": "从前你相信道理总能讲通，最近不太肯定了。也许能让你有所寄托的不只是正确，一段没有结论的音乐，一次随便走走，也算数。",
+   "en": "You used to believe that reason could settle anything, and lately you're less sure. Perhaps being right isn't the only thing you can lean on; music without a conclusion or an aimless walk counts too."
+  },
+  "persona": {
+   "zh": "碰上新事情，你有时急着先表态，话走在心意前面，听起来就有点冲。多等一会儿，后面那份关心才露得出来。",
+   "en": "Faced with something new, you're sometimes in a hurry to give your view. The words get ahead of what you mean and can sound a little abrupt; it takes a moment longer for the care behind them to show."
+  },
+  "shadow": {
+   "zh": "别人三两句就听懂了，你还在原地绕，这时候心里也许有点急，也有点不服气。那份不服气，可能比没听懂本身更占地方。",
+   "en": "When others catch on in a sentence or two and you're still going in circles, you might feel flustered and a little put out. That prickle of pride may take up more room than the thing you haven't understood."
+  },
+  "whole": {
+   "zh": "想不通的时候，你会去洗杯子，或者绕远路回家，走着走着，那团云自己就散开一点。你的头脑，也包括这双会散步的脚。",
+   "en": "When you can't think it through, you wash the cups or take the long way home, and somewhere along the road the cloud thins by itself. Your mind includes this pair of feet that knows how to wander."
+  },
+  "origin": {
+   "zh": "底下垫着的，也许是一个默认的前提：听着合理，也就一直没有核对过。它未必是错的，只是你现在想事情，仍然从它那里出发。",
+   "en": "At the base there may be an assumption that sounded reasonable and so was never checked. It isn't necessarily wrong, but it's still the place your thinking sets out from."
+  },
+  "disturbance": {
+   "zh": "可能有一条消息，后来才发现不太准，照着它想好的几件事都得倒回去重看。让人心里不踏实的，往往是不知道还有哪几条也该再查。",
+   "en": "A piece of news may have turned out to be inaccurate, and whatever was planned around it has to be looked at again. What's unsettling, often, is not knowing which other pieces need checking too."
+  },
+  "gravity": {
+   "zh": "几种说法同时拽着你，上午信这个，下午信那个。谁最后跟你谈过，你就往谁那边偏一点，睡一觉起来，又觉得都不太对。",
+   "en": "Several versions pull at you at once; you believe one in the morning and another by afternoon. You lean towards whoever spoke to you last, and after a night's sleep none of them seems quite right."
+  },
+  "resources": {
+   "zh": "「大概」「应该是」这类词，碰上钱就容易出岔子。都以为说好了，一个记的是含运费，一个记的是不含，当时少问的一句，后来得用好几封信去补。",
+   "en": "“Roughly” and “it should be” cause trouble where money is concerned. Everyone thinks it's settled, one counting delivery and the other not, and the question nobody asked takes several letters to put right."
+  },
+  "roots": {
+   "zh": "越是亲近的地方，说话越容易省掉客气，短短几个字也能让人一晚上不痛快。你想要的是那样一张桌子：说错了话的人肯认，饭也还能一起吃。",
+   "en": "The closer the place, the easier it is to skip the courtesies, and a few short words can spoil a whole evening. What you want is a table where someone who says the wrong thing owns up to it, and dinner can still go on."
+  },
+  "joy": {
+   "zh": "创作时你挑剔得太早，句子才写了半行，已经在心里改了三遍。先让它乱着、丑着，玩够了再回头改，乐趣也许就回来了。",
+   "en": "You get critical too early when you make things: half a line written, and you've revised it three times in your head. Let the draft be messy and ugly, play until you've had enough, and trim it later; the fun may come back."
+  },
+  "daily": {
+   "zh": "同一条通知，你读成一个意思，别人读成另一个，活儿做完才发现对不上。差错多半不大，都出在匆忙回复的那几分钟里。",
+   "en": "You read a notice one way, someone else reads it another, and the mismatch shows only when the work is done. The slips are mostly small, and they happen in those few minutes of hurried replies."
+  },
+  "shared": {
+   "zh": "越是亲近，越知道哪句话最能刺到人。要一起走过眼下的变化，也许得先有个约定：争得再凶，有几样东西不拿来当武器。",
+   "en": "The closer you are to someone, the better you know which words would hurt most. To get through this change together, you may need an agreement first: however fierce the argument, certain things aren't used as weapons."
+  },
+  "horizons": {
+   "zh": "想弄懂的东西太大，你从好几头同时读起，哪一头都还没读到底。像走在画中云雾弥漫的山谷里，路也许有好几条，眼下只看得见最近的几步。",
+   "en": "What you want to understand is large, and you've started reading from several ends without reaching the bottom of any. It's like walking in the misty valley of the card: there may be several paths, and only the nearest steps are visible."
+  },
+  "calling": {
+   "zh": "想法一天一个，你很难看清哪一个该当成正事。先别忙着定方向，看看近来哪几样做完以后，你没有后悔花掉那些时间。",
+   "en": "With a fresh idea every day, it's hard to see which one deserves to be your real work. Before fixing a direction, look at what you've finished lately without regretting the hours."
+  },
+  "community": {
+   "zh": "有人问起你往后的打算，你也许一口气能讲出好几个版本，每讲一次都不太一样。留意听的人记住的是哪一个，那里可能有点头绪。",
+   "en": "Asked about the future, you may give several versions in one breath, different each time. Notice which one your listeners remember; there could be a clue in it."
+  }
+ }
+}

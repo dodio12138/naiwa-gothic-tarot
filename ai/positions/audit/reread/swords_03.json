@@ -1,0 +1,152 @@
+[
+ {
+  "at": "up.past",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "曾经也许有过一段不好受的日子，有些话、有些失望，是真的刺到了你。雨大概已经小了，只是走近类似的地方，你还会下意识地去拿伞。",
+  "new_zh": "曾经也许有过一段不好受的日子，有些话、有些失望，是真的刺到了你。雨也许小了一些，也许还没有；走近类似的地方，你还会下意识地去拿伞。",
+  "old_en": "There may have been a hard stretch once, when certain words and disappointments truly hurt you. The rain has probably eased since, but when you come near a similar place you still reach for an umbrella without thinking.",
+  "new_en": "There may have been a hard stretch once, when certain words and disappointments truly hurt you. The rain may have eased a little, or it may not have yet; when you come near a similar place you still reach for an umbrella without thinking.",
+  "why": "刚丧亲或刚分手的人读到「雨大概已经小了」，像是说该缓过来了"
+ },
+ {
+  "at": "up.support",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "手里有把伞，雨照样下，人可以少淋一点。你的那把也许是一个能早走的下午，也许是一个不问缘由、只管陪着的人。",
+  "new_zh": "手里有把伞，雨照样下，人可以少淋一点。你的那把也许是一个什么都没安排的下午，也许是一个不问缘由、只管陪着的人。",
+  "old_en": "An umbrella doesn't stop the rain, but it keeps some of it off you. Yours might be an afternoon you can leave early, or someone who stays close without asking why.",
+  "new_en": "An umbrella doesn't stop the rain, but it keeps some of it off you. Yours might be an afternoon with nothing booked, or someone who stays close without asking why.",
+  "why": "「早走」在丧亲和有轻生念头的人眼里有「早逝、先走」的意思；英文 an afternoon you can leave early 也不通"
+ },
+ {
+  "at": "up.self",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "撑不撑得住，也许每天都不太一样，你只是不想被人催着走出来。道理和笑话都可以先等一等，眼下对你更管用的，也许是一顿热饭，和一个不用回答问题的晚上。",
+  "new_zh": "撑不撑得住，也许每天都不太一样，你只是不想被人催着走出来。道理和笑话都可以先等一等，眼下对你更管用的，也许是一顿热饭，和一个不用对谁笑的晚上。",
+  "old_en": "How well you can bear it may change from day to day; you just don't want to be hurried past it. Reasoning and jokes can wait. What helps you more for now may be a hot meal and an evening without questions.",
+  "new_en": "How well you can bear it may change from day to day; you just don't want to be hurried past it. Reasoning and jokes can wait. What helps you more for now may be a hot meal and an evening when you needn't smile for anyone.",
+  "why": "「不追问、不用回答」在 support、self、roots 连出三次，这里换掉"
+ },
+ {
+  "at": "up.origin",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "一切的底下，大概是真心的在乎。如果先前没有那样看重，后来听到的话、等来的结果，也不会让你疼成这样。",
+  "new_zh": "一切的底下，大概是真心的在乎。后来听到的话、等来的结果会这样疼，是因为它们落在了你很看重的地方。在乎本身没有错。",
+  "old_en": "Beneath all of it, most likely, is the fact that you truly cared. If it hadn't mattered so much to begin with, the words or the outcome that came later wouldn't have hurt like this.",
+  "new_en": "Beneath all of it, most likely, is the fact that you truly cared. The words or the outcome that came later hurt this much because they landed on something that mattered to you. There was nothing wrong with caring.",
+  "why": "被伤害的人会把「没那么看重就不会疼成这样」读成怪自己当初太在乎"
+ },
+ {
+  "at": "up.gravity",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你总被拉回到疼的那一处，像是忍不住翻翻旧消息，或再走一遍从前常走的路。也许你是想从里面找到一句话，找到了，就不用再翻了。",
+  "new_zh": "你总被拉回到疼的那一处，像是忍不住翻翻旧消息，或再走一遍从前常走的路。也许你是想从里面找到一句话，一时找不到也没关系，不用逼自己马上合上它。",
+  "old_en": "You keep being drawn back to the sore spot, as if you couldn't help rereading old messages or walking a street you used to walk. Perhaps you're looking for one sentence in there, and once you had it you wouldn't need to search any more.",
+  "new_en": "You keep being drawn back to the sore spot, as if you couldn't help rereading old messages or walking a street you used to walk. Perhaps you're looking for one sentence in there. If you haven't found it, that's all right; you needn't make yourself close it yet.",
+  "why": "丧亲的人翻的是逝者的消息，「找到了就不用再翻」像在催人停下"
+ },
+ {
+  "at": "up.joy",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "眼下要你高兴有点勉强，那就先不勉强。难过也可以是素材：写几行不给人看的字，唱一首慢歌，画一个下雨天。",
+  "new_zh": "眼下要你高兴有点勉强，那就先不勉强。难过也可以是素材：画一朵雨里的黑玫瑰，墨用得浓一点，画坏了也算数。",
+  "old_en": "Being cheerful would be forced at the moment, so don't force it. Sadness can be material as well: write a few lines nobody needs to read, sing something slow, paint a rainy day.",
+  "new_en": "Being cheerful would be forced at the moment, so don't force it. Sadness can be material as well: paint a black rose in the rain, go heavy on the ink, and let it count even if it turns out badly.",
+  "why": "补牌面的黑玫瑰和雨；顺带去掉「写几行不给人看的字」（可能联想到遗书），也拆开反复出现的「歌」"
+ },
+ {
+  "at": "up.daily",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "工作里听到的一句否定，可能还留在你心上，再打开那份文件都要先吸一口气。先做些不费心的活也行：归类，回信，擦桌子，让手动起来。",
+  "new_zh": "手边的事这阵子也许做得慢，一封信要看两遍。照雨天的走法来就好：步子小一点，挑干的地方落脚。归类、擦桌子这些不费心的，先做着。",
+  "old_en": "A “no” you heard at work may still be sitting with you, so that you take a breath before opening that file again. Undemanding jobs are fine for now: sorting, replying, wiping the desk, keeping your hands moving.",
+  "new_en": "The things on your hands may be going slowly, and a letter takes two readings. Go about it as you'd walk in the rain: smaller steps, one dry patch at a time. Sorting papers or wiping the table, the undemanding jobs, can come first.",
+  "why": "environment、daily、calling 三段都在讲被否定，也默认了有工作；换成雨天的画面"
+ },
+ {
+  "at": "up.community",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "这段时间你可能不太想见人，热闹的场合反而让你觉得孤单。不必勉强自己合群，去一个有人在、又不用说话的地方坐坐，也许正合适。",
+  "new_zh": "这段时间你可能不太想见人，热闹的场合反而让你觉得孤单。不必勉强自己合群，挑个靠窗的位子，旁边有人说话，外面下着雨，你不用开口，也许正合适。",
+  "old_en": "You may not feel much like seeing people these days, and lively places can make you lonelier. You needn't force yourself to join in; sitting somewhere with others around and no need to talk may be about right.",
+  "new_en": "You may not feel much like seeing people these days, and lively places can make you lonelier. You needn't force yourself to join in; a seat by the window, other people talking nearby and rain outside, with nothing you have to say, may be about right.",
+  "why": "补具体场景和雨"
+ },
+ {
+  "at": "rev.bond",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "伤人的话像是隔了一阵了，你们开始能正常说话，偶尔也开玩笑。也许还有一处碰不得，在你看来，两个人走到附近都会放轻脚步。",
+  "new_zh": "伤人的话像是隔了一阵了，你们说话慢慢平常起来，偶尔也开玩笑。也许还有一处碰不得；在你看来，气氛好了，那一处也照样算数。",
+  "old_en": "The hurtful words seem to be some way behind you, and you two can talk normally and even joke now and then. One spot may still be tender, and as you sense it, you both tread softly when you get near.",
+  "new_en": "The hurtful words seem to be some way behind you, and talk between you is slowly becoming ordinary, with a joke now and then. One spot may still be tender, and as you see it, a better mood doesn't make that spot count for less.",
+  "why": "被伴侣伤害的人正处在和好期时，原文像说小心绕开就行，把提心吊胆写成了默契"
+ },
+ {
+  "at": "rev.option",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "疼的地方还在，只是可能不再天天去碰。你也许又肯听那几首歌，走那条路了；没说完的话先放着，要不要说完，可以晚些再想。",
+  "new_zh": "疼的地方还在，只是可能不再天天去碰。收起来的那件外套，你也许又肯拿出来穿了；没说完的话先放着，要不要说完，可以晚些再想。",
+  "old_en": "The sore place would still be there, though you may not press on it every day. You might be able to hear those songs again or walk that road; whatever was left unsaid can wait until you feel like deciding.",
+  "new_en": "The sore place would still be there, though you may not press on it every day. You might take out a coat you'd put away and wear it again; whatever was left unsaid can wait until you feel like deciding.",
+  "why": "「歌」全牌出现六次，「从前那条路」出现三次，这里拆开"
+ },
+ {
+  "at": "rev.gain",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你可能会找回一些力气，愿意再信一次、再试一次，动作也许比从前小，步子比从前稳。遇到别人难过，你或许也知道怎么在旁边坐一会儿。",
+  "new_zh": "你可能会找回一些力气，又对什么东西上起心来，动作也许比从前小，手比从前稳。遇到别人难过，你或许也知道怎么在旁边坐一会儿。",
+  "old_en": "You might get some strength back and be ready to trust or to try again, with smaller moves and a steadier step. When someone else is sad, you may also know how to sit beside them for a while.",
+  "new_en": "You might get some strength back and find yourself caring about something again, with smaller movements and a steadier hand. When someone else is sad, you may also know how to sit beside them for a while.",
+  "why": "「再试一次 / try again」是流产和求子的人最怕听的话；「再信一次」会被受过伤害的人读成再给对方一次机会"
+ },
+ {
+  "at": "rev.gravity",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你被两头牵着：一头是眼前要过的日子，一头是回头再看一眼的心思。近来前一头的力气也许大了些，不过想回头的时候，照样可以停下来看一会儿。",
+  "new_zh": "你被两头牵着：一头是眼前要过的日子，一头是回头再看一眼的心思。近来前一头的力气也许大了些，不过想回头的时候照样可以回头，那不算走错了方向。",
+  "old_en": "You're tugged from two ends: the days in front of you, and the wish to look back once more. Lately the first may have grown a bit stronger, though whenever you want to look back, you can still stop and do so for a while.",
+  "new_en": "You're tugged from two ends: the days in front of you, and the wish to look back once more. Lately the first may have grown a bit stronger, though you can still look back whenever you want to, and it doesn't count as going the wrong way.",
+  "why": "「停下来看一会儿」在 future、mind、gravity 出现三次"
+ },
+ {
+  "at": "rev.joy",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "搁了很久的笔，一直不敢听的歌，可以试着再碰一碰了。刚开始也许生疏，也有点心酸，玩着玩着，说不定能有一会儿只顾着手上的事。",
+  "new_zh": "搁了很久的笔，一直收在盒子里的琴，可以试着再碰一碰了。刚开始也许生疏，也有点心酸，玩着玩着，说不定能有一会儿只顾着手上的事。",
+  "old_en": "A pen you put aside long ago, a song you haven't dared play: you could try them again. It may feel rusty and a little sad at first, and partway through you might have a while of thinking only about what's in your hands.",
+  "new_en": "A pen you put aside long ago, an instrument still in its case: you could try them again. It may feel rusty and a little sad at first, and partway through you might have a while of thinking only about what's in your hands.",
+  "why": "「歌」出现太多次，这里换掉"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "难受的时候，人往往只看得见眼前几步。近来你也许又愿意抬头望一望远处了，像望着画里雨中的那座拱桥；想去看什么、学什么，先记下一两样就好。",
+  "new_zh": "难受的时候，人往往只看得见眼前几步。近来你也许又愿意望一望远处了，像雨小下来，先看清街边的树，再看清后面的山；想去看什么、学什么，先记下一两样就好。",
+  "old_en": "When you're hurting, you often see only the next few steps. Lately you may feel like looking further off again, as if towards the arched bridge in the rain; for now it's enough to note down one or two things you'd like to see or learn.",
+  "new_en": "When you're hurting, you often see only the next few steps. Lately you may feel like looking further off, as when the rain thins and first the street trees come clear, then the hills behind. For now, just note down one or two things you'd like to see or learn.",
+  "why": "有轻生念头的人在难受时被引着去望雨里的一座高桥"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你又愿意把东西拿出来给人看了，先给一两个信得过的，再给更多人。步子比从前小，不过这一回，步幅是你自己定的。",
+  "new_zh": "你又愿意把东西拿出来给人看了，先给一两个信得过的，再给更多人。画里那颗心，裂纹就露在外面；你做的东西里留着一点疼过的痕迹，也不减分量。",
+  "old_en": "You're willing to show your work again, first to one or two people you trust, then to more. The steps are smaller than they used to be, though this time you're the one who sets their length.",
+  "new_en": "You're willing to show your work again, first to one or two people you trust, then to more. The heart in the card has its cracks in plain view, and a trace of what hurt needn't make your work worth any less.",
+  "why": "「步子比从前小」和 gain 重复；补牌面的心"
+ }
+]

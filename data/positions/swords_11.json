@@ -1,0 +1,311 @@
+{
+ "card": "swords_11",
+ "up": {
+  "message": {
+   "zh": "也许有个细节让你心里打过问号，只是还没来得及细想。留意这类小小的不对劲，线索常常就藏在「好像哪里没说全」的地方。",
+   "en": "Some detail may have put a question mark in your mind that you haven't had time to look at. Notice these small things that don't quite add up; the clue is often where the story seems to have been left incomplete."
+  },
+  "past": {
+   "zh": "你也许有过一段什么都留心的日子，谁的语气变了，哪里少了一样东西，心里都记着。记得多了也累，有些后来派上了用场，有些不过是风吹草动。",
+   "en": "You may have had a time of noticing everything, whose tone had changed, what had gone missing from where. Keeping track of it all was tiring; some of it proved useful later, and some was only wind in the grass."
+  },
+  "present": {
+   "zh": "你正处在收集消息的阶段，知道一些，还没拼成全貌。近处的几件事看得清楚，远一点的还隔着一层，眼下只能看到哪里算哪里。",
+   "en": "You're gathering information: you know some of it, and the full picture hasn't come together. What's close is clear, what's farther off is still behind a haze, and for now you can only go by what you're able to see."
+  },
+  "future": {
+   "zh": "接下来可能会有新的消息到来，或者冒出一个值得学的题目。你若站稳了继续看，眼前模糊的地方也许会一块块清楚起来，像云缝里露出的蓝天。",
+   "en": "News may arrive, or a subject worth learning may turn up. If you hold your ground and keep looking, the blurry parts could clear one patch at a time, like the bits of blue showing between the clouds."
+  },
+  "obstacle": {
+   "zh": "问题很多，愿意正面回答的人很少。你打听到的都是半句，拼起来差着最关键的一块，再往下问，对方就开始看表了。",
+   "en": "You have plenty of questions and few people willing to answer them straight. What you've gathered is all half sentences with the key piece missing, and if you press further, they start looking at their watches."
+  },
+  "advice": {
+   "zh": "拿一个你最近深信不疑的说法，去找一个反面的例子，只找一个就够。找到了，说法会更准；找不到，你也信得更踏实。",
+   "en": "Take something you've been quite sure of lately and look for one example against it; one is enough. If you find it, your idea gets sharper. If you don't, you can hold it with an easier mind."
+  },
+  "support": {
+   "zh": "风大的地方视野也好，远处有什么动静，你这里看得见。再加上一肚子的「为什么」，列成单子，挨个去敲门就行。",
+   "en": "Windy places have good views, and you can see from here when something stirs in the distance. Add a head full of whys, put them on a list, and you can go knocking on doors one by one."
+  },
+  "hidden": {
+   "zh": "你打听来的消息，也许都带着讲述人的口气，有人心急，有人只看见了一半。你收下的是内容，口气可能也一起收了进来。",
+   "en": "The news you collect may carry the tone of whoever told it, one person in a hurry, another who saw only half. You take in the content, and the tone could be coming along with it."
+  },
+  "conscious": {
+   "zh": "你想把这件事的门道摸清楚，正在打听该问谁、从哪本书看起。没核实过的说法先记在一边，你不急着表态。",
+   "en": "You want to learn how this works from the inside, and you're finding out whom to ask and which book to start with. Claims you haven't checked go in a side note, and you're in no hurry to take a position."
+  },
+  "self": {
+   "zh": "在自己眼里，你还是个正在学的人，对没把握的事不愿装懂。一句「以后你就知道了」最让你不服气，你想被当成听得懂的人来对待。",
+   "en": "You see yourself as someone still learning, and you'd rather not fake what you aren't sure of. Nothing rankles like “you'll understand one day”; you want to be treated as a person who can follow the answer."
+  },
+  "other": {
+   "zh": "你看到的对方机灵、好问，话接得快，眼神总在打量。留给你的印象是，这个人聊得很起劲，也保留着几分观察的距离。",
+   "en": "You see someone bright and full of questions, quick to reply, always sizing things up. Your impression is of a person who talks with real enthusiasm and still keeps an observer's distance."
+  },
+  "bond": {
+   "zh": "你们之间有一股想多了解对方的好奇，话题一个带出一个。在你听来，玩笑里偶尔夹着一句认真的试探，彼此还在掂量能说到多深。",
+   "en": "There's real curiosity between you, one topic leading to the next. To your ear, a joke now and then carries a serious question, and you're still sounding each other out on how deep the talk can go."
+  },
+  "environment": {
+   "zh": "身边消息很多，议论也容易一边倒，像山坡上被风吹向同一侧的长草。你听得到不少东西，是真是假，还要自己再过一遍。",
+   "en": "There's a lot of news around you, and opinion tends to lean all one way, like the long grass flattened on that hillside. You hear plenty; whether it's true is something you still have to check yourself."
+  },
+  "hopes": {
+   "zh": "你想当那个最先看明白的人。让你心里发毛的是风向变得太快，刚记下的转头就不作数，你怕自己守了半天，守的是上一阵风。",
+   "en": "You'd like to be the first to understand what's going on. What unsettles you is how fast the wind shifts, so that what you've just noted no longer holds, and you may have been watching for a wind that's already gone."
+  },
+  "option": {
+   "zh": "街名要现查，规矩要现问，没见过的东西可能一天能碰上好几样。你多半累得快，躺下了却还有话想讲。",
+   "en": "Street names to look up, rules to ask about, and perhaps several things a day you've never seen before. You may tire quickly, and still have something to tell someone after you've lain down."
+  },
+  "factor": {
+   "zh": "大家都绕着走的那个问题，不妨先认出来。它未必藏着什么大事，只是这一处空着，别的条件就都只有个大概。",
+   "en": "See if you can spot the question everyone walks around. There may be nothing much behind it, but while that spot stays blank, all your other conditions are only approximate."
+  },
+  "gain": {
+   "zh": "风声刚起，你也许已经换好了站的位置。早知道半步，就可能从容一点；一路问下来，本来沉闷的事说不定也有几样变得有意思。",
+   "en": "The wind may have barely picked up and you're already standing somewhere better. Half a step's warning could make things less of a scramble, and with all that asking, a few dull matters might even turn interesting."
+  },
+  "cost": {
+   "zh": "你指出漏洞的时候，旁边的人未必都乐意听，桌上可能会冷那么一小会儿。几次下来，有人讲到兴头上，也许会先看你一眼。",
+   "en": "When you point out a gap, not everyone nearby may be glad to hear it, and the table might go cold for a moment. After a few times, someone in full flow could glance at you before going on."
+  },
+  "common": {
+   "zh": "看到有意思的东西就转给彼此，也许是你们之间很自然的往来。在你看来，两个人都有耐心，听对方把一件冷门的事从头讲起。",
+   "en": "Passing on whatever you find interesting may be second nature between you. As you see it, you both have the patience to let the other explain some obscure subject from the very beginning."
+  },
+  "conflict": {
+   "zh": "一个想把事情问清楚，一个听着像在被盘问。答到第三个，话就短了，话一短，想问的反倒更多，两个人都有点不舒服，又说不出哪里不对。",
+   "en": "One of you wants to get things clear, and to the other it sounds like an interrogation. By the third question the answers get shorter, which only leaves more to ask. You're both a little uncomfortable, and it's hard to say why."
+  },
+  "communication": {
+   "zh": "多问能展开讲的问题，少问只能答「是」或「不是」的。答案出乎意料，先别急着挑错，顺着再问一层，有意思的东西常藏在第二个问题后面。",
+   "en": "Ask questions that leave room for a story, and fewer that allow only yes or no. If the answer surprises you, don't start looking for mistakes; go one layer further, since the interesting part often sits behind the second question."
+  },
+  "body": {
+   "zh": "你的感官最近很灵，楼道里一点声响都听得见，屋里换了种气味也闻得出。灵是灵，只是难得有彻底放松的时候，像一台一直没关的收音机。",
+   "en": "Your senses are sharp lately; you catch every small sound in the hallway and any new smell in the room. The price of it is that you rarely unwind completely, like a radio nobody has switched off."
+  },
+  "mind": {
+   "zh": "你脑子里的句子多半以「为什么」开头，问完这个又牵出那个，听人说话时也在找没讲通的地方。新念头来去都快，像画里飞过的那几只灰鸟。",
+   "en": "Most sentences in your head begin with “why,” and one question pulls out the next; even while listening you're looking for the part that doesn't add up. New ideas come and go quickly, like the grey birds flying past in the card."
+  },
+  "spirit": {
+   "zh": "你在意的是真实，宁可要一个不完整却诚实的答案，也不要漂亮的空话。碰上肯痛快说一句「不知道」的人，你会从心里生出敬意。",
+   "en": "What you care about is what's true, and you'd take an honest, incomplete answer over a beautiful empty one. Someone who will plainly say “I don't know” earns your real respect."
+  },
+  "persona": {
+   "zh": "见面头五分钟，你能问出十个问题，像在面试对方。等人家反过来问你，你倒握紧了剑柄，笑着说自己没什么好讲的。",
+   "en": "In the first five minutes you can ask ten questions, as though it were an interview. When they start asking you, your hand tightens on the hilt and you say, smiling, that there's not much to tell."
+  },
+  "shadow": {
+   "zh": "别人说「随便问问」，你也许一个字都不信，因为你自己每次说随便问问，都不随便。话说得越轻，你的耳朵竖得越直。",
+   "en": "When people say they're “just asking”, you may not believe a word, because whenever you say it, you never are. The more lightly a thing is said, the more closely you listen."
+  },
+  "whole": {
+   "zh": "你问过的问题连起来，大概就是一张你的画像：爱追根，怕被糊弄，也真心想知道别人怎么过日子。答案换了几轮，问法一直是你的。",
+   "en": "String together the questions you've asked and you'd have a portrait: loves getting to the root, hates being fobbed off, honestly curious how others live. The answers keep changing; the way of asking stays yours."
+  },
+  "origin": {
+   "zh": "事情可能起于一个简单的疑问，你只是想知道怎么回事。那时你也许还站在外围，先看别人怎么做，没急着开口。",
+   "en": "It may have started from a simple question; you only wanted to know what was going on. Perhaps you were still at the edge then, watching how others did things and in no hurry to speak."
+  },
+  "disturbance": {
+   "zh": "可能是读到一篇东西，和你一向的看法正相反，写得还很有道理。你本来只想挑它的错，挑到后来，自己这边也被问住了两处。",
+   "en": "Perhaps you read a piece that said the opposite of what you'd always thought, and said it rather well. You only meant to pick holes in it, and by the end there were two questions on your own side you couldn't answer."
+  },
+  "gravity": {
+   "zh": "「到底是怎么回事」这个念头，一路牵着你走。越是有人说别问了，你越想往前凑近一步，看看后面还有什么。",
+   "en": "The thought “what's really going on here” leads you along. The more people tell you to drop it, the more you want to step closer and see what else is behind it."
+  },
+  "resources": {
+   "zh": "你最舍得花钱的，多半是书、课程和趁手的工具。真正值钱的是你会找答案的本事，它不占地方，也不会过时。",
+   "en": "The things you spend on most gladly are probably books, courses and good tools. What's truly valuable is your knack for finding answers, which takes up no space and doesn't go out of date."
+  },
+  "roots": {
+   "zh": "让你安下心来的地方，也许不必多安静，只要进门以后不用再竖着耳朵。外面风再大，里面的声音你都认得，用不着去分辨。",
+   "en": "The place that settles you may not need to be quiet, only somewhere you can stop straining your ears once you're in the door. However hard the wind blows outside, you know every sound within and needn't work out what it is."
+  },
+  "joy": {
+   "zh": "解开一个谜题，和聊得来的人斗嘴，偷偷学会一门冷门手艺，都能让你两眼发亮。不用急着想它有什么用，好玩这一条理由就够了。",
+   "en": "A riddle solved, a battle of wits with someone you click with, an obscure craft picked up in secret: these make your eyes shine. Don't hurry to ask what it's good for; being fun is reason enough."
+  },
+  "daily": {
+   "zh": "超市的小票你也要对一遍，数字对不上就坐不住，非得找出差在哪一行。有人嫌你较真，可真要查点什么，又往往先来问你。",
+   "en": "You check even the supermarket receipt, and when the figures don't match you can't sit still until you've found the line that's off. Some find that fussy, yet when something needs looking up they tend to ask you first."
+  },
+  "shared": {
+   "zh": "和人共有的东西，你习惯先看清边界在哪里：哪些一起用，哪些要先说一声。靠得近了，那道防备也许可以松一点，让人看见你也有拿不准的时候。",
+   "en": "With anything you share, you like to see first where the lines are: what's used together, what needs a word beforehand. As you get closer, that guard could come down a little and let someone see that you're unsure at times too."
+  },
+  "horizons": {
+   "zh": "远方对你像一道还没解的题。峭壁顶上的旧拱门、没听过的语言、陌生城市的地铁图，都让你想凑过去看个究竟。",
+   "en": "Faraway places are unsolved puzzles to you. An old stone arch, a language you've never heard, the metro map of a strange city: they all make you want to go up and take a proper look."
+  },
+  "calling": {
+   "zh": "问得细，记得准，没弄懂就不点头，这些习惯也许已经在替你攒名声了。不管做了多久，先让人记住你查得仔细，别的可以从这里长出来。",
+   "en": "You ask detailed questions, remember accurately, and don't nod until you've understood; these habits may already be earning you a name. However long you've been at it, let people remember how carefully you check, and the rest can grow from there."
+  },
+  "community": {
+   "zh": "几个人聚到一起时，带来新消息、抛出新话题的，也许常常是你。你期待的可能是这样一群人：争论时很认真，争完还一起去吃饭。",
+   "en": "When a few people get together, you may often be the one who brings the news and tosses out a new topic. What you hope for could be a group that argues in earnest and then goes off to dinner together."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些话你说得又快又准，只是准得有点疼。同样的意思，换成讲给你最喜欢的人听，会是什么说法，两句放在一起比一比，差别也许不小。",
+   "en": "Some of what you say is quick and accurate, accurate enough to sting. Imagine how you'd put the same point to the person you like best, and set the two versions side by side; the difference may be bigger than you'd think."
+  },
+  "past": {
+   "zh": "有段时间，话跑在了事实前面，传来传去走了样。它留下的影响，也许是你听见「据说」两个字，就多了一层戒心。",
+   "en": "For a while, talk ran ahead of the facts and changed shape as it went around. What it left behind may be the wariness you feel now whenever a sentence begins with “apparently.”"
+  },
+  "present": {
+   "zh": "想法很多，落地的很少，你正卡在说和做之间。计划跟好几个人讲过了，讲完像是已经做了一半，其实还停在原处。",
+   "en": "Plenty of ideas, few of them on the ground: you're stuck between saying and doing. You've told several people the plan, and telling it felt like half the work, though nothing has moved yet."
+  },
+  "future": {
+   "zh": "讲过的计划，可能会有人来问进度，朋友随口一句「后来怎么样了」，也许让你有点窘。那点窘说不定有用，它分得清哪个计划你还真想做。",
+   "en": "Someone may ask how that plan of yours is going, and a casual question like that might leave you a little embarrassed. The embarrassment could be useful, since it tends to know which of your plans you still mean."
+  },
+  "obstacle": {
+   "zh": "消息太杂，你一时分不出该听谁的。刚信了这个说法，又被另一个推翻，每换一次都要从头想起，主意就迟迟定不下来。",
+   "en": "There are too many conflicting reports, and you can't tell whom to listen to. You believe one version until another overturns it, and since each switch means starting over, you never quite make up your mind."
+  },
+  "advice": {
+   "zh": "想把某句话转出去之前，先找到它的出处。找不到，就让它停在你这里，这一次不说也没有损失。",
+   "en": "Before you pass something on, find out where it came from. If you can't, let it stop with you; nothing is lost by staying quiet this once."
+  },
+  "support": {
+   "zh": "草稿箱是个好地方。带刺的那一版先存在里头，过一个钟头再打开，你自己就听得出哪个字扎人，改掉它用不了一分钟。",
+   "en": "The drafts folder is a good place. Leave the barbed version there for an hour, and when you open it again you can hear which word stings; changing it takes less than a minute."
+  },
+  "hidden": {
+   "zh": "那些脱口而出的俏皮话，底下也许压着一点不服气。你可能没有发现，自己挖苦得最起劲的，正是有些羡慕的。",
+   "en": "Under the quips that slip out so easily there may be a little resentment. Perhaps you haven't noticed that what you mock with the most relish is something you rather envy."
+  },
+  "conscious": {
+   "zh": "你想找个人把话说痛快，憋着的几句已经在舌尖上打转。也想动手做点什么，别让人觉得你只会讲，还没定的是先做哪一件。",
+   "en": "You want to say your piece to someone; a few held-back lines are already on the tip of your tongue. You'd also like to get something done, so people don't think you only talk, and what's undecided is which thing to do first."
+  },
+  "self": {
+   "zh": "你有满肚子话，又怕说出来显得外行，于是用玩笑带过。大家笑了，你却有点落空，因为想说的那句还留在肚子里，等着有人往下问。",
+   "en": "You have so much to say, and you're afraid of sounding like an amateur, so you turn it into a joke. People laugh and you feel a little let down, because the thing you meant is still inside, waiting for someone to ask on."
+  },
+  "other": {
+   "zh": "在你眼里，对方消息灵通，谁的事都知道一点，讲起来也俏皮。你跟着笑，笑完又有点不放心，不知道自己的事会不会也这样到了别人耳朵里。",
+   "en": "In your eyes, this person is well informed, knows a little about everybody and tells it wittily. You laugh along, and afterwards feel slightly uneasy, not knowing whether your own affairs reach other ears the same way."
+  },
+  "bond": {
+   "zh": "在你听来，有些话像是绕了一圈才到你这里，语气已经变了。你们之间靠猜的时候也许多了些，当面问一句的时候少了些。",
+   "en": "To your ear, some things seem to have gone a long way round before reaching you, and the tone has changed. There may be more guessing between you these days, and less simply asking face to face."
+  },
+  "environment": {
+   "zh": "周围议论多，准话少，有人爱打听，也有人爱添油加醋。待在这样的地方，你随口说的一句，也可能被带去别处。",
+   "en": "There's much talk around you and little that's certain; some people pry and some embroider. In a place like this, even your passing remark might be carried somewhere else."
+  },
+  "hopes": {
+   "zh": "你想知道自己不在场的时候，别人怎么提起你。打听来的话，你又挑着信：好听的当是客套，难听的倒记得一字不差。",
+   "en": "You want to know how people talk about you when you're not there. What you do find out, you believe selectively: the kind remarks must be politeness, while the unkind ones you remember word for word."
+  },
+  "option": {
+   "zh": "群里消息可能一条接一条，各有各的说法。看完，比较完，再转述一遍，大半天也许就过去了，那件正事还停在标题那一行。",
+   "en": "Messages may keep arriving in the group chat, each with its own version. Reading, comparing and passing them on might take up most of the day, with the real work still at the title line."
+  },
+  "factor": {
+   "zh": "算一算这件事在嘴上说了多久，真正动手又有过几次。两个数差得远，也不代表它不值得，只说明你对它的了解大多还在想象里。",
+   "en": "Work out how long you've been talking about this and how many times you've actually tried it. A wide gap between the two doesn't make it worthless; it only means that most of what you know about it is still imagined."
+  },
+  "gain": {
+   "zh": "谁在陈述，谁在加戏，听多了，你也许一耳朵就能分开。说不定连自己的话也会改口：少一个形容词，准一分，伤人也少一分。",
+   "en": "Who is reporting and who is adding drama: after enough listening you might tell them apart at once. Your own speech could change as well, one adjective fewer, a little more accurate and a little less cutting."
+  },
+  "cost": {
+   "zh": "一句太快的话，可能要用三句来收拾：先解释，再澄清，最后道歉。传出去的那半句，你也许一直不知道它走到了哪里。",
+   "en": "One hasty sentence may take three to clear up: first explain, then clarify, then apologise. As for the half that got passed along, you might never know how far it went."
+  },
+  "common": {
+   "zh": "你们也许有个共同的小毛病：凑到一起就爱聊别人。热闹归热闹，轮到自己的事，在你看来，两个人都会绕开。",
+   "en": "You may share a small failing: whenever you get together, you talk about other people. It's lively enough, but when it comes to your own affairs, it seems to you that you both find a way around them."
+  },
+  "conflict": {
+   "zh": "争到后来，吵的已经是措辞了。「你刚才那是什么意思」一出口，原本的问题就被丢在一边，两个人只顾着挑对方的字眼。",
+   "en": "By the end you're fighting over wording. Once someone says “what was that supposed to mean,” the original problem is set aside, and you both get busy picking at each other's phrases."
+  },
+  "communication": {
+   "zh": "开口之前先想一想，这句话是要说明一件事，还是只想出口气。若是后者，可以先放着；别人说得冲时，也先听内容，再计较口气。",
+   "en": "Before you speak, consider whether the remark is meant to explain something or only to let off steam. If it's the latter, it can wait. And when someone else is sharp, hear the content before you mind the tone."
+  },
+  "body": {
+   "zh": "坐着想了一天，脑子跑出去很远，腿一步也没走，人却累得很。这种累，有时起来走几步会松一点；身上要是没力气，先躺着也行，不用硬撑。",
+   "en": "You've sat thinking all day, your mind covering miles and your legs not a step, and you're worn out. A few steps can sometimes loosen this kind of tiredness; if you haven't the strength, lying down is fine too, with no need to push."
+  },
+  "mind": {
+   "zh": "脑子里像有一扇总关不上的窗，谁发了什么，谁又做成了什么，都要探头看一眼。看完难免拿来和自己比，比来比去，倒忘了手边想到哪里。",
+   "en": "There's a window in your mind that won't stay shut: what someone posted, what someone else pulled off, you lean out to look every time. Then you compare it with yourself, and after enough comparing you've lost your own train of thought."
+  },
+  "spirit": {
+   "zh": "看过太多说法，反而不知道该信什么了。什么都能挑出毛病的时候，一件能让你安静相信的小事，就显得格外珍贵。",
+   "en": "After so many versions, you're no longer sure what to believe. When you can find fault with anything, one small thing you can quietly trust becomes especially precious."
+  },
+  "persona": {
+   "zh": "你跟人打招呼，常常先扎一下：一句玩笑，一声挑刺。没被扎跑的那几个，后来才发现，他们随口提过的事你都记着。",
+   "en": "Your hello often comes with a small jab: a joke, a bit of nit-picking. The few who aren't put off find out later that you remember every little thing they happened to mention."
+  },
+  "shadow": {
+   "zh": "有几件事你可能是听来的，转述时却像亲眼见过。讲到一半，自己也觉得细节太圆了，又不好停，只好把声音压低一点。",
+   "en": "You may have heard some of it second-hand and told it as if you were there. Halfway through, even you notice the details are too neat, but you can't stop now, so you lower your voice."
+  },
+  "whole": {
+   "zh": "你说话带刺，可扎的多半是空话和架子，很少对着真难过的人。这样挑着扎，本身就有点心软，只是要认识你久一些才看得出来。",
+   "en": "Your words have thorns, but they mostly go into hot air and pomposity, and seldom into anyone who's truly sad. Choosing your targets like that is a kind of softness, though it takes people a while to see it."
+  },
+  "origin": {
+   "zh": "最初推动这件事的，可能是一句没想太多的话，说的时候只图痛快，或者图个热闹。底子里有嘴快的部分，也有当时真心的好奇。",
+   "en": "What first set this going may have been something said without much thought, for the satisfaction of it or just to liven things up. There was a quick tongue at the bottom of it, and some honest curiosity too."
+  },
+  "disturbance": {
+   "zh": "也许是一个说了很久的计划忽然被人当真，问你什么时候开始。话到了跟前，原先那种说说就好的轻松，一下子不够用了。",
+   "en": "Perhaps a plan you'd talked about for ages was suddenly taken seriously, and someone asked when you'd begin. With the question right in front of you, the ease of just talking about it was no longer enough."
+  },
+  "gravity": {
+   "zh": "牵着你的是那些还没有回音的问题，像空中飘着的白羽毛，总差一点才够得着。你一次次伸手，手边的事就一次次放下。",
+   "en": "What pulls you is the questions that haven't been answered, like the white feathers in the air, always slightly out of reach. Each time you stretch out a hand for them, you put down what you were doing."
+  },
+  "resources": {
+   "zh": "听来的便宜未必便宜。谁说哪家划算、哪里要涨，你也许跟着跑过几回，多花的钱是一笔，被消息赶来赶去的工夫又是一笔。",
+   "en": "A bargain you hear about isn't always a bargain. This shop is cheaper, that price is going up, and you may have gone chasing it a few times. The extra money is one cost; the hours spent running after tips are another."
+  },
+  "roots": {
+   "zh": "越是熟悉的人，玩笑越容易没了分寸。一个能让人安心的家，总有一两件事，大家都同意不拿来取笑。",
+   "en": "The better we know people, the more easily our jokes go too far. In a home where everyone can relax, there are always one or two things that all agree not to make fun of."
+  },
+  "joy": {
+   "zh": "你也许看了很多别人玩的样子：攻略、评测、完成品的照片。换自己来一次，哪怕手忙脚乱，好玩的那部分要动了手才碰得到。",
+   "en": "You may have watched a great deal of other people's fun: guides, reviews, photos of the finished thing. Have a go yourself, however clumsy, because the enjoyable part is only within reach once your hands are on it."
+  },
+  "daily": {
+   "zh": "谁和谁不对付，哪件事又要变卦，你常常最先听说，自己要办的那件却还没起头。消息进来得很快，落到手上的不多。",
+   "en": "Who has fallen out with whom, which plan is about to change: you're often the first to hear, while the thing you meant to do yourself hasn't been started. News comes in fast, and not much of it reaches your hands."
+  },
+  "shared": {
+   "zh": "别人托付给你的秘密，也是共有的东西。话传出去一次，亲近就薄一层；想让关系走得更深，先从守住一件小事开始。",
+   "en": "A secret someone trusted you with is shared property too. Each time it's passed on, the closeness wears a little thinner; going deeper with someone starts with keeping one small thing safe."
+  },
+  "horizons": {
+   "zh": "你谈起远方和学问很热闹，有些也许只是听来的。亲自去看过一处，或者从头读完一本，再开口时话可能少些，也稳些。",
+   "en": "You talk about faraway places and big ideas with great spirit, though some of it may be hearsay. After visiting one place yourself, or reading one book right through, you might say less and stand more firmly behind it."
+  },
+  "calling": {
+   "zh": "关于想做的事，你的想法也许比成品多。先挑一个小的做完，放到别人看得见的地方，再谈起它的时候，话也更有着落。",
+   "en": "When it comes to the work you want to do, you may have more ideas than finished pieces. Complete one small thing and put it where others can see it, and the next time you talk about it, your words have something to stand on."
+  },
+  "community": {
+   "zh": "你也许盼着有这么一群人，见了面能聊点正事，也能安心地说一句「不懂」。闲话能让人很快热络起来，要待得久，还得有别的东西撑着。",
+   "en": "You may be hoping for a group where you can talk about things that matter and feel safe saying “I don't get it.” Gossip warms people up quickly, but staying together for long takes something more."
+  }
+ }
+}

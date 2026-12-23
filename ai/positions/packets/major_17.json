@@ -1,0 +1,89 @@
+{
+ "id": "major_17",
+ "name": {
+  "zh": "星星",
+  "en": "THE STAR"
+ },
+ "keywords": {
+  "zh": [
+   "希望",
+   "疗愈",
+   "灵感"
+  ],
+  "en": [
+   "Hope",
+   "Healing",
+   "Inspiration"
+  ]
+ },
+ "upright": {
+  "zh": "风暴之后，星光降临。保持希望，你正在被疗愈。",
+  "en": "After the storm, starlight descends. Keep hope — you are healing."
+ },
+ "reversed": {
+  "zh": "失去信心或灵感枯竭。星星还在，只是被云遮住了。",
+  "en": "Lost faith or dried-up inspiration. The stars are still there, only behind the clouds."
+ },
+ "advice": {
+  "upright": {
+   "zh": "抬头看看，有一颗星是为你亮的。",
+   "en": "Look up — one of those stars is shining for you."
+  },
+  "reversed": {
+   "zh": "云会散的，星星一直都在。",
+   "en": "The clouds will clear; the stars never left."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "伤口正在愈合，新的期待慢慢升起。真诚会被温柔地回应。",
+   "work": "灵感回归、方向清晰，适合规划长期目标。坚持做对的事。"
+  },
+  "reversed": {
+   "love": "对感情失去信心，或者期待太高而失望。先把希望还给自己。",
+   "work": "动力不足、怀疑努力的意义。休息一下，不是放弃。"
+  }
+ },
+ "picture": {
+  "zh": "星空下的池塘边，奶蛙站在岩石上，两手各提一只银壶：左边的壶把闪光的星水倒进池里，右边的壶浇在黑玫瑰上；头顶一颗八芒大星和一圈小星，左边开花的树上停着一只黑鸟。",
+  "en": "Under the stars by a pond, Naiwa stands on a rock with a silver pitcher in each hand: the left pours sparkling star-water into the pond, the right waters black roses; a great eight-pointed star and a ring of small stars shine above, and a black bird perches in a blossoming tree."
+ },
+ "symbols_zh": [
+  "头顶一颗明亮的八芒大星",
+  "大星周围环绕着一圈小星",
+  "两手各提一只刻星纹的银壶",
+  "左壶的星光水流倒进池里，泛起光圈",
+  "右壶的水浇在黑玫瑰丛上",
+  "左侧开白花的树枝上停着一只黑鸟",
+  "黑玫瑰丛",
+  "如镜的池塘倒映星光",
+  "瀑布、哥特拱门废墟和柏树",
+  "紫色银河星空"
+ ],
+ "light": {
+  "zh": [
+   "理想",
+   "信心"
+  ],
+  "en": [
+   "Ideals",
+   "Faith"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "幻想",
+   "逃避"
+  ],
+  "en": [
+   "Fantasy",
+   "Escape"
+  ]
+ },
+ "states": {
+  "lack": "看不见值得朝向的东西，只顾应付眼前，日子过得平而灰。",
+  "balance": "受损之后仍保留一个朝向，安静地补给自己，也愿意把所余分给别人。",
+  "excess": "只活在想象的未来里，愿景越来越亮，脚下的事却一件也没动。",
+  "blocked": "心里有清楚的方向，现实却迟迟没有回应，希望只能先收在心里。"
+ }
+}

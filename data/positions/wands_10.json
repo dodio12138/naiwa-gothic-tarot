@@ -1,0 +1,311 @@
+{
+ "card": "wands_10",
+ "up": {
+  "message": {
+   "zh": "留意手上有几件事其实是顺手接过来的。单看每一件都不重，捆在一起抱了太久，你可能已经忘了它们原本各归谁。",
+   "en": "Notice how many of the things you're carrying were simply picked up along the way. None is heavy alone, but after holding them in one bundle for so long, you may have forgotten whose each one was."
+  },
+  "past": {
+   "zh": "你也许有过咬着牙往前走的日子，步子不快，也没有停。有人问重不重，你说还好；说得多了，别人信了，你自己也差点信了。",
+   "en": "You may have had days of walking on with gritted teeth, never fast and never stopping. When people asked if it was heavy you said it was fine, so often that they believed you, and you very nearly did too."
+  },
+  "present": {
+   "zh": "你手上的事已经满到挡住视线了，就像画里那张夹在两把权杖中间的脸，只剩一道缝可以看路。你走得还算稳，所以周围的人也许没看出你有多吃力。",
+   "en": "Your arms are so full that it's hard to see ahead, much as the face in the card has only a gap between two sprays of wands to look through. You're still walking steadily, so people may not realise what it takes."
+  },
+  "future": {
+   "zh": "这捆东西也许真能被你抱到地方。放下的那一刻，可能先觉得胳膊发酸，心里是什么滋味要晚一步才知道，也可能这才想起，一路上没怎么抬头看过。",
+   "en": "You might really carry this bundle all the way. When you set it down, the ache in your arms may come first and whatever you feel about it a little later, and it could strike you then that you hardly looked up the whole way."
+  },
+  "obstacle": {
+   "zh": "你太可靠了，于是事情总往你这里来。每次都觉得自己做比教别人快，结果没有一个人学会，下一次还是只能你来。",
+   "en": "You're so dependable that everything lands with you. Each time it seems quicker to do it yourself than to show someone, so nobody learns, and next time it has to be you again."
+  },
+  "advice": {
+   "zh": "先把整捆放到地上，歇满二十分钟，趁这会儿看清前面的路。重新抱起来的时候，也许会发现有一两根不必再带。",
+   "en": "Set the whole bundle on the ground and rest a full twenty minutes, long enough to get a clear look at the road ahead. When you pick it up again, you may find one or two sticks you needn't carry any further."
+  },
+  "support": {
+   "zh": "零散的活怕的是散，捆起来就好拿了。画里那两道麻绳做的就是这件事：归到一处，扎紧，再往前送，你本来就会。",
+   "en": "Scattered jobs are awkward because they're scattered; tied together, they can be carried. That's what the two ropes in the picture do: gather, tighten, move it along, which you already know how to do."
+  },
+  "hidden": {
+   "zh": "一直不肯松手，也许不全是因为责任。你可能隐隐担心，要是哪天没这么忙了，别人就没那么需要你了。",
+   "en": "Perhaps duty isn't the whole reason you won't let go. You may be quietly worried that if you were less busy, people would have less need of you."
+  },
+  "conscious": {
+   "zh": "答应过的都要做到，一件也不落下，这是你给自己的要求。累一点你认，半途撂下才是你受不了的。",
+   "en": "Everything you promised, done, and nothing dropped: that's what you ask of yourself. Being tired you can accept; leaving it half done is what you can't stand."
+  },
+  "self": {
+   "zh": "在你自己看来，你是必须站着的那个人，于是很少提要求。问你要不要帮忙，你多半摇头；有人什么也不问，直接接走一样，你倒会松一口气。",
+   "en": "You see yourself as the one who has to stay standing, so you rarely ask for anything. Offered help, you mostly shake your head; but if someone took one thing off you without asking, you'd breathe out."
+  },
+  "other": {
+   "zh": "你看到的对方总在忙，怀里塞得满满的，问起来只说没事。在你的印象里，这个人宁可自己多跑几趟，也不太会说一句「帮帮忙」。",
+   "en": "The person you see is always busy, arms full, and says it's fine whenever you ask. They strike you as someone who would sooner make three extra trips than say “give me a hand.”"
+  },
+  "bond": {
+   "zh": "两个人的事眼下大多压在其中一个人身上：记日子、做安排、收拾残局。从你的角度看，缺的是一次摊开来说的分工，哪些归谁，哪些可以轮着来。",
+   "en": "Most of what the two of you share is resting on one person just now: remembering dates, making plans, clearing up. From where you stand, what's lacking is an open talk about who does what, and which parts could be taken in turns."
+  },
+  "environment": {
+   "zh": "周围的事都挤在同一段时间要收尾，人人怀里都有一捆，谁也不太腾得出手。在这样的地方，慢下来像是拖了后腿，其实别人可能也在等谁先说一句「歇会儿」。",
+   "en": "Everything around you is due at the same time; everyone has an armful and hardly a hand to spare. In a place like this, slowing down feels like letting the side down, though others may also be waiting for someone to suggest a rest."
+  },
+  "hopes": {
+   "zh": "把这一捆送到地方，就能腾出手来了，这笔账你算过好几遍。路越短，你抱得越紧，就怕在最后几步掉了一根，让人觉得前面那些都不算数。",
+   "en": "Once the bundle is delivered you'll have your hands free; you've worked that out many times. The shorter the road, the tighter you hold on, afraid that dropping one in the last few steps would make the rest seem not to count."
+  },
+  "option": {
+   "zh": "日程可能密得插不进一杯咖啡，钥匙、清单、别人托的事，全在你身上。大部分路得靠自己的两条腿走，肩膀酸的时候，也许才想起可以换只手。",
+   "en": "The schedule might be too tight for a cup of coffee, with keys, lists and other people's errands all on you. Most of the way would be on your own legs, and only aching shoulders may remind you to switch hands."
+  },
+  "factor": {
+   "zh": "这件事以后还会不会长大，要放进来一起掂。刚接手时是一根，半年后可能是一捆，而当初点了头的人，往往不好意思中途说重。",
+   "en": "Consider whether this is likely to grow. It may be a single staff when you take it on and a whole bundle six months later, and the person who agreed at the start is often too embarrassed to say it's heavy."
+  },
+  "gain": {
+   "zh": "一件分量不轻的事，可能在你手里完整落地。到那天把杖捆放下来，胳膊是酸的，心里也许是满的，这两样都很实在。",
+   "en": "Something with real weight to it might come safely to the ground in your hands. On the day you set the bundle down, your arms could be sore and your heart full, and both would be solid feelings."
+  },
+  "cost": {
+   "zh": "书可能停在第四十页，晚饭推了又推，周末越来越短。有人迎面打招呼，你抱着满怀的东西，也许只来得及点个头。",
+   "en": "The book may stay at page forty, dinner gets put off again, and weekends grow shorter. When someone greets you on the road, you might manage only a nod over your armful."
+  },
+  "common": {
+   "zh": "论肯担事，你们两个也许很像：答应了就做，做不完也不轻易喊停。若有过一起赶工的时候，两个人大概早就知道，对方靠得住。",
+   "en": "You may be most alike in this: you take things on, do what you said, and don't readily call a halt. If you've ever worked against the clock together, you've probably each learned that the other can be counted on."
+  },
+  "conflict": {
+   "zh": "「不用，自己来」说得太顺口，是你们常磕到的地方。伸过来的手收了回去，扛着的那堆一点没轻，等累到开不起玩笑，又会怪怎么没人搭把手。",
+   "en": "“No need, I've got it” comes out too easily, and that's where you often collide. The offered hand is withdrawn, the load is no lighter, and once it's too tiring to joke about, there's resentment that nobody helped."
+  },
+  "communication": {
+   "zh": "求助时说具体一点：哪件事，做到什么程度，什么时候要。光说一句「好累」，听的人只知道心疼，不知道从哪里搭手。",
+   "en": "When you need help, be specific: which task, how far, by when. Say only that you're exhausted, and people can feel sorry for you without knowing where to lend a hand."
+  },
+  "body": {
+   "zh": "肩膀和手臂大概最先知道你忙不忙。担子重的日子，人只看得见怀里那一捆，路边有什么树、开了什么花，走过去都没有印象。",
+   "en": "Your shoulders and arms are probably the first to know how busy you are. On heavy days all you see is the bundle in your arms, and you pass trees and flowers by the road without any memory of them."
+  },
+  "mind": {
+   "zh": "脑子里像开着一张拉不到底的清单，做完一项，下面又冒出两项。你连休息都在排顺序，生怕漏掉一件，后面就全乱了。",
+   "en": "There's a list open in your head that never scrolls to the end: finish one item and two more appear. You even schedule your rest, worried that a single missed thing could throw off all the others."
+  },
+  "spirit": {
+   "zh": "有人愿意把难事托付给你，这份放心你能记很久。扛着走是重，可也是这点重量，让你知道自己站在哪里、为了谁。",
+   "en": "When someone entrusts you with a hard thing, you remember that trust for a long time. It's heavy to carry, yet the same weight tells you where you stand and for whom."
+  },
+  "persona": {
+   "zh": "「放这边吧」是你的口头禅，说完手已经伸过去了。别人只看见你接得稳，没看见你转过街角以后，停下来换了一次手。",
+   "en": "“Put it here” is your catchphrase, and your arms are out before you've finished saying it. People see how steadily you take the load. They don't see you stop round the corner to change hands."
+  },
+  "shadow": {
+   "zh": "你心里可能藏着一点怨气，觉得怎么总是你。这话不好意思说出口，也许因为有几样当初是你点了头的，虽然点头的时候未必有得选。",
+   "en": "You may be hiding a little resentment that it's always you. It's awkward to say aloud, perhaps because you agreed to some of that load at the start, even if you hadn't much choice when you did."
+  },
+  "whole": {
+   "zh": "那一大捆后面，还有一个胳膊发酸、嘴里哼着不成调的歌的你。别人大概很少见到这一位，其实你从出门起就带着，只是被挡住了。",
+   "en": "Behind that big bundle there's another you, with sore arms, humming something tuneless. People seldom meet that one, who has been there since you left the house, just hidden from view."
+  },
+  "origin": {
+   "zh": "最开始也许只有一两件事，是你自己愿意接的。后来一根一根往上添，谁也没说过到多少算够，就有了现在这一大捆。",
+   "en": "It may have begun with one or two things you took on gladly. More were added stick by stick, nobody ever said when it was enough, and that's how the bundle got this big."
+  },
+  "disturbance": {
+   "zh": "可能是有人路过，说了一句「怎么都是你在拿」。你原先没觉得，走出几步，手臂忽然就沉了，那句话像是又添了一根。",
+   "en": "Perhaps someone passing by said, “It's always you carrying it.” You hadn't thought so before, but a few steps on your arms felt suddenly heavy, as if the remark had added one more to the bundle."
+  },
+  "gravity": {
+   "zh": "答应过的话在拉着你走。有些事做起来也许早没了趣味，可一想到有人在等，脚还是会自己往前迈。",
+   "en": "Your own promises are what pull you along. Some of it may have stopped being interesting long ago, but the thought of someone waiting keeps your feet moving."
+  },
+  "resources": {
+   "zh": "你最常付出去的是时间和体力，而且很少记账。心里的清静也许同样紧缺：一个什么都不用操心的下午，你可能很久没有过了。",
+   "en": "What you spend most is time and effort, and you seldom keep a tally. Peace of mind may be in short supply too: it could be a long while since you had an afternoon with nothing to worry about."
+  },
+  "roots": {
+   "zh": "说到家，你先想到的可能是一串要办的事：缺什么、坏了什么、该联系谁。进门的头十分钟，也可以什么都不收拾，先坐下。",
+   "en": "When you think of home, a string of chores may come up first: what's run out, what's broken, whom to call. For the first ten minutes after you get in, you can leave it all and simply sit down."
+  },
+  "joy": {
+   "zh": "连玩的事你也容易扛起来：聚会是你张罗，旅行是你查攻略。换个人来安排一回，哪怕安排得乱一点，你才有空真的玩。",
+   "en": "Even fun turns into something you carry: you organise the party, you research the trip. Let someone else plan one, however messily, and you'd finally be free to enjoy it."
+  },
+  "daily": {
+   "zh": "一天是按「还剩多少」来过的，做完一件划掉一件，中间几乎不停。给自己留一个固定的空档，哪怕十分钟，只喝口水、不碰清单，后半天也许会稳一些。",
+   "en": "You measure the day by how much is left, crossing off one item after another with hardly a stop. Keep one fixed gap, even ten minutes, for a drink of water and no list; the second half may go more steadily."
+  },
+  "shared": {
+   "zh": "亲近的人之间，除了分享好事，也可以一起分担重量。把一直自己守着的难处讲出来，它未必变小，但往后是两个人一起掂量。",
+   "en": "People who are close can share a weight as well as a pleasure. Speaking of the difficulty you've kept to yourself may not shrink it, but from then on there are two of you weighing it up."
+  },
+  "horizons": {
+   "zh": "你想出去看看，想学点新东西，行李却总也收拾不完。走远路要轻装，先弄清哪些牵挂可以托人照看一阵子。",
+   "en": "You'd like to travel or learn something new, but the packing never ends. Long roads suit light luggage, so it helps to know which concerns someone could look after for a while."
+  },
+  "calling": {
+   "zh": "能把难事做完，是你立身的本事，找上门的难事也因此越来越多。一路低头搬东西，容易忘了当初想去哪里，隔一阵探出头来认认方向也好。",
+   "en": "Seeing hard things through is what you've built your standing on, and so more hard things come to your door. With your head down over the load, it's easy to forget where you meant to go. Look up now and then and check."
+  },
+  "community": {
+   "zh": "说到往后，你想要的也许是这样一群人：各自拿一份拿得动的，朝同一个地方走。画里那一大捆，分到十双手里，也就是一人一根。",
+   "en": "When you picture the time ahead, perhaps you'd like a group where everyone takes a share they can manage and walks the same way. The great bundle in the card, spread over ten pairs of hands, is only one wand each."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "刚把一件差事交出去的那几天，人会闲得不自在，总想再去问一声办得怎么样了。这种不习惯，有时会被错当成后悔。",
+   "en": "For the first few days after you hand a job over, it can feel uneasy to have less to do, and you keep wanting to ask how it's going. That unfamiliar feeling is sometimes mistaken for regret."
+  },
+  "past": {
+   "zh": "从前有段日子，担子也许重过了一个人拿得动的分量，有些事是你交出去的，有些是实在没顾上的。没顾上的那几件，你可能惦记了很久，其实一个人本来就顾不过来。",
+   "en": "For a while the load may have been more than one person could hold; some tasks you handed over and some you simply couldn't get to. You might have fretted for a long time over those, though no one person could have managed them all."
+  },
+  "present": {
+   "zh": "你正在往下卸东西，动作有点乱，先放哪件、交给谁，都还没排好。手上比前阵子轻，心里还没跟上，总觉得忘了什么。",
+   "en": "You're in the middle of unloading, and it's a bit untidy: what to put down first and whom to give it to aren't settled yet. Your hands are lighter, but your mind hasn't caught up and keeps feeling something's been forgotten."
+  },
+  "future": {
+   "zh": "往后你也许会习惯手里少几样东西，步子也慢慢松快起来。若还是每样都舍不得交，可能就得由疲倦来替你挑该放哪件了。",
+   "en": "You may grow used to holding fewer things, and your step could lighten. If you still can't part with any of them, tiredness might end up choosing which one goes."
+  },
+  "obstacle": {
+   "zh": "活儿分出去了，心却没分出去。你反复检查、悄悄返工，接手的人可能会觉得不被信任，你也没真正歇下来。",
+   "en": "The work has been handed out, but your mind hasn't let it go. You check again and quietly redo it, so whoever took over may feel mistrusted, and you don't get any rest either."
+  },
+  "advice": {
+   "zh": "下回有人递来新的事，先说「回头答复你」。隔一晚再看，觉得不该接的，就用一句短话回掉，不必附上长长的理由。",
+   "en": "Next time someone passes you a task, say “let me get back to you.” Sleep on it, and if it isn't yours, turn it down in one short sentence without a long explanation."
+  },
+  "support": {
+   "zh": "哪怕只腾得出一只手，也够做些小事：扶一下门，抬头看看路，接一杯别人递来的水。抱着一大捆的时候，这些都顾不上，现在可以先从这里借点力。",
+   "en": "Even one free hand is enough for small things: holding a door, looking up at the road, taking a cup of water someone offers. With your arms full there was no room for any of that; now it can be where you draw a little strength."
+  },
+  "hidden": {
+   "zh": "东西放下以后，你可能还隐隐觉得欠着谁，别人一问起，就想多解释两句。这份亏欠未必有人向你讨过，却也许在左右你接下来答应什么。",
+   "en": "Even with things set down, you may have a faint sense of owing someone, and find yourself explaining more than you were asked. Perhaps nobody ever claimed that debt, yet it could be shaping what you agree to next."
+  },
+  "conscious": {
+   "zh": "少做一点，是你这阵子在练的事：分内的做好，分外的试着说一个「不」字。手上哪几件不归你，你正一件件理出来，准备还回去。",
+   "en": "Doing less is what you're practising lately: your own share done well, and a “no” attempted for the rest. You're sorting out which of the things in your arms aren't yours, so you can hand them back."
+  },
+  "self": {
+   "zh": "你需要一段不必对谁负责的时间，哪怕只有一个上午。你也在重新认识自己：少做了几件，你还是那个靠得住的人。",
+   "en": "You need some time when you answer to nobody, even if it's only a morning. You're also getting to know yourself again: with a few things fewer, you're still someone people can count on."
+  },
+  "other": {
+   "zh": "在你眼中，对方像是累过了头，有些事说放就放，也没打招呼。你第一个念头是伸手去接，第二个念头是，自己手里也不空。",
+   "en": "To you, this person looks worn out, dropping things without notice. Your first thought is to reach out and catch them; your second is that your own hands aren't empty either."
+  },
+  "bond": {
+   "zh": "你们正在重新分配谁做什么。头几回难免别扭，一个忍不住想插手，一个做得还不顺手，但重量总算开始落在两个人的肩上。",
+   "en": "You're redistributing who does what. The first few rounds are bound to be awkward, one itching to step in and the other still clumsy, but the weight is starting to rest on two pairs of shoulders."
+  },
+  "environment": {
+   "zh": "你想把东西分出去，身边却未必有人接得住：有人手上也满着，有的事按规定只能由一个人办。一时放不下，有一部分是地方不够，和你肯不肯放没多大关系。",
+   "en": "You'd like to share things out, but there may be nobody free to take them: some people's hands are full too, and some jobs have to be done by one person. Part of the difficulty is lack of room, whatever your willingness."
+  },
+  "hopes": {
+   "zh": "怕一松手，东西散了一地，别人看见你也有撑不住的时候。可你心底等的，也许就是这么一次：散了，有人蹲下来和你一起捡。",
+   "en": "You fear that if you let go, everything would scatter and people would see you falter. Yet that may be just what you're waiting for: one time when it scatters and someone kneels down to gather it with you."
+  },
+  "option": {
+   "zh": "几样做到一半的东西可能得先舍下，有人接手，也有人抱怨。走路忽然看得见前面了，你也许有点不习惯，原来路两旁还有这么多东西。",
+   "en": "A few half-finished things may have to be let go, some picked up by others, some complained about. Suddenly able to see ahead as you walk, you might be surprised at how much there is along the road."
+  },
+  "factor": {
+   "zh": "十根权杖捆在一起，看着像一整件东西，拆开才分得出轻重。你手上哪几样放下会有人接，哪几样会停在原地，值得先弄清楚。",
+   "en": "Ten wands roped together look like a single object; you can only compare them one by one. It's worth knowing which of your loads someone would pick up if you set them down, and which would stay where they lay."
+  },
+  "gain": {
+   "zh": "你或许能要回一些自己的时间，也可能发现，交出去的事别人换个做法照样做成了。少了一份盯守，惦记也许会跟着变轻。",
+   "en": "You might get back some time of your own, and you could find that others finish the work perfectly well in their own way. With less to watch over, there may be less to worry about."
+  },
+  "cost": {
+   "zh": "有人可能会说你变了，没以前好说话。交出去的那几件，也许做得不如你细，你看见了，还得忍住不伸手。",
+   "en": "Someone may say you've changed and aren't as obliging as before. The things you handed over might be done less carefully than you'd do them, and you'd have to see that and keep your hands still."
+  },
+  "common": {
+   "zh": "先答应，再想怎么办，你们大概都是这样的人，手上总比该有的多出两件。要往下放的时候，最懂那份不好意思的，可能就是彼此。",
+   "en": "Say yes first and work out how later: you're probably both like that, each carrying a couple of things more than you should. When it's time to put some down, the ones who best understand how awkward that feels may be each other."
+  },
+  "conflict": {
+   "zh": "担子正在往下放，先放哪一件，交到谁手上，最容易碰出火气。你们都快抱不动的时候，不管谁开口说要歇，都像是在把东西推过去。",
+   "en": "The load is being put down, and which piece goes first, and into whose hands, is what most easily strikes sparks. When you can both barely hold on, whoever asks for a rest seems to be pushing things across."
+  },
+  "communication": {
+   "zh": "别等到憋不住了才说。趁语气还平，讲清楚「这件做不了」，比忍到最后一天摔门出来，要好听也好办得多。",
+   "en": "Speak before it bursts out. Saying “I can't take this one on” while your voice is still even goes down far better than holding it in until the last day and slamming a door."
+  },
+  "body": {
+   "zh": "绷了很久的人，一停下来反而更觉得乏，这很平常。先把觉睡够，把饭坐下来吃完，其余的安排可以等你缓过来再谈。",
+   "en": "After a long stretch of strain, stopping can leave you feeling more tired than before, and that's quite ordinary. Sleep enough, eat sitting down, and leave the other plans until you've caught your breath."
+  },
+  "mind": {
+   "zh": "你开始在心里给事情分堆：这一堆是自己的，那一堆是别人的，还有一堆说不清怎么到了手上。分到第三堆时最犹豫，想还，又怕显得小气。",
+   "en": "You've begun sorting things into piles in your mind: yours, other people's, and a third that reached you nobody quite knows how. You hesitate most over the third, wanting to hand it back and worried about seeming petty."
+  },
+  "spirit": {
+   "zh": "也许有一阵子，你把辛苦当成了意义本身，越累越觉得值。慢慢地，你可能会在不那么费力的事里找到同样的分量，比如陪人走一段路。",
+   "en": "For a time you may have taken hardship for meaning itself: the more tired, the more worthwhile. You might come to find the same weight in things that ask less of you, such as walking part of the way with someone."
+  },
+  "persona": {
+   "zh": "你回消息慢了，走路也慢了。有人来托你办事，头一回听见你说「这个得两个人」，说完你自己也愣了一下，觉得还挺顺口。",
+   "en": "You answer messages more slowly and walk more slowly too. Someone brings you a job and for the first time hears you say, “This one needs two people.” It surprises you as well, how easily it came out."
+  },
+  "shadow": {
+   "zh": "想有人照顾一回，这样的话你可能说得很少，说了也当笑话讲。会累、想赖着不动、盼着有人把饭端到面前，这些也许都被你收在很靠里的地方。",
+   "en": "You may seldom say that you'd like to be looked after for once, or say it only as a joke. Getting tired, wanting to stay put, hoping someone brings you dinner: perhaps you keep all of that tucked well out of sight."
+  },
+  "whole": {
+   "zh": "自己扛过多少东西，你数得出来，哪几样本来就不归你，也数得出来。这道减法做得很慢，做完剩下的，才是你真想抱着走的。",
+   "en": "You can count everything you've carried, and you can also tell which of it was never yours. It's slow subtraction, and what's left at the end is what you actually want in your arms."
+  },
+  "origin": {
+   "zh": "底子里可能有一份没写明白的分工。刚起头的时候，大家多半只顾着先动起来，归谁、归多少，都想着往后再商量。",
+   "en": "At the base of this there may be a division of work that was never quite written down. In the beginning people were probably just keen to get moving, and whose it was, and how much, was left for later."
+  },
+  "disturbance": {
+   "zh": "原来的平衡，可能是被一个小缺口打破的：有一份活忽然没有人接，前后几件事跟着停了下来。停住以后，哪里一直绷得太紧，反倒看得出来了。",
+   "en": "The old balance may have been broken by one small gap: a single task suddenly had nobody to take it, and the things around it came to a stop. In the stillness you can see which parts had been stretched too tight."
+  },
+  "gravity": {
+   "zh": "每交出去一件事，你都有点想再要回来。看见谁正吃力地搬着什么，胳膊会先动，得提醒自己一声，自己那份已经做完了。",
+   "en": "Each time you hand a task over, you half want to ask for it back. When you see someone struggling with a load your arms move first, until you remind yourself that your own share is done."
+  },
+  "resources": {
+   "zh": "有些东西留着费力，扔了又可惜：买重了的工具，没再用过的会员，一直没拆封的打折货。清出来的那块空地，也算你的一笔家底。",
+   "en": "Some possessions take effort to keep and seem a shame to throw away: tools you bought twice, a membership you no longer use, bargains still in their wrapping. The space you clear counts as wealth too."
+  },
+  "roots": {
+   "zh": "在家里，也许有几件事像值班，到点就得去做。哪几样可以轮着来，哪几样晚一天也没关系，都能重新想一想，给自己留一个不当班的晚上。",
+   "en": "At home there may be a few chores that feel like being on duty, due at a set hour. Which could be taken in turns and which could wait a day are both open to rethinking, so that you keep one evening off."
+  },
+  "joy": {
+   "zh": "你有一阵子没玩了，刚空下来时甚至不知道干什么好。不用急着找一个正经爱好，先做件没有成果、也不必向谁交代的小事。",
+   "en": "It's been a while since you played, and with time on your hands you hardly know what to do. There's no need for a proper hobby yet; start with something small that produces nothing and answers to no one."
+  },
+  "daily": {
+   "zh": "每天有些步骤，只因为一直这样做才留着，比如床单非熨平不可。最近你开始合并、省略、转给别人，一天下来仍然忙，但总算有了坐下来的时候。",
+   "en": "Some steps in your day survive only because they've always been there, like ironing the sheets. You've begun to merge them, skip them or pass them on, and though the days are still busy, there is now a point where you sit down."
+  },
+  "shared": {
+   "zh": "把几件事交出去以后，你和亲近的人之间，也许会多出一点不谈正事的时间。一起坐一会儿，不办事，也不列清单，先重新习惯只是待在一块儿。",
+   "en": "With a few tasks handed over, there may be a little more time between you and someone close that isn't about getting things done. Sit together for a while with no errand and no list, and get used again to simply being in each other's company."
+  },
+  "horizons": {
+   "zh": "想学点新东西时，你容易把整架书都搬回来。带一本上路就够了，学到一处再添下一处，脚下的岩石小路，本来也是一小段一小段走的。",
+   "en": "When you want to learn something new, you tend to bring home the whole shelf. One book is enough to set out with; add the next when you get there. A rocky path is walked in short stretches anyway."
+  },
+  "calling": {
+   "zh": "你真正想做的本行，可能比现在手上的要窄，也更深。从「什么都能接」退到「只做这几样」，名片上的字少了，分量未必轻。",
+   "en": "The work you really want may be narrower than what you do now, and deeper. Moving from “anything at all” to “these few things only” leaves fewer words on your business card, though perhaps no less weight."
+  },
+  "community": {
+   "zh": "若退掉群里的几样差事，起初可能有点冷清。留下来的来往反而更清楚：有人找你，只为一起吃顿饭，没有什么要你帮忙。",
+   "en": "If you give up a few chores in the group, it may feel quiet at first. What remains becomes easier to see: people who get in touch just to have a meal with you, with no favour to ask."
+  }
+ }
+}

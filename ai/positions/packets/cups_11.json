@@ -1,0 +1,91 @@
+{
+ "id": "cups_11",
+ "name": {
+  "zh": "圣杯侍从",
+  "en": "PAGE OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "感性",
+   "惊喜",
+   "创意萌芽"
+  ],
+  "en": [
+   "Sensitivity",
+   "Surprise",
+   "Creative spark"
+  ]
+ },
+ "upright": {
+  "zh": "杯子里探出一条小鱼——意想不到的惊喜、温柔的心意或一个创意的萌芽。保持一颗柔软好奇的心。",
+  "en": "A little fish peeks out of the cup — an unexpected surprise, a tender message, or a creative spark. Keep a soft, curious heart."
+ },
+ "reversed": {
+  "zh": "情绪化、不切实际，或者把心意藏着不敢表达。",
+  "en": "Moody, unrealistic, or hiding feelings out of shyness."
+ },
+ "advice": {
+  "upright": {
+   "zh": "相信那个看似天真的念头。",
+   "en": "Trust the idea that seems naïve."
+  },
+  "reversed": {
+   "zh": "温柔可以保留，但要说出来。",
+   "en": "Keep your tenderness — and say it out loud."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "收到一份温柔的告白或小惊喜。",
+   "work": "创意灵感冒出来，适合尝试艺术或设计。"
+  },
+  "reversed": {
+   "love": "情绪起伏大，或者用幻想逃避现实。",
+   "work": "想法太天马行空，难以落地。"
+  }
+ },
+ "picture": {
+  "zh": "粉紫色天空下的海边，奶蛙站在湿漉漉的礁石上，戴着插白百合、垂缎带的灰蓝软帽，披着绣金纹和百合的灰蓝短斗篷，一只手把一只圣杯举到肩旁，杯里跃出一条张着嘴的银鱼溅起水花；奶蛙脸朝前，目光大致看向观者（瞳孔略偏右），没有转头看鱼。左侧是爬满黑玫瑰和金色荆棘的哥特拱门废墟，右后方海浪翻涌，远处海岬上有废墟。",
+  "en": "By the sea under a pink-violet sky, Naiwa stands on wet rocks wearing a grey-blue soft cap with a white lily and trailing ribbons and a grey-blue short cape embroidered with gold and lilies; it raises one cup beside its shoulder, from which a silver fish with open mouth leaps in a splash of water, while Naiwa faces forward, looking roughly at the viewer (pupils slightly to the right) rather than at the fish. Gothic arch ruins with black roses and gold thorns stand at left, waves roll behind at right, and ruins sit on a distant headland."
+ },
+ "symbols_zh": [
+  "奶蛙站在礁石上，另一只手垂在身侧",
+  "灰蓝色软帽，带金色花纹，左侧插一朵白百合和花苞，垂下几条白缎带",
+  "灰蓝色斗篷垂到膝盖附近，绣金色卷叶和白百合，胸前一枚嵌蓝宝石的金色圆扣，带流苏",
+  "一只银金圣杯被举在肩旁，杯身有扇贝浮雕和蓝宝石",
+  "一条银色小鱼从杯里跃出半身，张着嘴，头朝奶蛙，水花四溅",
+  "奶蛙脸朝前，瞳孔只是略偏右、大致看向观者，并没有看向右上方举着的杯子和鱼，嘴是平线",
+  "右侧海面浪花翻涌拍打礁石",
+  "奶蛙脚下是湿礁石和映着天光的浅水洼",
+  "左侧是高大的哥特尖拱门和石柱废墟",
+  "拱门上和前景爬着黑玫瑰和金色荆棘藤",
+  "远处海岬上有拱门状的废墟",
+  "前景两角开着白百合"
+ ],
+ "light": {
+  "zh": [
+   "好奇",
+   "温柔"
+  ],
+  "en": [
+   "Curiosity",
+   "Tenderness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "情绪化",
+   "不敢表达"
+  ],
+  "en": [
+   "Moodiness",
+   "Holding back"
+  ]
+ },
+ "states": {
+  "lack": "心里冒出的小念头、小感动都被当成幼稚，没写下来也没说出口，就这样散了。",
+  "balance": "对突然冒出来的灵感和心意保持好奇，敢把它写成一句话、一封信或一件小作品。",
+  "excess": "一点小情绪就放大成一首长诗，活在自己的感受里，分不清灵感和一时的心血来潮。",
+  "blocked": "有很多想表达的，却找不到认真倾听的人，或身边的人总当成孩子气。"
+ }
+}

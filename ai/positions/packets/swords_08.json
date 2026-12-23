@@ -1,0 +1,89 @@
+{
+ "id": "swords_08",
+ "name": {
+  "zh": "宝剑八",
+  "en": "EIGHT OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "受困",
+   "自我限制",
+   "无力感"
+  ],
+  "en": [
+   "Restriction",
+   "Self-limitation",
+   "Feeling trapped"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙被丝带松松地缠着，两边插着八把剑。看起来被困住了，其实丝带一挣就开——困住你的更多是想法。",
+  "en": "Naiwa is loosely wrapped in ribbon, flanked by eight swords. It looks trapped, yet the ribbon would slip with one shrug — what holds you is mostly thought."
+ },
+ "reversed": {
+  "zh": "意识到自己其实可以离开，开始一点点挣脱束缚。",
+  "en": "Realizing you can leave after all, and starting to slip free."
+ },
+ "advice": {
+  "upright": {
+   "zh": "列出三个你以为「不可能」的选项，再看一遍。",
+   "en": "List three options you think are 'impossible' and look again."
+  },
+  "reversed": {
+   "zh": "动一动手，丝带就会松开。",
+   "en": "Move your hands — the ribbon will loosen."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "觉得被困在关系里，却不敢改变。",
+   "work": "工作上感到受限、无路可走，其实还有选择。"
+  },
+  "reversed": {
+   "love": "开始为自己争取空间。",
+   "work": "打破思维定式，找到出路。"
+  }
+ },
+ "picture": {
+  "zh": "乌云翻滚的阴天里，奶蛙站在泥泞积水的湿地上，眼睛被一条银灰色半透明布带蒙住，身上松松地绕着几圈同样的布带，双手垂在身侧没被绑住；左右两边各有四把银剑剑尖朝下插在地里排成一列，前方空着。远处雾中崖顶有一座窗里亮灯的哥特城堡，山崖挂着瀑布，前景是挂水珠的黑玫瑰。",
+  "en": "Under a churning overcast sky, Naiwa stands in a muddy, waterlogged marsh, its eyes covered by a translucent silver-grey band, a few loose loops of the same ribbon around its body, hands hanging free at its sides; four silver swords stand point-down in a row on each side, the front left open. On a misty clifftop in the distance is a gothic castle with lit windows above waterfalls, and dew-covered black roses fill the foreground."
+ },
+ "symbols_zh": [
+  "一条银灰色半透明布带横着蒙住奶蛙双眼，带尾在画面右侧随风飘起；只露出一条平线的嘴",
+  "同样的银灰布带松松地绕着奶蛙肩膀、肚子和腿绕了几圈，双手垂在身侧，没有被绑住",
+  "奶蛙身体正对观者，两脚分开站在积水里，站得笔直",
+  "八把银剑剑尖朝下插在泥地里，左边四把、右边四把各排成一列，前方空着",
+  "泥泞湿地上到处是积水，倒映着奶蛙的黄色身影和剑，杂草和石头挂着水",
+  "雾中崖顶一座尖塔哥特城堡，窗里亮着暖光，连着拱形引水桥，下方山崖挂着几道瀑布",
+  "一棵枝干扭曲的树从左上伸进画面，挂着金褐色的叶子",
+  "几片白羽毛在空中飘，也有落在积水上的",
+  "灰黑色乌云翻滚，远处山谷笼着浓雾",
+  "左下和右下开着挂水珠的黑玫瑰，缠着带刺的金色荆棘藤"
+ ],
+ "light": {
+  "zh": [
+   "谨慎",
+   "看清处境"
+  ],
+  "en": [
+   "Caution",
+   "Taking stock"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "自我设限",
+   "无力感"
+  ],
+  "en": [
+   "Self-limitation",
+   "Helplessness"
+  ]
+ },
+ "states": {
+  "lack": "几乎没有边界感，哪里都想闯，也不看身边是不是真的立着剑，常常撞上了才知道疼。",
+  "balance": "知道哪些限制是真的，先站稳不乱动，摸清两边剑的位置，再找出前面那条空着的路。",
+  "excess": "把松松的布带当成铁链，觉得哪条路都走不通，其实手是空着的，前面也没有剑。",
+  "blocked": "限制确实存在：合同、身体、家里的情况，一时挣不开，只能先在原地找能动的地方。"
+ }
+}

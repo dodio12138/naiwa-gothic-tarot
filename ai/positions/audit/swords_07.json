@@ -1,0 +1,348 @@
+{
+ "card": "swords_07",
+ "read": 76,
+ "verdict": "画面全部对得上，英文大体自然，正位有策略和机灵的一面。主要问题在逆位：十几段都默认读者做了亏心事、该坦白归还，单看像在审人；另有几处把猜测写成事实。",
+ "issues": [
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "要你补上一句道歉，或者归还一样东西",
+   "why": "逆位一个母题撑得太多：坦白、认错、归还出现在 message、future、obstacle、advice、conscious、hopes、cost、communication、spirit、whole、gravity、shared 等十来段，远超八段。牌义里「计谋失败」「秘密是别人的」「不再绕路、改走明处」几层很少用到。",
+   "fix": "留六到八段讲坦白归还，其余改写牌义另外几层：巧办法不灵了、改按明面规矩来、得知别人瞒着的事、不再一个人扛。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "被原谅是你最想要的，可它得先经过你最不想面对的那一刻",
+   "why": "直接认定读者瞒了事、做错了、在等人原谅。凯尔特十字问的可能是工作或搬家，「对方」也没有着落；正在丧亲或刚分手的人读来是在加重愧疚。英文 how they'd look at you once they knew 同样。",
+   "fix": "改成「把事情摊开」这件事本身既盼又怕，不设定有过错、有等着原谅的人。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "做得不妥的你和想弥补的你是同一个人",
+   "why": "不留余地地说读者做得不妥。自性要包进展示的和藏起的两面，这里成了犯错和补过；句式也正是写作说明点名别扎堆的「X 的你和 Y 的你是同一个人」。英文 the you who handled it badly 更重。",
+   "fix": "换成「会藏着的你」和「想说清楚的你」这类不判对错的两面，并换句式；七把剑一起数的画面可以留。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "哪些说法夸大了一点，你都想改过来，哪怕履历因此短上几行",
+   "why": "等于说读者履历有水分、占了别人的功劳，是编出来的经历，也是指责。英文 a claim was a little inflated 同样。",
+   "fix": "写成在意名声经得起问，或愿意把别人的功劳讲出来，不设定履历造过假。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你一遍遍核对自己说过的话，怕哪里前后对不上",
+   "why": "直接断定读者正在圆谎，没有「也许」。放在身心灵牌阵里，和牌面无关的人会觉得被冤枉。",
+   "fix": "加余地，或改成反复琢磨「当时那样说合不合适」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "不必记着跟谁说过什么",
+   "why": "「不用再记哪套说法讲给了谁」用了四次：rev.future（哪套说法讲给了谁听）、rev.gain、rev.mind（核对自己说过的话），加上 up.obstacle（多记一套说法）。",
+   "fix": "只留一处（up.obstacle 最合适），future 和 gain 换成别的好处或样子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "话是说了，摩擦在于说得晚",
+   "why": "和 up.conflict「摩擦常出在『怎么没早说』上」是同一件事：都是没早说，一方不在意、一方介意，正逆位分不开。",
+   "fix": "逆位换摩擦点，例如一个想按规矩全摊开，一个觉得没必要交代那么细。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "在家里，你不太想再演「一切都好」了",
+   "why": "把家里一直在演戏写成事实，后面「没人把旧事挂在嘴边」又暗示家里有过节。写作说明要求 roots 留余地，不写成用户家里的既成事实。",
+   "fix": "只写想要什么样的家：说了实话门还开着；去掉对现状的断言。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "朋友之间有些话传来传去，已经走了样",
+   "why": "断言朋友间在传读者的话，没有余地，容易让人起疑；后半句又成了建议，没写到对朋友和未来的愿望。",
+   "fix": "加「也许」，把后半句改成盼着怎样的朋友。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你容易先替自己留一份，也不说出来",
+   "why": "对着亲密和共有的位置说读者会私藏，没有余地，是在指责。英文 set a portion aside for yourself and not mention it 同样。",
+   "fix": "写成「也许有一份你还没提过的打算或顾虑」，不说私留。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "周围的人各有各的算盘",
+   "why": "断言身边人的真实心思，还偏向防人。英文 People around you have their own calculations 同样。",
+   "fix": "改成你的感受，如「你觉得各人都有没明说的打算」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "往往做得差不多了，大家才知道你动过手",
+   "why": "「先做后说、没告诉别人」占了 message、present、obstacle、conscious、origin、persona、shared、horizons、community 等九段以上；其中 conscious「先做后说」、origin「先做再说」、persona 三段几乎同义。",
+   "fix": "conscious 留先做后说，origin 和 persona 改写策略、观察局面、换路走这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "后来的许多安排都垫在它上面",
+   "why": "搭配反了：垫是放在下面的，「垫在它上面」说不通。",
+   "fix": "改成「都搭在它上面」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "好在谁知道什么，也不用再猜",
+   "why": "前面讲别人更留意你的去向，接着忽然说不用猜谁知道什么，两句的关系要读两遍才懂。英文 at least you needn't guess who knows what 同样突然。",
+   "fix": "把因果说出来，如「事情都放在明面上，你也不必猜别人知道多少」。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "the string inside has slackened somewhat",
+   "why": "照字直译「心里那根弦」，英语里没有这个说法，读者不知道是什么弦。",
+   "fix": "改成 something in you has loosened a little 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也可能是你不想再圆下去。你有些狼狈",
+   "why": "现状位置直接说读者在圆话、很狼狈，后一句没有余地。英文 a little embarrassing 又比「狼狈」轻，中英不一致。",
+   "fix": "「狼狈」换轻一点的词并加余地，中英对齐。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可能是一件瞒得好好的事忽然被人问起",
+   "why": "和 rev.present「可能是有人问起，也可能是你不想再圆下去」同一个骨架、同一件事。",
+   "fix": "扰动换成一条新消息，例如得知别人瞒着的事，或一个本来管用的办法忽然不灵了。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也是日后重新取信于人的本钱",
+   "why": "「重新」默认读者已经失了信用，助力的位置读来像在揭短。",
+   "fix": "去掉「重新」，写成别人愿意信你的原因。英文 trusted again 同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "不妨留个空当，别急着替人把话补完",
+   "why": "对方位置后半段变成了给读者的建议，没有继续写眼中的对方。",
+   "fix": "后半改写印象本身，或点明这只是你的猜测。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "消息传到你这里往往缺一截",
+   "why": "「缺一块」反复：up.environment 缺一截、up.bond 少了一块、rev.factor 差了哪一块，英文三处都是 piece missing 或 they're missing。",
+   "fix": "留一处，其余换说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "something borrowed, a shared cost not worked out",
+   "why": "漏译「借来的没还」：只说 something borrowed 看不出问题在哪。",
+   "fix": "改成 something borrowed and not returned。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "恋爱里那点甜头，也常在偷偷准备的时候",
+   "why": "「甜头」多指好处便宜，配恋爱不合适，再加「偷偷」容易往不正当的方向读；英文 sly preparations 也带贬义。",
+   "fix": "改成「甜味」「心动」，「偷偷」换「悄悄」；英文用 secret preparations。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些小秘密只有你们俩清楚，亲近感多半是这样攒下来的",
+   "why": "把两个人共有秘密写成事实，「同伙式」对普通伙伴也偏重。",
+   "fix": "加「也许」「可能」，改成搭档式的默契。中英同改。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "手上的计划却还没对他们提过",
+   "why": "断言读者对朋友瞒着计划，也是「先做后说」的又一次重复。",
+   "fix": "加「也许」，后半句改写盼着怎样的朋友。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这是你眼里的样子，背后是什么缘由，还得听本人讲",
+   "why": "宝剑七、八、九正位的「对方」都用声明收尾（见 common_swords_07 第 2 条）。",
+   "fix": "印象放进句子里，去掉声明。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "承认了也不丢人",
+   "why": "「阴影」都是先说破再安慰（见 common_swords_07 第 1 条）。",
+   "fix": "写出情形就停，不加安慰。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "机灵的你会绕路，厚道的你惦记着被绕过去的人",
+   "why": "「X 的你和 Y 的你」的骨架。",
+   "fix": "改成一个人连着做的两件事。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些事没有摊开讲，心里一直不踏实",
+   "why": "替读者编经历，还暗示是读者没说实话。",
+   "fix": "加「也许」，改成话只说一半、有些事后来才知道。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你可能以为那件事早就过去了",
+   "why": "「那件事」没有交代过，等于替读者设了前提。",
+   "fix": "改成「也许有件你以为早就过去的事」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有件没说透的事，是你们一起绕着走的",
+   "why": "把两人间有心结写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一些之前没讲的事浮了上来",
+   "why": "把关系里的情形写成既成事实。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "也许有个小小的亏欠，你对外只说是忘了",
+   "why": "说读者欠了人又撒谎，偏指责；结尾又是安慰的套路。",
+   "fix": "换成怕被看出底气不足这一层。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "大家照常相处，那点不对劲一直压在平静下面",
+   "why": "把身边人的旧账写成事实，也是「起头没弄好」的老写法。",
+   "fix": "改写正路走不通才动了别的念头，留余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

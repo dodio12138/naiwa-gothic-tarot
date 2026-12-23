@@ -1,0 +1,192 @@
+[
+ {
+  "at": "up.future",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "想要的可能会越添越多，每次满足的时间却越来越短。也许有一个很平常的早上，你发现自己伸手只是因为习惯，那一刻的清醒，可能正好够你停一停。",
+  "new_zh": "想要的可能会越添越多，每次满足的时间却越来越短。也许哪天拆开一个包裹，你想不起当初为什么那么想要它，那一刻的清醒，可能正好够你停一停。",
+  "old_en": "The wants may multiply while each satisfaction lasts a shorter time. Then on some ordinary morning you might notice you're reaching out of mere habit, and that clear moment could be just enough to make you pause.",
+  "new_en": "The wants may multiply while each satisfaction lasts a shorter time. Then one day you might open a parcel and be unable to recall why you wanted it so badly, and that clear moment could be just enough to make you pause.",
+  "why": "长期服药的人：早上伸手只是因为习惯、可以停一停，会读成停掉早上那顿药"
+ },
+ {
+  "at": "up.obstacle",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "麻烦在于它确实让你舒服。每次打算停下，好处立刻就想得起来，代价却要隔几天才看得见，这杆秤一开始就是歪的。",
+  "new_zh": "麻烦在于它当场就给甜头。把难办的事推到明天，马上就轻松了，代价要隔几天才看得见，这杆秤一开始就是歪的。",
+  "old_en": "The trouble is that it truly does feel good. Whenever you mean to stop, the benefits come to mind at once, while the price takes days to show; the scales are tilted before you've even begun to weigh.",
+  "new_en": "The trouble is that it pays out on the spot. Push a hard task to tomorrow and the relief is immediate, while the price takes days to show; the scales are tilted before you've even begun to weigh.",
+  "why": "长期服药、靠止痛的人会把「让你舒服、每次打算停下」读成在说药"
+ },
+ {
+  "at": "up.mind",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "有个念头反复回来，你正想着别的，它就插进来再替自己说几句好话。你越命令自己不去想，它坐得越稳；由它在边上坐着，手上的事也还能接着做。",
+  "new_zh": "你正想着别的，那本看到一半的小说又插进来，替自己说几句好话：就一章，正到要紧处。由它在边上说，你手上的事也还能接着做。",
+  "old_en": "One thought keeps coming back. You're busy with something else and it cuts in to plead its case again. The more you order it out, the more firmly it sits; leave it sitting there, and you can still get on with what's in your hands.",
+  "new_en": "You're busy with something else when that half-read novel cuts in to plead its case: just one chapter, right at the good part. Let it chatter in the corner, and you can still get on with what's in your hands.",
+  "why": "有轻生念头的人：反复回来、替自己说好话的念头，原文叫人由它坐着"
+ },
+ {
+  "at": "up.disturbance",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "可能是偶然看见别人得到了一样你也想要的东西。回到自己这边，晚饭还是那顿晚饭，你吃着却觉得淡了一点。",
+  "new_zh": "可能是路过橱窗时多看的那一眼。回到住处，样样照旧，那样东西却像跟着你进了门，吃晚饭的时候还在想它。",
+  "old_en": "Perhaps you happened to see someone else with a thing you'd wanted too. Back at your own table it was the same supper as ever, and it tasted a little bland.",
+  "new_en": "Perhaps it was one extra glance as you passed a shop window. Back where you live everything was as before, except that the thing seemed to have followed you in, and you were still thinking about it over supper.",
+  "why": "求子的人：别人得到了你也想要的，自己的饭都淡了"
+ },
+ {
+  "at": "up.conflict",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "「真在乎就会答应」这种话，一出口就把人拴住了。答应了不痛快，不答应又像不够在乎，到头来，两边都觉得自己被捏着。",
+  "new_zh": "「真在乎就会答应」这种话，一出口就把人拴住了。答应了不痛快，不答应又像不够在乎，到头来，连那一声「好」听着也不像真心的。",
+  "old_en": "“If you really cared, you'd say yes” ties a person up the moment it's spoken. Agreeing feels bad, and refusing looks like not caring enough, so in the end you may both feel held by the collar.",
+  "new_en": "“If you really cared, you'd say yes” ties a person up the moment it's spoken. Agreeing feels bad, and refusing looks like not caring enough, so in the end even the yes doesn't sound as though it's meant.",
+  "why": "被控制的人会被「两边都觉得被捏着」摆成各打五十大板"
+ },
+ {
+  "at": "up.shared",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "越亲近，越容易想要全部：全部的时间，全部的秘密。发现自己有占有心不必慌，把界线在哪里谈清楚，靠近时也许更踏实。",
+  "new_zh": "越亲近，越容易想要全部：全部的时间，全部的秘密。想要是一回事，给不给是另一回事；两个人各有一块不必交出来，靠近时也许更踏实。",
+  "old_en": "The closer you get, the easier it is to want everything: all the time, all the secrets. Finding you're possessive is no cause for alarm. Talk about where the lines are, and closeness may feel more secure.",
+  "new_en": "The closer people get, the easier it is to want everything: all the time, all the secrets. Wanting is one thing and being given is another. When each has a part that needn't be handed over, closeness may feel more secure.",
+  "why": "被控制的人会把「占有心不必慌」读成查问和管束很正常"
+ },
+ {
+  "at": "up.cost",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "它可能要你拿自由来付，而且是分期的：这次一个晚上，下次一条原则。每一笔都不大，所以不容易察觉加起来有多少。",
+  "new_zh": "它可能要你拿自由来付，而且是分期的：这次一个晚上，下次一条原则。每一笔都不大，所以不容易察觉加起来有多少。",
+  "old_en": "It may ask to be paid in freedom, and by installments: an evening this time, a principle the next. No single payment is large, so the total is easy to miss.",
+  "new_en": "It may ask to be paid in freedom, and by instalments: an evening this time, a principle the next. No single payment is large, so the total is easy to miss.",
+  "why": "installments 是美式拼写"
+ },
+ {
+  "at": "up.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "越是被说成「别碰」的题目，你越好奇：人为什么会着迷，规矩又是替谁立的。往深处读的时候，也读一读让你不舒服的那几页。",
+  "new_zh": "画里石台上刻的那种唬人图案，你看了不躲，倒想查清楚它从哪里来，是谁先画的，又从什么时候起叫人害怕。越没人肯细说，你越坐得住。",
+  "old_en": "The more a subject is marked “keep off,” the more curious you get: why people become obsessed, whom the rules were made for. As you read deeper, read the pages that make you uncomfortable too.",
+  "new_en": "Faced with an alarming emblem like the one carved on the stone in the card, you don't look away; you want to know where it came from, who drew it first and when people began to fear it. The less anyone explains, the longer you'll read.",
+  "why": "换成牌里的图案；也避开劝人往「别碰」的题目深处读"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你有野心，想被看见，也想要配得上的回报，这些不必遮掩。值得多看一眼的是，头衔和数字从哪天起开始替你决定方向。",
+  "new_zh": "你有野心，想被看见，也想要配得上的回报，这些不必遮掩。画里那座石台坐着气派，也硌人；值得想想的是，你要那个座位，还是要坐在那里能做的事。",
+  "old_en": "You're ambitious; you want to be seen and to be properly rewarded, and there's no need to hide it. What deserves a second look is when titles and numbers began choosing the direction for you.",
+  "new_en": "You're ambitious; you want to be seen and properly rewarded, and there's no need to hide it. The stone seat in the card looks grand and can't be comfortable. It's worth asking whether you want the seat or what you could do from it.",
+  "why": "用石台替掉头衔和数字的通用说法"
+ },
+ {
+  "at": "up.community",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "热闹的圈子对你可能很有吸引力，进去了就不太想出来，口味也跟着大家走。你喜欢有人陪着一起疯，也许还想留住一点只属于自己的怪脾气。",
+  "new_zh": "要是一屋子人都戴着小弯角来，你也许一下子就放松了，怪一点也不用解释。你喜欢有人陪着一起疯，也想留几样只有自己懂的趣味。",
+  "old_en": "A lively circle may have a strong attraction for you: once in, you'd rather not leave, and your tastes start to follow everyone else's. You love company in your wildness, and might also like to keep a few oddities of your own.",
+  "new_en": "If a whole room turned up in little headband horns, you might relax at once, with no need to explain your oddities. You love company in your wildness, and you'd also like to keep a few tastes that are yours alone.",
+  "why": "用弯角发箍换掉泛泛的热闹圈子"
+ },
+ {
+  "at": "up.resources",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "钱和好东西对你有很实在的吸引力，手里有一点，心就安一点。要是有哪样让你惦记的时候比用它的时候还多，可以停下来看看它。",
+  "new_zh": "钱和好东西对你有很实在的吸引力，手里有一点，心就安一点。它们像画里胸前那条金链，好看，也有分量，偶尔可以摘下来掂一掂。",
+  "old_en": "Money and fine things have a very real attraction for you, and having a little in hand settles your mind. If there's something you spend more time fretting over than using, it may be worth stopping to look at it.",
+  "new_en": "Money and fine things have a very real attraction for you, and having a little in hand settles your mind. They're like the gold chain in the card, handsome and heavy, worth taking off now and then to feel the weight.",
+  "why": "补一处牌里的金链"
+ },
+ {
+  "at": "rev.future",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "再走一段，那件事在你日子里占的地方可能会小下去。中间也许还要反复，回头一两次，不等于前面的都不算。",
+  "new_zh": "再走一段，那个老习惯在你日子里占的地方可能会小下去。中间也许还要反复，又犯了一两次，不等于前面的都不算。",
+  "old_en": "Further along, it may come to take up less room in your life. There might be some back and forth on the way, and turning back once or twice wouldn't cancel the distance you've covered.",
+  "new_en": "Further along, the old habit may come to take up less room in your life. There might be some back and forth on the way, and slipping once or twice wouldn't cancel the distance you've covered.",
+  "why": "只说「那件事」，丧亲的人会读成那个人会变小；「回头一两次」也会被读成回到伤人的关系里"
+ },
+ {
+  "at": "rev.other",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你觉得对方正从什么东西里往外挣，有时想靠着你，有时又要一个人待着。你能做的好像只是把门开着，进来还是出去，都不多问。",
+  "new_zh": "你觉得对方正从什么东西里往外挣，有时想靠着你，有时又要一个人待着。你看着，想帮，也会觉得累，这两种心情都算数。",
+  "old_en": "You sense that this person is working free of something, sometimes wanting to lean on you, sometimes needing to be alone. All you can do, it seems, is leave the door open and not ask much about the coming and going.",
+  "new_en": "You sense that this person is working free of something, sometimes wanting to lean on you, sometimes needing to be alone. Watching, you'd like to help, and you also get tired; both feelings count.",
+  "why": "被伤害的人会读成该一直给对方留门；家里有人出状况时，「不多问」也不对"
+ },
+ {
+  "at": "rev.hopes",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "门开着，你在门口站了一会儿。外面的自由你想了很久，只是往后的日子怎么过，都得自己一样样来定，这也让人发怵。",
+  "new_zh": "时间怎么花，钱怎么用，都由自己来定，这样的日子你想了很久。真要轮到自己定，又有点发怵：从前那样习惯替你填满的空当，往后得自己安排。",
+  "old_en": "The door is open and you've been standing in it for a while. You've long wanted the freedom out there. But from here on, how to live is yours to work out piece by piece, and that's daunting too.",
+  "new_en": "Deciding for yourself how your time and money are spent is something you've wanted for a long while. Actually having to decide is a bit daunting too: the gaps that old habit used to fill would now be yours to arrange.",
+  "why": "有轻生念头的人：门开着、站在门口、外面的自由想了很久"
+ },
+ {
+  "at": "rev.spirit",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你看得很重的那样东西，也许正从高处慢慢下来，日子不再绕着它转。空出来的地方不用急着再摆一个上去，清静本身也可以是一种依靠。",
+  "new_zh": "你也许曾把一样东西供得很高，比如别人的掌声，现在看它的眼光平了些。让你踏实的换成了更近的事：晒干的衣服，一顿自己做的饭。",
+  "old_en": "Something you set great store by may be slowly coming down from its height, and your days no longer revolve around it. You needn't hurry to put another in its place; quiet can be something to lean on too.",
+  "new_en": "You may once have put something on a very high shelf, other people's applause, say, and now you look at it more levelly. What steadies you has moved closer: washing dried in the sun, a meal you cooked yourself.",
+  "why": "丧亲的人会读成看重的人从日子里退下去、不必再找一个；情绪低的人会读成没了寄托"
+ },
+ {
+  "at": "rev.shadow",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "走出来之后，你可能有点瞧不上还在里面的人。也许是怕他们提醒你，那地方你也待过，而且并不全是难受。",
+  "new_zh": "走出来之后，你可能有点瞧不上还在里面的人。也许是怕他们让你想起，自己也在那里待过；那时的你，其实已经在尽力了。",
+  "old_en": "Having got out, you may look down a little on those still inside. Perhaps you're afraid they'll remind you that you were there once too, and that it wasn't all bad.",
+  "new_en": "Having got out, you may look down a little on those still inside. Perhaps you're afraid they'll remind you that you were there once too; and the person you were then was already doing what they could.",
+  "why": "戒瘾的人和离开伤人关系的人：「并不全是难受」等于递了一个回去的理由"
+ },
+ {
+  "at": "rev.gravity",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "前面的日子在拉你，它不出声，也不催。吸引你的也许很平常：醒来不用先惦记那一样，出门往左往右都行。",
+  "new_zh": "前面的日子在拉你，它不出声，也不催。吸引你的也许很平常：醒来先伸个懒腰，不急着去看什么，出门往左往右都行。",
+  "old_en": "The days ahead are drawing you, without a sound and without hurrying you. What attracts you may be quite ordinary: waking without having to think of that one thing first, and being free to turn left or right at the door.",
+  "new_en": "The days ahead are drawing you, without a sound and without hurrying you. What attracts you may be quite ordinary: a long stretch on waking with nothing you must check, and being free to turn left or right at the door.",
+  "why": "长期服药的人会把「醒来不用先惦记那一样」读成不用吃药"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "你开始怀疑一些从前不敢碰的大道理，想知道它凭什么管着你。你像站在画里那扇拱窗的里面，听人讲了很久窗外的事，想亲自去看一看。",
+  "new_zh": "你开始怀疑一些从前不敢碰的大道理，想知道它凭什么管着你。换一座城市，同一件事也许就有另一套规矩，人们照样吃饭逛街，你很想去看看。",
+  "old_en": "You've begun to doubt certain grand principles you never dared touch, and to ask what gives them authority over you. You're like someone at the arched window in the card who has long been told what lies outside and wants to go and see.",
+  "new_en": "You've begun to doubt certain grand principles you never dared touch, and to ask what gives them authority over you. In another city the same thing may go by quite different rules, and people still shop and have dinner; you'd like to go and see.",
+  "why": "有轻生念头的人：站在窗里听了很久窗外、想亲自出去看看"
+ },
+ {
+  "at": "rev.joy",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "玩得不带愧疚，对你是件新鲜事。跳一支舞，画一张没人要看的画，够了就放下，快乐不必非得大到收不住。",
+  "new_zh": "玩得不带愧疚，对你是件新鲜事。披上深红斗篷闹一个晚上，闹够了叠好放回柜子，快乐不必非得大到收不住。",
+  "old_en": "Having fun without guilt is a novelty for you. Dance to one song, paint a picture nobody needs to see, and put it down when you've had enough. Pleasure doesn't have to be so big that it runs away with you.",
+  "new_en": "Having fun without guilt is a novelty for you. Put on a crimson cape and be outrageous for an evening, then fold it away when you've had enough. Pleasure doesn't have to be so big that it runs away with you.",
+  "why": "补牌里的斗篷"
+ }
+]

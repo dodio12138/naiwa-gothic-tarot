@@ -1,0 +1,104 @@
+{
+ "card": "swords_11",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "有个细节让你心里打了个问号，又被你顺手放过去了。",
+   "why": "单抽第一眼就把猜测说成事实。刚发现被欺骗、或亲人病情被耽搁的人，会读成「你早看见了，是你自己放过去的」。",
+   "zh": "也许有个细节让你心里打过问号，只是还没来得及细想。留意这类小小的不对劲，线索常常就藏在「好像哪里没说全」的地方。",
+   "en": "Some detail may have put a question mark in your mind that you haven't had time to look at. Notice these small things that don't quite add up; the clue is often where the story seems to have been left incomplete.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的问题会一个接一个：去了哪里，和谁一起。答到第三个，回话就短了",
+   "why": "冲突全算在「你问太多」上，举的例子又正好是查行踪。被伴侣骗过的人会读成：是你追问，才把关系弄僵的。",
+   "zh": "一个想把事情问清楚，一个听着像在被盘问。答到第三个，话就短了，话一短，想问的反倒更多，两个人都有点不舒服，又说不出哪里不对。",
+   "en": "One of you wants to get things clear, and to the other it sounds like an interrogation. By the third question the answers get shorter, which only leaves more to ask. You're both a little uncomfortable, and it's hard to say why.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿的「想弄明白没有错」等于替发问的一方撑腰，被伴侣查问的人会被扎到，删掉；留下原文「答到第三个就短了」的具体。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "The lighter your voice, the more closely you're listening.",
+   "why": "中文「话说得越轻」顺着上文是指别人随口说的话，英文写成了「你自己的声音越轻」，两边说的不是同一个人。",
+   "zh": "别人说「随便问问」，你也许一个字都不信，因为你自己每次说随便问问，都不随便。话说得越轻，你的耳朵竖得越直。",
+   "en": "When people say they're “just asking”, you may not believe a word, because whenever you say it, you never are. The more lightly a thing is said, the more closely you listen.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "在朋友里，你常是带来新消息、抛出新话题的那个。",
+   "why": "直接当作用户有一群朋友。没有朋友圈的人第一句就对不上。",
+   "zh": "几个人聚到一起时，带来新消息、抛出新话题的，也许常常是你。你期待的可能是这样一群人：争论时很认真，争完还一起去吃饭。",
+   "en": "When a few people get together, you may often be the one who brings the news and tosses out a new topic. What you hope for could be a group that argues in earnest and then goes off to dinner together.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "这种累越躺越沉，要站起来动一动才散得开。",
+   "why": "重病、长期乏力或刚失去亲人、起不来床的人，会读成「你累是因为躺着不动」；也等于劝需要卧床的人别躺。",
+   "zh": "坐着想了一天，脑子跑出去很远，腿一步也没走，人却累得很。这种累，有时起来走几步会松一点；身上要是没力气，先躺着也行，不用硬撑。",
+   "en": "You've sat thinking all day, your mind covering miles and your legs not a step, and you're worn out. A few steps can sometimes loosen this kind of tiredness; if you haven't the strength, lying down is fine too, with no need to push.",
+   "resolution": "fixed",
+   "note": "问题成立。按审稿改，把原文「脑子跑、腿没走」的画面留住。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "多花的钱不算什么",
+   "why": "欠债、失业、手头紧的人读到「多花的钱不算什么」会很刺眼，对他们每一笔都算什么。",
+   "zh": "听来的便宜未必便宜。谁说哪家划算、哪里要涨，你也许跟着跑过几回，多花的钱是一笔，被消息赶来赶去的工夫又是一笔。",
+   "en": "A bargain you hear about isn't always a bargain. This shop is cheaper, that price is going up, and you may have gone chasing it a few times. The extra money is one cost; the hours spent running after tips are another.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.self",
+   "ok": true,
+   "note": "信息量够了，怕露怯、用玩笑带过、盼人追问三层都在，不伤人。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "已改成想把话说痛快、也想动手做点什么，贴合尖刻和空谈，不再是问不到答案。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "末句带一点行动，但落在「你有好视野和一肚子问题」，和 up.advice 找反例不重。"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "写的是草稿箱这个现成办法，和 rev.advice 查出处是两件事。"
+  },
+  {
+   "at": "up.body",
+   "ok": true,
+   "note": "「难得彻底放松」只是状态，不提症状；和别的牌撞「听响动」属雷同，本轮不查。"
+  }
+ ]
+}

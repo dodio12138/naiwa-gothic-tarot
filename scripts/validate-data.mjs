@@ -55,6 +55,7 @@ for (const id of Object.keys(LIGHTS)) if (!seen.has(id)) err(`lights.js：${id} 
 
 /* ── 牌阵 ── */
 const { spreads } = read('data/spreads.json');
+const ROLES = read('ai/positions/roles.json');
 const sIds = new Set();
 for (const s of spreads) {
   const w = `牌阵 ${s.id}`;
@@ -71,6 +72,7 @@ for (const s of spreads) {
     // 横放的牌（cross）压在同一格上，不算重复
     if (!p.cross && cells.has(cell)) err(`${w}：格位 ${cell} 重复`);
     cells.add(cell);
+    if (!ROLES[p.role]) err(`${w}.positions[${i}]：role ${p.role} 不在 ai/positions/roles.json 里`);
     zhen(p.name, `${w}.positions[${i}].name`); zhen(p.meaning, `${w}.positions[${i}].meaning`);
   });
   // 解读用的位置关系、反思问题、原创说明
@@ -84,6 +86,16 @@ for (const s of spreads) {
   if (!['traditional', 'original'].includes(s.category)) err(`${w}：category 只能是 traditional / original`);
 }
 for (const need of ['daily', 'one', 'three', 'five']) if (!sIds.has(need)) err(`缺少牌阵 ${need}（代码里直接用到）`);
+
+/* ── 按牌位解读：每张牌 × 正逆位 × 每个用到的角色 ── */
+const usedRoles = [...new Set(spreads.flatMap((s) => s.positions.map((p) => p.role)))];
+for (const c of cards) {
+  const f = `data/positions/${c.id}.json`;
+  if (!fs.existsSync(path.join(root, f))) { err(`${f}：缺少`); continue; }
+  const d = read(f);
+  if (d.card !== c.id) err(`${f}：card 应为 ${c.id}`);
+  for (const o of ['up', 'rev']) for (const r of usedRoles) zhen(d[o]?.[r], `${f} ${o}.${r}`);
+}
 
 /* ── 原型神殿 ── */
 const { archetypes } = read('data/archetypes.json');

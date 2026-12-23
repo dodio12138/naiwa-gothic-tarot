@@ -1,0 +1,341 @@
+{
+ "card": "cups_10",
+ "read": 76,
+ "verdict": "画面处理得最好，数量、站位、没抬头看彩虹都准，建议、现状、逆位沟通和身体写得具体。要先改正位「精神」和「助力」、逆位「未来」，正在丧亲或孤单的人读了会受伤；「聚会」和「怕扫兴」的母题偏密，英文有几处直译和用错的习语。",
+ "issues": [
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "日子有没有分量，在你看来，就看在乎的人是不是都好好的",
+   "why": "把日子的分量全押在「在乎的人都好好的」上。亲人生病或刚去世的人读到，等于说自己的日子没有分量了。英文 life has weight when the people you love are all right 同样。",
+   "fix": "改成让你觉得有寄托的是和人之间的牵挂和相处，不设「都好好的」这个条件。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你脑子里会先浮出一两个名字",
+   "why": "丧亲或刚分手的人，最先浮出的常是已经不在身边的那个人，后面接「就是眼下可以借的力」会很难受；身边没人的人也被断言有。「平时联系得多不多都不要紧」更把这种情形带了进去。",
+   "fix": "写成留余地的说法，落在现在够得着的人，例如肯顺手搭把手的邻居、同事也算。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "人要凑齐，可能还得再等一等",
+   "why": "预设人终究会齐、只是要等。有亲人离世或关系已断的人，那个「齐」不会再有；「有人心里的疙瘩还没化」又替别人的心里下了判断。",
+   "fix": "不以「凑齐」为目标，直接写聚的方式可能会变，人少些也算数。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "钥匙、账单、周末，你们已经把一部分日子放到了一起",
+   "why": "这个角色只用在黄道十二宫的第八宫，抽牌的人未必有同住的伴侣，这里把同住、共账写成既成事实，单身的人完全套不进去。",
+   "fix": "改成「和人共用的部分」，用「也许」「如果」，家人、室友、伙伴都说得通。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "平时关起门来很和睦，来客一多就容易拌嘴",
+   "why": "只适用于同住的伴侣，朋友、同事用感情共鸣这类牌阵时套不进去。",
+   "fix": "换成不限同住的摩擦，例如一个想多叫些人，一个只想两个人待着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "眼前的人和事，可能都被你悄悄拿去和它比对过",
+   "why": "和 rev.hidden「一直拿别人的热闹当标准……失望里有一半是比出来的」同是拿现实去比一个理想画面，正逆位同一角色撞了；「对完美的期待太高」又是逆位牌义。rev.obstacle（「应该」的清单）、rev.origin（很高的期待）、up.hopes（画面想过很多次）也是这层。",
+   "fix": "up.hidden 改写归属感在暗处起的作用，例如不自觉地照顾气氛，或悄悄把别人的事当自己的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "就像画里左右两边的那两个，离得不算近",
+   "why": "和 rev.whole「画里两个大的也没有靠在一起，各站一边」用同一处画面讲同一个意思（要归属，也要自己的地方），up.bond「谁也不必时时贴着谁」又说一遍。",
+   "fix": "rev.whole 换一处画面，或改讲别的两面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "下班以后还有力气爱人的那一种",
+   "why": "和 up.daily「你留得出力气，去陪在意的人吃晚饭」是同一句意思，日常和志业没分开。",
+   "fix": "daily 只写共事合得来、活儿分得匀；留力气的意思放在 calling。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你为体面的相聚花了不少，过后还是觉得缺点什么",
+   "why": "逆位的「一场聚会」撑了太多段：message（合照）、future（小聚）、advice（下一次聚会）、conscious（挑日子）、hopes（每次相聚）、cost（有些场合独自回家）、body（一场聚会下来）、mind（排练见面）、shadow（到要聚的时候）、resources，共十段；照片和画框也在 message、present、persona、gain 出现四次。",
+   "fix": "留五六段，其余写价值观不合、期待太高、距离这几层的日常情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你被「别让大家失望」牵着走",
+   "why": "怕扫兴、先顾别人反复出现：self（垫在中间）、environment（往哪边迈一步好像都会让谁失望）、persona（先忙着让别人舒服）、joy（自己那份忘了拿）、daily（多揽几份活）、gravity、calling（让所有人都满意）。environment 和 gravity 尤其像同一段。",
+   "fix": "environment 改写分歧或距离；joy、calling 至少换掉一段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你们都带着各自的老规矩来",
+   "why": "和 rev.shared「谁的习惯算数，各自的老朋友占多大位置」、up.shared「从各自带来的老样子，长成一起商量出来的新样子」是同一层意思；前半段又在写差异，更像冲突，共同基础只剩末半句。",
+   "fix": "common 直接写两个人共有的东西，规矩磨合留给 shared。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "don't sleep on a quarrel",
+   "why": "sleep on something 在英文里是「先放一晚再想」，意思正好接近相反，不是「生气不过夜」。",
+   "fix": "改成 never go to bed angry。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "actually, I'm not that great",
+   "why": "这句在英文里会读成「其实我这人没那么好」，不是「其实我过得不太好」。",
+   "fix": "改成 actually, I'm not doing so well。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "what needs discussing gives way each time to some later occasion",
+   "why": "逐字翻译「让给了下一回」，加上 “Don't spoil it” sits on top，英文读者要猜。",
+   "fix": "改成 so the conversation you need keeps getting put off 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Happiness together often comes in a light form",
+   "why": "「comes in a light form」不是英文说法，读不出「圆满常常很轻」。",
+   "fix": "改成 Being happy together often looks like very little。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "your feet incline",
+   "why": "feet incline 不自然，是「脚就往哪里偏」的直译。",
+   "fix": "改成 that's the way you drift。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "it turned over the differences you usually step around",
+   "why": "「翻出来」译成 turned over，意思成了翻个面或移交。",
+   "fix": "改成 brought up 或 dug up。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Someone made an effort",
+   "why": "「谁勉强了一下」是勉强笑、勉强配合，made an effort 读起来像夸人用心。",
+   "fix": "改成 Someone had to force it。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "屋里亮着灯，人都到齐了，这个画面你想过很多次",
+   "why": "有亲人离世的人，「到齐」不会再有，读来会疼；和逆位未来「凑齐」是同一个问题。",
+   "fix": "不写到齐，改写亲近本身既让人向往、也让人多出担心。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "几个要紧的人凑得齐，心也在一处",
+   "why": "同上，拿「凑齐」当好日子的条件。",
+   "fix": "改成和几个谈得来的人安心相处。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "哪里有一盏等你吃饭的灯",
+   "why": "断言有人在等，独居或刚失去亲人的人读来难受；「脚」也和 cups_08 重复。",
+   "fix": "改成说话有人接、坐下不用客气。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你曾经在一群人里待得很踏实",
+   "why": "过去是猜测，没有余地（common 第 6 条）。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们正处在很合拍的日子里",
+   "why": "把两人的情形写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都把「在一起」看得很重",
+   "why": "共同基础是猜测，没有余地。",
+   "fix": "加「大概」「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "几个人高高兴兴说了声「一起吧」",
+   "why": "替用户编了一个开头的场面。",
+   "fix": "加「大概」「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也同在一幅画里，哪个都不用请出去",
+   "why": "「两面可以同在」是几张牌共用的收法（common 第 3 条）。",
+   "fix": "换骨架，写在热闹和安静之间来回。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "原来的圈子也许要添一个位置",
+   "why": "「扰动」扎堆用「也许」起头（common 第 4 条）；「大家都乐意」替别人下了判断。",
+   "fix": "余地挪位，加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你因此很会看气氛说话",
+   "why": "过去是猜测，没有余地。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "闹过别扭还愿意回来坐下的人，是你手里实在的依靠",
+   "why": "断言有这样一个人，关系刚断的人套不进去。",
+   "fix": "改成「要是有谁」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们在外人面前配合得很好",
+   "why": "把两人的情形写成事实。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "合在一起的生活，有几处接缝还没对齐",
+   "why": "默认有同住的人（common 第 5 条）。",
+   "fix": "改成和人共用的东西。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "挑出来的照片也是最齐的那张",
+   "why": "照片和画框在 message、present、persona、gain 出现四次。",
+   "fix": "去掉照片，改成换话题。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

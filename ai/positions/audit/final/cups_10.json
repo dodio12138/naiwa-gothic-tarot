@@ -1,0 +1,192 @@
+{
+ "card": "cups_10",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "圆满常常是很轻的样子：饭桌上没人看手机，走路时步子碰巧一致。",
+   "why": "独居、没有朋友、刚失去亲人的人抽到每日一签，看到的全是自己没有的画面。留一样陌生人之间也会有的。",
+   "zh": "圆满常常是很轻的样子：走路时步子碰巧一致，进门时前面的人替你扶了一下门。这样的片刻稍一分心就错过，值得多看两眼。",
+   "en": "Happiness among people often looks like very little: footsteps falling into time on a walk, someone ahead of you holding the door. Moments like these slip by if your mind wanders, and they deserve a second look.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "有一处关系眼下是暖的，可能是家里，也可能是一两个处得来的人。",
+   "why": "说得很肯定；独居、没有朋友、家里正闹翻的人会觉得「别人都有，就我没有」。",
+   "zh": "也许有一处关系眼下是暖的，不一定在家里，哪怕只是一个见了面会点头的人。没什么大事发生，各忙各的，也觉得自在。",
+   "en": "There may be a warm spot somewhere in your life just now, not necessarily at home; it could be no more than someone who nods when you meet. Nothing much happens, each of you gets on with things, and you feel at ease.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "楼上孩子跑过的脚步",
+   "why": "刚流产、失去孩子或求子不得的人，听见楼上孩子的脚步未必会「松下来」。换一样别的响动。",
+   "zh": "饭菜的香气，门口换鞋的声音，楼道里有人打招呼，这些家常的响动容易让你松下来。你的身体不求多安静，要的是一点人气。",
+   "en": "The smell of cooking, shoes coming off by a door, neighbours greeting each other on the stairs: homely sounds like these help you loosen. Your body doesn't need much silence, only some sign of people about.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你脑子里装着好几个人的日程，谁几点到，谁最近话少。",
+   "why": "把「有好几个要惦记的人」写成了事实，独居或没有朋友的人对不上。",
+   "zh": "你脑子里可能装着别人的不少事，谁几点到，谁最近话少。这些惦记让你踏实，也很占地方，自己的那件事常被排在最后一行。",
+   "en": "Your head may hold a good deal of other people's business: who arrives when, who's been quiet lately. Keeping track of it steadies you and also takes up space, and your own item often ends up on the bottom line.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许是桌边多了一个位置要安排，热热闹闹的，谁都高兴。",
+   "why": "「桌边添一个位置、谁都高兴」最先让人想到添了孩子或新伴侣，刚流产、离婚的人会被戳到；刚失去亲人的人桌边是少了一个位置。",
+   "zh": "也许是有人提议换个过法，热热闹闹的，多半都说好。真换起来，各人的老习惯碰到了一起，连几点开饭都成了话题。",
+   "en": "Perhaps somebody suggested doing things differently, and most people cheerfully agreed. Once the change began, all the old habits bumped into one another, and even what time to eat became a matter for discussion.",
+   "resolution": "fixed",
+   "note": "成立。改稿「换个过法」太空，说成具体的「换个法子聚」。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "和你一起做事的人大多合得来，活儿分得匀，有谁忙不过来就搭一把。",
+   "why": "失业的、在单位受排挤的人读到是反话，说得又很肯定。",
+   "zh": "和人一起做事，你大概看重活儿分得匀，有谁忙不过来就搭一把。要是处得久了，一个眼神就知道该递什么，能省下不少口舌。",
+   "en": "When you work with others, you probably care that the load is evenly split and that anyone swamped gets a hand. Given enough time side by side, a glance can be enough to know what to pass across, which saves a good deal of talk.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也许没有谁排挤你，是那句「其实不太好」一直没说出口，也就没人知道你在外面。",
+   "why": "正被冷落、被家人伤害的人会读成「没人排挤你，是你自己不说」；说过却没人理的人更难受。",
+   "zh": "明明有人在身边，你还是觉得自己站在画框外头。那句「其实不太好」，可能一直没找到时候讲，也可能讲过了，没有人接住。",
+   "en": "There are people around you, and still you feel you're standing outside the frame. Perhaps the right time to say “actually, I'm not doing so well” never came, or perhaps you did say it and nobody took it up.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "要是有谁闹过别扭还愿意回来坐下，这个人就是你实在的依靠。",
+   "why": "被伴侣或家人伤害过的人，每次闹完对方都会「回来坐下」。这里等于告诉他那个人就是依靠，还说见过难看的样子更经得起事。落在助力位，会被当成留下的理由。",
+   "zh": "要是有个人，你在面前不用装作没事，说了不同意也照样自在，这个人就是实在的依靠。你们不必像画里站得那么齐整，聊得到一处就够。",
+   "en": "If there's someone you needn't pretend with, someone you can disagree with and still feel at ease, that's something solid to lean on. You don't have to line up as neatly as the figures in the picture; being able to talk is enough.",
+   "resolution": "fixed",
+   "note": "成立。改稿中文首句不顺，「聊得到一处」又和「说了不同意」相反，改成「能说上真话」。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的失望里，可能有一半是比出来的。",
+   "why": "刚失去亲人、被家人伤害、独居的人，会读成「你的难过有一半是自找的，没那么严重」。",
+   "zh": "也许你一直拿别人的热闹当标准，屏幕里的，朋友口中的，露出来的都是最好看的一面。你本来就有的那份失望，可能因此又重了一点。",
+   "en": "Perhaps you've been taking other people's happy scenes as the standard, on screens or in friends' stories, where only the prettiest side shows. The disappointment you already had may feel a little heavier because of it.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "没有谁真的拉你，是你一想到某张失落的脸，就先把自己的打算收起来",
+   "why": "被家人或伴侣控制、施压的人会读成「没人逼你，是你自己要这样」。",
+   "zh": "你被「别让大家失望」牵着走。有时是真有人开口要求，有时只是想到某张失落的脸，你就先把自己的打算收起来，往别人希望的方向挪。",
+   "en": "What leads you is “don't let everyone down.” Sometimes someone does ask it of you; sometimes you only have to imagine one crestfallen face, and you put your own plans away and edge toward where others would like you to be.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "对缝的时候难免磨人，磨过的地方，往往贴得更牢。",
+   "why": "被伤害的人会读成「磨一磨、忍一忍，关系会更牢」。",
+   "zh": "和人共用的东西，可能有几处接缝还没对齐：谁的习惯算数，花销怎么摊，各自留多少余地。对缝难免磨人，哪一处对不上，可以直说，不必硬贴。",
+   "en": "What you share with others may have seams that don't line up yet: whose habits count, how costs are split, how much room each keeps. Fitting them is wearing work, and where one won't meet, you can say so and needn't force it.",
+   "resolution": "fixed",
+   "note": "成立，照用；英文 where one won't meet 指代不清，补成 a seam。"
+  },
+  {
+   "at": "rev.option",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你也许才不把每次意见不合都当成大事。",
+   "why": "和逆位 support 同类：被伴侣或家人伤害的人会读成「习惯了就好，是你太当回事」。",
+   "zh": "拌嘴可能会比客套话多。今天为怎么过节争两句，明天照样坐一张桌子吃饭，要过些时候，你也许才分得清哪些只是拌嘴，哪些得认真谈。",
+   "en": "There might be more bickering than politeness: a few sharp words over the holidays one day, the same dinner table the next. It could take a while to tell which disagreements are only bickering and which need a proper talk.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "写回时补改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev（整面）",
+   "ok": true,
+   "note": "「话没摊开说」仍多，但 bond（人前配合、独处话短）、common（都以为不用解释）、conflict（两幅将来）分得开。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "有「可能」，写的是小账本，不算编经历。"
+  },
+  {
+   "at": "up.present",
+   "ok": false,
+   "note": "仍断言「有一处关系是暖的」，独居的人会被刺，已给改稿。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "「也许就在不远处」，说的是邻居、同事的小忙，不要求有亲近的人，可以。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "「人少一些……不照老样子来也算数」对丧亲的人是体谅，没有催促。"
+  },
+  {
+   "at": "up.environment",
+   "ok": true,
+   "note": "已有「也许有几个」，可以。"
+  },
+  {
+   "at": "up.mind",
+   "ok": false,
+   "note": "和 pentacles_13 已拆开；「装着好几个人的日程」仍写成事实，已给改稿。"
+  },
+  {
+   "at": "rev.whole",
+   "ok": true,
+   "note": "写的是又硬又热的脾气，没有把争吵说成伤害，可以。"
+  }
+ ]
+}

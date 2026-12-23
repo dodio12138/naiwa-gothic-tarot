@@ -1,0 +1,184 @@
+{
+ "card": "wands_10",
+ "issues": [
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "q": 2,
+   "severity": "高",
+   "quote": "到了那边就能全放下，这笔账你算过好几遍",
+   "why": "「到了那边」是死后的说法，接「全放下」「算过好几遍」「路越短」，有轻生念头的人和重病的人都会读错。英文 put it all down 一并改明确。",
+   "zh": "把这一捆送到地方，就能腾出手来了，这笔账你算过好几遍。路越短，你抱得越紧，就怕在最后几步掉了一根，让人觉得前面那些都不算数。",
+   "en": "Once the bundle is delivered you'll have your hands free; you've worked that out many times. The shorter the road, the tighter you hold on, afraid that dropping one in the last few steps would make the rest seem not to count.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "高兴要晚一步才来",
+   "why": "陪护临终家人的人，担子放下多半意味着人走了，读到放下之后会高兴，就是「你其实松了口气」。",
+   "zh": "这捆东西也许真能被你抱到地方。放下的那一刻，可能先觉得胳膊发酸，心里是什么滋味要晚一步才知道，也可能这才想起，一路上没怎么抬头看过。",
+   "en": "You might really carry this bundle all the way. When you set it down, the ache in your arms may come first and whatever you feel about it a little later, and it could strike you then that you hardly looked up the whole way.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "有几样是你自己抢着揽下来的",
+   "why": "被家里推着照顾病人、替人还债的人没得选，断言是自己抢来的，就是「是你的错」。英文 rushed to claim 更重。",
+   "zh": "你心里可能藏着一点怨气，觉得怎么总是你。这话不好意思说出口，也许因为有几样当初是你点了头的，虽然点头的时候未必有得选。",
+   "en": "You may be hiding a little resentment that it's always you. It's awkward to say aloud, perhaps because you agreed to some of that load at the start, even if you hadn't much choice when you did.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个没有安排的下午，对你来说比多一份进账更难得",
+   "why": "失业的人空闲太多，缺的正是进账；欠债的人读到像在说钱不算什么。",
+   "zh": "你最常付出去的是时间和体力，而且很少记账。空闲也许同样紧缺：一个什么都不用操心的下午，你可能很久没有过了。",
+   "en": "What you spend most is time and effort, and you seldom keep a tally. Ease of mind may be just as short: it could be a long while since you had an afternoon with nothing to worry about.",
+   "resolution": "fixed",
+   "note": "成立。改稿中文仍写「空闲紧缺」，失业的人还是对不上，和英文 ease of mind 也不一致，统一成清静。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "情分并没有少，少的是一次摊开来说的分工",
+   "why": "刚被欺骗或在关系里受伤害的人，会读成「感情还在，只是家务没分好」。去掉对感情的判断。",
+   "zh": "两个人的事眼下大多压在其中一个人身上：记日子、做安排、收拾残局。从你的角度看，缺的是一次摊开来说的分工，哪些归谁，哪些可以轮着来。",
+   "en": "Most of what the two of you share is resting on one person just now: remembering dates, making plans, clearing up. From where you stand, what's lacking is an open talk about who does what, and which parts could be taken in turns.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "东西刚放下的那几天，手会觉得空，像是还该抱着什么",
+   "why": "流产、刚失去孩子或宠物的人读到 your arms feel empty, as though they ought to be holding it still，正戳在最疼处；刚分手的人还会读到「你的后悔是错觉」。单抽和每日一签都用这一段，碰上的人最多。",
+   "zh": "刚把一件差事交出去的那几天，人会闲得不自在，总想再去问一声办得怎么样了。这种不习惯，有时会被错当成后悔。",
+   "en": "For the first few days after you hand a job over, having less to do can feel uneasy, and you keep wanting to ask how it's going. That unfamiliar feeling is sometimes mistaken for regret.",
+   "resolution": "fixed",
+   "note": "中文照用；英文第一句理顺。同类的「手空」在 rev.gravity、rev.shared 也有，一并改了。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "手空出来一些了",
+   "why": "刚送走病人的陪护者、刚失业的人，会读成「现在你轻松了」，把失去说成好处。改成不断言手已经空了。",
+   "zh": "哪怕只腾得出一只手，也够做些小事：扶一下门，抬头看看路，接一杯别人递来的水。抱着一大捆的时候，这些都顾不上，现在可以先从这里借点力。",
+   "en": "Even one free hand is enough for small things: holding a door, looking up at the road, taking a cup of water someone offers. With your arms full you couldn't manage them, and they're a place to draw a little strength from now.",
+   "resolution": "fixed",
+   "note": "中文照用；英文末句 from now 会读岔，改顺。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "滑下去的那几样，你可能惦记了很久，后来有的也没人再问起",
+   "why": "流产或没留住亲人的人，会把「自己滑下去的、没人再问起」对到自己身上。把「东西」写明是没顾上的事。",
+   "zh": "从前有段日子，担子也许重过了一个人拿得动的分量，有些事是你交出去的，有些是实在没顾上的。没顾上的那几件，你可能惦记了很久，其实一个人本来就顾不过来。",
+   "en": "For a while the load may have been more than one person could hold; some tasks you handed over and some you simply couldn't get to. You might have fretted for a long time over those, though no one person could have managed them all.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你一度把辛苦当成意义本身，越累越觉得值",
+   "why": "把猜测写成了用户的过去，长年陪护或被迫吃苦的人会觉得被说成自找的。加「也许」。",
+   "zh": "也许有一阵子，你把辛苦当成了意义本身，越累越觉得值。慢慢地，你可能会在不那么费力的事里找到同样的分量，比如陪人走一段路。",
+   "en": "For a time you may have taken hardship for meaning itself: the more tired, the more worthwhile. You might come to find the same weight in things that ask less of you, such as walking part of the way with someone.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "手空了出来……旁边的人正好也空着手，两个人可以什么都不扛",
+   "why": "和 rev.message 同类，而且写的是两个人：流产或失去孩子的伴侣会读成两手空空也好。",
+   "zh": "把几件事交出去以后，你和亲近的人之间，也许会多出一点不谈正事的时间。一起坐一会儿，不办事，也不列清单，先重新习惯只是待在一块儿。",
+   "en": "With a few tasks handed over, there may be a little more time between you and someone close that isn't about getting things done. Sit together for a while with no errand and no list, and get used again to simply being in each other's company.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "手空着不习惯",
+   "why": "和 rev.message 同类：刚失去亲人或宠物的人，「手空着」「该搬的已经搬完了」会对到自己身上。写明是交出去的事。",
+   "zh": "每交出去一件事，你都有点想再要回来。看见谁正吃力地搬着什么，胳膊会先动，得提醒自己一声，自己那份已经做完了。",
+   "en": "Each time you hand a task over, you half want to ask for it back. When you see someone struggling with a load your arms move first, until you remind yourself that your own share is done.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  },
+  {
+   "at": "up.whole",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "东西都放下来以后，剩下的那个你……嘴里哼着不成调的歌",
+   "why": "和 up.future 同类：刚送走病人的陪护者会读成「放下之后你其实挺轻快」。不写成放下之后。",
+   "zh": "那一大捆后面，还有一个胳膊发酸、嘴里哼着不成调的歌的你。别人大概很少见到这一位，其实你从出门起就带着，只是被挡住了。",
+   "en": "Behind that big bundle there's another you, with sore arms, humming something tuneless. People seldom meet that one, who has been there since you left the house, just hidden from view.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.gain",
+   "ok": true,
+   "note": "落到事情完整做成、胳膊酸心里满，已经不虚。"
+  },
+  {
+   "at": "up.bond",
+   "ok": false,
+   "note": "默认一方付出更多是牌义，可以留；「情分并没有少」替用户下了判断，见 issues（低）。"
+  },
+  {
+   "at": "up.hopes",
+   "ok": false,
+   "note": "和 up.hidden 已经不是同一件事，但「到了那边就能全放下」会被读成死后，见 issues（高）。"
+  },
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "交出去又返工，和 rev.gravity 的「想回去拿」够得上两件事。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "删掉一直照做的步骤，和别的牌相近，对本牌没问题。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "「由疲倦来替你挑」有分量，不吓人，留。"
+  }
+ ]
+}

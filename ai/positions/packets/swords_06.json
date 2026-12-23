@@ -1,0 +1,92 @@
+{
+ "id": "swords_06",
+ "name": {
+  "zh": "宝剑六",
+  "en": "SIX OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "过渡",
+   "离开困境",
+   "前往平静"
+  ],
+  "en": [
+   "Transition",
+   "Moving on",
+   "Toward calmer waters"
+  ]
+ },
+ "upright": {
+  "zh": "小船载着六把剑，在平静的水面上驶向远方的彼岸。离开困境的路虽然安静，却在一点点变好。",
+  "en": "A small boat carries six swords over calm water toward a distant shore. The way out of trouble is quiet, but it's getting better bit by bit."
+ },
+ "reversed": {
+  "zh": "想离开却走不了，或者带着旧包袱上路。",
+  "en": "Wanting to leave but stuck, or carrying old baggage into the new place."
+ },
+ "advice": {
+  "upright": {
+   "zh": "不必一下子到岸，先离开湍流。",
+   "en": "You don't have to reach shore at once — just leave the rapids."
+  },
+  "reversed": {
+   "zh": "放下几把剑，船会轻一点。",
+   "en": "Set down a few swords; the boat will be lighter."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "从一段难熬的关系里走出来，或两个人一起渡过难关。",
+   "work": "换环境、换岗位，或项目从混乱进入平稳期。"
+  },
+  "reversed": {
+   "love": "旧问题没解决，换了地方又重演。",
+   "work": "拖着不走，或走得很不甘心。"
+  }
+ },
+ "picture": {
+  "zh": "乌云密布的灰色天空下，天光从云缝里照向远处崖上的哥特城堡；披灰蓝破边斗篷的奶蛙站在一条旧木船的船尾，双手握长篙撑船；船中坐着一大一小两个披兜帽斗篷的身影，背对画面，两人两侧各竖着三把银剑。水面平静泛着细波纹，船舷雕着金色荆棘藤和一朵黑玫瑰，空中飘着黑白羽毛。",
+  "en": "Under a heavy grey sky, light breaks through the clouds onto a gothic castle on distant cliffs; Naiwa, in a ragged grey-blue cape, stands at the stern of an old wooden boat punting with a long pole in both hands. Amidships sit two hooded, cloaked figures, one large and one small, backs to the viewer, with three silver swords standing upright on each side of them. The water is calm with fine ripples, the hull is carved with golden thorny vines and a black rose, and black and white feathers drift in the air."
+ },
+ "symbols_zh": [
+  "六把银剑剑柄朝上竖立在船中，左三把、右三把，夹着两个乘客",
+  "奶蛙站在船尾，画面右侧那只手（它的左手）在上、画面左侧那只手在下握着一根长木篙，篙斜插进船后左侧的水里；眼睛直视观者，嘴是一条平线，表情平静",
+  "灰蓝色斗篷边缘破烂，绣着金色藤叶纹，胸前一枚铜色圆扣，下摆往左后飘",
+  "船中坐着一个披深褐近黑兜帽斗篷的大身影，斗篷有金色纹饰，背对画面，兜帽边飘出几缕头发",
+  "大身影右边坐着一个披灰褐兜帽斗篷的小身影，也背对画面",
+  "一条旧木船，船头往画面右前方翘起，镶金色卷纹；船舷上雕着金色荆棘藤和一朵黑玫瑰",
+  "船四周水面平静，只有细细的波纹和篙入水处的涟漪，倒映着天光",
+  "远处雾中的崖上是哥特尖塔城堡，连着几座拱桥",
+  "对岸山崖上挂着好几道瀑布",
+  "乌云裂开，几道天光斜照向城堡",
+  "左侧空中飘着几片黑羽毛，水面上漂着白羽毛",
+  "左上和左下角是挂水珠的黑玫瑰和带刺的金色荆棘藤",
+  "远处水面和山崖笼着灰白雾气"
+ ],
+ "light": {
+  "zh": [
+   "向前走",
+   "护送同行者"
+  ],
+  "en": [
+   "Moving on",
+   "Carrying others through"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "带着旧包袱",
+   "一走了之"
+  ],
+  "en": [
+   "Hauling old baggage",
+   "Leaving instead of facing"
+  ]
+ },
+ "states": {
+  "lack": "明知这里待不下去了，却一直没有动身，在熟悉的困境里打转，觉得走了也一样。",
+  "balance": "不再和风暴硬碰，收拾好真正要带的东西，一篙一篙撑向更平静的地方，不急也不停。",
+  "excess": "一有不顺就想换个地方重来，船一直在走，旧问题也被装在船上，一起带走了。",
+  "blocked": "已经决定要离开，可条件还没备齐，船、钱或者时机都还差一点，只能先在岸边等。"
+ }
+}

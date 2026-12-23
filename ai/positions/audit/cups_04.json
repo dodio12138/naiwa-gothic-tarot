@@ -1,0 +1,221 @@
+{
+ "card": "cups_04",
+ "read": 76,
+ "verdict": "画面基本准，正位的倦怠写得细，也没有往病上说。主要问题是正位十几段都在说递来的东西没接住，逆位多半在说兴趣又回来了；扰动、共享、隐秘几个角色正逆位说成了一件事，资源一段对手头紧的人不合适。",
+ "issues": [
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "你手上的东西其实够用，只是看惯了，不觉得珍贵",
+   "why": "这个位置问的是钱和物质。直接断定用户够用、只是不珍惜，手头正紧的人读到像被数落。",
+   "fix": "去掉「其实够用」的断语，写眼下对添东西提不起兴趣，或说有几样也许久没细看。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "容易忘了接住对方递来的小心意",
+   "why": "「有人递东西来，你没接、没抬头」撑了十几段：message「连头都没抬」、present、future「等不到回音」、obstacle「回绝得太快」、advice「最近推掉的事」、bond「递过来的好意还摆在那里」、environment「连新来的那一件你也当成了旧的」、cost「错过一两个邀请」、conflict「连眼皮都没抬」、persona「当成拒绝」、disturbance「递到了面前」、shared、daily「懒得看清是什么」。",
+   "fix": "留六段左右；其余写内省和暂停，或 states 里没用上的两层：一样接一样接到手里全是不想要的，想停却被日程推着走。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "安稳，也有点闷，这样的日子你们都过惯了",
+   "why": "和 up.bond「没有争吵，也没什么新鲜事，你们的来往成了例行公事」同一个意思，都是平淡、懒得动。",
+   "fix": "bond 保留例行公事；common 写两人都有的东西，例如都不爱凑热闹、能安静待在一起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "以前一玩就忘了时间的事，现在做两下就放下了",
+   "why": "spirit「从前让你觉得有意思的事，最近像泡了太多遍的茶」、calling「忽然不确定它还是不是自己想要的」、joy 都是从前喜欢的如今没味道，收尾也都是先空着、先歇着。",
+   "fix": "joy 换一层，例如还没找到想玩的，或只想看别人玩。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "有样没想到的东西递到了面前",
+   "why": "和 rev.disturbance「旁边那样东西……这次你抬了头，看见了，原来那种坐着不动的日子就有些待不住」是同一件事同一个结果。看见并动摇是逆位的牌义，正位该是没注意到或提不起劲。",
+   "fix": "正位的扰动写成倦意本身，例如某天忽然发觉手上的事都没了味道。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有些东西递到身边时，你连头都没抬",
+   "why": "断定用户忽视了别人递来的东西，「连……都没」带责备；前面的「也许」管不到这一句。",
+   "fix": "给后半句留余地，去掉「连头都没抬」的口气。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "画里有抱紧的手臂",
+   "why": "画面只写「双臂抱在胸前」，图上手臂是松松交叠的，没有抱紧；英文 tightly folded arms 同样多了一层。",
+   "fix": "改成「抱在胸前的手臂」，英文去掉 tightly。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "期待什么这件事，很久没被提起过",
+   "why": "翻译腔，「期待什么这件事」作主语又接被动，要读两遍；前面「该有的都有，日子也平顺」又把来历当事实说。英文 looking forward to things hadn't come up in ages 也别扭。",
+   "fix": "直说「也许很久没有盼过什么了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "along with a touch of not bothering to speak",
+   "why": "a touch of 后面接 not bothering 不自然。",
+   "fix": "换成 and a little laziness about talking 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有意思的感觉从很小的地方回来",
+   "why": "「兴趣又回来了」一层占了十几段：message「胃口正在一点点回来」、present「那声「没意思」最近说得少了」、support「寻常的东西又有了味道」、gain「再尝到投入的滋味」、mind「又冒了头」、spirit、joy「手又痒了」、gravity「好奇心又有了力气」、horizons「地图又摊开了」、calling「又有了兴趣」、factor「刚回来的兴趣」。每段例子不同，意思一样。",
+   "fix": "留六段左右；其余写牌义里别的层次：重新打开心、接手一件新任务、先尝一口再决定、起步时的手生。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你嘴上还说无所谓，心里可能已经动了",
+   "why": "和 up.shadow「嘴上说不用，心里可能有点盼着别人多问一遍」、up.hopes「你说什么都不想要，心里却留着一个位置」同一个骨架，连「谁多问的一句话」都重了；和 rev.shadow「悄悄地试……就说只是顺路来看看」也是同一种嘴硬。",
+   "fix": "嘴硬留给 up.shadow 和 rev.shadow；hidden 换成别的，例如怕再一次落空，所以先放慢。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "收下别人的一份心意，就是不小的转变",
+   "why": "up.shared 是「接住对方递来的小心意」「要改变的也许只是一个动作」，正逆位讲的是同一条：学会收下好意。开头「对习惯了独自坐着的你来说」又给用户贴了标签。",
+   "fix": "逆位保留这一层但去掉标签；正位改写共有的东西变得平淡、一时不想分享。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "原来嫌不够的，擦一擦灰，有几样正好用得上",
+   "why": "和 up.resources「其实够用，只是看惯了」落点相同：手边的东西本来就够。",
+   "fix": "改完正位那一段后对着再读，逆位保留清点和重新用起来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "落在后面的还记得，之前自己喊人时没有人应",
+   "why": "前面说后面这位还停在冷淡里，这里又说他从前喊过人没人应，两个人谁冷过谁一下子对不上，要读两遍。英文同样绕。",
+   "fix": "只写快慢不合，或点明从前没应声的是现在走在前面的那位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "懒了一阵的筋骨想动了，从短的来",
+   "why": "「从短的来」搭配不当，后面又接着散步、晒太阳、吃东西三件事，和长短无关；说明也要求一段只给一条。",
+   "fix": "改成「先走一小圈」，只留一件事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一呼一吸，本来就是同一个人",
+   "why": "呼吸不是人，主语和谓语对不上；又落回说明里点名的「是同一个人」句式。英文 are done by the same person 也生硬。",
+   "fix": "删掉末句，停在「不用保证从此都热心」就够。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Life could be livelier and less even",
+   "why": "less even 单用不知所指，中文是「容易起伏」。",
+   "fix": "改成 with more ups and downs。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "手边其实不缺什么",
+   "why": "和 up.resources「其实够用」同一个毛病：替用户断定什么都不缺，手头紧的人读到像被数落。",
+   "fix": "改成有事可做但提不起劲。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你大概也没打算告诉谁",
+   "why": "收在「没告诉别人」的老骨架，三张牌的正位 shadow 都这样。",
+   "fix": "换成具体的后续动作。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有几分是因为事情本身，有几分是因为你累了",
+   "why": "全库 factor 的老骨架「几分是 X，几分是 Y」。",
+   "fix": "换成做决定之后还有多少力气照应它。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "自己可能还没察觉",
+   "why": "全库 present 第二句的老骨架。",
+   "fix": "删掉，直说现状。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

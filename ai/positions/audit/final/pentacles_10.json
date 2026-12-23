@@ -1,0 +1,254 @@
+{
+ "card": "pentacles_10",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你站在一份攒了很久的根基上……日子安稳",
+   "why": "刚失业、欠债或家里出事的人，会被断言「你有根基、日子安稳」。",
+   "zh": "你脚下也许有一份攒了很久的根基：有走熟的门路，有成形的规矩，有可以指望的东西。这一块还算安稳，轮到你的，多半是照看好它，再添上自己那一笔。",
+   "en": "There may be a long-built foundation under you: ways you know well, settled customs, things you can count on. That part is fairly stable, and your share for now is mostly to look after it and add a line of your own.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "找一样你想留下去的东西……一段该记住的事，今天就把它写成别人也看得懂的一页。",
+   "why": "有轻生念头的人会读成「今天写下要留下的话」，重病等结果的人会读成交代后事。换成眼前就能教给人的手艺，传承的意思还在。",
+   "zh": "挑一样你做得顺手的事，一道菜的做法、一份理好的清单、一个修东西的窍门，写成别人也能照着做的一页，下回有人问起，就一起做一遍。",
+   "en": "Choose one thing you do well, a recipe, a well-ordered list, a trick for mending something, and write it up as a page others could follow. Next time someone asks, go through it together.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你在中间照看几年",
+   "why": "重病或在等检查结果的人，会把「几年」（for a few years）读成自己剩下的时间。",
+   "zh": "让你觉得有意义的，是事情能接续下去：前面有人栽过树，后面有人乘凉。你在中间照看好自己这一段，也算给这份长久出了力。",
+   "en": "What feels meaningful to you is continuity: someone before you planted the tree, and someone after you can sit in its shade. Looking after your own stretch in between is your share in something lasting.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：中文两个「也」叠在一起，理顺并和英文对齐。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个默认归谁坐的位置",
+   "why": "刚失去亲人的人，会把「归谁坐的位置要换人」读成家里空出来的那张椅子，后面「人人都在看往后听谁的」更像丧事后的场面。英文还写成了过去时，像真发生过。",
+   "zh": "也许是一样大家共用的东西要换人管：一把钥匙，一本账，一个常用的群。交接的那几天人人客气，也人人都在猜，往后的做法会不会跟着变。",
+   "en": "Perhaps something shared is passing into new hands: a key, a ledger, a group chat everyone uses. During the handover everyone is polite, and everyone is guessing whether the way things are done might change too.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.joy",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的高兴常常要和人一起才完整",
+   "why": "独居、没有朋友或刚失去家人的人读到，等于说自己的快乐是残缺的；「教小孩下棋」对流产、求子不顺的人也扎。",
+   "zh": "有些高兴，和人一起时会更足：几个人包饺子，教人下棋，翻老照片讲旧事。喜欢上谁，你很自然会想把对方带进这个圈子。",
+   "en": "Some of your pleasures grow in company: a few people folding dumplings, teaching someone chess, telling the stories behind old photos. When you like someone, you naturally think of bringing them into the circle.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "有几位朋友，也许来往得久了，已经像家里人。",
+   "why": "断定了有一群老朋友，独居、没有朋友的人读着落空。",
+   "zh": "也许有那么一两个人，来往得久了，已经像家里人。往后的愿望可能就落在这个「久」字上：每年同一个日子，有熟悉的人，再多几张新面孔。",
+   "en": "There may be one or two people you've known so long that they feel like family. Your hopes might rest on that length of time: the same date every year, familiar company, and one or two new faces.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "规矩本身没有拦你，是这份过意不去让你一次次又坐回原位。",
+   "why": "被家人控制或伤害过的人，外面的阻拦是真的；读到「没人拦你，是你自己过意不去」，就成了你的错。",
+   "zh": "你每想往自己的方向走一步，就有一份「对不起谁」的心情跟上来。拦着你的也许不只是规矩，还有这份过意不去，它一次次把你劝回原位。",
+   "en": "Each step in your own direction is followed by the feeling that you're letting somebody down. It may not be only the rules that hold you back; that twinge of guilt also talks you into your seat again and again.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "自己那一份该有多少，你也许悄悄想过，又觉得说出来不好看。",
+   "why": "刚失去亲人、正碰上分遗产的人，会觉得被点破了见不得人的心思。补半句「很平常」就能接住。",
+   "zh": "自己那一份该有多少，你也许悄悄想过，这很平常，只是你觉得说出来不好看。于是真问到你头上，答的可能只是一句「都行」。",
+   "en": "You may have quietly wondered what your own share ought to be, which is natural enough, and felt it would look bad to say so. When someone does ask, the answer you give might be just “anything's fine.”",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "新的地方也在招手，你想过去，又觉得该先把这边谢完。",
+   "why": "有轻生念头的人和重病的人，会把「新的地方在招手、想过去、先把这边谢完」读成离世前的告别；英文 A new place is beckoning… finish saying thank you here first 尤其明显。",
+   "zh": "旧日的情分也许最拽人：有人帮过忙，有人替你说过话，你都记着。有个新的圈子或差事也许更合你的意，你却总觉得还欠着谁，迟迟没有答应。",
+   "en": "Old kindness may be what tugs hardest: someone helped, someone once put in a word for you, and you remember. A new circle or a new job might suit you better, yet you keep feeling you owe somebody, and put off saying yes.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "一天里有不少事是做给规矩看的",
+   "why": "抄送的邮件、念稿的会，整段默认有工作、有饭局；失业或独居的人读着落空。加「也许」就够。",
+   "zh": "一天里也许有些事是做给规矩看的：去凑个人数的饭局，抄送一长串人的邮件，每回都得走一遍的手续。少掉一样，也许没人发现，你能多出半个晚上。",
+   "en": "Some things in your day may be done for custom's sake: dinners you attend to make up the numbers, emails copied to a long list, formalities gone through every time. Drop one and perhaps nobody notices, and you gain half an evening.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "有一条现成的路摆在那里，体面，也有人替你高兴。",
+   "why": "失业的人眼前未必有现成的路，没有家人朋友的人也未必有谁替自己高兴。",
+   "zh": "也许有一条现成的路摆在那里，体面，旁人看着也放心。你要是走得犹豫，可能是因为路标都是别人立的，你想去的那个方向还没有牌子。",
+   "en": "There may be a ready-made path in front of you, respectable and reassuring to onlookers. If you walk it hesitantly, it may be because others put up all the signposts, and the direction you'd like to take has none yet.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "哪怕你出门几天，这些事也照样转得下去。",
+   "why": "和 rev.gravity 同类：有轻生念头的人会读成「没有你也照样转」。",
+   "zh": "日子有固定的骨架，周几买菜，月底对账，谁负责哪一摊，都定得好好的。哪天你累了想歇一歇，这副骨架也替你撑着。",
+   "en": "Your days have a fixed frame: which day for shopping, accounts at month's end, who handles what. On a day when you're tired and want to rest, the frame holds things up for you.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "以后谁来接手，出了岔子靠什么兜底。盘算周全了心里才放得下",
+   "why": "和 up.advice 同类：重病或有轻生念头的人会读成安排后事。",
+   "zh": "你想事情喜欢往后多算几步：东西坏了找谁修，出了岔子靠什么兜底。盘算周全了心里才踏实，只是要顾的人越想越多。",
+   "en": "You like to think several steps ahead: who could mend it if it broke, what would catch it if something went wrong. A complete plan is what lets you rest, though the list of people to consider keeps growing.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "也没打算在你这里结束……还会想到日后交到谁手上。",
+   "why": "和 up.advice 同类：「结束」加「日后交到谁手上」，重病的人会读成分遗物。",
+   "zh": "你手里有些东西，也许不是从你开始的，往后也可能还有别人用得上。用起来便多一层小心：合不合自己的意之外，也会想着把它保养好。",
+   "en": "Some of what you have may not have begun with you, and others may have a use for it later. You handle it with a little extra care, thinking both of whether it suits you and of keeping it in good order.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "把时间拉长来看，这个决定牵涉到哪些人，十年以后还有谁在用它的结果。眼前的得失是一层，留下来的东西是另一层。",
+   "en": "Stretch the timescale and consider who this decision involves, and who might still be living with its results ten years on. What you gain or lose right now is one layer; what remains afterwards is another.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "afterward",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "你们看上去都背着一点来自身后的期待，也都知道那是什么滋味。碰到这类事，两个人的反应很像：先应下来，回头再发愁。",
+   "en": "You both seem to carry some expectations from the people behind you, and to know what that's like. Faced with them, you react alike: agree first, worry about it afterwards.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.roots",
+   "ok": true,
+   "note": "写的是「你心里的家」，人可以不多、东西可以旧，没有假设家人在世。"
+  },
+  {
+   "at": "rev.roots",
+   "ok": true,
+   "note": "「可能连着一长串称呼和本分」有余地，没有断定用户的家庭情况。"
+  },
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "现在建议占了主体，画面已经拿掉；年长年幼的说法有「也许」。"
+  },
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "只写商量没谈拢，没有落到财产或法律。"
+  },
+  {
+   "at": "rev.conflict",
+   "ok": true,
+   "note": "「各有一本账」两边并列，没有归罪，也没有给分法。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "已改成「改动要花的时间和口舌也算进去」，不偏向哪一边。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "future 写不谈会各自退回房间，cost 写谈开时饭桌安静，已是两件事。"
+  },
+  {
+   "at": "up.future",
+   "ok": true,
+   "note": "「也许」「可能」都在，重病的人读来是有东西留得住，不是说时间不多。"
+  },
+  {
+   "at": "rev.advice",
+   "ok": true,
+   "note": "只请人问一声「这是为了谁」，小而具体，没有要人和家里翻脸。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "「有一步早就没用了」的雷同不伤人；另有默认有工作的问题，已列低。"
+  }
+ ]
+}

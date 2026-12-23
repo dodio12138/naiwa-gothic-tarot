@@ -1,0 +1,157 @@
+{
+ "card": "wands_02",
+ "read": 76,
+ "verdict": "画面和牌义没有错，情形写得具体。毛病集中在重复：正位人在里面心在外面，逆位墙和停在计划里；另有两处对生病、失恋的人不够体谅。",
+ "issues": [
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "所以你常常人在这头，心在那头",
+   "why": "正位「人在里面，心在外面」占了太多段：message、present、hidden、environment、hopes、disturbance、gravity、roots、whole。present「心思有一半在外面」和 gravity 这句几乎同义，message「目光常去的方向……替你说出了心里在考虑的事」和 hidden「已经在心里量过外面的尺寸」也同义。",
+   "fix": "present 和 whole 保留，gravity 只写那边具体是什么在拉，hidden 换成另一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "这种凑着脑袋做打算的默契",
+   "why": "和 up.bond「更像两个凑在一起看图纸的人」同意思同画面，up.shared「眼下是一份计划」又写一遍一起做计划，关系、共同基础、共享分不开。",
+   "fix": "bond 保留一起谈以后；common 写两人共有的底子，例如都不爱冲动、都愿意给对方留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "站在这样的高处选路",
+   "why": "「站在高处」用了四次：support、other「站在高处盘算」、persona「退到高一点的地方」、roots「一处高台」，超过同一意象三次的上限。",
+   "fix": "留两处，persona 和 roots 换说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "想远走的你，和把门闩好的你",
+   "why": "和 up.whole「你既是守着城墙的人，也是惦记着海的人」是同一对矛盾、同一个句式，正逆位分不开。",
+   "fix": "逆位换一对，例如爱做计划的你和迟迟没动的你，或怕变动的你和护着家当的你，句式也换。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也就成了一堵墙",
+   "why": "逆位「墙／城垛」用了八段：support「背后有一道墙」、other「隔着一堵矮墙」、environment、gain「先在墙内」、whole、origin「墙砌得厚」、roots、horizons「隔着城垛看海」，超出三次上限很多。",
+   "fix": "whole 和 roots 有画面依据可以留，其余改成具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "攻略看过，口音学过，就是没去",
+   "why": "逆位「停在计划里没动身」撑了十段左右：message、present、bond、common「一直停在口头上」、spirit「看了太久却没走近」、joy「大纲就没再打开」、daily、calling「一直停在草稿里」、horizons、cost，收尾也相近。spirit 和 horizons 尤其是一回事。",
+   "fix": "留四五段，其余写牌义的另几层：现实拴住、怕丢了位置、舒适区太小、安稳本身的好处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你需要的也许是一次回得来的尝试",
+   "why": "和 rev.conscious「在保住现有安稳的同时，往外挪一步」意思重合，自我和意识遮住位置名分不开；support「白天出去探一小段，晚上照旧回来睡」、gain「收得回来」、shared「从能改回来的那部分商量起」也是同一个办法。",
+   "fix": "self 写怎么看自己和真正的需要，例如需要有人说慢一点也行；可退的小尝试只留在 support。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "by the time you nod they've found another",
+   "why": "中文「人家已经找了别人」本来可指机会或合作；英文 they've found another 读起来就是对方另有新欢，失恋的人抽到会受伤，也像在预告结果。",
+   "fix": "中文写明是机会或名额给了别人，英文写 the place has gone to someone else 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "活动的范围越缩越小，从床边到桌边，再从桌边到床边",
+   "why": "断言用户几乎不出门，而且写到床边；正在生病或行动不便的人读到会刺痛，后面「提前一站下车走回去」也未必做得到。",
+   "fix": "去掉床边和「越缩越小」的断言，写成日子的路线可能有点单一，建议也选谁都做得到的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "条件不允许，听上去比不敢要体面",
+   "why": "前面有「也许」，后面却直接当成「这点小小的遮掩」，等于认定用户是不敢；真被合约、家务或钱拴住的人（牌的 blocked 状态）读来像被指责。",
+   "fix": "后半句也留余地，并承认有些现实原因是真的。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "圈子里都是老面孔",
+   "why": "群体说的是猜测，这里把朋友圈的情形和「话到嘴边」的反应都写成事实，没有余地。",
+   "fix": "加「也许」「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "文件夹还开着，你每天看一眼，又关上",
+   "why": "既然还开着，又每天关上，前后对不上；英文改成了 \"still there … you open it\"，中英也不一致。",
+   "fix": "改成文件夹还在，每天点开看一眼又关上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "将来怎么分",
+   "why": "和「各出多少，各管哪一段」并列时本意是分成果，但落在亲密、共享的位置上，容易读成将来怎么散伙；英文 \"how it's divided later\" 也有这层。",
+   "fix": "写明是成果怎么分。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "however you spend or save, one slot is kept for later",
+   "why": "照搬「空出一格」，英文里钱和 slot 不搭，读不出是给以后留一份。",
+   "fix": "改成 you always set something aside for later 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "向往也不用向安稳道歉",
+   "why": "拟人的格言腔，和前半句「安稳不必为远方让位」对仗成一句漂亮话，没有具体内容。",
+   "fix": "换成一个两样同时存在的具体情形。",
+   "resolution": "fixed"
+  }
+ ]
+}

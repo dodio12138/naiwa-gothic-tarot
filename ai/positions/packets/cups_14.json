@@ -1,0 +1,90 @@
+{
+ "id": "cups_14",
+ "name": {
+  "zh": "圣杯国王",
+  "en": "KING OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "情绪成熟",
+   "平静",
+   "包容"
+  ],
+  "en": [
+   "Emotional maturity",
+   "Calm",
+   "Diplomacy"
+  ]
+ },
+ "upright": {
+  "zh": "王座立在汹涌的海里，他却平静地坐着。情绪成熟的人能感受一切，又不被淹没。",
+  "en": "The throne stands in a rough sea, yet he sits calmly. Emotional maturity means feeling everything without being drowned."
+ },
+ "reversed": {
+  "zh": "压抑情绪、冷漠疏离，或者表面平静内心翻涌。",
+  "en": "Repressed feelings, coldness, or calm on the surface with turmoil beneath."
+ },
+ "advice": {
+  "upright": {
+   "zh": "遇事先深呼吸，再开口。",
+   "en": "Take a deep breath before you speak."
+  },
+  "reversed": {
+   "zh": "平静不是压住，而是允许它流过。",
+   "en": "Calm isn't holding it down — it's letting it pass through."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "成熟稳重、情绪稳定的伴侣，能包容彼此的波动。",
+   "work": "适合调解、管理、心理或医疗相关的角色。"
+  },
+  "reversed": {
+   "love": "情绪冷处理，让对方感觉被拒之门外。",
+   "work": "压力下情绪失控，或用控制代替沟通。"
+  }
+ },
+ "picture": {
+  "zh": "乌云翻滚的暴风海面上，阳光从右上云缝里斜射下来；奶蛙戴镶蓝宝石的金冠、披深蓝金纹斗篷，平静地坐在立于浪中的扇贝靠背石王座上，右手举着一只圣杯，左手握一根顶着水晶球的金色短杖，直视前方。左下一条银鱼跃出浪花，右后方一艘多桅帆船在浪里航行。",
+  "en": "On a stormy sea under rolling dark clouds, sunlight slants through a gap at upper right; Naiwa in a sapphire-set gold crown and a dark blue gold-patterned cape sits calmly on a scallop-backed stone throne standing in the waves, raising a cup in its right hand and holding a short gold sceptre topped with a crystal orb in its left, looking straight ahead. A silver fish leaps from the surf at lower left and a multi-masted sailing ship rides the waves at right."
+ },
+ "symbols_zh": [
+  "奶蛙坐在王座上，深蓝斗篷带星点和金色卷纹，下摆是金色浪花纹和流苏，胸前一枚扇贝形金扣带流苏，斗篷下没有长袍",
+  "镶蓝宝石和珍珠的金冠",
+  "右手把一只银金圣杯举在肩旁",
+  "左手握一根金色短杖，杖顶是嵌在金托里的水晶球",
+  "眼睛直视前方，嘴是平线，神态平静",
+  "石王座直接立在翻滚的海浪中，扇贝靠背，两侧石柱和扶手刻海马，底座刻扇贝和卷纹",
+  "一条银鱼从浪里跃起",
+  "右后方一艘挂白帆的多桅帆船在浪里起伏",
+  "深蓝色的海翻着白浪，拍打王座底座",
+  "乌云密布，右上云缝透出几道阳光",
+  "远处海平线上有山影"
+ ],
+ "light": {
+  "zh": [
+   "沉稳",
+   "宽厚"
+  ],
+  "en": [
+   "Composure",
+   "Generosity"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "压抑",
+   "冷淡"
+  ],
+  "en": [
+   "Suppression",
+   "Detachment"
+  ]
+ },
+ "states": {
+  "lack": "情绪一来就被卷走，说出口的话自己都收不回，身边的人也跟着动荡。",
+  "balance": "什么都感受得到，却不被冲走；在争执里稳住自己，也帮别人找到说话的余地。",
+  "excess": "平静变成了面具，什么情绪都往下压，表面不动声色，底下暗流翻涌。",
+  "blocked": "想居中调和，却没人愿意听，或者处境不允许表明立场，只能稳稳坐着，等浪过去。"
+ }
+}

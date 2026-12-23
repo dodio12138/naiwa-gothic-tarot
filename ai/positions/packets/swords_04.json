@@ -1,0 +1,90 @@
+{
+ "id": "swords_04",
+ "name": {
+  "zh": "宝剑四",
+  "en": "FOUR OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "休息",
+   "恢复",
+   "静养"
+  ],
+  "en": [
+   "Rest",
+   "Recovery",
+   "Retreat"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙安静地躺在石凳上休息，剑挂在墙上。战斗之后需要停下来，好好恢复。",
+  "en": "Naiwa lies quietly resting on a stone bench, swords hung on the wall. After the fight comes a needed pause to recover."
+ },
+ "reversed": {
+  "zh": "该休息却停不下来，或者休息够了、准备重新出发。",
+  "en": "Unable to stop when you need rest — or rested enough and ready to return."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天允许自己什么都不做一小时。",
+   "en": "Allow yourself one hour of doing nothing today."
+  },
+  "reversed": {
+   "zh": "休息不是浪费时间。",
+   "en": "Rest isn't wasted time."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "关系需要冷静期，给彼此一点空间。",
+   "work": "休假、调整节奏，或暂停一个项目。"
+  },
+  "reversed": {
+   "love": "冷静期太长，变成了冷漠。",
+   "work": "身心透支却还在硬撑，或休整结束该重新出发。"
+  }
+ },
+ "picture": {
+  "zh": "柔和的天光从左侧一扇哥特花格窗斜照进石砌拱顶室内，奶蛙闭着眼躺在雕着尖拱的石凳上，头枕深蓝金色桂叶纹的流苏靠垫，两只手搭在肚子上；身后石墙上竖挂着三把剑尖朝下的银剑，石凳前的台阶上横放着第四把剑。",
+  "en": "Soft daylight slants through a gothic tracery window at left into a vaulted stone room; Naiwa lies asleep with eyes closed on a stone bench carved with pointed arches, head on a deep-blue tasselled cushion embroidered with gold laurel, both hands resting on its belly. Three silver swords hang point-down on the wall behind, and a fourth lies horizontally on the step in front of the bench."
+ },
+ "symbols_zh": [
+  "三把银剑竖挂在石墙上，剑尖朝下，并排等距",
+  "第四把剑横放在石凳前的台阶上，剑尖朝左",
+  "奶蛙侧仰着躺在石凳上，头在左、脚在右并微微翘起，双眼闭着，表情安详",
+  "奶蛙一只手搭在肚子上，另一只手放在胸前，没有合掌",
+  "长石凳侧面刻着一排哥特尖拱和金色四叶纹",
+  "深蓝色靠垫和毯子，绣金色桂叶纹，带金色流苏和穗子",
+  "左侧一扇高大的哥特尖拱窗，顶部有花瓣形窗花，玻璃是透明的菱形格，没有彩色图案",
+  "天光从窗户斜射进来，形成明显光束",
+  "石砖墙、尖拱和雕花石柱构成的拱顶室",
+  "左下角和窗边有黑玫瑰，墙角爬着金叶藤蔓",
+  "光亮的石地上散落几片白色花瓣"
+ ],
+ "light": {
+  "zh": [
+   "自我照顾",
+   "沉淀"
+  ],
+  "en": [
+   "Self-care",
+   "Letting things settle"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "停滞",
+   "与外界隔绝"
+  ],
+  "en": [
+   "Stagnation",
+   "Shutting the world out"
+  ]
+ },
+ "states": {
+  "lack": "累到极限还在硬撑，休息时也在回消息、想事情，身体停了，脑子一直没下班。",
+  "balance": "知道这一仗已经打完，把剑挂回墙上，好好睡、少说话，等力气一点点回来。",
+  "excess": "休息慢慢变成了躲着，怕再受伤，就一直不肯回到外面，门关着，剑也一直挂着。",
+  "blocked": "很想停下来歇一歇，可手上的事没人接，责任一件接一件，只能带着疲惫继续走。"
+ }
+}

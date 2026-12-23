@@ -1,0 +1,240 @@
+{
+ "card": "pentacles_03",
+ "read": 76,
+ "verdict": "画面全部对得上，逆位的冲突、沟通几段写得很具体。主要毛病是整张牌太像在写一份工作：自我两段放进感情牌阵说不通；正逆位的希望与恐惧写成了同一件事；「被人看见」和「没对过图」两个母题各撑了十几段。",
+ "issues": [
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "position",
+   "severity": "高",
+   "quote": "真有人坐下来细看，是你最想要的，也是你最没把握受得住的",
+   "why": "和 up.hopes「被看懂和被挑出毛病，靠的本来就是同一双眼睛」是同一个意思：盼着作品被细看，又怕被细看。正逆位没有区别。",
+   "fix": "逆位改从合作写：盼有人一起分担，又怕一合作就得听别人的；正位保留现在这层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "高",
+   "quote": "你需要一样能从头负责到尾的活，哪怕很小",
+   "why": "self 用在「情感关系」和「灵魂共鸣」里，问的是你在这段关系里的状态和需要。这段通篇是大材小用、想要一样活干，放进感情里完全答不上。",
+   "fix": "改成在一起做事或相处时都成立的需要，如出的力被看见、有一块由自己说了算。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "一份说得清的分工，还有人认真看你交出来的东西",
+   "why": "同样会落在两个感情牌阵里。「手艺人」还能当比喻，「交出来的东西」只能是工作成果，读来像在谈上下级。",
+   "fix": "需要写成两人都适用的说法，如各自负责什么讲得明白、用的心有人认真看。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你看重手艺，也看重署在上面的名字",
+   "why": "和 up.hidden「等某个人停下来看一眼，说一句「这是你做的吧」」是同一层意思：其实在等认可。潜意识和阴影分不开。",
+   "fix": "hidden 留等认可；shadow 换成这张牌的另一面，如拿「还要再改改」躲着交出去，或暗里嫌别人做得粗。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "有些批评你转头就忘，有一两句记了很久",
+   "why": "rev.hidden「有人指出那处你早就知道的毛病」、rev.hopes「没把握受得住」、rev.whole「怕自己不够格的学徒」和这段都是怕被指出不足，四个内在角色挤在一处。",
+   "fix": "只在 hidden 或 shadow 留一处；另外几段写不肯承认需要别人、嫌合作麻烦、手艺没处使。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "可能是因为它说中了。你也许还在替那一处找理由",
+   "why": "替批评的人下了结论，还说读者在找借口；如果那句话来自长期贬低自己的人，读来会很伤。「真要改，说不定用不了半天」又把它说轻了。英文 finding excuses 更重。",
+   "fix": "只写那句话还留在心里，不判断它对不对，也不催人改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "做到什么程度算完，这几样有没有说明白",
+   "why": "up.factor 问「你们说的「做好」是不是同一个意思」，也是在问标准有没有对齐；正逆位给的是同一件要掂量的事，而且标准不一本来是逆位的牌义。",
+   "fix": "正位改成这个决定用不用得上你的专长、有没有可以学的人；逆位保留现稿。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "别人谈起你的手艺时，有些话说得很具体",
+   "why": "正位约十二段靠「作品或本事被人看」撑着：message、past、present、future、hidden、self、environment、hopes、option、shadow、disturbance、calling。专业分工、一起规划、拜师学艺这几层偏少。",
+   "fix": "最多留八段，优先保留 message、hopes、hidden、calling，其余改写分工、学手艺、一起规划。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "该和人对的那张图，还是没有对",
+   "why": "逆位约十五段都是「说法或标准没对齐」：message、present、future、advice、factor、conscious、environment、conflict、communication、disturbance、roots、daily、shared、gravity、community。其中 advice、communication 的办法都是两边各说一版再比差别。另有 past、obstacle、gain、persona、gravity、origin、horizons 又都是一个人闷头做。",
+   "fix": "没对齐这层留给 present、advice、conflict、communication 等几段，其余分给手艺没被重视、资源不到位、功劳归属、意见没下文。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "做着做着就忘了时间",
+   "why": "和 rev.body「跟一处细节较劲到忘了吃饭」都是做事入了迷忘记身体，建议也都是停下来活动一下，正逆位分不开。",
+   "fix": "正位写有人搭伙时的节奏和手上的踏实感，把忘记休息留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "拱门上的卷叶要走近才看得清",
+   "why": "画面里卷叶雕花就在凿尖旁边，又大又清楚，资料写的也是「拱上雕满卷叶和花草」，看牌的人会觉得不对。",
+   "fix": "改成拱上雕满了卷叶，很少有人会一片一片看过去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "家对你来说是可以一起动手的地方",
+   "why": "默认家里有人一起住、一起修东西，全段没有「也许」；口径要求 roots 留余地、不假设家庭情况。独居或刚失去家人的人读来会刺一下。",
+   "fix": "加上「也许」，写自己动手也成立的情形，如亲手修过的一角。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你觉得自己被用低了",
+   "why": "「被用低了」不是通行的说法，要停下来猜。",
+   "fix": "改成「你觉得自己的本事没用上」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "the work seen for as much as it is",
+   "why": "英文不通顺，也没说出「做了多少，就该被看到多少」。",
+   "fix": "改成 credit that matches what you put in 一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "The groundwork is true because",
+   "why": "true 作「端正」解是木工用语，一般读者会读成「真的」。",
+   "fix": "换成 solid 或 sound。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "finished work taken apart and then waiting on someone's approval",
+   "why": "waiting 的主语成了 work，和中文「再等人点头」对不上。",
+   "fix": "把拆和等拆成两个并列的动作。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也尝过被内行点头的滋味",
+   "why": "「点头」不能带「被」，搭配不当。",
+   "fix": "改成「也尝过内行点头认可的滋味」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都看重把事情做像样",
+   "why": "直接断言对方也看重，没有余地；逆位那段用了「好像」。",
+   "fix": "加「好像」或「看起来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "钱多半也是靠它一点点换来的",
+   "why": "替读者说了收入来源，学生、没在工作的人对不上。",
+   "fix": "只写看重手艺、舍得为学习花钱，不说钱从哪来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "空着的格子也是条件的一部分",
+   "why": "前面没说有表格，「几格」来得突然，收尾要读两遍；「现在还空着几格」也替读者下了结论。",
+   "fix": "直说没讲明的地方也要算进去，并留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你身边有可以一起干活的人",
+   "why": "写成既成事实，独自一人的读者对不上。",
+   "fix": "加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两个版本对不上的那一处",
+   "why": "和 rev.advice 都是两边各说一版再比差别（rev.gravity 那条里提到）。",
+   "fix": "advice 保留，沟通改写提意见时先认下对方做过的事。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "换一样完全外行的来试试",
+   "why": "描述快乐的位置写成了建议（common_pentacles_02 第 1 条）。",
+   "fix": "停在描述哪些事让人笑得放心。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+[
+ {
+  "at": "up.advice",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "心里发沉的时候，先别急着收拾自己，找个安静的地方坐一会儿，坐多久都行。等想起身了，再去做一件身边还等着你的小事，比如给花浇水。",
+  "new_zh": "心里发沉的时候，先别急着收拾自己，找个安静的地方坐一会儿，坐多久都行。等想起身了，再去做一件身边还等着你的小事，比如给手机充上电。",
+  "old_en": "When your heart is heavy, don't hurry to pull yourself together; find a quiet place and sit, for as long as it takes. When you feel like getting up, do one small thing that's waiting for you, such as watering a plant.",
+  "new_en": "When your heart is heavy, don't hurry to pull yourself together; find a quiet place and sit, for as long as it takes. When you feel like getting up, do one small thing that's waiting for you, such as putting your phone on to charge.",
+  "why": "浇花在建议、助力、逆位精神里出现三次，拆开一处"
+ },
+ {
+  "at": "up.environment",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "眼下的环境，也许常提醒你少了什么：一个空着的位子，一个取消的日子。旁人未必知道哪些话会碰到你，能安心待着的那一两处地方，就格外要紧。",
+  "new_zh": "眼下的环境，也许常提醒你少了什么：一条走惯的路，店里忽然飘来的一阵香味。旁人未必知道哪些话会碰到你，能安心待着的那一两处地方，就格外要紧。",
+  "old_en": "Your surroundings may keep reminding you of what's missing: an empty seat, a planned day that was cancelled. People don't always know which words will touch it, so the one or two places where you feel at ease matter a great deal.",
+  "new_en": "Your surroundings may keep reminding you of what's missing: a street you always took, a smell drifting out of a shop. People don't always know which words will touch it, so the one or two places where you feel at ease matter a great deal.",
+  "why": "「空着的位子、取消的日子」：刚丧亲、流产（预产期）、取消婚礼的人读到像被人指着伤口"
+ },
+ {
+  "at": "up.other",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "在你眼里，这个人像裹着一件深色斗篷，话少，目光总落在别处。你也许很想指给对方看，旁边还有两只立着的杯子，又觉得这时候说出来太早了。",
+  "new_zh": "在你眼里，这个人像裹着一件深色斗篷，话少，目光总落在别处。你也许很想说句宽慰的话，又拿不准这时候合不合适，话到嘴边停了好几回。",
+  "old_en": "To you, this person seems wrapped in a dark cloak, saying little and looking elsewhere. You may long to point out the two cups still standing nearby, and feel at the same time that it's too soon to say so.",
+  "new_en": "To you, this person seems wrapped in a dark cloak, saying little and looking elsewhere. You may long to say something comforting, yet can't tell whether this is the moment, and the words have stopped on your lips more than once.",
+  "why": "「两只立着的杯子」全牌五处，拆开；原句也容易被当成催对方看剩下的"
+ },
+ {
+  "at": "up.spirit",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "会这样难过，说明那在你心里很有分量。你看重这种认真，所以不愿意用一句「无所谓」打发过去。",
+  "new_zh": "会这样难过，说明它在你心里很有分量。你看重这份郑重，像画里深色斗篷上细细绣着的金色藤叶，不愿意用一句「无所谓」打发过去。",
+  "old_en": "To be this sad shows how much it matters to you. You value that kind of seriousness, which is why you won't dismiss it with a “never mind.”",
+  "new_en": "To be this sad shows how much it matters to you. You value that kind of care, like the gold vines finely stitched on the dark cloak in the picture, and you won't dismiss it with a “never mind.”",
+  "why": "补回斗篷上的金色藤叶"
+ },
+ {
+  "at": "up.persona",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "有人问起，你第一遍总答「没事」，语气还很自然，多半要再问一遍才听得到实话。有约你也去，只是挑离门近一点的位置坐。",
+  "new_zh": "像画里那样，你嘴角常留着一点淡淡的笑。有人问起，你第一遍总答「没事」，语气还很自然，多半要再问一遍才听得到实话。",
+  "old_en": "When someone asks, your first answer is “I'm fine,” and you make it sound natural; it usually takes a second asking to hear the truth. If there's an invitation you do go. You just take the seat nearest the door.",
+  "new_en": "As in the picture, there's often a faint smile at the corner of your mouth. When someone asks, your first answer is “I'm fine,” and you make it sound natural; it usually takes a second asking to hear the truth.",
+  "why": "「挑离门近的位置坐」和群体「坐得靠边些」撞了，换成画里的淡笑"
+ },
+ {
+  "at": "rev.advice",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "重新做一件因为失望而停下的小事：回那家店坐坐，或者把搁下的本子翻到新的一页。做一回就好，不用证明什么。",
+  "new_zh": "重新做一件因为失望而停下的小事：去常逛的书店转转，或者把搁下的本子翻到新的一页。做一回就好，不用证明什么。",
+  "old_en": "Go back to one small thing you stopped doing out of disappointment: sit in that café again, or turn the abandoned notebook to a fresh page. Once is enough, with nothing to prove.",
+  "new_en": "Go back to one small thing you stopped doing out of disappointment: browse in the bookshop you used to like, or turn the abandoned notebook to a fresh page. Once is enough, with nothing to prove.",
+  "why": "「回那家店坐坐」加「做一回就好」：戒酒戒赌的人会读成回去喝一次"
+ },
+ {
+  "at": "rev.hidden",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "也许有些力气是悄悄回来的，你还没给它记上一笔：肯开窗了，肯把一首歌听完了。难过可能还在，只是旁边开始有了别的东西。",
+  "new_zh": "也许有些力气是悄悄回来的，你还没给它记上一笔：肯下楼走走了，肯挑一件颜色亮点的衣服了。难过可能还在，只是旁边开始有了别的东西。",
+  "old_en": "Some of your strength may be coming back without your marking it down: you open the window again, you listen to a song to the end. The sadness may still be there, with other things beginning to stand beside it.",
+  "new_en": "Some of your strength may be coming back without your marking it down: you go out for a walk again, you pick out something brighter to wear. The sadness may still be there, with other things beginning to stand beside it.",
+  "why": "「一首歌听完了」和逆位启示「某首歌又听得下去了」是同一件事；「开窗」对有轻生念头的人也不妥，一并换掉"
+ },
+ {
+  "at": "rev.gain",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "搁下的那样东西，说不定还能重新拿起来，手感也没有全丢。对当初那个自己，你也许会少几句责备，多一点体谅。",
+  "new_zh": "搁下的那门手艺，说不定还能重新练起来，手感也没有全丢。对当初那个自己，你也许会少几句责备，多一点体谅。",
+  "old_en": "Something you put down might be picked up again, with more of the old touch left than you'd expect. You may also find yourself blaming who you were then a little less, and understanding that person a little more.",
+  "new_en": "A craft you set aside might come back with practice, with more of the old touch left than you'd expect. You may also find yourself blaming who you were then a little less, and understanding that person a little more.",
+  "why": "「搁下的那样东西重新拿起来」，英文 pick up again 正是戒瘾圈里说复饮的话，戒瘾的人会读成鼓励"
+ },
+ {
+  "at": "rev.communication",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "旧事可以再提一次，为的是收尾，不是对账。说清哪一点已经过去、哪一点还有些介意；听到道歉，先听完，要不要接受可以改天再说。",
+  "new_zh": "旧事可以再提，说清哪一点已经过去、哪一点还过不去就好，不必一次讲完。要是有人来道歉，听不听、接不接受都由你定，也可以改天再说。",
+  "old_en": "The old subject can come up once more, to close it and not to settle scores. Say which part is behind you and which still bothers you a little. If an apology comes, hear it out; whether to accept it can wait for another day.",
+  "new_en": "The old subject can come up again. Say which part is behind you and which still hurts; it needn't all be said at once. If someone comes to apologise, whether you listen and whether you accept are up to you, and either can wait for another day.",
+  "why": "被伤害过的人读到「不是对账」「有些介意」「先听完」，像被要求大度、把伤说轻、听完施害者道歉"
+ },
+ {
+  "at": "rev.gravity",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "把你拉向眼前的，是还等着你动手的事：做了一半的计划，约好的一顿饭，像石头上仍旧立着的那两只杯子。力道不大，一次只要你抬一抬手。",
+  "new_zh": "把你拉向眼前的，是还等着你动手的事：做了一半的计划，约好的一顿饭，一本借来还没看完的书。力道不大，一次只要你抬一抬手。",
+  "old_en": "What draws you back to the present is what's still waiting for your hand: a half-finished plan, a meal you've arranged, like the two cups still standing on the rock. The pull is gentle and asks only a little at a time.",
+  "new_en": "What draws you back to the present is what's still waiting for your hand: a half-finished plan, a meal you've arranged, a borrowed book you haven't finished. The pull is gentle and asks only a little at a time.",
+  "why": "立着的两只杯子出现太多，换成生活里的东西"
+ },
+ {
+  "at": "rev.persona",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "你看上去已经缓过来了，办事利落，也开得起玩笑。起步时你总会先留一条退路，旁人说你稳重，你知道里头有几分是小心。",
+  "new_zh": "你看上去已经缓过来了，办事利落，也开得起玩笑。起步时你总会先留一条退路，旁人说你稳重，你知道里头有几分是小心。",
+  "old_en": "You look recovered: brisk at work, able to take a joke. When you begin something you always leave yourself room to step back. Others call it steadiness, and you know that part of it is wariness.",
+  "new_en": "You look recovered: quick about things, able to take a joke. When you begin something you always leave yourself room to step back. Others call it steadiness, and you know that part of it is wariness.",
+  "why": "只改英文：brisk at work 假定有工作，中文没有这层"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "遗憾教你的道理，不必急着写成结论。去陌生的地方走走，或学一门不相干的东西，你也许会在那儿忽然想通当初那件事。",
+  "new_zh": "遗憾不必急着教会你什么。去陌生的地方走走，或学一门不相干的东西，眼前换了样子，心里也许能多出一点地方来。",
+  "old_en": "There's no rush to write up what regret has taught you. Wander somewhere unfamiliar or study something unrelated, and you may find that the old matter suddenly makes sense there.",
+  "new_en": "Regret doesn't have to teach you anything in a hurry. Wander somewhere unfamiliar or study something unrelated; with a different view in front of you, there may be a little more room inside.",
+  "why": "刚丧亲或被伤害的人读到「忽然想通当初那件事」、英文 suddenly makes sense，像在说这种事有道理可讲"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你在重新定方向，对名声上的得失看淡了一点，想把事情做好的心思还在。要是有过没做成的事，它也许会成为你讲得出口的一段经验。",
+  "new_zh": "名声像画里远山上的城堡，看得见，你眼下倒不急着去。想把事情做好的心思还在；要是有过没做成的事，它也许会成为你讲得出口的一段经验。",
+  "old_en": "You're resetting your course, a little less concerned with reputation and still keen to do the work well. If something once failed, it may yet become an experience you can talk about openly.",
+  "new_en": "Reputation is like the castle on the far hill in the picture: in view, though you're in no rush to get there. You're still keen to do the work well, and if something once failed, it may yet become an experience you can talk about openly.",
+  "why": "补回远山上的城堡"
+ },
+ {
+  "at": "up.joy",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "最近玩什么都差一口气，喜欢的事也搁下了。不必逼自己尽兴，难过的时候也能哼一段慢歌、画上几笔，画到一半停下也行。",
+  "new_zh": "最近玩什么都差一口气，喜欢的事也搁下了。不必逼自己尽兴，哼一段慢歌，随手画上几笔，都可以，画到一半停下也行。",
+  "old_en": "Nothing has been much fun lately, and the things you love have been set aside. Don't force a good time. Even while sad you can hum a slow song or sketch a few lines, and stop halfway if you like.",
+  "new_en": "Nothing has been much fun lately, and the things you love have been set aside. Don't force a good time. You can hum a slow song or sketch a few lines, and stop halfway if you like.",
+  "why": "「难过」正位出现十三段，去掉一处"
+ },
+ {
+  "at": "up.gain",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "难过在这里或许不用躲着谁，也没有人催你快点好。能照自己的速度去想念，可能就是这边给得出的、很实在的一份好。",
+  "new_zh": "沉甸甸的心事在这里或许不用躲着谁，也没有人催你快点好。能照自己的速度去想念，可能就是这边给得出的、很实在的一份好。",
+  "old_en": "Sadness might not need hiding here, and nobody may be hurrying you to feel better. Being able to miss what's gone at your own pace could be the solid good this side has to give.",
+  "new_en": "A heavy heart might not need hiding here, and nobody may be hurrying you to feel better. Being able to miss what's gone at your own pace could be the solid good this side has to give.",
+  "why": "同上"
+ }
+]

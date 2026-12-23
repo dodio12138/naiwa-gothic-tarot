@@ -1,0 +1,192 @@
+[
+ {
+  "at": "up.future",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "手上的事若按现在的节奏做下去，也许会慢慢看到一部分成果，有的先成，有的晚些。哪些做法要留、哪些要改，到那时可能更好判断。",
+  "new_zh": "活计若按现在的节奏做下去，也许会慢慢看到一部分成果，像园子里的菜，有的先熟，有的晚些。哪些做法要留、哪些要改，到那时可能更好判断。",
+  "old_en": "If the work goes on at this pace, some results may gradually show, a few early and others later. Which methods to keep and which to change could be easier to judge by then.",
+  "new_en": "If the work goes on at this pace, some results may gradually show, a few early and others later, like the vegetables in a garden. Which methods to keep and which to change could be easier to judge by then.",
+  "why": "去掉一处「手上的事」，补一点菜园"
+ },
+ {
+  "at": "up.support",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你有耐性，也有已经打好的底子。前面一锄一锄翻过的地还在，哪里土肥，哪里容易积水，你心里大致有数。",
+  "new_zh": "你有耐性，也有已经打好的底子。前面一垄一垄翻过的地还在，哪里土松，哪里容易积水，你心里大致有数。",
+  "old_en": "You have patience and groundwork already done. The soil you turned, one stroke of the hoe after another, is still there, and you have a fair idea where it's rich and where water collects.",
+  "new_en": "You have patience and groundwork already done. The soil you turned, row after row, is still there, and you have a fair idea where it's loose and where water collects.",
+  "why": "锄头全牌超过三处；「土肥」顺手换掉，求子的人看着刺眼"
+ },
+ {
+  "at": "up.conscious",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你知道这是一件要花长功夫的事，也愿意慢慢做。眼下最想弄明白的，是手上这套做法合不合用，哪一道工序该调一调。",
+  "new_zh": "你知道这是一件要花长功夫的事，也愿意慢慢做。眼下最想弄明白的，是这套做法合不合用，哪一道工序该调一调。",
+  "old_en": "You know this is slow work, and you're willing to take your time over it. What you most want to find out now is whether your method fits the job, and which step of it could be adjusted.",
+  "new_en": "You know this is slow work, and you're willing to take your time over it. What you most want to find out now is whether your method fits the job, and which step of it could be adjusted.",
+  "why": "去掉一处「手上」"
+ },
+ {
+  "at": "up.cost",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "「还在弄那个啊」，这句话你可能会听上好几回。锄头拄久了，手心起茧，收成还没影子，也许连你自己都懒得再解释。",
+  "new_zh": "「还在弄那个啊」，这句话你可能会听上好几回。晴天去，雨天也去，收成还没影子，也许连你自己都懒得再解释。",
+  "old_en": "“Still at that old thing, I see,” is a line you may hear more than once. Your palms harden on the hoe with no harvest in sight, and eventually you might not feel like explaining any more.",
+  "new_en": "“Still at that old thing, I see,” is a line you may hear more than once. You go out in sun and in rain with no harvest in sight, and eventually you might not feel like explaining any more.",
+  "why": "锄头全牌超过三处"
+ },
+ {
+  "at": "up.persona",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "问起手上的活，你不报喜，也不报忧，只有一句「还在弄」。其实你每天都去看一眼，记着哪天下过雨，哪片叶子先黄，只是觉得还不到讲的时候。",
+  "new_zh": "你给人的样子，有点像画里那顶宽檐草帽：朴素，耐晒，边上毛了也不在意。问起近况，你不报喜也不报忧，其实哪天下过雨，哪片叶子先黄，你都记着。",
+  "old_en": "Asked about what you're working on, you report neither good news nor bad, just “still at it”. In fact you go and look every day, and you know when it rained and which leaf turned first. You simply feel it's too soon to say.",
+  "new_en": "You come across a little like the wide straw hat in the picture: plain, fit for any sun, unbothered by a frayed brim. Asked how things are going, you report neither good news nor bad, though you remember which day it rained and which leaf turned first.",
+  "why": "「还在弄」在希望与恐惧、代价、人格面具里出现三次，「每天去看一眼」和选择那段撞；补回草帽"
+ },
+ {
+  "at": "up.gravity",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "已经花进去的心血在拉着你，让你走不远，也不太想走远。每次想换个方向，总会回头看一眼那块地，每一处你都太熟了。",
+  "new_zh": "已经花进去的心血在拉着你。每次想换个方向，总会回头看一眼那块地：哪道垄是自己翻的，哪根架子是自己搭的，每一处都太熟了。",
+  "old_en": "The care you've already put in is what holds you; you can't go far, and don't much want to. Each time you think of changing direction you glance back at the plot, and you know every inch of it.",
+  "new_en": "The care you've already put in is what pulls at you. Each time you think of changing direction you glance back at the plot: the rows you turned, the stakes you put up, every inch of it familiar.",
+  "why": "困在伤人关系里的人、长期陪护的人读到「走不远，也不太想走远」，像被断言自己不想离开"
+ },
+ {
+  "at": "up.daily",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "手头的事到了要多看少动的阶段，看得见的活少，跟进和记录的活多。旁人以为你闲着，其实哪一处是从什么时候开始变的，只有你说得出来。",
+  "new_zh": "眼下到了要多看少动的阶段，看得见的活少，跟进和记录的活多。旁人以为你闲着，其实哪一处是从什么时候开始变的，只有你说得出来。",
+  "old_en": "What you're working on has reached a stage of more looking and less doing, with little to show and plenty to follow up and record. Others may think you're idle, yet you're the only one who can say when each small change began.",
+  "new_en": "Things have reached a stage of more looking and less doing, with little to show and plenty to follow up and record. Others may think you're idle, yet you're the only one who can say when each small change began.",
+  "why": "去掉一处「手头的事」"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你想做的是那种过了很久回头看，仍然站得住的事。眼下也许还没多少人知道，作品也还没定型，你最怕的倒不是慢，是走偏了自己没发现。",
+  "new_zh": "你想做的是那种过了很久回头看，仍然站得住的事，像画里园子后面那座石塔。眼下作品也许还没定型，你最怕的倒不是慢，是走偏了自己没发现。",
+  "old_en": "You want to do work that still holds up when you look back much later. Perhaps not many people know of it yet, and the work hasn't found its final shape. Slowness worries you less than drifting off course without noticing.",
+  "new_en": "You want to do work that still holds up when you look back much later, like the stone tower beyond the garden in the picture. It may not have found its final shape yet. Slowness worries you less than drifting off course without noticing.",
+  "why": "补回石塔"
+ },
+ {
+  "at": "rev.past",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你也许着急过一阵，一件事刚上手就想看见成果，看不到就换。换下来的那几样，有的可能只是还没到季节，不过在当时，谁也看不出来。",
+  "new_zh": "你也许着急过一阵，一件事刚上手就想看见成果，看不到就换。那时候谁也说不准该等多久，换来换去，倒把好几样工具都用熟了。",
+  "old_en": "There may have been a spell when you were in a hurry, wanting results as soon as you'd begun something and switching when none appeared. Some of what you dropped might only have been out of season, though nobody could have told at the time.",
+  "new_en": "There may have been a spell when you were in a hurry, wanting results as soon as you'd begun something and switching when none appeared. Nobody could have said then how long to wait, and all that switching did leave you handy with quite a few tools.",
+  "why": "停止求子、放弃过治疗或关系的人读到「换下来的有的只是还没到季节」，像在说再等等就有了，是你放弃得太早"
+ },
+ {
+  "at": "rev.present",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "力气花了不少，做出来的还只有一点点，你开始怀疑是不是把劲用错了地方。干劲一天比一天薄，听说别人已经做完了，心里更急。",
+  "new_zh": "力气花了不少，做出来的还只有一点点，你开始怀疑是不是把劲用错了地方。干劲一天比一天薄，像草帽戴上又摘下，半个上午就过去了。",
+  "old_en": "You've put in plenty of effort and only a little has been made so far, and you're starting to wonder if it's going into the wrong place. Your drive thins a little each day, and hearing that others have already finished makes it harder to wait.",
+  "new_en": "You've put in plenty of effort with only a little made so far, and you wonder if it's going into the wrong place. Your drive thins a little each day: the straw hat goes on, comes off again, and half the morning is gone.",
+  "why": "「别人已经做完了」在现状、环境、选择、志业里出现四次，拆开；补草帽"
+ },
+ {
+  "at": "rev.support",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你的不耐烦也有用处，它会提醒你，哪件活已经磨得太久了。手艺和工具都还在，换一件来做，照样用得上。",
+  "new_zh": "你的不耐烦也有用处，它会提醒你，哪件事已经磨得太久了。手艺和工具都还在，拿到旁边那一垄，照样用得上。",
+  "old_en": "Your impatience has its uses: it tells you which piece of work has dragged on too long. Your skills and tools are still with you, and they'd serve just as well on something else.",
+  "new_en": "Your impatience has its uses: it tells you what has dragged on too long. Your skills and tools are still with you, and they'd serve just as well in the next row along.",
+  "why": "「换一件来做」太密，改用菜地的说法"
+ },
+ {
+  "at": "rev.hidden",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你对手上这件活的灰心里，也许掺着一个没说过的期限：到某个时候还没做完，就算输。这条线可能是你随手画的，却一直在催你。",
+  "new_zh": "你对这件活的灰心里，也许掺着一个没说过的期限：到某个时候还没做完，就算输。这条线可能是你随手画的，一直在催你，其实往后挪一挪也行。",
+  "old_en": "Mixed into your discouragement over this work there may be a deadline you've never mentioned: if it isn't finished by a certain point, you've lost. You might have drawn that line casually, yet it keeps pushing you.",
+  "new_en": "Mixed into your discouragement over this work there may be a deadline you've never mentioned: if it isn't finished by a certain point, you've lost. You might have drawn that line casually, and though it keeps pushing you, it can be moved back.",
+  "why": "给自己暗定期限的人（含有轻生念头的）读到「到时候就算输、一直在催你」没有出口，补一句可以挪"
+ },
+ {
+  "at": "rev.conscious",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你想在手上的事里看见一点实在的进展，小一点也行：做完的一页，一声回音，一处终于顺手的地方。要是还卡在老地方，你打算换个法子试试。",
+  "new_zh": "你想看见一点实在的进展，小一点也行：做完的一页，一声回音，一处终于顺手的地方。要是活儿还卡在老地方，你打算试试别的法子。",
+  "old_en": "You'd like to see some real progress in what you're doing, however small: a finished page, a reply, one part that finally goes smoothly. If it's still stuck in the same place, you plan to try another way.",
+  "new_en": "You'd like to see some real progress, however small: a finished page, a reply, one part that finally goes smoothly. If the work is still stuck in the same place, you plan to try another way.",
+  "why": "去掉一处「手上的事」"
+ },
+ {
+  "at": "rev.environment",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "周围的人都在讲速成，谁几个月就做出了名堂，谁又换了新路子。听得多了，你手上这件慢的事就显得格外拿不出手。",
+  "new_zh": "周围的人都在讲速成，谁几个月就做出了名堂，谁又找到了新路子。听得多了，你那件慢的事就显得格外拿不出手。",
+  "old_en": "Everyone around you is talking about quick wins: who made it in a few months, who has found a new way in. Hear enough of it, and the slow thing in your hands starts to look hardly worth showing.",
+  "new_en": "Everyone around you is talking about quick wins: who made it in a few months, who has found a new way in. Hear enough of it, and the slow thing you're making starts to look hardly worth showing.",
+  "why": "去掉一处「手上」"
+ },
+ {
+  "at": "rev.option",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "做了一大堆，抬头一看好像还在原处，钟也走得特别慢。你可能会爱打听别人进行到哪了，听完多半更急。",
+  "new_zh": "做了一大堆，抬头一看好像还在原处，钟也走得特别慢。你可能会把清单重排好几遍，排到最后，又觉得还是头一版顺手。",
+  "old_en": "You might get through a great deal, look up, and seem to be in the same spot, with the clock crawling. You may start asking how far along everyone else is, and the answers would probably make you more impatient.",
+  "new_en": "You might get through a great deal, look up, and seem to be in the same spot, with the clock crawling. You may rearrange the list several times, only to decide that the first version was the handiest.",
+  "why": "和别人比进度的说法出现四次，拆开"
+ },
+ {
+  "at": "rev.cost",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "做到一半换掉的活，可能就没有下文了，也没有一样东西能拿给人看。换来换去的次数多了，下一回说「这次认真的」，自己也不太信。",
+  "new_zh": "做到一半换掉的活，可能就没有下文了，也没有一样东西能拿给人看。换的次数多了，下一回起头时，劲头也许就没那么足。",
+  "old_en": "Work you switch away from halfway may simply lead nowhere, with nothing to show people for it. After enough switching, when you next say “I mean it this time,” you might not quite believe it yourself.",
+  "new_en": "Work you switch away from halfway may simply lead nowhere, with nothing to show people for it. After enough switching, the next beginning might come with a little less zest.",
+  "why": "反复戒、反复复发的人读到「下一回说『这次认真的』，自己也不太信」，正戳在痛处"
+ },
+ {
+  "at": "rev.body",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你的力气像一把从早用到晚的锄头，该靠在墙边歇一歇了。空出一个什么都不做的下午，别拿它赶工，打个盹也算歇。",
+  "new_zh": "你的力气像晒了一整天的菜叶，有点蔫，该到荫凉里歇一歇了。空出一个什么都不做的下午，别拿它赶工，打个盹也算歇。",
+  "old_en": "Your strength is like a hoe that's been in use from morning to night, and it's due a rest against the wall. Clear one afternoon for nothing at all. Don't use it to catch up on work; a nap counts as rest.",
+  "new_en": "Your strength is like a cabbage leaf after a whole day in the sun, a little limp and due some shade. Clear one afternoon for nothing at all. Don't use it to catch up on work; a nap counts as rest.",
+  "why": "锄头全牌超过三处，换成菜叶"
+ },
+ {
+  "at": "rev.mind",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你的脑子跳得很快，刚想好这个方案，又觉得那一个更好。比较得太多，每条路看上去都像走错了，一个晚上就这么过去。",
+  "new_zh": "你的脑子跳得很快，刚想好这个方案，又觉得那一个更好。比较得太多，每一个看上去都差了一点，一个晚上就这么过去。",
+  "old_en": "Your mind jumps quickly: no sooner have you settled on one plan than another one looks better. After so much comparing, every road looks like the wrong one, and there goes the evening.",
+  "new_en": "Your mind jumps quickly: no sooner have you settled on one plan than another one looks better. After so much comparing, each of them looks slightly off, and there goes the evening.",
+  "why": "深夜睡不着、觉得没路的人读到「每条路看上去都像走错了」会顺着往下想"
+ },
+ {
+  "at": "rev.daily",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "手头那件活返工了好几回，成品总差一点，你越来越不想打开那个文件夹。活儿还在做，只是从「试试看」变成了「反正也就这样」。",
+  "new_zh": "同一份东西返工了好几回，成品总差一点，你越来越不想打开那个文件夹。活儿还在做，只是从「试试看」变成了「反正也就这样」。",
+  "old_en": "That piece of work has been redone several times, the finished thing always falls a little short, and you're less and less inclined to open the folder. You keep at it, but “let's see” has turned into “that's about all it'll be.”",
+  "new_en": "The same piece of work has been redone several times, the finished thing always falls a little short, and you're less and less inclined to open the folder. You keep at it, but “let's see” has turned into “that's about all it'll be.”",
+  "why": "去掉一处「手头那件活」"
+ }
+]

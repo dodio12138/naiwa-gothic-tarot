@@ -1,0 +1,158 @@
+{
+ "card": "cups_04",
+ "issues": [
+  {
+   "at": "up.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "嘴上说不用，心里可能有点盼着别人多问一遍，哄一哄，劝一劝。",
+   "why": "被伴侣强迫或侵犯过的人会读成「你说不，其实是想让人再劝劝」，英文 “no, thanks” … “talked round” 更明显。改成说「没事」。",
+   "zh": "嘴上说「没事」，心里可能有点盼着有人多问一句。没人再问的时候，你也许会把那句「没事」再说一次，比刚才响一点。",
+   "en": "You say “I'm fine” while perhaps half hoping someone will ask one question more. When nobody does, you may say “I'm fine” a second time, slightly louder than before.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "递到你面前的东西其实不少，建议、邀请、现成的安排，像排好了队。旁人看着觉得你福气不错",
+   "why": "失业、投了很多次没回音，或没有朋友的人读到，等于说「机会一堆，是你不要」。",
+   "zh": "也许常有人把现成的安排、一句「你该试试」递到你面前。那是出于好意，只是多半看不出，你眼下最想要的是清静一会儿。",
+   "en": "People may often hold out ready-made plans to you, or a “you should try this.” They mean it kindly, and probably can't tell that what you'd like most just now is a little quiet.",
+   "resolution": "fixed",
+   "note": "成立；改稿「安排……往你面前递」主语不通，另顺。"
+  },
+  {
+   "at": "up.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "成绩摆在那里，却不怎么让你高兴",
+   "why": "失业或刚受挫的人未必有成绩摆着，写成了事实。",
+   "zh": "这条路走到一半，你也许忽然不确定它还是不是自己想要的。就算做出了些成绩，也不怎么让你高兴，当初看重它的理由，值得再翻出来看看。",
+   "en": "Halfway along, you may suddenly be unsure this is still what you want. Even if there are results to show, they bring you little pleasure; your original reasons for caring are worth taking out for another look.",
+   "resolution": "fixed",
+   "note": "成立；英文补上「就算」的假设语气。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "想吃点酸的，想换条路回家",
+   "why": "「胃口回来、想吃酸的」在中文里常指怀孕，刚流产或正盼结果的人抽到单张会被刺到，或当成预告。",
+   "zh": "胃口回来的时候，先回来的很少是大事。想吃点脆的，想换条路回家，想知道隔壁放的是什么歌，都算。",
+   "en": "When appetite returns, it seldom starts with the big things. Wanting something crunchy, wanting to walk home a different way, wondering what song is playing next door: all of it counts.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "胃口也挑起来，想吃点酸的、脆的",
+   "why": "同上，落在「身体」位上更像在说怀孕。",
+   "zh": "歇了一阵的筋骨像是想动了，先是伸个长长的懒腰，接着想去有太阳的地方待着。胃口也挑起来，想吃点脆的、烫的，感官正一样一样醒过来。",
+   "en": "After a spell of rest your limbs seem to want to move: first one long stretch, then a wish to be somewhere sunny. Your appetite is getting choosy too, asking for something crisp or piping hot, as your senses wake one after another.",
+   "resolution": "fixed",
+   "note": "成立；另把「懒了一阵」改成「歇了一阵」，久病卧床的人会被「懒」刺到。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "慢半拍的倒像是你自己，还在用从前那种不抱指望的口气回答。",
+   "why": "被伴侣伤害或欺骗过的人读到的是「他已经变好了，是你还没跟上」，两头都戳。",
+   "zh": "在你看来，这个人最近有了变化，肯接话了，也会主动问起你的事。这变化是一时的还是会留下来，你还在看，慢一点再信也可以。",
+   "en": "This person strikes you as changed of late, picking up the conversation and asking about your life. You're still watching to see whether it lasts, and you can take your time about believing it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "因为你最近肯搭腔，来敲门的人也比从前多了些。",
+   "why": "独居、没有朋友的人会反推成「以前没人来，是你不搭腔」；「有新的活可以接」对失业的人也是断言。",
+   "zh": "身边的动静好像多了些：也许有人来问你要不要加入，也许有新的活可以看看。最近你也愿意搭腔了，先听听是什么就好。",
+   "en": "There seems to be more stirring around you: someone may ask if you'd like to join, or there may be new work to look at. You're readier to answer these days, and hearing what it is will do for a start.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "You're the one who said no, and now you're the one who wants it",
+   "why": "中文说的是推掉过一样东西，英文 said no / wants it 带出性意味，对受过伤害的人不好读。",
+   "zh": "当初推掉那件事的是你，现在好奇的也是你，这可能让你有点难为情。于是悄悄地试，被人看见了，就说只是顺路来看看。",
+   "en": "You're the one who turned the thing down, and now you're curious about it, which may be a little embarrassing. So you give it a try on the quiet, and if anyone notices, you say you were only passing by.",
+   "resolution": "fixed",
+   "note": "成立；中文「说不要的是你，想要的也是你」有同样的歧义，一并改掉。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也会想起某个久没联系的亲人或老朋友。根还在原处，只是前一阵没顾上去看。",
+   "why": "为了自保和家人断了来往的人，会读成「家还在等你，是你没顾上」；亲人刚去世的人也会被「久没联系」刺到。",
+   "zh": "你对家的兴趣也许正慢慢回来：开始在意晚饭做什么，也会想着哪样东西该换个位置。想让自己安心些，就先从最近的一个角落收拾起。",
+   "en": "Your interest in home may be slowly coming back: you care what's for dinner again, and start thinking of moving something to a better spot. To feel more settled, begin with the nearest corner.",
+   "resolution": "fixed",
+   "note": "成立；改稿「让你安心的角落还在」对没了家的人仍是断言，去掉。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "冷了一阵的来往正在回温",
+   "why": "和 rev.other 同类：被伴侣伤害过的人会读成「对方确实变好了」。加一点余地。",
+   "zh": "冷了一阵的来往像是在回温。有人先递了句话，有人接住了，虽然还有点生疏，你们之间又有了可以往下聊的东西。",
+   "en": "After a cool spell, things between you seem to be warming up. One of you offered a word and the other took it, and though it's still a little stiff, there's something to go on talking about again.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时补查出来的，已改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「也许正好凑齐」有余地，没有编共同往事。"
+  },
+  {
+   "at": "up.calling",
+   "ok": false,
+   "note": "「成绩摆在那里」仍是断言，已给改稿。"
+  },
+  {
+   "at": "up.cost",
+   "ok": true,
+   "note": "写的是停下来的代价，都带「可能」，没有责怪。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "没看见第四只杯子是牌义本身，且写了「也许」。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "没有人催你，对累的人是稳的。"
+  },
+  {
+   "at": "up.spirit",
+   "ok": true,
+   "note": "允许空着，不催人找新寄托。"
+  }
+ ]
+}

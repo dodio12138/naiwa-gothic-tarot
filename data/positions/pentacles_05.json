@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_05",
+ "up": {
+  "message": {
+   "zh": "有些东西，你可能已经默认「没有」了。手头紧的时候，眼睛容易只数缺口，一句「有事说一声」可能就这样听过去了。",
+   "en": "Some things you may have already written off as unavailable. When life is tight, it's easy to count only the gaps, and an offer like “just say if you need anything” can slip right past you."
+  },
+  "past": {
+   "zh": "那时想靠近的人和地方，也许总隔着一层，敲了门，应的人不多。你可能因此以为是自己不够好，却没法知道，有几扇门那会儿也许对谁都没开。",
+   "en": "Back then, the people and places you wanted to be near may have stayed just out of reach, with few answers when you knocked. You might have thought you weren't good enough, and couldn't know that some doors were perhaps closed to everyone."
+  },
+  "present": {
+   "zh": "眼下确实难，钱、人手或关心，总有一样接不上。你还站着，只是站得有点费劲，也有点冷清。",
+   "en": "Things really are hard right now; money, help or care, one of them keeps falling short. You're still standing, though it takes some effort, and it's a little lonely."
+  },
+  "future": {
+   "zh": "照现在的步子走下去，难处也许不会马上变小，但可能会慢慢变得有数：缺多少，先顾哪头。中途要是肯问一声，路或许能短一些。",
+   "en": "If you keep going at this pace, the difficulty may not shrink at once, but it could become clearer: how much is missing, what comes first. Asking someone along the way might shorten the road."
+  },
+  "obstacle": {
+   "zh": "开口求助也许让你觉得丢脸，也可能是问过几回，都没问到门路，于是又回到「再撑撑看」。别人听见的只有「没事」，想搭手也不知道从哪里搭起。",
+   "en": "Asking for help may feel shameful, or you may have asked before and got nowhere, so it goes back to “I'll hold out a bit longer.” All anyone hears is “I'm fine,” which leaves them no place to step in."
+  },
+  "advice": {
+   "zh": "找一个信得过的人，或一处专门帮忙的地方，把缺的那一样说具体：看一眼这份申请，陪着跑一趟，借一个周末的车。说得越具体，对方越好接手。",
+   "en": "Pick someone you trust, or a place set up to help, and name exactly what you're short of: a second look at an application, company on an errand, a car for the weekend. The more specific you are, the easier it is for them to step in."
+  },
+  "support": {
+   "zh": "你有一股不声张的韧劲，风雪里还站得住。要是有个人肯靠过来，哪怕对方同样两手空空，两个人挨着，也比一个人暖和。",
+   "en": "You have a quiet toughness that keeps you upright in bad weather. If someone is willing to lean in, even with hands as empty as yours, two people close together are warmer than one."
+  },
+  "hidden": {
+   "zh": "也许你早就知道可以去哪里问，只是心里先替人家拒绝了自己。画里的花窗就亮在上方，那两双眼睛望着前面，没有看它。",
+   "en": "You may have known for a while where you could ask, and turned yourself down on their behalf. In the card a stained-glass window glows just above, while both pairs of eyes look straight ahead."
+  },
+  "conscious": {
+   "zh": "你心里有一本账：还差多少，手里的还够用几天，哪些事可以先放一放。你现在要的很朴素，就是先稳下来，别再往下掉。",
+   "en": "You keep a running tally: how much is missing, how far what's left will stretch, what can be set aside for now. What you want is simple, to steady yourself and stop slipping any further."
+  },
+  "self": {
+   "zh": "你觉得自己像站在热闹外面的人，别人的话题总是接不上。你需要的并不多，有人问一句近况，并且等你把话说完。",
+   "en": "You feel like someone standing outside the party, never quite able to join the conversation. What you need isn't much: someone to ask how things are and wait until you've finished answering."
+  },
+  "other": {
+   "zh": "你看到的对方有些疲惫，话少，问三句才答一句。你因此觉得被冷落，可在你的印象里，对方似乎也在硬撑。",
+   "en": "The person you see looks worn down and says little, one answer for every three questions. It leaves you feeling shut out, though your impression is that they may be just about holding on too."
+  },
+  "bond": {
+   "zh": "从你这边看，你们像是正一起过一段不好过的日子，能给彼此的东西都不多。这种时候，一条「到家了」的消息，也能让人松一口气。",
+   "en": "From where you stand, the two of you seem to be going through a hard patch, without much to give each other. At a time like this, even a short “home safe” can let someone breathe easier."
+  },
+  "environment": {
+   "zh": "外面的条件有点冷：预算收紧，名额变少，打听一件事要转好几道手。门路还是有的，只是很少有人主动指给你看。",
+   "en": "Conditions around you are chilly: budgets cut, fewer places, every question passed along to someone else. There are still ways in, though people seldom point them out unasked."
+  },
+  "hopes": {
+   "zh": "你希望这一段快点过去，又不太敢把话说满，怕说早了还得收回来。于是你把盼头缩得很小，先盼这个礼拜能平平地过完。",
+   "en": "You want this stretch to be over soon, but you daren't say so with any confidence, in case you have to take it back. So you've made your hopes very small, beginning with one uneventful week."
+  },
+  "option": {
+   "zh": "要问路的时候，可能得先鼓一鼓劲才开得了口。手头紧，心也容易跟着紧，你也许会把每一点暖和都记得很牢：谁让了座，哪家店肯多留一会儿灯。",
+   "en": "Asking the way may take a moment's courage. When means are tight the heart can tighten too, and you might remember every bit of warmth: who gave up a seat, which shop left its light on longer."
+  },
+  "factor": {
+   "zh": "值得掂量的是余量：手头的钱、时间和体力，走这一步要用掉多少。要是本来就没剩多少，它在这个决定里就该占更重的分量，这算不上胆小。",
+   "en": "One thing to weigh is your margin: how much of your money, time and strength this step would use up. If there wasn't much left to begin with, it deserves even more weight in the decision, and there's nothing timid about that."
+  },
+  "gain": {
+   "zh": "共过难处的人往往处得深。走这条路，你也许会得到一份不靠客套维持的交情，也可能会知道，没有依仗的时候自己站得多稳。",
+   "en": "People who've been through a rough time together often grow close. This path might give you a friendship that doesn't run on politeness, and you may learn how steadily you can stand without props."
+  },
+  "cost": {
+   "zh": "这条路要你过一阵精打细算的日子，有些聚会得推掉，有些喜欢的东西得放回架子上。旁人未必知道你为什么缺席。",
+   "en": "This path asks for a spell of careful counting: invitations turned down, things you like put back on the shelf. The people around you may not know why you keep missing out."
+  },
+  "common": {
+   "zh": "你们也许有一样相同的体谅：东西不多的时候，会先问对方够不够。它多半落在细处，比如留一半的饭，让出避风的位置，放慢一点脚步。",
+   "en": "You may share the same kind of consideration: when there isn't much to go round, you ask first whether the other has enough. It tends to show in details like half a meal saved, the sheltered spot given up, a slower pace."
+  },
+  "conflict": {
+   "zh": "要不要找人帮忙，是你们容易卡住的地方。有人觉得撑一撑就过去了，有人早想去敲那扇亮着的窗，冷是一样的冷，能忍多久却不一样。",
+   "en": "Whether to ask for help is where you tend to get stuck. One would rather hold out a little longer, the other has long wanted to knock at that lit window; the cold is the same, only your patience with it differs."
+  },
+  "communication": {
+   "zh": "求助的话，什么时候讲都不算晚。不必先把来龙去脉交代完，也不必先道歉，一句「这周有点紧，想请你搭把手」，就够让人知道往哪边伸手了。",
+   "en": "It's never too late to ask for help. You needn't give the whole history or begin with an apology; “it's a tight week, could you lend a hand” is enough to show people where to reach."
+  },
+  "body": {
+   "zh": "你的力气像冬天的柴，得省着烧。一顿热饭，一件够厚的外套，早半小时躺下，这些最基本的照顾先排到前面来。",
+   "en": "Your strength is like firewood in winter, to be burned sparingly. A hot meal, a coat that's thick enough, lying down half an hour earlier: let the most basic care come first."
+  },
+  "mind": {
+   "zh": "脑子里转来转去都是「不够」：时间不够，钱不够，自己也不够好。算到后面，连本来没问题的几样也被划进了缺口。",
+   "en": "Your mind keeps circling “not enough”: not enough time, not enough money, not good enough yourself. By the end of the sum, even things that were fine have been counted as missing."
+  },
+  "spirit": {
+   "zh": "日子难的时候，撑着你的常是很小的东西：一个还惦记你的人，一首听了很多年的歌。它们解决不了什么，但你舍不得丢。",
+   "en": "In hard times, what holds you up is often very small: a person who still thinks of you, a song you've loved for years. They don't solve anything, yet you wouldn't part with them."
+  },
+  "persona": {
+   "zh": "旁人看你，大概是很能吃苦的一个人，条件再差也不挑，先动手再说。有新的事要做，你多半先应一声「行」，缺什么留到后面才提。",
+   "en": "People probably see you as someone who can take a lot: however poor the conditions, you don't complain, you just get started. When something new comes up, you tend to say “sure” first and mention what's lacking only later."
+  },
+  "shadow": {
+   "zh": "你心里可能有一点怨，怨怎么没有人发现你快撑不住了。这股怨气没处放，有时也许就落到了离你最近的人身上。",
+   "en": "There may be some resentment in you that nobody noticed how close you were to your limit. With nowhere to put it, you might sometimes let it land on whoever is nearest."
+  },
+  "whole": {
+   "zh": "你大概靠过别人的肩，自己的肩也借出去过。两个身影一起站在雪里，谁撑着谁，本来就不太分得清。",
+   "en": "You've probably leaned on someone's shoulder and lent out your own. When two figures stand together in the snow, it was never very clear which of them is holding the other up."
+  },
+  "origin": {
+   "zh": "事情大概是从「不够」开始的，人少，东西少，一上来就得省着走。久了，你也许养成了先想怎么省的习惯，偶尔有点余地，也会先留着。",
+   "en": "This probably began with not enough: few people, few means, and care needed from the first step. Over time you may have learned to think first about making things last, and when there's a little room, you keep it in hand."
+  },
+  "disturbance": {
+   "zh": "也许是一向指望得上的一处，忽然指望不上了。这种时候，人会先把东西往怀里拢一拢，数数还有什么，过后才顾得上往外看。",
+   "en": "Perhaps something you had always been able to count on suddenly couldn't be. At such times people first gather what they have close and count it, and only later manage to look outward."
+  },
+  "gravity": {
+   "zh": "路过亮着灯的窗子，你的脚步会慢下来。你想要的很基本：暖和一点，安稳一点，有个地方能坐下，不必先解释自己怎么会在外面。",
+   "en": "Passing a lit window, you slow down. What you want is very basic: a bit of warmth, a bit of safety, somewhere to sit without first explaining how you came to be outside."
+  },
+  "resources": {
+   "zh": "手头偏紧，每一笔都要想一想。这种时候容易只数缺的，可以借来用的工具、可以搭伙吃的一顿饭，往往没算进来，它们也能顶一点事。",
+   "en": "Money is on the tight side, and every expense gets a second thought. At such times it's easy to count only what's missing and leave out a tool you could borrow or a meal you could share, which would also go some way."
+  },
+  "roots": {
+   "zh": "对你来说，安心的地方不必宽敞，有盏灯，有口热饭，进去不用解释为什么来，就算家了。这样的地方可以很小，也可以在别人那里。",
+   "en": "For you, a safe place needn't be large. A lamp, something hot to eat, and no need to explain why you came is enough to call home. It can be very small, and it can be at someone else's."
+  },
+  "joy": {
+   "zh": "玩乐总被你排到最后，好像日子紧就不该开心。有些快乐本来也不花什么：借来的书，雪天里散步，两个人分一块蛋糕。",
+   "en": "You keep putting fun last, as if being short of things meant you shouldn't enjoy yourself. Some pleasures cost very little: a borrowed book, a walk in the snow, one slice of cake between two."
+  },
+  "daily": {
+   "zh": "能搭手的人少，很多事得一个人顶着，东西坏了先凑合用。上班也好，找工作也好，张罗吃喝也好，每一件都比本来该花的力气多一点。",
+   "en": "There's little help to be had, so a lot falls to you, and whatever breaks gets patched up for now. Whether it's a job, looking for one, or keeping meals on the table, each thing takes a little more out of you than it should."
+  },
+  "shared": {
+   "zh": "和人挨着取暖，先得让对方知道你也冷。这一步有点难为情，可迈过去以后，相处的样子也许会变：从互相客气，到可以互相倚着。",
+   "en": "To share warmth with someone, you first have to let them know you're cold too. That step is a little embarrassing, but past it things may change between you, from being polite to being able to lean."
+  },
+  "horizons": {
+   "zh": "路费、学费或时间不够，远处的事看起来就像是别人的。可你想弄懂的心没有停，图书馆的一张桌子，也能让你先走一小段。",
+   "en": "Short of fare, fees or time, faraway things can look like they belong to other people. Your wish to understand hasn't stopped, though, and a desk at the library can take you the first stretch."
+  },
+  "calling": {
+   "zh": "你想走的那条路，眼下可能还没给你开门，花进去的心血也少有回音。你却还在做，它在你心里有多重，从这里就看得出来。",
+   "en": "The path you want may not have opened its door to you yet, and the care you put in gets few replies. You're still at it, though, which shows how much it weighs with you."
+  },
+  "community": {
+   "zh": "朋友间的热闹，你可能有一阵没去凑了，光是出门就很费力气。你盼的也许不多：来不来，名单上都还留着你的名字。",
+   "en": "You may not have joined your friends' gatherings for a while, when just getting out the door takes so much. Perhaps you aren't hoping for a lot, only that your name stays on the list whether you come or not."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "最近也许有些地方轻了一点：一笔结清的账，一个愿意搭手的人，一个没被心事吵醒的早晨。难处退得很安静，值得多看一眼。",
+   "en": "A few things may have grown lighter lately: a bill finally settled, someone willing to help, a morning not spoiled by worry. Hardship leaves quietly, so it's worth a second look."
+  },
+  "past": {
+   "zh": "最紧的那阵子，人往往顾不上难过，只数着今天够不够、明天怎么办。你也许这样过了些日子，等到稍微松一口气，累才一下子涌上来。",
+   "en": "When things are at their tightest there's often no time to be sad, only to count whether today is covered and what to do about tomorrow. You may have lived like that for a while, and the tiredness came all at once when it eased."
+  },
+  "present": {
+   "zh": "日子像是在回暖，只是快慢不匀，有些事松开了，有些还紧着。你也跟着时好时坏，往外走的路多半就是这样弯的。",
+   "en": "Things seem to be warming up, though unevenly: some have loosened, others are still tight. You have good days and bad ones along with them, and the way out usually does bend like this."
+  },
+  "future": {
+   "zh": "照这样缓下去，手头和心情或许都会渐渐松一些，别人的好意，你也可能接得更自然。这个过程有快有慢，中间停一停也不要紧。",
+   "en": "If things keep easing like this, both your means and your mood may gradually loosen, and accepting kindness could come more naturally. The pace may vary, and a pause along the way does no harm."
+  },
+  "obstacle": {
+   "zh": "好转来得零零散散，这边松了一点，那边还欠着。该按难的时候过，还是按好的时候过，一时定不下来，两套日子叠在一起，反而更费心。",
+   "en": "Things are improving in patches: a little easier here, still owing there. It's hard to know whether to live by the lean rules or the better ones, and running both at once takes more out of you."
+  },
+  "advice": {
+   "zh": "下次有人要替你分担一件小事，先别推辞，说声谢谢就好。不用当场想好怎么还，让这份好意完整地落到你手里。",
+   "en": "Next time someone offers to take a small task off you, don't wave it away; just say thank you. You needn't work out the repayment on the spot. Let the kindness reach you whole."
+  },
+  "support": {
+   "zh": "画里那位大个子也拄着一根拐杖。扶着东西走并不丢人，有人递过来一只手、一张表、一个电话号码，接住了，步子就稳一些。",
+   "en": "The larger figure in the card has a crutch too. There's no shame in walking with something to hold; when someone offers a hand, a form, a phone number, take it, and your steps grow steadier."
+  },
+  "hidden": {
+   "zh": "也许你心里还有个声音，说这点好转靠不住。它让你不敢高兴得太明显，备用的东西也囤得比需要的多。",
+   "en": "There may still be a voice in you saying this improvement can't be trusted. It keeps you from looking too pleased, and has you storing away more spares than you need."
+  },
+  "conscious": {
+   "zh": "你想把日子重新搭起来，一件一件来：欠着的、缺着的都摆到明面上，急的排在前头。该开口的地方也打算开口，不全靠自己硬顶。",
+   "en": "You want to put your life back in order one piece at a time, with what's owed and what's missing out in the open and the urgent things first. Where help can be asked for, you mean to ask, and not do it all by brute effort."
+  },
+  "self": {
+   "zh": "你正从「撑住就行」往「过得好一点」挪。问起接下来的打算，你也许一时答不上来；刚缓过来的人，能慢慢走一段，不用马上追上谁，就很好。",
+   "en": "You're shifting from “just hold on” to “live a little better.” Asked about what comes next, you may not have an answer yet; for someone who has only just caught their breath, a slow stretch without catching up to anyone is plenty."
+  },
+  "other": {
+   "zh": "你觉得对方比前阵子松弛了些，肯说难处，也肯让人帮一把。有时反过来问你好不好，你会愣一下，才想起自己也可以照实回答。",
+   "en": "To you, they seem looser than they were a while ago, readier to admit what's hard and let someone help. Sometimes they ask how you are, and it takes you a second to remember that you can answer honestly too."
+  },
+  "bond": {
+   "zh": "从你这边看，你们说话的语气软了一些。之前各自咬牙的事，也许可以慢慢拿出来讲，不必一次讲完。",
+   "en": "From your side, the way you talk to each other has softened a little. Things you each gritted your teeth through could perhaps be brought out slowly, and not all in one go."
+  },
+  "environment": {
+   "zh": "周围也许有口子在松开：有人肯牵个线，有地方重新收人，问事情也有了回音。支持未必多，里头可能有一两样，是你伸手够得着的。",
+   "en": "Openings may be appearing around you: someone willing to make an introduction, places taking people on again, questions that get answers. It may not be a flood of support, but one or two of them could be within reach."
+  },
+  "hopes": {
+   "zh": "门开了，里面的人招手让你进去，这一刻你等了很久，脚却有点迈不动。在外面站久了，你怕自己带进去的寒气，扫了人家的兴。",
+   "en": "The door opens and someone waves you in. You've waited a long time for this, yet your feet hardly move. After so long outside, you're afraid the cold you bring with you might spoil their evening."
+  },
+  "option": {
+   "zh": "一点一点缓过来，可能是这段日子最贴切的说法。这个月比上个月松一些，你也许敢答应一顿饭了，掏钱之前还会习惯性地停一停。",
+   "en": "Easing back little by little might be the best way to put it. With this month looser than the last, you may feel able to say yes to a dinner, though you'd still pause out of habit before paying."
+  },
+  "factor": {
+   "zh": "缓过来要花的时间，常比预想的长一点。这段日子看上去什么也没发生，却实实在在占着日程，值得在账上单列一行。",
+   "en": "Getting back on your feet often takes longer than expected. That time can look as if nothing is happening, yet it fills real days on the calendar and deserves its own line in the reckoning."
+  },
+  "gain": {
+   "zh": "有人伸手，你接得住，这本身可能就是一样新东西。日子也许暂时还不宽裕，但先后顺序排顺了，每天大概能剩下一小块不发愁的时间。",
+   "en": "Being able to take a hand when it's offered may in itself be something new. Things might still be tight for now, but with the order of them sorted out, each day could leave you a small patch free of worry."
+  },
+  "cost": {
+   "zh": "接受帮助，就得让人看见你还没站稳的样子。你可能要放下一点面子，也要受得住慢，好一阵子都还不能像从前那样放开手脚。",
+   "en": "Accepting help means letting people see you before you're steady. You may have to set aside some pride and put up with slowness, since it could be a good while before you move as freely as you used to."
+  },
+  "common": {
+   "zh": "碰上小麻烦，你们大概会先商量，不急着怪谁，因为难处是什么滋味，两边可能都知道。这份默契不起眼，却是两个人可以踩实的地方。",
+   "en": "When small trouble comes, the two of you probably talk it over before blaming anyone, perhaps because you both know what a hard time tastes like. It's an unshowy understanding, and it's firm ground for you."
+  },
+  "conflict": {
+   "zh": "紧日子里养成的习惯，一时改不过来。手头松了，还是会盯着每一盏忘关的灯；那句「不至于吧」是想让人放松，听着却像说从前白省了。",
+   "en": "Habits formed in lean times don't change overnight. Things are easier now, and still every lamp left on gets noticed. “Surely it's not that bad” is meant to relax, but it can sound as if all that saving had been pointless."
+  },
+  "communication": {
+   "zh": "有人伸手的时候，一句「那就麻烦你了」，比推让三回要好。人家问起近况，也可以讲讲现在到了哪一步，好让帮过忙的人放下心来。",
+   "en": "When someone offers help, “thank you, yes please” is better than three rounds of refusing. If they ask how you've been, tell them how far along you are, so those who helped can stop worrying."
+  },
+  "body": {
+   "zh": "你对暖和格外敏感，一杯热茶端在手里，能捂上好一会儿才舍得喝。力气还薄，这些小小的暖正一点点给你垫底。",
+   "en": "You're especially alive to warmth: a hot cup of tea stays in your hands a good while before you bring yourself to drink it. Your strength is still thin, and these small warm things are laying a base for it."
+  },
+  "mind": {
+   "zh": "你想的从「怎么撑过这个月」换成了「接下来想怎么过」。这种想法刚捡起来还有些生，时不时又会回头去算那笔旧账。",
+   "en": "Your thoughts have moved from how to get through the month to how you'd like to live next. It's a rusty way of thinking, and now and then you slip back to adding up the old sums."
+  },
+  "spirit": {
+   "zh": "受过别人的好，你对「人情」两个字有了新的看法。现在让你觉得踏实的，是知道好意可以传给下一个人，不必原路还回去。",
+   "en": "Having been treated kindly, you see favours differently. What feels solid to you now is knowing that kindness can be passed to the next person and needn't go back the way it came."
+  },
+  "persona": {
+   "zh": "你开始肯在人前说「那阵子挺难的」，语气平常，不诉苦也不逞强。做新的事，你会先问有没有人一起，再决定怎么动手。",
+   "en": "You've begun to say “that was a hard time” in front of others, in an ordinary voice, without complaint or bravado. With something new, you ask who'd like to join before deciding how to begin."
+  },
+  "shadow": {
+   "zh": "看你走得稳了些，旁人可能就当事情过去了，你也顺着点头。也许还有一处没缓过来，你怕说出来，人家会觉得怎么还没完。",
+   "en": "Seeing you steadier on your feet, people may assume it's all over, and you nod along. Perhaps one part of you hasn't recovered yet, and you're afraid that if you say so, they'll wonder why it's still going on."
+  },
+  "whole": {
+   "zh": "画里的斗篷打着补丁，补过的地方一样挡风。你也有缝补过的几处，靠过人，也自己站住过，这些都算在你里面，不用只拿没破的那面给人看。",
+   "en": "The cloaks in the card are patched, and a patch keeps out the wind too. You have mended places of your own; you've leaned on people and stood by yourself. It all counts, and you needn't show only the side that never tore."
+  },
+  "origin": {
+   "zh": "事情能起头，也许是因为有人帮过一把：先垫了一步，或者耐心等了一会儿。这份帮衬留在底子里，和你自己使的力气垒在一处。",
+   "en": "This may have got started because someone lent a hand, covering the first step or waiting patiently for a while. That help is still there in the foundation, laid alongside the strength you put in yourself."
+  },
+  "disturbance": {
+   "zh": "打破僵局的，可能是一次意外的援手，比如一笔退款，一通问候的电话。紧绷惯了，忽然松开一块，你反而不知道该先做什么。",
+   "en": "What broke the stalemate may have been unexpected help, such as a refund or a phone call to ask how you are. You'd grown used to being tense, and with one part suddenly loose, you hardly know what to do first."
+  },
+  "gravity": {
+   "zh": "有一股想把日子过好的劲在拉你：想吃顿好的，想见见人，想把屋子重新收拾出来。都是小事，方向倒很一致。",
+   "en": "A wish to live well again is pulling at you: wanting a good meal, wanting to see people, wanting to set your room to rights. They're small things, and they all point the same way."
+  },
+  "resources": {
+   "zh": "钱和东西也许正慢慢回到手上，你花起来仍然小心。有些节省出于需要，有些只是还没改掉的习惯，两种混在一起，你未必分得开。",
+   "en": "Money and means may be slowly coming back, and you still spend with care. Some of the saving is needed and some is a habit you haven't dropped; mixed together, they can be hard to tell apart."
+  },
+  "roots": {
+   "zh": "安稳不一定要恢复成原来的样子。让你觉得踏实的，也许是一件每天照旧的小事：同一个时间烧水，同一个位置坐下。根可以从这里重新扎。",
+   "en": "Feeling settled doesn't have to mean putting everything back as it was. What steadies you may be one small thing that stays the same each day: the kettle on at the same hour, the same seat. Roots can start again from there."
+  },
+  "joy": {
+   "zh": "好一阵没碰的爱好，又让你手痒了。琴弦松了可以再调，颜料干了可以再买一管，先玩得难看一点也没关系。",
+   "en": "A hobby you haven't touched in ages has your fingers itching again. Slack strings can be tuned, a dried-up tube of paint can be replaced, and it's fine to be clumsy at it for a while."
+  },
+  "daily": {
+   "zh": "日子的节奏慢慢接上了，拖着的事一件件有了着落。你也许开始肯把一部分交出去，不再样样自己兜底，一天收尾的时间早了一点。",
+   "en": "Your days are slowly finding their rhythm again, and overdue things are getting settled one by one. You may have started handing some of it over, no longer the backstop for everything, and the day winds up a little earlier."
+  },
+  "shared": {
+   "zh": "经过难处之后，两个人的位置可能会变：一直在撑的那个，也许学会了往后靠一靠。这种变化起初有点别扭，却能让彼此离得近一些。",
+   "en": "After a hard time, the places two people take may change: the one who always did the holding up might learn to lean back a little. It feels awkward at first, yet it can bring you closer."
+  },
+  "horizons": {
+   "zh": "前阵子顾不上的远处，又回到了视线里。画里左边的山上，城堡的窗亮着灯；你想学的、想去的，也可以重新标回地图上。",
+   "en": "The far-off things you had no time for are back in view. On the hill at the left of the card, the castle windows are lit; what you want to learn and see can go back on your map too."
+  },
+  "calling": {
+   "zh": "搁下一阵的志向，正在重新接上。你对成功的想法也许变了：以前想证明自己行，现在更想做点能帮到同样处境的人的事。",
+   "en": "An ambition you'd set down is being picked up again. Your idea of success may have changed: once you wanted to prove yourself, and now you'd rather make something useful to people in the same spot."
+  },
+  "community": {
+   "zh": "你可能又开始回消息了，偶尔也赴个约。比起热闹，你更感激不多问、照常叫你一声的人；往后换成别人慢慢缓过来，你也想这样待人。",
+   "en": "You may be answering messages again, and turning up now and then. More than the fun, you value anyone who invites you as usual without asking questions, and you'd like to do the same for someone else finding their feet."
+  }
+ }
+}

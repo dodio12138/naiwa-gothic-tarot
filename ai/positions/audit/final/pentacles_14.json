@@ -1,0 +1,246 @@
+{
+ "card": "pentacles_14",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你现在说话有分量，手边的资源也调得动",
+   "why": "失业、欠债或在家里说不上话的人，读到这句断言像在讽刺。缩小到「总有一块地方」，国王的意思还在。",
+   "zh": "总有一块地方，你说话是有分量的，事情到了你这里，多半能定下来。那里的规矩已经立好，眼下更多是守住和微调，不必样样从头来。",
+   "en": "There's some area, large or small, where your word carries weight and most things get settled once they reach you. The rules there are in place, so it's mostly a matter of keeping and fine-tuning, with little need to start from scratch.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "对方等的可能只是你坐下来待一个钟头，这一项账上没有，你也就没看见。",
+   "why": "刚失去亲人的人读到，会成了「他等的是你陪，你没看见」；没钱的人也没有「都用钱去办」。去掉断言和「你没看见」。",
+   "zh": "有些事用钱能办，顺手的时候，就容易样样都想这么办。东西可以送得周全，坐下来待一个钟头却没有价钱，账上不写，也就容易往后排。",
+   "en": "Some things can be settled with money, and when that comes easily it's tempting to settle everything that way. Gifts can be generous, but an hour of company has no price, never shows up in the accounts, and tends to be put off.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你处在一个有规模、有章法的环境里，资源不缺",
+   "why": "失业、独居或手头紧的人，会被断言「你周围什么都不缺」。",
+   "zh": "你打交道的地方，看上去有规模、有章法，说了算的人也看重成绩。拿得出实在的东西，在这里就比较容易说上话。",
+   "en": "The places you deal with seem well established and well run, and those in charge care about results. If you can put something solid on the table, it's fairly easy to be heard here.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "两个人都习惯做主……难的是有一个人先说「这回听你的」。",
+   "why": "被伴侣管控的人读到，会成了「你也太强势，你该先让一步」。改成轮流，两边同等。",
+   "zh": "两个人可能都习惯做主，小到买哪张桌子，也会变成谁说了算。各有各的经验和道理，难的是轮着来：这回听一个人的，下回听另一个的。",
+   "en": "You may both be used to being in charge, so even choosing a table can turn into a question of who decides. Each has experience and good reasons; the hard part is taking turns: one person's way this time, the other's the next.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "身体在你这里算是被厚待的，只是舒服惯了，走远路就不大情愿。",
+   "why": "重病或行动不便的人读到，走不动成了「舒服惯了」；手头紧、没空吃饭的人也谈不上被厚待。",
+   "zh": "你吃得出好坏，也知道一顿饭慢慢吃才香。事情一多，最先省掉的往往就是这份从容；身体很认这个，能留住一顿是一顿。",
+   "en": "You can taste what's good, and you know a meal is better taken slowly. When there's a lot to do, that ease is often the first thing dropped; your body notices, and even one unhurried meal counts.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你懂得钱怎么来、怎么留",
+   "why": "欠债、失业的人读到，会反过来听成「我就是不懂，才到这一步」。",
+   "zh": "在你看来，钱最好用的时候，是替在意的人挡掉一点麻烦。手头宽也好，紧也好，你更看重说话算数。",
+   "en": "To you, money is most useful when it spares someone you care about some trouble. Whether there's plenty or little of it, you set greater store by keeping your word.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你每天都在拍板：哪件先做，谁来做，花多少。日程排得紧而有序",
+   "why": "默认用户在管人管钱；失业的人日程未必是紧的。",
+   "zh": "一天里大大小小的事，多半要你来拍板：哪件先做，花多少，几点收工。日程排得有序，中间若留出一格空白，好主意常常就从那里冒出来。",
+   "en": "Large or small, most of the day's decisions fall to you: what comes first, how much to spend, when to stop. Your schedule is orderly, and when there's a blank square in it, that's often where the good ideas appear.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Now that your own footing is steadier",
+   "why": "中文是「自己那份站稳以后」，还没说已经站稳；英文写成了现状，正失业、欠债的人会觉得说错了。",
+   "zh": "朋友拿不定主意时，也许常来问你，你也乐意帮着牵个线。自己那份站稳以后，往后的心愿里，可能渐渐添上了别人的名字。",
+   "en": "When friends can't decide, they may often come to you, and you're glad to make an introduction. Once your own footing is steady, other people's names may gradually find their way into your wishes.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "哪里漏了，哪里贪多了……先从漏得最大的那一处补起，摊子就能稳下来一截。",
+   "why": "欠债的人读到「贪多」（overreached），像在说是自己贪心；「补上就能稳」又把难处说轻了。",
+   "zh": "账本翻开来，哪里漏了，哪里撑得太满，一笔笔都看得见。数目不会哄你，也不会数落你；先认清最大的那一处，心里也许就没那么悬着了。",
+   "en": "Open the books and you can see, item by item, where things leak and where they're stretched too thin. Figures don't flatter, and they don't scold either; once you know which gap is the largest, there may be a little less to dread.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：中文「少一点没底」拗口，理顺。"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "even a gentle sentence sounds like a quotation",
+   "why": "quotation 多半先被读成「引文」，中文说的是「报价」。",
+   "zh": "谈钱的话和谈心的话，分开来说。账单摊在桌上的时候，再软的句子也像在报价；先把数目定完，收起来，别的事换个地方慢慢讲。",
+   "en": "Keep talk about money apart from talk about feelings. With the bill lying open, even a gentle sentence sounds like naming a price; settle the figures, put them away, and take the rest somewhere else, slowly.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文用 naming a price，比 price quote 更自然。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你把身体当成一台该出活的机器",
+   "why": "重病的人读到，会成了「是你自己把身体用坏的」；陪护和打几份工的人也由不得自己。散步也未必走得动。",
+   "zh": "吃饭时谈事，睡觉也算着时间，身体有时被当成一台该出活的机器，这未必都由得你。它想要一段什么都不产出的时候，靠着椅背发一会儿呆就很好。",
+   "en": "Business over meals, sleep by the clock: your body sometimes gets treated like a machine, and that may not be all your doing. It would like some time that yields nothing, like leaning back in a chair and letting your mind drift.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文 nothing 连用两次，换掉后一个。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "嘴上说是责任重、走不开，里面可能也有一点舍不得权力。被人需要和把人管住",
+   "why": "日夜陪护、真的走不开的人读到，会被说成是想管住对方，很伤人。",
+   "zh": "管惯了的事真要交出去，你心里也许会空一下。被人需要和说了算，有时挨得很近，不容易分；觉出自己有一点舍不得，也很寻常。",
+   "en": "Handing over something you've long been in charge of may leave you feeling a little empty. Being needed and having the say can lie so close that they're hard to tell apart, and it's quite ordinary to notice some reluctance.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你手里也许不缺东西，缺的是一本说得清的账",
+   "why": "手头见底的人读到「你不缺东西」，像在说困难是自己没记账。",
+   "zh": "手里的东西多也好，少也好，也许都还缺一本说得清的账：钱去了哪里，答应过谁什么。真正贵重的那几样，反而从来没有写进去。",
+   "en": "Whether you have much or little, what may be missing is a clear set of books: where the money went, what was promised to whom. The few items that are truly precious to you have never been entered at all.",
+   "resolution": "fixed",
+   "note": "问题成立，用改稿。"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你让人先报方案，报上来又觉得哪里都不对。",
+   "why": "断定用户手下有人；失业、独自干活的人读着不是自己。",
+   "zh": "几件该拍板的事一直悬着，几种办法摆在面前，看来看去又觉得哪里都不对。一天也许过得很忙，改来改去，回电话，真正定下来的没有一两件。",
+   "en": "Several decisions have been left hanging: a few options lie in front of you, and none of them seems right however you look. The day may be full of revisions and calls, and hardly one or two things actually get settled.",
+   "resolution": "fixed",
+   "note": "问题成立，改稿再调：英文两个 several 去掉一个。"
+  },
+  {
+   "at": "up.self",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "judgment",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "你习惯做兜底的那个人，也为此自豪。最让你上火的，是坏消息拖到最后才讲；早一点把实话告诉你，在你看来就是信得过你的判断。",
+   "en": "You're used to being the one who catches what falls, and you take pride in it. Nothing annoys you like bad news saved till last; being told the truth early is, to you, what trust in your judgement looks like.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favors",
+   "why": "美式拼写，全站英文统一用英式。",
+   "zh": "你身边的风气看重数字和位置，谁有用，谁就坐得近。待得久了，你也容易先掂量一个人能带来什么，再决定聊多久。",
+   "en": "The climate around you favours numbers and position; the more useful someone is, the closer they sit. Stay in it long enough and you too may start weighing what a person can bring before deciding how long to talk.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，中文未动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已加「大概」「常常」，不再是断言。"
+  },
+  {
+   "at": "up.gravity",
+   "ok": true,
+   "note": "现在写被好东西吸引，和 self 的兜底已经是两件事。"
+  },
+  {
+   "at": "up.self",
+   "ok": true,
+   "note": "写想早点听到实话，和 gravity 分开了，也不伤人。"
+  },
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "和 calling 仍相近，但这里说有劲使不出、在小事上较真，失业的人读来是被理解。"
+  },
+  {
+   "at": "rev.calling",
+   "ok": true,
+   "note": "落在把手上一小块管漂亮，和 present 有区别，可以留。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "「想赢、想要更多」是难听的真话，后面承认看得见代价，没有往伤口上戳。"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": false,
+   "note": "用钱代替陪伴本身可以写，但丧亲的人会读成自责，已列中。"
+  },
+  {
+   "at": "rev.joy",
+   "ok": true,
+   "note": "「玩也要玩得值」是贪婪牌义里的，口气轻，可以留。"
+  },
+  {
+   "at": "up.spirit",
+   "ok": true,
+   "note": "和星币十拆开后写东西经用、人经处，没有误读。"
+  }
+ ]
+}

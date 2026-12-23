@@ -1,0 +1,90 @@
+{
+ "id": "swords_01",
+ "name": {
+  "zh": "宝剑王牌",
+  "en": "ACE OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "清晰",
+   "真相",
+   "突破"
+  ],
+  "en": [
+   "Clarity",
+   "Truth",
+   "Breakthrough"
+  ]
+ },
+ "upright": {
+  "zh": "一把剑从云里伸下来，思路突然清晰。真相、决断和新的想法像一道光，帮你斩断混乱。",
+  "en": "A sword reaches down from the clouds and your mind clears. Truth, decisiveness and a new idea slice through confusion like light."
+ },
+ "reversed": {
+  "zh": "想法混乱、判断失准，或者用尖锐的言语伤了人。",
+  "en": "Muddled thinking, poor judgement, or sharp words that wound."
+ },
+ "advice": {
+  "upright": {
+   "zh": "先写下事实，再写下感受，分开看。",
+   "en": "Write down the facts, then the feelings — look at them separately."
+  },
+  "reversed": {
+   "zh": "话出口前，先想想它会落在哪里。",
+   "en": "Before speaking, think where the words will land."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "把话说清楚，关系反而会更明朗。",
+   "work": "新思路、关键决定、谈判中占上风。"
+  },
+  "reversed": {
+   "love": "言语伤人，或者因为误会而争执。",
+   "work": "判断错误、信息混乱，迟迟做不了决定。"
+  }
+ },
+ "picture": {
+  "zh": "暴风云翻涌的山间，一只白色发光的大手从右上方亮云里伸出，握着一把银金长剑，剑柄上方的尖端套着一圈金色桂叶环；奶蛙站在左下的山岩上，双手垂在身侧，四周飘着白羽毛，远处悬崖上是哥特城堡和瀑布。",
+  "en": "Amid churning storm clouds in the mountains, a huge glowing white hand reaches from bright clouds at upper right, gripping a silver-and-gold longsword whose upper tip is ringed by a gold laurel wreath; Naiwa stands on a rocky crag at lower left with arms at its sides, white feathers drift on the wind, and gothic castles and waterfalls cling to distant cliffs."
+ },
+ "symbols_zh": [
+  "一只巨大、白色发光的手从右上方明亮翻涌的云里伸出，周围放射光束",
+  "手握一把银色长剑，金色十字护手中间嵌蓝色菱形宝石；护手在拳头下方，长剑身朝下，剑尖指向下方山谷；拳头上方还露出一截尖刃",
+  "拳头上方那截尖刃穿过一圈张开的金色桂叶环",
+  "奶蛙站在山岩顶上，身体大致正对画面、头略朝右，双手垂在身侧，嘴是一条平线，表情平静",
+  "奶蛙眼珠明显偏向右上，视线朝右上方剑和手的方向，头略向右转，但没有明显仰起",
+  "许多白色羽毛在风里飘飞",
+  "深灰色暴风云翻涌，只在右上手的周围透出亮光",
+  "远处是覆雪的嶙峋山峰和云雾弥漫的山谷",
+  "左侧悬崖上一座尖塔林立的哥特城堡连着拱桥，右侧远处也有哥特建筑和拱桥",
+  "两侧悬崖上有几道瀑布落入雾中",
+  "左下和前景岩石上爬着金色荆棘藤，开着几朵黑玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "清晰",
+   "坦诚"
+  ],
+  "en": [
+   "Clarity",
+   "Candor"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "武断",
+   "非黑即白"
+  ],
+  "en": [
+   "Snap judgement",
+   "Black-and-white thinking"
+  ]
+ },
+ "states": {
+  "lack": "脑子里一团乱麻，信息越看越多却抓不住重点，迟迟说不出自己到底怎么想。",
+  "balance": "混乱里忽然理出一条线，知道关键在哪里，能平静、清楚地把它说出来。",
+  "excess": "什么都要一刀切开、立刻定论，刚想通一点就急着宣布，把复杂的事说得太简单。",
+  "blocked": "心里已经看清了，却没有场合说出口，或者说了也没人愿意听，清楚只能自己留着。"
+ }
+}

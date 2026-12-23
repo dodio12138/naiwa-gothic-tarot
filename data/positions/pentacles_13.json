@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_13",
+ "up": {
+  "message": {
+   "zh": "日子最扎实的部分常在小事里：一杯倒好的水，一盏留着的灯，一顿按时吃的饭。别人替你做的，你自己做的，都算被照顾到了。",
+   "en": "The most solid part of life is often in small things: a glass of water poured, a lamp left on, a meal eaten on time. Whether someone did it for you or you did it yourself, it counts as being looked after."
+  },
+  "past": {
+   "zh": "也许有过一段很有烟火气的日子，东西有人添，冷暖有人问，锅里总多留一份。后来轮到自己照看一摊事，那些做法多少还在手上，像是接过来的一点底子。",
+   "en": "There may have been a time when the cupboards were kept full, somebody asked if you were cold, and an extra portion was always saved. Now that you have things to look after, some of those ways are still in your hands, passed on to you."
+  },
+  "present": {
+   "zh": "身边总有几样是你理顺了的，该修的修了，该回的回了，桌上也腾得出一块空地。事情不算少，好在轻重你心里有数；还有力气时，也会看看别人缺什么。",
+   "en": "Some things around you are in order, thanks to you: something mended, messages answered, and there's clear space on the table. There's plenty to do, but you know what matters most, and when you have strength to spare you notice what others need."
+  },
+  "future": {
+   "zh": "被你照看的东西可能会长得越来越像样，来坐一坐、吃一口的人也多起来。热闹归热闹，你也许会开始给自己留一张不让人坐的椅子。",
+   "en": "What you look after may fill out nicely, and more people might drop by to sit down and have a bite. Much as you enjoy the company, you could find yourself keeping one chair that's only yours."
+  },
+  "obstacle": {
+   "zh": "琐碎的事没有做完的时候。桌子刚擦好，又有新的杯子要洗；忙了一整天，到晚上却说不出做成了什么，要紧的那件只好排到夜里。",
+   "en": "Small chores are never finished. The table has just been wiped and there are more cups to wash; you're busy all day and can't say in the evening what got done, and the thing that matters has to wait until night."
+  },
+  "advice": {
+   "zh": "把你待得最久的那个角落收拾舒服：换一盏亮一点的灯，添一块垫子，放一盆养得活的绿植。收拾好了，先自己坐进去。",
+   "en": "Make the corner where you spend the most time comfortable: a brighter lamp, a cushion, an easy-going plant. When it's ready, be the first to sit down in it."
+  },
+  "support": {
+   "zh": "从手边最近的一圈理起，是你熟悉的路数：桌子擦干净，饭热上，哪样先做、哪样能等，也就有了眉目。难处未必因此变小，手上先有了一件做得动的事。",
+   "en": "Starting with whatever is nearest is a way you know well: wipe the table, warm the food, and it becomes clearer what comes first and what can wait. The difficulty may be no smaller, but there's one thing in hand that you can do."
+  },
+  "hidden": {
+   "zh": "你把周围照顾得这样顺，别人也许以为本来就该如此，好像饭会自己热，灯会自己亮。未必没人领情，可能是你做得太轻，没留下声响。",
+   "en": "You keep things running so smoothly that people may think it just happens, that supper warms itself and the lights come on alone. They may well be grateful; it could be that you do it too quietly to be heard."
+  },
+  "conscious": {
+   "zh": "你想把日子过得踏实又有温度：屋子收拾得亮堂，要用钱的时候不慌，身边的人有个照应。愿望都很具体，做到一样，就划掉一样。",
+   "en": "You want a life that's both solid and warm: bright, tidy rooms, no panic when money is needed, people around you looked after. These are concrete wishes, and you tick them off one at a time."
+  },
+  "self": {
+   "zh": "你觉得自己会照顾人，也靠得住。你需要的关心得落在实处：说来就来，缺什么搭把手，这些比好听的话更能让你定下心。",
+   "en": "You see yourself as caring and dependable. The care you need is the practical kind: someone who shows up when they say they will and lends a hand where it's wanted. That settles you more than pretty words do."
+  },
+  "other": {
+   "zh": "在你看来，对方很会照顾人，你随口提过的小事也放在心上，现实的事安排得妥当。待在这个人身边，你觉得可以脱了鞋，坐下来。",
+   "en": "To you, this person is good at looking after people, keeps in mind small things you mentioned in passing, and handles practical matters well. Around them, you feel you can take off your shoes and sit down."
+  },
+  "bond": {
+   "zh": "这段来往落在实处：谁忙不过来，另一个就搭把手；手边的东西，也常互相借着用。话不必说得很深，做过的这些小事已经替你们说了不少。",
+   "en": "This bond lives in practical things: when one is swamped the other pitches in, and belongings go back and forth between you. You needn't say anything profound; all these small favours say a good deal for you."
+  },
+  "environment": {
+   "zh": "你身边可能有愿意搭把手的人，也有可以歇脚的地方，像那座玫瑰园，花开着，果篮也是满的。开口要一点帮助，也许比你想的容易。",
+   "en": "There may be people around you willing to lend a hand and places to rest, like the rose garden with its flowers open and its basket full. Asking for a little help might be easier than you think."
+  },
+  "hopes": {
+   "zh": "你想让每个来你这里的人都舒舒服服，茶是热的，毛巾是干净的。悄悄担心的是哪天自己顾不上了，这份舒服也就跟着散了。",
+   "en": "You want everyone who comes to you to be comfortable: the tea hot, the towels clean. Your private worry is that one day you won't manage it all, and the comfort will go as well."
+  },
+  "option": {
+   "zh": "灶上可能常炖着东西，窗台上有几盆要记得浇水的。许多小事围着你转，有人饿了，有人累了，多半都知道往你这里来。",
+   "en": "There may often be something simmering on the stove and a few pots on the sill to remember to water. Small matters would gather round you, and whoever was hungry or tired might know to come your way."
+  },
+  "factor": {
+   "zh": "把这个决定放进平常的一周里看：几点出门，几点回来，谁能搭把手，周末还剩多少力气。纸面上的好处，落到这些地方是什么样子，值得想一想。",
+   "en": "Set this decision inside an ordinary week: when you leave, when you get back, who can lend a hand, how much strength is left by the weekend. It's worth picturing what the benefits on paper look like there."
+  },
+  "gain": {
+   "zh": "也许你会得到一个安稳的落脚处，可能是一间屋子，也可能是几个可以放心依靠的人。往后想试点新的，说不定也多了一处可以回来的地方。",
+   "en": "You might gain somewhere secure to land, perhaps a place of your own, perhaps a few people you can safely lean on. If you want to try something new later, there could be somewhere to come back to."
+  },
+  "cost": {
+   "zh": "天天都有活：浇水，修枝，记得哪一丛怕晒。你可能刚坐下就有人喊，茶泡好了总是凉着喝，自己爱做的那件事，也许又挪到了明天。",
+   "en": "There's work every day: watering, pruning, remembering which bush dislikes the sun. You may have barely sat down when someone calls; the tea is always drunk cold, and the thing you love doing might move to tomorrow again."
+  },
+  "common": {
+   "zh": "菜市场能逛上一早晨，沙发换个方向也要商量半天，你们大概都把小日子看得很要紧。一间待着舒服的屋子，是两个人最容易谈到一块儿的事。",
+   "en": "A whole morning at the market, a long debate over which way the sofa should face: you probably both take daily life seriously. A room that's comfortable to be in is the subject you agree on most easily."
+  },
+  "conflict": {
+   "zh": "你们关心人，多半落在做的事上：添件衣服，留一份饭。偏偏有时想要的只是一句「你怎么想」，汤是热的，话却没等到，两份心意在同一张桌上错了过去。",
+   "en": "Care between you usually comes by hand: an extra layer, a plate kept warm. Sometimes, though, all that's wanted is “what do you think.” The soup is hot, the question never comes, and two good intentions miss each other at one table."
+  },
+  "communication": {
+   "zh": "先把人安顿好再谈事，倒杯茶，坐到同一边，语气自然就缓了。你说话实在，多讲讲「可以怎么办」，对方也容易接住。",
+   "en": "Settle people first and talk second: pour some tea, sit on the same side of the table, and the tone softens by itself. You speak plainly, so talk about what can be done, which is easy to respond to."
+  },
+  "body": {
+   "zh": "热汤，晒过的被子，光脚踩在草地上，这些朴素的舒服最养你。料子软不软，汤够不够暖，你的手和舌头都很准，一试就知道哪样合适。",
+   "en": "Hot soup, bedding dried in the sun, bare feet on grass: plain comforts like these do you the most good. Your hands and tongue are good judges, and one touch or taste tells you what suits."
+  },
+  "mind": {
+   "zh": "你脑子里有一张很长的单子：哪样快用完了，哪盆花该换土，哪天要去还东西。想得细，倒不飘，多半想到一件就能办掉一件。",
+   "en": "You carry a long list in your head: what's running low, which plant needs new soil, what has to be returned and when. Your thoughts are detailed without being airy, and most things get done soon after you think of them."
+  },
+  "spirit": {
+   "zh": "按时开的花，用旧了还顺手的一把剪刀，这些寻常物件让你觉得有分量。你的寄托离得很近，看着什么在自己手里被养得很好，就已经足够。",
+   "en": "Flowers that open in their season, an old pair of scissors that still sits well in the hand: ordinary things like these carry weight for you. What you hold dear is close by, and watching something thrive in your care is enough."
+  },
+  "persona": {
+   "zh": "你先伸手摸摸料子，闻一闻面粉，再抬头跟人说话。和你谈事情，常常谈着谈着就吃上了，合不合作，饭后也就清楚了。",
+   "en": "You feel the cloth and smell the flour before you look up and talk. Discussions with you tend to turn into lunch, and by the end of the meal it's clear whether you'll be working together."
+  },
+  "shadow": {
+   "zh": "你其实很会算，一斤苹果差几毛都知道。怕显得小气，你也许就装作没留意，把话转到今年的苹果甜不甜上。",
+   "en": "You're good with numbers and know to the penny what the apples cost elsewhere. Not wanting to seem stingy, you may pretend not to notice and talk about how sweet they are this year."
+  },
+  "whole": {
+   "zh": "花拱上开满红玫瑰，也夹着几朵黑的，看着并不碍眼。你的温柔里同样夹着脾气、盘算和倦意，它们长在同一根枝上。",
+   "en": "The arch is full of red roses with a few black ones among them, and they don't spoil the view. Your gentleness has temper, calculation and weariness mixed in too, all growing on the same branch."
+  },
+  "origin": {
+   "zh": "它大概是从一次照料里长出来的：有个人或有样东西正需要，你顺手接了过来，添土，浇水，没指望马上看到什么。这样扎下的根，长得慢，也扎得深。",
+   "en": "This probably grew out of an act of care: someone or something was in need, and you took it on, adding soil and water without expecting to see much right away. Roots put down like that are slow, and they go deep."
+  },
+  "disturbance": {
+   "zh": "也许是手上多了一样要照看的：替邻居浇几天的花，一件临时接过来的事。你可能是乐意的，只是一天里的钟点没有跟着变多。",
+   "en": "Perhaps there was one more thing to look after: a neighbour's plants to water for a few days, a task you took on at short notice. You may have been glad to do it; it's just that the day didn't grow any extra hours."
+  },
+  "gravity": {
+   "zh": "拉着你的，也许是手边那些等着浇水、等着收拾、放心不下的事，像台阶旁那只抬头的白兔，叫人迈不开步。你嘴上说要走，总要先回去看一眼。",
+   "en": "What pulls at you may be the things waiting to be watered, tidied or checked on, like the white rabbit looking up by the steps, and it's hard to walk past. You say you're leaving, and first you go back to check."
+  },
+  "resources": {
+   "zh": "你会过日子：哪样该趁便宜多买，哪样坏了还能修，哪样宁可贵一点，心里都有谱。别人看着像运气好，其实是你平日里看得细。",
+   "en": "You know how to run things: what to stock up on when it's cheap, what can still be mended, what's worth paying more for. It may look like luck from outside, when it comes from paying attention every day."
+  },
+  "roots": {
+   "zh": "亲近的人各有什么口味，你大概都记得：谁不吃香菜，谁怕冷，谁喜欢靠窗。到了你这里，不用重新介绍自己，这份记得，就是你给出去的家。",
+   "en": "You probably remember what everyone close to you likes: who won't eat coriander, who feels the cold, who wants the window seat. Nobody has to introduce themselves again at your place, and that remembering is the home you give."
+  },
+  "joy": {
+   "zh": "你对把日子过好看很有一手：桌布换个颜色，窗台添一盆花，普通的傍晚就有了过节的意思。让人舒舒服服地坐下来，是你最拿手的作品。",
+   "en": "You have a gift for making days look lovely: a different tablecloth, a new plant on the sill, and an ordinary evening feels like a holiday. Getting people to sit down and be comfortable is your finest work."
+  },
+  "daily": {
+   "zh": "你能把几头的事一起端稳，午饭前回完消息，出门时顺路把零碎的事办了。有人来你桌边坐一会儿，事情也就顺便谈妥了。",
+   "en": "You can carry several things on one tray: messages answered before lunch, small errands done while you're out. Someone sits at your table for a while, and the matter gets settled along the way."
+  },
+  "shared": {
+   "zh": "你愿意把自己的好东西拿出来一起用，不太计较谁多谁少。更亲近的一步，是让对方看见屋子没收拾、你也没收拾的样子。",
+   "en": "You're happy to put your good things into common use and don't much mind who gets more. The closer step is to let the other person see the place untidied, and you untidied too."
+  },
+  "horizons": {
+   "zh": "你的学问是从生活里长出来的：一道菜的来历，一种土适合种什么。出远门时，你最想看的多半是当地的菜市场和人家的窗台。",
+   "en": "Your learning grows out of daily life: where a dish comes from, what a certain soil is good for. When you travel far, what you most want to see is probably the local market and people's windowsills."
+  },
+  "calling": {
+   "zh": "带人，管事，开一间小店，换哪一样你都能做出同一种味道：来的人被照顾得好，走的时候还想再来。你的名声，多半是从他们那里传开的。",
+   "en": "Leading a team, running an office, opening a small shop: whichever it is, you give it the same flavour, where people are well looked after and leave wanting to come back. Your good name probably travels through them."
+  },
+  "community": {
+   "zh": "朋友到你这里，也许很快就松弛下来：有热的喝，有地方靠。你自己的心愿反倒常排在后面，哪天也说给大家听，让他们帮着添把手。",
+   "en": "Friends may relax quickly at your place, with something hot to drink and somewhere to lean. Your own wishes tend to come last. Tell people about one of them some day, and let them lend a hand."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "样样东西都收拾得有地方放，只有你常坐的那把椅子，上头也许还堆着没叠的衣服。忙着让大家舒服的人，容易忘了给自己留个座。",
+   "en": "Everything has been given its place, except perhaps the chair you usually sit in, which still has the laundry on it. People busy making others comfortable can easily forget to keep a seat for themselves."
+  },
+  "past": {
+   "zh": "饭随便对付，东西坏了就那么放着，也许有过一段这样将就的日子，顾不上别的。留下来的是一点手生：想好好过一天，反倒要想想从哪里开始。",
+   "en": "There may have been a stretch of getting by, any old thing for dinner, whatever broke left as it was, with no room for more. What remains is being a little out of practice: to spend a day well, you have to think where to begin."
+  },
+  "present": {
+   "zh": "琐事一件接一件，你一直在忙，又说不上忙出了什么。给自己倒的那杯茶，常常放凉了才想起来。",
+   "en": "One chore follows another, and you're always busy without being able to say what came of it. The tea you pour for yourself has often gone cold by the time you remember it."
+  },
+  "future": {
+   "zh": "杂事可能还会一件件找上门，因为你一向都接。也许往后，你会先看看手上还剩多少力气，再回答好不好，日子的松紧就在这一停里。",
+   "en": "Chores may keep finding their way to you, because you've always taken them. In time you might check how much strength you have left before saying yes, and how tight or loose the days feel could turn on that pause."
+  },
+  "obstacle": {
+   "zh": "你手上堆的未必都该归你，只是交出去也不容易放心：叠好的衣服想再叠一遍，托给人的活儿又想拿回来。能歇的那一会儿，就这样被占掉了。",
+   "en": "Not everything in your pile need be yours, but handing it over doesn't come easily either: you want to refold the folded laundry and take back the job you gave away. There goes the little rest you might have had."
+  },
+  "advice": {
+   "zh": "选一件你一直替别人做、其实对方也做得来的小事，这周把它交还给本人。说好了就不去补，做得马虎一点也先别接手。",
+   "en": "Choose one small thing you always do for someone who could manage it, and hand it back to them this week. Once that's agreed, don't fix it afterwards, even if it's done a little carelessly."
+  },
+  "support": {
+   "zh": "哪里缺了什么，哪里快撑不住了，你总能很早察觉。这份细心一向用在别人身上，眼下掉个头，也够把你自己照看好。",
+   "en": "You're quick to sense where something's lacking or where things are close to giving way. That attentiveness has always gone to others; turned around, there's enough of it to look after you as well."
+  },
+  "hidden": {
+   "zh": "让你累的，也许是那些没写进清单的活：记着谁不吃什么，哪天该续费，东西放在哪个抽屉。它们不占日程，却可能一直占着你的脑子。",
+   "en": "What tires you may be the work that never makes the list: remembering who doesn't eat what, when the renewal is due, which drawer things are in. It takes up no space in the schedule, yet it could be taking up your head all day."
+  },
+  "conscious": {
+   "zh": "你只想把手边的琐事清干净，费用交掉，冰箱补满，答应帮人办的几件也别落下。做完这些你打算好好歇一天，那一天总在往后挪。",
+   "en": "For now you just want the small jobs cleared: bills paid, the fridge filled, the favours you promised not forgotten. After that you mean to take a whole day off, and that day keeps sliding down the calendar."
+  },
+  "self": {
+   "zh": "你有心把自己和身边都照顾好，可时间、钱或力气总差一点，于是老觉得没有尽到心。手上就这么多，你已经都拿出来了，这句话你也许很久没对自己说过。",
+   "en": "You mean to look after yourself and those around you, but time, money or strength always runs a little short, so you feel you never do enough. This is what you have, and you've given it; perhaps you haven't told yourself so in a while."
+  },
+  "other": {
+   "zh": "你眼中的对方总在忙，事事都替你办好了，能陪你坐下来的时间只剩零头。你觉得被照顾到了，又觉得没怎么被看见。",
+   "en": "You see someone who's forever busy, who gets everything done for you and has only scraps of time left to sit with you. You feel taken care of, and at the same time not quite seen."
+  },
+  "bond": {
+   "zh": "事情样样有人做，茶也是热的，两个人却很少同时坐下来。操心的停不住手，被照顾的也有点插不上手，日子整齐，话少了。",
+   "en": "Everything gets done and the tea is hot, yet the two of you seldom sit down at the same time. Whoever does the looking-after can't stop, and whoever is looked after can't find a way to help; it's tidy, with less talk."
+  },
+  "environment": {
+   "zh": "眼下的条件可能不太宽裕：地方小，时间紧，或者手头要省着用。你想把日子过得讲究一点，周围给的余地不多，能先顾上要紧的，已经不容易。",
+   "en": "Conditions right now may not be generous: cramped space, tight hours, or money to be careful with. You'd like to live with a bit more care, and there isn't much room for it; seeing to the essentials is already no small thing."
+  },
+  "hopes": {
+   "zh": "你想象中的休假很简单：没有人喊你，饭也不是自己做的。难的是出门前那张交代清单，越写越长，写到后来，你开始觉得还是不走省事。",
+   "en": "The holiday you picture is simple: nobody calls you, and somebody else has cooked. The hard part is the list of instructions before you leave. It grows and grows, until staying home begins to look like less trouble."
+  },
+  "option": {
+   "zh": "洗衣篮还满着，账单也摊着，粗茶淡饭先对付一顿，可能有一阵子都是这样将就。你也许会先挑最急的那样，其余的当作没看见。",
+   "en": "A full laundry basket, bills spread out, a plain supper to get by on: you might be making do like this for a while. You may pick out the most urgent thing and pretend not to see the rest."
+  },
+  "factor": {
+   "zh": "这个决定里，有多少是为了你自己，有多少是为了让别人满意，两样混在一起时不容易分辨。它们各占几分，值得心里有个数。",
+   "en": "How much of this decision is for you and how much is to please others can be hard to tell while the two are mixed. It's worth having a rough idea of each one's share."
+  },
+  "gain": {
+   "zh": "琐事多到装不下的时候，反而有机会把分工重新摆上桌面。这条路也许会让你练出一句很有用的话：「这个，得换个人来做。」",
+   "en": "When the chores no longer fit, there's a chance to put the division of labour back on the table. This path might teach you a very useful sentence: “Someone else needs to do this one.”"
+  },
+  "cost": {
+   "zh": "这一路的开销可能很碎：添这个，补那个，修另一个，每一笔都不大，加起来就占了钱，占了地方，也占了你原本清静的心思。",
+   "en": "The costs along this way may come in small pieces: buy this, replace that, repair the other. No single one is large, but together they could take up money, space, and what used to be a quiet mind."
+  },
+  "common": {
+   "zh": "说一声「没关系，放着吧」，然后悄悄把活儿干了，这样的事你们两边可能都没少做。都体贴，也都累了不吭声，常常要等到东西摔了才说出来。",
+   "en": "Saying “it's fine, leave it” and then quietly doing the work is something you may both have done often enough. You're both thoughtful and both silent when tired, and it tends to come out only once something gets dropped."
+  },
+  "conflict": {
+   "zh": "吵起来的由头总是琐碎：没拧紧的盖子，忘了买的盐，晾了两天的衣服。每一件都小得不值一提，加在一起，却像在说谁也没把谁放在心上。",
+   "en": "The quarrels start from trifles: a lid left loose, salt nobody bought, washing that hung for two days. Each is too small to mention, and added together they seem to say that nobody is thinking of anybody."
+  },
+  "communication": {
+   "zh": "想要人帮忙，就直接说要什么、几点要。叹气，摔门，丢下一句「算了」，听的人只知道你不高兴，不知道该做什么。",
+   "en": "When you want help, say what you need and by what time. If you sigh, slam a door or mutter “never mind,” people learn that you're upset, but not what to do about it."
+  },
+  "body": {
+   "zh": "你知道每一盆花几天浇一次水，却说不上来自己上回睡够是什么时候。这份细心本来就有，分几滴给自己也好。",
+   "en": "You know how often each plant needs watering, but couldn't say when you last had enough sleep. The care is there already, and a few drops of it could go to you."
+  },
+  "mind": {
+   "zh": "人歇下了，脑子还在盘点：牛奶买了没有，那件事交代了没有。小念头一个牵着一个，哪件都不急，又件件都想马上起来办掉。",
+   "en": "You've stopped for the day, but your mind is still taking stock: whether there's milk, whether that message got passed on. One small thought leads to another; none of them is urgent, and you want to get up and deal with every one."
+  },
+  "spirit": {
+   "zh": "像走过一座开满玫瑰的花拱，你先想到的是哪里该修剪。那点寄托，也许能从一件毫无用处、只是你喜欢的小事里找回来。",
+   "en": "It's as if you walked under an arch full of roses and thought first of what needed pruning. Some of the meaning might come back through a small pursuit that's of no use at all and that you simply like."
+  },
+  "persona": {
+   "zh": "客人来之前，你总要把地拖完，头发拢好，才肯去开门。等在外头的人手里提着点心，其实并不在意地上有没有水。",
+   "en": "Before you'll open the door to a guest, the floor must be mopped and your hair in place. The people waiting outside have brought cakes, and don't really mind whether the floor is wet."
+  },
+  "shadow": {
+   "zh": "盼着有人来帮忙，人真来了，你也许又嫌碗摆错了地方。最后还是自己动手，一边洗一边叹气，叹得比水声稍微响一点。",
+   "en": "You long for help, and when it comes you may mind that the bowls went in the wrong place. So you do it yourself after all, sighing just slightly louder than the tap."
+  },
+  "whole": {
+   "zh": "每个人爱吃什么你都记得，偏偏要想一会儿，才说得出自己那一份。那张单子上，也该有你自己的一行。",
+   "en": "You know what everyone likes to eat, and yet you have to think for a moment before you can name your own favourite. That list should have a line for you as well."
+  },
+  "origin": {
+   "zh": "这件事起步时，手头可能样样都紧：钱要算着花，时间要省着用。能撑下来，靠的是精打细算，你习惯的平衡里，也就总带着一点不敢松手。",
+   "en": "When this began, everything may have been tight: money to be counted, hours to be saved. It held together through careful management, and so the balance you're used to always has a slight fear of letting go in it."
+  },
+  "disturbance": {
+   "zh": "可能只是一件小事压了上来：临时来的客人，坏掉的洗衣机，或者一句「这不一直都是你做的」。你忽然不想接了，原来的平衡就晃了一下。",
+   "en": "It may have been one small thing too many: an unexpected guest, a broken washing machine, or someone saying, “But you always do it.” Suddenly you didn't want to, and the old balance wobbled."
+  },
+  "gravity": {
+   "zh": "有人喊一声，你就过去了，这股拉力比计划表管用。被需要的感觉很暖，也黏人，常常是已经在帮忙了，才想起自己原本要去哪里。",
+   "en": "Someone calls and you go; that pull is stronger than any schedule. Being needed is warm, and it clings: often you're already helping before you remember where you were headed."
+  },
+  "resources": {
+   "zh": "东西多了，也要人伺候：要擦，要修，要找地方放，要记得哪天到期。到头来，一部分时间是你在用它们，另一部分时间，是它们在用你。",
+   "en": "Things need looking after once there are enough of them: dusting, mending, storing, remembering what expires when. Part of the time you're using them, and part of the time they're using you."
+  },
+  "roots": {
+   "zh": "住处可能堆了太多等着收拾的东西，待在里面也歇不下来。不用一次理完，先清出一个角落，够你安安静静坐一会儿，就很好。",
+   "en": "The place where you live may hold too many things waiting to be sorted, so that even being there isn't restful. There's no need to sort it all at once; one cleared corner, big enough to sit quietly in, is plenty."
+  },
+  "joy": {
+   "zh": "你喜欢什么，就容易往家里添什么，毛线、花种、颜料越攒越多，整理它们倒成了正事。随手抓一团毛线织上几行，比理好一柜子更像在玩。",
+   "en": "Whatever you enjoy, you tend to bring home more of it, wool, seeds, paints, until sorting them becomes the real job. Grabbing one ball of wool and knitting a few rows is closer to play than a tidy cupboard."
+  },
+  "daily": {
+   "zh": "补漏、跑腿、替人记着日子，你一天里做的，多是不做才会被发现的事。忙到傍晚，唯一没排上的，是说好留给自己的那一件。",
+   "en": "Filling gaps, running errands, remembering other people's dates: most of what you do in a day gets noticed only when it isn't done. By evening, the one thing that never found a slot is the one you'd promised yourself."
+  },
+  "shared": {
+   "zh": "你好像把照顾人当成了亲近的门票，不做点什么，就不好意思靠过去。和人真正共享，也包括空着手坐下，让别人为你忙一会儿。",
+   "en": "You seem to treat looking after people as the price of admission to closeness, and feel shy about coming near without doing something. Sharing also means sitting down empty-handed and letting others fuss over you for a while."
+  },
+  "horizons": {
+   "zh": "想去的地方，像画里远处坡顶那座石塔，你望了很久，每次都被手边的杂事绊住。外面的世界不等你去打点，看一眼就好，也不用给谁带东西。",
+   "en": "The place you want to see is like the stone tower on the far hill: you've looked at it for ages, and some errand always trips you up. The wider world doesn't need you to tidy it; you can simply look, and bring nothing back."
+  },
+  "calling": {
+   "zh": "能把一摊琐碎的事撑住，让别人安心去做自己的，这是真本事，只是很少写进头衔里。你想要的名声，也可以有一行留给它。",
+   "en": "Holding a heap of small matters together so that others can get on with their work takes real skill, though it seldom appears in a title. The name you want to make for yourself can have a line for it too."
+  },
+  "community": {
+   "zh": "想和朋友聚一聚，日子可能改了又改，最后只剩隔着屏幕问声好。不必等到屋子收拾好、菜也备齐，约人出来走一圈，就算见过面了。",
+   "en": "You'd like to get together with friends, but the date may keep shifting until all that's left is a hello on a screen. No need to wait for a tidy house and a full table; a walk around the block counts as seeing each other."
+  }
+ }
+}

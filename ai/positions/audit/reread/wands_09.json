@@ -1,0 +1,132 @@
+[
+ {
+  "at": "up.message",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你也许比自己说的要累一些，也比自己以为的能扛。留意那些已经不需要盯着、你却还在盯着的地方。",
+  "new_zh": "你也许比自己说的要累一些。留意那些已经不需要盯着、你却还在盯着的地方，也留意自己上一次靠下来歇口气，是在什么时候。",
+  "old_en": "You may be a little more tired than you say, and able to bear a little more than you think. Notice the spots that no longer need watching and that you're still watching.",
+  "new_en": "You may be a little more tired than you say. Notice the spots that no longer need watching and that you're still watching, and notice too when you last leaned on something and caught your breath.",
+  "why": "重病、陪护、快撑不住的人单抽到「你比自己以为的能扛」，像在叫他继续扛"
+ },
+ {
+  "at": "up.future",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "能坐下来歇的地方可能比感觉上近，也可能还要再拐一个弯。越到后面，撑住你的也许越是些小东西：一顿热饭，一个问你「到哪儿了」的人。",
+  "new_zh": "能坐下来歇的地方可能比感觉上近，也可能还要再拐一个弯。往后这段路，也许不必全由你一个人走：有人替你拎一会儿东西，有人问你一句「到哪儿了」。",
+  "old_en": "A place to sit down and rest may be nearer than it feels, or there might be one more bend before it. The further you go, the more you could be carried by small things: a hot meal, someone asking how far you've got.",
+  "new_en": "A place to sit down and rest may be nearer than it feels, or there might be one more bend before it. You might not have to do all of what's left alone: someone could carry your bag for a while, or ask how far you've got.",
+  "why": "「撑住你的是些很小的东西：一顿饭……」和 past 几乎同一段"
+ },
+ {
+  "at": "up.advice",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "找个人替你守一班，哪怕只有两个钟头。把要留心的一两样交代清楚，然后走远一点，到听不见动静的地方去坐着。",
+  "new_zh": "找个人替你守一班，哪怕只有两个钟头。告诉那个人要留心哪一两样，然后去晒会儿太阳，发会儿呆，到点再回来换班。",
+  "old_en": "Get someone to take one watch for you, even if it's only two hours. Tell them the one or two things to look out for, then go far enough away that you can't hear what's happening, and sit down.",
+  "new_en": "Get someone to take one watch for you, even if it's only two hours. Tell them the one or two things to look out for, then go and sit in the sun, let your mind wander, and come back when your turn comes round.",
+  "why": "「交代清楚，然后走远一点，到听不见动静的地方去」，有轻生念头的人读来像交代后事、独自走开"
+ },
+ {
+  "at": "up.self",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你觉得自己是那个最后还得留下来的人，有点骄傲，也有点委屈。你需要有人看出你也磕碰过，问一声疼不疼，再接过你手里的东西。",
+  "new_zh": "你觉得自己总是最后一个放下手里活的人，有点骄傲，也有点委屈。你需要有人看出你也磕碰过，问一声疼不疼，再接过你手里的东西。",
+  "old_en": "You think of yourself as the one who always has to stay till the end, a bit proud and a bit hurt about it. You need someone to see that you've taken some knocks too, ask if it's sore, and take what you're holding.",
+  "new_en": "You think of yourself as the one who is always last to put the work down, a bit proud and a bit hurt about it. You need someone to see that you've taken some knocks too, ask if it's sore, and take what you're holding.",
+  "why": "刚丧亲的人会把「最后还得留下来的人 / stay till the end」读成被留下的那一个，后面还跟着「骄傲」"
+ },
+ {
+  "at": "up.persona",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "到了新地方，你先看门窗，再问最坏能坏到哪里，问完了，才把行李放下。老手的样子就是这么来的：好听的话不先说，也不先走。",
+  "new_zh": "到了新地方，你先看哪里能靠一靠，再问最坏能坏到哪里，问完了，才把行李放下。老手的样子就是这么来的：好听的话不先说，也不先告辞。",
+  "old_en": "In a new place you check the doors and windows, ask how bad it could get, and only then put down your bags. That's what makes you look like an old hand: slow with the pleasant words, and never the first to go.",
+  "new_en": "In a new place you look for something to lean on, ask how bad it could get, and only then put down your bags. That's what makes you look like an old hand: slow with the pleasant words, and never the first to say goodnight.",
+  "why": "never the first to go / 不先走 有「先去世」的意思；也拆开全牌四次的门和锁"
+ },
+ {
+  "at": "up.origin",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "最底下的，也许是一句答应过的话，对别人，或者对自己。你把它看得很重，所以路难走的时候，也总想再撑一程。",
+  "new_zh": "最底下的，也许是一句答应过的话，对别人，或者对自己。你把它看得很重，哪怕后来没人再提起，你也还替它留着位置。",
+  "old_en": "At the very bottom there may be a promise, made to someone else or to yourself. You take it seriously, and so when the going is hard you always want to manage one more stretch.",
+  "new_en": "At the very bottom there may be a promise, made to someone else or to yourself. You take it seriously, and even if nobody has mentioned it since, you still keep a place for it.",
+  "why": "「再撑一程、前面还有一段」在正位反复出现，这里拆开"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "再乱的局面，到你手里总能理出个头绪，善后的差事也就总来找你。你希望人们提起你时，除了能撑，还说得出点别的。",
+  "new_zh": "再乱的局面，到你手里总能理出个头绪，哪里松了就缠上一圈布条，善后的差事也就总来找你。你希望人们提起你时，除了能撑，还说得出点别的。",
+  "old_en": "However messy things are, you can find the thread, and so the clearing up always comes to you. When people mention your name, you'd like them to have more to say than that you can take it.",
+  "new_en": "However messy things are, you can find the thread, and where something's loose you bind it with a strip of cloth, so the clearing up always comes to you. When people mention your name, you'd like them to have more to say than that you can take it.",
+  "why": "补缠在杖上的红布条"
+ },
+ {
+  "at": "rev.mind",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "别人的每句话，你都要翻过来看看背面藏着什么。翻得太勤，脑子也磨钝了，连晚饭吃什么这种小事都定不下来。",
+  "new_zh": "别人的每句话，你都要翻过来看看背面藏着什么。翻得太勤，脑子也磨钝了，连先洗碗还是先收衣服这种小事，都定不下来。",
+  "old_en": "You turn over everything people say to check what's written on the back. Doing it so often has blunted your mind, and even a small matter like what to have for dinner won't get settled.",
+  "new_en": "You turn over everything people say to check what's written on the back. Doing it so often has blunted your mind, and even a small matter like whether to do the dishes or the laundry first won't get settled.",
+  "why": "「早饭、晚饭吃什么」在逆位反复出现"
+ },
+ {
+  "at": "rev.whole",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "斗篷的边破了，也还是那件绣着金纹的斗篷。你也一样，硬撑磨出来的口子和原来的花样都在身上，哪一处都不必剪掉。",
+  "new_zh": "斗篷的边破了，也还是那件绣着金纹的斗篷。你也一样，磨旧的地方和原来的花样连在一起，才是你穿着合身的那一件。",
+  "old_en": "The cloak has torn edges and it's still the cloak with the gold embroidery. You're much the same: the rips from holding on too hard and the original pattern are both there, and neither has to be cut away.",
+  "new_en": "The cloak has a frayed edge and it's still the cloak with the gold embroidery. You're much the same: the worn parts and the original pattern belong together, and that's the one that fits you.",
+  "why": "「口子……都在身上，不必剪掉」对有自伤经历的人就是在说身上的伤口"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "没去过的地方，你先想到麻烦；没听过的说法，你先想到陷阱。等歇够了再看一眼，它们也许只是陌生，算不上危险。",
+  "new_zh": "没去过的地方，你先想到麻烦；没听过的说法，你先想到陷阱。等歇够了再看一眼，它们也许就像一扇爬满红叶的旧花窗，只是陌生，算不上危险。",
+  "old_en": "Of places you haven't been, you think first of the bother; of ideas you haven't heard, you think first of the trap. Look again when you're rested, and they may be merely unfamiliar and not dangerous.",
+  "new_en": "Of places you haven't been, you think first of the bother; of ideas you haven't heard, you think first of the trap. Look again when you're rested, and they may be like an old window covered in red leaves, unfamiliar and not dangerous.",
+  "why": "补爬满红叶的花窗"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你可能一直是那个不肯歇的人，名声和疲惫长在了一起，拆不开。想成为什么样的人，这道题值得在睡饱之后重新答一次。",
+  "new_zh": "你可能一直是那个不肯歇的人，名声和疲惫像画里的玫瑰和荆棘，长在了一处。想成为什么样的人，这道题值得在睡饱之后重新答一次。",
+  "old_en": "You may always have been the one who won't take a break, and your reputation and your tiredness have grown into each other. Who you want to be is a question worth answering again after a proper night's sleep.",
+  "new_en": "You may always have been the one who won't take a break, and your reputation and your tiredness have grown together like the roses and thorns in the card. Who you want to be is a question worth answering again after a proper night's sleep.",
+  "why": "补角落里的玫瑰和荆棘"
+ },
+ {
+  "at": "up.resources",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你习惯留一手，东西不多也要匀出一份来备着。你手上最宝贵、又最少去清点的，是剩下的那点精神。",
+  "new_zh": "你习惯留一手，像在斗篷里多缝了一个口袋，东西不多也要匀出一份放进去。你手上最宝贵、又最少去清点的，是剩下的那点精神。",
+  "old_en": "You like to keep something in reserve, setting a little aside even when there isn't much. The most precious thing you have, and the one you count least often, is whatever stamina remains.",
+  "new_en": "You like to keep something in reserve, as if you'd sewn an extra pocket into your cloak and always put a little aside in it. The most precious thing you have, and the one you count least often, is whatever stamina remains.",
+  "why": "补牌面的斗篷"
+ },
+ {
+  "at": "up.community",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "朋友们也许习惯了把你当成最后一道防线，出了事先想到你。你向往的是一群能轮着守夜的人，轮到你睡的时候，也有谁替你醒着。",
+  "new_zh": "朋友们也许习惯了把你当成最后一道防线，出了事先想到你。你向往的是一群能围着火轮流守夜的人，轮到你睡的时候，也有谁替你醒着。",
+  "old_en": "Friends may have got used to treating you as the last line of defence, the first one they think of when something goes wrong. What you'd like is a group that takes turns keeping watch, so that when it's your turn to sleep somebody else is awake.",
+  "new_en": "Friends may have got used to treating you as the last line of defence, the first one they think of when something goes wrong. What you'd like is a group that takes turns keeping watch round a fire, so that while you sleep somebody else is awake.",
+  "why": "补守夜的火；英文去掉 your turn to sleep"
+ }
+]

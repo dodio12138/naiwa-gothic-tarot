@@ -1,0 +1,144 @@
+{
+ "card": "major_05",
+ "issues": [
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "挑一条你早就觉得多余的规矩，先停用一个星期，记下来到底少了什么。",
+   "why": "正在按时吃药、按医嘱忌口或复查的人，最先想到的「多余的规矩」可能就是它，等于劝人停药一周试试。",
+   "zh": "挑一条只剩形式的老规矩，比如一句非说不可的场面话、一张没人看的清单，先停用一个星期，记下来少了什么。到第八天，再决定留着它还是划掉。",
+   "en": "Pick one custom that's only kept up for form's sake, such as a polite phrase you always feel obliged to say or a list nobody reads. Drop it for a week, note what goes missing, and on the eighth day decide whether to keep it.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "几点起、走多少路、怎样才算歇够了，都可以自己试，照着身体的反应慢慢调",
+   "why": "康复期或有医嘱的人，会读成「医生定的休息和活动量不用听，自己试」。",
+   "zh": "网上晒出来的作息表未必适合你。早起还是晚起，先散步还是先吃早饭，这些小事可以自己试着排，找到顺的那一种，比跟着榜样硬撑舒服。",
+   "en": "The daily routines people post online may not suit you. Early start or late, a walk first or breakfast first: small things like these you can arrange by trial until one feels easy, which beats straining after a model.",
+   "resolution": "fixed",
+   "note": "成立。改稿举散步，行动不便的人用不上，换成洗漱。"
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "它们能留下来，多半有点道理。",
+   "why": "刚失去亲人、或正被家里劝「忍一忍就过去了」的人，会读成「老话说得对，你该听」。",
+   "zh": "有些老话和老办法总被人提起，里面有前人试出来的经验。过来人随口说的一句，也许正好对得上你眼前的事；对不上的，听过就算。",
+   "en": "Some old sayings and old methods keep coming up, and there's experience behind them. A passing remark from someone who's been through it may fit exactly what's in front of you; if one doesn't fit, you can leave it there.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你敬重这一点，也因此不太敢当面说不同意。",
+   "why": "怕伴侣或长辈发火的人，会把自己的「不敢」读成是出于敬重。",
+   "zh": "在你看来，对方讲原则，心里有一杆秤，答应过的事看得很重。你敬重这一点，有不同看法的时候，也会先想好理由再开口。",
+   "en": "To you, this person is principled, with a clear measure of right and wrong and a serious view of promises. You respect that, and when you see things differently, you like to have your reasons ready before you speak.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "偶尔嫌它慢，那是手续在替你把关。",
+   "why": "在等检查结果、等补助批下来的人，会读成「你急什么，慢是为你好」。",
+   "zh": "眼下的事有章可循，该走哪几步都写得明白。你照着走，心里踏实一些；偶尔也嫌它慢，一步要等一步，着急的时候格外难熬。",
+   "en": "What you're dealing with has a proper procedure, with every step set out. Following it feels steadier; at times it also seems slow, each step waiting on the one before, and that's hard when you're anxious to know.",
+   "resolution": "fixed",
+   "note": "成立。中文用改稿；英文 anxious to know 比中文窄，改回「着急的时候」。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你不觉得冤，交了这些，换来的是一个别人也认的位置。",
+   "why": "手头紧的人被断定花这些钱不心疼，份子钱尤其有压力。",
+   "zh": "有些花销是跟着规矩来的：学费，考试费，该随的份子。你看重它们换来的那个别人也认的位置；手头紧的时候，少出一点也不算失礼。",
+   "en": "Some costs come with the rules: tuition, exam fees, the customary contribution. You value the place they buy, one that other people recognise too; when money is tight, giving less is no breach of manners.",
+   "resolution": "fixed",
+   "note": "成立。学费没法少交，写明少的是人情。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "外面那条没有围栏的路在叫你。你说不清它通到哪里",
+   "why": "情绪很低的人，英文 The road outside, the one without fences, is calling you 会往不好的方向读。",
+   "zh": "别的做法总在引你多看一眼。你还说不清换了会怎样，可每次照旧办事的时候，脚尖总会往那边偏一点。",
+   "en": "Other ways of doing things keep drawing your eye. You can't say yet how a change would turn out, but every time you do things the usual way, your toes turn slightly in their direction.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "不这样做，好像也没什么。",
+   "why": "正在吃药、按医嘱忌口的人会读成「停了好像也没事」。",
+   "zh": "也许有个念头冒了出来：这套礼数不走，好像也没什么。就这么轻轻一句，原先理所当然的许多事，忽然都要重新讲一遍道理。",
+   "en": "A thought may have popped up: it might not matter much if these formalities were skipped. Light as it was, it meant that many things once taken for granted suddenly had to give their reasons again.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "和 rev.advice 同类：写明是礼数。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "前半说有路可循，后半接钥匙，现在读得顺"
+  },
+  {
+   "at": "up.disturbance",
+   "ok": true,
+   "note": "有「可能」，写的是一套正式说法，没有编往事"
+  },
+  {
+   "at": "rev.advice",
+   "ok": false,
+   "note": "「停用一条规矩」会被读成停药或不遵医嘱，已在 issues 给改法；和 pentacles_10 逆位现在已不撞"
+  },
+  {
+   "at": "up.body",
+   "ok": true,
+   "note": "灯和温水的小习惯，不涉及疾病"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "「一直都这么做」和别的牌相近，单看没问题"
+  },
+  {
+   "at": "rev.message",
+   "ok": true,
+   "note": "说「不必马上改」，不催人"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "两个声音在辩论，和 major_00 逆位内容不同"
+  },
+  {
+   "at": "up.obstacle",
+   "ok": true,
+   "note": "要从头解释自己的情况，贴牌义，不伤人"
+  }
+ ]
+}

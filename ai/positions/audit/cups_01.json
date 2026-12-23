@@ -1,0 +1,209 @@
+{
+ "card": "cups_01",
+ "read": 76,
+ "verdict": "正位柔软可亲，难过的人读来也不会被刺到。正位的问题是水的比喻和「软」字太多，「不急着弄明白」反复出现；逆位几乎段段是话没说出口或心意没被接住，身体一段接近在描述症状。",
+ "issues": [
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "你把心情压下去以后，人也跟着发沉，吃什么都没滋味",
+   "why": "身体沉、吃东西没味道，是低落时的典型表现，这里又直接归因到压抑心情，等于替用户下判断。身体位绝不提症状。",
+   "fix": "只写节奏和感官，如这阵子吃饭总是匆匆对付，后半句「切开一个橙子」可以留",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "那片池塘再安静，也开着睡莲",
+   "why": "画里五道水流正落进池塘，激起圈圈涟漪，池塘并不安静。逆位也不该把画写静了。",
+   "fix": "去掉「安静」，只说池面上开着睡莲",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "自己其实很想被人疼",
+   "why": "和 up.conscious「也想被人好好喜欢，这一点你说得很坦白」打架：同一个愿望，一处说得坦白，一处不愿承认。rev.self「需要被人照顾一回，又不大好意思承认这个需要」又写了第三遍。",
+   "fix": "阴影改写这张牌的另一面，比如来者不拒、把谁的好意都当成偏爱",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你以为自己只是最近心情好，底下也许有一份喜欢正在慢慢涨上来",
+   "why": "和 up.present「心里正有新的感情往外冒……你也许只发现自己话多了，看什么都顺眼」是同一句话，遮住位置名分不出现状和潜意识。",
+   "fix": "present 写已经感觉到的感情；hidden 写别的，比如为什么偏偏被这件小事打动",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "话到嘴边，你先替对方想好了拒绝的理由，于是干脆不说",
+   "why": "「有话没说出口」撑了十二段：message、future、obstacle、hidden、bond、environment、option、common、communication、origin、roots、whole。牌义里「对什么都提不起劲」「付出没被接住」「把水分给自己」占得太少。",
+   "fix": "留 obstacle、hidden、communication，其余几段换到另外几层",
+   "resolution": "fixed",
+   "reason": "environment 保留：它写的是牌义 blocked 那层（场合不容人流露），全牌只有这一段；其余几段已改写。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许是一份没被接住的好意",
+   "why": "「给出去没人接，于是收回来」讲了四遍：past（被接住的少……学会了先收着）、bond（一次关心没被接住，下一次就递得轻一些）、shadow（心意没人接，你就先说本来也没想给）、disturbance（从那时起把心收了回来）。来龙去脉都一样。",
+   "fix": "past 和 shadow 留这条线，bond、disturbance 另写",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "不用马上回答这算什么、要拿它怎么办",
+   "why": "「先别急着弄明白、起名字」用了八段：message、present（还没有名字）、future（让它自己长一阵）、advice（停在那里）、self、bond（不用赶着给关系起名字）、communication（别忙着出主意）、joy（先由着它乱一点）。",
+   "fix": "message、bond 留着，其余写新的感情带来的具体变化",
+   "resolution": "fixed",
+   "reason": "advice 保留：它讲的是怎样收下别人的好意，和「给感觉起名字」不是一回事；其余几段已改写。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "像水往低处走",
+   "why": "水的比喻用了八九次：future（往哪边流）、hidden（涟漪、涨上来）、conflict（水来得快慢）、mind（冲开）、disturbance（搅起了水花）、gravity、joy（杯口的水往外淌）、horizons（重新涨潮），加上 obstacle 的满杯。同一意象最多三次。",
+   "fix": "留 hidden、conflict、joy，其余改用平实的话",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "自己最软的地方",
+   "why": "正位「软」字出现在七段：past（柔软的底子）、self（很软）、environment（待你很软和）、option（变得柔软）、common（心软）、roots（心里软下来）、shared。",
+   "fix": "留两三处，其余换说法",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它也有用完的时候，送出去之前先给自己留够一份",
+   "why": "和 rev.resources「它和钱一样，光往外拿是撑不住的」是同一条提醒，这也正是逆位牌义的建议（先分给自己一点），放在正位里正逆混了。",
+   "fix": "正位写看重心意、手里感情充裕这一面，留够自己的话交给逆位",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "家对你来说，是掉眼泪也不用解释的地方",
+   "why": "和 rev.roots「能安心的地方，得先容得下一句『今天不太好』」意思相同；而且没有余地，家里并不是这样的人读来会难受。",
+   "fix": "正位写家里让人心里一暖的小事，加「也许」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "你现在很软，也很满",
+   "why": "中文不说一个人「很软、很满」，不知道在说什么。英文 You're tender and full just now 的 full 也会读成吃饱了。",
+   "fix": "直说「你现在心很软，感受也多」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "待你很软和",
+   "why": "「软和」多说东西或话，说待人一般用「和气」「温和」。",
+   "fix": "改成「待你很温和」",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "看电影一起红了眼眶",
+   "why": "替两个人编了具体往事，也替对方断定容易感动。",
+   "fix": "加「大概」，写成倾向",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "咽回去的那半句也值得看一眼",
+   "why": "一段里提醒了两件事：客气话岔开好意、咽回去的半句，后一件又和 obstacle 重复。",
+   "fix": "只留第一件",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "your spirits will probably loosen too",
+   "why": "spirits 不能 loosen，中文是「精神跟着舒展」。",
+   "fix": "改成 you will probably unwind too",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "If it isn't caught",
+   "why": "「没被接好」的直译，单说一句话 isn't caught 会读成没被抓到、没被听清。",
+   "fix": "改成 If it doesn't land",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "When one bit of care isn't received",
+   "why": "one bit of care 生硬，received 也偏书面。",
+   "fix": "改成 When a kind gesture goes unanswered",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "handsome clouds",
+   "why": "英文很少用 handsome 形容云。",
+   "fix": "改成 lovely clouds",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "In love or in handicraft",
+   "why": "handicraft 指手工艺品行业，日常说 crafts 或 making things。",
+   "fix": "改成 In love or in making things",
+   "resolution": "fixed"
+  }
+ ]
+}

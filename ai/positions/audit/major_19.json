@@ -1,0 +1,157 @@
+{
+ "card": "major_19",
+ "read": 76,
+ "verdict": "画面全部对得上，正逆位方向清楚，预测和对方口吻守得好，没有高级问题。主要毛病在逆位：「估得太乐观」和「强撑着笑」两个母题撑满了大半张牌，精神与快乐两段说的是同一件事；正位「站到亮处被看见」也偏多。",
+ "issues": [
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "时间按最顺的情况排",
+   "why": "逆位「估得太乐观、后来跟不上」撑了十二段：future、obstacle、advice、factor、gain、cost、conflict、mind、origin、disturbance、daily、horizons，超过八段的上限。其中 obstacle、advice、daily、future、cost 连例子都一样，都是工期估短了、进度往后拖。",
+   "fix": "工期的例子只留 obstacle 和 advice；daily、future、cost、horizons 换成牌义里的其他层次，如快乐暂时被挡住、热情没有合适的场合、等云散。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "再累也先抛一个笑话",
+   "why": "逆位另一个母题「用笑和没事遮住不开心」也超过八段：message、present、hidden、conscious、self、other、communication、persona、whole、shared、common、roots。self（闷闷不乐也要藏）、persona（没有阴天的样子）、whole（只认开朗的自己）三段意思最近，遮住位置名分不开。",
+   "fix": "self 保留「需要一个可以不笑的地方」，persona 改写开场方式，whole 改写孩子气与大人气并存之类的另一面，其余再减两三段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许是因为你盯它盯得太紧",
+   "why": "和 rev.spirit「你总在检查自己够不够快乐，查得太勤，就尝不出味道了」是同一个意思、同一个结论；rev.present「样样顺利的标准定得太高」也接近。另外，正在低落或丧亲的人读到，会觉得不快乐是自己盯出来的。",
+   "fix": "只留一处；spirit 改写寄托本身现在是什么样，不把快乐不起来归因到本人。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "从幕后走到明面上",
+   "why": "正位「在亮处、被人看见」出现约九段：present、future、conscious、option、gain、cost、hopes、shadow、calling。option、gain、cost 三段说的都是「更容易被看见」。",
+   "fix": "gain 只留「做完还想接着做的开心」，option 换成日子的活力或坦诚，被看见这层留给 cost、hopes、shadow。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你们都不爱把话闷着",
+   "why": "bond「没什么弯弯绕绕，有不满当场也说得开」和 common 这句是同一层意思，conflict「两个人都直」又是它的反面，三个关系角色都站在「直率」上。",
+   "fix": "common 只写容易一起被逗乐、一起出门玩，把直率留给 bond 和 conflict。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "后来的落差，多半从那份过满的信心里来",
+   "why": "没有依据就断言事情有了落差，并归因到用户当初太自信，读来是在怪人；前一句「事情是在一片叫好声里开始的」也写成了既成事实，没有余地。",
+   "fix": "加「也许」，写开头时的热闹和没顾上的地方，不替后来的结果下因果判断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "后来跟不上，就只好笑得更大声",
+   "why": "断言用户说大话又跟不上，没有留余地，语气偏数落。",
+   "fix": "写成「有时」的状态，或停在撑场面的感受上，不判定他跟不上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "没人要求，也没想过能换来什么",
+   "why": "把事情的起因写成确定的经历，套到一段关系或一份被安排的工作上很可能不符。",
+   "fix": "加「也许」「大概」，写底下那份喜欢，不写当时有没有人要求。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "让你安心的家有光、有人声",
+   "why": "把安心等同于家里有人声、有客来，独居或刚失去家人的人读来刺痛。逆位那段用了「也许」，这里是断言。",
+   "fix": "换成不预设同住者的例子，如有太阳的窗边、一个可以不能干的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "照眼下的估计走，进度可能比想的慢",
+   "why": "前后打架：照着估计走，又比估计慢。想说的是「估计偏乐观」，要读两遍才明白；英文 Going by your present estimate, progress may be slower than you think 有同样的问题。",
+   "fix": "直接说眼下的估计可能乐观了些，进度也许要慢一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "把各自的底细摊开以后",
+   "why": "「底细」多指被人打探的来历，带戒备味，和「摊开」搭配像谈判亮底牌，跟这段的亲近语气不合。",
+   "fix": "改成「把各自的情况都说开以后」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你能不能坦然讲给身边的人听。",
+   "why": "问句的结构配了句号，读到句末像没说完。英文补了 Consider whether，中文缺这个主干。",
+   "fix": "补上「可以想想」「值得算进去的是」一类的主干，或改成陈述句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "you both seem to be waiting for the mood to fix itself",
+   "why": "漏译中文末尾「还没有谁先提起」，而这正是这一段的落点。",
+   "fix": "补上 and neither has brought it up。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "hid none of your likings",
+   "why": "likings 的复数用法生硬，不像英语里会说的话。",
+   "fix": "改成 didn't hide what you liked。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "overfull confidence",
+   "why": "从「过满的信心」直译，英语不这样搭配。",
+   "fix": "改成 overconfidence 或 too much confidence at the start。",
+   "resolution": "fixed"
+  }
+ ]
+}

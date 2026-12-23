@@ -1,0 +1,242 @@
+[
+ {
+  "at": "rev.horizons",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "想去学的、想去看的，你心里也许有一张名单，有几项旁边标着「太晚了」。哪几项是真的，哪几项只是顺手写上的，可以重新看一遍。",
+  "new_zh": "想去学的、想去看的，你心里也许有一张名单，有几项被划到了「别人的事」那一栏。拿出来重看一遍，说不定有一两项，是当初顺手划错的。",
+  "old_en": "You may have a list of things to learn and places to see, with some of them marked “too late.” Which of those are true and which were just jotted down in passing is worth another look.",
+  "new_en": "You may have a list in mind of things to learn and places to see, with some of them filed under “for other people.” Look it over again; one or two may have been put there by mistake.",
+  "why": "想去的地方标着「太晚了」，还问「哪几项是真的」，重病的人等于被要求数一遍哪些真的来不及了"
+ },
+ {
+  "at": "rev.origin",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "最初的心意里，也许掺着一点弥补：有件事当时没做周全，想借这一次做得妥当些。这份认真一直垫在底下，有时也让你格外怕出错。",
+  "new_zh": "最底下也许有一样你早就喜欢的东西，当时只当是消遣，没把它算作正事。后来绕来绕去做的，倒有不少跟它沾着边。",
+  "old_en": "The first intention may have had some making up in it: something once left not quite right, and a wish to do it properly this time. That care still lies underneath, and at times it may make you extra afraid of slipping.",
+  "new_en": "Right at the bottom there may be something you liked early on and treated as a pastime, never as proper work. Yet a good many of the things you've done since, by whatever roundabout way, have something to do with it.",
+  "why": "「有件事当时没做周全，想借这一次弥补」，流产后再试、失去过亲人或宠物的人会读成上次是自己没做好"
+ },
+ {
+  "at": "rev.option",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "旧日的评价可能还会在耳边响一下：这里做得不够，那里晚了一步。你也许走走停停，正因为慢，才分得出哪些意见用得上，哪些只是回声。",
+  "new_zh": "旧日的评价可能还会在耳边响一下：太磨蹭，太较真。你也许走走停停，正因为慢，才分得出哪些意见用得上，哪些只是回声。",
+  "old_en": "Old verdicts may still sound in your ear: not enough here, too late there. You might go in fits and starts, and that very slowness could let you tell the comments worth using from mere echoes.",
+  "new_en": "Old verdicts may still sound in your ear: too slow, too fussy. You might go in fits and starts, and that very slowness could let you tell the comments worth using from mere echoes.",
+  "why": "「这里做得不够，那里晚了一步」正是陪护过、失去过亲人的人夜里反复想的话"
+ },
+ {
+  "at": "rev.hopes",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "把那件旧事放下，你想过很多回，每回都停在半路：怕一放下就像是不在乎了，也怕没了它，自己都不太认得自己。",
+  "new_zh": "有张报名表，你也许填好了又夹回书里。你盼着被选上，怕的也正是被选上：那样一来，就没法再说自己其实没认真试过。",
+  "old_en": "You've thought many times of setting the old matter down. Each time you stop short, afraid it would look as if you no longer cared, and afraid you'd hardly know yourself without it.",
+  "new_en": "There may be an application form you filled in and then tucked back inside a book. You hope to be chosen, and being chosen is also what frightens you, because then you could no longer say you hadn't really tried.",
+  "why": "「一放下就像是不在乎了」坐实了丧亲的人最怕的事，后面没有接住；换成有回应的机会却不敢交表"
+ },
+ {
+  "at": "rev.shadow",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你也许悄悄想过原谅自己，又觉得这样太便宜了自己。于是难得轻松的一个下午，过到一半，可能又给自己补上几句责备。",
+  "new_zh": "你也许悄悄想过对自己宽一点，又觉得还不够格。这件事不用一次想通，先让哪个轻松的下午从头到尾都轻松着，也行。",
+  "old_en": "You may have thought, in private, of forgiving yourself, then decided that would be letting yourself off too lightly. So on a rare easy afternoon, you might slip in a few reproaches of your own halfway through.",
+  "new_en": "You may have thought, in private, of going easier on yourself, then felt you hadn't earned it. That needn't be settled all at once; for a start, let one easy afternoon stay easy to the end.",
+  "why": "「原谅自己太便宜了自己」「再补几句责备」只写自罚、没有出口，有轻生或自伤念头的人读到会顺着走"
+ },
+ {
+  "at": "rev.obstacle",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你给自己立了一道门槛：先证明自己配得上，才准重新开始。证据怎么攒都嫌不够，你就一直站在门外，等一张没人会签发的许可。",
+  "new_zh": "你给自己立了一道门槛：先证明自己配得上，才准重新开始。证据怎么攒都嫌不够，你就一直站在门外，其实那扇门并没有人把守。",
+  "old_en": "You've set yourself a condition: prove you deserve it, then you may begin again. The evidence never seems sufficient, so you stay outside the door, waiting for a permit that nobody issues.",
+  "new_en": "You've set yourself a condition: prove you deserve it, then you may begin again. The evidence never seems sufficient, so you stay outside the door, though in fact nobody is guarding it.",
+  "why": "「证明自己配得上」又停在「没人会签发的许可」，对觉得自己不配的人是死路；补一句门没人把守"
+ },
+ {
+  "at": "rev.present",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "新的一页已经翻开，你的笔还停着。旧账总觉得没算完，每次刚要写，就先把自己从头数落一遍。",
+  "new_zh": "新的一页已经翻开，你的笔还停着。也许有人在等你的答复，也许只是你自己在等，话快要成形了，又想再斟酌一下。",
+  "old_en": "The new page is open and your pen hasn't moved. The old accounts never feel closed, and each time you're about to write, you first go through everything you think you did wrong.",
+  "new_en": "The new page is open and your pen hasn't moved. Someone may be waiting for your answer, or perhaps only you are; each time the words have nearly taken shape, you want to weigh them once more.",
+  "why": "断言读者每次都把自己从头数落一遍；逆位自责的段落太密，连着读很压人"
+ },
+ {
+  "at": "rev.gravity",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "往后拽你的是一句「早知道」。它每次只用一点点力，你刚迈开步，就回头看一眼，一天下来，还在原来那块地方打转。",
+  "new_zh": "往后拽你的，也许是从前受过的夸奖。那件事你做得好，大家至今还提，于是每次想试点新的，手又伸回熟的那一样。",
+  "old_en": "What tugs you backward is the phrase “if only I'd known.” It never pulls hard, but you take a step and glance over your shoulder, and by evening you're still circling the same spot.",
+  "new_en": "What tugs you back may be praise you once had. You were good at that thing and people still mention it, so each time you mean to try something new, your hand goes back to the one you know.",
+  "why": "「早知道」「还在原来那块地方打转」，丧亲的人会读成嫌自己走不出来；换成从前受过的夸奖"
+ },
+ {
+  "at": "up.conflict",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "一个想把旧事讲明白才肯往前，一个觉得既然重来就别再提。都是想把关系理顺，碰在一起，就成了「你又翻旧账」和「你总是躲」。",
+  "new_zh": "一个想把旧事讲明白才肯往前，一个觉得既然重来就别再提。两种想法碰在一起，就成了「你又翻旧账」和「你总是躲」。",
+  "old_en": "One of you needs the past explained before moving on; the other thinks a fresh start means leaving it alone. Both want to put things right, yet it comes out as “not that again” and “you always dodge.”",
+  "new_en": "One of you needs the past explained before moving on; the other thinks a fresh start means leaving it alone. When the two meet, it comes out as “not that again” and “you always dodge.”",
+  "why": "「都是想把关系理顺」替不肯谈的一方说了好话，也断言了对方的想法；被骗、被伤过的人读到会觉得追问是自己不对"
+ },
+ {
+  "at": "up.common",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "闹僵了还能重新坐下来谈，这条路你们也许已经走熟了。谁要先静一静，谁得把话说完才安心，两个人心里大概都有数。",
+  "new_zh": "说起从前，你们大概都记得同一段日子，只是细节对不上：一个说那天下雨，一个说是晴天。谁也没争赢过，这段日子倒是越说越清楚。",
+  "old_en": "Sitting down to talk again after a falling-out may be a road you both know well by now. Which of you has to go quiet first, and which can't rest until it's all been said, is something you probably both understand.",
+  "new_en": "When the past comes up, you probably both remember the same days, only the details don't match: one says it rained, the other says it was fine. Nobody has ever won the point, but the days themselves get clearer with each telling.",
+  "why": "把「闹僵了又坐下来谈」写成两人的共同基础，反复受伤又和好的人会读成这很正常"
+ },
+ {
+  "at": "rev.advice",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "找一件你反复怪自己的事，把当时的条件写下来：知道什么，不知道什么，有多少时间。对着那张单子，重新给自己一句公道的评语。",
+  "new_zh": "找一件你反复怪自己的小事，把当时的条件写下来：知道什么，不知道什么，有多少时间。对着那张单子，重新给自己一句公道的评语。",
+  "old_en": "Take one thing you keep blaming yourself for and write down the conditions at the time: what you knew, what you didn't, how long you had. With that list in front of you, write a fairer verdict.",
+  "new_en": "Take one small thing you keep blaming yourself for and write down the conditions at the time: what you knew, what you didn't, how long you had. With that list in front of you, write a fairer verdict.",
+  "why": "没限定大小，独自写下最自责的那件事对丧亲、受过侵害的人太重；改成小事"
+ },
+ {
+  "at": "rev.community",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "朋友的聚会，你也许推掉过几次，怕人问起近况，也怕人提起从前。你总以为大家都还记得那件事，可能多半的人只想知道你来不来。",
+  "new_zh": "朋友的聚会，你也许推掉过几次，怕人问起近况，也怕人提起从前。你可能以为大家都还记着什么，其实多半的人也许只想知道你来不来。",
+  "old_en": "You may have begged off a few times when friends got together, wary of being asked how things are or reminded of how they were. You assume everyone remembers, when most of them might only want to know if you're coming.",
+  "new_en": "You may have begged off a few times when friends got together, wary of being asked how things are or reminded of how they were. You might suppose they all still remember something, when most of them may only want to know if you're coming.",
+  "why": "「那件事」当成事实，像读者真做过什么见不得人的；加余地"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你心里已经有了一个想成为的样子，说得出它看重什么、不做什么。照着它去挑手上的事，有些头衔也就没那么要紧了。",
+  "new_zh": "你想做的那件事，像画里那支金号角，得你自己来吹才响。你说得出它看重什么、不做什么，照着去挑手上的活，有些头衔也就没那么要紧了。",
+  "old_en": "You already have in mind the person you'd like to become, and you can say what that person values and won't do. When you choose your work by that, some titles matter rather less.",
+  "new_en": "The work you want to do is like the golden trumpet in the card: it only sounds when you play it yourself. You can say what it stands for and what it won't do, and when you choose your tasks by that, some titles matter rather less.",
+  "why": "号角补回志业位：得自己吹才响"
+ },
+ {
+  "at": "up.joy",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "丢下很久的爱好，近来又让你手痒：积了灰的琴，写到一半的故事，从前爱跳的舞。重新拾起来，手生一点也好玩，说不定还多了从前没有的味道。",
+  "new_zh": "丢下很久的爱好，近来又让你手痒：积了灰的小号，写到一半的故事，从前爱跳的舞。头几声吹跑了调也好玩，说不定还多了从前没有的味道。",
+  "old_en": "You're itching to get back to hobbies you dropped long ago: a dusty instrument, a half-written story, a dance you used to love. Being rusty is fun too, and you might bring something to it that wasn't there before.",
+  "new_en": "You're itching to get back to hobbies you dropped long ago: a dusty trumpet, a half-written story, a dance you used to love. A few wrong notes at the start are fun too, and you might bring something to it that wasn't there before.",
+  "why": "号角补回快乐位：积了灰的小号，头几声跑调"
+ },
+ {
+  "at": "rev.persona",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "还没开始，你就先把丑话说在前头：可能做得不好，多包涵。旁人听到的是谦虚，也许因此没看出来，你其实准备得很充分。",
+  "new_zh": "还没开始，你就先把丑话说在前头，像把号角举到嘴边，又放下来补一句「吹得不好，多包涵」。旁人听到的是谦虚，也许没看出来，你其实准备得很充分。",
+  "old_en": "Before you've even begun, you give the disclaimer: this may not be very good, please bear with it. People hear modesty, and may miss how thoroughly you've prepared.",
+  "new_en": "Before you've even begun, you give the disclaimer, like someone who raises a trumpet, then lowers it to say “I'm not very good, please bear with me.” People hear modesty, and may miss how thoroughly you've prepared.",
+  "why": "号角补回人格面具位：举到嘴边又放下"
+ },
+ {
+  "at": "up.whole",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "从前的你答应过的事，现在的你还在认账；从前没学会的，现在也可以慢慢补上。走到这一步的，是许多个你一棒一棒接过来的。",
+  "new_zh": "画里那对翅膀上白下黑，长在同一副肩上。从前的你答应过的事，现在的你还在认账；从前没学会的，现在也可以慢慢补上，两样都是你。",
+  "old_en": "You still honour what an earlier you promised, and what that one never learned, you can pick up now. It took a whole relay of you, handing over one after another, to get this far.",
+  "new_en": "The wings in the card are white above and black below, on one pair of shoulders. You still honour what an earlier you promised, and what that one never learned, you can pick up now; both of them are you.",
+  "why": "补画面：上白下黑的翅膀，正合「展示的和藏起的」"
+ },
+ {
+  "at": "up.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "学过的东西散在各处，你想弄明白它们合起来能用在哪里。答案也许在一趟短途旅行里，也许在重读的某一页上，不妨边走边留意。",
+  "new_zh": "画里有雪山，也有旧拱廊，哪一处都让人想走近看看。你学过的东西也这样散在各处，不妨边走边留意，它们合起来能用在哪里。",
+  "old_en": "What you've learned lies scattered about, and you want to work out what it adds up to and where it could be used. The answer may be on a short trip or on some page you reread; keep an eye out as you go.",
+  "new_en": "There are snowy mountains in the card, and old arcades too, each of them worth a closer look. What you've learned lies scattered in the same way; as you go, keep an eye out for where it might all be put to use together.",
+  "why": "补画面：雪山和旧拱廊"
+ },
+ {
+  "at": "up.community",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你认识的人里，也许有人正张罗着一件新的事，还缺一双手。比起坐着怀旧，你更想和他们一起，把从前只在嘴上说说的愿望试着做出来。",
+  "new_zh": "你认识的人里，也许有人正张罗着一件新的事，旗子都挂出去了，还缺一双手。比起坐着怀旧，你更想和他们一起，把从前只在嘴上说说的愿望试着做出来。",
+  "old_en": "Among the people you know there may be someone getting something new off the ground who could use another pair of hands. More than sitting around reminiscing, you'd like to try out with them a wish you've only ever talked about.",
+  "new_en": "Among the people you know there may be someone getting something new off the ground, the banner already up and a pair of hands still wanted. More than sitting around reminiscing, you'd like to try out with them a wish you've only ever talked about.",
+  "why": "号角下那面旗，换成朋友张罗事情时挂出去的旗"
+ },
+ {
+  "at": "rev.resources",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "花错的钱，你可能记得比花对的清楚，挑东西时总怕再看走眼。其实那些用得顺手、一直没换的物件，更说得出你看重什么。",
+  "new_zh": "柜子里也许有几样一直留着没用的：一套好茶具，一本舍不得写的本子，说是等个配得上的场合。挑个平常日子用上一回，看看合不合手。",
+  "old_en": "You may remember money misspent better than money well spent, and you choose things in fear of getting it wrong again. The ones that suit your hand and never got replaced say more about what you value.",
+  "new_en": "There may be things in the cupboard you've kept unused: the good tea set, a notebook too nice to write in, all saved for an occasion that deserves them. Use one on an ordinary day and see how it suits you.",
+  "why": "原来又是怕犯错（自责太密），欠债或被骗过的人也会难受；换成舍不得用的好东西"
+ },
+ {
+  "at": "up.disturbance",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "可能是读到了一段话，像是专门写给你的。没有谁要求你做什么，你却坐直了，像清早听见号响，翻来覆去也睡不回去。",
+  "new_zh": "可能是读到了一段话，像是专门写给你的。没有谁要求你做什么，你却坐直了，像清早窗帘忽然被拉开，翻来覆去也睡不回去。",
+  "old_en": "Perhaps you read a few lines that seemed to have been written for you. Nobody was asking you to do anything, yet you sat up, as if a horn had sounded at dawn and there was no getting back to sleep.",
+  "new_en": "Perhaps you read a few lines that seemed to have been written for you. Nobody was asking you to do anything, yet you sat up, as if the curtains had been drawn back at dawn and there was no getting back to sleep.",
+  "why": "号角要留给志业、快乐、沟通和逆位的人格面具，这里换成拉开窗帘"
+ },
+ {
+  "at": "up.past",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "也许有过一段认真回头看的日子，旧信、旧账、说过的话，你都重新过了一遍。有的认了，有的放过了，有的当时没有答案，先折了个角留在那里。",
+  "new_zh": "也许有过一段认真回头看的日子，旧信、旧日记、说过的话，你都重新过了一遍。有的认了，有的放过了，有的当时没有答案，先折了个角留在那里。",
+  "old_en": "There may have been a time when you truly looked back, going over old letters, old scores, things you'd said. Some you owned, some you let go, and some had no answer then, so you folded down the corner and left them.",
+  "new_en": "There may have been a time when you truly looked back, going over old letters, old diaries, things you'd said. Some you owned, some you let pass, and some had no answer then, so you folded down the corner and left them.",
+  "why": "「旧账」全牌五处，拆开"
+ },
+ {
+  "at": "up.cost",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你可能得先面对一些旧账：欠下的道歉，当初放弃的理由，别人对你的老印象。想法变得比身边的人快，也许还有一段没人懂的日子。",
+  "new_zh": "你可能得先面对一些没了结的事：欠下的道歉，当初放弃的理由，别人对你的老印象。想法变得比身边的人快，也许还有一段没人懂的日子。",
+  "old_en": "You may first have to face some old accounts: an apology owed, the reasons you gave up, the picture others still have of you. If you change faster than those around you, there could be a stretch when few understand.",
+  "new_en": "You may first have to face a few unfinished matters: an apology owed, the reasons you gave something up, the picture others still have of you. If you change faster than those around you, there could be a stretch when few understand.",
+  "why": "同上，「旧账」换掉"
+ },
+ {
+  "at": "rev.factor",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你给自己打分可能偏严，这会影响你怎么估计自己做不做得到。换成一个朋友处在同样的条件里，你说不定会给出宽一些的数。",
+  "new_zh": "你估自己的本事时，手可能偏紧，十分的把握只敢报六分。换成一个朋友处在同样的条件里，你说不定会报得宽一些。",
+  "old_en": "You may be a harsh marker of yourself, and that affects how you judge what you're able to do. For a friend in the very same circumstances, you might well give a kinder figure.",
+  "new_en": "You may be sparing when you estimate what you can do, claiming six parts confidence when you have ten. For a friend in the very same circumstances, you might well name a kinder figure.",
+  "why": "「打分」全牌四处，拆开"
+ },
+ {
+  "at": "rev.future",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "如果你肯对从前的自己松一松口，眼前的事也许就没这么沉了。先做完一小段，不急着打分，往后的步子或许会轻一点。",
+  "new_zh": "如果你肯对从前的自己松一松口，眼前的事也许就没这么沉了。先做完一小段，不急着回头挑错，往后的步子或许会轻一点。",
+  "old_en": "If you can go a little easier on the person you were, what's in front of you may stop feeling so heavy. Do one small stretch without marking it, and the steps after that might be somewhat lighter.",
+  "new_en": "If you can go a little easier on the person you were, what's in front of you may stop feeling so heavy. Do one small stretch without going back to look for faults, and the steps after that might be somewhat lighter.",
+  "why": "同上，「打分」换掉"
+ }
+]

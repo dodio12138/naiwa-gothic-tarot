@@ -1,0 +1,311 @@
+{
+ "card": "major_06",
+ "up": {
+  "message": {
+   "zh": "画里的小路分了岔，两只手还牵着。眼下这个选择看着是在挑路，底下也许是在挑，你想照着什么过日子。",
+   "en": "The garden path divides in the picture, and the two are still holding hands. The choice in front of you may look like a choice of roads, while underneath it's about what you want to live by."
+  },
+  "past": {
+   "zh": "从前也许有一次，你是凭着真心选的，没有拿条件来回地比。结果怎样另说，选的时候那种不用说服自己的踏实，你大概还认得出来。",
+   "en": "There may have been a time when you chose with your whole heart and didn't keep comparing terms. However it turned out, you'd probably still recognise that steadiness of not having to talk yourself into it."
+  },
+  "present": {
+   "zh": "一份合作、一段来往，或一件你很看重的事，已经到了该说清要不要认真的时候。气氛是暖的，话也谈得拢，你说的每一句都会被当真。",
+   "en": "A partnership, a connection or something you care about has reached the point of saying whether you're serious. The mood is warm and the talk goes well, and every word of yours will be taken seriously."
+  },
+  "future": {
+   "zh": "心照不宣的事，可能会一件件摆到明面上来说：钱怎么算，年节去哪边，什么算说定了。话题不太浪漫，关系却也许就在这些地方变得认真。",
+   "en": "Things left understood may start being said aloud: how money is shared, where holidays are spent, what counts as settled. None of it is romantic, yet this could be just where a connection grows serious."
+  },
+  "obstacle": {
+   "zh": "凡事都想先问过对方的意思，你自己的主意就一点点没了声音。关系越亲近，你越怕说出不同的看法会伤了和气。",
+   "en": "You check what the other person thinks before anything else, and your own opinion grows quieter each time. The closer you are, the more you fear that disagreeing will spoil things."
+  },
+  "advice": {
+   "zh": "把你最看重的那一点当面讲给相关的人，只讲这一点，再听听对方最看重的是哪一样。合不合得来，先从这两句看起，细节往后放。",
+   "en": "Tell the person concerned the one thing that matters most to you here, and only that, then hear what matters most to them. Start with how those two answers fit together, and leave the details for later."
+  },
+  "support": {
+   "zh": "哪件事做了踏实，哪件事做了别扭，你其实有感觉。拿不定的时候问它一声，往往比把条件再比较十遍来得快。",
+   "en": "Some things sit right with you when you do them and some don't, and you can feel which. When you're unsure, asking that feeling is often quicker than comparing the terms ten more times."
+  },
+  "hidden": {
+   "zh": "让你心动的那一点，也许正是你一直看重的，比如说话算数，比如肯听人讲完。看着像碰巧合得来，背后可能早有一把你随身带着的尺子。",
+   "en": "What draws you in may be the very thing you've always valued, such as keeping one's word or hearing people out. It looks like a lucky match, but there could be a yardstick behind it that you've been carrying all along."
+  },
+  "conscious": {
+   "zh": "你在找一件能全心答应下来的事，或一个能坦诚相对的人。条件再好，看重的东西对不上，你也宁可不要。",
+   "en": "You're looking for something you can say yes to wholeheartedly, or someone you can be honest with. However good the terms, if the values don't match, you'd sooner go without."
+  },
+  "self": {
+   "zh": "你需要被当作平等的一方：有人和你商量，也听得进你的不同意见。你愿意投入，也想在亲近里保留自己原来的样子。",
+   "en": "You need to be treated as an equal, someone who gets consulted and whose disagreement is heard. You're willing to commit, and you'd like to stay recognisably yourself while being close."
+  },
+  "other": {
+   "zh": "你看到的对方真诚、投入，和你很像，像画里牵手的两位，几乎分不出谁是谁。正因为像，你也许漏看了几处不一样的地方。",
+   "en": "You see someone sincere and committed, so much like you that the pair holding hands in the card comes to mind, hard to tell apart. Because of that likeness, you may have missed a few differences."
+  },
+  "bond": {
+   "zh": "有了好消息，你第一个想告诉的就是对方，难处也肯拿出来说。眼下像走到了路的岔口，有个需要一起拿主意的决定摆在面前。",
+   "en": "When there's good news, this is the first person you want to tell, and you can bring up the hard things too. You seem to have come to a fork in the path, with a decision to make together."
+  },
+  "environment": {
+   "zh": "周围的人乐见其成，有人牵线，有人帮着说好话。气氛这么好，反对的声音就少了，你得自己留意有没有谁欲言又止。",
+   "en": "The people around you are all in favour; some make introductions, others put in a good word. With so much goodwill, doubts rarely get voiced, so watch for anyone who hesitates to speak."
+  },
+  "hopes": {
+   "zh": "你想好好说一声「愿意」，说之前会先看看，对面走近了多少。你怕自己整个人都过去了，人家才来了一半，那样这两个字就显得太重。",
+   "en": "You want to say a proper “yes,” and before you do, you check how far the other side has come. You're afraid of having gone all the way over while they're only halfway, which would make the word too heavy."
+  },
+  "option": {
+   "zh": "做的事和心里看重的东西对得上，睡前可能少了一场自己跟自己的争论。许多决定也许要两个人商量着来，一顿晚饭说不完，就留到下一顿。",
+   "en": "With what you do matching what you care about, there may be one less argument with yourself at bedtime. Many decisions might be talked over by two, and whatever one dinner can't settle could wait for the next."
+  },
+  "factor": {
+   "zh": "你有一条原则，换了谁、换了什么条件都不肯让。几个选项摆在一起时，它们离这一条有多远，值得放进考虑里。",
+   "en": "There is one principle you wouldn't give up for anyone or any terms. When the options lie side by side, how near each of them comes to it belongs in your thinking."
+  },
+  "gain": {
+   "zh": "做决定时心里不再打架，这也许是最先觉出来的好处。累的时候可能有人接手，高兴的时候，说不定还有人比你更高兴。",
+   "en": "The first good you notice might be deciding without being at war with yourself. When you're tired there may be someone to take over, and when you're glad, someone who could be even gladder."
+  },
+  "cost": {
+   "zh": "答应了这一个，就得放下别的可能，有些门会跟着关上。你的时间和计划里，从此也要给别人的意见留位置。",
+   "en": "Saying yes to one thing means letting other possibilities go, and some doors close with it. From then on, your time and plans have to leave room for someone else's views."
+  },
+  "common": {
+   "zh": "你们在要紧的事上看法相近：什么算诚实，什么不能拿来开玩笑。平时口味各异也不碍事，真遇到大事，站的往往是同一边。",
+   "en": "You tend to agree on what counts: what honesty means, what shouldn't be joked about. Different tastes hardly matter day to day, because on big questions you usually find yourselves on the same side."
+  },
+  "conflict": {
+   "zh": "平日里合得来，一到花时间、花钱的地方，各自最看重的东西就露了出来。先要安稳，还是先要痛快，哪种排法都说得通，可清单上只有一个第一行。",
+   "en": "You get along well until it comes to spending time or money, and then what matters most to each of you shows. Security first or pleasure first, either order makes sense, but a list has only one top line."
+  },
+  "communication": {
+   "zh": "要紧的话，看着对方说，哪怕只有一句。喜欢就说喜欢，不同意也平平常常地讲出来；你把自己的选择说清楚，人家才知道该怎么回应你。",
+   "en": "Say what matters while looking at the person, even if it's one sentence. If you like something, say so, and disagree in the same ordinary voice; once your own choice is clear, people know how to answer you."
+  },
+  "body": {
+   "zh": "去做想做的事，脚步常会轻一点；勉强答应的约，出门前就开始磨蹭。留意这点轻重就够了，单单觉得累，说明不了你喜不喜欢。",
+   "en": "On the way to something you want to do, your step is often a little lighter; for a plan you half agreed to, you dawdle before leaving. Noticing that difference is enough. Being tired, by itself, says nothing about how much you care."
+  },
+  "mind": {
+   "zh": "脑子里翻来覆去的是同一道题：要不要认定它。你把理由排了又排，每次排到最后，都停在同一个名字或同一件事上。",
+   "en": "The same question keeps turning over: whether to settle on this one. You arrange the reasons again and again, and each time the list ends at the same name or the same thing."
+  },
+  "spirit": {
+   "zh": "能和谁真心实意地靠近一会儿，日子在你心里就多一点分量。画里云上的天使张开双臂，你向往的大概也是这样不设防的亲近。",
+   "en": "Being sincerely close to someone, even for a while, adds a little weight to your days. The angel in the clouds holds its arms open, and the closeness you long for is probably just as unguarded."
+  },
+  "persona": {
+   "zh": "你走路会不自觉地和旁边的人对上步子，说话也会用上对方的词。才认识半天，两边已经开始说「我们」了。",
+   "en": "Without noticing, you fall into step with whoever is beside you and pick up their words. You've known each other half a day, and both of you are already saying “we”."
+  },
+  "shadow": {
+   "zh": "有些问候也许一半是关心，一半是想听到回音。对方隔了很久才答，你心里那点不踏实，可能比你说出来的要多。",
+   "en": "Some of your messages may be half concern and half a wish to hear something back. When the reply takes a long time, you might feel more unsettled than you let on."
+  },
+  "whole": {
+   "zh": "在不同的人面前，你的声音、玩笑、坐姿都会变一点。变来变去，总有几样没动过：在意什么，不肯骗谁。顺着那几样，就能找到你。",
+   "en": "Your voice, your jokes and the way you sit all shift a little with the company. A few things never do: what you care about, whom you won't deceive. Follow those, and there you are."
+  },
+  "origin": {
+   "zh": "也许要从一个岔口算起：你选了这一条，另一条就留在了身后。没走的那条也是根基的一部分，它一直替你记着，当时你看重的是什么。",
+   "en": "It may go back to a fork in the path: you took this one, and the other stayed behind you. The road not taken is part of the foundation too, for it keeps a record of what mattered to you then."
+  },
+  "disturbance": {
+   "zh": "也许是遇见了一个看重的东西跟你一样的人，聊起来毫不费力。从前若以为合不来是常事，忍忍就过，有了这一回作比较，忍就变得明显了。",
+   "en": "Perhaps you met someone who cares about the same things, and talking took no effort at all. If you used to take not quite fitting as normal and simply put up with it, the comparison makes that harder to overlook."
+  },
+  "gravity": {
+   "zh": "拉着你的是想和谁站在一起的愿望。日程、路线、周末怎么过，都不知不觉往那个方向偏，哪怕嘴上说的是顺路。",
+   "en": "What pulls you is the wish to stand beside someone. Your schedule, your route and your weekends all drift that way without your noticing, even when you say it was on the way."
+  },
+  "resources": {
+   "zh": "你看重的，多是能一起用、一起享受的东西：一张够大的桌子，一套好用的茶具。钱花在和人相处上你不心疼，东西有人一起用，在你看来才算用到了地方。",
+   "en": "You tend to value things that can be enjoyed together: a table with room to spare, a good tea set. You don't grudge money spent on company; to you, something shared has found its proper use."
+  },
+  "roots": {
+   "zh": "让你安下心的地方，大概是说话不用绕弯的：累了可以直说，想一个人待着也可以直说。大小不要紧，要紧的是在那里不必猜谁的脸色。",
+   "en": "The place that settles you is probably one where you can speak plainly, whether you're tired or want to be left alone. Its size hardly matters; what counts is not having to read anyone's face there."
+  },
+  "joy": {
+   "zh": "能让你发光的，是有人懂你在笑什么。一句没头没尾的话对方接得住，做到一半的东西也敢先拿出来看，玩到哪里都觉得对。",
+   "en": "You light up when someone gets what you're laughing at. They can catch a remark with no beginning or end, you dare show them a thing half made, and wherever the fun wanders it feels right."
+  },
+  "daily": {
+   "zh": "要是有个合得来的人一起，琐碎的事也做得下去，一趟超市走完，袋子一人提一边。手头的事若和你认同的东西对得上，早起也没那么难。",
+   "en": "With someone you get on with, even dull errands get done, the shopping bag carried back with a handle each. When what you're doing matches what you believe in, getting up early is less of a struggle."
+  },
+  "shared": {
+   "zh": "和人共用一本账、一个秘密、一间屋子，都要先交出一点自己。画里的石径分成两条，又围成一颗心，亲密也可以这样，各走一段，再到一处。",
+   "en": "Sharing an account book, a secret or a room means handing over a little of yourself first. The path in the card divides and still encloses a heart; closeness can be like that, two separate stretches that meet."
+  },
+  "horizons": {
+   "zh": "你想弄懂的大道理，说到底是人和人怎么才能真正互相明白。找个看法不同的人同行一程，或者读读别处的人怎样相爱，都对你的胃口。",
+   "en": "The large question you'd like to understand is how people ever truly know one another. Travelling a while with someone who sees things differently, or reading how love is lived elsewhere, would suit you well."
+  },
+  "calling": {
+   "zh": "选一行对你来说有点像选一个人：要看合不合得来，也要看吵过架以后还想不想留下。光是体面，撑不了那么久。",
+   "en": "Choosing a line of work is a little like choosing a person for you: whether you get on, and whether you'd still want to stay after a quarrel. Looking respectable can't carry you that long."
+  },
+  "community": {
+   "zh": "你交朋友，先看在意的事合不合，兴趣差得远倒没关系。以后往哪里走，你也许会先看同行的是谁，再看那里有什么。",
+   "en": "With friends, you look first at whether you care about the same things; different hobbies don't matter. When you think about where to go from here, you may ask who's coming along before asking what's there."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "人坐在这里，心却在另一处，这样的时候最近也许多了些。思绪一再飘去的那个地方，和你嘴上说在意的，未必是同一个。",
+   "en": "Lately you may often be sitting in one place with your mind in another. The place it keeps drifting to might not be the one you say you care about."
+  },
+  "past": {
+   "zh": "那时和人亲近，你也许总停在半路：聊得来，也玩得来，一说到往后就岔开话题。当时觉得这样大家都轻松，有些话便一直没说，久了，也不知道还该不该说。",
+   "en": "Closeness may have stopped halfway for you then: good talk, good fun, and a change of subject whenever the future came up. It seemed easier all round, so some things went unsaid, until it was hard to know whether to say them."
+  },
+  "present": {
+   "zh": "你在两头之间来回，上午觉得这边好，下午又想着那边。答复拖了几天，问起来只能说再想想，日子就在这句话里往后挪。",
+   "en": "You're going back and forth, sure of one side in the morning and thinking of the other by afternoon. The answer keeps being put off, and when anyone asks, all you can say is that you're still thinking."
+  },
+  "future": {
+   "zh": "摇摆可能还要持续一阵，两边的好处你都背得出来了。先露出答案的也许是些小动作：哪一头的消息回得快，哪一头的约总是改期。",
+   "en": "The wavering may last a while longer, until you could recite the merits of both sides by heart. The answer might show first in small things: whose messages you answer quickly, whose plans keep getting moved."
+  },
+  "obstacle": {
+   "zh": "摇摆里其实混着两个问题：选哪一个，和要不要选。你也许一直在答第一个，把两边比了又比，第二个还没单独拿出来问过自己。",
+   "en": "Two questions are mixed up in the wavering: which one to choose, and whether to choose at all. You may have kept working on the first, weighing one side against the other, without yet putting the second to yourself."
+  },
+  "advice": {
+   "zh": "先当作已经选定了其中一个，带着它过两天，吃饭、走路都当这事定了。再换另一个过两天，留心哪一回你松了口气。",
+   "en": "Pretend you've already settled on one of them and live with it for two days, eating and walking about as if it were decided. Then do the same with the other, and see which time you breathed out."
+  },
+  "support": {
+   "zh": "犹豫也有用处：它让条件还留着商量的余地。哪些你点得了头，哪些要换个说法才行，可以一条条摆出来慢慢谈。",
+   "en": "Hesitation has its uses: it keeps the terms open to discussion. Which parts you can agree to, and which need putting differently, can be laid out one by one and talked through without hurry."
+  },
+  "hidden": {
+   "zh": "也许你一直在用「还没想好」挡着一句「不想要」。你怕的可能是说出来之后，对方脸上的那个表情，所以宁可让事情含糊着。",
+   "en": "“I haven't decided” may be standing in for “I don't want to”. What you dread could be the look on someone's face once it's said, so you let things stay vague."
+  },
+  "conscious": {
+   "zh": "你在追的是一个准话：这段来往算什么，这件事到底做不做。模棱两可的日子你过够了，哪怕答案不中意，也想早点听到。",
+   "en": "You're after a straight answer: what this connection is, or whether this thing is going ahead. You've had enough of maybe, and you'd like to hear it soon, even if it isn't the answer you hoped for."
+  },
+  "self": {
+   "zh": "为了配合别人，你的计划改了又改，连自己原本喜欢什么都说得含糊了。此刻最需要的，是先和自己重新熟起来，哪怕只是照自己的口味点一顿饭。",
+   "en": "You've rearranged your plans for others so often that you're vague about what you used to like. What you need most is to get reacquainted with yourself, even if it's only by ordering a meal to your own taste."
+  },
+  "other": {
+   "zh": "两个人坐在一起，你觉得对方的心思还站在岔路口，两边都看一眼。你问晚饭吃什么，得到「都行」；问得再大一点，也还是「都行」。",
+   "en": "You're sitting together, yet you feel this person's mind is still at the fork, glancing down both paths. Ask about dinner and you get “either's fine”; ask something bigger and it's still “either's fine.”"
+  },
+  "bond": {
+   "zh": "你对这段关系有些拿不定，靠近一点，又退回来看看。两个人的手还牵着，像画里那样，只是握得不太实，到底想要什么，你自己也还没答上来。",
+   "en": "You're a little unsure about this relationship: a step closer, then a step back for another look. You're still hand in hand, like the pair in the card, but the hold is loose, and what you want is a question you haven't answered yourself."
+  },
+  "environment": {
+   "zh": "卡住你的，也许有一部分在外面：凑不到一处的时间，一段远路，或身边人不一样的看法。这些先按外面的难处算，别急着全记在自己头上。",
+   "en": "Part of what's holding you back may lie outside you: hours that never line up, a long distance, or differing opinions around you. Count those as outside difficulties first, before putting all of it down to yourself."
+  },
+  "hopes": {
+   "zh": "怕选错，怕被留下，也怕留下来的是不合适的那一个。说到底你期待的只有一样：有人坚定地选了你，而你也不用再犹豫。",
+   "en": "You fear choosing wrongly, being left, and being left with something that doesn't fit. What you're hoping for is one simple thing: to be chosen firmly, and to have no more doubts yourself."
+  },
+  "option": {
+   "zh": "买完东西还一直翻看别家价钱，那种心情可能会跟着你一阵子。今天觉得挺好，明天又想起另一个的长处，等日子过满了，才慢慢不去比。",
+   "en": "You may know the feeling of checking other shops' prices after you've already bought. Content one day, remembering the other's good points the next, you might stop comparing only once your days have filled up."
+  },
+  "factor": {
+   "zh": "还没决定的这段日子也有它的花费：时间、力气，还有等着回话的人。「先不选」其实也是一个选项，值得和其他几样放在一起称。",
+   "en": "The time spent undecided has its own price: hours, effort, and people waiting for a reply. “Not choosing yet” is an option as well, and deserves to be weighed alongside the others."
+  },
+  "gain": {
+   "zh": "要什么、底线在哪，含糊了很久的两件事，也许会在磕碰里变得清楚。哪天你开口说「不」，可能连理由都不用另找。",
+   "en": "What you want and where your limit lies may both come clear through a few bumps, after being vague for so long. When you do say no one day, you might not even have to hunt for a reason."
+  },
+  "cost": {
+   "zh": "你可能要在没有准话的状态里待很久，猜来猜去很耗神。为了留住各种可能，处处都只投入一半，到手的也就只有一半。",
+   "en": "You could spend a long time without a clear answer, worn out by guessing. Keeping every possibility open means giving each only half of yourself, and getting only half back."
+  },
+  "common": {
+   "zh": "「到时候再看」，大概是你们之间说得最多的一句。约定松松的，谁也不催谁，相处因此轻快；真碰上要定下来的事，就容易两个人一起悬着。",
+   "en": "“Let's see when we get there” is probably the line you two use most. Loose plans and no pressing make for easy company, though when something needs settling, you tend to be left hanging together."
+  },
+  "conflict": {
+   "zh": "磨人的是答案变来变去：上周说好的事，这周又要再想想。等着的不敢先做打算，拿不定的也不轻松，每被问一次，都像又被催了一次。",
+   "en": "What wears you down is an answer that keeps changing: agreed last week, up for more thought this week. It's hard to plan while waiting, and hard to be the undecided one too, when every question feels like a push."
+  },
+  "communication": {
+   "zh": "话说一半，等着人家来猜，多半会猜偏。先想好你要的是答案、道歉，还是有人陪着聊聊，开口第一句就把它讲出来。",
+   "en": "Hinting and waiting to be guessed usually ends in the wrong guess. Work out whether you want an answer, an apology or just company, and say so in your very first sentence."
+  },
+  "body": {
+   "zh": "有事没定，身体也跟着定不下来：坐不踏实，一顿饭吃完说不出是什么味道，选件外套也要换两回。先定下一件小事，它也许就跟着松一点。",
+   "en": "With something undecided, your body can't settle either: you shift about in your chair, a meal goes by untasted, even choosing a coat takes two tries. Decide one small thing first, and it may loosen a little."
+  },
+  "mind": {
+   "zh": "两张清单写了又划，优点缺点差不多长。哪个更好也许早就不重要了，你担心的是选了以后会后悔，于是每晚都从头比一遍。",
+   "en": "You've written two lists and crossed them out, and the pros and cons come out about even. Perhaps the worry is no longer which is better but whether you'll regret it, so every night the comparison starts over."
+  },
+  "spirit": {
+   "zh": "画面远处还有山谷、拱桥和瀑布。能让你心里有着落的，也许同样不止一处：一门手艺，一段常走的路，几首反复听的歌，都可以占上一份。",
+   "en": "Far off in the card there's a valley, a bridge and a waterfall. What gives you a sense of meaning may likewise lie in several places: a craft, a path you often walk, a few songs you return to."
+  },
+  "persona": {
+   "zh": "你点头点得比想得快，开场总是一路顺风。所谓好说话，常常是把那句「其实不太想」往后挪，挪到大家都买好了票。",
+   "en": "You nod faster than you think, so beginnings always go smoothly. Being easy-going often means pushing “actually, I'd rather not” further back, until everyone has already bought their tickets."
+  },
+  "shadow": {
+   "zh": "被两边同时等着，滋味也许不坏：迟一天答复，就多一天被人惦记。这份小小的得意有点难为情，却可能正是你一直没松口的原因之一。",
+   "en": "Having two sides wait for you may not be unpleasant: each day without an answer is another day of being thought about. It's a slightly embarrassing satisfaction, and could be one reason you haven't replied."
+  },
+  "whole": {
+   "zh": "你靠近人的方式有点像潮水，来一阵，退一阵，退的时候也没走远。知道自己是这个节奏，就不用每次退潮都当成变了心。",
+   "en": "You come close to people the way a tide does, in and then out, and never very far out. Once you know the rhythm is yours, not every ebb has to mean a change of heart."
+  },
+  "origin": {
+   "zh": "最底下也许有两个念头一起打的桩：想靠近，也想随时能走。这样的根基不算坏，只是每次站上去，都要先试试哪一边吃得住力。",
+   "en": "Two wishes may have been driven into the ground together here: to come close, and to be free to leave at any time. It isn't a bad foundation, though each time you have to test which side bears weight."
+  },
+  "disturbance": {
+   "zh": "说定的事里，也许有一句话松动了：「再想想吧」。听上去只是缓一缓，可从那以后，每次说到往后的安排，两边都会先停半拍。",
+   "en": "In something already agreed, one phrase may have come loose: “let's think it over.” It sounded like a short delay, yet since then, whenever future plans come up, both sides pause for half a beat."
+  },
+  "gravity": {
+   "zh": "一边是眼前的吸引，一边是你真正缺的东西，两股力常把你往不同方向拽。画里那树红石榴很诱人，拉着你的也许只是它好看，未必是你饿了。",
+   "en": "One force is what attracts you at first sight, the other is what you actually lack, and they often tug different ways. The red pomegranates look tempting; perhaps it's their colour that draws you, and you aren't really hungry."
+  },
+  "resources": {
+   "zh": "两头都留着，两头就都要花钱：两边的会费，两处的东西，两份往返的车票。犹豫看上去不要钱，加起来才知道，它也是一笔开销。",
+   "en": "Keep both options open and you pay for both: two memberships, two sets of things, two lots of fares. Indecision looks free, until you add it up and find it was an expense as well."
+  },
+  "roots": {
+   "zh": "你也许有两处都想叫作家的地方，在这边惦记那边，到了那边又想回来。不必马上定下哪一处才算，有些人的根，本来就是分开扎的。",
+   "en": "There may be two places you'd like to call home, so that in one you miss the other and once there you want to come back. You needn't settle right away which one counts; some people's roots simply grow in two spots."
+  },
+  "joy": {
+   "zh": "也许好几样有趣的事都开了头，每一样都停在最好玩的那一段，稍难一点就换下一个。挑一样往下多做几步，可能会尝到另一种高兴。",
+   "en": "You may have started several enjoyable things and left each at its most fun part, moving on once it got harder. Take one of them a few steps further, and you might taste a different sort of pleasure."
+  },
+  "daily": {
+   "zh": "约好一起办的事，话只说了一半，两边都以为对方会去订、会去带，结果要么没人管，要么买了两份。累人的常是这些缝隙，事情本身倒不难。",
+   "en": "A shared plan gets half explained and each side assumes the other will book it or bring it, so the thing is either forgotten or bought twice. It's often these gaps that tire you; the plan itself isn't hard."
+  },
+  "shared": {
+   "zh": "哪些是共有的，已经分不太清：别人的事成了你的事，你的心情也归别人管。需要的转变很安静，就是把几样东西重新划回自己名下。",
+   "en": "What's shared has blurred: someone else's troubles are yours, and your mood is in their hands. The change called for is a quiet one, putting a few things back under your own name."
+  },
+  "horizons": {
+   "zh": "有一套说法、一位作者或一个远方，可能让你着了迷，别的声音就不大听得进去。喜欢归喜欢，它答不上来的那几个问题，也许正是你该接着学的地方。",
+   "en": "A theory, a writer or some faraway place may have such a hold on you that other voices barely get in. Love it by all means; the questions it can't answer might be where your learning continues."
+  },
+  "calling": {
+   "zh": "两条路你都走了一截，手上在做的和心里想做的对不上。旁人夸你哪样都行，你却答不出哪一样是非做不可的。",
+   "en": "You've gone part way down two roads, and what you're doing doesn't match what you want to do. People say you could manage either, yet you can't name the one you couldn't do without."
+  },
+  "community": {
+   "zh": "你也许常在两拨人之间走动，两边都坐得下，话却都只说一半。心里盼着的，可能是一个不必先选边就能坐下的圈子。",
+   "en": "You may often move between two sets of people, welcome at both tables and saying only half of what you think at each. What you wish for could be a circle where nobody has to pick a side first."
+  }
+ }
+}

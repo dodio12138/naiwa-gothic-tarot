@@ -1,0 +1,311 @@
+{
+ "card": "major_01",
+ "up": {
+  "message": {
+   "zh": "祭坛上权杖、圣杯、短剑、金币各摆一样，没有哪件特别稀罕。眼下要紧的也许已经不是还差什么，看的是你先拿起哪一件。",
+   "en": "On the altar lie one wand, one cup, one dagger and one coin, none of them especially rare. What matters now may have less to do with what's missing than with which one you pick up first."
+  },
+  "past": {
+   "zh": "有段时间你很能把想法做成东西，说了就动手，有什么就用什么。如今若觉得手生，翻翻那时做过的，哪怕粗糙，也能想起自己是怎么起头的。",
+   "en": "For a time you were good at turning ideas into things, starting at once with whatever was there. If your hands feel out of practice now, look through what you made then; even the rough pieces can remind you how you began."
+  },
+  "present": {
+   "zh": "眼下你像画里站在祭坛后面的那个人，东西摆开了，人也站定了，只差真正开始的那一下。周围暂时很静，你的心思正往一处收。",
+   "en": "Right now you're like the figure behind the altar in the card: things laid out, feet planted, only the actual beginning still to come. It's quiet around you for the moment, and your attention is gathering in one place."
+  },
+  "future": {
+   "zh": "过一阵，这个想法可能就不只在你脑子里了，会有人摸到它、用到它，也会有人挑它的毛病。从那时起，它也许按自己的道理长，和最初设想的不全一样。",
+   "en": "Before long this idea may no longer live only in your head; people might handle it, use it, and find fault with it. From then on it could start growing by its own logic, not quite the way you first planned."
+  },
+  "obstacle": {
+   "zh": "有些环节不归你管：要等别人点头，要等时候到。你习惯了凡事都有办法，碰上这种只能等的部分，还是忍不住再加一道技巧，反倒越弄越复杂。",
+   "en": "Some parts of this aren't in your hands: someone else has to say yes, or the time has to come. You're used to there always being a method, so even where waiting is all there is, you add one more trick and complicate it further."
+  },
+  "advice": {
+   "zh": "把想法压成一句话，然后只做能让它往前挪一格的那件事，做满一个小时。这一小时里冒出来的别的点子，先放它们过去，不去追。",
+   "en": "Squeeze the idea into one sentence, then spend a full hour on the one thing that moves it a notch forward. Other ideas that turn up in that hour can pass by; don't go after them."
+  },
+  "support": {
+   "zh": "要用的东西，也许有几样已经摆在桌上了：一件工具，一点材料，一个能说清楚的想法。画里的祭坛上四样齐全，你手边的不必凑齐，也够先起个头。",
+   "en": "Some of what you'd use may already be on the table: a tool, a few materials, an idea you can explain. The altar in the card holds all four; yours needn't be complete to be enough for a start."
+  },
+  "hidden": {
+   "zh": "事情能动起来，也许还靠着一点你没算进去的东西：桌上那几样早就摆好了，日子也挑得巧。你归功于临场发挥，底子可能打得更早。",
+   "en": "If things are moving, they may owe something to what you haven't counted: the tools laid out on the table well ahead, a day that happened to suit. You credit your quick hands, while the groundwork could have been done much earlier."
+  },
+  "conscious": {
+   "zh": "你想把力气对准一处，别的先推开。要什么、找谁谈、先争取哪一样，次序已经排好，你也准备自己去开这个口。",
+   "en": "You want to point your effort at one place and push the rest aside for now. What to ask for, whom to see, what to go after first: the order is settled, and you're ready to do the asking yourself."
+  },
+  "self": {
+   "zh": "手里有活儿，你的心就定。你把自己看作能把事办成的人，这让你踏实，不过有时你也想听到一句和成绩无关的夸奖。",
+   "en": "With work in your hands, you feel settled. You think of yourself as someone who gets things done, and that steadies you, though now and then you'd like to be praised for something other than results."
+  },
+  "other": {
+   "zh": "会说话，也会办事，什么场面都接得住，对方在你眼里是这样的人。你带着一团乱麻过去，聊上一会儿，好像就理出了线头。",
+   "en": "You see someone who is good with words and good at getting things done, equal to any situation. You arrive with everything in a tangle, and after a short talk you seem to have found the end of the thread."
+  },
+  "bond": {
+   "zh": "两个人凑到一处，事情就容易动起来：你起个头，那边接过去添上一笔，晚上说的打算，隔天可能已经有了样子。眼下由你先开口，也不算难。",
+   "en": "Put the two of you together and things tend to get moving: you make a start, the other adds a stroke, and what was talked about at night may have a shape by the next day. Being the one to speak first isn't hard just now."
+  },
+  "environment": {
+   "zh": "周围也许有些用得上的条件：几样现成的东西，一个问得到的人。要是有人等着看你拿出点什么，这份期待会推着你走，也会让你觉得每次出手都得漂亮。",
+   "en": "There may be things around you worth using: a few materials ready to hand, someone you can ask. If anyone is waiting to see what you'll produce, that expectation pushes you on, and can make you feel every attempt must be impressive."
+  },
+  "hopes": {
+   "zh": "凭自己的本事把这件事做成，是你最想看到的。也正因为全凭自己，万一没成，就连一个可以推托的理由都没有，这让你迟疑。",
+   "en": "What you'd most like to see is this done by your own skill. And because it rests on you alone, failing would leave you without a single excuse, which is what makes you hesitate."
+  },
+  "option": {
+   "zh": "日子可能会很满，从点子到成品，样样都要自己经手。主动权多半归你，相应地，每一步也许都得由你先开口。",
+   "en": "Your days might be full, with everything from idea to finished piece passing through your own hands. The initiative could be mostly yours, and so might the task of speaking first each time."
+  },
+  "factor": {
+   "zh": "真要开工，现在独独缺哪一样，看清楚了才好估量。少一件工具，跑一趟就能补上；少一个肯点头的人，也许要磨上几个月。",
+   "en": "If you were to begin now, knowing the one thing that's missing makes it possible to estimate. A missing tool takes a trip to the shop; a missing yes from somebody might take months."
+  },
+  "gain": {
+   "zh": "停在脑子里的东西，可能真的会出现在桌上，能拿起来，能递给别人看。哪怕只是第一版，你也许会盯着它看好一会儿。",
+   "en": "The thing that's only lived in your head might actually appear on the table, something to pick up and pass to someone else. Even if it's just a first version, you may find yourself looking at it for quite a while."
+  },
+  "cost": {
+   "zh": "举起一样，桌上另外几样就得先放着。那些同样有意思的点子，可能等着等着就凉了，或者哪天看见别人先做了出来。",
+   "en": "Raise one thing, and the others on the table have to lie there. Ideas you like just as much may go cold while they wait, or one day you might see that somebody else has made them first."
+  },
+  "common": {
+   "zh": "你们都信「先做出来再说」，也都看重手艺。待在一起时，话题总会绕到怎么把一件东西弄得更好，这是你们最合拍的地方。",
+   "en": "You both believe in making it first and discussing it after, and you both respect good work. Whenever you're together the talk drifts to how something could be done better, and that's where you click."
+  },
+  "conflict": {
+   "zh": "帮忙帮到一半，很容易变成接手。一个看不过去，伸手示范了一遍，东西是弄好了，另一个却站到了一边，不知道手该往哪放。",
+   "en": "Helping can turn into taking over before anyone notices. One of you can't bear to watch and shows how it's done; the thing gets fixed, and the other is left standing there with idle hands."
+  },
+  "communication": {
+   "zh": "先说一句重点，再给一个看得见的例子，别人就知道你指的是什么。例子小一点没关系，越具体，越容易接着往下聊。",
+   "en": "Say the main point in one sentence, then give an example people can picture, so they know what you mean. It can be a small one; the more concrete it is, the easier it is to keep talking."
+  },
+  "body": {
+   "zh": "你的手比别处都醒，碰到什么都想试一试，一专心起来，天黑了都没留意。精神也跟着手走，手里有活就亮着，空下来反而容易犯困。",
+   "en": "Your hands are the most awake part of you, keen to try whatever they touch, and when you concentrate it can get dark without your noticing. Your alertness follows them: bright while they're busy, drowsy once they're idle."
+  },
+  "mind": {
+   "zh": "脑子转个不停，像画里浮在头顶的无限符号，一圈接着一圈。你想的多半是怎么做，很少停下来想想为什么要做。",
+   "en": "Your mind keeps turning, loop after loop, like the infinity sign floating overhead in the card. Mostly you think about how to do it, and seldom stop over why."
+  },
+  "spirit": {
+   "zh": "让你觉得有意义的，是把两头接上的那一刻：一个人缺的，正好另一个人有。画里的人一手举高，一手向下伸，你也喜欢待在这样的中间。",
+   "en": "What feels meaningful to you is the moment two ends connect, when one person has just what another lacks. In the card one hand is raised and the other reaches down, and that place in between is where you like to be."
+  },
+  "persona": {
+   "zh": "比起自我介绍，你更爱直接露一手：桌面摆好，东西一亮，人就围过来了。背后练了多少遍，要等熟了你才肯讲。",
+   "en": "You'd rather show than introduce yourself. The table is set, the thing is revealed, and people gather round. How many times you practised is something you only tell them once you're friends."
+  },
+  "shadow": {
+   "zh": "话说得太顺的时候，你可能也会有一点不自在。你知道怎么让人点头，也在意劝人和摆布人之间的那条线，只是有时走得离它很近。",
+   "en": "When the words come too smoothly, you may feel slightly uneasy. You know how to get a nod, and you do care about the line between persuading people and steering them, though at times you might walk quite close to it."
+  },
+  "whole": {
+   "zh": "台前站着的是你有本事的那一面，桌布后面还躲着没把握的一面，一直在往上递东西。让后面那位也露个脸，前面的就不必撑得那么满。",
+   "en": "Out front stands the capable side of you, and behind the altar cloth hides the unsure one, passing things up. Let the second be seen, and the first needn't work so hard to look complete."
+  },
+  "origin": {
+   "zh": "最开始只有一个念头，加上一双肯动的手，条件并不齐，是拿现成的东西凑起来的。「有什么用什么」，到现在还是这件事的底子。",
+   "en": "At the start there was only an idea and a pair of willing hands; conditions were far from complete, and it was put together from what lay around. “Use what you've got” is still what this rests on."
+  },
+  "disturbance": {
+   "zh": "也许是一件新工具，或是旁人随口教的一招，让一直做不到的事忽然做成了一回。有过这一回，你给自己画的那条线，也跟着往外挪了一点。",
+   "en": "It may have been a new tool, or a trick someone mentioned in passing, and the thing you never could do came right for once. After that, the line you'd drawn around what you could manage moved outward a little."
+  },
+  "gravity": {
+   "zh": "看见一样半成品，你的手就发痒，想接过来把它弄完，哪怕本来不归你管。拉着你的，是那句「还能做得更好」。",
+   "en": "Show you something half-made and your hands itch to take it over and finish it, even when it isn't your job. What draws you is the thought that it could be done better."
+  },
+  "resources": {
+   "zh": "你能把现成的东西用出新用处：旧箱子改成架子，一门手艺接两种活。缺了什么，你先看手边有哪样能顶上，很少一开口就说去买。",
+   "en": "You find new uses for what's already there: an old crate becomes a shelf, one skill earns in two ways. When something's missing, you look first for what could stand in for it, and only later think of buying."
+  },
+  "roots": {
+   "zh": "家在你这里是动手弄出来的：换一盏灯，钉一个架子，把角落收拾成能坐下来的样子。自己摆弄过的地方，待着才安心。",
+   "en": "For you a home is something made by hand: change a lamp, put up a shelf, turn a corner into somewhere to sit. You feel at ease in places you've had a hand in."
+  },
+  "joy": {
+   "zh": "做东西的时候你最亮眼，写、画、拍照、张罗一桌菜都算。喜欢一个人，你也常常是动手来表达的，给出一样别处买不到的东西。",
+   "en": "You shine when you're making something, whether it's writing, drawing, taking photos or putting dinner on the table. When you like someone, you tend to show it by hand too, with something that can't be bought elsewhere."
+  },
+  "daily": {
+   "zh": "你的一天最好有一张干净的桌面，和一件主要的事。工具放在固定的地方，开工头半小时不看消息，手感来得就快。",
+   "en": "Your day goes best with a clear desk and one main thing to do. Keep the tools where they belong and leave messages alone for the first half hour, and you find your rhythm quickly."
+  },
+  "shared": {
+   "zh": "你会的几样东西，也许正在传给亲近的人：怎么修，怎么讲价，怎么开口。教着教着，对方做出了自己的样子，你也跟着学到一手。",
+   "en": "A few of your skills may be passing to someone close: how to fix things, how to bargain, how to ask. As you teach, they start doing it their own way, and you pick up something in return."
+  },
+  "horizons": {
+   "zh": "你想弄懂的，是不同门类之间怎么接得上：做饭的火候，写字的停顿，好像说着同一个道理。去了远处，你也爱拿那边的办法和自己的比一比。",
+   "en": "What you want to understand is how separate fields connect: timing the heat in cooking and pausing in handwriting seem to share one principle. In faraway places, too, you like to set their way of doing things beside your own."
+  },
+  "calling": {
+   "zh": "你想在一件事上练到顺手，顺到别人遇上这类难题，会说「去问问那个人」。为了这个，你愿意先把别的头衔放一放。",
+   "en": "You'd like to get so good at one thing that when others run into that kind of problem, they know to come and ask you. For that, you're willing to let other titles wait."
+  },
+  "community": {
+   "zh": "一个愿望到了你这里，很快就会变成「需要谁、先做什么」，听的人也许会跟着动起来。偶尔把材料留在桌上，看看别人会拼出什么。",
+   "en": "In your hands a wish soon turns into “who do we need, and what comes first”, and whoever hears it may be set in motion too. Now and then, leave the materials on the table and see what somebody else makes of them."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "会的东西多，有时反而麻烦：每一样都能做一点，每一样就都像是该做的。近来让你分心的，多半正是你做得来的事。",
+   "en": "Being good at many things can be a nuisance: you could do a bit of each, so each looks like something you ought to do. What has been distracting you lately is probably something you're quite capable of."
+  },
+  "past": {
+   "zh": "那段日子你的摊子铺得很开，样样都沾一点，样样都差一点。当时看着像没有长性，也可能只是几样本事凑在一起，还没找到该往哪一处使。",
+   "en": "In those days you were spread wide, with a hand in everything and nothing quite finished. It may have looked like a lack of staying power, or it may just have been several skills that hadn't found one place to go."
+  },
+  "present": {
+   "zh": "话头已经亮出来了，像画里那根高举的权杖，桌上几样东西还原样摆着。说起来头头是道，真要动手时，总有别的事先插进来。",
+   "en": "The idea has been announced, like the wand held high in the card, while the things on the table still lie where they were. You can explain it all beautifully; when it's time to begin, something else always cuts in first."
+  },
+  "future": {
+   "zh": "缺的条件也许会一样一样补上，在那之前，手里的本事可能还得闲一阵。如果等的时候先把第一步备好，到时拿起来或许会更顺手。",
+   "en": "The missing conditions might fall into place one at a time, and until then your skills could sit idle for a while. If you use the wait to get the first step ready, picking things up may come more easily."
+  },
+  "obstacle": {
+   "zh": "缺的是实在的条件：材料没到，权限没给，该拍板的人一直没空。你会的都用不上，于是怀疑起自己，其实卡住的地方不在手艺。",
+   "en": "What's missing is practical: the materials haven't come, access hasn't been given, the person who decides is never free. With no use for your skills you begin to doubt yourself, though skill isn't where it's stuck."
+  },
+  "advice": {
+   "zh": "挑一件你一直想做出来的东西，先少讲几遍构想。从最不起眼的那一块做起，有了一点成品，就拿去给人看，边看边聊。",
+   "en": "Choose one thing you've been wanting to make, and spend a little less time describing the idea. Start with the least impressive part, and as soon as there's a piece to show, take it to someone and talk it over."
+  },
+  "support": {
+   "zh": "场面话先放一边，桌上还剩几样真东西：一门练过的手艺，一份做到七成的稿子。拿它们去见人，比再想一套说法省事得多。",
+   "en": "Put the fine words aside and there are still a few real things on the table: a skill you've practised, a draft that's mostly done. Showing those takes far less trouble than thinking up another pitch."
+  },
+  "hidden": {
+   "zh": "有些话说得多了，又说得好听，可能连你自己也信了。真实的进度和讲出来的进度，也许已经隔开一段，你还没停下来量过。",
+   "en": "Some things you've said so often and so well that you may have come to believe them yourself. The real progress and the progress you describe could have drifted apart, and you haven't stopped to measure."
+  },
+  "conscious": {
+   "zh": "你想要的是一个能施展的机会。本事有，方法也有，眼下最在意的是谁肯给你一张桌子、一点材料，让你做给人看。",
+   "en": "What you want is a chance to use what you have. The skill is there and so is the method; what occupies you now is who might give you a table and some materials, and let you show it."
+  },
+  "self": {
+   "zh": "总要显得有办法，这让你有些累。要是说了一句「这个不会」，发现也没有人失望，你大概会松快得像脱掉一件戏服。",
+   "en": "Always having to look capable has made you rather tired. If you said “I don't know how” and found that nobody was disappointed, it would probably feel as light as taking off a stage costume."
+  },
+  "other": {
+   "zh": "在你眼里，对方很会说，一件平常事也能讲得发光。听的时候你总是信的，要等走开一段路，才觉出哪里少了一块。",
+   "en": "In your eyes, this person talks so well that an ordinary thing begins to shine. You believe it all while you're listening, and only when you've walked some way off do you notice that a piece is missing."
+  },
+  "bond": {
+   "zh": "最近相处多了些技巧：挑时机说话，绕着弯子打听，用玩笑试探。话都说得周到，你真正想问的那一句，还没有出口。",
+   "en": "There's more technique between you lately: timing what you say, asking in roundabout ways, testing with a joke. Everything is put tactfully, and the one real question still hasn't been asked."
+  },
+  "environment": {
+   "zh": "身边人人都有妙招要教你，讲得一个比一个精彩。听多了，像隔着一扇彩绘玻璃窗往外看，颜色很好，外面是什么却看不真切。",
+   "en": "Everyone around you has a clever trick to teach, each better told than the last. After a while it's like looking out through a stained-glass window: lovely colours, and no clear view of what's outside."
+  },
+  "hopes": {
+   "zh": "你怕被人看穿，看出那些熟练底下也有心虚；可要是真有人看穿了，你就不必再端着，这又是你想要的。躲的和等的，是同一双眼睛。",
+   "en": "You're afraid of being seen through, of someone noticing the nerves beneath the polish; yet if someone did, you could stop keeping it up, and you want that too. The eyes you avoid and the eyes you wait for are the same."
+  },
+  "option": {
+   "zh": "嘴上的功夫可能比手上的多：见人、谈条件、讲设想，也许会占去大半时间。东西什么时候做得出来，或许要看材料和许可几时到。",
+   "en": "This could involve more talking than doing, with much of your time going to meeting people, discussing terms and explaining the plan. When anything gets made might depend on when the materials and permissions arrive."
+  },
+  "factor": {
+   "zh": "把这件事讲给你听的人，自己做成过没有，也是一条参考。话说得漂亮不算错，只是它替代不了一件摆得出来的成品。",
+   "en": "Whether the person describing this to you has ever done it themselves is something to go by. There's nothing wrong with speaking well, but it can't stand in for a finished piece set on the table."
+  },
+  "gain": {
+   "zh": "可能会得到一个把摊子收小的契机。去掉多余的几样，也许就看得出你真正拿手的是哪一件，以后介绍自己也简单些。",
+   "en": "It could give you a reason to shrink the operation. With the extras gone, you might see which thing you're really good at, and introducing yourself could become simpler."
+  },
+  "cost": {
+   "zh": "话说得太满，做到八分也像没做到。往后你再说「这次有把握」，对面也许会先看一眼东西在哪里，再决定信几成。",
+   "en": "Promise too much, and even most of it delivered looks like falling short. The next time you say you're sure of something, people may look for the thing itself first, then decide how far to believe you."
+  },
+  "common": {
+   "zh": "你们都聪明，反应也快，临时出了岔子，两个人总能现编出一个办法。一起应付外人尤其省力，谁来开口、谁来打圆场，几乎不用商量。",
+   "en": "You're both clever and quick; when something goes wrong, between you there's usually an improvised way out. Dealing with outsiders is especially easy together, and who speaks and who smooths things over hardly needs discussing."
+  },
+  "conflict": {
+   "zh": "争执常常变成比口才，谁的例子多，谁先把话堵死。赢的没觉得舒服，输的也没被说服，要解决的那件事还原封不动。",
+   "en": "Arguments tend to turn into a contest of eloquence: who has more examples, who shuts the other down first. The winner isn't comfortable, the loser isn't convinced, and the matter itself hasn't been touched."
+  },
+  "communication": {
+   "zh": "漂亮话少讲一句，真做过的小事多讲一件。把握不大的地方就说把握不大，听的人反而容易接着往下问。",
+   "en": "Use one fewer fine phrase and mention one more small thing you've actually done. Where you aren't sure, say you aren't sure; it makes it easier for the listener to ask the next question."
+  },
+  "body": {
+   "zh": "你很会把精神变出来：一杯咖啡，一副笑脸，看上去什么事都没有。戏法做熟了，有时连你自己也分不清，是真的不累，还是又撑过了一场。",
+   "en": "You're good at conjuring up pep: a coffee, a smile, and nothing seems to be the matter. The trick is so well practised that even you can't always tell whether you're not tired or have just got through another show."
+  },
+  "mind": {
+   "zh": "念头都很机灵，专挑省力的地方钻：能不能套个现成的，能不能先应付过这一关。其中也许有一两个是真巧妙，只是还没被你正经对待过。",
+   "en": "Your thoughts are nimble and head straight for the easy gaps: whether something ready-made could do, whether you could just get past this one. One or two may be truly clever and simply haven't been taken seriously yet."
+  },
+  "spirit": {
+   "zh": "你会的不少，却有点想不起当初为什么要学。做得漂亮已经不太能让你高兴，你想知道的也许是，这些本事该用在什么事上。",
+   "en": "You can do a lot, and you've half forgotten why you wanted to learn it. Doing it beautifully no longer pleases you much; what you'd like to know, perhaps, is what all this skill is for."
+  },
+  "persona": {
+   "zh": "你向外摆出的样子总是胸有成竹，问什么都答得上来。一件事还没开工，介绍词已经写好了，别人的期待也就跑到了进度前面。",
+   "en": "The face you show is always assured, with an answer for everything. Before the work has started, the introduction is already written, and so people's expectations run ahead of your progress."
+  },
+  "shadow": {
+   "zh": "有时你会把事实修得好看一点，略去一段，换个说法。那一刻可能只是怕人失望，说完之后，却得一直记着哪一段是改过的。",
+   "en": "At times you touch up the facts a little, leaving out a part or choosing a kinder phrase. In that moment it may only be the fear of disappointing someone, but afterwards you have to keep remembering which part was altered."
+  },
+  "whole": {
+   "zh": "你的本事不全在台上。水管漏了找得到扳手，朋友难过时接得上话，这些没有掌声的活儿，也都出自同一双手。",
+   "en": "Not all of your skill is on show. You can find the spanner when a pipe leaks and the right word when a friend is low. No one applauds that sort of work, and it comes from the same pair of hands."
+  },
+  "origin": {
+   "zh": "底下也许压着好几个起点：这个开过工，那个也开过工。要找真正的根基，可能得把几摊放在一起看，看哪一样是你放下了又捡起来的。",
+   "en": "There may be several starting points lying underneath, each of them begun at one time or another. To find the real foundation you might have to set them side by side and see which one you keep putting down and picking up again."
+  },
+  "disturbance": {
+   "zh": "有一处说法可能对不上了：一个数目，或者两个人各自听到的版本。靠一套话维持的局面，因为这点出入晃了起来。",
+   "en": "Somewhere the account may have stopped adding up: a figure, or two people's versions of the same thing. A situation kept steady by words began to wobble over it."
+  },
+  "gravity": {
+   "zh": "总有新点子在旁边招手，每一个看上去都比手上这个省力。它们拉你的方式很温和，一次只借走你一个下午。",
+   "en": "There's always a new idea waving from the side, and each looks easier than the one in your hands. Their pull is gentle; they only ever borrow one afternoon at a time."
+  },
+  "resources": {
+   "zh": "能换钱的本事和真想做的事，眼下也许没有接上。找得到的活，未必用得上你最在意的那一手，做完以后，心里留下的也不多。",
+   "en": "The skills that pay and the work you'd like to be doing may not be joined up at present. The work that can be found might not use the one you care about most, and little of it stays with you when it's done."
+  },
+  "roots": {
+   "zh": "回到住处，你也许还没真正从台上下来，仍在照顾气氛、打圆场。你想要的，可能是一扇能关上的门，门里不需要你有趣。",
+   "en": "Even back where you live, you may not have really left the stage, still minding the mood and smoothing things over. What you want could be a door that closes, and a room where you needn't be interesting."
+  },
+  "joy": {
+   "zh": "逗人开心是你的拿手戏，玩笑、礼物、小把戏样样接得上。只是自己笑没笑，你常常顾不上；换你坐到台下看一回，也许会很痛快。",
+   "en": "Making people laugh is your best trick, with a joke, a present or a bit of magic always ready. Whether you're laughing too, you rarely notice. A turn in the audience might do you good."
+  },
+  "daily": {
+   "zh": "白天被切成很多小块，每一块都在回应别人。你手上一直没停，晚上回想，却说不出做完了哪一件。",
+   "en": "Your day is cut into small pieces, each spent responding to someone. Your hands never stop, and yet in the evening you can't name one thing that got finished."
+  },
+  "shared": {
+   "zh": "你懂得把话说得让人舒服，靠得近了，这本事有时反而会隔一层。哪天对方问起，答一句没打磨过的，哪怕磕磕绊绊，也许更像在说话。",
+   "en": "You know how to put things pleasantly, and up close that skill can sometimes be a layer in between. Next time you're asked, an unpolished answer, stumbles and all, might feel more like talking."
+  },
+  "horizons": {
+   "zh": "你学东西很快，招式一看就会，背后的道理却常常略过。真想弄懂的话，也许得在一个「为什么」上多停几天，先不管它有没有用。",
+   "en": "You learn fast and pick up a method at a glance, but often pass over the reasoning behind it. If you really want to understand, it may take staying a few days with one “why,” whether or not it's useful."
+  },
+  "calling": {
+   "zh": "别人夸你能干，你听了高兴，过后又有点空。能干是真的，至于想成为什么样的人，你可能还没有一句说得出口的话。",
+   "en": "People call you capable, and it pleases you, then leaves you a little empty. The ability is real; as for what you want to become, you may not have a sentence for it yet."
+  },
+  "community": {
+   "zh": "在不同的圈子里，你也许各有一副样子，处处应付得来，也处处有点累。朋友们对你的了解，可能是各拿着一块，拼不到一起。",
+   "en": "You may be a different person in each circle, able to manage them all and a little tired in every one. Your friends might each hold one piece of you, and the pieces don't join up."
+  }
+ }
+}

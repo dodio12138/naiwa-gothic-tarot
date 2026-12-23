@@ -1,0 +1,157 @@
+{
+ "card": "major_04",
+ "read": 76,
+ "verdict": "画面都准，正位的秩序感写得清楚。主要问题是逆位的解法几乎段段相同：先抓住一件，其余松开；另有一处中文写成了相反的意思（迷上一段路）。",
+ "issues": [
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "language",
+   "severity": "高",
+   "quote": "迷上一段路",
+   "why": "「迷上」是喜欢上、着迷，这里要说的是迷路，英文写的也是 getting lost for a while。中英意思不同，读者会读错。",
+   "fix": "改成「迷一段路」或「走岔一段」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "每天只钉死一件事，余下的随它去",
+   "why": "「抓住一两件，其余松开」这个解法反复出现：future「只留几条真正要守的」、self「先有一件说了就能做到的事」、spirit「先守住一两条自己真心认的」、resources「先说定哪几样是真正要紧的，剩下的松一点」、body「先把睡下的时间定住，别的可以晚一点管」、conscious「先收回一角」、daily。七段像同一条建议，而且多半不在建议位。",
+   "fix": "这个解法只留两处（例如 future 和 daily）；其他段写处境本身，不附带解法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有的东西你看得死死的，有的连个数都没有",
+   "why": "和 rev.present「有些地方你管得很细，有些地方已经散了架……抓得最紧的那几样，并不是最要紧的」结构和意思都一样。",
+   "fix": "resources 改写你看重的究竟是东西还是掌握它的感觉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把一半的主意交出去，再忍住不去检查",
+   "why": "和 rev.advice「整个交给别人……中间不问，不改」是同一条建议；和 up.shared「也许得有一回由对方来定，你跟着」也撞，正逆位的共享都落在「让对方定一回」。",
+   "fix": "逆位写共有的东西没人认领或界限说变就变；让对方定留给正位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "责任在拉你",
+   "why": "担子和责任撑了十来段：past、conscious、self、option、factor、gain、cost、origin、gravity、calling，其中 option「担子也多」、gain「一件件扛出来」、cost「担子上了肩」、factor「由谁来收场」会成组出现在选择类牌阵里，读起来是一件事。「规矩、规则、章法」也出现在十三段。",
+   "fix": "选择类几段里只留 cost 讲担子；其余写边界带来的清静、长远打算、说话算数、保护。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "能拿主意的你，和也想靠着谁歇会儿的你",
+   "why": "和 rev.whole「会定规矩的你和总想破规矩的你」同一个骨架，两段还都用「画里一硬一软两样都在」来打比方（黑石和丝绒、山石和云雾）。",
+   "fix": "其中一段换掉句式和比方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "真正要定的那件，一直没有人接",
+   "why": "和 rev.common「共用的事没人认领」是同一层意思，关系和共同基础没有分开。",
+   "fix": "bond 留「都想坐或都不肯坐」的拉扯；common 写两人都想要自主、都讨厌命令这份底子能带来什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你在里面学会了自己盯住一切。这股警觉当时很管用",
+   "why": "没有留余地，又把「规矩时紧时松」和长期警觉连成因果，容易读成在说用户的成长经历。past 只写状态、不编经历。",
+   "fix": "改成一段时期的做事状态，例如「有段时间，你什么都得自己盯着」，不解释它从哪里来，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "拿主意的人不在位",
+   "why": "扰动要留余地，这里全是断言；「拿主意的人不在位」（英文 was missing）配上血红的天，刚失去家中长辈的人读来会疼，末句「管不到天上去」也有点吓人。",
+   "fix": "去掉「人不在位」，换成规矩换了版本、有人提出不同意见，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "这群人凑在一起总是七嘴八舌，最后又得你来喊停",
+   "why": "community 要留余地，这里把朋友写成一团乱，是既成事实，也有些怪别人。",
+   "fix": "加「有时」「也许」，重点写你想在群体里换一个什么位置。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "大家拿不定主意的时候，常会看向你",
+   "why": "断定别人怎么看你，没有留余地。",
+   "fix": "加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你也明白光靠发火不管用",
+   "why": "等于说用户一直在发火，用户没说过。",
+   "fix": "改成「光靠催、靠压不管用」，或只写在找大家肯照做的办法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "也知道说了算的人没处推脱",
+   "why": "这个位置要写期待和害怕两面，这里只有「想要」和「知道」，害怕没有说出来。",
+   "fix": "点明怕的是什么，例如怕决定错了只有自己扛。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你们都认「说到做到」这条理",
+   "why": "「认……这条理」搭配不顺，通常说「认这个理」。",
+   "fix": "改成「你们都认说到做到这个理」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "原先的随意从此有了边",
+   "why": "「随意有了边」是硬译的说法，要停一下才懂。",
+   "fix": "改成「原先怎么都行的事，从此有了界线」。",
+   "resolution": "fixed"
+  }
+ ]
+}

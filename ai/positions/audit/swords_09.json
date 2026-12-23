@@ -1,0 +1,277 @@
+{
+ "card": "swords_09",
+ "read": 76,
+ "verdict": "画面准确，没有吓人的写法，多数段落具体而体贴。最要紧的是一句「好坏都行」；其余是夜和睡、说一句「不太好」两个母题铺得太满，还有几处把担心说轻或编了事实。",
+ "issues": [
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "好坏都行，只要能让悬着的事落地",
+   "why": "等检查结果或亲人病危的人抽到这里，读到的是「坏结果也行」，会很受伤，也替读者说了心里话。英文 good or bad 同样。",
+   "fix": "删掉「好坏都行」，写成既怕知道又受不了一直不知道。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "真正该打的那通电话还没打",
+   "why": "编了一件读者没做的事，还说是该做的。丧亲或家人生病的人会读成自己误了要紧的电话；英文 the one call that matters hasn't been made 更重。",
+   "fix": "改成不带亏欠的小事，并加余地，例如「手边能做的那一步，也许反而搁着」。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你对钱的担心，常常比账面上的数字更大",
+   "why": "钱上真有难处的人读来，是说他想多了，把困难说轻。英文同样。",
+   "fix": "写成「对钱的担心容易在心里反复算」，不评大小。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "身边有人愿意搭把手",
+   "why": "把有人帮忙写成事实，「也许」只管后面的例子。没人可依靠的人读来刺眼，也断言了别人的意愿。",
+   "fix": "整句留余地，例如「也许有一两处帮忙，是你还没注意到的」。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "求助也有它的难处",
+   "why": "代价要接在任何一个选项后面，这里把选项直接当成了「求助」；问的若是换工作或搬家，就接不上。",
+   "fix": "从这条路写起，如「走这条路，可能得让人看见你没那么稳当」。中英同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你渐渐敢说「最近不太好」了",
+   "why": "「能把不好说出口」撑了十段以上：present、obstacle、bond、common、communication（「这几天不太好」）、persona（直接讲自己累了）、whole、origin（「其实没那么好」）、shared、community。照着念的那句话就换了四五个说法。",
+   "fix": "communication 和 obstacle 留着，其余改写担心变小、睡得好些、能分清事实和猜想、不再苛责自己这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "撑不住的时候可以讲，讲了也不会被笑",
+   "why": "和 rev.bond「说一句『状态不好』，也不会马上变成一场误会」同义，关系与共同基础没有分开。",
+   "fix": "common 换成共有的东西，例如一起熬过的忙乱、互相提醒早点睡的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "夜里坐起来想事的是你",
+   "why": "夜、睡、醒的意象正位占了十来段：message、past、advice、conscious、hopes、factor、gain、cost、body、spirit、whole、roots、calling、community；逆位也有十几段。牌面是夜里没错，但读者未必失眠，写成事实也会对不上。",
+   "fix": "两个方向各留八段以内；whole、calling、community、gain 换成白天的情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.horizons",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "远行之前，你会把意外想个遍",
+   "why": "「事先把坏处想一遍」也反复：past（先往坏处想）、obstacle（最坏的结局排演）、persona（先把可能出的岔子列一遍）、horizons。",
+   "fix": "留 obstacle 和 persona，horizons 直接写怎样和没把握的事相处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "收工以后，工作还跟着你",
+   "why": "和 up.environment「别人的担心也跟着你回了家」同一个收法，英文 following you home / follows you after hours 也重。",
+   "fix": "其中一处换说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "so long as it brings this to the ground",
+   "why": "「落地」直译，bring to the ground 在英文里是把东西弄倒、击落。",
+   "fix": "改成 so long as it puts an end to the waiting 一类，并和中文一起改掉 good or bad。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Fun can make you laugh again",
+   "why": "fun 不能这样作主语，读着像病句。",
+   "fix": "改成 Funny things make you laugh again 或 You can laugh at silly things again。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Footsteps in the next room, or just a ticking clock, can both set you at ease",
+   "why": "or 和 both 不能连用。",
+   "fix": "改成 Footsteps in the next room or just a ticking clock: either can set you at ease。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "sits down with you for a while is rare enough",
+   "why": "「很难得」是珍贵，rare enough 读成「这种人少得很」，偏丧气。",
+   "fix": "改成 is worth a great deal 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "可能要拿一些安稳觉去换",
+   "why": "没有主语，不知道拿觉去换什么；英文开头的 It 也没有着落。",
+   "fix": "补上「这条路」，英文用 This path。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "有些可以不再追究",
+   "why": "「追究」是追责任，这里想说不再反复琢磨，会误读成放过某个人。",
+   "fix": "改成「有些可以不再反复去想」；英文 no longer pursued 同改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "底下还压着一句对自己的责怪",
+   "why": "正在自责的人（比如刚失去亲人）读来像坐实了那份责怪。",
+   "fix": "补一句「也未必公道」。中英同改。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "究竟为了什么，对方还没有告诉你",
+   "why": "宝剑七、八、九正位的「对方」都用声明收尾（见 common_swords_07 第 2 条）。",
+   "fix": "印象放进句子里，去掉声明。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你心里现在的这个轻重，是在什么时候掂出来的",
+   "why": "绕，要读两遍。",
+   "fix": "改成「眼下这个判断，是在什么时候、什么状态下做出来的」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这样想的人其实不少",
+   "why": "「阴影」都用安慰收尾（见 common_swords_07 第 1 条）。",
+   "fix": "写出情形就停。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这件事的根上，是一份怕做不好的心思",
+   "why": "把猜测写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "身边有个可以说两句话的人，夜就显得短一些",
+   "why": "刚失去伴侣或独自住的人半夜读到会难受。",
+   "fix": "换成放在老地方、认得出的物件。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有过一段睡不安稳的日子",
+   "why": "断言读者失眠过。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "觉得自己当时怕得太过了。不必把那几个晚上藏起来",
+   "why": "「那几个晚上」没有交代过，等于替读者编经历；结尾又是安慰的套路。",
+   "fix": "改成想起慌张时会抢先自嘲，不设定具体的事。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "世界一直照常过着，这让你安心",
+   "why": "正在丧亲的人最难受的往往就是世界照常。",
+   "fix": "改成「这些声音不催你，也不等你回答」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "先前不敢看的账单",
+   "why": "断言读者躲过账单；后半句又和 swords_08 逆位同文（见 common_swords_07 第 4 条）。",
+   "fix": "加「也许」，后半句换成算完能放下笔。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

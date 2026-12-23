@@ -1,0 +1,89 @@
+{
+ "id": "swords_10",
+ "name": {
+  "zh": "宝剑十",
+  "en": "TEN OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "终结",
+   "触底",
+   "黎明前"
+  ],
+  "en": [
+   "Rock bottom",
+   "Ending",
+   "Before dawn"
+  ]
+ },
+ "upright": {
+  "zh": "奶蛙趴在岸边，十把剑插在身旁，天边已经透出金色的光。最糟的已经发生了——接下来只会往上走。",
+  "en": "Naiwa lies face-down on the shore with ten swords beside it, golden light already on the horizon. The worst has happened — from here, the only way is up."
+ },
+ "reversed": {
+  "zh": "从低谷慢慢爬起来，或者拒绝承认一件事已经结束。",
+  "en": "Slowly climbing out of the low point, or refusing to accept something has ended."
+ },
+ "advice": {
+  "upright": {
+   "zh": "承认它结束了，然后给自己一个新的早晨。",
+   "en": "Admit it's over, then give yourself a new morning."
+  },
+  "reversed": {
+   "zh": "站起来不用很快，但要开始。",
+   "en": "You needn't stand up fast — just begin."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "一段关系彻底结束，痛但也终于清楚了。",
+   "work": "项目失败或职业低谷，触底之后才能反弹。"
+  },
+  "reversed": {
+   "love": "正在恢复，伤口慢慢长好。",
+   "work": "拒绝放手，让痛苦拖得更久。"
+  }
+ },
+ "picture": {
+  "zh": "乌云压顶的海边，地平线上一轮金橙色太阳正贴着海面，奶蛙毫发无伤地趴在湿漉漉的黑色鹅卵石岸上，侧脸贴地、眼睛睁着；身后一排十把银剑竖插在石滩上，左上崖顶是哥特拱门废墟，前景有黑玫瑰和荆棘藤。",
+  "en": "On a seashore under heavy dark clouds, a gold-orange sun sits right on the horizon; Naiwa lies unharmed on its belly on wet black pebbles, cheek to the ground, eyes open; ten silver swords stand planted in a row behind it, gothic arch ruins crown the cliff at upper left, and black roses with thorny vines fill the foreground."
+ },
+ "symbols_zh": [
+  "奶蛙趴在鹅卵石上，头侧着、脸颊贴地，两只前手都摊在身前（一只在头旁、一只在下巴前），后腿向右伸向海水；身上没有伤",
+  "眼睛睁着，嘴是一条斜斜的平线，看不出痛苦，像在疲惫地歇着",
+  "十把银剑排成一排竖插在石滩上，在奶蛙身后，不碰到奶蛙",
+  "地平线上一轮金橙色太阳贴着海面，把海面照出一条金光",
+  "天空大半是翻涌的深灰黑色乌云，只有地平线附近透出橙色",
+  "较平静的暗色海水，近处有小浪花拍上石滩",
+  "湿亮的黑色鹅卵石岸",
+  "崖顶一排残破的哥特尖拱门废墟，远处海岬上还有一座残塔",
+  "前景左下有几朵黑玫瑰和带刺荆棘藤，左上崖边也有暗红玫瑰和荆棘",
+  "地平线上有淡淡的远山轮廓"
+ ],
+ "light": {
+  "zh": [
+   "接受",
+   "重新开始"
+  ],
+  "en": [
+   "Acceptance",
+   "Starting over"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "一蹶不振",
+   "不肯放手"
+  ],
+  "en": [
+   "Staying down",
+   "Refusing to let go"
+  ]
+ },
+ "states": {
+  "lack": "事情明明已经结束，还在想办法挽回，一次次爬起来再撞上去，迟迟不肯躺下来歇一歇。",
+  "balance": "承认这一段走到头了，允许自己累，允许自己趴一会儿，等太阳升起来再起身。",
+  "excess": "把一次失败当成全部，觉得自己彻底完了，趴在地上不想起来，连远处升起的光也不看。",
+  "blocked": "已经准备好重新开始，可后果还在一件件落下来，债务、手续、别人的反应，一时起不了身。"
+ }
+}

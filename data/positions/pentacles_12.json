@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_12",
+ "up": {
+  "message": {
+   "zh": "快有快的热闹，慢的好处要过些日子才看得见。有人一阵风似地超过去时，你心里那一下着急，未必说明自己走错了。",
+   "en": "Speed makes a show of itself, while the good of going slowly takes longer to see. That flash of worry when someone sweeps past you doesn't have to mean you've gone wrong."
+  },
+  "past": {
+   "zh": "你现在沉得住气，多半是从前一点点磨出来的：同样的事做过很多遍，也等过很久。那时的日子也许有些单调，留下来的耐性倒很耐用。",
+   "en": "The patience you have now was probably worn in back then, by doing the same things many times over and by waiting a long while. Those days may have been monotonous, but the patience they left you has lasted well."
+  },
+  "present": {
+   "zh": "你正走在一段路的中间，开头的新鲜劲过了，收成还没到。像画里那片田，苗刚冒头，已经成了行，离能收还有些日子，眼下的活就是照看。",
+   "en": "You're in the middle stretch: the novelty has worn off and the harvest isn't in yet. Like the field in the picture, the sprouts are up and standing in rows, still some way from ripe, and the work for now is simply to tend them."
+  },
+  "future": {
+   "zh": "步子不变的话，手上这件事可能会在某个平常的日子悄悄做完，没有什么大场面。半路上若看到更合适的走法，也还来得及换。",
+   "en": "At this pace, what you're working on may quietly reach completion on some ordinary day, without any fanfare. If a better way turns up in the meantime, there could still be time to switch."
+  },
+  "obstacle": {
+   "zh": "你从不出岔子，别人也就忘了这些事要花工夫。急的、乱的都先插到前面，你犁得整整齐齐的那一垄，总有人抄近路踩过去。",
+   "en": "Because you never slip up, people forget that any of this takes work. Whatever is urgent or messy gets put in ahead of you, and somebody is always taking a short cut across the row you ploughed so neatly."
+  },
+  "advice": {
+   "zh": "挑一件小事，固定在每周同一个时候做，比如周三晚上打个电话，或者饭后读半小时书。先连着做四周，中途不评价它有没有用。",
+   "en": "Pick one small thing and do it at the same time every week, such as a phone call on Wednesday evening or half an hour with a book after supper. Keep it up for four weeks before judging whether it helps."
+  },
+  "support": {
+   "zh": "每天那套固定的做法可以靠一靠：几点开始，先做哪样，都不用另外鼓劲。画里的马站得纹丝不动，你的步调也有这份稳。",
+   "en": "You can lean on your daily routine: when to start and what to do first need no pep talk. The horse in the card stands perfectly still, and your pace has the same steadiness."
+  },
+  "hidden": {
+   "zh": "你每天做的这些看着没什么变化，也许有人正照着你的钟过日子：知道你几点在，知道交给你的会按时回来。这份影响很安静，可能没人跟你提过。",
+   "en": "What you do each day looks unchanging, but someone may be setting their clock by you, knowing when you're there and that whatever they hand you comes back on time. It's a quiet sort of influence, and perhaps nobody has mentioned it."
+  },
+  "conscious": {
+   "zh": "把一件事做长久，做到有个像样的结果，是你心里的目标。慢一点你不介意，介意的是做到一半就换，什么都没长成。",
+   "en": "Your aim is to stay with one thing long enough for it to come to something. Going slowly doesn't bother you; what bothers you is switching halfway, with nothing fully grown."
+  },
+  "self": {
+   "zh": "你需要按自己的节拍来，一被催就容易乱。你把自己看成那个不出彩、但也不会掉链子的人，这样的分量，其实可以看得再重一点。",
+   "en": "You need to keep your own beat, and being hurried throws you off. You see yourself as someone who doesn't dazzle but doesn't let people down either, and you could give that more credit than you do."
+  },
+  "other": {
+   "zh": "你看到的对方话不多，也不太会说好听的。事情一急，这个人倒不慌，别人走神了，还在原处慢慢做完，给你的印象是慢热，也经得起时间。",
+   "en": "You see someone of few words, not much good at compliments. When things get rushed they stay calm, and when others drift off they're still there, finishing up. They strike you as slow to warm and made to last."
+  },
+  "bond": {
+   "zh": "两个人的熟悉是一天天处出来的：固定的电话，留好的座位，记得谁不吃香菜。进展不快，好在谁也不用撑场面，安静坐着也不尴尬。",
+   "en": "The two of you have grown familiar day by day: the regular call, the saved seat, knowing who can't stand coriander. It moves slowly, but nobody has to put on a show, and sitting in silence isn't awkward."
+  },
+  "environment": {
+   "zh": "你周围的节奏偏慢，看重规矩和资历，做事讲究按顺序来。这里少有惊喜，也少有人催你，适合把一件长活儿干到底。",
+   "en": "The pace around you is slow, and people set store by rules, seniority and doing things in order. There are few surprises here and few people rushing you, which suits a long piece of work."
+  },
+  "hopes": {
+   "zh": "你想要一种过上很多年都不走样的日子，每天醒来就知道该做什么。偶尔让你心里发慌的，也正是这种天天一个样。",
+   "en": "You'd like a life that holds its shape for years, where you wake up knowing what to do. What occasionally makes you uneasy is that very same thing: one day looking so much like the next."
+  },
+  "option": {
+   "zh": "星期二和星期四可能过得差不多，走同一条路，做同一道工序。你多半不用常常下决心，心思省下来，放在把眼前这一垄走直上。",
+   "en": "Tuesday and Thursday might be much alike: the same road, the same task. You'd seldom have to steel yourself for a decision, and the attention saved could go into keeping the furrow in front of you straight."
+  },
+  "factor": {
+   "zh": "估一估这件事要的是多长的力气，几个月和几年是两回事。热情能撑过开头，往后靠的是作息、手头的余地，还有你愿不愿意重复。",
+   "en": "Work out how long an effort this asks for; months and years are different matters. Enthusiasm covers the beginning, and after that it comes down to your routine, your margin, and your willingness to repeat yourself."
+  },
+  "gain": {
+   "zh": "「交给你就放心了」，这样的话也许会越听越多。它是一垄一垄犁出来的，可能比一次漂亮的成绩更难让人忘记。",
+   "en": "“I needn't worry if it's with you”: you might hear that sort of thing more and more. It gets ploughed one furrow at a time, and could be harder to forget than a single brilliant result."
+  },
+  "cost": {
+   "zh": "同一条田埂，可能要走上几百遍。哪天忽然想换个花样，也得等这一垄忙完；临时叫你出去的电话，到后来，也许就不响了。",
+   "en": "You may walk the same field edge hundreds of times. If you suddenly feel like a change, it has to wait until this row is done, and the phone calls asking you out on the spur of the moment might eventually stop."
+  },
+  "common": {
+   "zh": "下雨也照去，没人看也照做，你们也许都是这样的人。偶尔有谁夸了一句，两个人反而一起不自在，赶紧找点活儿来干。",
+   "en": "Going even when it rains, doing it even when nobody's looking: you may both be people like that. If a compliment does slip out, you're both a bit embarrassed and quickly find something to do."
+  },
+  "conflict": {
+   "zh": "「你倒是快点」和「急什么」，是你们中间最顺嘴的两句。单听哪一句都很平常，听得多了，走路的快慢就成了对一个人的评价。",
+   "en": "“Do hurry up” and “what's the rush” are the two lines that come most easily between you. Either one sounds ordinary by itself, but heard often enough, a walking speed begins to sound like a judgement on the person."
+  },
+  "communication": {
+   "zh": "话不用说得漂亮，说得准就行：做到哪一步，还差什么，哪天能给。听人说话也别催，有些意思要讲到第二遍才讲得到点上。",
+   "en": "You don't need fine words, only accurate ones: how far along it is, what's missing, which day it'll be ready. Give others time too, since some people only get to the point on the second try."
+  },
+  "body": {
+   "zh": "规律的日子，身体多半会喜欢：差不多的钟点起床，出门走同一段路，晚上早早收工。力气不必一天用尽，每周也留一天让它闲着。",
+   "en": "Your body probably likes regularity: up at about the same hour, the same stretch on foot, an early finish at night. There's no need to use up all your strength in one day, and one day a week can be left idle."
+  },
+  "mind": {
+   "zh": "你想事情一条一条来，上一条没理清，下一条就先放着。脑子里装的多半是步骤和日期，担心的也很实在：哪一处会漏，哪一天会来不及。",
+   "en": "You think things through one at a time, and the next waits until this one is sorted. Your head is mostly full of steps and dates, and your worries are practical: what might get missed, which day might be too tight."
+  },
+  "spirit": {
+   "zh": "把同一件事好好做上很多遍，这里面有让你安心的意义。揉一团面，抄一段喜欢的文字，做到后来手稳了，心也静了。",
+   "en": "There's meaning for you in doing the same thing well, many times over. Kneading dough, copying out a passage you like: after a while the hand grows steady, and so does the mind."
+  },
+  "persona": {
+   "zh": "你答应得慢，可只要点了头，别人就能把这件事从担心的单子上划掉。头几天看不出动静，是因为你还在看路，看地，看天气。",
+   "en": "You're slow to say yes, but once you nod, people can cross it off their list of worries. If nothing seems to happen for a few days, it's because you're studying the road, the ground and the weather."
+  },
+  "shadow": {
+   "zh": "你可能有一个很不像你的心愿：空出一天，随便坐上一趟车，看哪站顺眼就下去吃碗面。也许连哪条线路风景好都查过了，查完，你又把第二天的闹钟定好。",
+   "en": "You may have a wish that isn't like you at all: keep a day free, get on any train, and have a bowl of noodles at whichever stop looks nice. Perhaps you've even checked which route has the best views, and then set tomorrow's alarm as usual."
+  },
+  "whole": {
+   "zh": "慢，倔，偶尔羡慕跑得快的人，这些和你的可靠长在一处。把它们一起带上路，步子也许沉一点，走的人倒是完整的。",
+   "en": "You're slow, stubborn, and now and then envious of faster people, and all of it grows alongside your reliability. Taking the whole lot with you may make for a heavier step, but no part of you gets left behind."
+  },
+  "origin": {
+   "zh": "这件事大概起步很小，像先翻一垄地试试，没想过要做多大。你习惯的平衡也是这样来的：下多少功夫，得多少东西，后来添上去的都靠这一垄托着。",
+   "en": "This probably started small, like turning over a single row to see how it goes, with no thought of scale. The balance you're used to came the same way, getting out what you put in, and everything added since rests on that first row."
+  },
+  "disturbance": {
+   "zh": "约好的日子也许往前挪了。你习惯走稳一步再走下一步，这回得先交个七八分的样子，剩下的往后再补，光是说服自己这一点，就花了半天。",
+   "en": "The agreed date may have been moved up. You like to be sure of one step before the next, and this time you'd have to hand over something not quite finished; just talking yourself into that took half a day."
+  },
+  "gravity": {
+   "zh": "到了那个钟点，你自己就去了，用不着谁提醒。做惯的事有一种沉沉的力气，兴致来不来都一样，哪天没去，反倒觉得少了什么。",
+   "en": "When the hour comes, you go, and no one has to remind you. Familiar work has a heavy sort of pull that doesn't depend on mood, and it's the day you don't go that feels as if something is missing."
+  },
+  "resources": {
+   "zh": "你攒东西慢，也漏得少。手头紧的月份看不出什么，日子拉长了再回头，那些不起眼的零头，也许能帮上一件正经事。",
+   "en": "You put things by slowly and leak little. A tight month shows nothing much, but looking back over a longer stretch, those unremarkable bits might help with something that matters."
+  },
+  "roots": {
+   "zh": "石墙，红瓦，一缕炊烟，画里远处那座农舍，也许很接近你心里的家：不必大，能放下行李，到点吃得上一口热饭。",
+   "en": "Stone walls, a red roof, a thread of smoke: the farmhouse in the distance may be close to your idea of home. It needn't be large, just a place to put down your bags and have a hot meal on time."
+  },
+  "joy": {
+   "zh": "能让你高兴的事都慢热：从一粒籽开始种番茄，拼一幅上千片的图，喜欢一个人也是先陪着走很多段路。越到后面，你越舍不得停。",
+   "en": "Your pleasures warm up slowly: tomatoes grown from seed, a thousand-piece puzzle, and, when you like someone, a great many walks together first. The further in you get, the less you want to stop."
+  },
+  "daily": {
+   "zh": "你的一天有固定的样子：先做最难的，再收拾零碎，收工前写下明天的第一件事。这套办法不新鲜，倒是很少出岔子。",
+   "en": "Your day has a set shape: the hardest thing first, then the odds and ends, and before you stop, a note of tomorrow's first task. The method is nothing new, and it rarely goes wrong."
+  },
+  "shared": {
+   "zh": "要不要把东西放到一起，你会看很久，一旦放了就当真。账目写清楚，该你出的那份记在心上，亲近也是这样一次一次攒出来的。",
+   "en": "You take a long time deciding whether to pool things with someone, and once you do, you mean it. The accounts are clear, you keep your share in mind, and closeness builds up the same way, one occasion after another."
+  },
+  "horizons": {
+   "zh": "你学东西不贪多，一本书能读三遍，一条路愿意走着去。比起听人讲大道理，你更信在一件事上待久了，自己看出来的门道。",
+   "en": "You don't try to learn everything; you'll read one book three times and take the road on foot. Rather than other people's grand theories, you trust what you work out by staying with one thing long enough."
+  },
+  "calling": {
+   "zh": "你想成为那种「交给这个人就行」的人。这样的名声不响亮，靠的是一件件按时交出去的活儿，偶尔也该让人知道哪些是你做的。",
+   "en": "You'd like to be the person of whom others say, “Leave it with them.” It's a quiet sort of reputation, built from work delivered on time, and once in a while people should know which parts were yours."
+  },
+  "community": {
+   "zh": "朋友搬家，活动收场，留到最后的人里也许常常有你。说起以后，你不爱许大愿，今年比去年多做成一点，就觉得踏实。",
+   "en": "When a friend moves house or an event winds down, you may often be among the last to leave. You don't go in for grand wishes; getting a little more done this year than last is enough to feel solid."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有人问起进展，你答的也许还是上回那一句，连停顿的地方都一样。话没有错，只是说的时候，你自己也没再去核对过。",
+   "en": "When someone asks how it's coming along, you may be giving the same answer as last time, pauses and all. The answer isn't wrong; it's just that you haven't checked it again yourself before saying it."
+  },
+  "past": {
+   "zh": "计划推到明天，明天又推到后天，也许有一段日子是这样过的。有几样因此过了季，留下的是一点不安：一听见「截止」两个字，你就先紧一下。",
+   "en": "There may have been a time when plans were put off until tomorrow, and then until the day after. A few of them went out of season that way, and what's left is a small unease, a tightening whenever you hear the word deadline."
+  },
+  "present": {
+   "zh": "事情在原地停了有些日子。你每天都去碰它一下，有时是自己提不起劲，有时是还缺一样东西，真正往前的没有几步。",
+   "en": "Things have been at a standstill for some time. You touch the work every day; sometimes you can't muster the will, sometimes a piece is missing, and very little has actually moved."
+  },
+  "future": {
+   "zh": "这件事可能会拖成一件旧事，还挂在清单上，只是越来越少被提起。也说不定哪天缺的那样东西到了，你手边有现成的底子，反倒接得很快。",
+   "en": "This may drag on until it's an old item, still on the list but mentioned less and less. Or the missing piece might turn up one day, and with the groundwork already there, you could pick it up quickly."
+  },
+  "obstacle": {
+   "zh": "老办法停在那里，不坏，也不好，刚好没到非换不可的地步。没有一件事逼你动手，每天又都差那么一点，这一处也就一直照旧。",
+   "en": "The old way has settled into being neither good nor bad, never quite poor enough to force a change. Nothing is pushing you to act and every day falls a little short, so this one thing stays as it was."
+  },
+  "advice": {
+   "zh": "挑一个你一直照旧做的小环节，这周换一种做法试一次，比如把先后顺序倒过来。不合适再换回去，也不耽误什么。",
+   "en": "Pick one small routine you've never questioned and do it differently once this week, say, by reversing the order. If it doesn't suit you, change it back; very little is lost."
+  },
+  "support": {
+   "zh": "停在田边不动的时候，细则也读完了，后果也问过了。大家漏掉的那一条，往往就写在你手里那张纸上，拿出来正是时候。",
+   "en": "While you stood still at the field's edge, you read the small print and asked what happens next. The line everyone missed is often on the sheet in your hand, and this is a good time to show it."
+  },
+  "hidden": {
+   "zh": "也许你反对的不只是那个新办法，还有它是由别人提出来的这件事。你讲得出的理由都很像样，可能只有这一条，你自己也没留意到。",
+   "en": "What you object to may be partly the new method and partly the fact that someone else suggested it. All the reasons you give are sound ones; this is perhaps the only one you haven't noticed yourself."
+  },
+  "conscious": {
+   "zh": "你想守住已经到手的：做熟的事，稳定的来往，用顺了的办法。比起推倒重来，你更愿意把现成的一样样看牢。",
+   "en": "You want to keep what you already have: work you know well, steady company, methods that run smoothly. Rather than tear things down and start over, you'd sooner keep a firm hold on each of them."
+  },
+  "self": {
+   "zh": "你的劲头时有时无，起劲几天，又好几天没有动静，说过的话偶尔落空，过后对自己有点失望。你需要一个小到做得到的约定，慢慢信回自己。",
+   "en": "Your drive comes and goes: a few days all in, then several with no sign of you. Now and then a promise slips, and you're a little disappointed in yourself. You need a commitment small enough to keep, so you can gradually trust your own word again."
+  },
+  "other": {
+   "zh": "在你眼里，对方点了十次菜，十次都一样，问起来总是一句「一直都这样」。你有时觉得闷，有时也得承认，真有急事，第一个想找的还是这个人。",
+   "en": "In your eyes, this person could order ten times and choose the same dish ten times, explaining it with “that's how it's always been.” At times you find it dull, and at times you admit that in an emergency they're the first one you'd call."
+  },
+  "bond": {
+   "zh": "你也许觉得，两个人之间最近有点停住了：去熟悉的地方，聊差不多的话题。有时你想提个新主意，又怕听着像在嫌弃现在，就先收了回去。",
+   "en": "You may feel that things between you have stalled a little lately: the same places, much the same topics. Sometimes you want to suggest something new, then worry it will sound like a complaint, and you keep it to yourself."
+  },
+  "environment": {
+   "zh": "你想往前走，周围给的条件总差一截：批复没下来，东西没到齐，管事的人说再等等。步子慢，有一部分是这样被拖住的。",
+   "en": "You'd like to get on, but what's around you always falls a bit short: the approval hasn't come, the materials aren't all here, the person in charge says to wait. Some of your slowness comes from that."
+  },
+  "hopes": {
+   "zh": "你怕改了还不如从前，总想先看看别人改成什么样。等人家都改好了，你又有点急，怕轮到自己的时候，好位置只剩下边上那几个。",
+   "en": "You're afraid that a change would leave things worse, so you like to see how it goes for others first. Once they've all done it you grow anxious, in case only the seats at the edge are left for you."
+  },
+  "option": {
+   "zh": "走这一边，你可能会把事情准备得很细，像停在田边，先把那几垄地看个明白。出错的机会也许少一些，只是真正下地的时候，可能已经晚了几步。",
+   "en": "This way you might prepare in great detail, like someone stopped at the edge of a field, studying the rows before stepping in. There could be fewer mistakes, though by the time you start, you may be a few steps behind."
+  },
+  "factor": {
+   "zh": "说「再等等」的时候，等的是哪一个具体的条件，这一点很要紧。说得出来，等待就有个尽头；说不出来，它可能只是习惯。",
+   "en": "When you say “a bit longer,” it matters which particular condition you're waiting for. If you can name it, the waiting has an end; if you can't, it may simply be a habit."
+  },
+  "gain": {
+   "zh": "不赶的日子里，漏掉的可以补上，松了的可以拧紧。也许你还会发现，一直照做的步骤里有几道其实能省，往下反倒轻快起来。",
+   "en": "On days without hurry, what was missed might be filled in and what's loose tightened. You may also discover that a few steps you've always followed could be dropped, and that things go more lightly without them."
+  },
+  "cost": {
+   "zh": "办法旧了，你可能是最后一个知道的。大家都换了近路，你还按原来的步子绕一大圈，到的时候也许正赶上收摊。",
+   "en": "When a method goes out of date, you may be the last to hear. Others have taken the shorter way while you still go the long way round at your own pace, and you might arrive just as they're packing up."
+  },
+  "common": {
+   "zh": "你们也许都不爱先拿主意，吃什么，去哪儿，一句「都行」推来推去。好处是谁也不逼谁，难处也正在这里。",
+   "en": "Perhaps neither of you likes to be the one who decides, so “either is fine” goes back and forth over where to eat and where to go. The good part is that nobody pushes; that's also the hard part."
+  },
+  "conflict": {
+   "zh": "两个人都觉得自己的办法才对，为一件小事也能僵上几天。谁先松口就好像输了，那件事反倒搁在中间，没有人去碰。",
+   "en": "Each of you is sure your own way is right, and even a small matter can stay deadlocked for days. Giving in first feels like losing, so the thing itself lies between you and nobody touches it."
+  },
+  "communication": {
+   "zh": "被人问到，你常常先沉默一阵，听的人容易当成不同意。若只是还在想，直接说出来就好；沉默留给对方去猜，多半会猜错。",
+   "en": "When you're asked something, you often go quiet first, and people may take that for a no. If you're only thinking it over, just say so; left to interpret a silence, they'll probably guess wrong."
+  },
+  "body": {
+   "zh": "一个姿势待久了，人容易发沉。你的身体也许想要一点小小的变动，挑省力的就好：换把椅子，晒一会儿太阳，或者跟着一首歌晃几下。",
+   "en": "Stay in one position long enough and anyone starts to feel sluggish. Your body might like some small variation, whatever takes least effort: a different chair, a little sun, swaying along to a song."
+  },
+  "mind": {
+   "zh": "同一个问题你想了很多遍，每次都停在同一处。新办法刚一冒头，你先看到的是它哪里行不通，于是又绕回了老地方。",
+   "en": "You've gone over the same question many times and stopped at the same point each time. When a new idea appears, the first thing you see is why it won't work, and round you go to where you started."
+  },
+  "spirit": {
+   "zh": "你把老实做事看得很重，最近却觉得，这份老实好像没什么人在意。画里的田也不出声，苗还是一行行冒了头；有些分量，本来就是给自己掂的。",
+   "en": "You set great store by honest work, and lately it seems nobody much minds whether it's honest. The field in the card makes no sound either, and its sprouts are up all the same; some things are yours alone to weigh."
+  },
+  "persona": {
+   "zh": "听到新提议，你先皱眉，那是在心里搬东西、量门框。话没出口，别人已经当你不答应了，其实过两天你就会来问尺寸。",
+   "en": "You frown at a new suggestion because in your head you're already moving furniture and measuring doorways. Before you speak, people take it for a no, though in two days you'll be back asking for the dimensions."
+  },
+  "shadow": {
+   "zh": "你可能有点拿稳重当挡箭牌。说「要慎重」，听起来比说「有点怕」体面得多；后面这句，偶尔对自己说一次也无妨。",
+   "en": "You may be using prudence as a bit of a shield. “We should be careful” sounds so much more respectable than “I'm a little scared,” though there's no harm in telling yourself the second one now and then."
+  },
+  "whole": {
+   "zh": "你改主意改得慢，可是真改了，就不再回头念叨从前。这股倔劲先是拦着你，后来又替你守着新路，前后是同一个脾气。",
+   "en": "You're slow to change your mind, but once it's changed you don't keep sighing over how things used to be. The stubbornness that held you back then guards the new road. It's one temperament throughout."
+  },
+  "origin": {
+   "zh": "最底下也许是一份不肯将就：料要备齐，日子要挑好，没有把握就先不动。它替这件事挡掉了一些差错，也让头一步迈得格外晚。",
+   "en": "At the very bottom there may be a refusal to make do: materials complete, the right day chosen, and no move without certainty. It has kept some mistakes out, and it also made the first step a very late one."
+  },
+  "disturbance": {
+   "zh": "可能是一条走了很多年的路封了，只好绕。你一路都不痛快，却也看见了两家没进去过的店，心里悄悄记了一笔，嘴上还是说原来的好。",
+   "en": "Perhaps a road you'd taken for years was closed and you had to go round. You grumbled all the way, but you also saw two shops you'd never been into, made a quiet note of them, and went on saying the old way was better."
+  },
+  "gravity": {
+   "zh": "新锅摆在旁边，你点头说不错，做饭时手还是伸向旧的那口。它的脾气你早就摸透了，光是「顺手」这一点，就能把你留住很久。",
+   "en": "The new pan is right there, and you nod and call it good, yet when it's time to cook you reach for the old one. You learned its ways long ago, and being comfortable is enough to keep you for a very long time."
+  },
+  "resources": {
+   "zh": "好东西你也许总留到以后，旧的先将就着用。你在意的是手里有底，手头紧的时候，这样很自然；只是有几样存了很久，还没轮到用。",
+   "en": "You may keep the good things for later and make do with the worn ones. What matters to you is having something to fall back on, which is natural when things are tight; still, a few have waited a long time."
+  },
+  "roots": {
+   "zh": "在亲近的人里，你也许是最不肯换东西的那个：旧沙发，老菜单，每次都走同一条路。别人笑你固执，想找回熟悉的味道时，多半也知道来问你。",
+   "en": "Among those close to you, you may be the one least willing to change anything: the old sofa, the old menu, the same route every time. They laugh at you for it, and probably come to you when they want the familiar taste back."
+  },
+  "joy": {
+   "zh": "喜欢一个人，你能想上很久也不开口；想学的舞，也要等到十拿九稳。慢本来是你的好处，只是有些高兴有它的季节，像画里草地上那些小白花。",
+   "en": "You can like someone for ages without saying so, and the dance you'd love to learn waits until you're nearly certain. Slowness is one of your strengths, though some pleasures have a season, like the small white flowers in the card's meadow."
+  },
+  "daily": {
+   "zh": "同一套流程走了太久，你闭着眼也能做，也就不太上心。有些活儿总拖到最后一刻，原因很简单：不难，也没意思。",
+   "en": "You've followed the same procedure for so long you could do it with your eyes shut, and so you hardly pay attention. Some jobs always wait until the last minute for a simple reason: they're neither hard nor interesting."
+  },
+  "shared": {
+   "zh": "共有的事你习惯先放一放，怎么分，归谁管，都说以后再谈。其实不必等到全想周全，带着半个想法坐下来，两个人也能往前挪一步。",
+   "en": "You tend to set shared matters aside: how to divide things, who looks after what, all of it left for later. You needn't have it fully worked out; sit down with half an idea, and the two of you can still move a step forward."
+  },
+  "horizons": {
+   "zh": "你手里那张地图用了很久，哪里有路，哪里不通，都是从前标上去的。有些地方要亲自去看过，才知道哪条线该改。",
+   "en": "The map you go by has served a long time, and the open roads and dead ends on it were all marked years ago. Some places have to be visited in person before you know which lines need redrawing."
+  },
+  "calling": {
+   "zh": "你也许在一个位置上待得很熟，熟到快忘了当初想去哪里。做熟了是一种底气，也可能让你把「做得久」当成了「想做的」。",
+   "en": "You may know one role so well that you've nearly forgotten where you once meant to go. Knowing the work gives you confidence, and it may also lead you to mistake what you've done for long for what you want to do."
+  },
+  "community": {
+   "zh": "朋友招呼一声，你也许总要想上几天，等想好了，那边人数已经定了。你盼望的来往大概不必这么郑重，先答应下来，去坐一会儿也好。",
+   "en": "When friends ask you along, you may need days to think it over, and by then the numbers are settled. The company you hope for probably doesn't call for such gravity; you could say yes first and just drop in for a while."
+  }
+ }
+}

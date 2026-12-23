@@ -1,0 +1,234 @@
+{
+ "card": "wands_07",
+ "read": 76,
+ "verdict": "画面全部对得上，逆位没有写成画变了，预测、对方口吻和医疗都守住了，没有高严重度问题。主要毛病是母题太集中：正位约十五段都是「有人来质疑、你来应付」，逆位约十段都是「累了、不想再说」；另有几对角色撞意思。",
+ "issues": [
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "隔三差五就有人来问凭什么",
+   "why": "正位约 15 段落在「有人质疑／反对，你解释回应」：message、past、present、future、obstacle、support、conscious、bond、option、factor、cost、mind、disturbance、roots、joy，远超八段上限，连抽几次像同一段话。",
+   "fix": "留六七段，其余换到牌义的别的层面：先占住的有利位置、取舍哪件值得守、竞争里磨出的本事、孤军硬撑。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你多半已经不出声，被点到名才回一句",
+   "why": "逆位约 10 段都是「累了、话变少、不想再解释」：message、past、present、conscious、other、bond、common、conflict、communication、community。",
+   "fix": "留六七段，其余写逆位的另外几层：怀疑这个位置还值不值得、一被质疑就让、让完又后悔、没有人支援。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有时明知对方说得对，你还是多顶了两句",
+   "why": "和 up.hidden「还有一口气：说出去的话不肯收回」是同一个意思（嘴硬、不肯认错），潜意识和阴影遮住位置名分不开；up.conflict「比谁先松口」也靠着它。",
+   "fix": "hidden 留「一口气」，shadow 换成另一面，如享受争赢，或不愿承认自己也想有人来帮。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "那些旁人不看好、两个人照样做下来的事",
+   "why": "和 up.bond「正被旁人评头论足……两个人背靠背站着」同一情形、同一结论：外人不看好，两人一致对外。关系和共同基础分不开。",
+   "fix": "bond 保留外界议论，common 改写两人共有的原则或都认真对待的事，不再借外人反对来说。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们都有点撑累了，也都习惯先说一声「没事」",
+   "why": "和 rev.bond「安静里带着一点倦，表面上谁都不计较」同义，都是两人累了又不说；rev.conflict「一个早就听累了」又接着写累。",
+   "fix": "bond 留「争执变少、带着倦」，common 换成两人共有的别的东西，如都舍不得放下的那件事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "nobody changes their story just to fit in",
+   "why": "change one's story 在英文里是「改口供、前后说法不一」，带撒谎的意思；中文「改口」指改变意见。",
+   "fix": "换成 changes their mind 或 has to pretend to agree。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "要回应的人多，喘气的空当少",
+   "why": "和 up.option「常常为自己说话，隔三差五就有人来问……歇脚的地方得自己找」几乎同义：要应付的人多、休息少，正逆位只差程度。",
+   "fix": "逆位改写守到一半开始动摇、让出一部分之后的状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "或者一种做法，别人提到它就想起你",
+   "why": "和 up.calling「名字和一套做法连在一起」是同一句话的两种说法。",
+   "fix": "gain 改写守住之后得到的别的东西，如做决定的余地、说话的分量。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你对清静又向往又躲着",
+   "why": "搭配不当：「对清静」能接「向往」，接不上「躲着」。",
+   "fix": "把「清静」改成两个动词的宾语，如「你向往清静，又躲着它」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "眼下的声势总有散的时候",
+   "why": "「声势」没有交代是谁的，反对者的还是支持者的都说得通，要读两遍才能接上后半句。",
+   "fix": "点明是哪一种声势，或直接写「一时的热闹」「反对的声音」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "因为认错比站着更费劲",
+   "why": "「站着」只在牌面里有着落，这段没有提画，突然拿来和「认错」比，意思含混；英文 harder work than standing there 同样费解。",
+   "fix": "改成「认错比硬顶更费劲」一类说得通的对比。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一句质疑说得比平时重，也许是一向支持你的人这回没有作声",
+   "why": "写作说明点名不要反复用的「也许是……也许是……」句式，wands_08 逆位同一位置也是这个骨架。",
+   "fix": "只写一种可能，用别的方式留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "坚决的时候是你，听得进劝、肯让一步的时候也是你",
+   "why": "和 rev.whole「守得住的你，守不动的你，还有……的你」同一骨架，正逆位都是把几个「你」并排相加。",
+   "fix": "改掉一段，从一个具体情形写完整的自己。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "It could be exhilarating when you're in the mood, and you'd need to find your own place to rest",
+   "why": "漏译「累的时候」，两个半句用 and 相连，因果和转折都丢了；「较起真来」译成 in the mood 也偏了。",
+   "fix": "补上 when you're tired，并把前半句改成 once you get into the argument 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "answering only if someone names you",
+   "why": "name someone 是「说出某人的名字、指名」，不表示「点名让你说话」。",
+   "fix": "用 calls on you 或 asks you directly。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可能没发觉地势其实对你有利",
+   "why": "「你可能没发觉」的后半句在相邻几张牌的现状里反复出现（common_wands_07 第 3 条）。",
+   "fix": "改成地势有利、先答哪一个可以自己挑。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "到时守不守，仍然由你决定",
+   "why": "三张牌的未来都用「由你决定」收尾（common_wands_07 第 6 条）。",
+   "fix": "改写收尾。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "最早是因为有一样东西你不愿意让",
+   "why": "起源没有余地，又以「后来的……」收尾，和很多牌同一句式。",
+   "fix": "加「大概」「未必」，去掉「后来的」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "这件事起步时就不太稳，位置要靠争",
+   "why": "没有余地，又是「开头没弄好，拖到现在」的老故事。",
+   "fix": "改写成顺势接下、分内与顺手揽的混在一起，并留余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那阵子你像是被围在中间，解释了很多，听进去的人很少",
+   "why": "「那阵子」没有交代，等于替用户编了一段经历。",
+   "fix": "改写成可能的状态。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "像门外随时有人要敲门",
+   "why": "和 wands_09 逆位同一位置「躺下了也留意着门外」撞。",
+   "fix": "去掉敲门，改写成需要一个只归自己、不用说明理由的角落。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不想承认……这种怕很平常",
+   "why": "「不想承认」起头加安抚收尾，是全套阴影的共同骨架。",
+   "fix": "去掉开头和安抚，只写那个情形。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

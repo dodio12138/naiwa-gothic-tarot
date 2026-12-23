@@ -1,0 +1,365 @@
+{
+ "card": "major_16",
+ "issues": [
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "变动可能还会接连来几下，先松的多半是早就在硬撑的那一处。",
+   "why": "家人病重、在等检查结果、自己快撑不住的人，会读成「还有坏事接连来，最先垮的是一直硬撑的那个」。高塔的「未来」最容易吓人。",
+   "zh": "后面也许还有些变动，大小现在说不准。声响过后，或许有一阵特别静，要隔几天，你才分得清哪些得重来，哪些根本没伤着。",
+   "en": "There may be more changes to come, and how large can't be said yet. After the noise there could be a strangely quiet spell, and it might take days to tell what has to be rebuilt from what was never touched.",
+   "resolution": "fixed",
+   "note": "改稿的「还有些变动，大小说不准」等结果的人仍会往坏处想；「没伤着」对刚出事故的人也刺眼。",
+   "final_zh": "往后的日子可能和原先想的不太一样，哪里不一样，现在还说不准。声响过后，或许有一阵特别静，要过些时候，你才分得清哪些得重来，哪些还好好的。",
+   "final_en": "The days ahead may not be quite as you'd pictured, and where they'll differ can't be said yet. After the noise there could be a strangely quiet spell, and it might take a while to tell what has to be rebuilt from what is still sound."
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "你离那座塔还远，手里也还有时间。事情没逼到眼前，可以吃完饭再想，问过人再定",
+   "why": "身体有不对劲却拖着没去看的人、正被伴侣威胁的人、债快到期的人，会读成「还远，不急」。这是没有根据的安慰，可能误事。",
+   "zh": "你修补过不少东西，知道哪里漏、先垫什么、找谁问。画里那道拱门残破了，爬满红藤，也还立着；这些办法，眼下都能拿来用。",
+   "en": "You've mended a good many things, and you know where leaks start, what to prop first, whom to ask. The arch in the card is broken and covered in red vines, and it still stands; all of that know-how can be used now.",
+   "resolution": "fixed",
+   "note": "问题成立；改稿和 obstacle「你太擅长维修了」、present 与 whole 的拱门重了，另写，并落在「早一点用上」。",
+   "final_zh": "经过上一回，你多半已经知道哪里容易漏，出了事先关哪个阀，该打哪个电话。这些都是现成的，碰上难办的事，早一点就能用上。",
+   "final_en": "After the last time, you probably know where things tend to leak, which tap to turn off first and which number to ring. All of that is ready to hand, and when something difficult comes up it can be put to use early."
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "你可能藏着一个不太体面的盼头：希望别人先把这件事弄垮，那样就不用由你来做决定。",
+   "why": "长期陪护、要替病重家人拿主意的人，会读成「你其实盼着他走」。这是他们最怕被人说破的念头，还被叫作「不太体面」。",
+   "zh": "你也许有点怕做那个先开口的人，好像话一说出来，事情就成了你弄坏的。可那道裂缝，在你开口之前就有了。",
+   "en": "You may be a little afraid of being the one who speaks first, as if saying it aloud would make you the one who broke things. But the crack was there before you opened your mouth.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "有几句你听着很重，可也是在这几句里，你觉得听见了没有修饰过的声音。",
+   "why": "被伴侣或家人辱骂的人，会读成「骂你的那些才是真话」。",
+   "zh": "你看到的对方像变了天一样，情绪来得急，说话也比平时冲。有几句你听着很重，那份重是真的；背后到底怎么了，从你这边还看不清。",
+   "en": "The person you see seems to have changed like the weather, quick to flare and sharper than usual. A few remarks land heavily on you, and that weight is real; what lies behind them you can't make out from where you are.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "难办的事，那阵子也许总是先放一放，今天说明天，明天说下周。你大概也知道它还在那儿",
+   "why": "家人因病去世、或自己查得晚的人，会读成「你明知道，还一直拖」。",
+   "zh": "那阵子，有些难办的事也许只能先放一放，眼前已经够忙了。它们没有走远，像楼上有扇窗没关好，风一大就听见响。",
+   "en": "For a time, some difficult things may simply have had to wait, because there was enough to deal with already. They never went far, like an upstairs window left unlatched that rattles whenever the wind gets up.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.origin",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "没人停下来试试稳不稳。最底下放着的，也许是一个大家都当真、却没核实过的前提。",
+   "why": "被欺骗的人、离婚的人会读成「怪你没查清楚、太急」。",
+   "zh": "这件事的最底下，也许放着一个大家都当真的前提。当时看不出有什么不对，后来一层接一层往上加，它才慢慢显出吃力。",
+   "en": "At the very bottom of this there may be an assumption that everyone took to be true. Nothing looked wrong with it at the time; only as one floor after another was added did it begin to show the strain.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.whole",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你建过一些很高的东西，也看着其中几座倒下。前景石阶上那个平静看着的身影也是你",
+   "why": "日子刚塌的人被告知「你平静地看着、脚下很稳」，像没被看见；「你建过、看着几座倒下」又把往事写死了。",
+   "zh": "画里有正在倒的塔，也有站在石阶上看着的身影。慌的那个是你，还能看清一点什么的也是你，两样不必挑一个。",
+   "en": "The card has a tower coming down and a figure watching from the stone steps. The one who's shaken is you, and so is the one who can still make a few things out; you needn't choose between them.",
+   "resolution": "fixed",
+   "note": "改稿可用；画里没说塔正在倒，改成被闪电劈中。",
+   "final_zh": "画里有被闪电劈中的塔，也有站在石阶上看着的身影。慌的那个是你，还能看清一点什么的也是你，两样不必挑一个。",
+   "final_en": "The card has a tower struck by lightning and a figure watching from the stone steps. The one who's shaken is you, and so is the one who can still make a few things out; you needn't choose between them."
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "它想带你去一个不用再装的地方，力气很大",
+   "why": "高塔牌上「有股很大的力，带你去一个不用再装的地方」（take you somewhere you needn't pretend any more），撑不住的人会读成离开。落到「有人听」上。",
+   "zh": "有些话一直顶在嘴边，别人越说「没事」，它顶得越厉害。它要的是有人好好听一次，力气很大，只是不太会挑时候。",
+   "en": "Some words keep pressing at your lips, and the more people say “it's fine,” the harder they press. What they want is for someone to listen properly, once; they're strong, only not very good at choosing the moment.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你近来若说不清为什么累，也许有一部分力气用在了躲上头……算好时间不碰面",
+   "why": "说不清为什么累的人可能该去看看身体，这里替他找了原因；躲着伤害自己的人的人，躲是在保护自己，不该算成浪费。",
+   "zh": "有件事你也许一直绕着走：岔开一句话，把某封信往下压一压。绕路也费力气，留意它每次用掉你多少，不必马上就去碰它。",
+   "en": "There may be something you keep walking around: changing the subject, sliding a certain letter to the bottom of the pile. Detours take strength too. Notice how much this one costs you each time; you needn't go straight at it.",
+   "resolution": "fixed",
+   "note": "改稿「不必马上就去碰它」对拖着不看检查信、催款信的人可能误事；改成可以找人陪着拆。",
+   "final_zh": "有件事你也许一直绕着走：岔开一句话，把某封信往下压一压。绕路也费力气，留意它每次用掉你多少。那封信，也可以找个人陪着一起拆。",
+   "final_en": "There may be something you keep walking around: changing the subject, sliding a certain letter to the bottom of the pile. Detours take strength too, so notice how much this one costs you. That letter could also be opened with someone beside you."
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "真正珍惜的几样，倒被放在了最容易淋雨的地方。",
+   "why": "手头紧、又在硬撑的人会读成「钱是你自己花在面子上的，重要的你没护好」，整段没有一个「也许」。",
+   "zh": "有一部分钱和力气，也许正花在维持门面上，修了又修，东西还是那样。真正珍惜的几样，可以先挪到淋不着雨的地方。",
+   "en": "Some of your money and effort may be going into keeping up a front, mended over and over without getting better. The few things you truly treasure could be moved in out of the rain first.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "塌了的部分，过几天再收拾。",
+   "why": "刚失去亲人、刚离婚的人，「过几天」太快，像在说几天就该好。",
+   "zh": "变动刚过，先别急着重建，挑一件还稳当的事照常做下去：按时吃饭，去上那节课，走每天走的那段路。塌了的部分，先放着就好。",
+   "en": "Don't rush to rebuild straight after the upheaval. Choose one thing that's still steady and keep it going: meals on time, that class you attend, your usual walk. The part that fell can be left as it is for now.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.community",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "还会主动问你一声的那几个，值得多走动。",
+   "why": "没有朋友、没人来问的人，会被「那几个」提醒一个也没有。",
+   "zh": "圈子里可能有过一次大变动，有人离开，有人说了重话。热闹散去以后，若还有谁来问你一声，哪怕只有一个，也值得多走动。",
+   "en": "There may have been a big shake-up in your circle, with some leaving and some speaking harshly. Once the noise dies down, if anyone still asks after you, even one person, they're worth seeing more often.",
+   "resolution": "fixed",
+   "note": "改稿的「若还有谁」仍像在数还剩几个；说法再放平。",
+   "final_zh": "圈子里可能有过一次大变动，有人离开，有人说了重话。热闹散去以后，如果有人来问你一声，哪怕只有一个，哪怕平时不熟，也值得多走动。",
+   "final_en": "There may have been a big shake-up in your circle, with some leaving and some speaking harshly. Once the noise dies down, if someone asks after you, even just one person you hardly know, they're worth seeing more often."
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "可能没留意到的是，有几处裂纹只是被遮住了",
+   "why": "病情刚稳定、在等复查的人会读成「其实没好，只是盖住了」。",
+   "zh": "最大的那阵震动好像过去了，日子表面上照旧，你走路还是放轻了脚步。有几处也许还没补好，像画里那道爬满红藤的残破拱门，等有了力气再看也行。",
+   "en": "The biggest shock seems to have passed and life looks normal, though you still tread lightly. A few places may not be mended yet, like the broken arch under its red vines, and they can be looked at when you have the strength.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "裂缝你大概早就看见了",
+   "why": "刚发现被欺骗的人会读成「你早就知道」。去掉「早就」。",
+   "zh": "裂缝你大概已经看见了，所以想的都是怎么补：这里垫一下，那里先别碰。补的主意一个比一个巧，偶尔也冒出一句更省事的，干脆重砌。",
+   "en": "You've probably seen the crack by now, so your thoughts are all about patching: prop this up, don't touch that yet. Each fix is cleverer than the last, and now and then a simpler idea appears, to build it over again.",
+   "resolution": "fixed",
+   "note": "照改稿的意思，把句首再放松一点。",
+   "final_zh": "你大概已经看见裂缝了，所以想的都是怎么补：这里垫一下，那里先别碰。补的主意一个比一个巧，偶尔也冒出一句更省事的，干脆重砌。",
+   "final_en": "You've probably seen the crack by now, so your thoughts are all about patching: prop this up, don't touch that yet. Each fix is cleverer than the last, and now and then a simpler idea appears, to build it over again."
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "severity": "中",
+   "quote": "事情变得太快，上一个消息还没消化，下一个又到了。你忙着到处救火，抽不出半小时坐下来，弄清究竟是哪一处先出的问题。",
+   "why": "「弄清究竟哪一处先出的问题」会让刚出事故、刚确诊的人去追究自己。改成排不出先后。",
+   "zh": "事情变得太快，上一个消息还没消化，下一个又到了。你忙着到处救火，抽不出半小时坐下来，给手上这些事排个先后。",
+   "en": "Things are changing too fast; one piece of news hasn't sunk in before the next arrives. You're so busy putting out fires that you can't find half an hour to sit down and decide which comes first.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "severity": "中",
+   "quote": "事情既然摊开了，你就不必再费力维持体面。从前要绕着说的话，现在可以直说，旁人也更容易看出该往哪里搭把手。",
+   "why": "「不必再费力维持体面」像说之前在装，也像催刚确诊、刚被裁的人公开；改成想说的时候可以直说。",
+   "zh": "这件事摊开以后，有些客套就可以省了。从前要绕着说的话，想说的时候可以直说，旁人也更容易看出该往哪里搭把手。",
+   "en": "Now that it's out in the open, some of the politeness can be dropped. What you used to talk around can be said plainly whenever you choose, and people can see more easily where to lend a hand.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "both",
+   "severity": "中",
+   "quote": "这条路也许能让你丢掉一些早已名存实亡的东西，空出整块的地方。重来很费事，但这一次的图纸有机会由你自己来画。",
+   "why": "「丢掉名存实亡的东西」对刚离婚、刚被裁的人是说失去的本来就不值；限定成规矩。",
+   "zh": "这条路也许能让你甩开一些早已名存实亡的规矩，腾出整块的地方。重来很费事，但这一次的图纸有机会由你自己来画。",
+   "en": "This path might rid you of rules that existed in name only and leave a whole plot of open ground. Starting over is a lot of work, but this time you could be the one to draw the plans.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.communication",
+   "lang": "both",
+   "severity": "中",
+   "quote": "事情正乱的时候，话要短，一次报一样：现在怎样了，还缺什么，先做哪一步。是谁的错，等烟散了再谈也不迟。",
+   "why": "「是谁的错，等烟散了再谈」预设了有人有错，刚出事故的人最怕这句。",
+   "zh": "事情正乱的时候，话要短，一次报一样：现在怎样了，还缺什么，先做哪一步。为什么会这样，等烟散了再谈也不迟。",
+   "en": "While everything is in disorder, keep it short and report one thing at a time: how it stands, what's needed, which step comes first. Why it happened can wait until the smoke clears.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "severity": "中",
+   "quote": "你可能绷了好一阵了，肩膀抬着，饭也吃得潦草，坐下来也坐不踏实。找个没人的地方跺跺脚、甩甩手，让那股劲有个去处。",
+   "why": "刚出事故、身上带伤的人做不了跺脚甩手；换成人人做得到的。",
+   "zh": "你可能绷了好一阵了，肩膀抬着，饭也吃得潦草，坐下来也坐不踏实。找个没人的地方，对着枕头喊两声，让那股劲有个去处。",
+   "en": "You may have been tense for a while now, shoulders up, meals rushed, unable to sit still. Find a spot to yourself, shout into a pillow once or twice, and give all that tension somewhere to go.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "severity": "中",
+   "quote": "一个你信了很久的说法，可能忽然站不住了。空落归空落，你也因此知道了自己敬重什么：话可以朴素，但要经得起追问。",
+   "why": "「你也因此知道了」替刚受打击的人总结收获，太快；加余地。",
+   "zh": "一个你信了很久的说法，可能忽然站不住了，心里空落很正常。往后你也许会慢慢认出自己敬重什么：话可以朴素，但要经得起追问。",
+   "en": "Something you believed for a long time may suddenly no longer hold, and feeling at a loss is only natural. In time you might come to see what you respect: an idea can be plain, so long as it stands up to questions.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "up.calling",
+   "lang": "both",
+   "severity": "中",
+   "quote": "你对「有出息」的旧定义也许正在瓦解，头衔那部分掉得最快。以前没敢想的几种活法，现在可以认真看一看，哪怕说出来不太响亮。",
+   "why": "「头衔那部分掉得最快」刚被裁的人正疼；去掉幸灾乐祸的味道，也不催他马上看新活法。",
+   "zh": "你对「有出息」的旧定义也许正在松动，单靠一个头衔，好像说不清你是谁了。以前没敢想的几种活法，哪天有心情了可以看一看，哪怕说出来不太响亮。",
+   "en": "Your old definition of success may be coming loose, and a title alone no longer seems enough to say who you are. Ways of living you never let yourself consider can be looked at when you're in the mood, even if they don't sound impressive.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "severity": "中",
+   "quote": "挑出最不牢靠的一小块，这个星期自己动手拆掉它：取消一项名存实亡的约定，或承认一个算错的数。只拆这一块。",
+   "why": "「取消一项约定」刚确诊的人可能想到复诊预约；换成用不着的会员。",
+   "zh": "挑出最不牢靠的一小块，这个星期自己动手拆掉它：退掉一个从没用过的会员，或承认一个算错的数。只拆这一块。",
+   "en": "Choose the one shakiest piece and take it down yourself this week: cancel a membership you never use, or own up to a miscalculation. Just that one piece.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "both",
+   "severity": "高",
+   "quote": "有时你也许会想，当初为什么要爬到这里来。想一想，不等于马上要走；弄清哪一段路是你自己愿意爬的，脚下会踏实些。",
+   "why": "高塔牌上问「当初为什么要爬到这里来」「脚下」，有轻生念头的人会读成站在高处；去掉高处。",
+   "zh": "有时你也许会想，当初为什么一心要做这个。想一想，不等于马上要改；弄清哪一段是你自己愿意走的，哪一段是顺着别人走的，心里会踏实些。",
+   "en": "At times you may wonder why you were once so set on doing this. Wondering doesn't mean changing course at once; knowing which part was your own wish and which was going along with others can leave you feeling steadier.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，写回时通读加改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.disturbance",
+   "ok": true,
+   "note": "有「可能」，说的是头几天只剩响声，没有编具体的事。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "有「可能」，写的是相处习惯，不像具体事件。"
+  },
+  {
+   "at": "up.factor",
+   "ok": true,
+   "note": "只问靠什么撑着，没有偏向拆或留。"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "「一次不忍心」不怪人，和别的牌意思近不碍事。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "比喻略绕但读得懂；说的是被按住的震动，两处都有余地。"
+  },
+  {
+   "at": "up.advice",
+   "ok": true,
+   "note": "放进关系牌阵也顺：先照常吃饭走路。只有末句「过几天」太快，已列入清单（低）。"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "「耳朵竖着」和别的牌重，但给了做得到的办法，不伤人。"
+  },
+  {
+   "at": "up.conscious",
+   "ok": true,
+   "note": "「要实话」是说得出口的愿望，对等结果的人偏硬但不戳人。"
+  },
+  {
+   "at": "rev.cost",
+   "ok": true,
+   "note": "「假期不敢订」有余地，不是责怪。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "算上维持的花费，略偏向改动，但没有替人决定。"
+  },
+  {
+   "at": "rev.future",
+   "ok": true,
+   "note": "「趁早碰一碰动静可能小得多」，对拖着不去看病的人是好的推力。"
+  },
+  {
+   "at": "up.future",
+   "ok": false,
+   "note": "「可能」兜不住：「接连来几下、先松的是硬撑的那一处」仍然吓人，已列入清单（高）。"
+  },
+  {
+   "at": "rev.gravity",
+   "ok": true,
+   "note": "改后写的是停了多久不容易察觉，没有怪人。"
+  },
+  {
+   "at": "up.past",
+   "ok": true,
+   "note": "没有说已经走远，只说留下了多看一眼的习惯。"
+  }
+ ]
+}

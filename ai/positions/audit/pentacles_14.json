@@ -1,0 +1,210 @@
+{
+ "card": "pentacles_14",
+ "read": 76,
+ "verdict": "画面数量、左右、颜色都对，逆位把贪、固执、管不好、施展不开几层都写到了，位置感也清楚。主要毛病是正逆位在阴影、希望与恐惧、身体三个角色上撞了意思，椅子和坐的比方用得过多，逆位离不开算账。",
+ "issues": [
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "所以你总说自己是不得已",
+   "why": "和 rev.shadow「嘴上说是责任重、走不开，里面可能也有一点舍不得权力」是同一件事：享受权位和被人需要，嘴上推给责任。正逆位没有分开。",
+   "fix": "正位换成不肯示弱或羡慕别人清闲之类，权力这一层留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "抓得越牢，越腾不出手来",
+   "why": "和 up.hopes「有了那么多要守的东西，反而再也没有哪天能歇」意思相同，都是守得越多越歇不下来。",
+   "fix": "逆位改写想要更多和怕被人只看中钱，或怕松手后没人听。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "它想要一段什么都不产出的时候",
+   "why": "和 up.body「连休息也像在开会……只缺一点松散」同一个意思，都是休息也像工作，需要闲散。",
+   "fix": "正位写身体的稳和享受，逆位保留机器这一层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你的精力够用",
+   "why": "直接断定读者精力充足，生病或疲惫的人读来不符。",
+   "fix": "去掉这句，只写身体缺的那点松散。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "位置坐稳了，就不太能随便起身",
+   "why": "椅子和坐的比方过密，超过同一意象三次的上限。正位：support（王座靠背）、other（坐得有点高）、cost、body（坐得端正）、persona（你一坐下）、shadow（那把椅子的高度）、disturbance（坐得再稳）、origin（王座前的石阶）；逆位还有 environment（坐得近）、conflict（坐得更直）、whole（同一张椅子）、calling（更大的椅子）、community（主位）。",
+   "fix": "每个方向留三处，其余换掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有人指望着你",
+   "why": "「别人靠你撑着」这一层超过八段：past（非撑住不可）、future（要照看的人跟着多起来）、self（兜底）、hidden（大家都当你有办法）、option、gain（别人遇事想到的第一个人）、cost（要负的责任）、persona（这事有人管了）、gravity、roots（撑起来的屋顶）、shadow（有人仰仗你）、community（朋友常来问你）。",
+   "fix": "留七八段，gravity 或 gain 改写对成果、长远、手艺的看重。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你开口有分量",
+   "why": "和 up.present「你现在说话有分量」同一句话，gain（更大的发言权）、environment（容易说上话）也近。",
+   "fix": "communication 直接从让人把话讲完写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可能还没注意到的是，有人已经在等你先开口",
+   "why": "正逆位的 present 都用「你可能还没留意到……」收尾（rev：你可能还没留意到，这股使不上的劲）。roles.json 写明不必每段都写。另外「可能」只管你有没有注意，「有人在等你」被写成了事实，是在替别人说想法。",
+   "fix": "至少一段去掉这个收尾；保留时把余地放在「有人在等」上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "were made through gritted teeth",
+   "why": "through gritted teeth 多配说话，指压着火气、不情愿，和中文「硬撑着做决定」不同。",
+   "fix": "改成 took all the nerve you had 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "会挣的你、会管的你、心软的你，也这样扣在同一件斗篷上",
+   "why": "「几个你合在一处」的骨架，rev.whole「你的强硬和你想对人好的那份心，本来就坐在同一张椅子上」同样如此，两段都是画面起头、「同一件／同一张」收尾。",
+   "fix": "改一段，从具体情形写起，不再拆成几个你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "缺的是一本说得清的账",
+   "why": "逆位十多段靠算账、数目来写：message（划不划算）、past（账目、数目）、advice（心里的账）、support（会算账）、hidden（数目涨上去）、self（数字好看）、environment（看重数字）、hopes（数目）、factor（你的账上）、mind（盘算）、disturbance（一笔账对不上）、resources、joy（算过一遍）、daily（再看看数字）。",
+   "fix": "留八段以内，其余写固执、控制、守旧、施展不开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "硬话就有了台阶",
+   "why": "「台阶」是给人下的，不是给话的，搭配不当，要读两遍才猜得出意思。",
+   "fix": "改成「话再硬，对方也有台阶可下」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "even hard words leave people somewhere to step",
+   "why": "照中文「台阶」硬译，英文里 somewhere to step 没有「给人留余地」的意思。",
+   "fix": "改成 leave people a way to back down gracefully 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "by the end both are sitting more stiffly than before",
+   "why": "漏译「谁也不肯先退」，冲突的卡点没了。",
+   "fix": "补上 neither willing to back down first。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "got used to that balance, only later, anyone who wanted",
+   "why": "句子连接不通，only later 前后都用逗号，读起来断掉。",
+   "fix": "在 balance 后断句，另起 Later on, anyone who…。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "“What if one day it isn't enough.”",
+   "why": "What if 是问句，用句号收尾是错的；写作说明又不许问句。",
+   "fix": "改成陈述，如 there may come a day when it isn't enough。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "everything there is to buy",
+   "why": "中文「能置办的也许都置办了」指家里该有的都有了，英文成了买下世上能买的一切。",
+   "fix": "改成 everything a home needs 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都看重安稳",
+   "why": "把两个人共有的看法写成既成事实。",
+   "fix": "加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "松开一两处控制，气氛和局面也许都会活一点",
+   "why": "和 13 逆位 future 几乎同句（见 common_pentacles_12 第 6 条）。",
+   "fix": "换掉「松开就会好」的骨架。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这些你都不避讳",
+   "why": "把「说得出口」抄进正文（见 common_pentacles_12 第 4 条），「你要赢，要更多」语气也偏重；up.conscious「你都说得明明白白」同样。",
+   "fix": "正逆位都直接写目标，语气放轻。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

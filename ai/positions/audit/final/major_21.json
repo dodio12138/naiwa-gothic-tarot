@@ -1,0 +1,179 @@
+{
+ "card": "major_21",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "剩下的多半是收尾的小活，做着做着，心里已经松了下来。",
+   "why": "刚办完后事、结束长期陪护的人，会读成「事情了结，你其实松了口气」。",
+   "zh": "先前零零散散学来的、做过的，眼下也许有几样派上了用场，事情正一样样归位。剩下的收尾不用赶，做到哪里算哪里。",
+   "en": "A few of the things you learned and did in bits and pieces may be proving useful now, and matters are settling into place one by one. The finishing touches needn't be rushed; do what you can, and leave the rest for another day.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；英文 do as much as you do 不通，改顺。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Seeing you so well provided for",
+   "why": "well provided for 是「衣食不愁」，中文说的是看着样样齐全；手头紧的人读来刺眼。中文不用改。",
+   "zh": "圆满也有不便的地方：看起来什么都不缺，新的东西就没处放。别人见你样样齐全，有好机会先想到旁人，觉得你多半用不上。",
+   "en": "Completeness has its drawback: nothing seems to be missing, so there's nowhere to put anything new. Everything looks finished from outside, so people offer the next good chance to someone else, assuming you'd have no use for it.",
+   "resolution": "fixed",
+   "note": "成立，英文再理顺一点。"
+  },
+  {
+   "at": "up.self",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "with nothing to stand on and nothing left to prove",
+   "why": "nothing to stand on 会读成无依无靠，和中文「不必踩住什么」意思反了；连着 nothing left 也偏灰。",
+   "zh": "你现在的心境，有点像浮在花环中央，不必踩住什么，也不用再证明什么。「接下来打算做什么」这种话，你想晚一点再听，先把这份「齐了」好好待够。",
+   "en": "Your state of mind is a little like floating at the centre of the wreath, with no need to brace yourself or prove a thing. “So what's next” can wait; you'd like to stay in this fullness as long as you please.",
+   "resolution": "fixed",
+   "note": "成立。中文「悬在」一并换成「浮在」，避开吊着的意思，也合画面。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "各自的长处和毛病都有了安放的位置。现在适合认真聊一聊，下一圈想一起去哪里。",
+   "why": "被伴侣伤害过的人，会读成「他的毛病你已经接受了，接着一起过」；刚分开的人也被默认还要一起走。",
+   "zh": "在你看来，你们已经走完了从生疏到熟悉的一整圈，各自的长处和毛病，彼此都看得见了。现在适合认真聊一聊，各自对往后是怎么想的，不一样也可以说。",
+   "en": "As you see it, you've gone the full round from strangers to people who know each other well, strengths and faults both in plain view. It's a good time to talk about what each of you wants next, including where you differ.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你周围的条件差不多凑齐了，不同来路的人各管一摊",
+   "why": "一个人撑着的人（陪护、独居）被断言身边有人各管一摊。",
+   "zh": "你周围的条件可能正一点点凑齐，像花环外那四枚徽章，各在一角，谁也不挤谁。哪一摊要是有人接得住，就放心交出去，自己专心收尾。",
+   "en": "The conditions around you may be coming together bit by bit, like the four medallions outside the wreath, one to a corner and none crowding another. If there's a part someone else can take, hand it over and concentrate on finishing.",
+   "resolution": "fixed",
+   "note": "成立，中文补「要是」，和英文 If 对上。"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "盼了这么久的完成就在眼前",
+   "why": "没说完成的是什么。长期陪护临终家人的人会读成「你盼着这一天」；有轻生念头的人读英文 The finish you've longed for is right there 也危险。写明是手上的一件东西。",
+   "zh": "手上那件东西只差最后一笔，你反而停住了。你盼着看它做好，也有点舍不得：真做好了，那些每天为它忙碌的日子也就跟着散了。",
+   "en": "The piece you've been making needs one last stroke, and your hand stops. You long to see it done, and you're a little reluctant too: once it is, the days you spent working on it are over as well.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "吃饭、睡觉、活动，眼下配合得不错，像几件乐器合上了拍子。",
+   "why": "生病、睡不好、在陪护的人被断言作息很好。",
+   "zh": "吃饭、睡觉、活动，几样要是能合上拍子，人会省力不少，像几件乐器奏到了一处。忙完一个大段落，也该给身体放个真正的假，哪怕只是睡到自然醒。",
+   "en": "When eating, sleeping and moving find the same beat, like instruments playing together, everything takes less effort. After a big stretch of work your body deserves a real holiday too, even if that's one morning without an alarm.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "几个可以随时敲门的朋友，连起来就是根基",
+   "why": "没有朋友的人被默认有，读来像自己没有根基。",
+   "zh": "对你来说，家不一定只有一处。住惯的房间，常坐的那家店，一个说得上话的人，有其中一两样，就能当根基，走到哪里都接得上。",
+   "en": "For you, home needn't be a single spot. A room you're used to, the café where you always sit, someone you can talk to: one or two of these are ground enough, and you can pick it up anywhere.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你认识的人来自各处，平日互不相干，有些也许是因为你才坐到了一起。",
+   "why": "没有朋友圈子的人被写成聚拢大家的人。",
+   "zh": "你认识的人不论多少，大概来自不同的地方，平日互不相干。你对以后的愿望也是这个样子：桌子够长，谁来都添得下一把椅子。",
+   "en": "The people you know, however many or few, probably come from different places and have little to do with each other. That's how you'd like the future too: a long table with room for another chair.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "事情本身不大，占去的心思却和它不成比例。",
+   "why": "在等检查结果、惦记去世亲人未了心愿的人，被告知「这事不大，你想太多」。",
+   "zh": "有个没收完的尾老挂在你脑子里，做别的事时也会想起来，像出门以后疑心炉子没关。它是大是小先不论，你只是还没等到一个能放心的答复。",
+   "en": "One loose end keeps hanging in your mind and surfaces while you're doing other things, like wondering on the road whether the stove is off. Whether it's large or small, you simply haven't had an answer that lets you rest easy.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "它小得不好意思跟人提，可鞋里的一粒沙也很小",
+   "why": "丧亲的人会把「缺口」读成那个不在了的人，接着听到「小得不好意思提」「一粒沙」。",
+   "zh": "有个缺口在拉着你，做着别的也会分神去想它。你也许不知道怎么跟人提起。鞋里的一粒沙都能改变走路的样子，何况是它。",
+   "en": "A gap keeps pulling at you, and your attention drifts to it while you do other things. You may not know how to bring it up with anyone. Even a grain of sand in a shoe changes the way you walk, and this is more than that.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "可日子早就在里面过着了，饭也吃了许多顿。",
+   "why": "被家人伤害过、住得不像样的人，会读成「别挑了，这也算家」。",
+   "zh": "说到家，你也许总觉得还差一点才算数：差一次长谈，差一间像样的屋子，差某个人点头。哪些是真的缺，哪些可以不等，分开来想，心里会清楚些。",
+   "en": "When it comes to home, you may always feel it's one step short of counting: a long talk not had, a decent room, somebody's approval. Which of these you truly lack and which you needn't wait for may be clearer if you take them separately.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "清单只剩最后两三行，你想把它们一一划掉，让这件事真正合上。你盼的是那以后，一直被它占着的那块心思能空出来。",
+   "why": "和 up.hopes 同类：没说是什么事，长期陪护家人的人会读成盼着那一天。",
+   "zh": "这件活的清单只剩最后两三行，你想把它们一一划掉，好好收工。你盼的是收工以后，一直被它占着的那块心思能空出来。",
+   "en": "Only two or three lines are left on the list for this job, and you want to cross them off and finish up properly. What you're looking forward to is getting back the corner of your mind it has been occupying.",
+   "resolution": "fixed",
+   "note": "写明是手上的活。",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "设想太完整、后来处处像走偏，和「迟迟收不了尾」接得上。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "停在最后一步的共同小事，合牌义，有「也许」。"
+  },
+  {
+   "at": "up.disturbance",
+   "ok": true,
+   "note": "「先歇歇」之后问题还留着，读得懂，不伤人。"
+  }
+ ]
+}

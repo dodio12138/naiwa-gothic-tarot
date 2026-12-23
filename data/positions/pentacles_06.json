@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_06",
+ "up": {
+  "message": {
+   "zh": "东西正往哪边流，值得看一眼：有没有谁替你留过一份，你又顺手帮了谁。往来平不平，多半藏在这些没人记账的小事里。",
+   "en": "It's worth a look at which way things are flowing: whether anyone has saved a share for you, and whom you help without thinking. Whether the exchange is balanced tends to show in small things nobody writes down."
+  },
+  "past": {
+   "zh": "你也许过过一段有来有往的日子，手里宽一点就分出去，缺了也有人补上。没有谁认真记账，真要算起来，大概都觉得自己是占了便宜的那个。",
+   "en": "You may have lived for a while by give and take, sharing when you had extra and being helped when you didn't. Nobody kept proper accounts, and if they had, each would probably have felt they'd come out ahead."
+  },
+  "present": {
+   "zh": "你手里也许有一点匀得出来的东西，一点经验或一句介绍都算，有人正用得着。要是眼下匀不出，轮到你来接别人的好意，也是往来的一半。",
+   "en": "You may have something small to spare, a bit of experience or a word of introduction, that someone could use. If there's nothing to spare just now, being the one who receives kindness is half of the exchange as well."
+  },
+  "future": {
+   "zh": "给出去的可能换个人、换个样子回来：一次帮忙，过些日子也许变成一条消息、一个介绍、一顿饭。到后来，谁先帮的谁，可能已经没有人说得清了。",
+   "en": "What you give may come back by another hand in another form: a favour today might turn into a tip, an introduction or a meal later on. In the end it could be hard for anyone to say who helped whom first."
+  },
+  "obstacle": {
+   "zh": "给得多了，别人就只记得你这里有。来开口的越来越多，轮到谁、给多少，都要你来掂量，天平提久了，手也会酸。",
+   "en": "Give often enough and people remember only that you have something to give. More and more of them come asking, and whose turn it is and how much falls to you to weigh; hold up a pair of scales for long and your arm aches."
+  },
+  "advice": {
+   "zh": "挑一件你做来轻松、别人做来吃力的事，帮到底：改一页简历，修一只水龙头，陪人填完一张表。帮完就走，不提下回。",
+   "en": "Pick one thing that's easy for you and hard for someone else, and see it through: polish a CV, fix a tap, sit with them until a form is done. Then leave it there, with no mention of next time."
+  },
+  "support": {
+   "zh": "愿意分享的人，明明白白的规矩，都是可以依靠的东西。需要的话就照章去申请、去开口，那一份本来就是留给用得着的人的。",
+   "en": "People willing to share and clear rules are both things you can rely on. If you need something, apply or ask in the ordinary way; that share was set aside for whoever could use it."
+  },
+  "hidden": {
+   "zh": "也许你给东西的时候，悄悄在等一点什么：一句谢谢，一个「多亏有你」。这很平常，只是没说出来，你自己可能也没发觉。",
+   "en": "When you give, you may be quietly waiting for something: a thank-you, a “couldn't have done it without you.” That's ordinary enough; it just goes unsaid, and you might not have noticed it yourself."
+  },
+  "conscious": {
+   "zh": "你在意公平，希望自己拿的和给的对得上。眼下你想做成的，是把手里的东西分到用得着的地方，又不让谁难堪。",
+   "en": "Fairness matters to you, and you want what you take to match what you give. Right now you're trying to get what you have to where it's useful without embarrassing anyone."
+  },
+  "self": {
+   "zh": "你喜欢自己帮得上忙的样子，那让你觉得踏实。你也希望别人来找你，不只因为有事要帮，闲着的时候也想得起你。",
+   "en": "You like yourself when you're being useful; it makes you feel settled. You'd also like people to come to you for more than help, and to think of you when they have nothing in particular to ask."
+  },
+  "other": {
+   "zh": "你看到的是一个大方、有分寸的人，帮了忙也不挂在嘴上。在你的印象里，对方待人接物总想做到不偏不倚。",
+   "en": "The person you see is generous and tactful, and doesn't talk about the help they've given. Your impression is of someone who tries to deal evenly with everyone."
+  },
+  "bond": {
+   "zh": "你们之间有来有回，这次你多出一点，下次换过来。账从没认真算过，这样很舒服，只要别一直往同一头斜。",
+   "en": "There's a back and forth between you: you put in a bit more this time, and next time it switches. Nobody keeps strict count, and that's comfortable, so long as it doesn't always tilt the same way."
+  },
+  "environment": {
+   "zh": "周围可能有东西在流动：有人愿意出一份，有人肯教，也有人等着你搭把手。这样的地方好说话，你开口或伸手，都不会显得突兀。",
+   "en": "Things may be moving around you: some people are ready to put in a share, some to teach, and some are waiting for you to lend a hand. In a place like that, neither asking nor offering seems out of place."
+  },
+  "hopes": {
+   "zh": "东西包好了，你可能又拆开看一遍。你想让这份心意正好对上人家的需要，又怕给多了让人不自在，给少了像是敷衍。",
+   "en": "The parcel is wrapped, and you may open it again for one more look. You want your gift to meet exactly what's needed, and you worry that too much might make them uncomfortable and too little might seem careless."
+  },
+  "option": {
+   "zh": "上午有人来找你帮忙，下午说不定就轮到你去敲别人的门。人情来来回回，你也许会渐渐习惯，开口要一样东西时不再脸红。",
+   "en": "Someone may come to you for help in the morning, and by afternoon you might be the one knocking. With favours going back and forth, you could gradually get used to asking for things without blushing."
+  },
+  "factor": {
+   "zh": "值得掂量的是往来的比例：各方出多少、得多少，大致配不配得上。画里那架天平左右持平，秤盘还空着，正好拿来放你的条件。",
+   "en": "What deserves weighing is proportion: how much each side puts in and gets, and whether the two roughly match. The balance in the card hangs level with empty pans, ready for you to set your own terms on."
+  },
+  "gain": {
+   "zh": "你多出来的那一份，可能刚好是别人缺的；你缺的时候，也许同样有人递过来。一来一往久了，心里有数的就不只是账，还有人。",
+   "en": "What you have to spare could be just what someone else is missing, and when you're short, someone may pass you something too. After enough of that, you might find you're counting on people as well as keeping count."
+  },
+  "cost": {
+   "zh": "你得拿出真东西来：时间、钱，或一部分注意力，而且未必有回音。帮人帮惯了，以后想说「这次不行」，可能要多费一番口舌。",
+   "en": "You'd have to hand over something real: time, money, a share of your attention, and there may be no reply. Once people are used to your help, saying “not this time” could take some explaining."
+  },
+  "common": {
+   "zh": "你们也许有一处很像：有好东西会想到留一份。比如水果分成两袋，看到有用的消息顺手转一遍，谁也没把它当成大事。",
+   "en": "You may be alike in one way: when something good turns up, you think of saving a share. Fruit goes into two bags, say, or useful news gets passed along, and neither of you makes much of it."
+  },
+  "conflict": {
+   "zh": "谁出得多，怎么才算公平，两个人的算法不一样：按数目算是一种，按各人的余力算又是一种。没先说清用的是哪一种，争的就不是同一件事。",
+   "en": "Who puts in more, and what counts as fair, comes out differently depending on how you reckon it: by the amount, or by what each can spare. Until you've said which one you're using, you aren't arguing about the same thing."
+  },
+  "communication": {
+   "zh": "想帮忙，先问一句要不要、要哪种，再动手。轮到自己有需要，就直说数量和期限，让人答应得明白，拒绝得也轻松。",
+   "en": "Before helping, ask whether it's wanted and what kind. When you're the one in need, state the amount and the deadline, so that people can say yes clearly or say no without awkwardness."
+  },
+  "body": {
+   "zh": "作息也讲究收支相抵，白天给出去的力气，晚上要收得回来。一次拉伸、一顿慢慢吃的饭、一段没人找你的时间，都算进账。",
+   "en": "Your days need a balanced ledger as well: the strength you give out by day has to come back by night. A good stretch, an unhurried meal, an hour when nobody needs you all count as income."
+  },
+  "mind": {
+   "zh": "你脑子里常在盘点：手上还能匀出多少，谁可能正缺，怎么送过去才顺手。想得周全，有时一件小事也要来回掂上好几遍。",
+   "en": "Your mind is often taking stock: how much you can still spare, who might be short, how best to get it to them. It makes you thorough, and sometimes one small matter gets weighed again and again."
+  },
+  "spirit": {
+   "zh": "你喜欢看东西去到用得上的地方：一件自己穿不着的外套，一句恰好派上用场的经验。没人知道是你给的，那份高兴也不会少。",
+   "en": "You like to see things reach a place where they're of use: a coat you no longer wear, a bit of experience that comes in handy. If nobody knows it came from you, the gladness is no smaller."
+  },
+  "persona": {
+   "zh": "正事开头之前，你会先数一遍人：谁没带伞，谁还没吃。轮到数自己那一份，你常常数漏了。",
+   "en": "Before getting down to business you count heads: who has no umbrella, who hasn't eaten. When it comes to counting your own share, you often miss one."
+  },
+  "shadow": {
+   "zh": "送出去的你样样记得，收进来的，你也许总说「那不算」。好像一承认，手里的天平就要往下沉一点。",
+   "en": "You remember everything you've given, and as for what you've received, you may always say that it doesn't count. It's as though admitting it would make the scales in your hand dip a little."
+  },
+  "whole": {
+   "zh": "你给人东西时的手势，多半是从别人给你的时候学来的。收过的好意变成了你的大方，哪一份原先是谁的，早就分不开了。",
+   "en": "The way you hand things to people was probably learned from being handed things. Kindness you once received has turned into your generosity, and no one could say now which part was whose."
+  },
+  "origin": {
+   "zh": "起步的时候，大概有人愿意拿出一份，也有人正好用得上。往来要是到现在还稳，靠的多半也是这一点：有就一起用。",
+   "en": "At the start there was probably someone willing to put in a share, and someone who could use it. If the exchange is still steady now, it likely rests on the same thing: whatever there is gets used together."
+  },
+  "disturbance": {
+   "zh": "可能是有人递来一份帮助，你一时不知道该怎么接。平时都是你往外给，手心忽然要朝上，连那声谢谢都说得有点生。",
+   "en": "Perhaps someone offered you help, and for a moment you didn't know how to take it. You're usually the one giving; with your palm suddenly facing up, even your thank you came out a little stiff."
+  },
+  "gravity": {
+   "zh": "手里一有多的，你就开始想可以给谁。东西在自己这里放久了，反而不踏实；分出去，看它在别处派上用场，你才坐得住。",
+   "en": "As soon as you have something to spare, you start thinking who could use it. Kept too long, it makes you restless; once it's shared out and doing some good elsewhere, you can sit still."
+  },
+  "resources": {
+   "zh": "手头宽也好，紧也好，你看重的是东西流到哪里去。用在人身上的一份，常常比买给自己的更让你觉得值，只是这些人里，也该算上你自己。",
+   "en": "Whether you have plenty or very little, what you care about is where it goes. A share spent on other people often seems to you better used than one spent on yourself, though you count as one of those people too."
+  },
+  "roots": {
+   "zh": "让你安心的家，是谁缺了什么都可以开口的地方。钥匙多配一把，汤多煮一碗，来的人不用先想好拿什么来换。",
+   "en": "The home that puts you at ease is one where anybody can say what they're missing. There's a spare key and an extra bowl of soup, and no one has to think up something to trade for it."
+  },
+  "joy": {
+   "zh": "你的快乐有一半在分享上：做了点心要分，发现好歌要传，玩游戏也爱带新手。有人接住了你的兴头，你就更来劲。",
+   "en": "Half your fun is in sharing: baking to give away, passing on a good song, showing beginners the ropes in a game. When someone catches your enthusiasm, you have twice as much of it."
+  },
+  "daily": {
+   "zh": "日常里常有互相搭把手的时候：你替人收个包裹，别人帮你留个座。谁也不当回事，可一天过得顺不顺，多半就差在这一来一回上。",
+   "en": "Ordinary days often hold small trades: you take in a parcel for someone, someone saves you a seat. Nobody makes much of it, yet whether a day runs smoothly often comes down to this back and forth."
+  },
+  "shared": {
+   "zh": "接过别人的东西时，你也许还有点不自在，总想马上还回去。给和收都做过几回，才慢慢体会到，好好收下，对给的人也是一份回礼。",
+   "en": "Taking something from another person may still make you uneasy, as if you had to repay it at once. After giving and receiving a few times, you begin to see that accepting it well is a gift in return."
+  },
+  "horizons": {
+   "zh": "你相信知识是越分越多的。想弄懂一件事，可以找个肯教的人，再把刚学会的讲给后来的人听，讲一遍常比读三遍明白。",
+   "en": "You believe knowledge grows when it's divided. To understand something, you can find a person willing to teach, then explain it to whoever comes next; telling it once often beats reading it three times."
+  },
+  "calling": {
+   "zh": "你想做的事要有进有出：自己挣得到，别人也受益。只顾一头的活，你做着不安心；能让两边都点头的那种，你才想一直做下去。",
+   "en": "The work you want has to flow both ways: you earn from it and others gain by it. Jobs that serve only one side leave you uneasy, and the kind you'd stay with is the kind both sides nod at."
+  },
+  "community": {
+   "zh": "你适合那种互相照应的圈子：有人出场地，有人出手艺，有人只带一张嘴来也欢迎。这回从谁那里得了一点，下回也许就递给了另一个人。",
+   "en": "You suit a circle where people look after each other: one brings the space, another a skill, and someone with only an appetite is welcome too. What you receive from one person may be passed on to somebody else next time."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些好意会让你心里一沉，有些东西刚给出去你就后悔。不舒服的地方，多半就是条件没说清的地方。",
+   "en": "Some kindnesses make your heart sink a little, and some things you regret the moment you've given them. Where it feels uncomfortable is usually where the terms were left unsaid."
+  },
+  "past": {
+   "zh": "那时的往来也许常常是斜的，一头总在给，一头总在拿。待在哪一头大概都不太舒服，给的攒着委屈，拿的矮着半截，只是这话没有人先说。",
+   "en": "Back then the exchange may often have run lopsided, one side always giving and the other always taking. Neither end was probably comfortable, with hurt piling up on one and a sense of owing on the other, and nobody said so first."
+  },
+  "present": {
+   "zh": "眼下的往来有点斜：给出去的多，收回来的少，或者手里的好处附着一串条件。两种都让人不太自在，想提一提，又怕显得小气。",
+   "en": "Things are tilted just now: more going out than coming back, or a benefit that arrived with a string of conditions. Either way it sits uneasily, and you'd like to bring it up without sounding petty."
+  },
+  "future": {
+   "zh": "这样一直斜下去，给的人可能渐渐没了力气，拿的人也未必自在。若是有谁先把条件说开，往来也许还能重新调平。",
+   "en": "If it keeps leaning this way, the one giving may gradually run out of strength, and the one taking might not be at ease either. Should someone put the terms on the table first, it could still be levelled."
+  },
+  "obstacle": {
+   "zh": "你很难开口说「不」，于是别人的请求一件件排进来，自己的事挤到了角落。你答应得越快，旁人就越容易以为你还有富余。",
+   "en": "“No” is hard for you to say, so other people's requests keep joining the queue and your own affairs get pushed into a corner. The faster you agree, the easier it is to assume you have plenty left."
+  },
+  "advice": {
+   "zh": "下次答应帮忙之前，先看一眼自己的日程和余额，只给拿得出的那一份。给少一点也行，把数说清楚就好。",
+   "en": "Before you next agree to help, glance at your calendar and your balance, and give only what you can spare. A smaller amount is fine, as long as you say plainly how much it is."
+  },
+  "support": {
+   "zh": "谁帮过你，你帮过谁，心里大概都记着。真到需要的时候，里头也许有几位，是可以理直气壮去开口的。",
+   "en": "You probably remember who has helped you and whom you've helped. When you do need something, there may be a few on that list you can ask without feeling you're imposing."
+  },
+  "hidden": {
+   "zh": "这份往来，也许从一开始就没说清是什么：你当成借，对方可能当成送；你当成帮一次，那边可能记成了惯例。歪的地方，兴许就歪在这个没讲明的词上。",
+   "en": "It may never have been said what this exchange was. You thought of it as a loan, they might have taken it as a gift; you meant a single favour, and it could have been noted as the usual arrangement. The tilt may come from that one unspoken word."
+  },
+  "conscious": {
+   "zh": "你心里清楚这样的来往不对等，也想把它理顺。你要的并不过分：借出去的有个归期，做了的事有人认。",
+   "en": "You know perfectly well this exchange isn't even, and you want to straighten it out. You aren't asking for much: a return date for what you lent, and credit for what you did."
+  },
+  "self": {
+   "zh": "你有点累了，像一直站在高处往外洒，没人问过你还剩多少。你也想当一回伸手接的人，接完了，不用马上想着怎么还。",
+   "en": "You're a bit tired, as if you'd been standing up high scattering what you have while no one asked how much was left. You'd like to be the one with open hands for once, and not have to think at once about paying it back."
+  },
+  "other": {
+   "zh": "在你眼里，对方给的东西总连着一根线，帮了忙，就要你听一点话。这根线未必次次都看得见，你还是会先掂量一下，再决定接不接。",
+   "en": "In your eyes, whatever this person gives has a string tied to it: they help, and you're expected to listen a little. The string isn't always in plain sight, but you still stop to think before deciding whether to accept."
+  },
+  "bond": {
+   "zh": "像隔着几级石阶说话：上面的总在安排、总在掏，下面的总在接、总在道谢。站久了，两个位置都累，话也越说越客气。",
+   "en": "It's as if you two talk from different steps of a stairway: the upper one forever arranging and paying, the lower forever receiving and thanking. Both spots get tiring after a while, and the talk grows more and more polite."
+  },
+  "environment": {
+   "zh": "机会和帮助看得见，却像画里悬在头顶的六枚星币，隔着一段距离。要拿到手，常常得先表态、先欠下人情，你因此处处小心。",
+   "en": "Help and openings are in sight, yet like the six pentacles overhead in the card, they hang some way off. Getting them often means taking sides or owing a favour first, so you tread carefully."
+  },
+  "hopes": {
+   "zh": "「不用还」三个字，你听了先松一口气，接着就开始找后面的小字。你一直想要没有条件的好，真递到面前，又总觉得哪里不对。",
+   "en": "“No need to pay it back.” You hear that, breathe out, and start looking for the small print. You've long wanted kindness without conditions, and when it's actually offered, something about it feels suspicious."
+  },
+  "option": {
+   "zh": "收下一样东西之前，你可能会先想想对方要什么。往来里总带着点掂量，条件能不能坐下来重谈，也许决定了你待得舒不舒服。",
+   "en": "Before accepting anything, you may first wonder what's wanted in return. There could be a bit of calculation in every exchange, and how comfortable you are might depend on whether the terms can be talked over again."
+  },
+  "factor": {
+   "zh": "有些条件没写在纸上：谁说了算，帮过的忙拿什么还，中途退出要不要紧。隐在后面的那部分，也算在价钱里。",
+   "en": "Some terms never make it onto paper: who has the final say, how a favour is to be repaid, what happens if you leave partway. The part that stays hidden belongs in the price too."
+  },
+  "gain": {
+   "zh": "往来不平，倒可能逼你把规矩立起来：给多少，到哪里为止，什么不给。走这条路，你也许会练出一种不伤和气的拒绝。",
+   "en": "An uneven exchange could push you to set some rules: how much you give, where it stops, what isn't on offer. On this path you might develop a way of refusing that leaves no hard feelings."
+  },
+  "cost": {
+   "zh": "你可能要付出一部分说话的分量。拿了人家的，意见就得咽下半句；给得太多，又会忍不住盯着别人怎么用。",
+   "en": "It may cost you some of the weight your words carry. Having taken something, you swallow half your opinion; having given too much, you can't help watching how it gets used."
+  },
+  "common": {
+   "zh": "你们之间好像都习惯说「不用客气」，不舒服也很少当场提。没摊开的账就这么放着，成了两个人共有的一件东西。",
+   "en": "Between you, it seems to be a habit to say “don't mention it” and seldom bring up discomfort at the time. The tally nobody mentions just sits there, and has become something the two of you own together."
+  },
+  "conflict": {
+   "zh": "「都是为你好」碰上「又没让你这么做」，话就僵在那里。一边觉得心意被浪费，一边觉得处处被管着，谁也退不下来。",
+   "en": "“It's for your own good” runs into “nobody asked you to,” and the talk freezes there. One side feels their care was wasted, the other feels managed at every turn, and neither can back down."
+  },
+  "communication": {
+   "zh": "有条件就说在前面，别等到事后才拿出来。听到「随便给点就行」，也追问一句具体多少，含糊的话往后最容易变成埋怨。",
+   "en": "If there are conditions, say so at the start and not afterwards. When you hear “whatever you like is fine,” ask for an actual figure; vague words are the ones that most easily turn into grudges."
+  },
+  "body": {
+   "zh": "你的力气总是先借给别人用，还回来时已经是深夜，还缺了一角。答应的时候不觉得累，等事情都办完了，累才一下子到齐。",
+   "en": "Your strength keeps going out on loan and comes back late at night with a corner missing. You don't feel tired when you say yes; it's only after everything is done that all the tiredness turns up at once."
+  },
+  "mind": {
+   "zh": "你在脑子里翻旧账，那次是谁付的，这次又是谁先开口。数目记得很清，可越算越不痛快，翻到后来，连原本高兴的几次也变了味。",
+   "en": "You keep leafing through old accounts: who paid that time, who asked first this time. You remember every figure, yet the sums only make you unhappier, until even the times you enjoyed begin to taste different."
+  },
+  "spirit": {
+   "zh": "你愿意相信好意是干净的，可见过的好意里，总有几样带着条件。也因为这样，什么都不图的小事格外打动你：替后面的人扶一下门，捡起别人掉的手套。",
+   "en": "You'd like to believe kindness is clean, though some of what you've seen came with conditions. That's why small acts that want nothing move you so much: a door held for the next person, a dropped glove picked up."
+  },
+  "persona": {
+   "zh": "请客你要抢着付，收礼你要当场回，连一杯水都想着下回还。这样来往很清爽，只是别人想对你好一点，常常找不到缝。",
+   "en": "You fight for the bill, return a present on the spot, and make a note to repay a glass of water. It keeps things tidy, but anyone hoping to do you a kindness has trouble finding a way in."
+  },
+  "shadow": {
+   "zh": "别人没照你的意思做，你心里可能会冒出一句「亏得当初还帮过」。这话你多半没说出口，只是语气淡了下来。",
+   "en": "When someone does things their own way, a thought may surface: “and after all that help.” You probably don't say it aloud; your voice just turns a little cooler."
+  },
+  "whole": {
+   "zh": "你也许送过很重的礼，也为几块零钱生过半天气。钱在你手里有时是心意，有时是底线，明白了这一点，那半天的气就不难懂了。",
+   "en": "You may have given lavish presents and also sulked half a day over small change. Money is sometimes affection to you and sometimes a line not to be crossed. See that, and the sulk makes sense."
+  },
+  "origin": {
+   "zh": "这件事的底子里，也许有一高一低：一边手里有东西，一边正等着用。位置是那时站下的，隔了这么久，两边的处境可能都不同了。",
+   "en": "At the bottom of this there may be a higher step and a lower one: one side had something, the other was waiting for it. Those places were taken back then, and by now both sides' circumstances may have changed."
+  },
+  "disturbance": {
+   "zh": "可能是一句「你欠的」，说的人像在开玩笑。你跟着笑了笑，过后却把来往一笔笔想了一遍，请过的饭、帮过的忙，好像都有了价钱。",
+   "en": "Perhaps it was the words “you owe me,” said as if in fun. You laughed along, then later went back through it all item by item, and every meal and every favour seemed to have acquired a price."
+  },
+  "gravity": {
+   "zh": "拉着你走的，也许是觉得自己欠着什么。事情还没问清楚，你已经先答应下来，心里想的是把这份人情早点还上。",
+   "en": "What pulls you may be a sense that you owe something. Before you've asked what's involved, you've already said yes, hoping to return the favour as soon as you can."
+  },
+  "resources": {
+   "zh": "有些好处是连着线的：钱借给了你，话也跟着多起来；东西送了你，用在哪里还要过问。拿在手里，你总觉得线的那一头有人牵着。",
+   "en": "Some benefits come with a string attached: the loan arrives with opinions, the gift with questions about how you've used it. Holding it, you keep feeling that someone has the other end."
+  },
+  "roots": {
+   "zh": "在让人安心的地方，受了照顾，不必时时记着要听话。要是一份好意总连着「你该怎么做」，屋子再暖，也许还是会坐得有点直。",
+   "en": "In a place that puts you at ease, being cared for doesn't mean remembering to obey. If kindness always comes with “here's what you should do,” you may still sit a little stiffly, however warm the room."
+  },
+  "joy": {
+   "zh": "做来送人的东西越来越多，做给自己的越来越少。喜欢的事一变成人情，味道就淡了；留一件只为自己高兴的，谁也不送。",
+   "en": "You make more and more things to give away and fewer for yourself. A pleasure loses its flavour once it becomes a favour, so keep one that's purely for your own delight and give it to nobody."
+  },
+  "daily": {
+   "zh": "顺手帮过一回的事，后来回回都来找你，好像本来就写着你的名字。哪些是帮忙，哪些已经默认归你，值得拿笔划一划。",
+   "en": "Something you did once as a favour now comes to you every time, as if it had had your name on it all along. It's worth taking a pen and marking which things are favours and which have quietly become yours."
+  },
+  "shared": {
+   "zh": "共有的东西里，出得多的那个往往也做主，另一个就渐渐不说话了。想要亲近一点，得把决定权也分一分。",
+   "en": "In what you hold together, whoever puts in more often gets to decide, and the other slowly stops speaking up. To be closer, the deciding has to be shared out as well."
+  },
+  "horizons": {
+   "zh": "肯教你的人，有时也在话里带着条件：学了这个，就得信那一套。学问可以收下，信不信留给自己决定，也不必句句照搬。",
+   "en": "Those willing to teach sometimes attach a condition: learn this, and you must believe all of that. You can accept the knowledge and decide for yourself about the belief, without copying every word."
+  },
+  "calling": {
+   "zh": "你的本事可能帮着别人成了事，名字却不常被提起。你想要的也许不只是多一点报酬，还有让人知道，这件事是谁做成的。",
+   "en": "Your skills may have helped others get things done, but your name doesn't come up much. You may want more than better pay; you'd like it known who actually did the work."
+  },
+  "community": {
+   "zh": "你可能很想为这群人做点什么，只是手头也不宽，或者提了几次，得到的都是「不用」。好意卡在半路，聚在一起时，你就有些插不上手。",
+   "en": "You may badly want to do something for this group, but you have little to spare, or each offer has met with “no need.” With your goodwill stuck halfway, you're not sure where to put your hands when everyone gathers."
+  }
+ }
+}

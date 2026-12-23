@@ -1,0 +1,140 @@
+{
+ "card": "cups_07",
+ "issues": [
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的钱和时间，被许多个「也许用得上」分成了小份。",
+   "why": "欠债、手头紧的人读到会像在说「钱是你自己乱花掉的」，而且是当成事实说的。",
+   "zh": "钱和时间不管有多少，也许都被几个「说不定用得上」分走了一点。里头哪样是真喜欢，哪样只是看着好看，分开来看，轻重就出来了。",
+   "en": "However much or little money and time you have, a few “might come in handy”s may each have taken a slice. Separate what you really love from what merely looks nice, and you can see what matters more.",
+   "resolution": "fixed",
+   "note": "成立。改稿英文「…”s may each」读不顺，中文叠了三个「看」，理顺了。"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你心里有一个理想的家，灯光、窗户、厨房都想好了。",
+   "why": "「家」这一格是猜测，这里写成了事实；没有稳定住处的人读着会刺。",
+   "zh": "你心里也许有一个理想的家，灯光、窗户、厨房都想好了。现在住的地方未必比得上，不过可能已有几样顺手的，比如摸黑也找得到的开关。",
+   "en": "You may carry an ideal home in your head, with the lighting, windows and kitchen all worked out. Where you live now may not measure up, though a few things there might already suit you, like a switch you can find in the dark.",
+   "resolution": "fixed",
+   "note": "成立。改稿首句和 cups_12 逆位 roots 整句相同，换了开头。"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "the next day is sluggish and you walk as if on cloud",
+   "why": "英文 walking on a cloud 是「高兴得飘飘然」，和中文「懒懒的、脚下发虚」意思相反。",
+   "zh": "夜里念头最多，你常常越想越精神，第二天就懒懒的，脚底像踩着云。手里要摸到点实在的东西，洗把菜，搬盆花，人才落回地上。",
+   "en": "Ideas crowd in at night and wake you up the more you follow them, so the next day is sluggish and the floor feels far away. It takes something solid in your hands, wet vegetables or a flowerpot, to bring you back down to it.",
+   "resolution": "fixed",
+   "note": "成立，只有英文有问题；顺手把前半句理顺。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "如今回头看，路少走了几条，日子并没有因此变窄。",
+   "why": "因为生病、丧亲、没钱才被迫放弃的人，会读成「你失去的那些不算什么」；这里替人下了结论。",
+   "zh": "你在好几个想法之间绕了很久，后来放掉了大半。当时难免可惜，有几样也许现在想起来还是可惜，只是心里不用再同时装着那么多条路了。",
+   "en": "You went round and round among several ideas and eventually let most of them go. It seemed a pity then, and with a few it may still seem so, but you no longer have to keep that many roads in mind at once.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "比如也会迟到，也会嘴硬。你觉得这样反而更好相处。",
+   "why": "刚被欺骗或被伴侣伤害过的人抽到，会读成「看清了他死不认错，你反而觉得更好相处」；英文 refusing to admit a mistake 更重。",
+   "zh": "在你看来，对方没有从前那么神秘了，寻常的地方露了出来，比如也会迟到，也会忘事。少了那层光，喜不喜欢、合不合得来，你反而看得清楚些。",
+   "en": "This person seems less mysterious to you than before, and ordinary traits show through, such as running late or forgetting things. Without the glow, you can see more plainly whether you like them and whether you get along.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "在这样的光线里还愿意靠近，亲密才有了底。",
+   "why": "被伴侣伤害过的人会读成「看清了他的毛病还肯靠近，才算真亲密」，像在劝人留下。",
+   "zh": "滤镜摘下来以后，你们看见了彼此真实的习惯，有可爱的，也有让人头疼的。在这样的光线里，想靠近多少，可以重新量一量，量出来的才作数。",
+   "en": "With the filter off, you've seen each other's real habits, some endearing and some exasperating. In that light you can measure afresh how close you want to be, and that measure is the one that counts.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "这股拉力不讨喜，不过多亏有它，你没有一直飘着。",
+   "why": "被账单追着的人读到「多亏有账单」会很不是滋味。",
+   "zh": "把你往回拽的是脚底下的事：账单，约定，到期该交的东西。这股拉力不讨喜，有时还很沉，好在它们都有名有姓，可以一件一件地看。",
+   "en": "What tugs you back is what's under your feet: bills, promises, things that are due. It isn't a pull anyone enjoys, and at times it's heavy, though each item at least has a name and can be looked at one by one.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "从前嫌扫兴的这一步，如今反倒让你安心。",
+   "why": "欠债的人算账并不会安心，这里说成了事实。",
+   "zh": "你开始认真算了：这件事要花多少钱，占掉几个周末，得请谁帮忙。算出来的数未必好看，可比起一直悬着，写在纸上也许好应付一点。",
+   "en": "You've begun to do the sums: what it would cost, how many weekends it would take, whose help you'd need. The figures may not be pretty, but on paper they might be easier to deal with than left hanging.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "少排一场可有可无的约，晚上早点关灯，人会清爽很多。",
+   "why": "长期生病或陪护的人，早睡并不会就清爽；中文是打包票的口气，英文是 you'd，两边也不一致。",
+   "zh": "你开始听得见身体的实话：困了就是困了，不想出门就是不想出门。少排一场可有可无的约，晚上早点关灯，也许能替自己省下一点力气。",
+   "en": "You're beginning to hear your body speak plainly: tired means tired, and not wanting to go out means just that. Skipping one optional engagement and turning the lights off early might save you a little strength.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "和 cups_05 逆位思路近，但这段写的是「从幻想里回神」，有「也许」，不用改。"
+  },
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "「聊过许多以后」是泛指的相处，不算具体往事。"
+  },
+  {
+   "at": "rev.other",
+   "ok": false,
+   "note": "「嘴硬……反而更好相处」对被欺骗、被伤害过的人不行，已给改稿。"
+  },
+  {
+   "at": "up.environment",
+   "ok": true,
+   "note": "信息太多是这张牌的本义，和别的牌同类也不碍事。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "「也许还没注意到」是牌义本身，留着合理。"
+  }
+ ]
+}

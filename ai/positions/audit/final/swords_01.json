@@ -1,0 +1,145 @@
+{
+ "card": "swords_01",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "开窗换换气，走到高处看看远处",
+   "why": "「开窗」「走到高处」连在一起，对有轻生念头的人是危险的画面。换成下楼、开阔处。",
+   "zh": "你脑子清醒的时候，身体也跟着轻快，早晨那一两个钟头尤其好用。洗把脸，下楼到开阔一点的地方走走，也许比再来一杯咖啡提神。",
+   "en": "When your head is clear your body feels lighter too, and the first hour or two of the morning is especially good. Washing your face and taking a walk somewhere open might refresh you more than another coffee.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "它可能正在替你挑证据，专挑能证明别人不对的那些。",
+   "why": "被欺骗、被伤害的人本来就常怀疑自己，这句会读成「是你在找茬」。保留火气，去掉「专挑」的指控。",
+   "zh": "你想就事论事，底下也许还压着一点没说出来的火气。它未必没有来由，只是有它在场，刺眼的那几条会先跳出来，别的要晚一点才看得见。",
+   "en": "You mean to stick to the facts, and there may be some unspoken anger underneath. It could well have its reasons, but while it's in the room the glaring points jump out first, and the others take longer to see.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.other",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "已经分不清哪个字是原话，哪个字是自己添的",
+   "why": "对方的话带刺又前后对不上，最后却落到「是你自己添的」：被骗、被操控的人会更不敢信自己听见的。",
+   "zh": "在你听来，对方的话带着刺，有时前后也对不上。你会把其中一句反复想上好几遍，想弄清那是一时说重了，还是真有这个意思，想到后来也没个准。",
+   "en": "To you, this person's words have an edge, and they don't always add up. You turn one sentence over many times, trying to work out whether it came out too strong or was truly meant, and you still can't be sure.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "手里的地图也许画得不太一样，你们却都以为拿的是同一张。",
+   "why": "和 rev.conflict（手里的消息不一样多，各按各的来，做到一半才对不上）几乎同义，读起来也不像「共有的东西」。",
+   "zh": "你们可能都爱把一句话拆开来想，一个「嗯」字也能琢磨出好几种意思。累是累，知道彼此都有这个毛病，有些猜测倒可以拿出来当笑话讲。",
+   "en": "You may both be the kind to take a sentence apart, finding several meanings in a one-word reply. It's tiring, but once you know you share the habit, some of the guesses can be brought out and laughed about.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "一句平常的提醒也会听着像责备",
+   "why": "在家里常被骂的人会读成「人家只是提醒，是你听成了责备」。",
+   "zh": "越是亲近的地方，说话越容易省掉客气，短短几个字也能让人一晚上不痛快。你想要的是那样一张桌子：说错了话的人肯认，饭也还能一起吃。",
+   "en": "The closer the place, the easier it is to skip the courtesies, and a few short words can spoil a whole evening. What you want is a table where someone who says the wrong thing owns up to it, and dinner can still go on.",
+   "resolution": "fixed",
+   "note": "成立；中文改顺"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "q": 2,
+   "severity": "低",
+   "quote": "and cut later",
+   "why": "紧跟在 messy and ugly 后面，cut 单独出现有自伤的读法；说的是修改，用 trim。",
+   "zh": "创作时你挑剔得太早，句子才写了半行，已经在心里改了三遍。先让它乱着、丑着，玩够了再回头改，乐趣也许就回来了。",
+   "en": "You get critical too early when you make things: half a line written, and you've revised it three times in your head. Let the draft be messy and ugly, play until you've had enough, and trim it later; the fun may come back.",
+   "resolution": "fixed",
+   "note": "成立；中文「动剪刀」同样改成「回头改」"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "问起以后，你也许一口气能讲出好几个版本",
+   "why": "「问起以后」会先读成「问过之后」，不知道在问什么；英文是 Asked about the future。",
+   "zh": "有人问起你往后的打算，你也许一口气能讲出好几个版本，每讲一次都不太一样。留意听的人记住的是哪一个，那里可能有点头绪。",
+   "en": "Asked about the future, you may give several versions in one breath, different each time. Notice which one your listeners remember; there could be a clue in it.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.other",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "你看到的对方很直接，想到什么就说什么，道理也讲得清楚。这让你觉得可靠，有时也觉得有点凉，像站在高处吹风。",
+   "why": "和 up.body 同类：站在高处吹风的画面，对有轻生念头的人不好",
+   "zh": "你看到的对方很直接，想到什么就说什么，道理也讲得清楚。这让你觉得可靠，有时也觉得有点凉，像清早迎面来的风。",
+   "en": "The person you see is direct, says what comes to mind, and argues it well. To you that feels dependable, and at times a little cold, like an early morning wind in your face.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "q": 2,
+   "severity": "低",
+   "quote": "想弄懂的东西太大，你从好几头同时读起，哪一头都还没读到底。像站在画中云雾弥漫的山谷边上，路也许有好几条，眼下只看得见最近的几步。",
+   "why": "和 up.body 同类：站在山谷边上往下看的画面",
+   "zh": "想弄懂的东西太大，你从好几头同时读起，哪一头都还没读到底。像走在画中云雾弥漫的山谷里，路也许有好几条，眼下只看得见最近的几步。",
+   "en": "What you want to understand is large, and you've started reading from several ends without reaching the bottom of any. It's like walking in the misty valley of the card: there may be several paths, and only the nearest steps are visible.",
+   "resolution": "fixed",
+   "note": "核对时多改的",
+   "by": "fixer"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "The friction is mostly over whose judgment counts. You don't have the same information, so you reach different conclusions about the same thing, each go ahead with your own, and find halfway that they don't fit.",
+   "why": "英文直引号或美式拼写",
+   "zh": "摩擦多半出在谁的判断算数。你们手里的消息不一样多，对同一件事得出的结论也不同；各按各的来，做到一半才发现对不上。",
+   "en": "The friction is mostly over whose judgement counts. You don't have the same information, so you reach different conclusions about the same thing, each go ahead with your own, and find halfway that they don't fit.",
+   "resolution": "fixed",
+   "note": "只统一英式拼写和弯引号，意思没动",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "「也许有点急，也有点不服气」语气轻，不像指责。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "「先拿它当把手」接近建议，但说的是手边已有的一句话，和本牌 advice 的写纸不撞。"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "说法混杂是本牌牌义，没有怪用户。"
+  }
+ ]
+}

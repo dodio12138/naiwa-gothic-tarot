@@ -1,0 +1,311 @@
+{
+ "card": "swords_06",
+ "up": {
+  "message": {
+   "zh": "有几件琐碎的担心，也许已经安静下来了，你使的却还是最忙乱时的劲头。留意一下，有没有哪处可以省点力，留给自己。",
+   "en": "A few of the smaller worries may have gone quiet by now, yet you're still pushing as hard as you did when it was chaotic. Notice whether there's a place or two where you could ease off and keep some of that strength for yourself."
+  },
+  "past": {
+   "zh": "你可能在一段不安稳的日子里待过，后来一点一点挪了出来，说不清是从哪天开始的。留到现在的，也许是一两样那时养成的习惯：东西放在顺手处，话先说半句。",
+   "en": "You may have lived through an unsettled time and edged out of it bit by bit, without being able to say on which day it began. What stays with you may be a habit or two from then: things kept within reach, sentences only half said at first."
+  },
+  "present": {
+   "zh": "你像是刚从一阵忙乱里出来，水面还有细细的波纹，只是没那么晃了。原来的麻烦也许还在，眼下总算有一点余地，可以看清它有多大。",
+   "en": "It's as if you've just come out of a commotion: there are still fine ripples on the water, but less rocking. The old troubles may still be there, and for now you have a little room to see how big they are."
+  },
+  "future": {
+   "zh": "照这样不急也不停地走，日子可能会慢慢平顺起来，乱成一堆的安排也许会各归各位。中途想改个方向，也还来得及。",
+   "en": "Keep on like this, neither rushing nor stopping, and life may gradually even out, with the jumble of plans finding its places. If you want to change direction partway, you still could."
+  },
+  "obstacle": {
+   "zh": "眼下太平，你就容易一直漂着。为什么离开说得清，要去哪里却总答「到时候再看」，事情便停在了不前不后的地方。",
+   "en": "It's peaceful enough now that drifting comes easily. You can explain why you left, but ask where you're going and it's always “we'll see”, so things have come to rest halfway."
+  },
+  "advice": {
+   "zh": "找一件能让你离眼前的混乱远一小步的事，这周就做：换个座位，退一个群，或者午休时去外面坐一会儿。只动这一步就好。",
+   "en": "Find something that puts one small step between you and the current mess, and do it this week: change seats, leave a group chat, sit outside for a while at lunch. That one step is enough."
+  },
+  "support": {
+   "zh": "画里那条船上不止一个人。你身边也许同样有肯陪你一段的，不用出多大的力，只要坐在近旁，你手里的篙就稳一些。",
+   "en": "There's more than one figure in the boat on the card. You, too, may have someone willing to keep you company for a stretch; they needn't do much, since just having them close steadies the pole in your hands."
+  },
+  "hidden": {
+   "zh": "船走得稳，也许还因为水下有一股顺流，你没感觉到：日子往前过了一段，几个老问题自己松了一点。功劳可能不全在那根长篙上。",
+   "en": "The boat may be steady partly because of a current you haven't felt: some time has passed, and a few old problems have loosened by themselves. The credit might not all belong to the long pole."
+  },
+  "conscious": {
+   "zh": "你要的东西很明确：少一点争吵，少一点临时的变故，过几天安稳日子。你没有指望一步到位，先把最吵的那几件事隔开就行。",
+   "en": "You know what you're after: fewer arguments, fewer last-minute upsets, some settled days. You don't expect to get there in one go; putting some distance between you and the noisiest things would do for a start."
+  },
+  "self": {
+   "zh": "你把自己看成那个得稳住、不能慌的人。你需要的是慢一点的步子：一件做完再做下一件，中间留一小段发呆的工夫，没有人催你给准信。",
+   "en": "You think of yourself as the one who has to stay steady and not panic. What you need is a slower pace: one thing finished before the next, a little time in between to stare into space, and nobody hurrying you for a firm answer."
+  },
+  "other": {
+   "zh": "在你眼里，对方正从一段难处里往外走，话不多，背影有点沉。你感到对方想往前，也觉得还有些东西没卸下来。",
+   "en": "In your eyes this person is on their way out of a hard patch, saying little, with something weighed down about the way they walk. You sense a wish to move forward, and also something not yet set down."
+  },
+  "bond": {
+   "zh": "你们像是正一起收拾一阵忙乱，谁手上东西多，另一个就顺手接过去一点。从你这边看，也许比前阵子安静了些，只是还没到能笑着谈它的地步。",
+   "en": "The two of you seem to be tidying up after a messy stretch, one taking something off the other whenever their hands are full. From your side it may be quieter than it was, though it's too soon to laugh about it."
+  },
+  "environment": {
+   "zh": "天还是灰的，水面倒比前阵子平。催你的声音未必都停了，也许有一两处肯等一等，你可以先从那里喘口气。",
+   "en": "The sky is still grey, though the water is flatter than it was. The voices pressing you may not all have stopped, but there might be one or two places willing to wait, and you can catch your breath there first."
+  },
+  "hopes": {
+   "zh": "你也许想过走进一间谁也不认得你的屋子，从头介绍自己。不必提起从前，让人觉得轻快；可是没有人知道从前，又有点孤单。",
+   "en": "You may have imagined walking into a room where nobody knows you and introducing yourself from scratch. Not having to mention the past feels light; having no one there who knows it feels a little lonely."
+  },
+  "option": {
+   "zh": "日子也许会安静下来，变化小得只有你自己知道：走路不那么赶了，晚上能把一本书看进去几页。从前那些吵闹，偶尔可能还会想起。",
+   "en": "Life might grow quiet, with changes so small that only you would know: less hurry in your step, a few pages of a book that actually sink in at night. Now and then you may still think of the old noise."
+  },
+  "factor": {
+   "zh": "哪些要带上，哪些留在原地，是绕不开的一笔账。习惯、东西和人情都占位置，影响着往后走得轻还是重。",
+   "en": "What comes along and what stays behind has to be reckoned with. Habits, belongings and obligations all take up room, and they affect how light or heavy things are from here."
+  },
+  "gain": {
+   "zh": "这条路可能给你一段平稳的日子，不用天天救火，有余力抬头看看四周。离得远一点之后，从前缠成一团的事，也许能看出个头绪来。",
+   "en": "This path could give you a steadier stretch, with no fires to put out every day and strength to spare for looking around. From a little farther off, what used to be one big tangle might begin to show its threads."
+  },
+  "cost": {
+   "zh": "换一种过法，有些熟悉的东西难免见得少了：走惯的路，叫得出你名字的店家，一张坐惯了的椅子。中间可能还有一段两头都不靠的日子，会有点难熬。",
+   "en": "Living differently may mean seeing less of what's familiar: streets you know by heart, the shopkeeper who knows your name, a chair that fits you. There may also be an in-between spell that belongs to neither side and is hard to sit through."
+  },
+  "common": {
+   "zh": "遇上要改的安排，两个人先想的大概都是怎么少折腾。三天两头的变故，你们可能都受不了，在求安稳这一点上，很容易商量到一块儿。",
+   "en": "When a plan has to change, your first thought is probably how to keep the disruption small. Neither of you may have much patience for constant upsets, and on wanting things settled you agree easily."
+  },
+  "conflict": {
+   "zh": "两个人都想往平静处去，走哪条路却说不到一起：一个要先问清楚再动，一个觉得边走边看就好。争到后来，一个嫌慢，一个嫌急。",
+   "en": "You both want to get somewhere calmer and can't agree on the way: one needs everything clear before moving, the other is happy to see as you go. By the end, one finds it too slow and the other too rushed."
+  },
+  "communication": {
+   "zh": "事情还在变动的时候，话说得平一点、短一点：定了的讲清楚，没定的就说还没定。刚学的东西也这样讲给人听，一次一小块，接得住。",
+   "en": "While things are still shifting, keep your words level and short: be clear about what's decided, and say so when something isn't. It works for explaining what you've just learned, too, one small piece at a time."
+  },
+  "body": {
+   "zh": "身体也许还有点发沉，适合匀速的事：慢慢走一段，或者只是坐着看一会儿天。快慢不要紧，别忽停忽冲就好。",
+   "en": "Your body may still feel a bit heavy, so steady things suit it: a slow walk, or simply sitting and watching the sky for a while. Speed doesn't matter, as long as it isn't all stops and sprints."
+  },
+  "mind": {
+   "zh": "心思多半落在接下来的安排上：先办哪一件，该找谁问一声，周末能不能空出来。偶尔也会闪回从前，停一会儿，再接着往下列。",
+   "en": "Most of your thoughts are on the arrangements ahead: what to tackle first, whom to ask, whether the weekend can be kept free. Now and then they flick back to the past, stay a while, and then return to the list."
+  },
+  "spirit": {
+   "zh": "让你心里有着落的，是一点一点往前的感觉。画里的天还阴着，云缝里的光照在远处的城堡上；看见天没有全暗，你就还愿意往前挪一点。",
+   "en": "What gives you something to hold on to is the sense of inching forward. The sky in the card is still grey, with light falling on the distant castle; seeing that it isn't wholly dark, you're willing to move on a little more."
+  },
+  "persona": {
+   "zh": "你太会安抚场面，慌的人都爱往你身边坐。大概没有人留意到，大家坐定以后，只有你一句也没提自己怕不怕。",
+   "en": "You're so good at calming things that everyone who's frightened comes to sit by you. Probably no one noticed that, once they'd all settled, you were the only one who never mentioned being afraid."
+  },
+  "shadow": {
+   "zh": "日子平下来以后，你也许反而有点不习惯，甚至会惦记从前那阵忙乱。这话不好跟人讲，怕别人以为你想回去。",
+   "en": "Once things grow calmer, you may feel oddly unused to it, and even miss some of the old commotion. That is hard to tell anyone, in case they think you want to go back."
+  },
+  "whole": {
+   "zh": "你惯于照应别人，自己那一份总排在最后。哪天也坐下来歇一会儿，喝口水，看看两边的风景，这也算在赶路。",
+   "en": "You're used to looking after others and leaving your own share till last. Sit down yourself some day and rest a while, drink some water, look at the scenery on either side; that's part of travelling too."
+  },
+  "origin": {
+   "zh": "最开始也许只是一个很朴素的愿望：想过得安静一点。那时大概还说不清怎么做，只是先少答应了一件事，空出一个晚上，别的才一样样跟上。",
+   "en": "At first it may have been a very plain wish: for life to be a bit quieter. You probably couldn't have said how; you just agreed to one thing fewer, had an evening free, and the rest followed one by one."
+  },
+  "disturbance": {
+   "zh": "也许是平平常常的一天，有人随口问你近来怎样，那句「老样子」你忽然说不出口。话没有接下去，日子也照旧，只是有些从前不觉得的吵，你开始听得见了。",
+   "en": "It may have been an ordinary day when someone casually asked how things were, and you found you couldn't say “same as ever.” The talk went no further and life went on, but you began to hear noise you hadn't noticed before."
+  },
+  "gravity": {
+   "zh": "拉着你往前的，可能是一个很小的盼头：能坐着慢慢吃完一顿晚饭，周末有半天不用赶。盼头不大，方向倒清楚，累的时候你也认得出它在哪边。",
+   "en": "What draws you on may be something quite small to look forward to: a dinner eaten slowly, sitting down, or half a weekend day without hurrying. It isn't much, but the direction is clear, and even when you're tired you can tell where it lies."
+  },
+  "resources": {
+   "zh": "变动的时候，钱常常花在零碎处：一趟车，一顿外面的饭，临时要补的一样小东西。这一段手头可能很紧，先记下来，也许会慢慢看得出规律。",
+   "en": "When things are changing, money often goes in small bits: a fare, a meal out, some little thing that has to be replaced. You may be very short for this stretch; jot it down for now, and a pattern might gradually show."
+  },
+  "roots": {
+   "zh": "家对你来说可能正在变动，也许是换地方，也许只是换一种过法。留着一只旧杯子，保住一个固定的晚饭时间，日子就没那么陌生。",
+   "en": "Home may be shifting for you, whether to another place or simply into another way of living. Keep an old mug, hold on to the usual dinner hour, and the days feel less strange."
+  },
+  "joy": {
+   "zh": "让你高兴的事，也许和从前不太一样了：在陌生的街上闲逛，学一道异乡的菜，写几句路上的见闻。不必尽兴，有一点就很好。",
+   "en": "What pleases you may have a slightly different shape from before: wandering unfamiliar streets, learning a dish from elsewhere, jotting down what you saw. It needn't be a riot; a little is fine."
+  },
+  "daily": {
+   "zh": "做事渐渐有了固定的次序：先烧水，再开窗，哪件放在前头，心里有数。前阵子落下的也许还有几样，一天清掉一点就行。",
+   "en": "There's an order to things again: kettle first, then the window, and you know which task goes at the top. A few may still be left over from before, and clearing a little each day will do."
+  },
+  "shared": {
+   "zh": "和人一起担着的事，正在换一种担法：从前一个人管到底的，现在可以轮着来。谁累了说一声就能换手，信任在这种时候最看得出来。",
+   "en": "The way you carry things with someone is changing: what one person used to see through alone can now be taken in turns. Trust shows most clearly when whoever is tired can say so and hand it over."
+  },
+  "horizons": {
+   "zh": "你想去看看别处的人怎么过日子：几点吃晚饭，为什么事高兴，怎么和邻居打招呼。见过另一种过法，原来以为只能这样的事，也许就多出几种答案。",
+   "en": "You want to see how people live elsewhere: when they eat dinner, what makes them glad, how they greet the neighbours. After seeing another way of doing it, something you thought had only one answer may turn out to have several."
+  },
+  "calling": {
+   "zh": "画里那条船很旧了，船舷上的花纹却刻得认真。你想成为的，也许就是这样的人：经得起来回跑，手上的活也不肯马虎，名头可以晚些再说。",
+   "en": "The boat in the card is old, yet the pattern on its side was carved with care. That may be the kind of person you'd like to be: up to many crossings, never careless with the work, and in no hurry for a title."
+  },
+  "community": {
+   "zh": "你和原来的圈子，也许走动得比从前少了，各人都有各人的变动。愿望也跟着变小：先盼一段平静日子，再盼有人能坐下来一起吃顿饭。",
+   "en": "You may be seeing less of your old circle, with everyone caught up in changes of their own. Your wishes have grown smaller too: first a calm stretch, and then someone to sit down and share a meal with."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "留意一下，船上都装了些什么。有几样是你要带的，也有几样可能只是一直没拿下来，占着地方，你也就跟着多费一份力。",
+   "en": "Take a look at what's loaded in the boat. Some of it you mean to bring; some may simply never have been taken off, and while it takes up room, you're putting in that much more effort."
+  },
+  "past": {
+   "zh": "你可能有过想换个环境又换不成的日子，行李在心里收了好几遍，总是差那么一点。那一点也许是钱，也许是时机，也许是没有人能搭把手。",
+   "en": "There may have been a time when you wanted a change of surroundings and never quite managed it, packing again and again in your head. What was missing may have been money, or the timing, or someone to lend a hand."
+  },
+  "present": {
+   "zh": "你像是往前走了一段，旧日子也跟了过来。手上忙的是新的，静下来想的还是旧的那几件，两边都占着你，步子就快不起来。",
+   "en": "You seem to have gone some way forward with the old days following along. Your hands are busy with what's new, and when it's quiet your mind goes to the same few old things; with both claiming you, it's hard to pick up speed."
+  },
+  "future": {
+   "zh": "没说完的事要是一直搁着，往后可能还会时不时冒出来，占掉你一点心思。中途若能把其中一两样说开，或者交给别人，后面的路也许会轻快些。",
+   "en": "Things left half said may keep coming up now and then and take a bit of your attention. If you can talk one or two of them through along the way, or pass them to someone else, the rest of the road could be lighter."
+  },
+  "obstacle": {
+   "zh": "往前的心是有的，旧事的消息却还一条条在来：一个没退的群，一封抄送给你的邮件。每看一次，刚理顺的一天又得重新开头。",
+   "en": "You do want to move forward, but word of the old business keeps arriving: a group you're still in, an email you're copied on. Each time you look, a day you'd just got in order has to start over."
+  },
+  "advice": {
+   "zh": "从正背着的事里找出一件早就不归你管的，打个电话或发条消息，请该管的人接过去。先卸这一件就好。",
+   "en": "Among the things you're carrying, find one that stopped being your responsibility long ago. Call or message the person it belongs to and ask them to take it over. Just that one for now."
+  },
+  "support": {
+   "zh": "带着的东西虽然沉，也能压住船。从前吃过的亏、记下的门道，像画里那六把竖得笔直的剑，遇到风浪时能让你不晃。",
+   "en": "What you carry is heavy, but it also works as ballast. The knocks you've taken and the tricks you learned from them are like the six swords standing upright in the card, keeping you steady when it gets rough."
+  },
+  "hidden": {
+   "zh": "也许有一句解释，你一直在等，自己未必察觉。它还没有来，却可能在你每次要做决定的时候，先插一句「再看看」。",
+   "en": "Perhaps there's an explanation you've been waiting for without quite noticing. It hasn't come, yet it may be cutting in with “let's see” each time you're about to decide something."
+  },
+  "conscious": {
+   "zh": "你想把眼下的日子换一换，条件也列得出来：钱，时间，一个落脚处。你正一样一样地凑，哪怕凑得比预想的慢。",
+   "en": "You know you want your life arranged differently, and you can list what it takes: money, time, somewhere to land. You're gathering them one by one, even if it's slower than you'd planned."
+  },
+  "self": {
+   "zh": "你觉得自己像个借住的客人，在哪里都不算安顿。有一个角落能把东西放下，哪怕很小，你的心也会跟着落下来一点。",
+   "en": "You feel like a guest in someone else's house, not properly settled anywhere. Give you one corner to put your things down in, however small, and your mind would settle a little along with them."
+  },
+  "other": {
+   "zh": "说起新的打算，对方总要拐回旧事，你听着，像坐在一条绳子还没解开的船上。旧事你并不介意听，只是听多了，也想知道船什么时候动。",
+   "en": "Every new plan this person mentions circles back to an old story, and to you it's like sitting in a boat that's still tied up. You don't mind the old stories; after enough of them, though, you'd like to know when the boat moves."
+  },
+  "bond": {
+   "zh": "同样的争执换了地方又来一遍，连台词都差不多。两个人好像都想翻篇，可旧的那一页，一直没有一起读完。",
+   "en": "The same argument has come round again in a new setting, almost word for word. You both seem to want to turn the page, but you've never finished reading the old one together."
+  },
+  "environment": {
+   "zh": "画里的雾罩着远处，你身边的情形也差不多：谁来定、什么时候定，问一圈也没有准话。这不是你催得不够，外面的事眼下就是这么慢。",
+   "en": "Mist covers the distance in the card, and things around you are much the same: who decides, and when, nobody can say for certain. It isn't that you haven't pushed enough; the world outside is simply this slow at the moment."
+  },
+  "hopes": {
+   "zh": "有一件旧事，你很想说开，又怕说开以后就真的没有下文了。话在心里备了好几版，每一版末尾都留着一句「改天再聊」。",
+   "en": "There's an old matter you'd love to talk through, and you're afraid that once it's said there would be nothing more to come. You've drafted it several times in your head, and each version ends with “let's talk again some day.”"
+  },
+  "option": {
+   "zh": "新的开头和旧的尾巴可能会叠在一起：刚坐下来学一样东西，又得起身去应付从前那件。有几天也许会说不清，自己究竟算在哪头。",
+   "en": "The new beginning and the old tail end might overlap: you've just sat down to learn something, and you have to get up and see to that earlier business. Some days you may be unsure which end you belong to."
+  },
+  "factor": {
+   "zh": "这一步有没有退一步的余地，值得先问清楚：能不能先试一段，说过的话能不能改。余地有多大，关系到事先要准备得多细。",
+   "en": "It's worth finding out how much room there is to step back: whether you can try it for a while first, whether what's been said can be changed. How much leeway there is affects how carefully you need to prepare."
+  },
+  "gain": {
+   "zh": "旧问题带在身边，也就有机会在半路上把它解决。一边走一边理，等安顿下来，你也许已经不用再跟刚认识的人解释它了。",
+   "en": "If the old problem is with you, there's a chance of settling it on the way. Sorting it out as you go, you might find that by the time you're settled, you no longer have to explain it to the people you meet."
+  },
+  "cost": {
+   "zh": "这一边可能走得不太利落：从前的事要反复跟人解释，快到的时候，又为一件旧账掉头回去。花掉的多半是时间和耐心。",
+   "en": "The going could be untidy on this side: explaining the past over and over, or turning back over an old debt when you've almost arrived. What it costs you would mostly be time and patience."
+  },
+  "common": {
+   "zh": "同一家店去了又去，一首老歌谁也不先切掉，你们大概都念旧。有这些在，两个人散不太开，也都不大愿意先提改变。",
+   "en": "The same café again and again, a song neither of you wants to be first to skip: you're probably both attached to old things. They keep you from drifting apart, and they make both of you slow to bring up change."
+  },
+  "conflict": {
+   "zh": "一个还和从前的人与事有来往，觉得没什么；一个每次看见，都觉得没走干净。争来争去，卡在同一处：断到什么程度，才算真的离开。",
+   "en": "One of you keeps in touch with people and things from before and sees no harm in it; to the other, it means the leaving was never finished. You keep getting stuck on the same point: how much contact has to stop before you've really left."
+  },
+  "communication": {
+   "zh": "旧事要谈，就专门找个时间谈，别在商量晚饭的时候顺口带出来。一次只说一件，听完对方对这一件的说法，再决定要不要往下讲。",
+   "en": "If the past needs discussing, set aside time for it and don't let it slip out while you're deciding on dinner. Take one matter at a time, and hear the other side of it before going further."
+  },
+  "body": {
+   "zh": "你像个赶路的人，椅子只坐半边，睡在哪儿都不算睡熟。身体想要的是真正停靠一次：洗个热水澡，换上睡衣，哪怕天色还早。",
+   "en": "You're like someone in transit, perched on the edge of the chair, never fully asleep anywhere. Your body wants to dock properly for once: a hot bath, pyjamas on, even if it's still early."
+  },
+  "mind": {
+   "zh": "念头在换和不换之间来回跑，换了怕后悔，不换又不甘心。清单列了好几版，每一版都停在同一行，那一行可能才是真正要想的。",
+   "en": "Your thoughts shuttle between making the change and leaving things as they are: you might regret the one, you'd resent the other. You've drafted the list several times and it always stalls at the same line, which may be the one that needs thinking about."
+  },
+  "spirit": {
+   "zh": "在哪里都像路过，东西便不大肯往心里放。也许不必等到安顿好了再去喜欢什么，窗外的一棵树，看上一个月，它也就算你的了。",
+   "en": "When everywhere feels like passing through, you're slow to let anything into your heart. Perhaps liking things needn't wait until you're settled; look at one tree outside the window for a month and it's as good as yours."
+  },
+  "persona": {
+   "zh": "你坐下以后，外套很少挂起来，总搭在膝盖上。说好一起做的事，你也加一句「看情况」，弄得别人给你留位子，只敢放一张折凳。",
+   "en": "When you sit down, your coat rarely goes on the hook. It stays across your knees. You add “we'll see” to anything you agree to, so the seat people keep for you is a folding one."
+  },
+  "shadow": {
+   "zh": "从前受过的委屈，你也许还带在身上，一路都在心里跟它理论。这事你不太提，怕人家来一句「都多久了」。",
+   "en": "A grievance from before may still be travelling with you, and you go on arguing with it in your head. You don't mention it much, in case someone says, “It's been long enough.”"
+  },
+  "whole": {
+   "zh": "就算什么都换了新的，有些旧照片你大概还是会留着。重新开始不用先变成另一个人，记得从前的那部分，可以跟着一起走。",
+   "en": "Even if everything else were new, there are old photos you'd probably keep. Starting over doesn't require becoming someone else first; the part of you that remembers can come along."
+  },
+  "origin": {
+   "zh": "底子里可能有从别处带来的东西：旧的相处办法，旧的顾虑，几句用惯了的话。它们一路跟了过来，所以这件事看着是新的，摸上去却有旧的纹路。",
+   "en": "There may be things in the base of this that came from elsewhere: old ways of getting along, old worries, a few well-worn phrases. They came along too, so it looks new, and to the touch it has an old grain."
+  },
+  "disturbance": {
+   "zh": "可能是刚理出一点头绪，从前那边又来了消息：有样东西落下了，有件事只有你清楚。你停下来回了几句，回着回着，手上的事就凉了。",
+   "en": "Perhaps you'd just begun to get things straight when word came from before: something had been left behind, there was a matter only you understood. You stopped to answer, and while you were answering, the work in your hands went cold."
+  },
+  "gravity": {
+   "zh": "旧地方还在拉着你。也许是一份没尽完的责任，也许是几张看惯了的脸，你每往新的日子挪一点，就要回头看一次。",
+   "en": "The old place still has its pull. It may be a duty not quite finished, or a few faces you're used to seeing. Every time you edge towards the new, you look back once."
+  },
+  "resources": {
+   "zh": "动身要花的钱，你数了又数，那个「够」却一直在变，也许是真的还差着一截。另外压着你的，可能还有这些年置下的东西和人情。",
+   "en": "You count what moving would cost again and again, and “enough” keeps shifting; it may be that you really are still short. Weighing on you as well, perhaps, are the belongings and ties built up over the years."
+  },
+  "roots": {
+   "zh": "也许有几只纸箱一直没拆，靠在墙边，像随时准备再走。住处是有了，安心还没有跟上，先拆开一只，把里面的东西摆出来就好。",
+   "en": "Perhaps a few boxes are still unopened against the wall, as if you might leave again any day. You have a place to live, and feeling at home is lagging behind. Unpack one box and set the things out."
+  },
+  "joy": {
+   "zh": "出去玩也带着心事，照片拍了不少，玩过什么却记不太清。能让你尽兴的，也许是一件和从前毫无关系、要从头学起的事。",
+   "en": "You bring your worries along even on days out, and come home with plenty of photos and little memory of the fun. What could absorb you may be something unconnected to the past, learned from scratch."
+  },
+  "daily": {
+   "zh": "新的日程里混着旧的活儿，上一摊没交接干净，这一摊又开了头。你常常一边开会，一边回原来那边的消息，两头都只做到一半。",
+   "en": "Old tasks are mixed into the new schedule; the last lot was never fully handed over and this one has already begun. You sit in one meeting answering messages from the other place, and both get half of you."
+  },
+  "shared": {
+   "zh": "两个人合在一起的日子里，也装进了各自没处理完的旧事。亲近到一定时候，它们可能会自己露头，一起理还是各理各的，得商量着来。",
+   "en": "A life put together by two people also holds what each never finished dealing with. At a certain closeness it may surface by itself, and whether to sort it out together or separately needs talking over."
+  },
+  "horizons": {
+   "zh": "远方总是好看的，像画里挂着瀑布的山崖。你可能已经把攻略读得很熟，只是还没买票；一个地方怎么样，有一部分要去住过几天才懂。",
+   "en": "Faraway places always look lovely, like the cliffs hung with waterfalls in the card. You may know the guidebook by heart and still not have booked the trip; some of what a town is like only makes sense after a few days there."
+  },
+  "calling": {
+   "zh": "你想做的事，也许一直挤在别的活计缝里，只分到晚上一小会儿。时间短也不要紧，先给它一张固定的桌子，东西不用每次都收走。",
+   "en": "What you want to do may have been squeezed in between other jobs, with only a little time at night. Short is fine; give it a table of its own first, so you don't have to clear everything away each time."
+  },
+  "community": {
+   "zh": "在新圈子里你也许常坐在边上，聊着聊着就拿原来那群朋友作比较。旧的远了，新的可能还隔着一层，想要的归属感还在半路上。",
+   "en": "In a newer circle you may often sit at the edge, catching yourself comparing everyone with your old friends. Those have grown distant and these perhaps aren't close yet, so the belonging you want is still on its way."
+  }
+ }
+}

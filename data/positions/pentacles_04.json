@@ -1,0 +1,311 @@
+{
+ "card": "pentacles_04",
+ "up": {
+  "message": {
+   "zh": "两只手抱着东西的时候，别的就拿不了了。看一看你把什么抱得最紧：一笔钱，一个位置，或一个说法。",
+   "en": "While both arms are wrapped around something, they can't pick up anything else. See what it is you're holding tightest: a sum of money, a position, an opinion."
+  },
+  "past": {
+   "zh": "先把底子留住，别的都往后放，你也许这样精打细算地过了一阵。它让你站稳了，当时舍不得花的、没去成的，也都算在站稳的价钱里。",
+   "en": "You may have had a time of careful counting, when keeping something in reserve came before everything else. It got you on your feet, and what you didn't buy and where you didn't go were part of the price."
+  },
+  "present": {
+   "zh": "你守得很稳，能留在原处的，都尽量留在原处。为了不出差错，你也有一阵没挪过地方了，安稳和发僵，眼下只差一线。",
+   "en": "You're guarding things well, keeping in place whatever can be kept there. To avoid a slip you haven't moved in a while either, and the line between settled and stiff is a thin one just now."
+  },
+  "future": {
+   "zh": "照这样守下去，你可能会攒出一份让自己睡得踏实的底子。至于它往后是护着你，还是拴着你，也许要看你肯拿出多少来用。",
+   "en": "Keep on like this and you may build a reserve that lets you sleep soundly. Whether it goes on protecting you or begins to tie you down could depend on how much of it you're willing to use."
+  },
+  "obstacle": {
+   "zh": "你把「稳」看得太重，任何一点变动都先当成损失来算。怀里抱着一枚，头上顶着一枚，脚下还踩着两枚，想往前走也腾不出脚。",
+   "en": "Stability counts for so much that every change gets reckoned as a loss first. With one coin in your arms, one on your head and two underfoot, there's no foot free to take a step."
+  },
+  "advice": {
+   "zh": "挑最要紧的那一样，收到一个你随时找得到的地方，给自己记一笔放在哪儿。收好以后，先试一个晚上不去查看它。",
+   "en": "Pick the one thing that matters most, put it somewhere you can always find it, and leave yourself a note of where it is. Once it's put away, try going one evening without checking on it."
+  },
+  "support": {
+   "zh": "你清楚自己的底线，这一条本身就能靠一靠。别人催你表态的时候，你可以坐着不动，慢慢想清楚再答。",
+   "en": "You know where your limits are, and that in itself is something to lean on. When people press you for an answer, you can stay seated and think it through before giving one."
+  },
+  "hidden": {
+   "zh": "守得这么牢，也许让一些东西绕开了你：别人看你两手都占着，就没再把新的机会递过来。没发生的事不留记录，所以你可能一直不知道。",
+   "en": "Holding on this firmly may be sending some things elsewhere: seeing both your arms full, people might not have offered you the next chance. What didn't happen leaves no record, so perhaps you never knew."
+  },
+  "conscious": {
+   "zh": "先把已经有的守住，再谈别的，这是你给自己定的次序。风险、变动、说不准的承诺都排在后面，照着它做，你心里才踏实。",
+   "en": "Secure what's already here, then talk about the rest: that's the order you've set yourself. Risk, change and vague promises come later, and keeping to it is what makes you feel settled."
+  },
+  "self": {
+   "zh": "你需要心里有底，才松得下来。属于你的空间、时间和东西，你希望别人先问过再碰；没被问到时，你会不声不响地往回收。",
+   "en": "You need to feel secure before you can relax. You'd like people to ask before touching your space, your time or your things, and when they don't, you quietly draw everything in closer."
+  },
+  "other": {
+   "zh": "稳，嘴也紧，对方在你眼里就是这样。你送的东西会收好，你说的日子会记着，问到心里话，给你的总是最短的那一句。",
+   "en": "Steady and tight-lipped: that's this person in your eyes. What you give is kept carefully and the dates you mention are remembered, but ask what's on their mind and you get the shortest sentence available."
+  },
+  "bond": {
+   "zh": "你也许很在意这段关系，在意到一点小动静都想确认一遍：回来得晚了，语气好像短了。抓得牢，心里踏实，手也容易酸。",
+   "en": "You may care about this so much that every small change needs checking: a late return, a tone that seemed shorter than usual. Holding on tight feels safe, and it also makes the hands ache."
+  },
+  "environment": {
+   "zh": "周围的气氛偏保守，人人先顾好自己那一份，借东西、问消息都得费点口舌。这样的地方安全，新鲜事也少。",
+   "en": "The mood around you is cautious. People see to their own share first, and borrowing something or getting information takes some talking. A place like this is safe, and not much new happens in it."
+  },
+  "hopes": {
+   "zh": "真心喜欢上什么的时候，你会先退半步。越想把它长久留住，越怕投得太多，有一天收不回来。",
+   "en": "When you come to care for something in earnest, you take half a step back first. The more you want to keep it for the long run, the more you fear putting in too much and one day not getting it back."
+  },
+  "option": {
+   "zh": "东西放在哪儿，还剩多少，你心里可能一清二楚。门关得紧，来的人也少，偶尔听见外面集市的热闹，也许想去，又懒得起身。",
+   "en": "You might know exactly where everything is and how much is left. The door would stay firmly shut and visitors be few; hearing the market outside, you may half want to go and not quite get up."
+  },
+  "factor": {
+   "zh": "守着的东西里，哪些天天要用，哪些留着图个安心，值得分开来看。怕的时候，它们往往混成黑压压一整片，分开以后，各有多大就比较好估了。",
+   "en": "Of the things you're holding on to, some you use every day and some are there for comfort; it's worth looking at them separately. Fear tends to run them together into one dark mass, and once they're apart, the size of each is easier to judge."
+  },
+  "gain": {
+   "zh": "夜里可能睡得踏实些：该留的留着，该锁的锁好，突然来一笔开销，也许不至于让你乱了阵脚。这种底气旁人看不出来，自己知道。",
+   "en": "Nights might be more restful, with what should be kept put away and what should be locked, locked. A sudden expense may not throw you off balance. Others might never notice that kind of assurance, but you could feel it."
+  },
+  "cost": {
+   "zh": "新的来往和机会从旁边经过时，你可能正忙着数手里有几枚。护得越周全，人也许就越不敢动，连伸个懒腰都怕掉下一枚。",
+   "en": "When new people and openings go by, you may be busy counting the coins you hold. The better you guard them, the less you might dare to move, until even a stretch feels like it could cost you one."
+  },
+  "common": {
+   "zh": "你们像是都会先想退路的人，出门多带一把伞，花钱先留一半。这份谨慎很合拍，也让日子过得稳当。",
+   "en": "You both seem to think of the fallback first: an extra umbrella when you go out, half the money kept aside before spending. Your caution matches well, and it gives life together a steady footing."
+  },
+  "conflict": {
+   "zh": "哪些是各自的，哪些算两个人的，你们也许从没划清过。一本借走没还的书，一个被动过的抽屉，不值几个钱，却能让人一下子绷紧。",
+   "en": "You may never have settled what belongs to each of you and what belongs to both. A book borrowed and not returned, a drawer that's been opened: worth very little, yet enough to make someone tense up at once."
+  },
+  "communication": {
+   "zh": "你不想说的事，可以直接讲「这个先不聊」，比含糊带过让人安心。话守得住没关系，让人知道门在哪里，就不会到处乱敲。",
+   "en": "When you don't want to talk about something, “I'd rather leave that for now” is more reassuring than a vague answer. Keeping things to yourself is fine; if people know where the door is, they won't go knocking on every wall."
+  },
+  "body": {
+   "zh": "你连歇着都在使劲：手里攥着东西，脚踩得死死的，肩背像时刻在护着什么。力气是省下来了，可惜大半又花在了捂着它上。",
+   "en": "You strain even at rest: hands gripping something, feet planted, shoulders set as if on guard. You do save your strength, only to spend most of it on keeping it covered."
+  },
+  "mind": {
+   "zh": "「万一」在你脑子里开了一家铺子：万一不够，万一被拿走，万一将来后悔，样样都要先备下。东西越备越齐，守铺子的人也越不敢走开。",
+   "en": "“Just in case” has set up shop in your head: in case there isn't enough, in case it's taken, in case you regret it, everything needs a reserve. The better the stock, the less the shopkeeper dares to leave."
+  },
+  "spirit": {
+   "zh": "你看重长久的东西，旧物、老规矩、守了多年的一句承诺，都让你觉得有分量。能把一样东西一直留住，对你就是一种意义。",
+   "en": "You value what lasts; old belongings, long-kept customs, a promise held for years all carry weight with you. Being able to keep something over time is meaningful in itself."
+  },
+  "persona": {
+   "zh": "买单时先看一眼账单，借出东西时说一声「记得还」，这些你从不遮掩。有人觉得你小气，可真要托付贵重的东西，又先想到你。",
+   "en": "You check the bill before paying, and say “don't forget to give it back” when you lend something, and you hide none of it. Some call you tight, then think of you first when there's something precious to leave."
+  },
+  "shadow": {
+   "zh": "要把东西分出去的时候，心里也许会先紧一下，怕剩下的不够。这点舍不得你不常提，它多半不是冲着谁来的，只是想给自己留个底。",
+   "en": "When it comes to sharing something out, you may feel a small tightening first, afraid that what's left won't be enough. You don't often mention this reluctance. It probably isn't aimed at anyone; you'd just like to keep something in reserve."
+  },
+  "whole": {
+   "zh": "贵重的东西你看得很牢，可你也记得集市上哪一摊的点心最好吃，哪个摊主爱聊天。真要清点家底，这些也得一样样写进去。",
+   "en": "You guard your valuables well, and you also remember which market stall has the best buns and which stallholder likes a chat. In a true inventory of what you own, those would have to be listed as well."
+  },
+  "origin": {
+   "zh": "最底下大概是一个朴素的念头：想有一样东西，真正算自己的。也许是一点存款，一个座位，或一句说定的话，有了它，后面的事才敢往下想。",
+   "en": "At the very bottom there's probably a plain wish: to have something that truly counts as your own. It may be some savings, a seat, or a promise firmly made; only with that in place did you dare to think further."
+  },
+  "disturbance": {
+   "zh": "守得好好的东西，忽然到了要动一动的时候，也许是有人开了口，或是情形变了。答应不答应还没想好，手已经先收紧了。",
+   "en": "Something you'd kept safely has suddenly come to a point where it may have to move, perhaps because someone asked, or because circumstances changed. You haven't decided whether to agree, and your hands have already tightened."
+  },
+  "gravity": {
+   "zh": "走得再远，你也会在心里往回看一眼：锁好了没有，还在不在。你攥着那样东西，它也攥着你，过了一定的距离，就不大想再往前了。",
+   "en": "However far you go, part of you glances back: is it locked, is it still there. You have a grip on it and it has a grip on you, and past a certain distance you don't much care to go on."
+  },
+  "resources": {
+   "zh": "你对钱多半心里有数，进出都记得。你看重的是手里留有一点余地，眼下留不留得出来是一回事，这份惦记一直都在。",
+   "en": "You probably know where you stand with money and remember what goes in and out. What you prize is a little room to spare; whether or not there's any just now, it stays on your mind."
+  },
+  "roots": {
+   "zh": "家对你也许像一座有城墙的小城：门关好，灯留一盏，东西各在各的位置。能进来的人不多，进来的，就有最好的那把椅子坐。",
+   "en": "Home may be like a small walled town to you: gate shut, one lamp on, everything in its place. Not many are let in, and those who are get the best chair."
+  },
+  "joy": {
+   "zh": "你的快乐常藏在收藏里，集齐一套，擦干净，摆好，自己看半天。偶尔也请个人来看，讲一讲每一件的来历，乐趣会多出一份。",
+   "en": "Your pleasure often lies in collecting: completing a set, wiping it clean, arranging it, gazing at it for ages. Invite someone to look now and then, tell them where each piece came from, and there's more to enjoy."
+  },
+  "daily": {
+   "zh": "你靠固定的规矩撑起一天，同一个钟点出门，同一个顺序做事，出错很少。有人提议换个办法，你先皱眉；其中也许有一两处，改了真会省事。",
+   "en": "Fixed routines hold up your day: out at the same hour, things done in the same order, few mistakes. When someone suggests another way you frown first, though one or two of the changes might really save trouble."
+  },
+  "shared": {
+   "zh": "说到合在一起，你会先想好哪些要分开。界线划清楚不伤感情，划完之后，也可以有一个抽屉，是两个人都能随手打开的。",
+   "en": "When it comes to pooling things, you first work out what stays separate. Clear lines don't harm affection, and once they're drawn, there can still be one drawer that either of you may open without asking."
+  },
+  "horizons": {
+   "zh": "你信的道理不多，每一条都用了很久，结实可靠。远处的新说法你多半先看看再说，看久了，也可能有一两条被收进来，和旧的放在一起。",
+   "en": "You hold few beliefs, each long used and reliable. With new ideas from far away you tend to wait and watch, and after a while one or two may be taken in and set beside the old ones."
+  },
+  "calling": {
+   "zh": "你想要一个坐得住的位置，做出来的成果归在自己名下，谁也搬不走。守到后来，更难的可能是把位置让一点给新来的人。",
+   "en": "You want a position you can keep, with results that stay under your name and can't be carried off. After guarding it a while, the harder part may be making a little room for newcomers."
+  },
+  "community": {
+   "zh": "朋友中间，你大概是守得住话的那个，秘密放在你这儿很安全。聊到近况时，比「老样子」多说一句，他们也就多一个接话的地方。",
+   "en": "Among friends you're probably the one who can keep a confidence, and secrets are safe with you. When talk turns to how everyone's doing, one sentence more than “same as ever” gives them something to pick up on."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "借出一样东西，让出一个座位，多说一句心里话：东西离开你手的那一刻，不妨留意一下。有时是轻的，有时会想追回来，这点反应很小，也很老实。",
+   "en": "Lending something, giving up a seat, saying one thing more than you meant to: notice the moment it leaves your hands. Sometimes it feels light, sometimes you want to run after it. The reaction is small, and quite honest."
+  },
+  "past": {
+   "zh": "钱和精力，那时大概都在你这里留不久，要用的地方多，开口的人可能也多。有些给得真心，有些是没有办法，过后自己不太够用，也是真的。",
+   "en": "Neither money nor strength probably stayed with you long in those days; there were many calls on both, and perhaps many people asking. Some of it you gave gladly, some you had no choice about, and you did run a little short yourself afterwards."
+  },
+  "present": {
+   "zh": "你正在学着松手，不再像画里那样把星币按在胸前。有时给得痛快，过后又想要回来，不过和从前比，手已经松了不少。",
+   "en": "You're learning to loosen your hold, no longer pressing the coin to your chest as in the card. Sometimes you give freely and then want it back, though your hands are already a good deal looser than they used to be."
+  },
+  "future": {
+   "zh": "东西若一点点往外分，来往可能会多起来，该留的也未必会少。要是一口气全给出去，过后或许又得从头攒起，快慢可以自己掌握。",
+   "en": "If you share things out a little at a time, there may be more give and take, and you might keep as much of what matters. Giving it all away in one go could mean starting over, so the pace is yours to set."
+  },
+  "obstacle": {
+   "zh": "你在两头之间来回：憋得太久，就一下子全放掉，放完心慌，又抓得比先前更紧。中间那个刚刚好的力道，还没练出来。",
+   "en": "You swing between two ends: after holding back too long you let everything go at once, then panic and grip harder than before. The right amount of pressure in the middle hasn't been practised yet."
+  },
+  "advice": {
+   "zh": "从一样小东西开始借出去或送出去，比如一本书、一个下午。给完留意一下心里的动静，觉得还行，下次再多给一点。",
+   "en": "Start by lending or giving away something small, a book or an afternoon. Afterwards, notice how it sits with you, and if it feels all right, give a little more next time."
+  },
+  "support": {
+   "zh": "你愿意把东西分给别人了，这件事本身就容易带来帮手。受过你一点照应的人，多半也乐意在你开口时搭一把。",
+   "en": "You've become willing to share what you have, and that tends to bring helpers. People you've looked out for in some small way are usually glad to lend a hand when you ask."
+  },
+  "hidden": {
+   "zh": "一口答应把东西送人的时候，也许是想省掉看管它的那份累，到了别人手里，就不用再惦记。哪些是真心想给，哪些只是嫌占地方，可能还混在一起。",
+   "en": "When you say yes very quickly to giving something away, it may be to spare yourself the work of looking after it: once it's with someone else, there's nothing to keep an eye on. What you truly wanted to give and what was only taking up space could still be mixed together."
+  },
+  "conscious": {
+   "zh": "你想过得松快一点，先从小处改：出门少回头看一次锁，少囤一样「以后用得上」的东西。你要的，是不用天天守着的日子。",
+   "en": "You'd like life to be easier, and you're starting small: go back once less to check the lock, stock up on one less thing that “might come in useful.” What you want is a life that doesn't need guarding every day."
+  },
+  "self": {
+   "zh": "你对自己有点拿不准：东西给出去，有时觉得是大方，有时又觉得是不会拒绝。你需要一小块不用分给任何人的地方，其余的才给得安心。",
+   "en": "You're unsure how to see yourself: when you give something away, sometimes it looks like generosity and sometimes like not knowing how to say no. You need one small area that's shared with nobody; then the rest is easier to give."
+  },
+  "other": {
+   "zh": "在你眼里，对方正把关着的门推开一点，肯说的事比从前多。你还不太敢全信，怕哪句话没接好，那扇门又合上了。",
+   "en": "In your eyes, this person is opening a closed door a little and telling you more than before. You don't quite trust it yet, and worry that one clumsy reply could shut it again."
+  },
+  "bond": {
+   "zh": "两个人近来给彼此留的空当多了，各有各的安排，也各有各的朋友。一开始可能有点冷清，也许正好让两边都喘口气，再坐下来说话。",
+   "en": "The two of you have been leaving each other more room lately, with separate plans and separate friends. It may feel a bit bare at first, though it might also let both of you catch your breath before sitting down to talk."
+  },
+  "environment": {
+   "zh": "周围花钱的理由多，人情也多，东西在你这里过一道手就走了。有人是真的需要，有人只是顺手拿，你一时不好意思细问。",
+   "en": "There are many reasons to spend around you and many favours to return, and things pass through your hands and on. Some people truly need them, others just help themselves, and you feel awkward about asking which."
+  },
+  "hopes": {
+   "zh": "你想做个大方的人，有什么都愿意拿出来。让你犹豫的也在这里：大家习惯了来取，你怕哪天说一句「没有了」，人也就散了。",
+   "en": "You'd like to be a generous person, glad to bring out whatever you have. That's also where you hesitate: once people are used to helping themselves, you fear that the day you say “there's none left,” they'll drift away."
+  },
+  "option": {
+   "zh": "一向只有你用的东西，可能会出现在别人手里。起初也许忍不住要看一眼放回原处没有，过些日子，才慢慢适应凡事不用自己守着。",
+   "en": "Things only you used to use might turn up in other people's hands. At first you may not resist checking whether they've been put back, and only by degrees get used to not standing guard over everything."
+  },
+  "factor": {
+   "zh": "给出去之后，自己还剩多少，是这个决定里值得看的一项。不光算钱，精力和好脾气也算在内，留下的那份够不够用，只有你最清楚。",
+   "en": "How much you'd have left after giving is one thing to look at in this decision. Count strength and good temper along with the money; you know best whether what remains would be enough."
+  },
+  "gain": {
+   "zh": "看守东西很费神，走这条路，这份力气可能就省下来了。不用天天盘算够不够，也许会有闲心，去做几件没什么用处却高兴的事。",
+   "en": "Standing guard is tiring, and this path might spare you the effort. Without working out every day whether there's enough, you could have the leisure to do a few things that serve no purpose except to please you."
+  },
+  "cost": {
+   "zh": "分出去的东西，可能真的回不来：一笔钱、一本书，或一件用惯了的旧物。后来在别人手里看见它，你也许还会心疼一下。",
+   "en": "What you share out might really not come back: a sum of money, a book, some old thing you were used to having. Seeing it later in someone else's hands, you may still feel a pang."
+  },
+  "common": {
+   "zh": "你们像在学同一门课：怎么在乎，又不攥得太紧。有时一个已经松快些，另一个还绷着，合适的力道要两个人一起找。",
+   "en": "You seem to be learning the same lesson, how to care without clutching. Sometimes one has already eased up while the other is still tense, and the right amount of pressure is something you have to find together."
+  },
+  "conflict": {
+   "zh": "磕碰常出在话和手对不上的时候。东西借出去了又惦记，说了「随便用」又去数少了几样，大方和心疼挤在一处，旁边的人不知道该信哪一样。",
+   "en": "Friction tends to come when words and hands disagree. Things are lent and then fretted over; “help yourself” is followed by counting what's gone. With both signals at once, it's hard to know which to believe."
+  },
+  "communication": {
+   "zh": "把憋了一阵的话分几次说，一次放出来一点，别人才接得住。开头先提一句「不用马上回答」，两边都会松快些。",
+   "en": "Let out what you've been holding back a little at a time, so that others can take it in. Begin with “You don't have to answer right away,” and both sides can breathe easier."
+  },
+  "body": {
+   "zh": "一直绷着的劲也许松了一点，坐下来就不急着起身，吃饭也肯慢慢吃了。从前省掉的休息，可以一点点补回来。",
+   "en": "Some of the tension you've been holding may have eased; once you sit down you're in no hurry to get up, and meals can take their time. The rest you used to skip can be made up little by little."
+  },
+  "mind": {
+   "zh": "念头在两头跑：拿出来用，怕以后不够；收着不动，又觉得白白放旧了。同一笔账，早上和晚上算出来的结果常常不一样。",
+   "en": "Your thoughts run between two ends: use it, and there may not be enough later; keep it, and it just grows old on the shelf. The same sum often comes out one way in the morning and another at night."
+  },
+  "spirit": {
+   "zh": "东西减下来之后，你开始在意另一些留不住的：傍晚的光，刚出锅的一碗面，别人随口哼的歌。它们没法收藏，也就不必看守。",
+   "en": "With fewer things to keep, you've begun to care about what can't be kept: evening light, a bowl of noodles straight from the pot, a tune someone hums. They can't be collected, so they needn't be guarded."
+  },
+  "persona": {
+   "zh": "你给人的印象很大方，东西先往外分，张口就是「拿去用」。一件事刚开头，你就把底都亮了出来，过后才想起该给自己留一点。",
+   "en": "You come across as open-handed, passing things around and saying, “Take it, use it.” At the start of something you show everything you have, and only later remember to keep a little for yourself."
+  },
+  "shadow": {
+   "zh": "送出去又心疼的时候，你有时会说一句「反正也用不上」，这也许是说给自己听的。说的次数多了，哪一样真的舍得，哪一样还惦记着，连自己也不太分得清。",
+   "en": "When you miss something you've given away, you sometimes say you had no use for it anyway, and that may be meant for your own ears. Say it often enough, and it gets hard to tell what you gave gladly from what you still think about."
+  },
+  "whole": {
+   "zh": "会攒，会花，会舍不得，也会一高兴就请客，你的分寸是在这几样中间来回试出来的。哪一回给多了，哪一回留多了，都算你的，不用挑出来单独数落。",
+   "en": "You save, you spend, you find it hard to part with things, and in a good mood you treat everyone. Your sense of measure comes from trying your way among these. The times you gave too much or kept too much are yours too, and don't need singling out for blame."
+  },
+  "origin": {
+   "zh": "起头也许是一份不计较：有人先把东西拿出来，没问归谁，也没说要还。事情是从这里长起来的，到了要分清你我的时候，才觉得有些别扭。",
+   "en": "This may have begun with a kind of open-handedness: someone brought things out without asking whose they were or saying they should be returned. It grew from there, and only felt awkward when it came to sorting out what was whose."
+  },
+  "disturbance": {
+   "zh": "可能有人借走了一样你平时不肯借的东西，还回来时好好的。这么一件小事，让你守着的那条线，忽然显得画得太靠里了。",
+   "en": "Perhaps someone borrowed a thing you don't usually lend, and it came back perfectly intact. Small as that was, it made the line you've been guarding look as if it had been drawn too close in."
+  },
+  "gravity": {
+   "zh": "外面的热闹在拉你，像画里城墙前那片挤满人的集市。你坐得久了，想去逛逛，哪怕出门就要花钱、要跟人打交道。",
+   "en": "The bustle outside is pulling at you, like the crowded market before the town walls in the card. You've sat long enough and want to look around, even if going out means spending money and dealing with people."
+  },
+  "resources": {
+   "zh": "钱到手以后，好像总留不太住。有的是过日子本来就要用的，有的是你愿意给的，有的是一时没拦住的，几样混在一起，光看剩下多少，说明不了你会不会过日子。",
+   "en": "Money doesn't seem to stay long once it arrives. Some of it daily life simply needs, some you meant to give, and some slipped past you. With all of it mixed together, what's left over says little about how well you manage."
+  },
+  "roots": {
+   "zh": "住的地方也许正变得随意一些，从前收得整整齐齐的，如今有几样就摊在外面，也不急着收。要守的规矩少了，人待着倒自在。",
+   "en": "The place where you live may be growing more casual; things once put neatly away now lie about in the open, and there's no hurry to tidy them. With fewer rules to keep, it's an easier place to be."
+  },
+  "joy": {
+   "zh": "把存着的东西用掉，忽然成了一种乐趣：拆开新颜料，把好酒开给朋友喝。你的快乐正从「有」慢慢挪到「用」。",
+   "en": "Using up what you'd been saving has turned into a pleasure: opening the new paints, uncorking the good bottle for friends. Your enjoyment is slowly moving from having to using."
+  },
+  "daily": {
+   "zh": "从前样样要自己经手，如今有几件交给了别人，交完又忍不住回头看两眼。别人的做法和你不同，也能做完；空出来的时间，先别急着填满。",
+   "en": "You used to handle everything yourself; now a few tasks have gone to others, and you can't help glancing back. They do it differently and it still gets done. The time this frees needn't be filled straight away."
+  },
+  "shared": {
+   "zh": "你也许把从前只肯自己用的东西拿了出来，头几天总想去看看有没有弄坏。日子久了，上面有了别人用过的痕迹，看着可能反倒更顺眼。",
+   "en": "You may have brought out something you used to keep for yourself, and for the first few days you want to check it isn't damaged. In time it carries marks of someone else's use, and you might like it better that way."
+  },
+  "horizons": {
+   "zh": "从前认定的几条道理松动了，你倒有了兴致去看别的说法。出门带少一点，行李和成见都是，路上总有地方放新的。",
+   "en": "A few ideas you were sure of have come loose, and now you're curious about other accounts. Pack light, both luggage and preconceptions, and there's space for new ones along the way."
+  },
+  "calling": {
+   "zh": "你守着的位置，也许不像从前那样让你满足了。若把经验教给别人一些，功劳分出去一点，你的名字反而可能被更多人记住。",
+   "en": "The position you've been guarding may not satisfy you quite as it once did. If you teach some of what you know and share a little of the credit, more people may come to remember your name."
+  },
+  "community": {
+   "zh": "你也许开始肯说自己的事了，先说一件小的，看看朋友怎么接。聚会上不再只当听众，别人说不定也会多讲一点他们的。",
+   "en": "You may have begun to talk about yourself, starting with something small to see how friends take it. Once you're no longer only the listener at gatherings, others might tell you a little more of their own news."
+  }
+ }
+}

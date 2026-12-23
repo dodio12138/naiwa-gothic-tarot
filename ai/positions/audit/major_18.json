@@ -1,0 +1,187 @@
+{
+ "card": "major_18",
+ "read": 76,
+ "verdict": "画面引用准确，意象好，英文自然。最重的是逆位两段：说人早有预感却放在一边、说担心是自己喂大的好让人陪，都会伤人。结构上，正位靠「猜」撑了十段左右，逆位靠「渐渐清楚了」撑了十段左右，被压住的情绪正在松开这一层写得少。",
+ "issues": [
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "最早你就有过一点预感，因为没凭没据，随手放在了一边",
+   "why": "没有任何余地地编了用户的经历，还带责怪。亲人出事、被隐瞒的人会读成「你早知道却没当回事」。末句「现在看清的，多半是那时已经隐约知道的」又加重一次。英文同。",
+   "fix": "写成事情的状态：「一开始就有些地方没说清，当时谁也看不全」，不提用户忽略了预感。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "有些担心是自己喂大的，因为担心的时候会有人来陪",
+   "why": "给人的担忧安了一个动机（为了有人陪），近于诊断，也近于指责；长期焦虑或生病的人会觉得被说成在博关注。「这不算坏心眼」反而坐实了这个判断。",
+   "fix": "改写不好意思直说想有人陪这一点本身，不解释担心从哪里来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "抽屉里翻出的一张旧单据，让盖着的事见了光",
+   "why": "disturbance 应是猜测，这里写成已发生；说漏嘴加旧单据，很像在暗示伴侣有隐瞒，会挑起疑心。英文 brought a covered matter to light 同。",
+   "fix": "加「也许是」，例子换成中性的，如一句顺口的解释、一条迟来的消息。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一个说不上来的细节打乱了你：语气不太对",
+   "why": "整段没有余地，写成已发生；「没有证据，也没法当作没看见」会给疑心加码，和 up.message「别把猜测当事实」也相反。",
+   "fix": "加「也许」，收在「它还只是一个细节」上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "说完第二天谁也不提，但都记得",
+   "why": "断言两个人的具体经历，还断言对方心里记得；朋友、合作伙伴用这个位置时，「只在深夜才说的话」也别扭。",
+   "fix": "只写都对气氛敏感，用「也许」，删掉深夜私语和「都记得」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "后来的很多解释，都是为了配合那个最初的感觉",
+   "why": "断言用户一直在自圆其说，没有余地；用在感情问题上等于说这段关系是凭感觉硬解释出来的。",
+   "fix": "加「也许」，只说最初靠的是感觉、有些话当时没说全。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你总觉得自己被排在外面",
+   "why": "community 要求留余地，这里直接断言用户觉得被排挤；后面「也许只是通知漏发了」对真被冷落的人又显得轻巧。",
+   "fix": "改成「也许有几次你拿不准自己是不是被算在内」，不替别人解释原因。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一个没回的电话，已经被你编出了三种结局",
+   "why": "「自己猜、自己补」撑了十段：message（自己补上的）、obstacle、advice（最怕的猜测）、other（自己画上去的）、bond（凭印象补完）、conflict（起于猜）、communication（请人确认）、mind（片子自己放）、daily（边猜边做）、community（替大家想出来的）。",
+   "fix": "留五六段，其余多写直觉、梦、慢慢走、看不清时怎样安顿自己。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "毛色不同，抬头看的是同一轮月亮",
+   "why": "和 up.conflict「像画里那对黑狗和白狼，对着同一个月亮各叫各的」是同一个比喻、同一个落点，一次指两个人，一次指一个人。",
+   "fix": "两段留一段用狗和狼，另一段换小路或倒影。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "外面的消息渐渐对得上了",
+   "why": "「X 渐渐清楚、对上了」撑了十段：message（正在变清楚）、present、other（正变得清楚）、bond（误会正在解开）、environment、mind（各就各位）、resources（账变得清楚）、daily（慢慢看得清）、horizons（忽然通了一截）、calling（正在慢慢对上）。把主语换掉就能互用，压着的情绪正在松开只有 support、body 等几段。",
+   "fix": "留五六段，其余换成情绪放出来以后的样子、不再怕的具体小事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "给它们标上「不知道」，再看看这样的空白你能容下几个",
+   "why": "factor 只提出一件要掂量的事，这里变成两步作业。",
+   "fix": "直接说：有些条件现在看不清，你能容下多少空白，值得算进去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "别人以为你没兴趣，其实你已经看了三遍",
+   "why": "断言别人的看法。",
+   "fix": "改成「别人也许会以为」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "找个熟人问问，多半没有那么严重",
+   "why": "前半句对用户的描述没有余地，末句是保证式的安慰，真有矛盾时会落空。",
+   "fix": "首句加「可能」，末句停在「问问」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "看得见就没那么吓人",
+   "why": "保证写下来就不吓人，负债的人写完可能更慌；前半句也断言用户不清楚自己的账。英文 they're less alarming 同。",
+   "fix": "改成「看得见，至少知道从哪里开始」，前半句加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "做梦的素材也许都会多起来",
+   "why": "「做梦的素材」搭配别扭，夜里做梦不需要攒素材；英文 material for writing and dreams 同样怪。",
+   "fix": "改成「想象和写东西的素材」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都曾把话憋着，也都为此多猜了好多天",
+   "why": "把两个人的具体经历和对方的心思当事实写。",
+   "fix": "加「可能」，写成都不太习惯先开口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你现在也许大概明白了来历",
+   "why": "「也许」和「大概」叠用，累赘。",
+   "fix": "留一个。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "think about them at midnight",
+   "why": "「半夜」直译成 midnight，成了十二点整。",
+   "fix": "改成 in the middle of the night。",
+   "resolution": "fixed"
+  }
+ ]
+}

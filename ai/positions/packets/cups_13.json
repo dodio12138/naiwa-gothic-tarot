@@ -1,0 +1,91 @@
+{
+ "id": "cups_13",
+ "name": {
+  "zh": "圣杯王后",
+  "en": "QUEEN OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "共情",
+   "直觉",
+   "温柔"
+  ],
+  "en": [
+   "Empathy",
+   "Intuition",
+   "Compassion"
+  ]
+ },
+ "upright": {
+  "zh": "她坐在海边，手捧一只掀开盖的圣杯，读得懂别人没说出口的情绪。用共情和直觉去照顾人，也照顾自己。",
+  "en": "She sits by the sea holding a cup with its lid lifted, reading emotions no one has voiced. Care for others with empathy and intuition — and care for yourself."
+ },
+ "reversed": {
+  "zh": "情绪被别人带着走，过度付出，或者把感受藏得太深。",
+  "en": "Swept up by others' feelings, over-giving, or hiding emotions too deep."
+ },
+ "advice": {
+  "upright": {
+   "zh": "今天先听听自己的感受。",
+   "en": "Listen to your own feelings first today."
+  },
+  "reversed": {
+   "zh": "设一点边界，你的杯子也需要盖子。",
+   "en": "Set some boundaries — your cup needs a lid too."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "温柔体贴、懂得倾听的伴侣，关系里情感交流很深。",
+   "work": "适合照护、咨询、艺术类工作，凭直觉判断会很准。"
+  },
+  "reversed": {
+   "love": "情绪依赖，或总在照顾别人而忽略自己。",
+   "work": "被他人情绪消耗，判断失去客观。"
+  }
+ },
+ "picture": {
+  "zh": "银灰色阴天的海边，奶蛙戴着珍珠小冠、披着绣百合的海蓝斗篷，坐在扇贝靠背、刻着海马和海星的石王座上；一手握着精致圣杯，另一只手把杯盖掀开，杯里盛着发光的水，眼睛直视前方。海水漫上王座台阶，右下有一只螃蟹，左下有扇贝壳和白百合，远处海岬上有拱门废墟。",
+  "en": "On a silver-grey overcast shore, Naiwa in a small pearl crown and a sea-blue lily-embroidered cape sits on a stone throne with a scallop-shell back carved with seahorses and starfish; one hand holds an ornate cup while the other lifts its lid, revealing glowing water, and its eyes look straight ahead. Sea water washes over the throne steps, a crab sits at lower right, scallop shells and white lilies at lower left, and arched ruins stand on a distant headland."
+ },
+ "symbols_zh": [
+  "奶蛙坐在王座上，海蓝斗篷绣金纹和白百合，肩头一枚珍珠胸针",
+  "一顶镶珍珠和一颗乳白宝石的小金冠",
+  "精致的带盖圣杯，杯盖被另一只手掀开，杯里盛着发光的水",
+  "眼睛直视前方，没有看杯里，嘴是平线",
+  "石王座靠背是一面大扇贝，两侧石柱上刻金色海马，扶手刻海星，镶珍珠",
+  "王座立在海边，海水漫过台阶往下流",
+  "右侧是起浪的灰蓝海面",
+  "脚边是深色礁石、浅水和几只扇贝壳",
+  "台阶上有一只小螃蟹",
+  "左侧开着几朵白百合",
+  "画面上方垂下柳枝样的细枝",
+  "远处雾中的海岬上有拱门废墟"
+ ],
+ "light": {
+  "zh": [
+   "共情",
+   "细腻"
+  ],
+  "en": [
+   "Empathy",
+   "Attunement"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "失去边界",
+   "过度付出"
+  ],
+  "en": [
+   "Lost boundaries",
+   "Over-giving"
+  ]
+ },
+ "states": {
+  "lack": "别人倾诉时只想着给建议，感受不到对方的心情，关系里少了一份被懂的安心。",
+  "balance": "读得懂别人没说出口的情绪，也分得清哪些是自己的、哪些是对方的，照顾人也照顾自己。",
+  "excess": "把别人的情绪全接过来，对方难过自己更难过，最后累得顾不上自己。",
+  "blocked": "想去陪伴、照顾某个人，却被对方拒之门外，或自己也已耗尽，没有余力再给。"
+ }
+}

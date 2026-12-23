@@ -1,0 +1,305 @@
+{
+ "card": "wands_08",
+ "read": 76,
+ "verdict": "画面基本对得上，正逆位的快与堵大体分得清，建议具体可做。问题集中在三处：两个方向都过度依赖「消息和回复」；几组角色撞意思（逆位潜意识与阴影、意识与自我，正逆位的阻碍和群体）；起源、扰动、家几段把具体情节写成了既成事实。",
+ "issues": [
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "里头也许有几件是你本来就不想去",
+   "why": "和 rev.hidden「也许你心里有一部分还没同意出发，于是回信总忘了发」同一个意思、同一个例子（没回的信其实是不想去），两个角色分不开。",
+   "fix": "hidden 保留，shadow 换成这张牌的另一面，如怕停下来就显得没用、用忙来显示自己要紧。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你需要一个确定的日子",
+   "why": "和 rev.conscious「最想弄清……还要等几天」「更想要一个准信」是同一个诉求，意识和自我遮住位置名分不开；rev.present 也在等别人答复。",
+   "fix": "conscious 留「要准信」，self 改写怎么看待等待中的自己，或需要有人陪着等。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "话回得太快，意思没看全，于是一半的工夫花在了解释误会上",
+   "why": "和 up.obstacle「来不及检查就点了发送……一句没看完的话，都得回头去补」是同一个卡点：回得太快、返工。正逆位同一角色没有拉开。",
+   "fix": "逆位改写延误那一层，如凡事都等别人点头、一处堵住就全停；或只留「同时推好几件」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "定下一个日子，人真的到齐",
+   "why": "和 up.community「盼着说过的那些计划，大家真的一起上路」是同一个愿望，正逆位收在同一处。",
+   "fix": "正位改写一呼就应的热闹本身，把「计划落空」留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "一个读完就想有回音，一个想放一放再答",
+   "why": "「一个太急、一个太慢」是逆位的牌义（packet 的逆位感情义原话），rev.bond「急的那个等不到回应，慢的那个总觉得在被人催」又写了一遍，正逆位混了。",
+   "fix": "正位写太快带来的摩擦，如决定做得太快没来得及问对方一声；节奏不合留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "未读的红点挂久了",
+   "why": "前一句说的是读完了放一放再答，既然读了就没有「未读的红点」，前后矛盾；英文写的是 the silence lasts，和中文也不一致。",
+   "fix": "改成「没有回音的时间一长」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你需要有人回话，哪怕只是一声「收到」",
+   "why": "正位约 14 段落在「消息／回复」：message、present、obstacle、advice、support、self、other、hopes、conflict、communication、persona、origin、disturbance、joy。读起来像一张只讲回消息的牌。",
+   "fix": "留七八段，其余换到行程、进展、趁势、方向一致、缓冲这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你手里的消息有多新、是从谁那里听来的",
+   "why": "逆位同样约 12 段靠消息、邮件、通知、回信撑着：message、present、obstacle、advice、hidden、factor、other、environment、conflict、communication、shadow、disturbance。",
+   "fix": "留七八段，其余写太着急、方向没核对、行程取消、势头中断。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一个消息把原来的安排整个提前了，本来排在下个月的事，忽然挤到了眼前",
+   "why": "扰动写的是猜测，这里连「下个月」都定死了，没有任何余地，等于替用户编了一件事。",
+   "fix": "加「也许」「可能」，去掉过细的时间，写成一类情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一条消息，一声爽快的「好」，中间没隔几天",
+   "why": "把事情的开头写成具体情节，全段没有余地；对不上的用户会觉得在说别人。",
+   "fix": "写成底子的状态（一直是说动就动的节奏），并留一处余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "箱子摊在地上，包裹还没拆，屋里到处是做了一半的事",
+   "why": "把用户家里写成既成事实，和写作说明点名越界的「家里角落很久没动过」同类。",
+   "fix": "改成比方或可能，如「家里也许像个中转站」，去掉具体陈设。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "原先说好同行的人，也许等不到你出发的那天",
+   "why": "「等不到……那天」在中文里常用来说人已经不在，正在丧亲或陪伴病人的读者会读成另一层意思；英文 might not wait 没有这层。",
+   "fix": "改成「也许会先走一步／先改了别的安排」里不带歧义的那种，如「也许先去忙别的了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "细节说好「以后再补」，后来谁也没补",
+   "why": "开头写成已经发生的事，还带一点追究的意思，没有余地。",
+   "fix": "加「大概」「也许」，写仓促的状态，不写谁没做。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "离了手，又还没有落地",
+   "why": "画面里权杖只是在空中飞，没有人扔出它们，「离了手」给画面加了一个动作；英文 out of the hand 同样。",
+   "fix": "去掉「离了手」，只写飞在半空、还没落地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "旁人记住了你的匆忙，你带来的好主意，倒没几个人听清",
+   "why": "直接断言别人怎么看用户，没有余地，读着有点泄气。",
+   "fix": "从用户自己的角度写匆忙的开场，或加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你以为对方订了，对方以为你订了",
+   "why": "写成已经发生的事，还断言了对方当时的想法；rev.community「最后谁也没去成」也是同样的既成口气。",
+   "fix": "改成「容易卡在交接处」一类的常见情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "有些顾虑，也许只是建立在一句传了三道的话上面",
+   "why": "只说顾虑可能不可靠，暗中往「别顾虑了」那边推；考虑因素不该偏向任何一边。",
+   "fix": "把「顾虑」换成中性的「判断」或「印象」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一封信晚到，也许是一趟行程取消",
+   "why": "写作说明点名的「也许是……也许是……」句式，和 wands_07 逆位同一位置雷同。",
+   "fix": "只写一种，用别的方式留余地。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "电话、邮件、行程都不隔夜",
+   "why": "up.past「几乎没有隔夜的」已经用过同一说法，up.mind 又有「隔了一夜」。",
+   "fix": "daily 换一种说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You're ready, and it's stuck with someone else",
+   "why": "it 没有先行词，中文的「事情」没有译出来，第一眼读不通。",
+   "fix": "写明 things are stuck 或 the matter is stuck。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "it can serve as somewhere to put in and rest",
+   "why": "put in 是船只靠港的说法，单独用在家里，多数读者看不懂。",
+   "fix": "改成 a place to stop and rest。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你翻来覆去想的多半是「要是当时早一点」",
+   "why": "正在丧亲的人读来像在说「是你晚了」，伤人。",
+   "fix": "改成盯着最大最卡的那一件。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在家待的时间不长……写上几点回来",
+   "why": "把家里的情形写成事实，还假设家里有人等。",
+   "fix": "加「也许」，字条换成留一盏灯。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们之间有一种接得上的默契",
+   "why": "共同基础写成既成事实。",
+   "fix": "加「大概」；逆位同一位置「你们都容易急」也一并加了余地。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那段时间总是赶，又总是误点",
+   "why": "「那段时间」没有交代，像在说一段用户确有的经历。",
+   "fix": "改成「有一段时间」，去掉消息走样。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "慢的那个总觉得在被人催",
+   "why": "关系写成既成事实，还断言了其中一方的感受；正位「你们近来往来很密」同样。",
+   "fix": "正逆位都加上从用户这边看的口吻。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这话不太好承认",
+   "why": "全套阴影扎堆用「承认」（common_wands_07 第 7 条）。",
+   "fix": "去掉这半句。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "赶路的你和站定了看的你",
+   "why": "自性「X 的你和 Y 的你」骨架，逆位「两种都算你」同样。",
+   "fix": "正逆位都换骨架。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "到时还是你说了算",
+   "why": "三张牌的未来都用「由你决定」收尾。",
+   "fix": "改写成留一两天空白。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

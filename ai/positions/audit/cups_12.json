@@ -1,0 +1,160 @@
+{
+ "card": "cups_12",
+ "read": 76,
+ "verdict": "整体合格：画面全部对得上牌面，逆位没有写成画变了，预测和对方口吻都守住了。主要问题是逆位反复用「答应了没做到」，几处直接给用户定了性，另有一组正逆位说的是同一件事。",
+ "issues": [
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "就不能只交换好听的话了",
+   "why": "「只说好听的、不谈账单分工」是逆位的意思，和 rev.shared「不愿谈谁出多少、谁做多少」说的是同一件事、同一个结论，正逆位分不开。",
+   "fix": "正位改写真诚靠近时怎样把心意和东西分给对方，把「不肯谈实际」留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "后来遇到麻烦，你也没舍得把它当成一笔账来算",
+   "why": "这个角色还用在「初始状态」（已经习惯了的平衡）。这段讲的是一次心动的开头和后来的麻烦，没有平衡可言，套进去别扭；「后来遇到麻烦」也是不加余地地替用户编了后续。",
+   "fix": "写成一直垫在底下的状态（凭喜欢维系、没谈过条件），去掉「后来遇到麻烦」。",
+   "resolution": "fixed",
+   "reason": "「初始状态」已改用 past，这一半理由不再成立；「后来遇到麻烦」替用户编后续这一半成立，已改。"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "事情从一个美好的印象开始",
+   "why": "同上：只讲开头和后果，放到「初始状态」读不出原本习惯了的平衡；整段是断言，没有「也许」。",
+   "fix": "改写成「一直靠好印象撑着、条件没说清」的原有状态，并加一处余地。",
+   "resolution": "fixed",
+   "reason": "「初始状态」已改用 past，这一半理由不再成立；缺余地这一半成立，已改。"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有时你闹情绪，是想让人来哄",
+   "why": "阴影写的是本人不愿承认的部分，这里却直接断言动机，没有「也许」「可能」，读来像在数落人撒娇。",
+   "fix": "加余地，并换成不带评判的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "又不好意思直说",
+   "why": "和 rev.self「盼着有人能看懂，等久了难免闹情绪」是同一个意思：想被在意、不说、闹情绪。遮住位置名，自我和阴影分不开。",
+   "fix": "保留 self，shadow 换成这张牌的另一面（如爱上的是想象、享受被追逐）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "答应得快，抽身也快，不太敢把话当真",
+   "why": "没有依据就告诉用户别人觉得自己说话不可信，语气是指责；「别人可能会发现」也在替别人下判断。",
+   "fix": "写热情的开场和后劲不足的感觉，从用户自己的角度说，不写别人不信他。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "群里数你答应得最热闹，临到那天又不想出门",
+   "why": "逆位 38 段里有 9 段落在许诺／答应／说好的没兑现（message、past、advice、environment、option、conflict、persona、disturbance、community），连着看像一直在说同一件事。",
+   "fix": "留三四段，其余换成情绪起落、理想化、沉迷想象等别的侧面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你爱上的常是开头",
+   "why": "只爱开头、后面就撤，在 rev.obstacle「转头去找下一个心动的开始」、rev.persona「开头总是很漂亮」、rev.calling「就想换个方向」里都说过。",
+   "fix": "joy 或 obstacle 留一处，其余换角度。",
+   "resolution": "fixed",
+   "reason": "joy 原样保留，重复改在另外三处：obstacle、persona、calling 不再说「只爱开头」。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "还没填上日期",
+   "why": "「缺一个具体日期／安排」在正位出现 6 次（obstacle、advice、bond、environment、conflict、mind），逆位 message、communication 又用。",
+   "fix": "正位保留 advice 和 bond，其余换别的具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你对漂亮话已经有了分辨力",
+   "why": "写作说明要求逆位助力不要都落在「你已经分得清」，三张样例牌的 rev.support 全落在这里。",
+   "fix": "从这张牌自己的特质里找：感受细、想象力足、肯表达。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们正在互相靠近，有些话已经到了嘴边",
+   "why": "没有「在你看来」，等于断言对方也在靠近、也有话想说；正在疏远或刚分开的人抽到会难受。逆位同一段就加了「在你看来」。",
+   "fix": "加上「在你看来」或「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "听见你进门会应一声",
+   "why": "把安心等同于家里有人应声，独居或刚失去家人的人读来刺痛，后面「可以重新攒起来」又像说人可以替换。",
+   "fix": "换成不预设同住者的例子，如有人记得你的口味、常去的一家店。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你很清楚自己想要一份用心的东西",
+   "why": "「一份用心的东西」指什么不清楚，要读到下一句才能猜。",
+   "fix": "说具体：想要一段认真的来往、一件用心做的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "难的只是迈出第一步",
+   "why": "套话，而且和 rev.future「有了第一个实际的动作」重复。",
+   "fix": "收在浅河的画面上，去掉「第一步」的说教。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "When words sound this pleasant",
+   "why": "this 没有所指，读者不知道是哪些话；中文是泛指「好听的话听得正顺耳时」。",
+   "fix": "改成泛指，如 When kind words are going down easily。",
+   "resolution": "fixed"
+  }
+ ]
+}

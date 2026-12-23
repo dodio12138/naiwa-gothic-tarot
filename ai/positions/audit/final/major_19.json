@@ -1,0 +1,249 @@
+{
+ "card": "major_19",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼前有件事其实进展得不错，你说起它时，声音都亮了一点。",
+   "why": "每日一签也用这段。刚失去亲人、失业、在陪护的人抽到，会被断言「其实挺好的」。",
+   "zh": "眼前也许有件小事进展得不错，你说起它时，声音会亮一点。留意这种不用找理由的高兴，再小也算，它有时比分析更早告诉你哪里对了。",
+   "en": "Some small thing in front of you may be going rather well, and your voice brightens a little when you mention it. Notice gladness that needs no reason, however slight; it sometimes knows what's right before your analysis does.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你正做得顺手，有问题当场就能说开，不用猜来猜去，一天下来也不怎么累。",
+   "why": "重病、陪护、手头紧的人被断言「你很顺、你不累」，既不是事实又像没看见他们的难处。",
+   "zh": "眼前也许有件事是摊在明处的，谁做什么、走到哪一步，大家都看得见。有问题当场就能说开，不用猜来猜去，光这一点就省下不少力气。",
+   "en": "There may be one matter that's all out in the open: who is doing what, and how far along it is. Problems can be talked through on the spot with no guessing, and that alone saves a good deal of effort.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "高兴的事一个人留着，你总觉得少了点什么；对面也跟着笑开，这份高兴才算齐。",
+   "why": "独居、没有朋友的人读到，是「你一个人的高兴不算完整」。",
+   "zh": "你挺喜欢不端着的自己，也不想多解释。高兴的事，你愿意有人一起听听；要是眼下没有这样的人在旁边，这份高兴也照样是你的。",
+   "en": "You rather like yourself with no pose to hold and little to explain. When something good happens you'd be glad of someone to tell; if there's no such person nearby just now, the gladness is still yours.",
+   "resolution": "fixed",
+   "note": "成立。中文补「要是」，不断言身边没人，和英文 if 对上。"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你还没进门，笑声已经先进来了。",
+   "why": "写成用户的固定样子，正在难处的人读来完全不是自己。",
+   "zh": "状态好的时候，你还没进门，笑声已经先进来了。自我介绍不超过三句，第三句多半是「那就开始吧」，袖子都已经卷好了。",
+   "en": "When you're in good form, your laugh comes through the door before you do. You introduce yourself in three sentences at most, the third is usually “right, let's start”, and your sleeves are already rolled up.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "身体眼下喜欢动起来：骑车，散步，在草地上坐一会儿，玩累了，晚上也睡得沉。",
+   "why": "重病、行动不便、睡不着的人，被断言身体想动、睡得沉。",
+   "zh": "白天待在有光的地方，人也许会精神些。想动就动一动，散步、骑车都好；不想动的日子，在窗边坐一会儿，也算晒过太阳。",
+   "en": "Spending the day somewhere bright may leave you a little livelier. Move if you feel like moving, on foot or by bicycle; on days when you don't, sitting by the window for a while counts as time in the sun too.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "能不能坦然讲给身边的人听",
+   "why": "身边的人正是伤害他的人时，不敢讲不等于决定有问题。改成「信得过的人」。",
+   "zh": "可以想想，这个决定能不能坦然讲给一个你信得过的人听。如果有哪一部分总想含糊带过，它的分量也许比你列出来的那几条都重。",
+   "en": "Consider whether you could tell someone you trust about this decision quite openly. If there's a part you keep wanting to blur, it may weigh more than the points already on your list.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "先是有点晃眼，接着就松快了：既然都看见了，往后不用再猜，也不用再替谁圆。",
+   "why": "扰动位写的是变故。刚听到诊断结果、刚知道伴侣出轨的人，正好对上「有人说了一句大实话」，接着被告知「你就松快了」。",
+   "zh": "也许是谁说了一句大实话，把含混了很久的事照得清清楚楚。先是晃得睁不开眼，要过一阵才看得清。看见了未必好受，只是往后不用再猜，也不用再替谁圆。",
+   "en": "Perhaps someone said a plain true thing, and what had been hazy for ages stood in full light. At first it dazzles, and it takes a while before you can look. Seeing it may not feel good; still, there's no more guessing and no more covering for anyone.",
+   "resolution": "fixed",
+   "note": "成立，用改稿，英文理顺「先晃眼、过一阵才看得清」。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "请朋友吃顿饭，买两张连座的票，周末去海边的车费。花在这上头的钱，你很少觉得冤枉。",
+   "why": "手头紧或没有朋友的人，被写成常常请客看演出。",
+   "zh": "东西到了你手里，用得高兴才算值，跟贵不贵关系不大：一顿慢慢吃的饭，一件穿旧了还喜欢的衣服，一个不花钱的晴天下午。",
+   "en": "To you, things earn their worth by being enjoyed, and price has little to do with it: a meal eaten slowly, a coat you still love now that it's worn, a sunny afternoon that costs nothing.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "一起做事的人受你感染，手脚也快了起来，收工前的核对倒常被省掉。",
+   "why": "假设用户有工作、有同事，而且正顺利；失业的人读来刺眼。",
+   "zh": "手上的事做得顺时，进度看得见，一上午就能划掉好几项。旁边要是有人一起忙，也会跟着快起来，收尾前的核对倒容易被省掉。",
+   "en": "When things flow, progress is visible and several items can be crossed off by noon. Anyone working beside you speeds up as well, though the final check before you finish is the step that's easily skipped.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.shared",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "Now that you've each been open about where you stand, things are much lighter",
+   "why": "中文「说开以后」可以是条件，英文说成已经发生、已经轻松。中文也补一点余地。",
+   "zh": "把各自的情况都说开以后，你们之间可能会轻松许多：钱怎么花，怕什么，哪里需要帮忙，都能说。亲近到这一步，靠的是谁也不用装。",
+   "en": "Once you've each been open about where you stand, things may be much lighter: how money gets spent, what scares you, where you need help. This kind of closeness rests on nobody having to pretend.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "q": 3,
+   "severity": "中",
+   "quote": "有你在，一群人容易玩到一块儿去，你也真心喜欢这种热闹。",
+   "why": "没有朋友群的人被断言是人群里的中心，读来只剩反差。",
+   "zh": "碰上合得来的人，哪怕只有一个，你也很快就能玩开。说起以后，不妨少藏一点，想去哪里、想做成什么，讲出来，才可能有人接着往下添。",
+   "en": "With people you click with, even just one, you're soon at play. When it comes to your hopes, you could hide them a little less; say where you'd like to go or what you'd like to make, and somebody may add the next line.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "日子说不上坏，就是亮不起来。",
+   "why": "丧亲、重病、欠债的人会被告知「没那么糟」，后面「等自己跟上来」又像在催他快点好。",
+   "zh": "日子照常过着，就是亮不起来。饭照吃，玩笑也接得上，只是兴致来得比平时迟，别人已经乐开了，你还在后头，这会儿不用急着跟上。",
+   "en": "The days go on as usual, they just won't brighten. You eat your meals and join in the jokes, but your enthusiasm turns up late. Others are already laughing and you're some way behind; there's no hurry to catch up.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "you sulk a little and then want another go",
+   "why": "「闷上一会儿」是难受，sulk 是赌气，对正难过的人带贬义。中文不用改。",
+   "zh": "你的乐观打了点折，底子还在。一件事不顺，你闷上一会儿，还是愿意再试一次，这股孩子气的不服输，眼下正好用得上。",
+   "en": "Your optimism has taken a dent, but the base of it is sound. When something goes wrong you go quiet for a while and then want another go, and that childlike refusal to quit is just what's useful now.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你觉得自己没有理由不开心，于是连闷闷不乐也要藏起来。你需要一个可以不笑的地方，在那里待够了，再笑就不费力了。",
+   "why": "确实有理由难过的人，被断言「没有理由不开心」；末句又暗示待一阵就该笑得出来。英文 passing gloom 更把它说轻了。",
+   "zh": "你也许觉得自己不该不开心，于是连难过也要藏起来。你需要一个可以不笑的地方，想待多久都行，不用惦记什么时候该笑回来。",
+   "en": "You may feel you oughtn't to be unhappy, and so you hide it even when you are. You need somewhere you're allowed not to smile, for as long as you like, without wondering when you're due to start again.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "天没有变，只是近来云多，几件没办顺的小事占了心思",
+   "why": "关系里真出了大事的人（被骗、被伤害），会读成「没那么严重，只是小事」。",
+   "zh": "你觉得两个人之间的笑声，比平时小了一点。近来云多，说好一起出门晒太阳的日子一直没定下来。阴着就先阴着，不用为了谁装出晴天的样子。",
+   "en": "To you, the laughter between you has grown a little quieter. It's been cloudy of late, and the day out in the sun you talked about still has no date. Let it be overcast for now; nobody has to put on fine weather for the other's sake.",
+   "resolution": "fixed",
+   "note": "成立。原改稿「搁在各自心里没说」和 rev.common 的报喜不报忧撞了，换成不必装晴天。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你靠兴奋撑着，玩也要做最后一个走的人，回到家才发现整个人是空的。",
+   "why": "断言用户爱玩到最后；陪护、重病的人累，却不是玩累的。",
+   "zh": "兴奋的时候你容易忘了累，非要到停下来，才发现整个人是空的。太阳底下待够了，也要有阴凉，午后安静坐半小时就很好。",
+   "en": "When you're excited it's easy to forget you're tired, and only on stopping do you notice that you're spent. After enough sun a body wants shade too, and half an hour of sitting quietly in the afternoon does nicely.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "心情一好，手就松，请客、添置、答应帮忙，样样觉得负担得起。事后一数，花掉的比想的多",
+   "why": "欠债、手头紧的人会读成「钱紧是你自己乱花的」，而且全写成事实。",
+   "zh": "心情好的时候，请客、添置、答应帮忙，样样都可能觉得负担得起。事后一数，花掉的也许比想的多，真正想要的那样还排在后面。",
+   "en": "In a good mood, treating people, buying things and offering favours can all seem affordable. The total afterwards may be higher than you thought, with the one thing you really wanted still waiting its turn.",
+   "resolution": "fixed",
+   "note": "成立，用改稿。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "周围的气氛是敞开的，像画里那道矮石墙，分出了地方，又不挡视线。有人替你叫好，也有人肯把你介绍给别人。",
+   "why": "和 up.community 同类：断言身边有人叫好、有人引荐，独居没朋友的人读来刺眼。",
+   "zh": "你身边也许有一处敞开的地方，像画里那道矮石墙，分出了地界，又不挡视线。在那里，可能有人愿意替你叫好，也有人肯把你介绍给别人。",
+   "en": "There may be somewhere open near you, like the low stone wall in the card, which marks off a space without blocking the view. Someone there might be glad to cheer you on, or to introduce you around.",
+   "resolution": "fixed",
+   "note": "补余地。",
+   "by": "fixer"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.obstacle",
+   "ok": true,
+   "note": "说难度估少了，和 factor、daily 分得开。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "讲按最顺的情形估算，和 obstacle 相近但问法不同，可以留。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": true,
+   "note": "平淡的一天，没有断言原因，可以留。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": true,
+   "note": "敲桌子和 knock on wood 中英都通。"
+  },
+  {
+   "at": "rev.spirit",
+   "ok": true,
+   "note": "「不必逼自己马上热起来」对难过的人是松的，可以留。"
+  }
+ ]
+}

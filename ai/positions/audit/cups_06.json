@@ -1,0 +1,227 @@
+{
+ "card": "cups_06",
+ "read": 76,
+ "verdict": "画面准确，两张人物的手和视线都写对了，正位温和有细节，没有替用户编童年。问题主要在逆位有几段会刺到留着亲人遗物、或过去并不美好的人；正位八段都在说「给了不求回报」，关系类几段收得相近。",
+ "issues": [
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "真正珍贵的也就几样，其余的占着地方，也占着你的心思",
+   "why": "留着亲人遗物的人读来，是说大部分该扔；还断定了哪些不珍贵。和 rev.advice「挑一件留在看得见的地方，其余的收进箱子」又是同一件事。",
+   "fix": "不评哪些珍贵，写「哪一样真正舍不得，你心里可能有数」一类；清理旧物留给 advice。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "被剪掉的部分并不想为难你，只是也该在故事里占上一行",
+   "why": "过去如果有过伤害，「并不想为难你」就是错的，后半句还在催人把它讲出来。",
+   "fix": "停在「也许因为不太想提另一面」，写这份不想提也可以理解，不要求补上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你对往后的愿望也很朴素：大家都还在，还能时常碰头",
+   "why": "群体位要留余地，这里直接断定用户有几位老朋友、愿望是什么；刚失去朋友或亲人的人读到「大家都还在」会很刺。",
+   "fix": "加「也许」，愿望换成「有几个能随时坐下来聊的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你以为日子停在原处，它其实一直在走",
+   "why": "没有余地地指出用户想错了，正在怀念逝者的人读来像在催。",
+   "fix": "去掉「你以为」，只写邀约回得慢、老照片翻得勤。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "当时因此错过了一些东西",
+   "why": "断定用户因为念旧错过了什么，带一点责怪，也近于编经历。",
+   "fix": "加「也许」，或只写那时新的东西总显得差一点。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "在别人看来，你像个守着老规矩的人",
+   "why": "没有依据地说别人怎么看用户，后面「把人挡在了半步之外」是在数落。",
+   "fix": "从用户自己的习惯写，如开头时喜欢先问从前怎么做的，不写别人被挡住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有些地方回不去了，房子还在，人已经散了",
+   "why": "正在丧亲的人在代价位读到这句很重；内容也和 rev.option、rev.disturbance 重复（见下条）。",
+   "fix": "代价写放下比较、改讲一个朴素些的故事，去掉「人已经散了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "你可能会发现旧地方已经换了样子，熟门熟路用不上了",
+   "why": "这一位用在任何两个选项上，这句只适合「回去」的选项，和用户的选择无关时读不通。旧地方变了样又见于 rev.disturbance「熟悉的地方换了招牌，人也认不全了」和 rev.cost。",
+   "fix": "写处在这一边的状态：老经验帮不上忙、要重新摸索，不设定有个旧地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "是给出去时不计较的那一下",
+   "why": "「给了不求回报」在正位撑了八段：message「不求回报」、past「对人好不用想理由」、advice「不必等回礼」、conscious「不去算谁欠了谁」、self「不带条件地善待」、other「伸手就递，不多解释」、spirit、origin「没说要还」。conscious、self、spirit 尤其分不开。",
+   "fix": "保留 message、origin、other，conscious 写想要的生活步调，self 写需要一处不用装大人的地方，spirit 换成记得和被记得。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你有一些老交情，平日不常走动，真开口时也用不着寒暄太久",
+   "why": "和 up.common「哪怕很久没见，随便从哪一样说起，都能接得上」、up.community「聚会不挑地方，坐下就能聊」是同一句话；还直接断定用户有这样的老朋友。",
+   "fix": "support 换成这张牌自己的力量，如记得别人的好、肯先示好；老朋友一开口就能聊只留给 common。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你们都习惯躲进老话题里",
+   "why": "和 rev.bond「你们聊得最起劲的总是从前，一说到最近就冷了场」、rev.community「话题总绕着当年打转」是同一件事，关系、共同基础、群体都分不开。",
+   "fix": "bond 保留；common 写共有的旧日标准或都舍不得改的习惯；community 换别的侧面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "有些旧事你讲得很美",
+   "why": "「记忆把难处剪掉了」四处同义：rev.message「悄悄裁掉难处」、rev.shadow「被剪掉的部分」、rev.hopes「当初略过的难处」、rev.cost「那个常拿来安慰自己的好故事」，rev.factor 也落在记忆版本和真实的差距。",
+   "fix": "message 和 factor 保留，shadow、hopes 换角度。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "守着老规矩的人",
+   "why": "「老规矩」又见于 rev.environment「照老规矩办事」、rev.roots「没人说得清来由的老规矩」，rev.daily、rev.obstacle 也是旧办法不肯换。",
+   "fix": "留一处「老规矩」，其余写具体的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "盼着回去和不敢回去，说的是同一扇门",
+   "why": "和 rev.hopes「你迟迟没去敲门」同一个比方、同一个想回又不敢回；门还见于 up.present「旧事常来敲门」、rev.hidden「一直找错门」。",
+   "fix": "门只留 up.hopes，rev.hopes 换骨架写「想听到和以前一样」这句话本身。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一条问候，也许是箱子里翻到的一封信",
+   "why": "「也许是 X，也许是 Y」在正位连用三次：up.common「也许是一条常走的街，也许是一首歌」、up.roots「也许在一股饭香里，也许在一个肯给你留灯的人那里」。扰动用这个句式也是写作说明点名要避开的。",
+   "fix": "扰动只写一样，如一条忽然收到的问候。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "你也许不大愿意承认",
+   "why": "写作说明点名不要用的阴影开头。",
+   "fix": "直接写对人好时心里也在等。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "画里一大一小，一个递花，一个摊开手去接",
+   "why": "按语序会读成大的递花、小的来接，画里正相反，是小的那只递杯；英文写对了。",
+   "fix": "改成「小的递花，大的摊开手去接」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一个住处用久了",
+   "why": "住处不说「用」。",
+   "fix": "「一个地方住久了」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the you who wants caring for both belong",
+   "why": "wants caring for both 连在一起，先会读成「想照顾两者」，要回头再读。",
+   "fix": "the you who wants to be cared for: there's room for both。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "happy half the day over a bunch of flowers",
+   "why": "「高兴半天」逐字翻，英文读成真的半天。",
+   "fix": "happy for hours over a bunch of flowers。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "more than any handsome résumé",
+   "why": "handsome 不这样形容履历。",
+   "fix": "an impressive CV。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "call you by your old name",
+   "why": "会读成你改过名字；中文是旧日的称呼。",
+   "fix": "call you by an old nickname。",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "card": "wands_06",
+ "up": {
+  "message": {
+   "zh": "有人夸你时，你的第一反应值得看一眼。那句脱口而出的「哪里哪里」，也许正把一份实在的肯定挡在门外。",
+   "en": "Your first reaction when someone praises you is worth a look. That automatic “oh, it was nothing” may be keeping a perfectly solid compliment outside the door."
+  },
+  "past": {
+   "zh": "你也许有过被人看见的时候，名字有人念，做成的事有人鼓掌。掌声响起来反倒听不清什么，真正记住的，可能是散场后某个人轻声说的那一句。",
+   "en": "There may have been a time when you were seen: your name was spoken and what you'd done was applauded. Applause is hard to make out, though, and what you kept may be one thing somebody said quietly after the crowd had gone."
+  },
+  "present": {
+   "zh": "也许有件事你做成了，消息正在传开，周围看你的眼光有了些变化。你可能还在适应这个高度，看得远了，和人说话却得低一低头。",
+   "en": "You may have pulled something off, with word spreading and people looking at you a little differently. Perhaps you're still getting used to the height: the view is longer, but you have to lean down to talk to anyone."
+  },
+  "future": {
+   "zh": "努力也许会被更多人看到，或许还有一次公开的肯定。掌声过去以后，来找你的人可能多起来，有道喜的，也有请你帮忙的，日子比从前热闹一点。",
+   "en": "More people may notice your effort, perhaps even publicly. After the applause, others might come looking for you, some with congratulations and some with requests, and life could be a little busier than before."
+  },
+  "obstacle": {
+   "zh": "掌声有点太好听了。你开始挑那些容易被夸的事来做，难看的、慢的、没人围观的部分，就一天天搁在那里。",
+   "en": "The applause sounds a little too sweet. You've begun choosing work that's easy to praise, while the slow, unglamorous parts that nobody watches sit there day after day."
+  },
+  "advice": {
+   "zh": "从出过力的人里选一位，当面告诉对方，哪一步是靠了那份帮忙才走成的。说得越细越好，比群发一句感谢管用。",
+   "en": "Pick one person who helped and tell them face to face which step you couldn't have managed without them. The more detail the better; it does more than a thank-you sent to everyone."
+  },
+  "support": {
+   "zh": "你手上有一份实打实的成绩，拿得出来，也经得起问。谈条件、开新头、请人帮忙的时候，可以让它先替你说几句话。",
+   "en": "You have a real result in hand, one you can show and answer questions about. When you're negotiating, starting something new or asking for help, let it speak for you first."
+  },
+  "hidden": {
+   "zh": "上一次的成功，可能比你以为的更会指路。挑下一步时，你也许会不知不觉选了最像上回的那条，哪怕眼前已经是另一件事。",
+   "en": "Your last success may be doing more of the steering than you realise. When choosing a next step, you might drift towards whichever one looks most like it, even though this is a different matter."
+  },
+  "conscious": {
+   "zh": "你想被认可，而且要堂堂正正的那种：有名字，有结果，大家都看得到。你把它当作目标，一步一步都是照着它排的。",
+   "en": "You want recognition, and the honest kind: your name on it, a result behind it, visible to all. You treat it as a goal, and each of your steps has been laid out towards it."
+  },
+  "self": {
+   "zh": "做成了，你心里是认账的，只是一开口又先垫一句「运气好」。你也想大大方方地被祝贺一次，不用马上谦虚，也不用马上说下一步。",
+   "en": "You know very well that you did it, yet when you speak you still lead with “I got lucky.” You'd like to be congratulated properly for once, without having to be modest at once or announce the next step."
+  },
+  "other": {
+   "zh": "在你眼中，对方正是风光的时候，身边围着人，自己倒沉得住气。你像站在街边看那匹披着金绣的白马，有点佩服，也有点不知道怎么走近。",
+   "en": "In your eyes this person is having their moment, surrounded by people yet quite composed. You feel like a bystander watching that white horse in its gold embroidery, impressed and a little unsure how to approach."
+  },
+  "bond": {
+   "zh": "从外面看，你们正在很有光彩的一段，也许有人起哄，有人称赞。热闹是给外面看的，关上门以后怎么说话，才是你们自己的部分。",
+   "en": "From outside, the two of you seem to be in a shining phase, perhaps with some cheering and a few compliments. The fanfare is for others; how you talk once the door is closed belongs to you."
+  },
+  "environment": {
+   "zh": "周围也许有人在为你叫好，愿意替你说话，门也比往常好敲一点。场面一热，客气话和真承诺听起来差不多，你得费点心才分得开。",
+   "en": "There may be people around you cheering and speaking up for you, and doors that open a little more easily than usual. In a warm crowd, politeness and real promises sound alike, and it takes some care to tell them apart."
+  },
+  "hopes": {
+   "zh": "大家喊得响的时候，你很受用，也会留意有谁没鼓掌。你想把这份好多留一阵，又想到下回人家会拿它来比，花瓣还没落完，心已经先绷上了。",
+   "en": "You enjoy it when the cheering is loud, and you notice who isn't clapping. You'd like to make this last, then remember that next time will be measured against it, and you're tense before the petals have finished falling."
+  },
+  "option": {
+   "zh": "路上可能有人叫得出你的名字，做得好有人喝彩，做得不好也容易被看见。你也许会把背挺直一点，出门前多照一眼镜子。",
+   "en": "People in the street might know your name, cheering when you do well and noticing when you don't. You may stand a little straighter, and give the mirror one more glance before going out."
+  },
+  "factor": {
+   "zh": "有一点可以掂量：假如没有人鼓掌，这件事你还愿意做多久。这个答案只有你知道，它和名次、头衔一样，是条件之一。",
+   "en": "One thing to weigh is how long you'd go on doing this if nobody clapped. Only you know the answer, and it counts as one of the terms, alongside rank and title."
+  },
+  "gain": {
+   "zh": "做过的事，也许这回有名有姓。画里的人群举着权杖欢呼，你可能不需要那么大的场面，有几个人说得出你好在哪里，就够高兴一阵。",
+   "en": "This time what you did might have your name on it. The crowd in the card cheers with staffs raised; you may not need anything so grand, and a few people who can say exactly what you did well could be enough to please you."
+  },
+  "cost": {
+   "zh": "风光也占时间。你也许要应付更多场合，回更多消息，原本留给手艺的下午得分出去一些，想静下来做事，要另外找空当。",
+   "en": "Being celebrated takes time. There may be more occasions to attend and more messages to answer, and some of the afternoons you kept for the work itself could go to them. Quiet hours would have to be found elsewhere."
+  },
+  "common": {
+   "zh": "要是一起做成过什么，提起来你们多半都会坐直身子。这份骄傲归两个人，谁出的主意、谁跑的腿，也许早就分不太清了。",
+   "en": "If you've accomplished something together, mentioning it probably makes you both sit up straighter. The pride belongs to the two of you, and who had the idea and who did the running may no longer be very clear."
+  },
+  "conflict": {
+   "zh": "掌声常常只落在站在前头的那位身上。后面跑腿、熬夜的那一份，要是一句「多亏有你」都没等到，心里就空了一块，再说起别的事，口气也跟着硬了。",
+   "en": "Applause usually lands on whoever is standing at the front. If the errands and late nights behind it never hear so much as “I couldn't have done it without you,” that leaves a hollow, and the tone hardens when other matters come up."
+  },
+  "communication": {
+   "zh": "讲自己的成果时，说清做了什么、难在哪里就够了。说完把话头递过去，问问对方那边怎样，这场聊天才不会变成领奖词。",
+   "en": "When you talk about what you achieved, it's enough to say what you did and what was hard about it. Then hand the conversation over and ask how things are on their side, so it doesn't turn into an acceptance speech."
+  },
+  "body": {
+   "zh": "你可能走路带风，累了也因为在兴头上没觉出来。这股精神有一半是借的，热闹散了就要还，到时候早点睡，周末赖一会儿床，都很正常。",
+   "en": "You may have a spring in your step, too elated to notice you're tired. Half of that vigour is on loan and falls due when the celebration ends; early nights and a lazy weekend morning are perfectly normal then."
+  },
+  "mind": {
+   "zh": "你还在回放成功的那几个瞬间，顺手想好了下一场怎么更漂亮。计划一个比一个大，可能还没顾上想，这一路该谢谢谁。",
+   "en": "You're still replaying the best few seconds, and already planning how to make the next one finer. Each plan is bigger than the last, and you may not have got round to thinking whom to thank."
+  },
+  "spirit": {
+   "zh": "杖顶那一圈月桂叶本身很轻，你看重的是为它花掉的那些清早。有人因为你做成的事高兴，那些清早就都有了着落。",
+   "en": "The ring of laurel at the top of the wand weighs very little; what you value are the early mornings it took. When something you've accomplished makes somebody glad, all those mornings have found their place."
+  },
+  "persona": {
+   "zh": "你知道该在哪一级台阶上停一停，让大家看清楚再往下走。这份派头不讨人嫌，因为身边的人，你也会一个个叫出名字来。",
+   "en": "You know which step to pause on so that everyone can get a good look. Nobody minds the show, because you also introduce the people beside you, one by one, by name."
+  },
+  "shadow": {
+   "zh": "安静下来的晚上，你也许会把那些夸奖的话翻出来再读一遍。想多听几句并不丢人，只是读到第三遍，手边的茶可能已经凉了。",
+   "en": "On a quiet evening you may go back to the compliments and read them over again. There's no shame in wanting a few more; it's just that by the third reading, the tea beside you may have gone cold."
+  },
+  "whole": {
+   "zh": "桂冠摘下来以后，你照样得去排队买菜。两种日子都认作自己的，风光时就不用绷着，平常时也不觉得少了什么。",
+   "en": "Once the laurels come off, you still have to stand in line at the grocer's. Count both kinds of day as your own, and you needn't stay stiff through the splendid ones or feel short of anything in the plain ones."
+  },
+  "origin": {
+   "zh": "也许是一次漂亮的开场给这件事打了底：早早就有人说好，你也因此多了几分胆量，期待是跟着掌声一起来的。",
+   "en": "A handsome opening may have laid the ground for this. Praise came early and gave you some extra courage, and the expectations arrived together with the applause."
+  },
+  "disturbance": {
+   "zh": "也许是名字上了榜，或者作品忽然被许多人传来传去。道喜的话回到第三天，你有点想念没人留意的时候，可以安安静静地把东西做坏。",
+   "en": "Perhaps your name made the list, or your work was suddenly being passed around. By the third day of answering congratulations, you rather missed being unnoticed, when you could spoil a piece of work in peace."
+  },
+  "gravity": {
+   "zh": "像是街那头有人在喊你的名字，脚步很难不快起来。吸引你的是被认得、被需要，还有一点想证明给谁看的心思。",
+   "en": "It's as if someone were calling your name from the end of the street, and it's hard not to walk faster. What attracts you is being known and needed, plus a slight wish to prove something to somebody."
+  },
+  "resources": {
+   "zh": "别人对你的信任，是你这时候最好用的本钱，有人肯信你，事情就好开头。它攒得慢，丢得快，你把它看得和进账一样要紧。",
+   "en": "People's trust in you is the most useful asset you have at the moment; when somebody believes in you, things get started easily. It's slow to build and quick to lose, and you hold it as important as the money coming in."
+  },
+  "roots": {
+   "zh": "让你安心的地方，大概是不看名次的：有没有好消息，椅子都一样好坐，也没有谁要你再讲一遍是怎么赢的。",
+   "en": "The place that settles you is probably one that keeps no rankings: good news or none, the chair is just as comfortable, and nobody asks you to tell again how you won."
+  },
+  "joy": {
+   "zh": "你喜欢有观众的快乐：唱歌要有人打拍子，画完要立刻拿给人看。喜欢上谁时也大大方方，巴不得整条街都知道。",
+   "en": "You like your pleasures with an audience: someone clapping in time while you sing, someone to show the drawing to at once. You're open about falling for people too, and would happily let the whole street know."
+  },
+  "daily": {
+   "zh": "最近做事顺手，烤的点心、修好的灯，常得到好评。来请教的人也多了，有时一个上午，就在讲「这一步是怎么做的」里过去了。",
+   "en": "Things have been going smoothly, and what you bake or mend is often well received. More people come asking too, and some mornings go by entirely in explaining how you did this step or that one."
+  },
+  "shared": {
+   "zh": "成果是一起挣来的，荣誉也就得一起放。更难的一步，是肯让另一个人站到前面去，自己在旁边拍手，还拍得真心。",
+   "en": "The result was earned together, so the honour has to be kept together. The harder step is letting the other person stand in front while you clap from the side, and mean it."
+  },
+  "horizons": {
+   "zh": "你想走到更大的地方，看看自己的本事换个场子还管不管用。见过别处的高手，头上的桂冠可能会显小，要学什么倒清楚了。",
+   "en": "You want to go somewhere bigger and see whether your skill still works in another arena. After meeting the experts there, your laurels may look small, and what to learn next becomes clear."
+  },
+  "calling": {
+   "zh": "掌声响起来的时候，你心里也记着，是哪几件事换来的。你想让名字走得远一点，也想让它后面一直跟着拿得出手的东西。",
+   "en": "While people applaud, you're keeping note of which pieces of work earned it. You'd like your name to travel further, and you'd like something worth showing to follow along behind it."
+  },
+  "community": {
+   "zh": "有了好消息，你大概也盼着朋友们能喊上几嗓子，像画里马旁边举着木杖的那几位。轮到别人的好日子，你也想在人群里喊得一样卖力。",
+   "en": "When you have good news, you probably hope your friends will make some noise, like the ones raising their wands beside the horse. When it's someone else's big day, you'd like to be in the crowd cheering just as hard."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "看看你是在哪一刻泄气的：是事情没做好，还是做好了没人提。这两种失望混在一起时，样子差不多，来处却很不同。",
+   "en": "Notice the exact moment you lose heart: when the work goes badly, or when it goes well and nobody mentions it. Mixed together the two disappointments look alike, though they come from very different places."
+  },
+  "past": {
+   "zh": "你大概做过不少事，名字却很少被提到。嘴上说不在意，手上也真的接着做了下去。那些没人鼓掌的部分，也许至今还有人在用，只是没有署名。",
+   "en": "You probably did a great deal once, and your name seldom came up. You said you didn't mind, and you did carry on. Some of that unapplauded work may still be in use, just without a signature."
+  },
+  "present": {
+   "zh": "成果已经在那里了，回音还没来。你一边等，一边把它翻出来改了又改，改的多半不是毛病，是心里那点没底。",
+   "en": "The work is done and no response has come. While you wait you keep taking it out and revising it, and what you're fixing is mostly your own uncertainty, since there's little wrong with the piece."
+  },
+  "future": {
+   "zh": "认可也许来得比预想的晚，样子也可能不太一样，比如一句私下的谢谢。等待的这段日子怎么过，或许比它哪天到更影响你。",
+   "en": "Recognition may come later than you'd planned, and could look different, a private word of thanks for instance. How you spend the waiting might affect you more than the date it arrives."
+  },
+  "obstacle": {
+   "zh": "你把分数交给别人打了。一条评论能抬起你一整天，也能压垮一个计划，手里的活做到哪一步，倒要看外头的动静。",
+   "en": "You've handed the scoring over to other people. One comment can lift your whole day or sink a plan, and how far your work gets has come to depend on the noise outside."
+  },
+  "advice": {
+   "zh": "下一件事做完，先自己看上一晚，别急着发出去等回音。第二天早上要是还喜欢，就把这份喜欢算作最早的一票。",
+   "en": "When you finish the next thing, keep it to yourself for one night before sending it out and waiting for a response. If you still like it in the morning, count that as the first vote in."
+  },
+  "support": {
+   "zh": "没有人盯着，是一种难得的自由。你可以慢慢改，可以试笨办法，也可以推倒重来，不用跟谁交代进度。",
+   "en": "Having nobody watching is a rare kind of freedom. You can revise slowly, try the clumsy way, or knock it all down and start over, without reporting your progress to anyone."
+  },
+  "hidden": {
+   "zh": "掌声来得迟，也许和做得好不好没多大关系：消息可能还卡在路上，该看的人这几天忙着别的。你反复在读的那份沉默，里面未必有话。",
+   "en": "Applause being late may have little to do with how good the work is. The news could be stuck on its way, or the people who should see it are busy with something else. The silence you keep reading might not be saying anything."
+  },
+  "conscious": {
+   "zh": "你想让做过的事有个名字，写在看得见的地方，让人知道是谁做成的。你正在挑合适的场合，自己把它讲出来，不等别人来提。",
+   "en": "You want your work to carry a name, written where people can see who pulled it off. You're looking for a suitable occasion to say so yourself, instead of waiting for someone to bring it up."
+  },
+  "self": {
+   "zh": "你最近看自己，总像隔着别人的眼睛在看，先想名次，再想感受。把那双眼睛请走半天，你也许才想得起来，自己觉得做得怎么样。",
+   "en": "Lately you look at yourself as if through somebody else's eyes, ranking first and feeling second. Send those eyes away for half a day, and you may remember what you yourself think of how you're doing."
+  },
+  "other": {
+   "zh": "你看到的对方很要面子，成绩摆在前头，难处一句带过。你也注意到，夸得具体的时候，那张脸会松下来一点，比听见满堂喝彩还明显。",
+   "en": "You see someone who cares about appearances, putting successes up front and passing quickly over difficulties. You also notice that specific praise softens their face a little, more than a whole room's applause does."
+  },
+  "bond": {
+   "zh": "外人的眼光，有时会掺到你们中间来：哪件事能说，哪件事怕被看笑话。你觉得有点累，好像两个人相处，还得顾着一圈看客。",
+   "en": "Other people's eyes sometimes get in between you: what can be mentioned, what might be laughed at. You find it a little tiring, as if being together also meant minding a ring of onlookers."
+  },
+  "environment": {
+   "zh": "你觉得眼下的注意力都在别处，自己做的部分不太显眼。有时它还像是算到了别人头上，提出来又怕显得计较。",
+   "en": "Attention seems to you to be elsewhere at the moment, and your part isn't very visible. At times it even looks to be credited to someone else, and you worry that raising it would sound petty."
+  },
+  "hopes": {
+   "zh": "该不该去问一句准话，你犹豫了很久，怕听到的是自己确实还差一点。可你想要的也正是这句准话，有了它，才知道往哪里使劲。",
+   "en": "You've hesitated over asking for a straight answer, in case it's that you did fall a little short. Yet a straight answer is exactly what you want, because with it you'd know where to put your effort."
+  },
+  "option": {
+   "zh": "做了很多，问起来的人可能不多。东西交出去，等一会儿，没有回音，再自己把那一页读一遍，这样的傍晚也许会有好几个。",
+   "en": "You may do a great deal and have few people ask about it. Hand something in, wait a little, hear nothing, read the page through again yourself: there might be several evenings like that."
+  },
+  "factor": {
+   "zh": "这件事的好坏由谁来评，是要想的一环。评判的人不同，同一个结果可以算成了，也可以算还差一点。",
+   "en": "Who gets to judge how well this turned out is part of the question. With a different judge, the very same result can count as a success or as falling slightly short."
+  },
+  "gain": {
+   "zh": "少了要维持的派头，你可能交到几个不冲着成绩来的朋友。没做成的事也可以拿出来说，聊起来或许比庆功时还尽兴。",
+   "en": "Without an image to keep up, you might find a few friends who aren't there for your achievements. You could talk about the things that didn't work as well, and perhaps enjoy it more than a victory party."
+  },
+  "cost": {
+   "zh": "看着别人领走注意力，你还要照常把活干完。想解释，显得小气；不解释，又有点不甘心，这口气可能要自己咽上一阵。",
+   "en": "You'd watch others collect the attention and still finish the work as usual. Explaining feels small, and not explaining rankles; you may have to swallow that for quite some time."
+  },
+  "common": {
+   "zh": "想听一句肯定，又不好意思开口，只好绕着弯子提，你们可能都这样。要是彼此都认得这个弯子，往后夸起来可以大方些。",
+   "en": "Wanting a kind word, too shy to ask, hinting at it in a roundabout way: perhaps you're both like this. If you can each recognise the detour, you could afford to be freer with praise."
+  },
+  "conflict": {
+   "zh": "在外面没得到的那句夸奖，容易拿到你们中间来讨。「别人都说好，怎么就你看不出来」，话到了这里，谈的就成了谁站在谁这一边。",
+   "en": "Praise that didn't come from outside is easily demanded from each other. “Everyone else likes it, so why can't you see it” is the point where the talk stops being about the work and becomes one of who's on whose side."
+  },
+  "communication": {
+   "zh": "想要一句肯定，可以直接开口要，别用「反正也没人在意」来试探。说清楚是哪件事、想听哪方面的看法，对方才知道怎么答。",
+   "en": "If you'd like some acknowledgement, ask for it plainly and don't fish with “nobody cares anyway.” Say which piece of work you mean and what you'd like to hear about it, so the other person knows how to answer."
+  },
+  "body": {
+   "zh": "一直撑着很累，背是绷的，笑也是绷的。要等回到住处，外衣和表情一起卸下来，你才发觉，刚才那一路都没有好好松过一口气。",
+   "en": "Keeping up a front is tiring; your back is stiff and so is your smile. Only when you get in and take off the expression along with the coat do you realise you hadn't let your breath out the whole way."
+  },
+  "mind": {
+   "zh": "别人随口一句话，你反复琢磨是客气，还是真的看不上。另一个念头也没闲着，在盘算怎么扳回一局，两个都不肯睡。",
+   "en": "You keep turning over someone's casual remark, wondering whether it was politeness or disdain. Another thought is busy as well, plotting how to even the score, and neither of them is willing to go to sleep."
+  },
+  "spirit": {
+   "zh": "掌声停了以后，还愿意接着做的那点理由，对你才算数。也许是手艺本身，也许是有个人因为你做的事省了些力气。",
+   "en": "What counts for you is the reason you'd carry on after the clapping stops. It may be the craft itself, or the fact that what you did spared somebody a little trouble."
+  },
+  "persona": {
+   "zh": "开场时，你有时会把话说满，像先把绣金的旗幡挂上墙，再回头去做事。多半是想让人放心，只是话大了，中途要改口就难些。",
+   "en": "You sometimes open with big claims, like hanging the gold-embroidered banners on the wall before doing the work. You probably mean to reassure people, but the bigger the words, the harder it is to revise them midway."
+  },
+  "shadow": {
+   "zh": "跌了一跤之后，你也许会笑着说没事，回头又一个人去看那段路。有一部分可能是路不平，有一部分可能是自己走急了，各占多少，不用当众分清。",
+   "en": "After a stumble you may laugh and say it's nothing, then go back alone to look at that stretch of road. Part of it could be the uneven ground and part of it your own hurry; how much of each needn't be settled in front of people."
+  },
+  "whole": {
+   "zh": "你有得意到忘了看路的时候，也有灰头土脸往回走的时候。两段路是同一双脚走的，少讲哪一段，都说不全你自己。",
+   "en": "There are times you're too pleased with yourself to watch the road, and times you trudge back covered in dust. The same feet walked both stretches, and leaving either out makes an incomplete account of you."
+  },
+  "origin": {
+   "zh": "起头时可能把这件事想得容易了一点，话也先放了出去。底子里有这份胆气，也有一段得边走边补的功课。",
+   "en": "At the start this may have looked a little easier than it was, and you may have announced it early. There's nerve in that foundation, and also some homework to be made up along the way."
+  },
+  "disturbance": {
+   "zh": "以为稳了的那件事，也许迟迟没有公布，或者名单上写着别人。庆祝的心都准备好了，一下子没有地方放。",
+   "en": "The thing you thought was certain may have gone unannounced, or the list may have had someone else's name on it. You were all ready to celebrate, and suddenly there was nowhere to put the feeling."
+  },
+  "gravity": {
+   "zh": "你常被「别人会怎么看」牵着走。它像画里的缰绳，平时不觉得，一想拐弯就紧一下。有时那头确实有人在拉，有时只是走惯了，脚自己跟了过去。",
+   "en": "You're often led by “what will people think.” It's like the reins in the card, unnoticed until you try to turn, when they tighten a little. Sometimes somebody really is pulling at the other end, and sometimes it's habit, and your feet simply follow."
+  },
+  "resources": {
+   "zh": "想让自己看着体面一点，有时也要花钱，过后难免心疼，这很平常。你真正攒下的是手艺和耐性，摆不出来，用的时候才知道有多厚。",
+   "en": "Looking presentable can cost money, and it's common enough to wince at it afterwards. What you've really saved up is skill and patience; they can't be displayed, and you only learn how much there is when you use them."
+  },
+  "roots": {
+   "zh": "「没做成」这三个字，你也许还没对身边的人说过。能说出口、又不用接着解释怎么补救的地方，才算得上可以安心的家。",
+   "en": "You may not have said the words “it didn't work out” to anyone close to you yet. Somewhere you can say them, without having to explain how you'll fix it, is what deserves to be called home."
+  },
+  "joy": {
+   "zh": "总有那么一件事，没人叫好你也不想停手，快乐多半就在那里。它还没有观众，也就没人催你演得更好。",
+   "en": "There's probably one thing you don't want to stop doing even when nobody cheers, and your fun lives there. It has no audience yet, so nobody is pressing you for a better performance."
+  },
+  "daily": {
+   "zh": "你做的多是看不见的活，出了错有人找，不出错没人提。听见一句「大家都辛苦了」，你也许想说点什么，又觉得不值得开口。",
+   "en": "Much of your work is invisible: people come when it goes wrong and say nothing when it doesn't. When you hear “everyone's worked so hard,” you may want to say something, then decide it isn't worth it."
+  },
+  "shared": {
+   "zh": "有些事没有外人看见，也没有掌声：替人留的一盏灯，忍住没说的那句重话。亲近也许大半是由这些没人夸的部分撑起来的。",
+   "en": "Some things are seen by nobody and get no applause: a lamp left on for someone, a harsh word held back. It may be these unpraised parts that carry most of the weight in being close."
+  },
+  "horizons": {
+   "zh": "你也许正在分辨，走这么远是为了回来讲给人听，还是自己真想弄明白。学得最进去的时候，往往也忘了要讲给谁。",
+   "en": "You may be sorting out whether you came this far to have something to tell people, or because you truly wanted to understand. Learning tends to go in deepest when you've forgotten there's anyone to tell."
+  },
+  "calling": {
+   "zh": "名声还没跟上你做的事，难免着急。一急就容易挑最响亮的路走，你真正擅长的，也许在一条不太热闹的街上。",
+   "en": "Your reputation hasn't caught up with your work, and naturally you're impatient. Impatience tends to choose the loudest road, while what you're really good at may lie along a quieter street."
+  },
+  "community": {
+   "zh": "大家为别人高兴的时候，你也许觉得自己像画里后排那些看不清的人影。你跟着拍手，心里有点空，想要的其实不多，有人回头叫一声你的名字就够。",
+   "en": "When everyone is glad for somebody else, you may feel like one of the blurred figures at the back of the card. You clap along, feeling a little hollow, and what you want isn't much: for someone to turn and say your name."
+  }
+ }
+}

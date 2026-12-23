@@ -1,0 +1,124 @@
+{
+ "card": "major_09",
+ "issues": [
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "没人需要你，你也不需要谁，安静得刚刚好。",
+   "why": "「没人需要我」是轻生念头里很常见的一句，独居、刚丧亲的人深夜读到会很重；英文 No one needs you 单独看更硬。",
+   "zh": "夜深了，四周都静下来，你一个人坐着的那一小会儿，也许才最像在家。不用应付谁，也不用赶着做什么，安静得刚刚好。",
+   "en": "Late at night, when everything around you has gone quiet, the little while you sit up alone may be when you feel most at home. There's nobody to attend to and nothing to hurry for, and the quiet is just right.",
+   "resolution": "fixed",
+   "note": "成立。英文 nobody to attend to 会刺到刚送走病人的陪护者，换了说法。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "清静是你自己挑的，这点损耗你也认。",
+   "why": "没有朋友、刚丧偶或失业在家的人，冷清不是自己挑的，会读成「是你自己选的，怪不得谁」。",
+   "zh": "你花得少，问得也少，有什么便宜和门路，往往别人都知道了，你才最后听说。清静有清静的好，只是真用得上的消息，得开口问一句才有。",
+   "en": "You spend little and ask little, so when there's a bargain or an opening, you tend to be the last to hear. Quiet has its merits, though news you could really use may only come if you ask.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "看看自己有多久没主动找过谁了。消息攒着没回，邀约一推再推，每个理由都说得通",
+   "why": "没有朋友的人根本没有消息可攒，刚丧亲、病着的人会读成「你怎么躲着大家」。写成了事实，口气像查岗。",
+   "zh": "留意一下，上回和人好好说话是什么时候。也许是消息攒着没回，也许本来就没什么人来问，日子一天天过，隔出的那段距离，多半不是谁有意的。",
+   "en": "Notice when you last had a proper talk with someone. Messages may have piled up, or perhaps hardly anyone was asking; day by day a distance has opened, and probably nobody meant it to.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「本来就没什么人来问」对没有朋友的人太直，换成「身边本来就安静」。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "那阵子你把门关得有点紧，遇到事习惯说「没什么」，旁人也就不再多问。",
+   "why": "第一句没有余地，等于认定是用户自己把人关走的。",
+   "zh": "那阵子你也许把门关得有点紧，遇到事习惯说「没什么」，旁人也就没再多问。可能有几个人是那时走远的，没有闹翻，只是谁也没再先开口。",
+   "en": "Back then you may have kept the door rather tightly shut and answered most things with “it's nothing,” so people didn't ask further. A few might have drifted off around that time, with no quarrel, only nobody speaking first.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你的身体想出门透口气，晒一会儿太阳，和楼下的人打个招呼。",
+   "why": "病着出不了门的人做不到，读着像在说自己不肯动。",
+   "zh": "一坐就是大半天，帘子没拉开，饭也随便对付。你的身体想要一点光和风，能下楼就走几步，不方便出门，把窗打开坐一会儿也算。",
+   "en": "You sit for most of the day with the curtains closed and make do for meals. Your body would like some light and air: a few steps outside if you can, and if going out is hard, sitting by an open window counts too.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你有的东西不少，只是都收着",
+   "why": "手头紧的人放在「资源」位读到「你东西不少」，会觉得说的不是自己；后面讲的其实是本事。",
+   "zh": "你会的东西不少，只是都收着：懂的没教过人，做得好的也不提，缺什么更不说。不欠人情让你安心，来往也因此淡了。",
+   "en": "You know how to do plenty, but it's all put away: knowledge you haven't passed on, things you're good at and never bring up, needs you don't mention. Owing nobody feels safe, and it has thinned out the give and take.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "两扇门关得差不多紧，门缝底下也都亮着灯。",
+   "why": "和同一张逆位的 bond（收得紧、灯亮着、没人进来坐）、conflict（门自己关的、没人敲）是同一幅画同一个意思，三个位置常一起出现。",
+   "zh": "你们大概都在等对方先开口，日子一长，等也成了两个人的习惯。其实谁手上可能都攒着几件想讲的小事，随便哪一件，都够当个开头。",
+   "en": "You're probably both waiting for the other to speak first, and over time the waiting has become a habit you share. Each of you may have a few small things saved up to tell, and any one of them would do for a beginning.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "退开得久了，你也许会替大家下结论：他们各有各的热闹，不缺你一个。这个结论是你一个人得出来的，还没有问过任何人。",
+   "why": "和 up.roots 同类：「不缺你一个」也是轻生念头里常见的一句，后面虽有反驳，孤单的人可能只记住这半句。",
+   "zh": "退开得久了，你也许会替大家下结论：他们各有各的忙，没工夫听你说这些。这个结论是你一个人得出来的，还没有问过任何人。",
+   "en": "After keeping away for a while, you may have decided on everyone's behalf that they're busy with their own lives and have no time to hear about yours. It's a conclusion you reached alone, and nobody has been asked about it yet.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "核对时顺着同类说法补查出来的，已改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.disturbance",
+   "ok": true,
+   "note": "全段有「也许」「可能」，例子也很平常。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已加「也许不算勤」，不算断言。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "写从人群里走开，和 past 的独自琢磨分得开。"
+  },
+  {
+   "at": "up.present",
+   "ok": true,
+   "note": "「你自己可能也没发觉」有余地，也贴牌义。"
+  }
+ ]
+}

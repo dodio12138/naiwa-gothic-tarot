@@ -1,0 +1,150 @@
+{
+ "card": "cups_14",
+ "issues": [
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "q": 1,
+   "severity": "高",
+   "quote": "有坏消息就先自己商量，拖到瞒不住了才来说。你看着四周风平浪静，其实是有几份报告没送到你手上。",
+   "why": "重病或在等检查结果的人，最怕的就是家里人瞒着病情。这一段等于告诉他：有坏消息、有报告，大家瞒着你。疑心伴侣的人也会当真。",
+   "zh": "你稳得太像没事，旁人也就当你真的没事。该有人搭把手的时候，可能没人想到要过来，你也没有开口，担子就一直停在你这里。",
+   "en": "You're so steady that people assume you're fine. When a hand would help, it may not occur to anyone to offer, and you don't ask, so the load simply stays with you.",
+   "resolution": "fixed",
+   "note": "成立；加了「可能」，免得独居的人读成没人在乎"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "心里有数，也没有被带着跑。旁人见你不慌",
+   "why": "刚失去亲人或刚拿到诊断的人被断言「你不慌、心里有数」。留住稳，也给慌一点位置。",
+   "zh": "周围并不平静，你像画里坐在浪中的国王，还坐得住，哪怕心里也起着浪。旁人看你没有乱，可能跟着定了些，不过你不必时时都这么稳。",
+   "en": "Things around you aren't calm, and you're still in your seat like the king among the waves, even if there are waves inside you too. Seeing you steady, people nearby may feel steadier, though you needn't be that steady all the time.",
+   "resolution": "fixed",
+   "note": "成立；改稿末句和新的 up.obstacle（别人看不出你累）撞了，换掉"
+  },
+  {
+   "at": "up.environment",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "你会发现不少麻烦没有听上去那么急",
+   "why": "家里有人病危、债主上门的人会读成「没那么严重」，而且是预言。",
+   "zh": "你周围正有些动荡，各说各的理，但也许有一两个头脑清醒的人。听听他们怎么讲同一件事，乱成一团的说法里，可能就理得出一个先后。",
+   "en": "There's some turbulence around you, with everyone arguing their own case, but one or two people may be keeping a cool head. Listen to how they tell it, and some order might come out of the tangle.",
+   "resolution": "fixed",
+   "note": "成立；改稿「哪样真急、哪样只是声音大」和 up.daily 原句重复，换掉"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "他们后来提起你，讲得最多的往往就是那几回。",
+   "why": "重病的人会读成身后别人怎么怀念自己（those are the stories they tell），像悼词。",
+   "zh": "熟人大概都见过你破功的样子：笑到拍桌子，或者看一部老片子看红了眼。沉得住气的是你，绷不住的也是你，两样放在一起，才像你本人。",
+   "en": "People who know you well have probably seen you lose your composure: slapping the table with laughter, or teary over an old film. The one who keeps calm is you and so is the one who can't, and it takes both to look like you.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "等浪头过去再说话。这样走过几次，意见不合也许就没那么让人发怵，像天气一样，有来也有去。",
+   "why": "和会发火、会动手的人在一起的人，会读成「他的脾气像天气，忍一忍就过去了」，正是「再等等他会变好」。",
+   "zh": "两个人的坏心情撞在一起时，你多半想先稳住，等两边都静下来再谈。能这样谈，前提是谁也不用怕谁；有了这个底，意见不合也许就没那么让人发怵。",
+   "en": "When two bad moods collide, you tend to steady yourself first and talk once both sides are quiet. That only works where neither has to be afraid of the other; given that much, disagreeing may feel less daunting.",
+   "resolution": "fixed",
+   "note": "成立；补余地，英文 underfoot 别扭"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "遇上分歧各自退半步，眼下的安稳，是这样一次次让出来的。",
+   "why": "总是自己在退让的人（尤其在怕对方发火的关系里）会读成「安稳就该靠你让」。补上「在你看来」和「轮着让」。",
+   "zh": "在你看来，你们意见不同的时候多半还能把话讲完，这在很多关系里并不常见。安稳若是两边轮着让出来的，才稳得久；这一点，你心里大概也在留意。",
+   "en": "As you see it, the two of you can usually disagree and still finish the conversation, which isn't common. Steadiness lasts when both sides take turns giving way, and that's something you're probably keeping an eye on.",
+   "resolution": "fixed",
+   "note": "成立；「安稳坐得住」不通，改顺"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "吃饭睡觉大致有个点，累了也很少嚷嚷",
+   "why": "睡不着、吃不下的人对不上；「很少嚷嚷」（make a fuss）还暗示喊累就是闹。",
+   "zh": "再乱的日子，你也想守住几个固定的点：几时吃饭，几时关灯。呼吸是你最好用的节拍器，忙乱时把它放慢几拍，手脚也跟着稳下来。",
+   "en": "However messy the day, you like to hold on to a few fixed points: when to eat, when to turn out the light. Breathing is your best metronome: slow it a few beats in a rush, and your hands steady too.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你对钱和东西看得平，够用就好，也舍得拿出来帮人渡个难关。",
+   "why": "欠着钱的人没法「看得平」，「答应过的数目，你记得比谁都牢」更像在提醒他还债。",
+   "zh": "钱和东西，你看重的是它们能不能让人过得安稳。真正宝贝的是信誉：手头宽的时候说到做到，手头紧的时候，肯把难处照实讲出来，也算守信。",
+   "en": "With money and things, what matters to you is whether they let people live steadily. What you really treasure is your word: doing as you said when there's plenty, and when things are tight, saying so honestly, which counts as keeping it too.",
+   "resolution": "fixed",
+   "note": "成立；改稿「多一点少一点倒在其次」欠债的人听着仍像风凉话，去掉"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "一周里挑两顿和别人一起吃",
+   "why": "独居、没有朋友的人做不到，只会更觉得自己是一个人。",
+   "zh": "越忙，你可能越不说话，午饭也对着屏幕吃完。一周里挑两顿离开屏幕去吃，碰上人就聊两句菜咸不咸，没碰上就听听周围的动静，日子也许会少一点硬邦邦。",
+   "en": "The busier you are, the less you may say, finishing lunch in front of a screen. Pick two meals a week to eat away from it: talk about the salt if you run into someone, listen to the room if you don't, and the days might feel less stiff.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.spirit",
+   "ok": true,
+   "note": "「也许缺一首歌，或者一场痛快的哭」有余地，分量合适。"
+  },
+  {
+   "at": "rev.common",
+   "ok": true,
+   "note": "「大概」在，说的是两人做事的样子，没有断言对方心里怎么想。"
+  },
+  {
+   "at": "rev.hopes",
+   "ok": true,
+   "note": "门后等人这层意思只属于这张，和 cups_11 相近也不妨。"
+  },
+  {
+   "at": "up.roots",
+   "ok": true,
+   "note": "「家里若有风浪」是假设，独居的人末句也有落点。"
+  },
+  {
+   "at": "rev.shared",
+   "ok": true,
+   "note": "「一个人说了算」写成都归你安排，没有怪人，可以。"
+  },
+  {
+   "at": "rev.daily",
+   "ok": false,
+   "note": "「和别人一起吃」没有朋友的人做不到，见 issues。"
+  },
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "没明说的约定，有「也许」，和 past 分得开。"
+  }
+ ]
+}

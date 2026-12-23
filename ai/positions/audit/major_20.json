@@ -1,0 +1,167 @@
+{
+ "card": "major_20",
+ "read": 76,
+ "verdict": "画面准确，正位写得具体。问题集中在逆位：hopes、shadow、origin 三段把自责说成借口或补偿，正在难过的人读来会受伤；正位过度依赖「被喊到名字」，逆位过度依赖「欠账」；共享、自性两组正逆位撞意思。",
+ "issues": [
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "别人见你这样难受，也不好再催",
+   "why": "把自责说成躲避，还暗示用户的难受在客观上挡住了别人。正在丧亲、失恋或做错事而痛苦的人读到，等于说他拿难过当挡箭牌。前面虽有「有时也许」，这一句是断言，末尾的安慰也补不回来。",
+   "fix": "删掉「别人不好再催」；阴影改写不愿承认的另一面，如其实听见了召唤、其实想原谅自己，却觉得不该。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "再不能拿它来解释自己为什么没有动身",
+   "why": "暗示用户一直拿旧事当借口。「事情一旦过去，你就轻松了」对失去亲人的人也说得太轻。",
+   "fix": "怕的那一面换掉，如怕放下就等于不在乎了、怕翻篇以后不知道自己是谁，不写借口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "或者想证明自己没那么差",
+   "why": "用「这件事一开始就」断言用户的动机是补偿和自证，接着又说「底子打得急」「整件事都跟着晃」，全段没有一处余地，读来像揭短。",
+   "fix": "加「也许」，写开头里带着一点弥补的心意，不断言自卑，也不断言后来不稳。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "同样的弯也就绕了不止一次",
+   "why": "past 应当留余地，这里断言用户长期不反省、反复犯错，前半段没有「也许」。",
+   "fix": "加「也许」，写只顾赶路、来不及回头的状态，不写重复犯错。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "也许只差当面说一句「那件事过去了」",
+   "why": "预设两人闹过矛盾，又把和解说成只差一句话；如果用户是受了委屈的一方，会觉得事情被说轻了。",
+   "fix": "写悬着没说清的状态，不给出「只差一句」的结论。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "都觉得有人喊过你，你还没应声",
+   "why": "正位「有声音在叫你」超过八段：message、hidden、hopes、option、disturbance、gravity、joy、horizons、calling、community，另有 conscious、future、spirit 写「回应」。gravity 和 calling「像在喊你的名字，做着别的，你也听得见」几乎是同一句话。",
+   "fix": "叫声留给 message、hidden、hopes、gravity；calling 直接写想成为的人，joy、community、horizons、option 去掉「叫」「喊」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "总觉得要先还清什么，才轮得到自己动身",
+   "why": "逆位「亏欠、要偿还」用在 conscious、factor、origin、resources、shared 五段；其中 conscious 和 obstacle「先证明自己配得上，才准重新开始」、spirit「嫌自己还没资格碰它」又是同一个卡点。",
+   "fix": "亏欠留 factor 和 shared 两段，资格留 obstacle 一段，其余换成犹豫、旧身份、他人期待等侧面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "条件越列越长",
+   "why": "逆位「听见了却一直拖着不动」撑了十段左右：present、future、hopes、cost、body、mind、daily、gravity、shadow、conscious。future「有些时机可能就过去了」和 cost「机会可能不会一直留着」是同一句提醒。",
+   "fix": "拖延留 present、mind、daily 三段；cost 专写反复自审磨掉兴致，去掉错过机会那句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "得把这笔糊涂账讲明白",
+   "why": "和 up.shared「没算清的旧账……一笔笔认过之后，谁也不用再背着它」说的是同一件事、同一个结论，正逆位分不开。「旧账／账」的说法另见 up.obstacle、up.cost、up.conflict、rev.resources。",
+   "fix": "正位改写一起重新认识彼此、重新约定怎么分担，把欠账的意思留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "把那一段也算上，你才是全的",
+   "why": "和 up.whole「做对过的和做错过的……两层都认下来」是同一个意思：把犯过错的自己算进来。正逆位同一角色撞了。",
+   "fix": "正位借黑白两层翅膀写反思的你与行动的你，把「接回犯错的自己」留给逆位，或者反过来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "闹别扭，和好，过一阵又为同样的事闹起来",
+   "why": "这个位置问的是两个人共有的基础，这段写的是反复争吵，遮住位置名会被读成「冲突」。它又和冲突同在一个牌阵里，和 rev.conflict 分不开。",
+   "fix": "写共有的东西，如都记性好、都把那段过去看得很重、都不愿再伤到对方（用你眼中的口吻）。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "日子要有一个值得应答的对象",
+   "why": "「对象」在口语里先被读成恋爱对象，「应答的对象」又像翻译来的，要读到后半句才知道指一件事或一份心愿。",
+   "fix": "直接说「日子里要有一件值得你去回应的事，或者一份心愿」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "一份说得清的信用",
+   "why": "「说得清的信用」搭配不当，看不出指什么；英文 a good name you can account for 同样含糊。",
+   "fix": "改成「一份攒下来的好口碑」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "哪个理由你还愿意认。",
+   "why": "问句的结构配了句号，像没说完；rev.factor「有多少是出于亏欠。」也一样。英文有 Think about / Consider，中文缺主干。",
+   "fix": "补上「可以想想」一类的主干，或改成陈述句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.resources",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "can come off the shelf",
+   "why": "中文是「可以撤下来」，不再要了；come off the shelf 容易读成拿出来用，和 putting new prices 连着看更像要卖货。",
+   "fix": "改成 you can let go of some things you once scrambled for。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the count can start over",
+   "why": "「重新算起」直译，count 没有所指；后面 can be given its missing sentence 也是照字面译的，读者看不懂。",
+   "fix": "改成 where you can begin again, and add what was left unsaid。",
+   "resolution": "fixed"
+  }
+ ]
+}

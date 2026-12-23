@@ -1,0 +1,145 @@
+{
+ "card": "major_11",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你的身体很讲收支：熬了一夜，第二天就来讨还",
+   "why": "病着的人会读成「身体来讨债，是你自己欠下的」；陪护的人熬夜由不得自己。",
+   "zh": "体力也该公平地算一算：夜里没歇好，第二天的事就少排两件，这样才不亏待自己。照实看看这周歇了多少，又用掉多少。",
+   "en": "Your strength deserves fair accounting too: after a poor night, plan a couple of things fewer the next day, so you aren't shortchanged. Take an honest look at how much you've rested this week and how much you've spent.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.future",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "先前做过的事也许会一件件有个说法，该结的结，该还的还。",
+   "why": "生病、丧亲的人会读成报应要到了，欠债的人会读成要被追债；英文 debts returned 最直接。",
+   "zh": "往后走，还含糊着的几件事也许会一件件说清楚，谁该担什么，也可能有个着落。结果未必让谁都满意，若过程摊得开，大家或许比较容易服气。",
+   "en": "Further on, matters that are still vague may be made clear one by one, and who is answerable for what might be settled too. Not everyone might like the outcome, but an open process could make it easier to accept.",
+   "resolution": "fixed",
+   "note": "成立。英文 who is answerable for what might be settled 容易断错句，调了语序。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你反复说对方不讲理，背后也许还垂着一道帷幕，遮着一个没说清的期待。对方可能并不知道你在等什么，你也未必发觉自己没有讲明。",
+   "why": "被欺骗或伤害的人会读成「他不是不讲理，是你没说清楚」；「你反复说」也是替用户编的。",
+   "zh": "你觉得委屈的地方，背后也许还垂着一道帷幕，遮着一个没说出口的期待。它未必过分，可能只是你自己也还没看清，到底在等什么。",
+   "en": "Behind the place where you feel wronged there may be a curtain still hanging, covering an expectation you've never said aloud. There may be nothing unreasonable in it; perhaps you haven't quite seen for yourself what you're waiting for.",
+   "resolution": "fixed",
+   "note": "成立。英文改稿绕口，重写得顺一些，意思同中文。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "在你看来还没到翻脸的程度",
+   "why": "替用户说「没那么严重」，正被欺骗或长期吃亏的人读到，等于被劝再忍忍。",
+   "zh": "这段关系里，有些事好像总落在同一个人身上：先道歉的，多跑腿的，记着日子的。「没关系」说了一遍又一遍，说到后来，连说的人也不大信了。",
+   "en": "Some things in this relationship seem to fall to the same person every time: apologizing first, running the errands, remembering the dates. “It's fine” gets said again and again, until even the one saying it hardly believes it.",
+   "resolution": "fixed",
+   "note": "成立。用改稿，apologizing 改成英式拼写。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "数目反而是小事。你真正想要的是被当回事",
+   "why": "被欠薪、离婚分财产或手头紧的人，数目就是大事，这里替他们说成不要紧。",
+   "zh": "东西分得不匀，数目要紧，有没有被当回事也要紧，两样混在一起，容易越说越气。先把各是多少写清楚，再单说心里过不去的那一层。",
+   "en": "When things are split unevenly, the amount matters, and so does whether you were taken seriously; mixed together, they make every talk angrier. Write down clearly who has how much, then speak separately about the part that hurts.",
+   "resolution": "fixed",
+   "note": "成立。英文 make every talk angrier 不通顺，也说得太满，改了这半句。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "谁对谁错早就定了，后来听到的都拿去印证。",
+   "why": "确实被伤害过的人会读成「是你先入为主，冤枉了人家」。",
+   "zh": "你的结论像画里那把剑，竖得笔直：谁对谁错，心里早有了数。它也许没有错，只是握得太紧的时候，后来听到的话就不大进得来。",
+   "en": "Your verdict stands as straight as the sword in the picture: you've long known who was right and who was wrong. It may well be sound, but gripped that tightly, it leaves little room for anything you hear later.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "挑一件你也有份的差错，先不去争谁的责任大，把自己那一份补上",
+   "why": "刚被欺骗、被伤害的人放在「建议」位读到，会以为要自己先认错补偿。",
+   "zh": "挑一件确实有你一份的小差错，先不争谁的责任大，把自己那份补上：还一次班，赔一样东西，或做完漏掉的那段。别人亏待你的事，不算在里头。",
+   "en": "Take a small mistake you did have a hand in, leave aside whose fault was bigger, and make good your own share: cover a shift you owe, replace what broke, or finish the part that got missed. Wrongs done to you don't count here.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.other",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "不过这张清单是你一个人列的，对方那份你还没看过。",
+   "why": "被伤害过的人会读成「你只是一面之词」。",
+   "zh": "在你看来，对方对自己一套标准，对你另一套。你的感受有来由；至于对方心里怎么算，你看不到，能作准的只有做出来的那些事。",
+   "en": "As you see it, this person has one standard for themselves and another for you. You have reasons to feel so. How they reckon it privately is something you can't see; all you have to go by is what they actually do.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.spirit",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "亏欠要还",
+   "why": "欠着债还不上的人读到「亏欠要还……夜里对自己交代得过去」，等于被说夜里交代不过去。",
+   "zh": "你信的东西很朴素：做过的事都算数，答应的尽力做到，好意要认。照着它过日子，夜里对自己交代得过去，这就是你的寄托。",
+   "en": "What you believe in is plain: what's done counts, promises are kept as best one can, kindness is acknowledged. Living by it lets you answer to yourself at night, and that's what you hold on to.",
+   "resolution": "fixed",
+   "note": "成立。英文 kept as best one can 生硬，换成平常说法。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "已用「也许有人」开头，像举例，不像在说用户的经历。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "有「也许」，点到为止，没有指责。"
+  },
+  {
+   "at": "up.common",
+   "ok": true,
+   "note": "已加「也许都看重」，写的是习惯。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "要一个说法是这张牌逆位的本意，没有劝人算了。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": true,
+   "note": "「再审也审不出新的」对自责的人是松绑，不是催。"
+  },
+  {
+   "at": "up.communication",
+   "ok": true,
+   "note": "转述时带上对自己不利的半句，具体也做得到。"
+  }
+ ]
+}

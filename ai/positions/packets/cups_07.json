@@ -1,0 +1,93 @@
+{
+ "id": "cups_07",
+ "name": {
+  "zh": "圣杯七",
+  "en": "SEVEN OF CUPS"
+ },
+ "keywords": {
+  "zh": [
+   "幻想",
+   "选择太多",
+   "迷惑"
+  ],
+  "en": [
+   "Illusion",
+   "Too many choices",
+   "Daydreams"
+  ]
+ },
+ "upright": {
+  "zh": "七只杯子漂在云里，每只都装着诱人的幻象。想象力很美，但要分清哪些是真的、哪些只是梦。",
+  "en": "Seven cups float in the clouds, each holding a tempting vision. Imagination is lovely, but tell the real from the dream."
+ },
+ "reversed": {
+  "zh": "从幻想中醒来，看清现实并做出选择。",
+  "en": "Waking from fantasy, seeing clearly, and making a choice."
+ },
+ "advice": {
+  "upright": {
+   "zh": "写下三个最想要的，划掉两个。",
+   "en": "Write your top three wishes, then cross out two."
+  },
+  "reversed": {
+   "zh": "梦可以做，但要选一个醒来去实现。",
+   "en": "Keep dreaming — but wake up for one of them."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "对感情抱有太多想象，或在几个人之间犹豫。",
+   "work": "选项太多、方向不定，容易被不切实际的计划吸引。"
+  },
+  "reversed": {
+   "love": "看清对方真实的样子，不再被想象迷惑。",
+   "work": "终于做出取舍，计划变得清晰。"
+  }
+ },
+ "picture": {
+  "zh": "紫色暮色的雾气湖岸边，奶蛙背对观者站在左下岩石上，仰头望向空中；七只银金圣杯浮在紫粉色云层上，分别盛着宝石、城堡、金色桂冠、小白龙、罩着白纱的发光人影、银蛇和一颗发光的蛋。左上是大月亮和哥特尖塔，远处湖面两侧是哥特废墟和拱桥，前景有黑玫瑰、金色荆棘藤和白百合。",
+  "en": "On a misty lakeshore in purple twilight, Naiwa stands with its back to the viewer on a rock at lower left, looking up into the sky; seven silver-gold cups float on purple-pink clouds, holding jewels, a castle, a golden laurel wreath, a small white dragon, a glowing veiled figure, a silver snake and a glowing egg. A large moon and gothic spires are at upper left, gothic ruins and arched bridges line the far lake, and black roses, gold thorny vines and white lilies fill the foreground."
+ },
+ "symbols_zh": [
+  "奶蛙背对观者站在湖边岩石上，只露出侧脸一只眼，眼睛向上望着空中的杯，双手垂在身侧",
+  "一只杯里堆满红、蓝、绿、紫等彩色宝石",
+  "最高的一只杯里托着一座亮着灯的小城堡，坐在云上",
+  "一只杯上立着金色桂冠（月桂叶环）",
+  "一只杯里卧着一条淡紫白色、张着翅膀的小龙",
+  "中间一只杯里是一个罩着半透明白纱、从里面发金光的人形",
+  "一只杯里盘着一条银白色的蛇，吐着信子",
+  "最低的一只杯里立着一颗发橙金色光的蛋",
+  "七只杯都浮在紫粉色的云层上",
+  "左上方一轮很大的月亮，一部分被云遮住",
+  "左侧是尖塔林立、亮着灯窗的哥特教堂式建筑，湖对岸两侧是哥特废墟和多孔拱桥",
+  "雾气弥漫的湖面倒映着光",
+  "左侧一整列和左下、右侧开着黑玫瑰，缠着金色荆棘藤",
+  "右下几朵带露的白百合，左下也有一朵"
+ ],
+ "light": {
+  "zh": [
+   "想象力",
+   "憧憬"
+  ],
+  "en": [
+   "Imagination",
+   "Longing"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "空想",
+   "举棋不定"
+  ],
+  "en": [
+   "Idle fantasy",
+   "Indecision"
+  ]
+ },
+ "states": {
+  "lack": "不敢多想，觉得做梦是浪费时间，也不问自己还想要什么，眼前只剩现成的那一条路。",
+  "balance": "允许自己想出很多种可能，再一只只看清杯里装的是什么，挑出值得去做的那个。",
+  "excess": "每个选项都闪闪发光，在想象里过完了好几种人生，现实中一步也没迈出去。",
+  "blocked": "想法很多，却缺少时间、资源或机会去试哪个可行，只能站在岸边仰头看着云上的杯。"
+ }
+}

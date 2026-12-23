@@ -1,0 +1,312 @@
+{
+ "card": "cups_14",
+ "read": 76,
+ "verdict": "画面准确，正位的稳和逆位的压住分得清，希望与恐惧、逆位引力和考虑因素写得好。问题集中在反复：正位海浪航行的比喻用了十来次，逆位七段都以「说一句真话」收尾，关系三段都是沉默；另有几处搭配不当和英文漏译。",
+ "issues": [
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有人替你掌一会儿舵，你看看海就好",
+   "why": "海浪、航行的比喻在正位出现约十一段：past、present、self、factor、whole、disturbance、gravity、mind、shared、horizons、roots，逆位 message、present、future、hidden、whole、horizons 又用六次，远超同一意象三次的上限，连着读很腻。",
+   "fix": "正位只留 present、gravity 等三处真正对着画面的，其余换成日常情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "当着别人的面，承认这一天过得很糟",
+   "why": "逆位七段都以「说一小句真话」收尾：advice、self（一次一句）、resources（附上一句自己的话）、roots、daily（用一句话交代难处）、shared（说出有点害怕）、community（多讲两句）。",
+   "fix": "留两三段，其余换别的出路：动手做点事、写下来、找个安静的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "两个人也都习惯用沉默收尾",
+   "why": "和 rev.bond「聊到要紧处也停了，那片安静里」、rev.conflict「随你……争执常在这里停住」同一意思：不吵、不谈、沉默。共同基础写的仍是摩擦。",
+   "fix": "沉默留给 conflict，common 只写都能把场面撑住、都看重体面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "宁可少说话、板着脸",
+   "why": "逆位约二十段都在写压住情绪、不露声色，conscious、self、hopes 又都落在怕失控、怕被看见，三段接近。用控制代替沟通、冷漠疏离两层可以多分几段。",
+   "fix": "conscious 写看重体面和可靠的理由，怕收不住留给 self。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "吵得再凶也留着回来的路",
+   "why": "和 up.bond「意见不同的时候把话讲完」同义；up.roots「可以大声说话也不会散」、up.community「争完了，还肯坐在同一张桌上吃饭」又是同一层，「吵了不散」一共四次。",
+   "fix": "bond 或 common 保留一处，其余换成包容、分寸、可靠等别的侧面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一起扛过的几次麻烦",
+   "why": "认定两人有过几次共同的难关，关系刚开始的人套不上。",
+   "fix": "改成「要是一起扛过麻烦」或写共有的习惯。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你同人共事爱先讲规矩，大家因此守分寸",
+   "why": "和 rev.shadow「把规矩当成国王手里那根金杖，让人别靠得太近」同一个意思：用规矩隔开人。面具和阴影在命运之镜里要分得开。",
+   "fix": "persona 只写镇定、话少的样子，规矩和管得紧留给 shadow。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "别人只感到被盯着，不知道你在担心什么",
+   "why": "直接断言别人的感受和想法。",
+   "fix": "改成「在别人那里，可能更像被盯着」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "别人只看见你改了要求，看不见原因",
+   "why": "和 rev.obstacle「别人只感到被盯着，不知道你在担心什么」同一个结论，句式也一样。",
+   "fix": "daily 换一个日常情形，如越忙越不说话、午饭也一个人吃。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你在家里也端着",
+   "why": "家这一项说的是猜测，这里直接断言用户在家的样子，没有余地。up.roots「你在那里常当压舱的石头」较轻，同样没留余地。",
+   "fix": "加「也许」「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你在朋友中间像个旁听的",
+   "why": "群体同样要求留余地，这里写成事实；up.community「说一句，大家会停下来听」也是。",
+   "fix": "加「有时」「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "当初觉得你靠得住，才交到你手上",
+   "why": "断言有人把事情托付给了用户，还没有余地；自己起头的事套不上。「这块石头」前面没有交代，读者要猜它指那份信任。",
+   "fix": "写成「也许底子是一份信任」，并把石头的比喻说清或删掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.future",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "吵得最凶的几方可能愿意坐下谈谈",
+   "why": "未来位用在每个牌阵，这里认定眼前有好几方在争吵；问学业、作品或自己的事时套不上。",
+   "fix": "写情绪和局面慢慢平下来、你更能拿捏分寸，不设定有争吵的各方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hidden",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "只亮了一下",
+   "why": "画里的鱼是跃出浪花的静止样子，「亮了一下」给它加了一闪而过的变化。",
+   "fix": "动作归到你身上，比如「你只瞥见一眼」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "替各方听话、传话、拿分寸",
+   "why": "「听话」会读成顺从，「拿分寸」搭配不当，应是「拿捏分寸」。",
+   "fix": "改成听各方说、传话、拿捏分寸。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "由许多次没失态、许多次把功劳分给大家攒成",
+   "why": "「由许多次……攒成」是翻译腔，要读两遍。",
+   "fix": "拆成短句：出事没失态，功劳分给大家，一次次攒下来。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "旁人可能正看着你的脸色定心",
+   "why": "「看着你的脸色」通常指看人脸色行事、怕你不高兴，和「定心」相冲。",
+   "fix": "改成「见你不慌，心里也定了些」一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.option",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "里面或许要多备一个能说话的人",
+   "why": "「外面／里面」指表面和内心，内心没法「多备一个人」，前后接不上。",
+   "fix": "改成「外面看着平顺，你或许更需要一个能说话的人」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你学着把脸收平",
+   "why": "「把脸收平」不是通行说法，后面「放不下来」也不知道放下什么。",
+   "fix": "改成「学着不露声色，回到家一时也松不下来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你习惯让东西替你表示关心",
+   "why": "前句说没底时算账算得细，这句忽然转到送东西表心意，两件事没有连接，一段里说了两个点。",
+   "fix": "只留一个，另一句删掉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "stick to the facts and what you're asking for",
+   "why": "漏译「别的留到见面谈」，中文建议的后半没了。",
+   "fix": "补上 save the rest for when you meet。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "it's gathered from many times of keeping your head",
+   "why": "many times of doing 不合英文习惯，gathered from 也别扭。",
+   "fix": "改成 it builds each time you keep your head and share the credit。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "you seem to be sitting in",
+   "why": "sitting in 单用看不出「旁听」，读者会以为坐在里面。",
+   "fix": "改成 you're more like a listener than a member 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "it may be short of a song",
+   "why": "short of a song 不自然，前面 leaves one small spot wanting to be moved 也难读。",
+   "fix": "改成 what's missing there may be a song, or a good cry。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "at home it takes a while to come off",
+   "why": "it 指前面的 face，读成脸要过一会儿才掉下来。",
+   "fix": "改成 it takes a while to relax once you're home。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你把不动声色当成本事",
+   "why": "来路写成了既成事实，没有余地",
+   "fix": "加「大概」「可能」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你也许不太肯承认",
+   "why": "三张牌的阴影同一句式（common_cups_11 第 2 条）",
+   "fix": "从具体情形写起；逆位去掉「不愿承认」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "若能先放出一点",
+   "why": "和 cups_11、cups_13 逆位未来同一结构（common_cups_11 第 5 条）",
+   "fix": "拆掉「再……若……就」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shared",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "可能得从你说出「这件事，有点害怕」开始",
+   "why": "和 cups_11 逆位给的是同一个办法（common_cups_11 第 7 条）",
+   "fix": "改写用安排代替亲近这一层",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意你在忙乱里还稳得住的那些时刻",
+   "why": "三张牌的启示多以「留意」开头",
+   "fix": "换开头；逆位同改",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

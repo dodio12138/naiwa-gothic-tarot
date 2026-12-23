@@ -1,0 +1,189 @@
+{
+ "card": "wands_08",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "这阵子你的身体像走在顺风里，起得快，走得快",
+   "why": "重病或陪护中的人读到「身体像走在顺风里」，正好相反，会很刺；加一个假设就好",
+   "zh": "要是这阵子身体像走在顺风里，起得快，走得快，连饿都来得快，就享用它。顺风的时候不觉得费力，所以歇脚这件事，得靠自己记着。",
+   "en": "If your body seems to have the wind behind it lately, quick to rise, quick on your feet, even quick to get hungry, enjoy it. With a tailwind nothing feels like effort, so stopping for a rest is something you have to remember yourself.",
+   "resolution": "fixed",
+   "note": "成立；假设保留，「就享用它」是多出来的一条建议，也不像中文，去掉",
+   "final": {
+    "zh": "要是这阵子身体像走在顺风里，起得快，走得快，连饿都来得快，歇脚这件事就得靠自己记着，因为顺风的时候不觉得费力。",
+    "en": "If your body seems to have the wind behind it lately, quick to rise, quick on your feet, even quick to get hungry, then stopping for a rest is something you have to remember yourself, because with a tailwind nothing feels like effort."
+   }
+  },
+  {
+   "at": "up.resources",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "钱和东西在你手里流得快",
+   "why": "断言花钱快、愿意多付钱省时间；欠债、手头紧的人会读成在说他存不住钱",
+   "zh": "东西到了你手里，很快就派上用场，少有压箱底的。你真正看重的是时间，一件事能早一个钟头办完，比多添一样东西更让你舒心。",
+   "en": "What comes into your hands is soon put to use and rarely stored away. Time is what you truly value, and getting something done an hour sooner pleases you more than owning one more thing.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "你的根未必在某间屋子里，也许就系在这些来来回回的短消息上。",
+   "why": "那一头已经没有人回消息的人（丧亲、和家里断了联系）读到会很疼；也默认有家人在互报平安",
+   "zh": "家的感觉有时来得很快：拐过一个熟悉的路口，听见一句乡音，闻到谁家在炒菜，一下子就到了。你的根未必在某间屋子里，也许就散在这些片刻里。",
+   "en": "The feeling of home can come very fast: a familiar street corner, a snatch of an accent you know, someone's cooking on the air, and you're there. Your roots may not be in any particular room, but scattered through moments like these.",
+   "resolution": "fixed",
+   "note": "成立，用改稿；英文 cooking on the air 别扭，顺了一下",
+   "final": {
+    "zh": "家的感觉有时来得很快：拐过一个熟悉的路口，听见一句乡音，闻到谁家在炒菜，一下子就到了。你的根未必在某间屋子里，也许就散在这些片刻里。",
+    "en": "The feeling of home can come very fast: a familiar street corner, a snatch of an accent you know, the smell of somebody's cooking, and you're there. Your roots may not be in any particular room, but scattered through moments like these."
+   }
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "赶到的时候车刚走，有一阵子大概总是这样。当时怪路上耽搁，怪时间不够，现在看",
+   "why": "没赶上见最后一面的人，会读成「没赶上不怪路，怪你自己没安排好」",
+   "zh": "约好的事一改再改，日程总也排不稳，有一阵子大概就是这样过的。那时养成的习惯也许还在：凡事先留一手，说定了的事，也要再问一遍才放心。",
+   "en": "Plans changed and changed again, and the calendar never held still: for a while that was probably how things went. The habits from then may have stayed, like keeping something in reserve, and asking once more about what's already been agreed.",
+   "resolution": "fixed",
+   "note": "成立；改稿「凡事先留一手」会读成对人有保留，换成早一点出门",
+   "final": {
+    "zh": "约好的事一改再改，日程总也排不稳，有一阵子大概就是这样过的。那时养成的习惯也许还在：出门总要早一点，说定了的事，也要再问一遍才放心。",
+    "en": "Plans changed and changed again, and the calendar never held still: for a while that was probably how things went. The habits from then may have stayed, like setting out early, and asking once more about what's already been agreed."
+   }
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "q": 2,
+   "severity": "中",
+   "quote": "把催得最急的那件事停半天",
+   "why": "在等复查、家里有急病，或有到期账单的人，最急的那件恰好不能停；要写明是可以晚的事",
+   "zh": "从催着你的几件事里，挑一件晚半天也不要紧的，先停下来，只确认一点：要去的还是不是原来那个地方。问准了，再往前走。",
+   "en": "Of the things pressing on you, pick one that can safely wait half a day, pause it, and check just one point: whether you're still going where you first meant to go. Once you're sure, move on.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "zh",
+   "q": 1,
+   "severity": "中",
+   "quote": "迟来的这几天，也许正在替你挡掉一点什么",
+   "why": "在等检查结果或排期的人，会读成「晚几天反而好」，既不是真的，也可能让人放松去催",
+   "zh": "有个日期也许一直压在你心里，你没跟谁提过。旁人只看见你在催，不知道你在赶什么；连你自己可能也说不清，为什么偏偏放不下那一天。",
+   "en": "There may be a date that has been weighing on you and that you haven't mentioned to anyone. Others only see you hurrying, not what you're trying to be in time for, and perhaps you couldn't quite say yourself why it has to be that day.",
+   "resolution": "fixed",
+   "note": "成立，重点核对过；改稿「为什么偏偏放不下那一天」，丧亲的人会想到忌日，读成责备，另写成旧要求还在起作用",
+   "final": {
+    "zh": "有一句「越快越好」可能还在后头推着你。说的人也许早就忘了，你却一直当成规矩守着，还没回头问过，它现在作不作数。",
+    "en": "An old “as soon as possible” may still be pushing you from behind. Whoever said it could have forgotten by now, while you've kept to it like a rule and haven't gone back to ask whether it still stands."
+   }
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "en",
+   "q": 4,
+   "severity": "中",
+   "quote": "You're being towed by the thought that it's too late",
+   "why": "「来不及了」是赶时间，it's too late 是「已经晚了、没救了」；重病或丧亲的人读英文很重。中文对他们也偏重，「期限」同理，一起换轻",
+   "zh": "「得快点」这个念头牵着你走，它的力气比日程上写的日子还大。每次想停下来看看路，它就又扯一把。",
+   "en": "You're being towed along by the thought “hurry up,” which pulls harder than any date in the calendar. Each time you want to stop and look at the road, it gives another tug.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "账面上明明够，日子却得按不够来过",
+   "why": "真欠着债的人账面上就是不够，这句像在说他只是一时周转",
+   "zh": "款子也许还在路上，东西也在路上，眼下哪样都拿不到手。账面上有多少是一回事，手边能用多少是另一回事，等急了，又容易多付一份加急的钱。",
+   "en": "The payment may still be on its way and so may the goods, and for now you can lay hands on neither. What's on paper and what's in reach are two different things, and when the waiting gets to you it's easy to pay extra for rush service.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "只是两边的钟走得不太一样",
+   "why": "和 rev.bond「你们的钟走得不一样快」是同一个比方、同一件事；对被家人冷落或刚丧亲的人，「未必是谁冷落了谁」也不合适",
+   "zh": "家里的日子也许也过得有点赶：东西没放好就出门，饭没吃完就起身。让你安下心来的，可能是其中一件能慢慢做完的，比如把杯子一只只洗好，放回原处。",
+   "en": "Home life may be rather rushed as well: out of the door before things are put away, up from the table before the meal is done. What settles you could be one thing done slowly, like washing the cups and putting each back in its place.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "q": 5,
+   "severity": "低",
+   "quote": "急着回是两个人的毛病",
+   "why": "和 rev.conflict（消息看岔、越打越快、答的是上上句）几乎是同一件事，两段常在同一个牌阵里连着读",
+   "zh": "临时改主意这件事，你们大概都干过，也都被对方改得措手不及过。所以哪天有一边说「可能要晚一点」，另一边也许不用听完解释就懂了。",
+   "en": "You've probably both changed plans at the last minute, and both been caught out when the other did it. So when one of you says “I might be a bit late,” the other may understand without needing the whole explanation.",
+   "resolution": "fixed",
+   "note": "成立；改稿「可能要晚一点，不用听完解释就懂」被欺骗过的人读来像劝他别追问，换了末句",
+   "final": {
+    "zh": "临时改主意这件事，你们大概都干过，也都被对方改得措手不及过。所以日子要往后挪的时候，两个人多半都知道该怎么办：先道个歉，再给个新日子。",
+    "en": "You've probably both changed plans at the last minute, and both been caught out when the other did it. So when a date has to move, you both probably know what it calls for: an apology first, then a new day."
+   }
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "q": 3,
+   "severity": "低",
+   "quote": "你急着要一个看得见的成绩，路线因此换了好几次，每次都重新起跑。",
+   "why": "把换过几次路写成了事实和原因；被迫换工作的人会读成「是你自己太急」",
+   "zh": "想早点有个看得见的成绩，路线就容易一换再换，每次都重新起跑。远处山上那座城堡一直在原地，换来换去的是走过去的路。",
+   "en": "When you want a visible result soon, it's easy to change routes again and again, starting over each time. The castle on the far hill has stayed where it was; the road towards it is what keeps changing.",
+   "resolution": "fixed",
+   "note": "成立，用改稿"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.origin",
+   "ok": true,
+   "note": "「大概」「也许」都在，说的是牵涉的环节，不是往事"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "写到咖啡、不饿不困，仍是作息，没有鼓励硬撑"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "把信标成未读，只是一个小动作，不重也不指责"
+  },
+  {
+   "at": "up.cost",
+   "ok": true,
+   "note": "和另外两张已经拆开，落在检查、睡前和没回的消息上"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "要一个准信，等结果的人读来贴切"
+  },
+  {
+   "at": "rev.support",
+   "ok": true,
+   "note": "说的是名单、路线、措辞，不会被读成拖着不看病"
+  }
+ ]
+}

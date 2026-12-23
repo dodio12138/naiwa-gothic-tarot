@@ -1,0 +1,253 @@
+{
+ "card": "cups_09",
+ "issues": [
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "眼下有几样想要的已经到了手，你也往后靠了下来。没有谁在催",
+   "why": "被催债的、在等检查结果的、刚失去亲人的人读到「想要的到手了，没有谁在催」，句句都对不上，还当成事实写。",
+   "zh": "眼下也许有一两样想要的已经在手边，哪怕很小。别的事未必都妥当，可以先让它们等一等，把桌上这一排好好看一遍。",
+   "en": "One or two of the things you wanted may already be here, however small. The rest may not be settled, but it can wait a little; take a good look along the row on the table first.",
+   "resolution": "fixed",
+   "note": "成立。改稿「别的可以先等一等」对被催债、在陪护的人不成立，改成「得空的时候」。"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "这张椅子太舒服了，坐垫软，要的东西都伸手就能够到。",
+   "why": "生病起不来、失业在家的人会读成「你就是太安逸了」。加一点余地。",
+   "zh": "也许是这张椅子太舒服了，坐垫软，要的东西伸手就能够到。你惦记着有件事该去办，又总觉得再坐一会儿也不耽误。",
+   "en": "Perhaps this seat is a little too comfortable: soft cushions, everything within reach. There's something you've been meaning to see to, yet another few minutes never seem to do any harm.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "把最近做成的那件事摆到看得见的地方",
+   "why": "认定了最近有成就；失业、生病的人会觉得自己拿不出来。",
+   "zh": "挑一件最近做成的事，多小都行，把它摆到看得见的地方，坐到对面，什么都不干，待满一杯茶的工夫。这段时间里，先不谈下一个目标。",
+   "en": "Choose something you've managed lately, however small, and put it where you can see it. Sit down opposite and do nothing for as long as a cup of tea lasts. The next goal can stay out of the room until you've finished.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.self",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "你对眼下的自己挺满意，像画里那样，双手往肚子上一放，坦坦然然地坐着。",
+   "why": "英文 hands folded on a round belly 会刺到刚流产的人和在意体形、节食的人；中文也把「你对自己挺满意」当成了事实。去掉肚子，画面还在。",
+   "zh": "你对眼下的自己也许还算满意，像画里那样，往长椅上一坐，坦坦然然的。你需要的，是这份满意不用再向谁证明一遍。",
+   "en": "You may be fairly content with yourself as you are, sitting at ease like the figure on the bench in the card. What you need is not to have to prove that contentment to anybody.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你想从这段相处里得到的，大半已经在手边",
+   "why": "被伴侣伤害、或两个人正僵着的人，会读成「你该知足了」。加余地即可。",
+   "zh": "去哪里，看什么，你们也许都好商量，谁也不太挑。你想从这段相处里得到的，可能有几样已经在手边，得空时可以坐下来，不慌不忙享受一阵。",
+   "en": "Where to go and what to watch may be easily settled, with neither of you fussy. Some of what you'd want from this might already be within reach, and when there's time you can sit back and enjoy it without hurry.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.environment",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你周围的条件不错，有人招待，有好东西可分，气氛也松弛。",
+   "why": "手头紧、独居、没有朋友的人抽到，等于被告知「你条件挺好的」。",
+   "zh": "你身边也许有一处气氛松弛的地方，有人招待，有点好东西可分。待在那里不必逞强，只是人人都很惬意，也就没人提醒你时间。",
+   "en": "There may be somewhere near you where the mood is relaxed, people are hospitable and there's something good to share. You needn't put on a brave front there, though with everyone so comfortable, nobody mentions the time.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.body",
+   "lang": "en",
+   "q": 2,
+   "severity": "低",
+   "quote": "Notice the moment when it's just right and stop there",
+   "why": "紧跟在 a meal eaten slowly 后面，英文 stop there 会被读成「吃到刚好就停」，对正在节食的人是一句提醒。中文「停在那里」也一并改清楚。",
+   "zh": "你喜欢的舒服大概很具体：软和的靠枕，傍晚的暖光，慢慢嚼的一餐。留意到哪一刻刚刚好，就在那里多待一会儿，余味会比较长。",
+   "en": "The comforts you like are probably quite specific: soft cushions, warm evening light, a meal eaten slowly. When you notice a moment that's just right, stay in it a while; the pleasure tends to linger.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "脑子里难得清静，没有什么非想不可的事。",
+   "why": "在等检查结果、欠着债、在陪护的人，脑子里全是非想不可的事，这里说成了「没有」。",
+   "zh": "脑子里也许难得有一小段清静，非想不可的事暂时退到了一边。偶尔转起来，想的也是怎么把好时候留住，要不要囤一点，要不要拍下来。",
+   "en": "There may be a rare quiet spell in your mind, when the things that have to be thought through step aside for a while. When it does stir, it's about how to keep the good moments: whether to stock up a little, whether to take a picture.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.whole",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "you don't weigh any less",
+   "why": "英文字面是「你的体重没有变轻」，在意体重的人会读错；中文说的是分量。",
+   "zh": "你不必每次靠下去之前，都先报一遍自己拼过多少。做成事的时候是你，对着一池睡莲发呆、什么也没做成的时候，也是同一个你，分量没有变轻。",
+   "en": "You don't have to recite how hard you've worked each time before leaning back. You're yourself when you've finished something, and just as much yourself gazing at a lily pond with nothing done; you count for no less.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "打破平衡的可能是一件好事",
+   "why": "刚失去亲人、刚分手的人问「打破平衡的是什么」，读到「可能是一件好事」，再接「使惯的劲没处放」，陪护过病人的人会读成「他走了，你其实解脱了」。",
+   "zh": "打破平衡的，也许是一样惦记已久的东西到了手。原来每天都朝着它使劲，现在那股劲没处放，日子反而不知道怎么排。",
+   "en": "What upset the balance may have been getting hold of something you'd long had your eye on. Every day used to lean toward it, and now that effort has nowhere to go and you're not sure how to arrange your time.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.joy",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "看旁边的人笑了，你的快乐又多出一截。",
+   "why": "默认身边有人；独居、没有朋友的人会被戳一下。",
+   "zh": "你很会玩，也舍得为高兴花工夫：选一部片子，调一杯味道刚好的饮料，把灯光弄暗一点。一个人看也很好，要是有谁跟着笑了，快乐又多出一截。",
+   "en": "You're good at fun and willing to take trouble over it: choosing the film, mixing a drink until it's just right, dimming the lamps. It's lovely on your own, and if somebody laughs along, the pleasure grows by another notch.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.daily",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "工作眼下顺手，付出的也看得到回报。",
+   "why": "失业、工作正糟的人抽到，这一句完全是反的，而且说得很肯定。",
+   "zh": "手上的事，也许有一两样眼下还算顺，做了多少自己看得见。给一天中间留二十分钟，正经坐下来吃午饭，别再边忙边对付两口。",
+   "en": "One or two of the things on your hands may be going fairly smoothly, and you can see what you've done. Keep twenty minutes in the middle of the day to sit down to a proper lunch, instead of snatching bites while you work.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "up.calling",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你做出了让自己满意的成绩，说起来有底气，也有点不想挪窝。",
+   "why": "对没有工作或刚失业的人是反话，当成事实写。",
+   "zh": "你也许已经做出过让自己满意的东西，说起来有底气，也有点不想挪窝。往后的路怎么走，可以从「现在还喜欢做什么」想起，不必从缺什么想起。",
+   "en": "You may already have made something you're pleased with; you can speak of it with confidence and don't much want to budge. In thinking about the road ahead, start from what you still love doing, and leave aside what's lacking.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "桌上九只杯子一只不缺，高兴却停在表面，过一会儿就散了。",
+   "why": "刚失去亲人的人读到「一只不缺」会很刺，像在说「什么都有还不高兴」。",
+   "zh": "高兴的事也不是没有，只是停在表面，过一会儿就散了。别人问起近况，你也许说得出几件好事，说完自己倒没多大感觉。",
+   "en": "It isn't that nothing pleasant happens, but the gladness stays on the surface and soon drifts off. Asked how things are, you may be able to list a few nice things and feel little once you've said them.",
+   "resolution": "fixed",
+   "note": "成立。改稿「高兴的事也不是没有」仍像在反驳人，加了余地。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "挑一样你常用来犒劳自己的东西，停它三天。",
+   "why": "犒劳自己的多半是吃的，正在节食或有进食困扰的人会读成「戒三天」；英文 go without it for three days 更直接。",
+   "zh": "下回想买样东西犒劳自己，先放在购物车里过三天。到了第三天再看，你想要的是它本身，还是拆包裹的那一会儿高兴。",
+   "en": "Next time you feel like buying yourself a treat, leave it in the basket for three days. On the third, see whether you want the thing itself or just the little thrill of opening a parcel.",
+   "resolution": "fixed",
+   "note": "成立。「拆包裹的高兴」和同面 joy（拆开兴致就到头）打架，换成下单那一下。"
+  },
+  {
+   "at": "rev.gain",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "这条路可能让你好好过一回瘾。",
+   "why": "正在戒酒、戒赌或欠着债的人会读成「放开来一次也好」。「过瘾」和英文 have your fill 去掉就行。",
+   "zh": "惦记已久的那样东西，这条路可能让你走近了看清楚。有些向往，隔得远才显得那么大；走近了，它也许就缩回原来的尺寸，心里能空出地方想别的事。",
+   "en": "This road may let you see up close something you've long had your eye on. Some longings look huge only from a distance; nearer to, they might shrink to size and leave room in your mind for other things.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "你有时太纵着身体，有时又太亏着它，熬到很晚，再用一顿重口味来补。它想要的也许很清淡：一杯白水",
+   "why": "写的正好是「亏着—猛补」的来回，又拿一杯白水当答案，有进食困扰或在节食的人会读成该少吃；生病的人会读成「是你自己糟蹋的」。",
+   "zh": "晚上总想再撑一会儿，撑到后来，吃什么、看什么都没尝出味道。身体想要的也许很简单：一扇开着的窗，早点关灯，还有一顿坐下来慢慢吃的饭。",
+   "en": "At night you keep holding out a bit longer, until you hardly taste what you're eating or take in what you're watching. What your body would like may be very simple: an open window, lights out early, and a meal eaten slowly at a table.",
+   "resolution": "fixed",
+   "note": "成立。改稿仍把熬夜写成事实，「看什么没尝出味道」也不通；加余地并理顺，「开着的窗」换成新鲜空气。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一时高兴买下的东西，有几样连包装都没拆。",
+   "why": "欠债、手头紧的人会读成「钱是你乱花掉的」，而且说得像亲眼看见。",
+   "zh": "有些东西，盼的时候很想要，到手以后也许就搁在一边了。你真正舍不得的可能不在账单上，比如一整段没人打扰的时间，它最近被花得最快。",
+   "en": "Some things you badly wanted may have been set aside once they were yours. What you truly hate to part with may not be on any bill, such as a long stretch of undisturbed time, and lately that's what has been going fastest.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "屋里未必缺什么东西，可能只是少一件愿意慢慢做的小事，比如修一盏旧灯，养一盆花。",
+   "why": "刚失去家人或宠物、刚离婚的人，正是一进门就开电视填满屋子的人。读到「未必缺什么，只是少件小事做」，等于说那个人的空位养盆花就补上了。",
+   "zh": "进门先打开屏幕，让声音把屋子填满，这也许已经成了习惯。屋里太静的时候，就让它响着也没关系；哪天有了力气，再添一件愿意慢慢做的小事，比如修一盏旧灯。",
+   "en": "Switching on a screen as you come in, to fill the rooms with sound, may have become a habit. When the place is too quiet, it's all right to leave it on; some day when you have the strength, add a small, slow thing to do there, like mending an old lamp.",
+   "resolution": "fixed",
+   "note": "成立，改稿核对过，照用。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "想要的热闹，你可能已经有了，心思却还在下一场。",
+   "why": "和逆位 roots 同类：独居、没有朋友或刚失去亲人的人，会读成「你其实什么都有，是你没看见」。",
+   "zh": "想要的热闹，有时等得来，有时等不来。来了的那一回，心思要是已经跑到下一场去，眼前这桌人就容易只被你看见一半。",
+   "en": "The good company you wish for turns up some days and not others. When it does, and your mind is already on the next occasion, it's easy to see only half of the people at this table.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "写回时补改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.shadow",
+   "ok": true,
+   "note": "「幸好没轮到自己」说得直，但有「可能」，不指责，不算编经历。"
+  }
+ ]
+}

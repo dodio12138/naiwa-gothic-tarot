@@ -1,0 +1,157 @@
+{
+ "card": "cups_02",
+ "issues": [
+  {
+   "at": "up.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "往后再遇上合得来的人，那时的步调可以拿来参照",
+   "why": "丧偶或刚分手的人读到，像在说「下次找个新的照着来」，那个人成了参照物。",
+   "zh": "也许有过这样的来往：话说半截对方就懂，闹了误会也讲得开。那时的步调可能还留在你身上：肯等人把话说完，也肯先往前走一步。",
+   "en": "There may have been someone who caught your meaning halfway through a sentence, and misunderstandings you could talk out. Some of that pace may have stayed with you: you'll wait for a person to finish, and you'll take the first step.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "找那个你在意的人，说一件你欣赏对方的事",
+   "why": "「那个你在意的人」对丧亲的人是已经不在的人，对刚分手的人是前任，对被伴侣伤害的人是要去夸伤害自己的人。",
+   "zh": "挑一个让你觉得安心的人，说一件你欣赏对方的事，再问一件你想知道的事。两句都短一点，说完就把时间留给对方。",
+   "en": "Choose someone you feel at ease with, tell them one thing you appreciate in them, then ask one thing you'd like to know. Keep both short, and leave the rest of the time to them.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "不要谁照顾谁，也不要谁仰望谁",
+   "why": "正生病、需要人照顾，或正在陪护伴侣的人读到，像在说有照顾就不算平等。",
+   "zh": "你想找的是能并肩的人，像画里那两位，一样的身量，面对面站着。不要谁压着谁，也不要谁仰望谁，这是你开出的第一个条件。",
+   "en": "You're looking for someone to stand level with, like the two figures in the card, equal in size and face to face. No one talking down, no one looking up: that's your first condition.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "有人做伴，你的作息会规律得多",
+   "why": "独居或刚丧偶的人读到的是「没人陪，你就过不好」，手边又没有能做的事。",
+   "zh": "一顿饭、一段散步，和人约好了就不容易省掉。独自撑着的日子，这几样最先被省去，也可以先跟自己约一样，比如到点吃饭。",
+   "en": "A meal or a walk is harder to skip once you've arranged it with someone. On days you're managing alone these are the first things to go, so you could make one such date with yourself, like eating on time.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "What draws you is a person you click with. They're somewhere in the direction you want to go",
+   "why": "位置名是「引力」，刚失去伴侣又有轻生念头的人，可能读成「那个人在那边等你、拉你过去」；中文「把你带过去」同样。",
+   "zh": "一个合得来的人，就足够让你对一件事上心。你学什么、做什么，常有那个人的影子，有时你也说不准，喜欢的是那件事，还是一起做那件事的感觉。",
+   "en": "One person you click with is enough to make you care about something. What you take up often has a trace of them in it, and at times you can't say whether you love the thing itself or the feeling of doing it together.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "讲完自己的感受就停下，不往下列对方做错了什么。",
+   "why": "被欺骗或被伤害的人读到，是在叫自己别提对方做错了什么。",
+   "zh": "挑一件让你不舒服的小事，用「那次之后有点失落」这样的句子告诉对方。讲完自己的感受就停下，别的留到下一次再说。",
+   "en": "Pick one small thing that bothered you and put it in a sentence like “I felt a bit let down after that.” Stop once you've said how you felt; anything else can wait for another time.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.support",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "就能只暖那一处，不用把整件事推倒",
+   "why": "正被伴侣伤害或刚被欺骗的人读到「不用推倒，暖一暖就行」，像在劝留下，也把事情说小了。",
+   "zh": "关系里哪一处凉了，你大概指得出来，就像用手试水温。知道凉在哪里，是去暖一暖，还是就这么放着，你心里会更有数。",
+   "en": "You can probably point to where things have cooled between people, as if testing water with your hand. Knowing the spot, you have a better idea whether to warm it or leave it be.",
+   "resolution": "fixed",
+   "note": "成立；「多了几分数」不通，另顺，并去掉「先」，不暗示早晚要去暖。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "一个给得多，一个接得少，角色有时还会对调。",
+   "why": "和 rev.conflict「谁付出得多，两个人各记一本」是同一件事。改成只写「差一点碰不上」。",
+   "zh": "画里两只杯子只差一点就碰上，你们也像停在这样的距离：一个往前走，另一个刚好在往后退，看着很近，就是合不到一处。",
+   "en": "The two cups in the card stop just short of touching, and you two seem to be at that same distance: when one steps forward, the other happens to be stepping back, so it looks close yet doesn't quite meet.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "也许谁都没有坏心，只是一件小事也要约上好几回。",
+   "why": "身边真有人带着恶意时，这句像在替人开脱；前半句又把原因断言成都是客观条件。",
+   "zh": "夹在中间的，可能多是些硬邦邦的事：隔得远，日程排不到一起，或者身份上有些不便，弄得一件小事也要约上好几回。",
+   "en": "What stands in the way may be mostly practical: distance, schedules that won't line up, positions that make things awkward, so that even something small takes several tries to arrange.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "一个人把两个人的对白都编好了，编到最后，已经在为还没发生的争执生气。",
+   "why": "刚发现被骗、或常被说「你想多了」的人，会读成疑心全是自己编的。",
+   "zh": "你把几句话翻来覆去地想，要找出弦外之音，有时连两个人的对白都先排了一遍。疑心未必没有来由，只是光靠想，问不出答案。",
+   "en": "You turn a few sentences over and over, listening for what's between them, and sometimes rehearse both halves of the conversation. Your doubts may have their reasons; thinking alone just can't settle them.",
+   "resolution": "fixed",
+   "note": "成立，照改稿写回。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.hidden",
+   "ok": true,
+   "note": "有「可能」「也许」，和别的牌撞几个字不影响读。"
+  },
+  {
+   "at": "up.shared",
+   "ok": true,
+   "note": "「才长久」说得满一点，讲的是各握各的杯子，被控制的人读着也站得住。"
+  },
+  {
+   "at": "rev.bond",
+   "ok": false,
+   "note": "和 rev.conflict 确实都在算谁付出多，已给改稿。"
+  },
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "两处「也许」「可能」，只说步子不同，没有断言对方在意你。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": false,
+   "note": "写台词这一层会让被骗的人觉得是自己想多了，已给改稿。"
+  },
+  {
+   "at": "rev.conscious",
+   "ok": true,
+   "note": "要准话写得清楚，也没有怪谁。"
+  }
+ ]
+}

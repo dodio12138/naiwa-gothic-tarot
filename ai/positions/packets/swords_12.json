@@ -1,0 +1,90 @@
+{
+ "id": "swords_12",
+ "name": {
+  "zh": "宝剑骑士",
+  "en": "KNIGHT OF SWORDS"
+ },
+ "keywords": {
+  "zh": [
+   "果断",
+   "冲锋",
+   "直言"
+  ],
+  "en": [
+   "Decisiveness",
+   "Charging ahead",
+   "Bluntness"
+  ]
+ },
+ "upright": {
+  "zh": "骑着白马全速冲锋，剑高高举起。目标清楚、行动迅速，适合直面问题、一鼓作气。",
+  "en": "Charging full speed on a white horse, sword raised high. Clear aim and swift action — tackle the problem head-on."
+ },
+ "reversed": {
+  "zh": "太过急躁、不顾后果，或言辞锋利伤了人。",
+  "en": "Too hasty, heedless of consequences, or words that cut too deep."
+ },
+ "advice": {
+  "upright": {
+   "zh": "冲之前，确认一下马的方向。",
+   "en": "Before charging, check which way the horse is facing."
+  },
+  "reversed": {
+   "zh": "慢下来，听一听再决定。",
+   "en": "Slow down, listen, then decide."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "直接表白或直接摊牌，进展很快。",
+   "work": "雷厉风行、快速解决问题的时机。"
+  },
+  "reversed": {
+   "love": "说话太冲，或者不考虑对方感受。",
+   "work": "冒进、做事不顾后果。"
+  }
+ },
+ "picture": {
+  "zh": "阳光从被风撕开的乌云里一道道射下，穿银色雕花轻甲、披金叶纹深蓝斗篷的奶蛙骑着白马向右全速冲过草坡，一手高举银剑、一手握缰绳；马蹄扬起泥土碎石，白羽毛四处飞，远处山上有哥特拱门废墟。",
+  "en": "Sunbeams pour through wind-torn dark clouds as Naiwa, in engraved light silver armour and a deep blue cape with gold leaf embroidery, gallops a white horse full tilt to the right across a grassy slope, one hand raising a silver sword high and the other holding the reins; the hooves kick up earth and stones, white feathers fly everywhere, and gothic arch ruins stand on the distant hills."
+ },
+ "symbols_zh": [
+  "奶蛙挺直身子坐在马鞍上，一只手握着缰绳，随马冲向画面右侧",
+  "奶蛙另一只手高高举起银剑，剑尖斜指右上，护手镶蓝宝石，剑身反光",
+  "一匹白马全速奔跑，前腿高抬，鬃毛和尾巴向后飞扬；马具是棕色皮带，额头和胸前有金色星形徽饰",
+  "奶蛙穿着刻金色叶纹的银色胸甲、护肩和护腕",
+  "深蓝斗篷镶金色月桂叶纹，被风向后吹得高高扬起，肩上扣着金色星形圆扣",
+  "眼睛睁圆，目光大致朝向观者，嘴是一条平线，表情平静",
+  "深灰乌云被风撕开，右上方几道阳光从云缝里射下",
+  "很多白羽毛在空中飞舞",
+  "马蹄下扬起尘土和碎石",
+  "远处山坡上有哥特尖拱门废墟",
+  "左下草丛里有几朵黑玫瑰"
+ ],
+ "light": {
+  "zh": [
+   "果断",
+   "直言"
+  ],
+  "en": [
+   "Decisiveness",
+   "Directness"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "急躁",
+   "出口伤人"
+  ],
+  "en": [
+   "Impatience",
+   "Cutting words"
+  ]
+ },
+ "states": {
+  "lack": "看到问题也不说，总想等更好的时机，讨论里一直附和，事后才在心里把话说完。",
+  "balance": "想清楚了就直接说，抓住要点往前推，不绕弯子，也愿意被更好的理由说服。",
+  "excess": "一开口就停不下来，只顾冲向自己的结论，听不进别人的话，赢了辩论也没解决事情。",
+  "blocked": "话已经准备好了，冲劲也有，却被流程、层级或场合拦着，只能看着问题一直拖下去。"
+ }
+}

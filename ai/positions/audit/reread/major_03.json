@@ -1,0 +1,192 @@
+[
+ {
+  "at": "up.message",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "有些地方，你一坐下就不想走；有些事，做着做着就忘了看钟。留意这些时候，做得顺不顺，人往往比成绩先知道。",
+  "new_zh": "有些地方，你一坐下就不想走；有些事，做着做着就忘了看钟。留意这些时候，做得顺不顺，人往往比成绩先知道。",
+  "old_en": "There are places you don't want to leave once you sit down, and things you do until you forget the clock. Notice those moments; you can often tell that work is going well before the results can.",
+  "new_en": "There are places you don't want to leave once you sit down, and things you do until you forget the clock. Notice those moments; you can often feel that something is going well before there's any result to show it.",
+  "why": "英文末句 before the results can 读不通"
+ },
+ {
+  "at": "up.future",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "有些东西可能会先后长成，像画里那丛金黄的麦穗，看得见也摸得着。多出来的那一份，也许会让你想上一想：分给人，存起来，或者留作下一季的种子。",
+  "new_zh": "有些东西可能会先后成熟，像画里那丛金黄的麦穗，看得见也摸得着。多出来的那一份，也许会让你想上一想：分给人，存起来，还是插一把在瓶子里天天看着。",
+  "old_en": "Things may ripen one after another, like the golden wheat in the card, there to be seen and touched. The surplus might take some thinking about: give it away, store it, or keep it for next season's seed.",
+  "new_en": "Things may ripen one after another, like the golden wheat in the card, there to be seen and touched. The surplus might take some thinking about: give it away, store it, or put a bunch in a vase to look at every day.",
+  "why": "求子和流产的人会被「留作下一季的种子」碰到"
+ },
+ {
+  "at": "up.spirit",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "让你觉得活着有滋味的，是看着什么东西一点点长起来：面团发好了，种子冒了头，生手变成熟手。你不太需要大道理，守着这个过程就很满足。",
+  "new_zh": "让你觉得日子有滋味的，是看着东西在手里一点点成形：汤慢慢变稠，木勺磨出了光，生手变成熟手。你不太需要大道理，守着这个过程就很满足。",
+  "old_en": "What gives life its flavour for you is watching something come along: dough rising, a seed breaking the soil, a beginner getting the knack. You don't need grand reasons; being there for it satisfies you.",
+  "new_en": "What gives your days their flavour is watching something take shape in your hands: soup thickening, a wooden spoon sanded smooth, a beginner getting the knack. You don't need grand reasons; being there for it satisfies you.",
+  "why": "求子和流产的人：活着的滋味在于看着什么长起来、种子冒了头"
+ },
+ {
+  "at": "up.origin",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "底下的土也许早就养好了，有人照看过，也落过几季的叶子。你动手时要是觉得顺，那份顺，是更早的日子替你备下的。",
+  "new_zh": "这件事起头的时候，厨房也许已经是暖的：有人备过料，有人留下过方子。你动手时要是觉得顺，那份顺里，也有他们的一份。",
+  "old_en": "The soil underneath may have been ready long before, tended by someone, with several seasons of leaves in it. If starting felt smooth to you, that ease was something earlier days had prepared.",
+  "new_en": "The kitchen may have been warm before you came in, with someone having prepared the ingredients and someone else having left a recipe. If starting felt smooth to you, part of that ease was theirs.",
+  "why": "求子的人会把「底下的土早就养好了」往自己身上套"
+ },
+ {
+  "at": "up.gain",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "养东西的乐趣可能会回来：一份作品，一处住着舒服的地方，今天添一点，明天添一点。长到一定时候，它也许还分得出几枝给别人。",
+  "new_zh": "亲手做东西的乐趣可能会回来：一床拼布被子，或者一份作品，今天添一点，明天添一点。做到后来，也许还有余力给别人也做一件。",
+  "old_en": "You might get back the pleasure of raising something, a body of work or a place that's good to live in, a little added each day. In time there could even be a few cuttings to give away.",
+  "new_en": "You might get back the pleasure of making things by hand, a patchwork quilt or a piece of work, a little added each day. In time there could even be enough left over to make one for someone else.",
+  "why": "流产或失去孩子的人：英文 get back the pleasure of raising something 就是在说养孩子"
+ },
+ {
+  "at": "up.gravity",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "暖和的人和地方对你最有拉力：有人留着灯，有人记得你说过的话。事情再急，你也会不自觉地往那边靠。",
+  "new_zh": "暖和的地方对你最有拉力：一盏亮着的灯，刚出炉的面包香，一把看着就想坐下的椅子。事情再急，你也会不自觉地往那边靠。",
+  "old_en": "Warm people and places pull at you most: someone leaves a light on, someone remembers what you said. However urgent things are, you find yourself drifting that way.",
+  "new_en": "Warm places pull at you most: a lamp left on, the smell of bread just out of the oven, a chair that asks to be sat in. However urgent things are, you find yourself drifting that way.",
+  "why": "独居和丧亲的人未必还有人留着灯"
+ },
+ {
+  "at": "up.shared",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "和人共用一块地，收成有份，杂草也有份。你给得大方，亲近因此变深；接下来要学的，也许是让对方按自己的法子种上几行。",
+  "new_zh": "和人同桌吃饭，你总想把最好的那块夹到对方碗里。这份大方让人觉得亲近；慢慢在学的，也许是把公筷放下，让对方挑自己爱吃的。",
+  "old_en": "When you share a plot with someone, you share the harvest and the weeds. Your generosity has deepened the closeness; what's left to learn may be letting the other person plant a few rows their own way.",
+  "new_en": "Sharing a table, you want to put the best piece on the other person's plate. That generosity draws people close; what you may be learning is to put the serving spoon down and let them choose what they like.",
+  "why": "共种一块地的比方和前后几段重复，换成同桌吃饭"
+ },
+ {
+  "at": "up.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你学东西靠泡在里面：到一个地方，先随便走走，看人怎么过日子。比起听来的大道理，你更信自己看过、摸过的。",
+  "new_zh": "到一个地方，你先去逛菜场，看人怎么挑果子、怎么讲价，再找个摊子坐下尝一口。比起听来的大道理，你更信自己看过、尝过的。",
+  "old_en": "You learn by soaking in a place: wherever you go, you wander about first and watch how people live. You trust what you've seen and handled more than any grand theory you've been told.",
+  "new_en": "Wherever you go, you head for the market first, watch how people pick their fruit and haggle, then sit down at a stall and taste something. You trust what you've seen and eaten more than any grand theory you've been told.",
+  "why": "补菜场和味道"
+ },
+ {
+  "at": "up.community",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你身边也许容易聚起人来，谁来都有东西吃。对以后的几个心愿，你也可以这样养着：不催，隔一阵浇点水，看哪一个先长大。",
+  "new_zh": "你的桌子也许总能再添一副碗筷，谁来都有东西吃。对以后的心愿，也可以像拟菜单那样，写几样上去，一次先做一道。",
+  "old_en": "People may gather around you easily, and nobody goes hungry there. You can tend your wishes for the future the same way: no rushing, a little water now and then, and see which one grows first.",
+  "new_en": "There may always be room for one more plate at your table, and nobody goes hungry there. Your wishes for the future could be treated like a menu: write down a few, and make one dish at a time.",
+  "why": "求子的人会被「看哪一个心愿先长大」碰到；顺便换成宴席的画面"
+ },
+ {
+  "at": "rev.obstacle",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "力气见了底，再勤快也出不了多少东西。你把停滞当成了偷懒，于是又多派给自己两件活，本来该歇的空当，也被一件接一件地填满。",
+  "new_zh": "力气见了底，再勤快也出不了多少东西。你可能把停滞当成了偷懒，于是又多派给自己两件活，本来该歇的空当，也被一件接一件地填满。",
+  "old_en": "When your strength has run low, hard work alone can't produce much. You took the standstill for laziness and gave yourself two more jobs, filling with task after task the gaps that were meant for rest.",
+  "new_en": "When your strength has run low, hard work alone can't produce much. You may have taken the standstill for laziness and given yourself two more jobs, filling with task after task the gaps that were meant for rest.",
+  "why": "把猜测写成了事实，失业或正病着的人会觉得在被评判"
+ },
+ {
+  "at": "rev.bond",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "看起来只有一个人在浇水，另一个人习惯了有花看。浇的那个慢慢没了力气，看的那个或许还以为一切照常。",
+  "new_zh": "看起来总是同一个人记着日子、订位子、备礼物，另一个人到了就好。记着的那个慢慢没了力气，到场的那个，也许还没留意到。",
+  "old_en": "It looks as though only one of you is doing the watering, while the other has grown used to having flowers to look at. One is running out of strength; the other may still think all is as usual.",
+  "new_en": "It looks as though it's always the same person who remembers the dates, books the table and finds the present, while the other just turns up. One is running out of strength; the other may not have noticed yet.",
+  "why": "浇水的比方逆位出现五六次，拆开"
+ },
+ {
+  "at": "rev.option",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "从早到晚，手可能很少闲着，这头刚浇完水，那头又缺了什么。成果也许不显眼，你得在「快有了」和「还没有」之间多站一会儿。",
+  "new_zh": "从早到晚，你可能像个办宴席的人，这桌刚上完菜，那桌又在招手。忙是谁都看得见的，自己坐下吃一口的工夫，也许要靠抢。",
+  "old_en": "Your hands may seldom be idle from morning to night: one corner watered, another already in need. Results might be slow to show, leaving you standing a while between “nearly” and “not yet.”",
+  "new_en": "From morning to night you could be like someone running a banquet: one table just served, another already waving. Anyone can see you're busy, though you might have to snatch the time to sit down and eat a mouthful yourself.",
+  "why": "求子的人：「快有了」「还没有」在中文里就是在说怀孕"
+ },
+ {
+  "at": "rev.common",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你们的心思也许都花在同一处，就是把身边的人和事照顾好。轮到自己，两边填的都是「随便」，缺水的其实是两盆花。",
+  "new_zh": "你们的心思也许都花在同一处，就是把身边的人和事照顾好。给别人缝扣子都很快，自己袖口上缺的那一颗，两个人都拖着没补。",
+  "old_en": "Your efforts may both go to the same place, taking care of the people and things around you. When it comes to yourselves, each writes down “whatever's easiest,” so there are really two plants going short of water.",
+  "new_en": "Your efforts may both go to the same place, taking care of the people and things around you. You're both quick to sew on a button for someone else, and both still have one missing from your own cuff.",
+  "why": "浇水的比方拆开；「随便」也和 rev.communication 重复"
+ },
+ {
+  "at": "rev.mind",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "计划想到一半就接不下去，翻来覆去还是那几个旧主意。越逼越想不出，像刚剪秃的枝条，一时冒不出芽。",
+  "new_zh": "计划想到一半就接不下去，翻来覆去还是那几个旧主意。像一件织到袖口就不知怎么收的毛衣，越急越乱，先放在椅子上也行。",
+  "old_en": "Plans break off halfway, and you keep turning over the same few old ideas. Forcing it only makes it worse, like asking a bare-pruned branch to bud at once.",
+  "new_en": "Plans break off halfway, and you keep turning over the same few old ideas. It's like a jumper whose cuffs you can't work out how to finish: hurrying only tangles it, and it can sit on the chair for now.",
+  "why": "求子的人：越逼越没有、剪秃的枝条冒不出芽"
+ },
+ {
+  "at": "rev.spirit",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你也许把意义都种在了别人身上，看着他们好，才觉得自己有用。园子里该有一小块是你自己的，种什么、长得好不好，都不必向谁交代。",
+  "new_zh": "你也许常在照顾人这件事里找到意义，这份心是真的。也可以有一小块只归你自己：一首只为好听放的歌，一枝只为好看买的花。",
+  "old_en": "You may have planted all your meaning in other people, feeling useful only when they're doing well. Some small patch of the garden ought to be yours, where what you grow and how it turns out need no explaining.",
+  "new_en": "You may often find meaning in looking after people, and that feeling is real. There can be a small part that belongs only to you as well: a song played just because it's lovely, a flower bought just because it's pretty.",
+  "why": "陪护重病家人或刚丧亲的人：看着他们好才觉得自己有用，正中痛处"
+ },
+ {
+  "at": "rev.whole",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "没有花的时候，园子还是那座园子。给不出什么的日子也算在你里面，不用等重新有用了，才把自己认回来。",
+  "new_zh": "锅碗都收起来的时候，厨房还是那间厨房。给不出什么的日子也算在你里面，不用等重新忙起来，才把自己认回来。",
+  "old_en": "A garden with nothing in flower is still the same garden. The days when you have nothing to give are part of you too; you needn't wait until you're useful again to count yourself in.",
+  "new_en": "With the pots and bowls put away, the kitchen is still the same kitchen. The days when you have nothing to give are part of you too; you needn't wait until you're busy again to count yourself in.",
+  "why": "求子的人会把不开花的园子往自己身上套；「重新有用」等于默认现在没用"
+ },
+ {
+  "at": "rev.resources",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "投进去的材料不少，成品却迟迟拿不出来，再往里添，也未必快些。手里剩的这些，先顾好自己的吃用，再谈添新的。",
+  "new_zh": "柜子里也许收着几样好东西：一盒舍不得拆的茶，一套留给客人的碗。它们原本就是拿来用的，先给自己用上，也不算浪费。",
+  "old_en": "Plenty of material has gone in and there's little finished to show, and adding more may not speed it up. Let what's left cover your own needs first, before there's any talk of buying more.",
+  "new_en": "There may be a few good things put away in your cupboard: a box of tea you can't bring yourself to open, a set of bowls kept for guests. They were made to be used, and using them yourself first is no waste.",
+  "why": "求子花了很多钱的人：投进去不少、成品迟迟没有、再添也未必快"
+ },
+ {
+  "at": "rev.joy",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "画不出来，也没心思约会，也许只是太久没有东西进来了。逛逛花市，吃一顿别人做的饭，先让自己被喂饱，想动手的念头会慢慢冒头。",
+  "new_zh": "画不出来，也没心思约会，也许是很久没有东西进来了。逛逛花市，吃一顿别人做的饭，先不急着动手；让自己被招待一回，本身就算一种玩。",
+  "old_en": "If nothing comes when you sit down to make something, and dating doesn't appeal, perhaps it's been too long since anything came in. Wander a flower market, eat a meal someone else cooked; once you're fed, the itch to make things tends to return.",
+  "new_en": "If nothing comes when you sit down to make something, and dating doesn't appeal, perhaps it's been a long time since anything came in. Wander a flower market, eat a meal someone else cooked. Being treated for once counts as play in itself.",
+  "why": "丧亲或情绪低的人会觉得「也许只是」说轻了，还许诺劲头会回来"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你能把别人的事养得枝繁叶茂，自己想做的那一件却总分不到水。这一行你能走多远，也许要看肯不肯给自己留一份力气。",
+  "new_zh": "你像个裁缝，给别人做的件件合身，自己想做的那一件，料子还压在箱底。这一行你能走多远，也许要看肯不肯给自己留出布和力气。",
+  "old_en": "You can bring other people's projects into full leaf, while the one you'd like to do yourself never gets its share of water. How far you go in this work may depend on keeping back some strength for your own.",
+  "new_en": "You're like a tailor whose work fits everyone else perfectly, while the cloth for the piece you want to make lies at the bottom of the chest. How far you go in this may depend on keeping back some cloth and strength for yourself.",
+  "why": "「分不到水」又是浇水，换成布料"
+ }
+]

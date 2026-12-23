@@ -1,0 +1,311 @@
+{
+ "card": "swords_08",
+ "up": {
+  "message": {
+   "zh": "「没办法」这三个字本来很重，说顺了口就变轻了。有些事确实动不了，有些可能只是还没人伸手推过，光听语气分不出来。",
+   "en": "“There's nothing I can do” is a heavy sentence that grows light with use. Some things truly can't be moved, and some may simply never have been pushed; you can't tell which from the tone of voice."
+  },
+  "past": {
+   "zh": "也许有段日子，你觉得四面都是不能碰的东西，于是学会了站着不动。那样做当时很稳妥，留下来的习惯是，没人拦着，你也会先停一停。",
+   "en": "There may have been a time when everything around you seemed off limits, so you learned to stand still. It was the safe thing then, and the habit it left is that you pause even when no one is stopping you."
+  },
+  "present": {
+   "zh": "你觉得自己动不了，往哪边看都是难处。有些难处是真的，也许另有一两处像画里的布带那样，缠得很松，只是眼下还没顾上去看。",
+   "en": "You feel unable to move, with difficulty whichever way you look. Some of it is real. There may also be a place or two like the ribbon in the picture, only loosely wound, that you haven't had a chance to look at yet."
+  },
+  "future": {
+   "zh": "如果一直在原地等，日子也许照旧，只是越等越不敢动。要是先试着挪一小步，你对周围的判断可能会慢慢不同。",
+   "en": "If you go on waiting where you are, things may stay the same while moving feels harder and harder. If you try one small step, your sense of what's around you could gradually change."
+  },
+  "obstacle": {
+   "zh": "还没试，你就先替自己把答案想好了：太晚了，不合适，人家不会同意。每一条听着都有道理，凑在一起就成了一堵墙。",
+   "en": "Before trying, you've already supplied the answers: too late, not suitable, they'd never agree. Each one sounds reasonable, and stacked together they make a wall."
+  },
+  "advice": {
+   "zh": "你认定「不行」的那件事，去问问真能答复你的人，亲耳听一次结果。开口之前，先别替人家回绝。",
+   "en": "Take one thing you're sure is impossible and ask the person who can actually give you an answer. Hear it with your own ears, and don't turn yourself down on their behalf beforehand."
+  },
+  "support": {
+   "zh": "两边插着剑，正前方却空着。能动的地方也许比感觉上大一点，不用急着走，先挪半步试试脚下，试过的那一小块就是你的。",
+   "en": "There are swords on both sides, but the way in front is open. You may have a little more room than it feels like. There's no hurry to walk; shift half a step, test the ground, and the bit you've tested is yours."
+  },
+  "hidden": {
+   "zh": "有些「不行」，也许是很久以前听别人说的，听多了，就成了自己的口气。你做决定的时候，那句旧话可能还在旁边搭腔。",
+   "en": "Some of the times you tell yourself “no, that won't do,” you may be repeating what others said long ago, until it took on your own voice. When you're deciding something, that old line could still be chiming in."
+  },
+  "conscious": {
+   "zh": "时间、规矩、别人的期待，拦着你的几样你都点过名。你一心想找条路出去，又不想惹出新的麻烦，所以还在一条条地比。",
+   "en": "Time, rules, other people's expectations: you've named the things that hold you up. You're set on finding a way out, preferably one that doesn't stir up new trouble, so you're still comparing one route with another."
+  },
+  "self": {
+   "zh": "你把自己看得比实际上小，觉得这件事里轮不到你说话。一下子全部松开，对你可能太多了；先有一件小事由你说了算，你会安心一些。",
+   "en": "You see yourself as smaller than you are, as if you had no say in this. Having everything loosened at once might be too much; one small matter that's yours to decide would put you more at ease."
+  },
+  "other": {
+   "zh": "你眼中的对方有些被动，像被许多顾虑缠着，问什么都答「看情况」。你有时想干脆替着拿主意，又觉得那样一来，只会往那边再多绕一圈。",
+   "en": "You see someone rather passive, wound about with worries, who answers every question with “it depends.” At times you want to simply decide for them, and then feel that this would only add one more loop."
+  },
+  "bond": {
+   "zh": "在这段关系里，你好像处处先想到「不行」：这话不能说，那件事不能提。有些线也许是你自己悄悄画的，有些可能是碰过、疼过才有的，两种都要当真。",
+   "en": "In this relationship your first thought often seems to be “I can't”: can't say this, can't mention that. Some of those lines you may have quietly drawn yourself, and some may be there because crossing them once hurt. Take both kinds seriously."
+  },
+  "environment": {
+   "zh": "周围的条条框框不少，有的写在纸上，有的只是大家都这么说。它们像画里分列两边的剑，有几把真碰不得，剑与剑之间也留着空。",
+   "en": "There are plenty of rules around you, some written down, some simply repeated by everyone. They're like the swords lined up on either side in the picture: a few really mustn't be touched, and there is open ground between them."
+  },
+  "hopes": {
+   "zh": "有人来替你解开就好了，这个念头你也许有过不止一次。可真有人伸出手，你可能又会迟疑：解开以后往哪里走，心里还没有数。",
+   "en": "More than once you may have wished someone would come and untie you. Yet if a hand were held out, you might hesitate, because you can't yet tell where you'd go once you were loose."
+  },
+  "option": {
+   "zh": "能做的事可能来来去去就那几样，起初难免觉得憋。待得久了，脚下这一小块你也许会摸得很熟，闭着眼也知道哪里有水坑。",
+   "en": "There might be only a handful of things you can do, and at first it could feel stifling. In time you may come to know this small patch so well that you'd find the puddles with your eyes closed."
+  },
+  "factor": {
+   "zh": "你列出的那些「不能」，有的有明文，有的是听来的，有的是猜的。它们都会影响决定，分量却不一样，值得分开来看。",
+   "en": "Of all the “can'ts” on your list, some are written down, some are hearsay, and some are guesses. They all affect the decision, but they don't weigh the same and deserve to be looked at separately."
+  },
+  "gain": {
+   "zh": "规矩明确的地方，也有它省心的一面：什么该做，做到哪里算完，可能都写得清楚。省下来的犹豫，你或许能用在真正想琢磨的事情上。",
+   "en": "A place with clear rules can be restful in its way: what to do, and when it counts as done, may all be spelled out. The hesitation you save could go into something you actually want to think about."
+  },
+  "cost": {
+   "zh": "一件小事，可能也要在心里绕三圈才敢动。绕得久了，有人问你本来想去哪里，你也许会愣一下，要想一想才记起来。",
+   "en": "Even a small matter may take three turns round your head before you dare to move. After long enough, if someone asks where you meant to go, you might go blank and have to think before it comes back."
+  },
+  "common": {
+   "zh": "出门前查好路，答应别人之前先互相问一声，这样的谨慎你们两边可能都有。看路的眼睛多了一双，说「还是算了」的声音，有时也多了一个。",
+   "en": "Checking the route before you leave, asking each other before saying yes to anyone: you may both have that caution. It gives you a second pair of eyes on the road, and at times a second voice saying “maybe not.”"
+  },
+  "conflict": {
+   "zh": "一句「没办法」，说的人可能真为难，听的人却容易听成「不愿意」。你们争的常是谁该先动一步，争完都站在原地等，越等越僵。",
+   "en": "When one says “there's nothing I can do,” it may be truly hard for them, while the other tends to hear “I don't want to.” You often argue over who should move first, then both stand and wait, and the longer you wait, the stiffer it gets."
+  },
+  "communication": {
+   "zh": "「没法」「不行」这类话，可以再说细一点：是没时间，是怕尴尬，还是不知道该找谁。说细了，听的人才知道能从哪里帮起。",
+   "en": "Phrases like “I can't” could be made more exact: there's no time, it's embarrassing, you don't know whom to ask. Once it's specific, the listener knows where they might help."
+  },
+  "body": {
+   "zh": "你也许一坐就是半天，连姿势都忘了换，整个人缩在很小的一块地方里。先要的是一点活动的余地：松开握着的手，把肩膀放下来。",
+   "en": "You may stay in one position for half a day, folded into a very small space. What's wanted first is a little room to move: unclench your hands, and let your shoulders drop."
+  },
+  "mind": {
+   "zh": "脑子里盯着的，是那一处动不了的地方，看久了，它好像占满了整个视野。别的念头也许就在旁边，只是一时轮不到它们。",
+   "en": "Your mind is fixed on the one spot that won't move, and after a while it seems to fill the whole view. Other thoughts may be right beside it, waiting for a turn they haven't had."
+  },
+  "spirit": {
+   "zh": "看不远的时候，撑着你的也许是一件不用谁批准的小事，比如每天写几行字，照料一盆花。它让你记得，还有些地方归你自己。",
+   "en": "When you can't see far, what holds you up may be some small thing that needs no one's permission, like writing a few lines a day or tending a plant. It reminds you that part of life is still yours."
+  },
+  "persona": {
+   "zh": "你站得笔直，别人就当你有把握。其实你是拿不准该往哪边动，才先把「可以」说得很轻，看看有没有人反对。",
+   "en": "You stand so straight that people assume you're sure. Really you can't tell which way to move, so you say “all right” very softly first, and see whether anyone objects."
+  },
+  "shadow": {
+   "zh": "有人替你把难处说出来时，你也许反倒不自在，急着补一句「也没那么严重」。刚松开一点的地方，又被你自己拢了回去。",
+   "en": "When someone puts your difficulty into words for you, you may feel uneasy and rush to add, “It isn't that bad.” Something had just come a little loose, and you've drawn it closed again yourself."
+  },
+  "whole": {
+   "zh": "看不清的时候，你会用别的办法认路：听声音，数步子，伸手摸一摸。你的小心里有害怕，也有一门替自己带路的手艺。",
+   "en": "When you can't see, you find your way by other means: listening, counting steps, reaching out a hand. There is fear in your caution, and there's also a real skill at guiding yourself."
+  },
+  "origin": {
+   "zh": "最早划下界线的，也许是一次好意的提醒，或者一条当时用得着的规矩。它本来只管一件小事，后来被借去管了许多别的。",
+   "en": "The first line may have been drawn by a well-meant warning, or by a rule that was useful at the time. It was only meant to cover one small thing, and then it was borrowed to cover many others."
+  },
+  "disturbance": {
+   "zh": "也许是一条新规定，也许是一句「你不能这样」。走惯的路忽然不让走了，你停下来，开始怀疑别的路是不是也走不通。",
+   "en": "It may have been a new rule, or someone saying “you can't do that.” A road you'd always used was suddenly closed, and you stopped and began to doubt the other roads as well."
+  },
+  "gravity": {
+   "zh": "熟悉的那一边在拉着你：几点该做什么，哪扇门会开，谁会点头，连难处都是认得的。前面越是看不清，这股稳当的力气就越大。",
+   "en": "The familiar side is pulling at you: you know what happens at what hour, which door opens, who will nod, and even the difficulties are old acquaintances. The less you can see ahead, the stronger that steady pull becomes."
+  },
+  "resources": {
+   "zh": "手头也许确实不宽裕，有些开销一时动不了。数目之外，时间、手艺、用惯了的几样东西也算在你手里，你看重的是心里有数，知道哪些指望得上。",
+   "en": "Money may well be tight, with some expenses that can't be shifted for now. Beyond the figures you also have time, skills, and a few well-used things, and what you value is knowing which of them you can count on."
+  },
+  "roots": {
+   "zh": "住处里也许有些不成文的规矩，没人记得是谁定的，大家都照着做。你想要的家很简单：开口之前，不必先揣摩谁的脸色。",
+   "en": "Where you live there may be unwritten rules that everyone follows and nobody remembers making. The home you'd like is a simple one, where you don't have to read anyone's face before you speak."
+  },
+  "joy": {
+   "zh": "喜欢的事总被你加上条件：等有空，等练好，等工具买齐。其实蒙着眼也能哼歌，你想玩的那一样，现在这点条件或许就够了。",
+   "en": "You keep attaching conditions to the things you enjoy: when there's time, when you're better at it, when you have the right tools. You can hum with your eyes covered, though, and what you have now may be enough to start playing."
+  },
+  "daily": {
+   "zh": "每天照固定的流程走，有几步谁也说不出用处，你也不敢省。活没出过错，人却像在一条窄道里来回，难得看看别处。",
+   "en": "You follow the same procedure every day, including steps no one can explain and you don't dare skip. The work is free of mistakes, but it's like pacing a narrow passage with few chances to look elsewhere."
+  },
+  "shared": {
+   "zh": "和人共担的事久了，容易以为样样都不能动。有些约定也许是活的，当初那样定，现在可以重新商量，先从最松的那一处问起。",
+   "en": "When you share things with someone for long enough, all of it can start to look fixed. Some of the arrangements may be open to change: they were settled one way then and can be discussed again now, beginning with whichever is loosest."
+  },
+  "horizons": {
+   "zh": "远处像画里的崖顶，隔着雾，只看见几扇亮着的窗。你也许一时走不开，心里还惦记着外面，一本书、一门课，都能让那边的样子清楚一点。",
+   "en": "The distance is like the clifftop in the picture, seen through mist, a few windows lit. You may not be able to leave just now, though you still think about what's out there, and a book or a class can bring it a little more into focus."
+  },
+  "calling": {
+   "zh": "眼下能施展的地方不大，规矩又多，你的本事也许只露得出一角。在窄处把事情做稳，本来就是一门手艺，换到宽处也用得上。",
+   "en": "There isn't much room for you at present, and there are plenty of rules, so perhaps only a corner of your ability shows. Working steadily in a narrow space is a craft in itself, and just as useful in a wider one."
+  },
+  "community": {
+   "zh": "人多的时候，你容易觉得插不上话，像站在圈子中间，手脚却不知往哪里放。你希望有一群人，不必先证明什么，就能听你把话说完。",
+   "en": "In a crowd you easily feel there's no opening for you, as if standing mid-circle without knowing what to do with your hands. You'd like a group who would hear you out without your having to prove anything first."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "有些事，你发现原来可以拒绝，也可以改。留意这种「原来可以」的时刻，它们往往很小，比如换了个座位，比如没有立刻回消息。",
+   "en": "You're finding that some things can be refused, or changed. Notice these “oh, that's allowed” moments. They're often tiny, like switching seats, or not answering a message right away."
+  },
+  "past": {
+   "zh": "你也许是慢慢从一种拘束里走出来的，没什么大动静。头一回没问谁就自己定下一件小事，心里跳了一下，结果什么也没发生，饭照吃，觉照睡。",
+   "en": "You may have walked out of some constraint slowly, without any fuss. The first time you settled a small thing without asking, your heart skipped, and then nothing happened; you ate your dinner and slept as usual."
+  },
+  "present": {
+   "zh": "缠着你的东西没那么紧了，有几件事你已经试着动过手。步子还不稳，偶尔会停下来，确认是不是真的没人拦着。",
+   "en": "What was wrapped around you isn't as tight now, and you've already tried your hand at a few things. You're still unsteady, and now and then you stop to check that nobody is really in the way."
+  },
+  "future": {
+   "zh": "一点点试下去，能走动的范围可能会慢慢变大。旧的顾虑也许还会冒出来，到那时，它或许更像一句提醒，不再是一道命令。",
+   "en": "If you keep trying bit by bit, the space you can move in may slowly widen. Old misgivings might still turn up, though by then they could sound more like a reminder than an order."
+  },
+  "obstacle": {
+   "zh": "能走的路你已经看见了，脚还照着旧的范围迈。有些规矩也许早就没人管，你仍然替它守着，每次想越过去，都像在犯错。",
+   "en": "You can see the way out, but your feet still keep to the old limits. Some of these rules perhaps nobody enforces any longer, yet you go on guarding them, and stepping over feels like doing wrong."
+  },
+  "advice": {
+   "zh": "画里那双手没有被绑住，你也可以先用手做一件小事。比如找出一张搁着没填的表，先只填第一页。",
+   "en": "The hands in the picture aren't tied, and you could start by giving your own hands one small job. Find a form that's been lying around unfilled, for instance, and do just the first page."
+  },
+  "support": {
+   "zh": "也许有过那么一两回，你试着越过了线，天并没有塌。亲身试出来的经验，比别人劝十句都管用，下回犹豫的时候，可以拿它壮壮胆。",
+   "en": "Perhaps once or twice you've tried stepping over the line, and the sky didn't fall. Experience you've tested yourself is worth more than ten people's encouragement, and you can borrow courage from it next time you hesitate."
+  },
+  "hidden": {
+   "zh": "松开的起点，也许比你记得的要早，可能是某次你没有照例说「随便」，或者多问了一句非这样不可的理由。声音很小，后面的事兴许就是从那里动起来的。",
+   "en": "The loosening may have begun earlier than you remember, perhaps the time you didn't give your usual “whatever you like,” or asked why it had to be that way. It was a small sound, and things could have started moving from there."
+  },
+  "conscious": {
+   "zh": "你想为自己争出一点空间：留一段没人打扰的时间，或者有件事由自己拿主意。还在想的是先从哪一处改起，怎么开口。",
+   "en": "You want to win yourself some room: a stretch of time without interruptions, or one matter that's yours to decide. What occupies you now is where to make the first change and how to bring it up."
+  },
+  "self": {
+   "zh": "你对自己的看法在松动，从「做不到」变成了「还不熟练」。刚学着为自己开口，声音忽大忽小都难免，你最不想听到的，是「你以前不是这样的」。",
+   "en": "Your view of yourself is loosening, from “I can't” to “I'm not used to it yet.” You're only now learning to speak up, so the volume is bound to waver, and the last thing you want to hear is “you never used to be like this.”"
+  },
+  "other": {
+   "zh": "在你眼里，对方近来不像从前那样拘着了，会说不，也会提自己的主意。你可能不太习惯，也可能暗暗觉得这样挺好。",
+   "en": "To you, this person seems less constrained than before, able to say no and to offer ideas of their own. You may not be used to it, or you may quietly think it suits them."
+  },
+  "bond": {
+   "zh": "有个一直绕开的话题，也许最近碰了一碰，也没怎么样。从你这边看，你们正试着给彼此多留一点活动的地方，说话也不用那么掂量了。",
+   "en": "A subject you've both been avoiding may have come up lately, and nothing terrible happened. From your side, it looks as though you're trying to give each other more room, and words need less weighing."
+  },
+  "environment": {
+   "zh": "外面的限制也许松了一点：某个期限可以再商量，某句「不行」后面多了个「除非」。条件未必齐全，周围的口气却可能没那么硬了。",
+   "en": "The limits around you may have eased a little: a deadline that can be discussed again, a “no” that now comes with an “unless.” Conditions may not be perfect, but the tone around you could be less rigid."
+  },
+  "hopes": {
+   "zh": "等你真的走出来，有人会替你高兴，也有人会说你变了。这些话你又想听又想躲，因为无论哪一句，都说明你已经动了身。",
+   "en": "Once you're really out, some people may be glad for you and others may say you've changed. You long to hear it and want to avoid it, since either remark would mean that you had set off."
+  },
+  "option": {
+   "zh": "时间自己定，界线自己划，好一阵子没有人告诉你该往哪走。你可能会先在门口站一会儿，走出去十步，回头看看，再走十步。",
+   "en": "Your hours and your limits would be your own, and for quite a while nobody would tell you which way to go. You might stand at the door a moment, walk ten steps, look back, then walk ten more."
+  },
+  "factor": {
+   "zh": "你现在能动的余地，和刚遇到这件事的时候相比，也许已经不同了。手上那份「行」与「不行」的清单是什么时候列的，值得看一眼。",
+   "en": "The room you have now may differ from what you had when this first came up. It's worth checking when you drew up your list of what's possible and what isn't."
+  },
+  "gain": {
+   "zh": "几点休息，和谁来往，哪些话可以不接，这些小事也许会一样样回到你手里。单看都不起眼，连起来可能就是一种自己挑的过法。",
+   "en": "When to rest, whom to see, which remarks to let pass: these small matters might return to your hands one by one. Singly they're nothing much, but strung together they could make a way of living you picked yourself."
+  },
+  "cost": {
+   "zh": "松开旧的束缚，也可能一并松开它给的照应：有人替你拿主意，有人告诉你边界在哪里。有一阵子，你也许得习惯自己拿不准。",
+   "en": "Loosening old ties could also mean losing the care that came with them: someone to decide for you, someone to tell you where the edges are. For a while you may have to get used to not being sure."
+  },
+  "common": {
+   "zh": "你们可能都有过不太敢出声的时候，所以听见一句「能不能换个做法」，大概都不会嫌多余。肯等人把话想好再说，这点耐心也许是两边都有的。",
+   "en": "You may both have known times when you hardly dared speak up, so when one asks, “Could we do this differently,” it probably isn't taken as a nuisance. Waiting while someone finds the words may be a patience you share."
+  },
+  "conflict": {
+   "zh": "从前总说「都行」，如今开始说「不想去」，你们大概都还不太习惯。话说得用力过了头，听的一时没接住，两边都愣了一下，本来要商量的事也停在那里。",
+   "en": "It used to be “anything's fine,” and now it's “I'd rather not,” and you're probably both unused to it. The words come out too forcefully, the listener is caught off guard, both of you fall silent, and what you meant to discuss is left there."
+  },
+  "communication": {
+   "zh": "刚开始说「不」的时候，句子可以短，不用附上三条理由。说完难免有点心慌，先别急着补救，让那个字安安静静地站一会儿。",
+   "en": "When you're new to saying no, the sentence can be short, with no need for three reasons attached. You may feel a flutter afterwards; don't rush to make up for it, and let the word stand quietly for a while."
+  },
+  "body": {
+   "zh": "身体好像先一步醒了，想伸懒腰，想出门，坐着的时候脚也在动。顺着它来，走走停停都行，不必一上来就定一份很满的计划。",
+   "en": "Your body seems to have woken up first: it wants to stretch, to go out, and your feet move even when you're sitting. Follow it, stopping whenever you like, without a packed schedule from day one."
+  },
+  "mind": {
+   "zh": "从前想的多是「万一不行」，现在偶尔会冒出一句「说不定可以」。旧的那句还常常回来，只是你已经学会跟它还嘴了。",
+   "en": "You used to think mostly “what if it doesn't work,” and now and then a “maybe it could” slips in. The old line still comes back often, but you've learned to talk back to it."
+  },
+  "spirit": {
+   "zh": "把日子过得舒展一点，在你看来也是一件正经事。看见有人缩手缩脚，你会往旁边挪一挪，让出一块地方，这样的小动作让你觉得有意义。",
+   "en": "Living with a little more ease seems to you a serious matter in its own right. When you see someone cramped, you shift over and make space, and small gestures like that feel meaningful to you."
+  },
+  "persona": {
+   "zh": "讨论的时候你开始举手了，手只举到耳朵边，说完总补一句「随口一提」。等有人真的记下来，你又忍不住探头去看写了什么。",
+   "en": "You've started raising your hand in discussions, only as high as your ear, and you always add “just a thought”. When someone writes it down, you can't help leaning over to see what they put."
+  },
+  "shadow": {
+   "zh": "松开以后，你也许有点气自己站了那么久。这份懊恼夹在轻松里，不好跟人讲，怕听起来像在后悔，也怕换来一句「早该这样」。",
+   "en": "Now that you're looser, you may be a little angry with yourself for standing there so long. The annoyance is mixed in with relief and hard to mention: it might sound like regret, or earn you a “you should have done it sooner.”"
+  },
+  "whole": {
+   "zh": "从前那些「不行」，你正一条条试过来，有的真不行，有的早就行了。这张越改越乱的单子，比哪份干净的履历都更像你。",
+   "en": "You're testing the old “can'ts” one by one. Some hold, and some stopped being true long ago. That list, messier with every correction, is more like you than any tidy CV."
+  },
+  "origin": {
+   "zh": "事情的起头，也许是一点小小的不服气：凭什么只能这样。那时脚还没有动，心里先松了一圈，后来的改变都是从那里来的。",
+   "en": "It may have begun with a flicker of defiance: who says it has to be this way. Your feet hadn't moved yet, but something inside had come loose by one loop, and the later changes grew from there."
+  },
+  "disturbance": {
+   "zh": "可能是有人随口说了句「其实不用这样」，也可能是看到别人换了种活法。你认定的死路上忽然多出一个缺口，再也没法当它不存在。",
+   "en": "Perhaps someone remarked that “you don't actually have to,” or you saw a person living differently. A gap appeared in what you'd taken for a dead end, and you could no longer act as if it weren't there."
+  },
+  "gravity": {
+   "zh": "像画里正前方那块空地一样，有个敞开的地方在拉着你。你还说不出要去哪里，只是想走出去透口气，用自己的步子量一量它有多大。",
+   "en": "Like the clear ground straight ahead in the picture, something open is drawing you on. You can't say yet where you're going; you just want to step out for some air and measure it with your own feet."
+  },
+  "resources": {
+   "zh": "把觉得动不了的几项拆开看，也许有一两处可以商量，比如换个日期，比如少订一样。能自己支配的那几个小时，你舍不得再随便给出去。",
+   "en": "Take apart the items that seemed fixed, and one or two may turn out to be open to discussion: a different date, one order fewer. And the few hours that are yours to spend, you're no longer willing to give away lightly."
+  },
+  "roots": {
+   "zh": "你正在重新琢磨怎么住才舒服，哪怕只是把桌子挪到窗边。家可以有牵挂，也有一扇好开的门，出得去，回得来，心就定了。",
+   "en": "You're rethinking what makes a place comfortable, even if it only means moving the desk to the window. A home can have ties and still have a door that opens easily, both ways, and that settles you."
+  },
+  "joy": {
+   "zh": "近来你也许敢挑颜色了，鲜艳的，从前觉得不适合自己的。做东西也一样，少问一句「这样行不行」，出来的样子就多一分像你。",
+   "en": "Lately you may have started daring to choose colours, bright ones you once thought weren't for you. It's the same when you make things: ask “is this all right” one time fewer, and the result looks a little more like you."
+  },
+  "daily": {
+   "zh": "你开始改一些小习惯：少应一个约，先做要紧的那件，到点就歇。没有谁宣布过可以这样，你试了几回，日子照样在转。",
+   "en": "You've begun changing small habits: one engagement fewer, the important thing first, stopping on time. Nobody announced that this was allowed. You tried it a few times, and the days kept turning."
+  },
+  "shared": {
+   "zh": "在亲近的关系里，你正学着留一点自己的地方，也学着说出界线在哪。两个人共有的部分，因为分得明白，反而可以握得轻一些。",
+   "en": "In close relationships you're learning to keep some space of your own and to say where the line is. What you hold together can be held more lightly, now that it's clear whose is whose."
+  },
+  "horizons": {
+   "zh": "你开始查路线、翻目录了，有些地方的名字念出来，已经不觉得那么远。从前那句「轮不到自己去」，也许只是还没人告诉过你怎么走。",
+   "en": "You've begun looking up routes and leafing through catalogues, and some place names no longer sound so far away. The old line, “that's not for people like me,” may only mean nobody had told you the way."
+  },
+  "calling": {
+   "zh": "从前你挑活，先看做不做得到，近来开始先看想不想做。这个顺序一换，好些以前绕过去的门，也值得去敲一敲。",
+   "en": "You used to choose work by asking whether you could do it; lately you've begun with whether you want to. With the order changed, a good many doors you once walked past are worth a knock."
+  },
+  "community": {
+   "zh": "原以为离开那个圈子就没有别处可去，你也许已经发现，外头其实还有几桌。愿望也松动了些，从「不可能」挪到了「改天试试」。",
+   "en": "You once thought there was nowhere to go outside that one circle, and may have found there are other tables after all. Your wishes have loosened too, from “impossible” to “I might try it some day”."
+  }
+ }
+}

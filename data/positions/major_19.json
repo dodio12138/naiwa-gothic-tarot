@@ -1,0 +1,311 @@
+{
+ "card": "major_19",
+ "up": {
+  "message": {
+   "zh": "眼前也许有件小事进展得不错，你说起它时，声音会亮一点。留意这种不用找理由的高兴，再小也算，它有时比分析更早告诉你哪里对了。",
+   "en": "Some small thing in front of you may be going rather well, and your voice brightens a little when you mention it. Notice gladness that needs no reason, however slight; it sometimes knows what's right before your analysis does."
+  },
+  "past": {
+   "zh": "你也许有过一段敞亮的日子，想笑就笑，喜欢什么也不藏着。那样的你不是装出来的，如今就算安静了些，碰上让你放松的人，几句话又会露出来。",
+   "en": "You may have had an open, sunlit stretch when you laughed freely and didn't hide what you liked. That wasn't an act; even if you're quieter now, a few words with someone easy to be around can bring it out."
+  },
+  "present": {
+   "zh": "眼前也许有件事是摊在明处的，谁做什么、走到哪一步，大家都看得见。有问题当场就能说开，不用猜来猜去，光这一点就省下不少力气。",
+   "en": "There may be one matter that's all out in the open: who is doing what, and how far along it is. Problems can be talked through on the spot with no guessing, and that alone saves a good deal of effort."
+  },
+  "future": {
+   "zh": "含糊的地方可能会一处处清楚起来，有人问起近况，你也许答得比从前爽快。好天气里也晒得出旧东西，有几件没收拾的小事，说不定跟着露出来。",
+   "en": "Vague parts may come clear one by one, and people who ask how you are might get a readier answer than before. Good light shows up old things as well, so a few untidied matters could come into view too."
+  },
+  "obstacle": {
+   "zh": "顺利久了，你容易把提醒听成扫兴。有人说起一处小漏洞，你笑着摆摆手，话题过去了，漏洞还留在那里。",
+   "en": "After a long run of things going well, a warning can sound like a wet blanket. Someone mentions a small flaw, you wave it off with a smile, and the subject passes while the flaw stays put."
+  },
+  "advice": {
+   "zh": "把最近做成的一件事讲给一个人听，原原本本地讲，省掉那句「其实也没什么」。对方替你高兴的时候，大方收下就好。",
+   "en": "Tell one person about something you recently pulled off. Tell it as it happened, leave out “it was nothing, really,” and when they're pleased for you, simply accept it."
+  },
+  "support": {
+   "zh": "有太阳的日子，人比较肯笑，也比较肯帮忙。趁着这股亮堂劲，把想请人搭手的事说出来，用不着铺垫，直说就好。",
+   "en": "On sunny days people smile more easily, and help more easily too. While things are this bright, say what you'd like a hand with; there's no need to lead up to it, just say so."
+  },
+  "hidden": {
+   "zh": "你想做这件事，理由列得很正经，底下可能藏着一个简单得多的：它好玩。也许你觉得这话说出来不够像样，就略过去了。",
+   "en": "Your stated reasons for doing this are all very proper, but a much simpler one may be hiding beneath them: it's fun. Perhaps that didn't sound respectable enough, so you left it out."
+  },
+  "conscious": {
+   "zh": "你要的很明白：事情光明正大地做，成果堂堂正正地拿出来。遮遮掩掩你已经不耐烦了，也乐意让人知道自己在忙什么。",
+   "en": "What you want is plain: to work in the open and show the result without apology. You've lost patience with hiding things, and you're happy for people to know what you're up to."
+  },
+  "self": {
+   "zh": "你挺喜欢不端着的自己，也不想多解释。高兴的事，你愿意有人一起听听；要是眼下没有这样的人在旁边，这份高兴也照样是你的。",
+   "en": "You rather like yourself with no pose to hold and little to explain. When something good happens you'd be glad of someone to tell; if there's no such person nearby just now, the gladness is still yours."
+  },
+  "other": {
+   "zh": "在你眼里，对方像个晴天，高兴全写在脸上，待在一起很放松。你有时也会想，那些阴天的时候，对方是不是没跟你提过。",
+   "en": "To you, this person is like a clear day, happiness written all over their face, and easy to be around. Now and then you wonder whether there are cloudy days they haven't mentioned."
+  },
+  "bond": {
+   "zh": "你觉得两个人相处没什么弯弯绕绕，想见就约，有不满当场也说得开。眼下的气氛很适合一起出门，多攒几个共同的好日子。",
+   "en": "As you see it, there's little that's roundabout between you: you meet when you want to, and grumbles get cleared up on the spot. The mood is right for going out together and collecting a few more good days."
+  },
+  "environment": {
+   "zh": "你身边也许有一处敞开的地方，像画里那道矮石墙，分出了地界，又不挡视线。在那里，可能有人愿意替你叫好，也有人肯把你介绍给别人。",
+   "en": "There may be somewhere open near you, like the low stone wall in the card, which marks off a space without blocking the view. Someone there might be glad to cheer you on, or to introduce you around."
+  },
+  "hopes": {
+   "zh": "站到亮处，做得好有人看见，做得不好也一样有人看见。你想要那束光很久了，临上台时往后缩的半步，也是因为它。",
+   "en": "Out in the light, people can see you do well, and they can see you do badly too. You've wanted that light for a long time, and it's also the reason you take half a step back from the stage."
+  },
+  "option": {
+   "zh": "早上醒来有想做的事，身上的劲也足，出门时说不定还哼着歌。高兴摆在脸上，藏不住，熟人隔着一条街可能都看得出来。",
+   "en": "You might wake with something you want to do and plenty of strength for it, perhaps humming on the way out. Gladness would show on your face, and friends may be able to spot it from across the street."
+  },
+  "factor": {
+   "zh": "可以想想，这个决定能不能坦然讲给一个你信得过的人听。如果有哪一部分总想含糊带过，它的分量也许比你列出来的那几条都重。",
+   "en": "Consider whether you could tell someone you trust about this decision quite openly. If there's a part you keep wanting to blur, it may weigh more than the points already on your list."
+  },
+  "gain": {
+   "zh": "说不定会多出几个这样的下午：手上的事做得起劲，抬头一看天还亮着。高兴来得简单，也许连你自己都懒得问它为什么来。",
+   "en": "There might be more afternoons when you're absorbed in what you're doing and look up to find it still light. The gladness could be so simple that you don't bother asking where it came from."
+  },
+  "cost": {
+   "zh": "亮处没有多少可以躲的地方。你的进度、失误和心情可能都落在别人眼里，状态不好的日子，也得当着大家的面过完。",
+   "en": "There isn't much shelter in bright light. Your progress, slips and moods may all be on view, and on an off day you'd have to get through it in front of everyone."
+  },
+  "common": {
+   "zh": "你们都容易被小事逗乐，一句冷笑话就能笑上半天。有太阳的日子，两个人都在屋里坐不住，这份玩心是你们随时能拿出来用的老本。",
+   "en": "Small things set you both laughing, and one bad pun can keep you going for ages. On a sunny day neither of you can sit still indoors, and that playfulness is something the two of you can always draw on."
+  },
+  "conflict": {
+   "zh": "太阳底下什么都藏不住，小毛病也一样。你们说话都直，玩笑有时开到了人前，别人都笑了，被说的那位笑得慢了半拍，气氛就从那里开始僵。",
+   "en": "Nothing stays hidden in full sun, small faults included. You're both direct, and a joke sometimes gets made in company. Everyone laughs, the person it was about laughs half a beat late, and that's where the air stiffens."
+  },
+  "communication": {
+   "zh": "你心情好的时候，嗓门和笑容都走在话前头，这很能带动人。碰上旁边的人正低落，把音量调低一格，同一句话会好听许多。",
+   "en": "When you're in good spirits, your voice and smile arrive ahead of your words, and people catch the mood. If someone nearby is feeling low, turn the volume down a notch; the very same sentence will sound much kinder."
+  },
+  "body": {
+   "zh": "白天待在有光的地方，人也许会精神些。想动就动一动，散步、骑车都好；不想动的日子，在窗边坐一会儿，也算晒过太阳。",
+   "en": "Spending the day somewhere bright may leave you a little livelier. Move if you feel like moving, on foot or by bicycle; on days when you don't, sitting by the window for a while counts as time in the sun too."
+  },
+  "mind": {
+   "zh": "脑子难得这样清爽，前因后果排成一条线，想到什么就能说清什么。计划一个接一个冒出来，多半带着「应该能行」的底气。",
+   "en": "Your head is unusually clear; causes and effects line up, and whatever you think of, you can explain. Plans keep popping up, most of them carrying a confident “this should work.”"
+  },
+  "spirit": {
+   "zh": "窗台上的阳光，一句傻乎乎的玩笑，有人真心为你鼓掌，这些朴素的事都能让你高兴很久。你信的是，高兴用不着先攒够资格。",
+   "en": "Sun on the windowsill, a silly joke, someone clapping and meaning it: plain things like these can keep you happy for a long time. You believe gladness doesn't have to be earned first."
+  },
+  "persona": {
+   "zh": "状态好的时候，你还没进门，笑声已经先进来了。自我介绍不超过三句，第三句多半是「那就开始吧」，袖子都已经卷好了。",
+   "en": "When you're in good form, your laugh comes through the door before you do. You introduce yourself in three sentences at most, the third is usually “right, let's start”, and your sleeves are already rolled up."
+  },
+  "shadow": {
+   "zh": "别人得了夸奖，你也鼓掌，心里可能悄悄量了一下自己的那份。话题离开你太久，你也许会找个由头，把它轻轻拨回来。",
+   "en": "When someone else is praised you clap too, and perhaps quietly measure your own share. If the conversation stays away from you too long, you might find some pretext to nudge it back."
+  },
+  "whole": {
+   "zh": "太阳不说话的时候也是太阳。你安静地坐在那里，不逗谁笑，也不解释怎么了，屋里的人照样觉得暖和。",
+   "en": "The sun is still the sun when it isn't saying anything. You can sit there quietly, amusing no one and explaining nothing, and the room is just as warm."
+  },
+  "origin": {
+   "zh": "这件事多半是在明处开始的，没有藏着掖着，想要什么、能给什么，当天就看得见。底子晒过太阳，经得起别人来问，也经得起自己回头看。",
+   "en": "This probably began out in the open, nothing tucked away, with what was wanted and what could be given plain to see from the first day. Its foundation has had the sun on it, and can stand questions from others and from you."
+  },
+  "disturbance": {
+   "zh": "也许是谁说了一句大实话，把含混了很久的事照得清清楚楚。先是晃得睁不开眼，要过一阵才看得清。看见了未必好受，只是往后不用再猜，也不用再替谁圆。",
+   "en": "Perhaps someone said a plain true thing, and what had been hazy for ages stood in full light. At first it dazzles, and it takes a while before you can look. Seeing it may not feel good; still, there's no more guessing and no more covering for anyone."
+  },
+  "gravity": {
+   "zh": "你爱挑靠窗的座位，爱坐在会放声笑的人旁边。亮堂的地方你待得住，闷着的场合再要紧，坐不了多久，你就想找个由头出去走走。",
+   "en": "You like the seat by the window, and the chair next to whoever laughs out loud. You can stay for hours where it's bright; in a stuffy room, however important, you're soon looking for an excuse to step outside."
+  },
+  "resources": {
+   "zh": "东西到了你手里，用得高兴才算值，跟贵不贵关系不大：一顿慢慢吃的饭，一件穿旧了还喜欢的衣服，一个不花钱的晴天下午。",
+   "en": "To you, things earn their worth by being enjoyed, and price has little to do with it: a meal eaten slowly, a coat you still love now that it's worn, a sunny afternoon that costs nothing."
+  },
+  "roots": {
+   "zh": "让你安心的地方要有光：一扇朝阳的窗，一张坐下就不想起来的沙发。在那里不用表现得能干，一个人傻乐半天，也没什么好解释的。",
+   "en": "The place that settles you has light in it: a window that gets the sun, a sofa you don't want to leave. You needn't be capable there, and if you spend an hour grinning at nothing, there's nothing to explain."
+  },
+  "joy": {
+   "zh": "这是你最自在的一块地方。玩起来忘了时间，画什么、唱什么都不怕人看，喜欢一个人也喜欢得大大方方。",
+   "en": "This is where you're most at home. You lose track of time when you play, you don't mind who sees you draw or hears you sing, and when you like someone you like them openly."
+  },
+  "daily": {
+   "zh": "手上的事做得顺时，进度看得见，一上午就能划掉好几项。旁边要是有人一起忙，也会跟着快起来，收尾前的核对倒容易被省掉。",
+   "en": "When things flow, progress is visible and several items can be crossed off by noon. Anyone working beside you speeds up as well, though the final check before you finish is the step that's easily skipped."
+  },
+  "shared": {
+   "zh": "把各自的情况都说开以后，你们之间可能会轻松许多：钱怎么花，怕什么，哪里需要帮忙，都能说。亲近到这一步，靠的是谁也不用装。",
+   "en": "Once you've each been open about where you stand, things may be much lighter: how money gets spent, what scares you, where you need help. This kind of closeness rests on nobody having to pretend."
+  },
+  "horizons": {
+   "zh": "你学东西靠好奇，弄不懂就直接问，不怕显得外行。像骑着小马逛花园那样去学很适合你：不赶路，见到新鲜的就停下来瞧瞧。",
+   "en": "You learn by curiosity, and when you're lost you simply ask, unafraid of looking like a beginner. Learning the way one rides a pony through a garden suits you: no rush, stopping at whatever is new."
+  },
+  "calling": {
+   "zh": "你想做的事，要能像那面绣着太阳的红旗一样，举得起来，老远就认得出是谁的。被人记住当然好，做的时候高兴更要紧。",
+   "en": "You want work you could hold up like that red banner with its sun, recognizable from far off as yours. Being remembered would be nice; being happy while you do it matters more."
+  },
+  "community": {
+   "zh": "碰上合得来的人，哪怕只有一个，你也很快就能玩开。说起以后，不妨少藏一点，想去哪里、想做成什么，讲出来，才可能有人接着往下添。",
+   "en": "With people you click with, even just one, you're soon at play. When it comes to your hopes, you could hide them a little less; say where you'd like to go or what you'd like to make, and somebody may add the next line."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "光线越足，灰尘看得越清楚。最近越是顺当的地方，越可能有一两处小小的不对劲，你瞥见了，又觉得说出来扫兴。",
+   "en": "Dust shows best in strong light. Where things have been going most smoothly, there may be a spot or two that isn't quite right, which you've seen and didn't like to mention for fear of spoiling the mood."
+  },
+  "past": {
+   "zh": "那段时间，你也许把高兴收得很小心，怕显得轻浮，也怕招来一盆冷水。好消息总要等到没人的时候再拿出来看，看完又折好放回去，像是借来的东西。",
+   "en": "Back then you may have kept your happiness carefully tucked away, wary of seeming frivolous or being doused with cold water. Good news came out only when no one was around, then was folded and put back, as if it were borrowed."
+  },
+  "present": {
+   "zh": "日子照常过着，就是亮不起来。饭照吃，玩笑也接得上，只是兴致来得比平时迟，别人已经乐开了，你还在后头，这会儿不用急着跟上。",
+   "en": "The days go on as usual, they just won't brighten. You eat your meals and join in the jokes, but your enthusiasm turns up late. Others are already laughing and you're some way behind; there's no hurry to catch up."
+  },
+  "future": {
+   "zh": "这阵子的高兴可能还会断断续续，像太阳在云后面进进出出。云什么时候散急不来，你若肯等一等，也许会先等到一小块晴。",
+   "en": "Gladness may go on coming and going for a while, like the sun behind passing clouds. They can't be hurried, but if you're willing to wait, you might get one small clear patch first."
+  },
+  "obstacle": {
+   "zh": "你把难度算少了。时间按最顺的情况排，帮手按最热心的样子指望，一处没接上，后面全跟着乱，你嘴上还在说「快好了」。",
+   "en": "You've underestimated the difficulty. The schedule assumes everything goes smoothly and everyone is eager to help, so one missed link throws off the rest, while you're still saying “nearly there.”"
+  },
+  "advice": {
+   "zh": "给手上的计划留一段空白：原本估三天的，改成五天，再把新日期告诉等着的人。多出来的两天，先别拿去安排别的。",
+   "en": "Leave some slack in your plan: if you guessed three days, make it five and tell whoever is waiting. Keep the extra two days free of anything else."
+  },
+  "support": {
+   "zh": "你的乐观打了点折，底子还在。一件事不顺，你闷上一会儿，还是愿意再试一次，这股孩子气的不服输，眼下正好用得上。",
+   "en": "Your optimism has taken a dent, but the base of it is sound. When something goes wrong you go quiet for a while and then want another go, and that childlike refusal to quit is just what's useful now."
+  },
+  "hidden": {
+   "zh": "那句「算了，无所谓」说得很顺口，底下可能是一份想高兴又找不到地方高兴的心情。收着收着，也许连你自己都信了。",
+   "en": "“Never mind, I don't care” comes out easily, but beneath it there may be a wish to be happy that found no place to go. Kept in long enough, the line might have convinced even you."
+  },
+  "conscious": {
+   "zh": "你想痛痛快快高兴一场，别笑到一半又想起正事。要求其实不高：一个不用赶的周末，一顿吃得久一点的饭，一部能笑出声的电影。",
+   "en": "You'd like one wholehearted good time, without remembering your duties halfway through a laugh. It isn't much to ask: a weekend with no rushing, a meal that takes its time, a film that makes you laugh out loud."
+  },
+  "self": {
+   "zh": "你也许觉得自己不该不开心，于是连难过也要藏起来。你需要一个可以不笑的地方，想待多久都行，不用惦记什么时候该笑回来。",
+   "en": "You may feel you oughtn't to be unhappy, and so you hide it even when you are. You need somewhere you're allowed not to smile, for as long as you like, without wondering when you're due to start again."
+  },
+  "other": {
+   "zh": "你看到的对方总说「挺好的」，那份笑却让你觉得有点用力。也可能是你盼着对方一直暖洋洋的，稍微淡一点，就被你读成了冷。",
+   "en": "This person keeps saying they're fine, yet you sense some strain in the smile. It could also be that you hope for constant warmth from them, and read anything milder as cold."
+  },
+  "bond": {
+   "zh": "你觉得两个人之间的笑声，比平时小了一点。近来云多，说好一起出门晒太阳的日子一直没定下来。阴着就先阴着，不用为了谁装出晴天的样子。",
+   "en": "To you, the laughter between you has grown a little quieter. It's been cloudy of late, and the day out in the sun you talked about still has no date. Let it be overcast for now; nobody has to put on fine weather for the other's sake."
+  },
+  "environment": {
+   "zh": "最近的场合好像都不太适合你放开：要么气氛太正经，要么大家心里各有事。你的高兴没有错，只是眼下这个房间采光不太好。",
+   "en": "Lately no occasion seems quite right for letting yourself go: either the mood is too formal, or everyone has something on their mind. There's nothing wrong with your gladness; this room just doesn't get much light."
+  },
+  "hopes": {
+   "zh": "你想高高兴兴地办成这件事，也真心觉得能成。心里那点不踏实，是怕自己把样样都想得太顺，所以每说一句「没问题」，都会悄悄敲一下桌子。",
+   "en": "You want to bring this off cheerfully, and you honestly think you can. The small unease is that you may have pictured it all too smoothly, so each time you say “no problem,” you quietly knock on wood."
+  },
+  "option": {
+   "zh": "高兴还在，只是可能要分成小份来。原以为会有一场大晴天，结果多半是多云，间或亮上一阵，你也许会学会趁亮晾衣服。",
+   "en": "Gladness would still be there, though it may come in small portions. Instead of the blazing day you pictured, it could be mostly cloudy with bright spells, and you might learn to hang out the washing while they last."
+  },
+  "factor": {
+   "zh": "你的判断里，也许有一部分是按最顺利的情形算的，值得单独拿出来看看。结果普通一点、来得慢一些，自己过不过得去，也该算进来。",
+   "en": "Some of your present judgement may rest on the best case, and that part is worth looking at by itself. Whether you could live with an ordinary result, or a slower one, deserves to be counted as well."
+  },
+  "gain": {
+   "zh": "这条路未必风光，你却有机会练出一种耐用的高兴，没有掌声也能维持。一杯热茶，回家路上的一段晴天，或许就够你乐一会儿。",
+   "en": "This path may not look glamorous, but it could teach you a durable sort of gladness that holds up without applause. A hot drink, or a bright stretch on the way home, might be enough to please you."
+  },
+  "cost": {
+   "zh": "那些单为好玩才做的事，可能得先让一让位。日子会实在一些，也会少点颜色，偶尔你也许会想念说走就走的痛快。",
+   "en": "Things you do purely for fun may have to give way for a time. Life could be more solid and a little less colourful, and now and then you might miss the pleasure of setting out on a whim."
+  },
+  "common": {
+   "zh": "你们都习惯报喜不报忧，见面总挑好的说。这份体贴是共有的，留下的空白也是：谁最近不开心，往往要隔很久才说起。",
+   "en": "You both report the good and leave out the bad, and when you meet you pick the cheerful parts. That consideration is shared, and so is the gap it leaves: a rough patch often goes unmentioned for ages."
+  },
+  "conflict": {
+   "zh": "期待抬得太高，落差就容易记到对方头上。一次出门碰上下雨、排长队，本来怪不到谁，却总有一句「早就说了」冒出来。",
+   "en": "When hopes are set very high, the shortfall is easily charged to each other. A day out meets rain and a long queue, which is nobody's fault, and still an “I told you so” slips out."
+  },
+  "communication": {
+   "zh": "安慰人的时候，「往好处想」可以晚一点再说。先承认这事确实扫兴，让人把那几句抱怨讲完，后面的好消息才听得进去。",
+   "en": "When you're comforting someone, “look on the bright side” can come a little later. Agree first that it really is a letdown and let them finish grumbling; the good news is easier to hear after that."
+  },
+  "body": {
+   "zh": "兴奋的时候你容易忘了累，非要到停下来，才发现整个人是空的。太阳底下待够了，也要有阴凉，午后安静坐半小时就很好。",
+   "en": "When you're excited it's easy to forget you're tired, and only on stopping do you notice that you're spent. After enough sun a body wants shade too, and half an hour of sitting quietly in the afternoon does nicely."
+  },
+  "mind": {
+   "zh": "你在心里把结果提前庆祝过一遍，再回头看眼前的进度，怎么看都不够。念头在「肯定行」和「全完了」之间来回跳，很少在中间停。",
+   "en": "You've already celebrated the result in your head, so the actual progress looks poor by comparison. Your thoughts hop between “it's certain” and “it's hopeless” and seldom rest in the middle."
+  },
+  "spirit": {
+   "zh": "你在意的那件事，近来像隔着一层云，知道它在，暖意却不大传得过来。不必逼自己马上热起来，隔三岔五去看它一眼，也是一种守着。",
+   "en": "The thing you care about seems to sit behind cloud lately: you know it's there, but not much warmth gets through. There's no need to force enthusiasm; looking in on it now and then is a way of keeping faith with it."
+  },
+  "persona": {
+   "zh": "问你喜欢什么，你会先看看问的人是谁，再挑一个稳妥的答案。真正让你眼睛发亮的那样，常常等人起身要走了，才顺口提一句。",
+   "en": "Asked what you like, you look at who's asking and choose a safe answer. The thing that really lights you up tends to get a passing mention, just as they're standing up to leave."
+  },
+  "shadow": {
+   "zh": "大家没照你的主意玩，你有时就想收摊走人，事后又觉得自己幼稚。这点脾气底下，可能只是想有人回头喊你一声「一起来」。",
+   "en": "When the others don't take up your idea, you sometimes want to pack up and go, then feel childish about it. Under the huff there may just be a wish for someone to turn and call you back in."
+  },
+  "whole": {
+   "zh": "画里举着旗的，骑的是一匹毛茸茸的小马。你也可以这样：担得起正事，也照样会为一点小事闹别扭、乐翻天，用不着先变成一个样样稳重的人。",
+   "en": "In the card, the one holding the banner rides a fluffy little pony. You can be like that too: equal to serious matters, and still apt to sulk or whoop over something small, with no need to turn solemn first."
+  },
+  "origin": {
+   "zh": "开头也许是个晴天，打算是在最高兴的时候做的，钱、时间和脾气都按晴天来算。底子并不假，碰上阴天显得薄一点，也在情理之中。",
+   "en": "It may have begun on a fine day, with plans made at the height of good spirits and money, time and temper all reckoned for sunshine. The foundation isn't false; it's only natural that it feels thinner under cloud."
+  },
+  "disturbance": {
+   "zh": "可能是兴头上有人说了句实话，或者有个数目对不上。高兴像漏了气，你开始重新打量，之前哪些是真的顺，哪些只是你以为顺。",
+   "en": "Perhaps someone said something true in the middle of the fun, or a figure didn't add up. The cheer went flat, and you began sorting out what had really been going well from what you had assumed was."
+  },
+  "gravity": {
+   "zh": "牵着你走的是掌声。哪里有人夸，你就往哪里多站一会儿，日子久了，有些方向是你喜欢的，有些只是那边比较亮。",
+   "en": "Applause is what leads you. You linger wherever there's praise, and over time some of your directions are ones you love, while others are merely better lit."
+  },
+  "resources": {
+   "zh": "心情好的时候，请客、添置、答应帮忙，样样都可能觉得负担得起。事后一数，花掉的也许比想的多，真正想要的那样还排在后面。",
+   "en": "In a good mood, treating people, buying things and offering favours can all seem affordable. The total afterwards may be higher than you thought, with the one thing you really wanted still waiting its turn."
+  },
+  "roots": {
+   "zh": "你也许常是负责让大家开心的那个，逗笑，张罗，带头说没事。太阳也有落山的时候，在自己家里，应该准你有一晚上不发光。",
+   "en": "You may often be the one in charge of cheering everyone up, making the jokes, arranging things, first to say it's all fine. Even the sun goes down; at home you should be allowed an evening of not shining."
+  },
+  "joy": {
+   "zh": "你给玩乐也定了标准，要尽兴，要值回票价，稍不如意就觉得一天白费了。玩到一半下起雨来，躲在屋檐下分一包零食，也可以算玩过。",
+   "en": "You've set standards even for fun: it has to be thorough and worth the ticket, and one hitch means a wasted day. If rain stops play and you end up sharing a snack under the eaves, that can count as fun too."
+  },
+  "daily": {
+   "zh": "一天下来，该做的都做了，没有哪一件让你眼睛亮一下。旁边有人说起好玩的事，你也跟着笑，笑完看一眼时间，还早。",
+   "en": "By evening everything required is done, and nothing in it made your eyes light up. When someone nearby tells a funny story you laugh along, then glance at the clock and find it's still early."
+  },
+  "shared": {
+   "zh": "两个人一起做成的事，也许你常常先讲到自己那一份。功劳分着讲，出了岔子也一起认，共有的东西才慢慢厚起来。",
+   "en": "When the two of you pull something off, you may tend to tell your own part first. Share the credit in the telling, own the mishaps together too, and what you hold in common has a chance to grow."
+  },
+  "horizons": {
+   "zh": "新鲜劲过去以后，学的东西也许显得有点枯燥，你便怀疑自己选错了方向。画里的尖塔立在很远的地方，往远处走，总有几段路是平淡的。",
+   "en": "Once the novelty has worn off, what you're learning may seem rather dry, and you start to doubt the direction you chose. The spires in the card stand a long way off, and any long road has its plain stretches."
+  },
+  "calling": {
+   "zh": "你想被看见，又不太甘心从不起眼的部分做起。手里的旗举得很高，脚下的石径还得一步步走，没人鼓掌的这一段也算数。",
+   "en": "You want to be noticed and don't quite like starting with the unglamorous parts. You hold the banner high, but the stone path still has to be covered step by step, and the stretch without applause counts too."
+  },
+  "community": {
+   "zh": "人多的时候，你也许是说得最响的那个，散场后又觉得没人真正听见。你想要的圈子，是可以出糗、可以不好笑，也照样有人替你留座的那种。",
+   "en": "You may be the loudest in a crowd, then feel afterwards that nobody really heard you. The circle you'd like is one where you can be clumsy or unfunny and someone still saves you a seat."
+  }
+ }
+}

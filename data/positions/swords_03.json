@@ -1,0 +1,311 @@
+{
+ "card": "swords_03",
+ "up": {
+  "message": {
+   "zh": "心里也许有个地方正疼着，不用先给它找个够分量的理由。留意它想从哪里出来：几句话，一场眼泪，或是独自走的一段路。",
+   "en": "Something in you may be hurting, and it doesn't need a weighty enough reason first. Notice which way it wants to come out: a few words, some tears, or a walk on your own."
+  },
+  "past": {
+   "zh": "曾经也许有过一段不好受的日子，有些话、有些失望，是真的刺到了你。雨也许小了一些，也许还没有；走近类似的地方，你还会下意识地去拿伞。",
+   "en": "There may have been a hard stretch once, when certain words and disappointments truly hurt you. The rain may have eased a little, or it may not have yet; when you come near a similar place you still reach for an umbrella without thinking."
+  },
+  "present": {
+   "zh": "你正难过着，这份难过有它的来由，算不上想得太多。能像画里那样抬眼看它一会儿，已经很不容易；看不下去的时候，先移开眼也行。",
+   "en": "You're sad right now, and with reason; you aren't overthinking it. Being able to raise your eyes to it for a while, as in the card, is hard enough already, and when you can't bear to look, it's fine to look away."
+  },
+  "future": {
+   "zh": "如果给它一点时间，也给它一个出口，这阵难过可能会慢慢变得可以谈起。到那时疼也许还在，只是不再占满一整天。",
+   "en": "Given some time and some way out, this sorrow may slowly become something you can speak of. It might still hurt by then, but without filling the whole day."
+  },
+  "obstacle": {
+   "zh": "同一个场景总自己回来，那几句话你几乎能背下来。每来一遍就又疼一遍，眼前别的事，暂时很难挤得进来。",
+   "en": "The same scene keeps coming back by itself, until you nearly know the lines by heart. Each time it hurts all over again, and for now there's hardly any room left for what else is in front of you."
+  },
+  "advice": {
+   "zh": "去告诉一个信得过的人，你最近不好受。不必讲来龙去脉，也不必等到自己想通了再去说。",
+   "en": "Choose someone you trust and tell them you've been having a hard time. You don't need to give the whole story, and you don't have to wait until you've made sense of it."
+  },
+  "support": {
+   "zh": "手里有把伞，雨照样下，人可以少淋一点。你的那把也许是一个什么都没安排的下午，也许是一个不问缘由、只管陪着的人。",
+   "en": "An umbrella doesn't stop the rain, but it keeps some of it off you. Yours might be an afternoon with nothing booked, or someone who stays close without asking why."
+  },
+  "hidden": {
+   "zh": "让你刺痛的，也许不止眼前这一件。这一件本来就够重了，以前的失望可能也混在里面，一起疼起来，你就更难分清哪一下是哪一下。",
+   "en": "What stings may be more than this one thing. This alone is heavy enough, and older disappointments could be mixed in with it, all aching together, which makes it harder to tell one hurt from another."
+  },
+  "conscious": {
+   "zh": "伤心这件事你不瞒自己，也说得出是被什么伤到的。眼下你求的不多：不再装作无所谓，老老实实把这一阵过完。",
+   "en": "You don't hide from yourself that you're sad, and you can say what caused it. You aren't asking for much at the moment, only to stop acting as if you don't care and to get through this stretch honestly."
+  },
+  "self": {
+   "zh": "撑不撑得住，也许每天都不太一样，你只是不想被人催着走出来。道理和笑话都可以先等一等，眼下对你更管用的，也许是一顿热饭，和一个不用对谁笑的晚上。",
+   "en": "How well you can bear it may change from day to day; you just don't want to be hurried past it. Reasoning and jokes can wait. What helps you more for now may be a hot meal and an evening when you needn't smile for anyone."
+  },
+  "other": {
+   "zh": "在你眼里，对方也带着伤，话少了，笑也有些勉强。你看到的可能有一部分是自己心情的影子，想知道的话，轻轻问一句就好。",
+   "en": "In your eyes this person is hurt as well, quieter than before, with a smile that takes effort. Some of what you see may be the shadow of your own mood; if you want to know, you could gently ask."
+  },
+  "bond": {
+   "zh": "你们中间也许横着一句话，或者一件伤人的事。你看得见这段距离，也还没想好要不要先开口；对方是什么心情，眼下你只能猜。",
+   "en": "There may be a remark lying between you, or something that was done and hurt. You can see the distance, and you haven't decided whether to speak first; how the other person feels, you can only guess for now."
+  },
+  "environment": {
+   "zh": "最近落到你身上的话有些重，也许是批评，也许是回绝，也许只是别人的坏心情。身边的天气不好，你难过，并不说明你太脆弱。",
+   "en": "What's come at you lately has been heavy: perhaps criticism, perhaps a refusal, perhaps only someone's bad mood. The weather around you is poor, and feeling sad in it doesn't mean you're fragile."
+  },
+  "hopes": {
+   "zh": "你希望自己还能为什么事动心，还能这样在乎一回。可会动心的地方和会疼的地方，偏偏是同一处，你也就不敢全交出去。",
+   "en": "You hope you can still be moved by something, still care this much. But the place that can be moved is the same place that can be hurt, and so you hold part of yourself back."
+  },
+  "option": {
+   "zh": "有些话听了可能会疼，眼泪也许来得不挑时候。不过你不用再把力气花在装作没事上，难过的时候，就只是难过。",
+   "en": "Some of what you hear may hurt, and tears might come at awkward times. But you'd no longer have to spend your strength on seeming fine; when you were sad, you could simply be sad."
+  },
+  "factor": {
+   "zh": "每个选择里可能都带着一份难过，样子不太一样：有的疼得急，有的拖得久。哪一种是你担得起的，值得和别的条件放在一起掂量。",
+   "en": "Each choice may carry some sadness, though not of the same kind: one sort is sharp and brief, another drags on. Which of them you could bear is worth weighing along with everything else."
+  },
+  "gain": {
+   "zh": "不用再撑着笑脸，也不用再替谁圆话，这样的坦白可能会让你松一口气。哭过、说过之后，心里也许能腾出一小块地方，放点别的。",
+   "en": "No more brave face and no more covering for anyone: such honesty might come as a relief. After the crying and the talking, there may be a small space inside for something else."
+  },
+  "cost": {
+   "zh": "这条路可能会碰到你最软的地方，有几天也许什么都提不起劲。伤心要花时间，而那段时间，暂时没法拿去做别的事。",
+   "en": "This path may touch you where you're softest, and there might be days when nothing appeals. Sadness takes time, and for a while that time can't be used for anything else."
+  },
+  "common": {
+   "zh": "不好受的时候还肯待在同一把伞下，这是你们共有的东西。也许两个人都不太会说安慰的话，可安静地陪着坐一会儿，你们都会。",
+   "en": "Staying under the same umbrella in bad weather is something the two of you share. Neither may be much good at comforting words, but sitting quietly together for a while is a thing you both know how to do."
+  },
+  "conflict": {
+   "zh": "一句话说出去，一个人觉得只是实情，一个人觉得正中心口。疼的那个在等一句道歉，另一个还在解释自己没有恶意。",
+   "en": "A sentence is spoken; to one of you it was just a fact, and to the other it went straight to the heart. The one who's hurt waits for an apology while the other is still explaining that no harm was meant."
+  },
+  "communication": {
+   "zh": "想让对方听懂的时候，可以试试把「你怎么能这样」换成「听到那句话，心里很不好受」。别人向你诉苦时也一样，先陪着听完，主意晚点再出。",
+   "en": "When you want to be understood, you could try “that was painful to hear” in place of “how could you.” When others bring you their troubles, listen to the end first and save the suggestions."
+  },
+  "body": {
+   "zh": "难过是要花力气的，这阵子比平时容易累，也很自然，别拿平常的标准要求自己。一碗热汤，一个热水澡，早一点关灯，先顾好这些。",
+   "en": "Being sad takes strength, so it's natural to tire more easily for now; don't hold yourself to the usual standard. Hot soup, a hot bath, lights out a bit earlier: look after those first."
+  },
+  "mind": {
+   "zh": "你一直在想为什么：为什么偏偏是这时候，为什么是那样的说法。答案拼来拼去总缺一块，脑子却还不肯收工。",
+   "en": "You keep asking why: why now of all times, why in those words. However you arrange the answer there's a piece missing, and your mind still refuses to clock off."
+  },
+  "spirit": {
+   "zh": "让你难过的，正是你看得很重的东西。一首听了会掉泪的歌，一本写尽伤心的旧书，有时比劝慰的话更能让你觉得有人懂。",
+   "en": "What saddens you is something you hold dear. A song that makes you cry, or an old book that knows all about sorrow, can leave you feeling more understood than words of comfort do."
+  },
+  "persona": {
+   "zh": "你在人前站得很稳，像画里撑着伞、神色如常的样子。细心的人会发现你近来话少了，碰到新的事情，也总先退半步。",
+   "en": "In front of others you stand steady, like the figure in the card with its umbrella and its even expression. Observant people may notice you've been saying less, and that you take half a step back from anything new."
+  },
+  "shadow": {
+   "zh": "有时候，你也许舍不得让这份难过过去。它连着一段你很看重的日子，好像不难过了，那段日子也就更远了。",
+   "en": "At times you may not want this sadness to pass. It's tied to days that mattered to you, and if the sadness went, those days might seem further off."
+  },
+  "whole": {
+   "zh": "画里那颗心带着裂纹，照样悬在那里。疼过的地方也是你的一部分，你用不着先变得毫发无伤，才算完整。",
+   "en": "The heart in the card has cracks in it and hangs there all the same. The places that have hurt are part of you too, and you don't have to be unmarked to be whole."
+  },
+  "origin": {
+   "zh": "一切的底下，大概是真心的在乎。后来听到的话、等来的结果会这样疼，是因为它们落在了你很看重的地方。在乎本身没有错。",
+   "en": "Beneath all of it, most likely, is the fact that you truly cared. The words or the outcome that came later hurt this much because they landed on something that mattered to you. There was nothing wrong with caring."
+  },
+  "disturbance": {
+   "zh": "也许是一句话，一个结果，或者一次落空，把原来的平静戳破了。它来得很直接，没给你留多少准备的时间。",
+   "en": "Perhaps a sentence, a result, or something that fell through punctured the calm you had. It came at you directly and left you very little time to prepare."
+  },
+  "gravity": {
+   "zh": "你总被拉回到疼的那一处，像是忍不住翻翻旧消息，或再走一遍从前常走的路。也许你是想从里面找到一句话，一时找不到也没关系，不用逼自己马上合上它。",
+   "en": "You keep being drawn back to the sore spot, as if you couldn't help rereading old messages or walking a street you used to walk. Perhaps you're looking for one sentence in there. If you haven't found it, that's all right; you needn't make yourself close it yet."
+  },
+  "resources": {
+   "zh": "伤心的时候，连东西怎么分也会疼：一把还回来的钥匙，一本不知道该归谁的书。它值多少钱是一回事，从手上经过的那一下，是另一回事。",
+   "en": "When you're hurt, even sorting out belongings can sting: a key handed back, a book that no longer has a clear owner. What it's worth is one matter, and the moment it passes through your hands is another."
+  },
+  "roots": {
+   "zh": "你现在很需要一个可以不说话、也不用招待谁的地方。一盏小灯，一条旧毯子，有个不追问的人在也好，只有你自己也好。",
+   "en": "What you need now is a place where you don't have to talk or entertain anybody. A small lamp, an old blanket, and either someone who doesn't ask questions or simply you on your own."
+  },
+  "joy": {
+   "zh": "眼下要你高兴有点勉强，那就先不勉强。难过也可以是素材：画一朵雨里的黑玫瑰，墨用得浓一点，画坏了也算数。",
+   "en": "Being cheerful would be forced at the moment, so don't force it. Sadness can be material as well: paint a black rose in the rain, go heavy on the ink, and let it count even if it turns out badly."
+  },
+  "daily": {
+   "zh": "手边的事这阵子也许做得慢，一封信要看两遍。照雨天的走法来就好：步子小一点，挑干的地方落脚。归类、擦桌子这些不费心的，先做着。",
+   "en": "The things on your hands may be going slowly, and a letter takes two readings. Go about it as you'd walk in the rain: smaller steps, one dry patch at a time. Sorting papers or wiping the table, the undemanding jobs, can come first."
+  },
+  "shared": {
+   "zh": "亲近的人之间，伤心有时也是共有的。要是信得过，可以慢慢让对方看见你疼在哪里，也容对方用自己的方式难过。",
+   "en": "Between people who are close, sorrow is sometimes shared as well. If you trust them, you could let the other person see, a little at a time, where it hurts, and leave them room to be sad in their own way."
+  },
+  "horizons": {
+   "zh": "有些道理你早就读过，这回亲身疼过，才明白字面底下说的是什么。你想弄懂的，也许是人怎样带着伤心继续走远路。",
+   "en": "Some truths you read long ago, and only now that you've felt the hurt yourself do you see what lay under the words. What you'd like to understand may be how people carry sorrow and still travel far."
+  },
+  "calling": {
+   "zh": "一次批评或回绝，也许让你怀疑起自己适不适合走这条路。会疼，是因为你把这份事当真；那句评语说的是一件作品，说不尽你这个人。",
+   "en": "A criticism or a rejection may have made you doubt whether you're suited to this path. It hurts because you take the work seriously, and the comment was about one piece of it, which can't sum you up."
+  },
+  "community": {
+   "zh": "这段时间你可能不太想见人，热闹的场合反而让你觉得孤单。不必勉强自己合群，挑个靠窗的位子，旁边有人说话，外面下着雨，你不用开口，也许正合适。",
+   "en": "You may not feel much like seeing people these days, and lively places can make you lonelier. You needn't force yourself to join in; a seat by the window, other people talking nearby and rain outside, with nothing you have to say, may be about right."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "疼得少了，和忘了，是两回事。哪天发现自己笑出了声，不用回头去替难过道歉，它知道你没有丢下它。",
+   "en": "Hurting less and forgetting are two different things. If you catch yourself laughing out loud one day, you don't owe your sadness an apology; it knows you haven't left it behind."
+  },
+  "past": {
+   "zh": "曾经有些难过，你也许收得很好，好到身边的人未必察觉。后来它可能自己淡了一些，留下一道浅浅的痕，偶尔碰到，还认得出当时的形状。",
+   "en": "There may have been sorrows once that you put away so neatly the people around you didn't know. They've perhaps faded since, leaving a faint mark whose old shape you can still recognise when you brush against it."
+  },
+  "present": {
+   "zh": "你也许正在一点点缓过来：有时能好好吃完一顿饭，也笑得出来，过一会儿又被什么勾起来。松一阵、疼一阵，都算在路上，用不着急着分清好了没有。",
+   "en": "You may be recovering bit by bit: sometimes you can finish a meal and even laugh, and a little later something catches you again. Easier spells and sore ones are both part of the way, and you needn't hurry to decide whether you're better yet."
+  },
+  "future": {
+   "zh": "往后，那道伤痕可能还在，只是慢慢不再决定你往哪里走。再经过从前绕开的地方，你也许会停下来看一眼，然后接着走自己的路。",
+   "en": "The scar may stay, while slowly having less say in where you go. Passing a place you used to avoid, you might stop, take a look, and then carry on along your own way."
+  },
+  "obstacle": {
+   "zh": "旁人先回到了平常的日子。关心的话渐渐少了，大家照常说笑，你偶尔还会被某句话碰到一下，却不知道这时候再提，合不合适。",
+   "en": "The people around you have gone back to ordinary life first. The kind enquiries are fewer, everyone is laughing as usual, and now and then a remark still catches you, though you're not sure it's all right to bring it up any more."
+  },
+  "advice": {
+   "zh": "把还疼着的那一点说给自己听，一两句就够。说出它在哪里、有多重，别的先不用处理。",
+   "en": "Tell yourself, in a sentence or two, about the bit that still hurts. Say where it is and how heavy it feels; nothing else has to be dealt with yet."
+  },
+  "support": {
+   "zh": "难受的日子你也走过一段了，大概摸到了一点门道：什么时候容易低落，做点什么能好过一会儿。这些小办法不起眼，眼下就用得上。",
+   "en": "You've come some way through hard days, and you've probably picked up a thing or two: when your mood tends to dip, and what makes it easier for a while. They're small methods, and you can use them now."
+  },
+  "hidden": {
+   "zh": "也许还有一点没流出来的眼泪，被你用忙碌盖着。如果最近容易为小事着急，那股急可能和小事本身关系不大。",
+   "en": "There may be a few unshed tears that you've covered over with being busy. If little things have been getting to you lately, it might not have much to do with the little things."
+  },
+  "conscious": {
+   "zh": "你想让这件事慢慢安静下来，先从对自己少追问几句开始，原不原谅谁，可以以后再说。哪天想起来又难受，你也不把那算成退步。",
+   "en": "You'd like this to grow quiet in its own time, starting by questioning yourself a little less; whether to forgive anyone can wait. If it hurts again on some days, you don't mean to count that as going backwards."
+  },
+  "self": {
+   "zh": "有的日子轻快，有的日子又沉下去，你因此对自己有点不耐烦。你需要按自己的快慢来，不用每天都比前一天强。",
+   "en": "Some days are light and some sink again, and you're getting a bit impatient with yourself. You need to go at your own speed, without having to be stronger each day than the day before."
+  },
+  "other": {
+   "zh": "在你看来，对方像是缓过来了，语气轻松了，也肯提起从前。只是偶尔一个停顿，让你觉得还有些什么压着没说。",
+   "en": "To you, this person seems to have come through it: their tone is lighter and they're willing to mention the past. Only an occasional pause gives you the impression that something is still being held back."
+  },
+  "bond": {
+   "zh": "伤人的话像是隔了一阵了，你们说话慢慢平常起来，偶尔也开玩笑。也许还有一处碰不得；在你看来，气氛好了，那一处也照样算数。",
+   "en": "The hurtful words seem to be some way behind you, and talk between you is slowly becoming ordinary, with a joke now and then. One spot may still be tender, and as you see it, a better mood doesn't make that spot count for less."
+  },
+  "environment": {
+   "zh": "周围的气氛在回暖，有人体贴，也有人觉得你「该好了」。前一种让你松下来，后一种会让你把没好的部分藏得更深。",
+   "en": "The mood around you is warming. Some people are considerate, and some think you ought to be over it by now. The first kind lets you relax; the second makes you hide what still hurts a little deeper."
+  },
+  "hopes": {
+   "zh": "想到有一天会完全不疼，你有点期待，也有点不忍心。轻下来是你要的，可你也怕，连同好的那部分一起变淡了。",
+   "en": "The thought of a day when it doesn't hurt at all is something you look forward to and can't quite bear. You want it to be lighter, and you're afraid the good part would fade along with it."
+  },
+  "option": {
+   "zh": "疼的地方还在，只是可能不再天天去碰。收起来的那件外套，你也许又肯拿出来穿了；没说完的话先放着，要不要说完，可以晚些再想。",
+   "en": "The sore place would still be there, though you may not press on it every day. You might take out a coat you'd put away and wear it again; whatever was left unsaid can wait until you feel like deciding."
+  },
+  "factor": {
+   "zh": "你现在能平静地谈这件事多久，也算一个条件。说到某一处声音还会变，那里多半还需要时间，做打算时，要给它留点宽裕。",
+   "en": "How long you can talk about this calmly is a condition too. If your voice still changes at a certain point, that part probably needs more time, and your plans should leave it some room."
+  },
+  "gain": {
+   "zh": "你可能会找回一些力气，又对什么东西上起心来，动作也许比从前小，手比从前稳。遇到别人难过，你或许也知道怎么在旁边坐一会儿。",
+   "en": "You might get some strength back and find yourself caring about something again, with smaller movements and a steadier hand. When someone else is sad, you may also know how to sit beside them for a while."
+  },
+  "cost": {
+   "zh": "有一句道歉也许还没等到，就得先过起自己的日子。这不容易，也急不来。不再天天想着它，既不等于那件事没什么，也不等于你不再要个说法。",
+   "en": "You may have to get on with your own days before an apology has come. It isn't easy, and it can't be hurried. Not thinking of it every day doesn't mean it was nothing, or that you've stopped wanting an answer for it."
+  },
+  "common": {
+   "zh": "那段不好过的日子，你们也许都还记得，只是记住的地方不太一样。能把两份记忆放在一起讲，谁也不说谁记错了，在你看来，就是眼下最踏实的共同点。",
+   "en": "You may both remember the hard stretch, though not the same parts of it. Being able to lay the two memories side by side, with neither told they've got it wrong, is to you the most solid thing you have in common now."
+  },
+  "conflict": {
+   "zh": "「原谅了」和「不疼了」，也许是两回事。就算前一句说出了口，后一件还要些时候，偶尔的一下迟疑，就会让人怀疑先前那句算不算数。",
+   "en": "“It's forgiven” and “it no longer hurts” may be two different things. Even if the first has been said, the second needs more time, and one small hesitation can make it seem as if the words hadn't counted."
+  },
+  "communication": {
+   "zh": "旧事讲到什么程度，由你来定。讲到一半不想讲了，说一声「先到这里」就可以；别人停在半路的时候，也同样不去追问后半段。",
+   "en": "How much of an old hurt you talk about is up to you. If you'd rather stop halfway, “that's enough for now” will do; and when someone else stops partway through, don't go after the rest either."
+  },
+  "body": {
+   "zh": "身体也许比你先松下来：某天忽然睡了个整觉，或者重新尝出了饭菜的味道。顺着这点松动去走走路、晒晒太阳，不用赶着恢复从前的强度。",
+   "en": "Your body may loosen before you do: one full night's sleep, or food that tastes of something again. Follow that with a walk and some sun, and don't hurry back to your former pace."
+  },
+  "mind": {
+   "zh": "那件事也许还会想起，只是来得没那么急了，像翻到一张旧照片，看一会儿，再放回去。偶尔冒出一句迟到的反驳，你也由它说完。",
+   "en": "You may still think of it, though it comes less urgently now, like an old photograph you come across, look at for a while and put back. Now and then a late comeback pops up, and you let it have its say."
+  },
+  "spirit": {
+   "zh": "你开始觉得，伤痕留着也可以，用不着磨平。画里雨还在下，云缝里也有一束光，你近来信得过的，大概就是这种不必等天晴的安慰。",
+   "en": "You've begun to feel that a scar can stay and doesn't need polishing away. In the card it's raining, and there's also a beam of light through the clouds; the comfort you trust lately is perhaps that kind, which doesn't wait for clear skies."
+  },
+  "persona": {
+   "zh": "你出现时总是收拾得很整齐，笑得也自然，看不出前一阵费过多少力气。重新开始做事时，你会先挑安全的、不太会失望的那一种。",
+   "en": "You always turn up well put together and smiling easily, with no sign of how much effort it has cost you lately. When you start things again, you go first for what's safe and unlikely to disappoint."
+  },
+  "shadow": {
+   "zh": "嘴上说过去了，心里也许还有一两处介意，夜里想起来仍会较真。这份介意不算小气，它可能只是记得，那件事当时真的伤到了你。",
+   "en": "You may say it's behind you and still mind a point or two, arguing it over again late at night. Minding doesn't make you petty; it may simply be remembering that the thing truly hurt you at the time."
+  },
+  "whole": {
+   "zh": "画里的心像石头雕成的，也挂着雨水，硬气和容易掉泪可以同时在你身上。疼过的痕迹留着就好，给不给人看，都随你。",
+   "en": "The heart in the card looks carved from stone and is wet with rain; being tough and being easily moved to tears can both be true of you. The mark can stay, and whether you show it to anyone is up to you."
+  },
+  "origin": {
+   "zh": "底下也许是一处结过痂的地方，摸得出来，已经不太疼了。你如今的小心和分寸，有一部分大概就是从那里长出来的，一路也护着你。",
+   "en": "Underneath there may be a place that has scabbed over; you can feel it, and it no longer hurts much. Some of the care and tact you have now probably grew from there, and it has protected you along the way."
+  },
+  "disturbance": {
+   "zh": "平静也许是被一件小东西碰破的：一首歌，一个名字，或者一句迟来的道歉。你以为早已收好的心情，又松开了一角。",
+   "en": "The calm may have been broken by something small: a song, a name, or an apology that came late. A feeling you thought was safely packed away has come loose at one corner."
+  },
+  "gravity": {
+   "zh": "你被两头牵着：一头是眼前要过的日子，一头是回头再看一眼的心思。近来前一头的力气也许大了些，不过想回头的时候照样可以回头，那不算走错了方向。",
+   "en": "You're tugged from two ends: the days in front of you, and the wish to look back once more. Lately the first may have grown a bit stronger, though you can still look back whenever you want to, and it doesn't count as going the wrong way."
+  },
+  "resources": {
+   "zh": "伤心的时候，东西好不好用都无所谓；近来你也许又开始在意了：锅底该刷一刷，那双走得远的鞋还能再补一补。心思慢慢回到了过日子上。",
+   "en": "While you were hurting it hardly mattered whether things worked; lately you may have begun to care again. The pan could do with a scrub, the good walking shoes can be mended once more, and your thoughts are returning to everyday living."
+  },
+  "roots": {
+   "zh": "你也许正慢慢把住处收拾得能歇一歇：换床单，挪桌子，有些东西还舍不得动，就先放在那儿。哪天在屋里不知不觉哼起歌来，大概就是安心了。",
+   "en": "You may be gradually making your place somewhere you can rest: fresh sheets, a table moved, and whatever you can't bear to touch left where it is for now. If you catch yourself humming there one day, that's probably what feeling settled means."
+  },
+  "joy": {
+   "zh": "搁了很久的笔，一直收在盒子里的琴，可以试着再碰一碰了。刚开始也许生疏，也有点心酸，玩着玩着，说不定能有一会儿只顾着手上的事。",
+   "en": "A pen you put aside long ago, an instrument still in its case: you could try them again. It may feel rusty and a little sad at first, and partway through you might have a while of thinking only about what's in your hands."
+  },
+  "daily": {
+   "zh": "也许是一些规律的小事，把你一点点拉了回来：差不多的钟点起床，出门走一趟，下午换一杯热茶。只是别把日子塞得太满，满到连叹口气的空都没有。",
+   "en": "Small regular things may have been pulling you back bit by bit: getting up at about the same hour, going out once, a fresh cup of tea in the afternoon. Just don't pack the day so tightly that there's no room even for a sigh."
+  },
+  "shared": {
+   "zh": "和人重新靠近时，你会先试探，再多给一点。信任补起来比当初建的时候慢，补不补、补到哪一步，都由你来定；愿意缝的地方，看得出针脚，也可以是结实的。",
+   "en": "When you move closer to someone again, you test first and then give a little more. Trust mends more slowly than it was made, and whether to mend it, and how far, is up to you. Where you choose to sew, the stitches show, and the seam can still be strong."
+  },
+  "horizons": {
+   "zh": "难受的时候，人往往只看得见眼前几步。近来你也许又愿意望一望远处了，像雨小下来，先看清街边的树，再看清后面的山；想去看什么、学什么，先记下一两样就好。",
+   "en": "When you're hurting, you often see only the next few steps. Lately you may feel like looking further off, as when the rain thins and first the street trees come clear, then the hills behind. For now, just note down one or two things you'd like to see or learn."
+  },
+  "calling": {
+   "zh": "你又愿意把东西拿出来给人看了，先给一两个信得过的，再给更多人。画里那颗心，裂纹就露在外面；你做的东西里留着一点疼过的痕迹，也不减分量。",
+   "en": "You're willing to show your work again, first to one or two people you trust, then to more. The heart in the card has its cracks in plain view, and a trace of what hurt needn't make your work worth any less."
+  },
+  "community": {
+   "zh": "你也许正一点点回到人群里，先是一条回复，再是一顿饭。前一阵的事不必向每个人交代，有人说一声「好久不见」，你就可以坐下来了。",
+   "en": "You may be coming back among people a little at a time, first with a reply, then with a meal. There's no need to explain to everyone where you've been; somebody says “long time no see,” and you can take your seat."
+  }
+ }
+}

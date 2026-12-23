@@ -1,0 +1,89 @@
+{
+ "id": "major_12",
+ "name": {
+  "zh": "倒吊人",
+  "en": "THE HANGED MAN"
+ },
+ "keywords": {
+  "zh": [
+   "等待",
+   "换位",
+   "顿悟"
+  ],
+  "en": [
+   "Pause",
+   "New perspective",
+   "Insight"
+  ]
+ },
+ "upright": {
+  "zh": "暂停并换个角度看世界。看似停滞，其实是在酝酿顿悟。",
+  "en": "Pause and see the world from another angle. What looks like stagnation is insight ripening."
+ },
+ "reversed": {
+  "zh": "无谓的牺牲或拖延。该放下的执念就放下吧。",
+  "en": "Pointless sacrifice or procrastination. Let go of what you should let go."
+ },
+ "advice": {
+  "upright": {
+   "zh": "停一下，把世界倒过来看看。",
+   "en": "Pause, and look at the world upside down."
+  },
+  "reversed": {
+   "zh": "等待要有期限。",
+   "en": "Waiting needs a deadline."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "暂时没有进展，但不代表没有希望。试着站在对方的角度想一想。",
+   "work": "项目卡住、需要等待。利用这段时间换个思路，也许会有突破。"
+  },
+  "reversed": {
+   "love": "一味牺牲、苦等不来的回应。你值得被同等对待。",
+   "work": "拖延、空等、无谓地耗着。该决定的时候就决定。"
+  }
+ },
+ "picture": {
+  "zh": "雾气弥漫的魔法森林里，一条发光的丝带把奶蛙的一只脚系在古树横枝上，奶蛙倒挂着、另一条腿弯在身后，双手自然下垂，头部周围亮起金色光环；树下是溪流、蜡烛和白百合。",
+  "en": "In a misty enchanted forest, a glowing ribbon ties one of Naiwa's feet to a great tree's horizontal bough; Naiwa hangs upside down, other leg bent behind, arms loose, a golden halo around its head, with a stream, candles and white lilies below."
+ },
+ "symbols_zh": [
+  "奶蛙头朝下倒挂，表情平静",
+  "一条发光的半透明丝带缠住一只脚，系在树枝上",
+  "另一条腿弯曲架在身后",
+  "头部周围亮着金色放射光环",
+  "长满苔藓和常春藤的巨大古树，横枝跨过画面上方",
+  "双手自然下垂张开，没有被绑",
+  "两侧苔石上点着白蜡烛",
+  "雾气中的林间溪流",
+  "白百合",
+  "树冠间可见满月，林中有哥特废墟"
+ ],
+ "light": {
+  "zh": [
+   "接纳",
+   "超越"
+  ],
+  "en": [
+   "Acceptance",
+   "Transcendence"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "自我消耗",
+   "停滞"
+  ],
+  "en": [
+   "Self-depletion",
+   "Stagnation"
+  ]
+ },
+ "states": {
+  "lack": "始终用同一个角度看问题，不肯停下来，越用力越绕回原处。",
+  "balance": "主动停一停，把惯常的视角倒过来，在等待里让新的理解慢慢浮现。",
+  "excess": "停顿拉得太长，让步成了习惯，为别人付出到把自己也耗空。",
+  "blocked": "想换一个角度，却被处境卡在半空，既回不到原路，也看不见新路。"
+ }
+}

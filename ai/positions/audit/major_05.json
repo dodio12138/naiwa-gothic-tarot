@@ -1,0 +1,177 @@
+{
+ "card": "major_05",
+ "read": 76,
+ "verdict": "画面准确，逆位几段写得有个性。正位太集中在「向前辈请教」一件事上，传统和仪式反而少；正逆位有三对角色意思重叠；家与根基那段会刺到刚失去亲人的人。",
+ "issues": [
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "真少了哪一样，又觉得这个节没过完",
+   "why": "前面列的是「同一道菜，同一个座位，同一句开场白」，刚失去亲人的人在家与根基这个位置读到，会直接想到空出来的座位；同时断定了用户家里年年照旧，不合「不假设家庭情况」。",
+   "fix": "去掉座位和「少了哪一样」，改写成一两件自己就能守的小习惯，并加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "底下各自守着一套看惯了的规矩",
+   "why": "和 rev.conflict「两个人心里的「应该」对不上，又都容易把自己那套当成常识」是同一个冲突；牌义资料把「对应该怎样看法不一」放在逆位。",
+   "fix": "正位写传统自己的摩擦，例如一个总爱教、一个不想被教，或太讲礼数反而不说真话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "一个大家默认的规矩。你在里面待惯了，觉得世上的事都是这么办的",
+   "why": "和 rev.origin「规矩摆在那里，大家照做」说的是同一个底子，正位还带着没质疑过的意味，偏向逆位。",
+   "fix": "正位写有人认真教过、有一套可靠的做法打底，它给了你什么。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.daily",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "有没有哪一步已经多余",
+   "why": "和 rev.daily「哪一步省掉了也没人发觉，也许就从那里改起」落在同一句提醒上，正逆位的日常分不开。",
+   "fix": "正位收在记录和流程带来的稳当，删掉找多余步骤这一句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许还有前辈愿意带你走上一程",
+   "why": "「跟人学、向前辈请教」撑了二十段左右：message、past、present、future、obstacle、advice、support、conscious、self、other、environment、option、gain、cost、communication、spirit、gravity、resources、joy、horizons、calling，换个位置大多也通。",
+   "fix": "请教最多留七八段，其余分给仪式感、共同信念、约定、归属和正规流程。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "肯低头请教，不觉得这有什么丢面子",
+   "why": "和 up.conscious「更愿意先拜个师傅，弄明白规矩是怎么来的」同义，自我和意识遮住位置名分不开；放进情感关系的「我的需要」也偏题。",
+   "fix": "self 只写需要：关系里有说定的准则、有共同相信的东西；请教留给 conscious。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "你们正往认真里走，开始在意约定，也在意彼此身边的人怎么看",
+   "why": "只适合正在升温的恋爱，朋友、合作和正在疏远的人读来都不对；「开始在意」也替对方断定了想法。「往认真里走」搭配也生硬。",
+   "fix": "从你的角度写两人之间约定的分量，不写关系在升级。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.persona",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你嘴上说「照旧」，手里已经改了两处",
+   "why": "和 rev.present「已经有好几件事悄悄换成了自己的做法」是同一件事，连「面上照旧、手里已改」的写法都一样。",
+   "fix": "present 写心里不认同却还照做的处境，悄悄改动留给 persona。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "不合身的放回去",
+   "why": "「规矩不合身」的比方反复用：past「不合身」、bond「不太合你们的脚」、body「未必合你的身」、whole「不合身」，origin「不合适」、roots「不太合规格」、resources「合乎规格」也接近；「点头」也出现在 support、gain、persona、community 四段。",
+   "fix": "合身的比方留一处，点头留一两处，其余直说哪里不合用。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "守规矩的你和想出走的你",
+   "why": "和 up.whole「坐在高处讲道理的那一个……低着头听的那一个」同样是把两个自己并排摆出来，写作说明点名要避开这个句式。",
+   "fix": "换一个骨架，从「你挑出来留下的几样」写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你和某个圈子渐渐说不到一块儿，点头的次数多过真心同意",
+   "why": "community 要留余地，这里直接断定用户和朋友疏远了。",
+   "fix": "加「也许」，或只写你想要怎样的同伴。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你为一些「该有的」东西花过钱和时间，真正用上的没几样",
+   "why": "断定了用户的花费经历，还带一点说人浪费的意思。",
+   "fix": "改成「有些东西也许只是因为『该有』才留着」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你要用的东西也差不多，就放在伸手能及的地方",
+   "why": "「你要用的东西也差不多」先会读成「差不多够了」，要回头再读一遍。",
+   "fix": "改成「你要用的东西也像这样，就放在伸手能及的地方」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "one small thing that makes you quiet",
+   "why": "makes you quiet 是「让你闭嘴、不说话」，中文说的是让你心里安静。",
+   "fix": "改成 one small thing that settles you 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "strictly speaking",
+   "why": "「按理说」是照常理应当如此，strictly speaking 是「严格来说」，意思不同。",
+   "fix": "换成 by rights 或 you're supposed to。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "clash the colours",
+   "why": "clash 一般不这样带宾语，前面的 model book 也不是英语里说范本的常用词。",
+   "fix": "改成 let the colours clash；model book 换成 the instructions。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "have never beaten each other",
+   "why": "容易先读成「从没打过对方」，中文是谁也没赢过谁。",
+   "fix": "改成 neither has ever won。",
+   "resolution": "fixed"
+  }
+ ]
+}

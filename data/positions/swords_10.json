@@ -1,0 +1,311 @@
+{
+ "card": "swords_10",
+ "up": {
+  "message": {
+   "zh": "手上的事，也许有几件是你硬撑着在做的，其实放到下周也不要紧。留意是哪几件，先搁下来，让自己喘口气。",
+   "en": "Among the things on your hands, there may be a few you're only forcing yourself through, and they could wait until next week. Notice which ones they are, set them aside for now, and give yourself some breathing space."
+  },
+  "past": {
+   "zh": "曾经可能有一段路走到了底，力气也用到了底。那时候你大概什么也做不了，就先趴着，等天自己亮起来。你也许没怎么跟人讲过，但那确实是你走过来的一段。",
+   "en": "There may have been a stretch that went all the way down and took your strength with it. You probably couldn't do much but stay put and wait for the light to come up. Perhaps you've told few people, but you did come through it."
+  },
+  "present": {
+   "zh": "有件事大概已经落定，你什么都不太想做，消息懒得回，计划也不想碰，像画里那样，脸贴着石滩歇着。这个时候反应慢一点，很正常。",
+   "en": "Something has probably settled, and you don't feel like doing much: messages wait, plans stay untouched, and you rest like the figure with its cheek on the pebbles. Being slow to respond at a time like this is perfectly normal."
+  },
+  "future": {
+   "zh": "照现在这样，最沉的部分也许会慢慢退下去，先回来的可能是些平淡的小事：安心吃一顿饭，想一想下周。这个转弯很小，要回头看才认得出来。",
+   "en": "From here, the heaviest part may slowly recede, and plain things could return first: a meal eaten in peace, a thought about next week. The turn might be so small you only recognise it looking back."
+  },
+  "obstacle": {
+   "zh": "这件事很重，眼下力气也见了底。偏偏这时候要回的话、要办的手续最多，每一样都得打起精神，人还没缓过来，又被叫了起来。",
+   "en": "This is a heavy thing, and your strength is low. Yet this is when there are the most messages to answer and forms to see to, each needing you to pull yourself together, and you're called up again before you've caught your breath."
+  },
+  "advice": {
+   "zh": "挑一个该知道的人，说一声现在的情况，一两句就够，不用交代原因。说过了，就不必再一遍遍装作没事，别的等明天睡醒了再想。",
+   "en": "Choose one person who ought to know and tell them how things stand now. A sentence or two is enough, with no need for explanations. Once it's said you can stop pretending all is well, and everything else can wait until tomorrow morning."
+  },
+  "support": {
+   "zh": "你不必马上站起来，这就是眼下的一份宽限。身下的石滩是实的，可以先趴着，把气喘匀；别人的目光，改天再管。",
+   "en": "You don't have to get up right now, and that's a kind of grace. The stones beneath you are solid; you can lie there while you catch your breath, and leave other people's looks for another day."
+  },
+  "hidden": {
+   "zh": "真正耗着你的，也许已经不是结果本身，是没完没了的倒带：哪一步走错了，哪句话不该说。这部分你可能没跟人提过。",
+   "en": "What wears you down may no longer be the outcome so much as the endless rewinding: which step was wrong, which sentence should have stayed unsaid. You may not have mentioned this part to anyone."
+  },
+  "conscious": {
+   "zh": "你求的不多，只盼这件事别再生出新的麻烦。往后的打算可以慢慢列，明天先要一个没有安排的早晨。",
+   "en": "You aren't asking for much, only that this matter brings no fresh trouble. Plans for later can be made slowly; for tomorrow, you'd like a morning with nothing arranged."
+  },
+  "self": {
+   "zh": "你需要一块空出来的地方，先不急着放新东西进去。别人问起往后的打算，答一句「还没想好」就行，你眼下对自己的了解也正好到这里。",
+   "en": "You need some empty space, with no hurry to put anything new in it. If people ask about your plans, “I haven't worked that out yet” is answer enough, and it's also as much as you know about yourself right now."
+  },
+  "other": {
+   "zh": "在你眼里，对方像是已经用完了力气，话少，反应也慢。你看到的是一个退到岸边歇着的人，至于心里怎么想，得听对方自己说。",
+   "en": "To you, this person seems to have run out of strength, saying little and answering slowly. You see someone who has withdrawn to the shore to rest; what they actually feel is for them to tell you."
+  },
+  "bond": {
+   "zh": "有个阶段似乎到了头，旧的相处办法不太管用了，新的还没长出来。中间这段难免有点生疏，也不必急着装回从前的样子。",
+   "en": "One phase seems to have run its course; the old way of getting along doesn't quite work, and a new one hasn't formed. This in-between may feel a bit awkward, and there's no need to rush back into how things were."
+  },
+  "environment": {
+   "zh": "身边像有东西正在收场，也许是一个项目，也许是一群人，大家说话都压着声音。这种低气压谁待着都会累，场面冷一点，也不必由你来暖。",
+   "en": "Something around you seems to be winding up, a project perhaps, or a group of people, and voices have dropped. Air this heavy would tire anyone, and if the room stays a little cold, warming it needn't be your job."
+  },
+  "hopes": {
+   "zh": "「重新开始」这四个字让你心里一动，也让你觉得累。新的早晨是你想要的，怕的是一到早晨就得见人，把近况从头说一遍。早晨可以先来，话可以晚些再说。",
+   "en": "The words “start over” stir something in you, and they tire you too. A new morning is what you want; what you dread is having to see people and explain how you've been all over again. The morning can come first, and the explaining can wait."
+  },
+  "option": {
+   "zh": "承认有件事到头了，随后可能是一段空白的日子。日历上没有非去不可的地方，那种空也许不好受，不过心思不用再分成两半。",
+   "en": "Once you've admitted that something has ended, a blank stretch may follow, with nowhere on the calendar you have to be. That emptiness might be hard to sit in, though your mind would no longer be split in two."
+  },
+  "factor": {
+   "zh": "这个决定不需要一次管到很远。先按眼下看得清的这一段来掂量就够了，更远的部分，到时候还能再改。",
+   "en": "This decision doesn't have to cover the distant future. It's enough to weigh it by the stretch you can see clearly now, and the parts farther off can still be changed later."
+  },
+  "gain": {
+   "zh": "走这条路，也许能有一段不必硬撑的时间：电话晚点回，饭简单吃，哪天有力气哪天再动。远处那一线金色还低，够你看清脚边的几块石头。",
+   "en": "This path might give you some time when you don't have to force yourself: calls returned later, simple meals, moving on the days you have the strength. The gold on the horizon is still low, but it's enough to see the few stones at your feet."
+  },
+  "cost": {
+   "zh": "花掉的时间、用过的心思，有一部分可能就留在那里了。往后经过同一条街，听见同一个名字，也许还会停一下。",
+   "en": "Some of the time and thought you put in may simply stay where it is. Later on, passing the same street or hearing the same name, you might still stop for a moment."
+  },
+  "common": {
+   "zh": "脸色不好、饭随便凑合，也照样能见面，你们好像都不介意让对方看见狼狈的一面。在你看来，不用收拾好再出现，就是两个人的底子。",
+   "en": "Tired face, makeshift dinner, and you can still meet; neither of you seems to mind being seen at your worst. As you see it, not having to tidy yourselves up first is the ground you share."
+  },
+  "conflict": {
+   "zh": "摩擦常出在什么时候翻篇。有人还需要再讲一遍当时的经过，有人一听到开头就想走开，同一件旧事于是一次次谈崩。",
+   "en": "The friction is often about when to move on. One needs to go over what happened once more, the other wants to leave at the first sentence, and so the same old matter keeps ending in a failed conversation."
+  },
+  "communication": {
+   "zh": "坏消息宜短，宜早，宜直说，铺垫太长反而让人悬着。听的人若一时没话，就陪着安静一会儿，不必马上找补。",
+   "en": "Bad news is best kept short, early and plain; a long lead-in only keeps people in suspense. If the listener has nothing to say at first, stay in the silence with them and don't rush to soften it."
+  },
+  "body": {
+   "zh": "你的精力见底了，靠咖啡和意志也提不上来多少。先把睡觉、吃饭、晒太阳这几样排回日程，其他的往后挪几天。",
+   "en": "Your reserves are at the bottom, and coffee and willpower won't raise them by much. Put sleep, meals and a little sunlight back on the schedule first, and move the rest back a few days."
+  },
+  "mind": {
+   "zh": "「全完了」这样的句子，最近也许在你脑子里冒出来过。念头累了就爱说绝对的话，好比画里的天空，乌云占去大半，海面上那轮太阳也还在。",
+   "en": "A sentence like “it's all ruined” may have turned up in your head lately. Tired thoughts love absolutes; it's like the sky in the card, mostly dark cloud, with the sun still there on the sea's edge."
+  },
+  "spirit": {
+   "zh": "最没劲的时候还能让你抬一下头的，就是对你有意义的东西。也许是一首歌，一个愿意坐在旁边的人，或者清早窗口的光。",
+   "en": "Whatever can still make you lift your head when you have nothing left is what holds meaning for you. It may be a song, someone willing to sit nearby, or the early light at the window."
+  },
+  "persona": {
+   "zh": "你给人的样子，像是已经见过最坏的情况，别人慌的时候你反倒不慌。开始一件事，你习惯先问清楚「不成的话怎么收场」，再动手。",
+   "en": "You come across as someone who has already seen the worst case and stays steady when others fluster. Before starting something, you like to settle how it would be wound up if it failed."
+  },
+  "shadow": {
+   "zh": "有人劝你看开些，你嘴上应着，心里也许有点恼。这件事在你这里的分量，可能比你说出来的重得多，那点恼火也是从这份在意里来的。",
+   "en": "When people tell you to look on the bright side, you nod, and inwardly you may be a little angry. This may weigh far more with you than you've said, and the anger comes from how much you care."
+  },
+  "whole": {
+   "zh": "画里的身影趴着，眼睛睁着，身上也没有伤。你也可以既疲惫又完整，用不着等到重新站起来，才把自己算作一个像样的人。",
+   "en": "The figure in the card is lying down, eyes open, without a wound. You too can be exhausted and whole at once, and you needn't be back on your feet before you count yourself as a proper person."
+  },
+  "origin": {
+   "zh": "这件事的底下，也许是一份认真的开头，你用过心，所以如今才这么沉。走到今天的原因可能有好几样，不必都算到自己头上。",
+   "en": "Underneath this there may be a beginning made in earnest; you put care into it, which is why it weighs so much now. There are probably several reasons it came to this, and they needn't all be put down to you."
+  },
+  "disturbance": {
+   "zh": "打破平衡的像是一个明确的坏消息：没通过，取消了，也没说改到哪天。它来得突然，没留多少商量的余地，原先排好的日子也跟着停了一下。",
+   "en": "What broke the balance seems to have been plain bad news: not approved, called off, no new date given. It came suddenly and left little to discuss, and the days you had planned came to a halt along with it."
+  },
+  "gravity": {
+   "zh": "眼下能拉动你的，都在很近的地方：一杯热水，一小段晒得到太阳的路，一个不用多解释的人。先往近处挪一挪就好，远的那些可以等。",
+   "en": "What can draw you just now is all close by: a hot drink, a short walk on the sunny side of the street, someone who doesn't need much explained. Moving a little towards what's near is plenty; the far things can wait."
+  },
+  "resources": {
+   "zh": "手头也许比平时紧，先别急着算缺了多少。数一数还用得上的：几样东西，几项带得走的本事，也许还有一两个靠得住的人，这些就是眼下的家底。",
+   "en": "Things may be tighter than usual, but there's no rush to add up what's missing. Count what you can still use: a few things, a few skills that go where you go, perhaps one or two dependable people. That is what you have to work with."
+  },
+  "roots": {
+   "zh": "累到不想说话时，能让你直接躺下、不必解释的地方，就算是家。那里不用多体面，有一盏灯、一床被子，允许你什么也不做。",
+   "en": "When you're too tired to talk, home is any place where you can lie down without explaining. It doesn't have to be presentable; a lamp, a blanket and permission to do nothing are enough."
+  },
+  "joy": {
+   "zh": "玩心暂时低落，也不用逼自己开心。挑一件不费劲的就好：重看一部老片，随手涂几笔，做到一半不想做了，放下也行。",
+   "en": "Your playful side is low at the moment, and there's no need to force it. Pick something that takes no effort: rewatch an old film, doodle a little, and if you lose interest halfway, just put it down."
+  },
+  "daily": {
+   "zh": "眼下的事，能照旧样子做的就照旧，不必样样想出新法子。写信套用上回的格式，做饭挑最熟的那一道，省下的心思留给自己。",
+   "en": "For now, whatever can be done the old way, do the old way; not everything needs a fresh idea. Reuse the format of your last letter, cook the dish you know best, and keep the thought you save for yourself."
+  },
+  "shared": {
+   "zh": "与人共有的一段也许到了头，日子里会空出一块。那些一起用惯的说法、一起养成的习惯，有些也许会留下来，变成你自己的。",
+   "en": "Something you shared with another person may have reached its end, leaving a gap in your days. Some of the phrases you both used and the habits you formed together may stay, and become your own."
+  },
+  "horizons": {
+   "zh": "你信了很久的某个道理，这次也许有了缺口。先不急着找新的来补，读几页别人怎样从头来过，让那个问号多留一阵子。",
+   "en": "Something you've long believed may have a gap in it now. There's no hurry to patch it; read a few pages about how others started over, and let the question mark stay a while."
+  },
+  "calling": {
+   "zh": "画里崖顶的拱门残了几处，样子还认得出来。你做过的事也像这样，成没成是一回事，练出来的手艺和眼光，往后还是你的。",
+   "en": "The arches on the clifftop in the card are broken in places, and you can still tell what they are. The work you've done is like that: whether it came off is one matter, and the skill and judgement you gained remain yours."
+  },
+  "community": {
+   "zh": "难的时候，热闹的圈子也许会显得有点远，或者是你自己不想去。能听你讲完糟糕一周的人，哪怕只有一两个，也撑得起「朋友」这两个字。",
+   "en": "When things are hard, a lively circle may feel rather far away, or you may not want to go. The people who'll hear out your whole bad week, even if there are only one or two, are enough to give the word “friend” its meaning."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "眼下若只做到一半，那一半也是真的。先撑起胳膊，再坐上一会儿，起身本来就要分几次才做得完。",
+   "en": "If you've only managed half so far, that half is real. You prop yourself on an elbow, then you sit for a while; getting up was always going to take more than one go."
+  },
+  "past": {
+   "zh": "也许有一阵子，日子只能过半天算半天，早上定好的事，到下午就没了力气。那种沉后来大概轻了些，只偶尔还回来敲敲门。",
+   "en": "There may have been a time when you could only take things half a day at a time, and what you'd settled on in the morning was beyond you by afternoon. That heaviness has probably eased since, and only comes knocking now and then."
+  },
+  "present": {
+   "zh": "你在起身，但不太稳，像那片海上的天，云还很厚，亮处只有天边一线。有些日子觉得都过去了，有些日子又被一封信拽回去。",
+   "en": "You're getting up, a little unsteadily, much like the sky over that sea: thick cloud still, and brightness only along the horizon. Some days it feels finished, and on others a single letter drags you back."
+  },
+  "future": {
+   "zh": "照这个步子，你可能会在某天发现，想起那件事的时候，手上的活也还能接着做。中间或许还有几次反复，那也算在慢慢走出来。",
+   "en": "At this pace, there may come a day when you can think of it and still carry on with what's in front of you. You may circle back a few times along the way, and that could be part of getting through it too."
+  },
+  "obstacle": {
+   "zh": "有些话已经谈到了头，你可能还想换个说法再谈一次。不甘心很自然，只是每谈一回都要重新攒力气，别处就分不到多少了。",
+   "en": "Some conversations have gone as far as they can, and you may still want to try once more in different words. It's natural not to be reconciled to it, but every round takes fresh strength, and not much is left for anywhere else."
+  },
+  "advice": {
+   "zh": "只做一件小到不好意思说的事，比如下楼走一圈，或者把杯子洗了。做完就停，别顺手再加一件。",
+   "en": "Do just one thing so small you'd be embarrassed to mention it, like a walk around the block or washing a cup. Then stop, and don't tack on another."
+  },
+  "support": {
+   "zh": "你骨子里那点不服气，换个用法就是助力。收尾的杂事最磨人，补材料、回电话、问清楚到底该找谁，别人嫌烦，你肯一件件跟完。",
+   "en": "That stubborn streak of yours becomes a strength when you put it to another use. Loose ends are tiresome, with papers to supply, calls to return and the right person to track down, and you're willing to see each one through."
+  },
+  "hidden": {
+   "zh": "一份旧计划也许还在替你过日子，算时间、订目标，都照着从前的安排。它可能悄悄拿了不少主意，你自己未必察觉。",
+   "en": "You may still be living by an old plan, measuring your time and setting your goals the way you used to. It could be quietly making decisions for you without your noticing."
+  },
+  "conscious": {
+   "zh": "你想重新站起来，这个念头很明确，步骤也想过几遍。你在意的是这次要站得稳，不想为了让人放心就装作没事。",
+   "en": "You want to get back on your feet; that much is clear, and you've been over the steps. What matters to you is standing firmly this time, without acting fine just to reassure people."
+  },
+  "self": {
+   "zh": "你需要踏踏实实歇几天，不带着「歇完再去补救」的打算。你对自己有点严，一停下来，就觉得像是认了输。",
+   "en": "You need a few days of proper rest, without already planning how to fix things when they're over. You're rather strict with yourself, and the moment you pause, it feels like conceding."
+  },
+  "other": {
+   "zh": "在你看来，对方像刚从一场大雨里走出来，有时聊得很轻松，有时又绕回旧话题。你渐渐觉得绕回去也没关系，每次绕的圈，好像都小了一点。",
+   "en": "To you, this person seems to have just come in out of heavy rain; at times the talk is light, at times it circles back to the old subject. You've come to feel that's all right, and each circle looks a little smaller to you."
+  },
+  "bond": {
+   "zh": "你们之间像雨刚停的院子，先收拾哪里，还没有说好。从你这边看，有些东西扶一扶也许还能用，有些可能不必再搬回来了。",
+   "en": "Things between you are like a yard just after the rain has stopped, and you haven't agreed where to begin. From your side, some of it might still be good once it's set upright, and some may not need to be carried back in."
+  },
+  "environment": {
+   "zh": "事情过去了，周围的余波还没停：手续要补，旁人要问，账要一笔笔清。你想往前走，外面却总有人叫你回去签个字。",
+   "en": "The thing itself has passed, but the ripples around you haven't: forms to complete, people asking, accounts to settle one at a time. You want to go forward, and someone keeps calling you back to sign something."
+  },
+  "hopes": {
+   "zh": "让人看出你缓过来了，这件事你既想又怕。大家一放心，从前那些担子也许就一件件还到你手上，你还没想好接不接得住。",
+   "en": "Letting people see that you've recovered a little is something you both want and dread. Once they relax, the old duties might come back to you one after another, and you aren't sure yet that you can hold them."
+  },
+  "option": {
+   "zh": "地方还是那个地方，人也还是那些人，变的可能只有做法。哪一段最难走，你多半心里有数，再经过时，也许会放慢一点，也许又绊一下。",
+   "en": "The place and the people would be the same, and perhaps only the method different. You'd probably know which stretch is hardest, and coming to it again you might slow down, or you might trip once more."
+  },
+  "factor": {
+   "zh": "给一件工作收尾，花的工夫常常没算在任何一个选项里：要退的押金，要交接的活，要回的邮件。这份活接着做也好，不做也好，它都占着一段实实在在的日子。",
+   "en": "The work of wrapping up a job is often missing from every option: a deposit to get back, tasks to pass along, emails to answer. Whether or not you carry on with this piece of work, it takes up a real stretch of days."
+  },
+  "gain": {
+   "zh": "力气可能是一点点回来的：今天洗好一堆衣服，明天给花浇一次水。也许没有哪一天特别像样，可是连起来看，说不定已经走出一段了。",
+   "en": "Strength may come back in small amounts: a load of laundry one day, the plants watered the next. Perhaps no single day looks like much, but taken together you might find you've covered some ground."
+  },
+  "cost": {
+   "zh": "别人早已聊起新话题，你可能还在处理上一件事的尾巴：一张没结的单子，一通没回的电话。新的邀约来了，也许只好先说「过阵子吧」。",
+   "en": "While others have moved to new subjects, you may still be dealing with the tail end of the last one: an unpaid bill, a call to return. When a new invitation comes, you might only be able to say “in a while.”"
+  },
+  "common": {
+   "zh": "从低处起身有多费劲，你们可能都知道，所以看见对方动作慢，不太会催。哪天谁多一点力气，谁就多做一点，这样的轮换不用商量。",
+   "en": "You probably both know what an effort it is to get up from a low place, so you don't hurry each other when one is slow. Whoever has a little more strength that day does a little more, and it takes no discussion."
+  },
+  "conflict": {
+   "zh": "「算了吧」和「再试试」常在你们之间撞上。说前一句的容易被当成不在乎，说后一句的容易被当成不讲理，没收完的事就搁在中间。",
+   "en": "“Let it go” and “try again” keep colliding between you. Whoever says the first is easily taken as not caring, whoever says the second as being unreasonable, and the unfinished business sits in the middle."
+  },
+  "communication": {
+   "zh": "一直等着某个人改口，对话就会不停绕圈。可以先不争谁对，说一件眼下要定的小事，比如钥匙放在哪里，东西哪天来取，话才有地方落脚。",
+   "en": "As long as you're waiting for someone to take their words back, the conversation goes in circles. Leave aside who's right and settle one small thing, like where the key goes or which day something gets picked up, so the talk has somewhere to land."
+  },
+  "body": {
+   "zh": "精神在一点点回来，还经不起透支。感觉不错的那天最容易用力过头，留两成力气别花，第二天也好过一些。",
+   "en": "Your vigour is coming back bit by bit, but there isn't enough to overspend yet. The good days are when you're likeliest to overdo it; keep a fifth of your strength unspent and the next day goes easier."
+  },
+  "mind": {
+   "zh": "脑子里还在一遍遍推演「如果当时」，夜里尤其停不下来，每个版本都会添一点新细节。这些念头不必一次理清，想到一半放着，先去睡也可以。",
+   "en": "Your mind keeps running through “if only,” especially at night, and each version picks up some new detail. These thoughts don't have to be sorted out in one go; you can leave them half finished and get some sleep."
+  },
+  "spirit": {
+   "zh": "能再次对一件小事提起兴趣，对你来说就很有意义。像画里长在荆棘旁的黑玫瑰，颜色不鲜亮，开得倒很认真。",
+   "en": "Being able to take an interest in some small thing again means a great deal to you. It's like the black roses beside the thorns in the card, not bright in colour, yet fully in bloom."
+  },
+  "persona": {
+   "zh": "你在人前恢复得很快，照常开会，照常说笑，开新头也利落。只有话题碰到某一处时，你会轻轻转开，熟悉你的人也许看得出来。",
+   "en": "In front of others you've bounced back fast: meetings as usual, jokes as usual, brisk with anything new. Only when talk touches a certain spot do you gently steer away, and people who know you may notice."
+  },
+  "shadow": {
+   "zh": "别人都说你缓过来了，你也许还想多赖几天：不做计划，不回消息，也不用谁来夸你坚强。天亮了，人也可以晚一点起身。",
+   "en": "Everyone says you're back on your feet, and you may want a few more days on the ground: no plans, no replies, no one calling you strong. The sun can be up before you are."
+  },
+  "whole": {
+   "zh": "往前走一段，又坐下来想一会儿旧事，这些都写在同一本日子里。回头的那几页不用撕掉，整本留着，才看得出你是怎么走到这里的。",
+   "en": "You go on for a stretch, then sit down and think about old things for a while, and it's all written in the same book of days. No need to tear out the pages where you looked back; kept whole, it shows how you got here."
+  },
+  "origin": {
+   "zh": "这件事也许是用另一件事剩下的木料搭起来的，旧计划拆下来，还能用的都用上了。所以有些地方看着眼熟，有些钉眼对不上，那都是它的来历。",
+   "en": "This may have been built with timber left from something else; an old plan came down, and whatever was still usable went in. So parts of it look familiar and some of the nail holes don't line up, and that's simply its history."
+  },
+  "disturbance": {
+   "zh": "原以为已经了结的事，也许又有了一点动静：一个迟来的通知，或者一句旧话重提。刚沉静下来的水，又被搅起了一层泥。",
+   "en": "Something you'd thought was settled may have stirred again: a late notice, or an old subject brought back up. The water had only just cleared, and the mud came up once more."
+  },
+  "gravity": {
+   "zh": "身后有东西拽着你，像那一排插在石滩上的剑：花过的心血，许过的诺，还有一句「就差一点」。每当你想走远些，就忍不住回头再看。",
+   "en": "Something behind you is tugging, like that row of swords standing in the pebbles: the effort you spent, the promises you made, the words “so close.” Whenever you try to go farther, you turn for another look."
+  },
+  "resources": {
+   "zh": "上一段留下的开销，或者欠着的人情，也许还在一件件找上来。先列清楚哪些真要还，再看看哪样东西是你说什么也不愿拿去抵的。",
+   "en": "Costs or favours owed from the last stretch may still be turning up one by one. List which of them truly need repaying, then see what you would refuse to trade away to cover them."
+  },
+  "roots": {
+   "zh": "有些安稳是从很小的地方回来的：钥匙转动的声音，窗外听惯了的动静，踩上去就会响的那块地板。若家里暂时给不了，别处一张坐熟的椅子也行。",
+   "en": "Some of your calm comes back through very small things: a key turning, the usual sounds outside, the floorboard that always creaks. If home can't offer that for now, a chair you know well somewhere else is fine too."
+  },
+  "joy": {
+   "zh": "玩的兴致也许正一点一点回来，先是听得进歌，再是想吃点好的。不必追着它要从前那么多，有一刻笑出了声，就让它是那一刻。",
+   "en": "Your appetite for fun may be coming back in small pieces: first a song gets through to you, then you fancy something good to eat. Don't chase it for as much as before. If you laugh out loud for a moment, let it be that moment."
+  },
+  "daily": {
+   "zh": "日常正一点点接回来，先是按时起床，再是清掉积压的邮件。不用急着回到从前的满负荷，有些旧流程本来就可以不要了。",
+   "en": "Daily life is being pieced back together: getting up on time first, then clearing the backlog of email. You needn't rush back to a full load, and some of the old routines could have been dropped anyway."
+  },
+  "shared": {
+   "zh": "从低处往上走的时候，也许有人扶过你一把，那段路就成了两个人共有的。你不必一直觉得亏欠，往后能并肩慢慢走，也是一种回应。",
+   "en": "On the way up from a low point, someone may have lent you an arm, and that stretch of road now belongs to you both. You needn't go on feeling indebted; walking slowly side by side is an answer too."
+  },
+  "horizons": {
+   "zh": "你也许又动了学点什么的念头，它还很淡，像画里海平线上那道山影。不用马上报名，先借一本书翻几页，看看自己想不想往下读。",
+   "en": "You may be thinking again of learning something, faintly still, like the outline of hills on the horizon in the card. There's no need to sign up at once; borrow a book, turn a few pages, and see whether you want to read on."
+  },
+  "calling": {
+   "zh": "从前的头衔也许还挂在别人嘴边，你自己用着已经不太合身。下一个叫什么可以晚点再定，先看看做哪件事的时候，你会忘了看时间。",
+   "en": "People may still call you by an old title that no longer quite fits. What the next one is can be decided later; for now, notice which kind of work makes you forget to check the time."
+  },
+  "community": {
+   "zh": "最难的一段过去以后，有些朋友也许还在近旁，有些渐渐少了联系。盼望先不必定得太远，有一件下个月想做的事，就算重新起了头。",
+   "en": "Once the hardest stretch is past, some friends may still be close by and others may have slipped out of touch. Hopes needn't reach far yet; one thing you'd like to do next month is a beginning."
+  }
+ }
+}

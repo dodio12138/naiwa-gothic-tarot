@@ -1,0 +1,69 @@
+{
+ "card": "wands_11",
+ "issues": [
+  {
+   "at": "up.body",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你的精神是走出来的，一条没走过的路，一阵带太阳味的风，比午睡还管用",
+   "why": "卧床、行动不便或病中的人，读到的是「走走就好，别躺着」。补上走得动的前提，去掉和午睡的比较。",
+   "zh": "身体想动，坐久了就待不住，脚尖老在桌子底下打拍子。走得动的日子，一条没走过的路，一阵带太阳味的风，都能让你清醒一点。",
+   "en": "Your body wants to move and gets fidgety in a chair, toes tapping under the table. On days when you're up to it, a street you haven't walked or a breeze that smells of sun can freshen you a little.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "剩下的时间懒得动弹",
+   "why": "生病或情绪低落的人没力气，被说成「懒」；英文 leaves you flat 没有这层责备，两边不一致。",
+   "zh": "你的劲头像爆竹，响一阵就没了，剩下的时间提不起力气。按时吃饭、按时睡下，这些最不新鲜的事，反而能让你多撑一会儿。",
+   "en": "Your vigour goes off like a firecracker and then leaves you flat for the rest of the day. Regular meals and a regular bedtime, the least novel things there are, help you last longer.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "q": 1,
+   "severity": "低",
+   "quote": "每天短到不好意思偷懒",
+   "why": "和 rev.body「懒得动弹」同类：没力气的人会读成说自己懒；英文 too short to skip 没有这层意思。",
+   "zh": "只挑一件，连做七天，每天短到不值得跳过，比如十分钟。第七天以前，不评价自己做得好不好。",
+   "en": "Choose just one thing and do it seven days running, in portions too short to skip, say ten minutes. Until the seventh day, don't judge how well it's going.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "已加「不管认识了多久」，刚认识的人也读得通。"
+  },
+  {
+   "at": "rev.factor",
+   "ok": true,
+   "note": "问平时停在哪一步，rev.past 讲留下的不放心，两段不同。"
+  },
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "「下周又说下周」具体，和别的牌不撞。"
+  },
+  {
+   "at": "rev.environment",
+   "ok": true,
+   "note": "信息太多是牌义，讲的是被岔开，不怪用户。"
+  },
+  {
+   "at": "up.support",
+   "ok": true,
+   "note": "新手没人催，成立。"
+  }
+ ]
+}

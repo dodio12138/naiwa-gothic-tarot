@@ -1,0 +1,240 @@
+{
+ "card": "pentacles_01",
+ "issues": [
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "有个机会已经近在手边",
+   "why": "单抽里直接断定机会已经在手边。失业很久、欠着钱的人会读成「机会就在那儿，是你没看见」，也容易对着任何一个「小投入」的邀约去套。",
+   "zh": "手边也许有个小小的机会，样子很朴素：一份小差事，一句「要不要试试」，一笔刚好够开头的钱。要是看见了，先留意它具体要你做什么。",
+   "en": "There may be a small opening close at hand, and it could look quite ordinary: a small job, a casual “want to give it a try,” just enough money to begin. If you see one, notice what exactly it asks of you.",
+   "resolution": "fixed",
+   "note": "问题成立。用审稿，中文补上「要是」，和英文 If 对齐。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "你手里有现成的起步条件，可能是一点积蓄",
+   "why": "欠债、失业的人未必有积蓄，也未必有人肯给机会；断定「有」而且「够」，读来像在说你没有理由不开始。",
+   "zh": "你手里也许已经有一样能用来起步的东西：一门手艺，一点积蓄，或者一个愿意给你机会的人。不用样样都有，有一样就能开个头。",
+   "en": "You may already have one thing to start from: a skill, some savings, or someone willing to give you a chance. You don't need all of them; any one is enough for a beginning.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "机会不来，你怪它不来；它来了，你又先挑毛病",
+   "why": "找工作屡屡落空的人，会读成「没机会是因为你又怨又挑」。换成怕再落空，希望和害怕也更清楚。",
+   "zh": "机会真来了，你常常先看见它的缺口：钱少了点，时候早了点。这未必是挑剔，也许是盼得久了，怕又落空一回，于是「要」和「不要」，两样都迟迟没说出口。",
+   "en": "When an opening does turn up, you tend to see its gaps first: the money's a bit low, the timing's a bit early. That may not be pickiness. Perhaps you've hoped so long that you're afraid of another letdown, and so neither yes nor no gets said.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿又回到「你盼着……怕……」的老骨架，还断定眼前已有一个机会，改成从缺口写起。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.factor",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "接下来的头三个月由谁照看……更像一颗要天天管的种子。",
+   "why": "「头三个月」「照看」「种子」连在一起，刚流产、或正为怀孕悬着心的人很难不往那上头想。换掉这三个词，意思不变。",
+   "zh": "开头这一阵由谁来打理，是这个机会附带的条件。它看着是一枚现成的星币，拿到手里，更像一只要天天添柴的炉子。",
+   "en": "Who would do the tending in the early days is a condition that comes attached to the opportunity. It looks like a finished coin, but once in your hand it's more like a stove that needs fresh wood every day.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿的「天天去看一眼的菜地」和 up.self 的「小片园子，天天来看一眼」撞了，换成炉子。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "你手上有一份刚起步的本钱，数目未必大，胜在可以由你支配。",
+   "why": "欠着债、没有余钱的人手上并没有这笔本钱，断言出来像在说反话。",
+   "zh": "能由你做主的钱也许不多，也许还没攒起来，你心里大概已经给它派好了用场。对你来说，钱的意思很朴素：让想做的事有地方落脚。",
+   "en": "The money that's truly yours to decide about may not be much, or may not be there yet, though you probably already know what it's for. Money means something simple to you: it gives the things you want to do a place to stand.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿「没攒起来」又「留出一小份」前后打架，也像在劝欠债的人存钱，改掉。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "up.roots",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "房子能住到什么时候，柜子里还有多少米",
+   "why": "交不上房租、快没钱买菜的人，这两样正是最慌的事，读来像在清点窘境。换成同样实在、但不碰生计底线的例子。",
+   "zh": "说到安稳，你想的可能很实在：灯坏了找谁修，钥匙放在哪里，楼下哪家店开得最晚。把这些一样样弄明白，在你看来就是在扎根。",
+   "en": "Your idea of being settled may be a practical one: whom to call when a light goes, where the keys are kept, which shop nearby stays open latest. To you, getting these clear one by one is putting down roots.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "高",
+   "quote": "正花着钱或时间的事里，也许有一件只是舍不得停才留着，这个月先停掉它。",
+   "why": "没说是哪一类事，又给了「这个月先停」的明确指令。正在花钱治病、吃药、复诊，或在给家人、宠物治病的人，会读成劝他停掉治疗。必须把范围写死在无关紧要的事上。",
+   "zh": "没怎么去的兴趣课，跟风攒起来的收藏，这类消遣里，也许有一样只是舍不得停才留着，这个月先停掉它。空出来的余地别急着填，留给手上已有的那一枚星币。",
+   "en": "Among pastimes like an evening class you hardly attend or a collection you began because others did, there may be one you keep only because stopping feels like a waste. Stop that one this month, and save the room for the coin you already hold.",
+   "resolution": "fixed",
+   "note": "高，成立。审稿举的「副业」对手头紧的人是收入，「课」也可能是学业，范围再收窄到消遣。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "也许是土还没到时候……同一颗种子，换个时间、换块地，未必还是这个结果。",
+   "why": "刚流产或求子不成的人，会把「土」读成自己的身体、「种子」读成孩子，「换块地」更是残忍；英文 the same seed ... in another plot 一样。牌义（错过不全怪自己）保留，换掉种子和土。",
+   "zh": "也许是条件还没到齐。你当成自己没抓住，可能只是那边的门当时没开；同一份计划，换个时候、换个地方递出去，未必还是这个结果。",
+   "en": "The conditions may not have been in place yet. You put it down to letting the chance slip, when that door may simply have been shut at the time; the same plan, offered at another time and place, might not end the same way.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "土太硬的时候本来就下不了种",
+   "why": "和 rev.hidden 同一个问题：求子不成、流产的人会往自己身上读，英文 Ground this hard won't take seed anyway 尤其重。",
+   "zh": "原先看好的那一处，眼下可能还没松口：答复拖着，数目对不上。人家没拿定主意的时候，催得再勤也没用，别处的门路也许还开着。",
+   "en": "The place you had your eye on may not have budged yet: the answer is delayed, the figures don't match. While they're still making up their minds, chasing them won't help, and there might still be a way in somewhere else.",
+   "resolution": "fixed",
+   "note": "问题成立。审稿的「窗口没开」和 rev.hidden 新稿的「门没开」是同一个比方，换掉。（zh/en 已换成写回的终稿）"
+  },
+  {
+   "at": "rev.body",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "only the first one still has to actually arrive",
+   "why": "中文是「一样都还没真的做到」，英文读成「只有第一样还没到，其余都到了」，意思反了。",
+   "zh": "你给身体列过不少「以后」：以后换双合脚的鞋，以后多晒晒太阳，以后按时吃早饭。样样都想得很好，就差头一样真的到手。",
+   "en": "You've drawn up plenty of “laters” for your body: better shoes later, more sun later, breakfast on time later. They're all good ideas, and what's missing is for even one of them to actually arrive.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "both",
+   "q": 3,
+   "severity": "低",
+   "quote": "当时要是答应了，现在会是什么光景",
+   "why": "当成用户拒绝过某个人或某件事。刚分手、或没赶上见亲人最后一面的人，会往那件事上读，后面一句「都是旧题」就成了催人放下。写明是机会，加上「也许」。",
+   "zh": "你的脑子也许常倒回去算，当时要是接下那个机会，现在会是什么光景。算来算去都是旧题，手边那道新的，反倒还没动笔。",
+   "en": "Your mind may keep going back to work out how things would look if you'd taken that opportunity. It's the same old problem each time, while the new one in front of you hasn't been started.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "钱漏在小处：没用上的会员，凑单买的东西，替面子付的账。",
+   "why": "欠债、收入不够花的人，会读成「你穷是因为乱花」。",
+   "zh": "有些钱也许漏在小处，像没用上的会员、凑单买的东西；也可能本来就紧，哪一笔都不多余。先弄清哪一枚是你舍不得丢的，其余的才排得出先后。",
+   "en": "Some money may leak out in small places, like an unused membership or things bought to reach free delivery; or it may simply be tight, with nothing to spare anywhere. Once you know which coin you couldn't bear to lose, the others fall into order.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "q": 4,
+   "severity": "低",
+   "quote": "你也许揽下过头一份",
+   "why": "「过头一份」容易断成「过头」，读成揽得过多，和英文 picked up the first task 对不上。",
+   "zh": "大家聚在一起出主意，热闹归热闹，散了以后没人领活。你也许最先领了一份，又发现只有自己在做，于是兴致凉了。",
+   "en": "Everyone gathers to toss ideas about, and it's lively, but afterwards nobody takes on the work. You may have picked up the first task, found you were the only one doing it, and lost heart.",
+   "resolution": "fixed",
+   "note": "问题成立，用审稿。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "没赶上，也不全是你手慢",
+   "why": "和 rev.hidden 同类：「不全是」等于说有一部分是你的错。",
+   "zh": "从前计划也许写了好几版，真正开工的很少，有几个就那样过了时候。当时的条件未必有现在记得的那么好，没赶上，未必是你手慢。",
+   "en": "The plans may once have gone through several drafts with very little begun, and a few simply passed their time. Conditions then may not have been as good as you remember, and missing them may not have been down to you being slow.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "both",
+   "q": 2,
+   "severity": "低",
+   "quote": "得舍得让它算了 / be willing to let it go",
+   "why": "和 rev.advice 同类：没说是什么事就劝人「算了」，英文又是 let it go。",
+   "zh": "你可能要为仓促的开头补课，重做一遍，或者多付一次钱。还有些力气花了就收不回来，只能记作学费。",
+   "en": "You may have to make up for a hasty start by doing it over or paying twice. Some of the effort can't be recovered either, and would have to be written off as the price of learning.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "钱和日子都没少",
+   "why": "失业很久、刚错过一份工作的人，会读成「你又没损失什么」。",
+   "zh": "可能是一个本来看好的机会没接住，过后才听说别人接住了。表面上什么都没变，只是那句「早知道」时不时来敲一下，手上的事也做得不专心。",
+   "en": "Perhaps you missed a chance you'd had your eye on, then heard that someone else had caught it. On the surface nothing has changed, but “if only” keeps knocking, and it's hard to give your mind to what's in your hands.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "顺着同类说法多改的一段。"
+  },
+  {
+   "at": "up.gain",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "practiced",
+   "why": "美式写法，全站英文统一英式。",
+   "zh": "往后也许能指着一样东西说，这是自己一点点做出来的：一份收入，一间小铺，一套练熟的手艺。规模可能很小，但有地方可以往上加。",
+   "en": "One day you might point to something and say you made it yourself, bit by bit: an income, a little shop, a practised skill. It might be small, but there would be something to build on.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写，意思没动。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.message",
+   "ok": false,
+   "note": "口吻像现状不像未来，问题在「已经近在手边」说得太死，已在 issues 给改法。"
+  },
+  {
+   "at": "up.origin",
+   "ok": true,
+   "note": "一个讲因为缺一样东西才动手，一个讲当年日子怎么过，分得开。"
+  },
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "已改成用小代价试路，不再说没赶上反而省钱，合适。"
+  },
+  {
+   "at": "rev.present",
+   "ok": true,
+   "note": "对手头紧的人有点沉，但是如实说现状，「暂时」留了余地，没有怪人。"
+  },
+  {
+   "at": "rev.mind",
+   "ok": false,
+   "note": "「当时要是答应了」没写明是机会，容易读到人身上，已在 issues 给改法。"
+  }
+ ]
+}

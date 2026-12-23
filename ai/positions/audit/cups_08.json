@@ -1,0 +1,258 @@
+{
+ "card": "cups_08",
+ "read": 76,
+ "verdict": "画面全部对得上，正逆位方向没有混，阻碍、沟通、希望与恐惧写得好。主要毛病是两个母题过密（正位「样样都好却不够」、逆位「人在这里心在那里」），逆位潜意识和阴影撞意思，另有几段默认用户就要离开。",
+ "issues": [
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "写下离开之后最想多做的那件事",
+   "why": "把「离开」当成已经定下的前提，等于替人决定了要走。单看这张牌的建议、还在犹豫要不要分开或辞职的人会读成「去走吧」。英文 once you've left 同样。",
+   "fix": "去掉「离开之后」，改成写下自己一直想多做的那件事，走不走都能做。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "有一部分你也许已经愿意留给对方，不再计较当初谁出得多",
+   "why": "这个位置问的是共有的东西、亲密和转变，这里只写了散伙时分东西，关系安稳的人读来像在宣告拆伙；逆位 shared「合用的屋子，共同的朋友，一笔没分清的开销」也是分割家当，正逆位撞意思。",
+   "fix": "正位改写共有的部分里哪些已经用不上、可以一起放下，不预设分开；分割的意思只留在逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "确实没有哪里不好",
+   "why": "「样样都齐、没有哪里不好，就是不够」撑了太多段：past（样样齐全却缺了什么）、hidden（不是眼前哪里不好）、conscious（眼前的一切没有错）、bond（该有的都有）、environment（数得出你拥有的每一样）、conflict、mind、origin（没找出哪里有错）、disturbance（应该不止这些）、resources（你并不缺）、daily（全打了勾），共十一段，超过八段。hidden、conscious、conflict、origin 四段连说法都一样。",
+   "fix": "留六七段，其余改写牌义的另外几层：好好收尾、独自上路、一走了之的倾向、寻找本身。origin 和 hidden 先改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "被人认可的滋味你已经尝过",
+   "why": "断言用户有过的经历。刚起步或一直没被看见的人读来对不上，还有点刺。",
+   "fix": "加「也许」，或改写成认可对你的分量在变轻。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "这里该学的、该给的，差不多都已经有了",
+   "why": "「该给的」配「有了」搭配不当，给是给出去，不是有。英文 given and learned 是通的，中文没跟上。",
+   "fix": "改成「该学的学到了，该给的也给出去了」这类说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你的人已经朝外走了几步",
+   "why": "「你的人」容易先读成「你手下的人、你那边的人」。",
+   "fix": "改成「你已经朝外走了几步」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "something can be unbroken and still no longer suit",
+   "why": "suit 后面缺宾语，unbroken 说东西也别扭，读着像直译。",
+   "fix": "改成 something can be perfectly fine and still not be right for you any more 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你的心已经到了门外，人还坐在原来的位子上",
+   "why": "逆位「半走半留、两头惦记」撑了太多段：message、present、future（半走半留）、conscious（两样都保住）、option（停在半路）、cost（人在这里，眼睛望着那里）、gravity（两边力气差不多大）、mind（两边都能说服你）、hopes（走了后悔不走也后悔）、daily（两个窗口）、roots、calling（两条路之间换边）、whole（惦记两处），共十三段。其中 present、cost、future 几乎是同一句话。",
+   "fix": "cost、mind、calling、daily 至少改掉三段，换成走了又回头、责任牵着、害怕面对空处这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "放不下责任是真的，底下也许还压着一点害怕",
+   "why": "和 rev.hidden「真正让你停住的，也许是怕走远以后……于是迟疑都算在了琐事头上」是同一个意思、同一个结构：对外说有事走不开，底下是怕。阴影和潜意识分不开。",
+   "fix": "hidden 保留怕空处跟着走；shadow 换一层不愿承认的，例如其实享受别人的挽留，或拿「考虑中」当挡箭牌，语气放温和。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "从一开始，你可能就没把箱子完全打开",
+   "why": "没打开的行李反复出现：message「包拎起来又放下」、past「东西常常只收了一半」、body「鞋不脱，包不放」、origin「箱子还立在墙角」，persona「先看好门在哪边」也近。",
+   "fix": "origin 留箱子，body、past 换别的具体情形。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那时候你走得快，哪里不对劲就换地方",
+   "why": "过去属于猜测，这里没有余地地断言用户从前的做法，还落在「自己待不住」上，像在挑错。内容又和 up.obstacle「才刚坐下就想着下一处」接近。",
+   "fix": "加「也许」，或写成想走又折回、来回几趟的旧状态。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "Your feeling about home is a bit twisted",
+   "why": "twisted 用来说人对家的感情，在英文里是「扭曲、不正常」的意思，比「有点拧」重得多，容易伤人。中文开头也是断言，没留余地。",
+   "fix": "改成 Your feelings about home may pull both ways；中文加「也许」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "还没有哪条路把它们全占了",
+   "why": "「路」把「条件」占了，主语和动词搭不上，要读两遍。",
+   "fix": "改成「还没有哪条路样样都合」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "只是坐在一起时话越来越少",
+   "why": "把两个人之间的情形写成事实；「纪念日」只适合恋人，朋友、伙伴套不进去。",
+   "fix": "加「可能」「也许」，去掉纪念日。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "对你来说，家像山崖上那几扇亮着的窗，知道它亮着就安心",
+   "why": "断言用户有一个亮着灯等着的家，没有家可回的人读来难受。",
+   "fix": "改成也许想要这样一处地方。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "脚就想往那个方向去",
+   "why": "和 cups_10 正位引力、逆位 advice、environment 都落在脚上（common 第 7 条）。",
+   "fix": "换掉「脚」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这两件事可以放在同一句话里讲",
+   "why": "「两面可以同在」是几张牌共用的收法（common 第 3 条）。",
+   "fix": "换骨架，从别人怎么说你写起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许什么事都没有出",
+   "why": "「扰动」扎堆用「也许」起头（common 第 4 条）。",
+   "fix": "余地挪到句中。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许你刚下了决心",
+   "why": "同上，「扰动」扎堆用「也许」起头。",
+   "fix": "余地挪到句中。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "脚就往回收一点",
+   "why": "同牌几段都写脚（common 第 7 条）。",
+   "fix": "改成把自己的打算往后推。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.support",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "走到半路折回来，手里也没有空着",
+   "why": "没交代过的前提，等于说用户真的半路折返过。",
+   "fix": "改成「就算」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "每次和好都是轻轻揭过",
+   "why": "把两人的来回写成事实。",
+   "fix": "加「也许」「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都不擅长说「到此为止」",
+   "why": "共同基础是猜测，没有余地。",
+   "fix": "加「可能」「多半」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你试过好几样寄托",
+   "why": "断言用户的经历。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

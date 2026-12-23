@@ -1,0 +1,192 @@
+[
+ {
+  "at": "up.past",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "你现在站的位置，也许是一点一点争来的，当时没什么人让着你。哪几回差一点就退了，哪几回是靠嘴硬撑住的，旁人说不上来，你心里大概有数。",
+  "new_zh": "你现在站的位置，也许是一点一点争来的，当时没什么人让着你。哪几回差一点就退了，哪几回是靠嘴硬撑住的，旁人说不上来，你心里大概有数。",
+  "old_en": "The place you stand in now may have been won bit by bit, with nobody making it easy. Which times you nearly backed down, and which times you got through on bravado, others couldn't say, but you probably know.",
+  "new_en": "The place you stand in now may have been won bit by bit, with nobody making it easy. Other people couldn't say which times you nearly backed down and which times you got through on bravado, but you could probably tell them.",
+  "why": "英文倒装得读不顺，意思要读两遍；中文不动"
+ },
+ {
+  "at": "up.support",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你比别人早到一步，地形熟，理由也想过不止一遍。这点先手不大显眼，眼下很顶用，你不必每次都从头证明自己。",
+  "new_zh": "你比别人早到一步，哪块石头稳，哪边晒得到夕阳，都摸熟了，理由也想过不止一遍。这点先手不大显眼，眼下很顶用，你不必每次都从头证明自己。",
+  "old_en": "You got here a step ahead of the others; you know the terrain, and you've thought your reasons through more than once. It's a quiet advantage but a useful one now, and you needn't prove yourself from scratch each time.",
+  "new_en": "You got here a step ahead of the others; you know which stones are steady and which side gets the evening sun, and you've thought your reasons through more than once. It's a quiet advantage, and you needn't prove yourself from scratch each time.",
+  "why": "补岩石和落日"
+ },
+ {
+  "at": "up.hidden",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "你守的也许不只是这件事本身，还有一口气：说出去的话不肯收回。它可能让你多撑了一阵，也可能挡住了那些早就谈得拢的部分。",
+  "new_zh": "你守的也许不只是这件事本身，还有当初说出口的那句话，不太肯收回。它可能一直在给你撑腰，也可能挡住了那些早就谈得拢的部分。",
+  "old_en": "You may be guarding more than the matter itself; there could be some pride in it too, a reluctance to take back what you've said. It may have kept you going, and it may also be hiding points already half agreed.",
+  "new_en": "You may be guarding more than the matter itself; there could be some pride in it too, a reluctance to take back what you once said. It may have stiffened your back, and it may also be hiding points already half agreed.",
+  "why": "重病的人和陪护的人会把「你守的……还有一口气」「让你多撑了一阵」读成临终的那口气"
+ },
+ {
+  "at": "up.self",
+  "kind": "mismatch",
+  "severity": "低",
+  "old_zh": "你把自己看成那个不能退的人，好像后面没有别人顶着。对面认不认输，你也许没那么在意；旁边能多站一个人，让你换一换手，就很好。",
+  "new_zh": "你把自己看成那个不能退的人，好像后面没有别人顶着。对面认不认输，你也许没那么在意；旁边能多站一个人，让你换一换手，就很好。",
+  "old_en": "You see yourself as the one who can't step back, as if nobody were standing behind you. Whether the other side concedes may matter less than you say; one more person beside you, so you could change hands, would do nicely.",
+  "new_en": "You see yourself as the one who can't step back, as if nobody were standing behind you. Whether the other side concedes may not matter to you all that much; one more person beside you, so you could change hands, would do nicely.",
+  "why": "英文 matter less than you say 多出一层「你嘴上不承认」，中文没有"
+ },
+ {
+  "at": "up.other",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "在你眼里，对方很有主见，一谈到某些事就寸步不让。你有时被顶得没话说，过后又觉得，哪天自己被人围着，倒希望旁边站的是这样的人。",
+  "new_zh": "在你眼里，对方很有主见，一谈到某些事就寸步不让。你有点佩服这份硬气，也留意到，轮到你说话的时候，地方有时不太够。",
+  "old_en": "You see someone with firm opinions who won't give an inch on certain subjects. At times you're left with nothing to say, and later you think that if you were ever surrounded, this is the sort of person you'd want next to you.",
+  "new_en": "You see someone with firm opinions who won't give an inch on certain subjects. You rather admire that backbone, and you've noticed too that when it's your turn to speak, there isn't always much room.",
+  "why": "被伴侣压制的人会读成：把你顶得没话说的人，正是你该留在身边的人"
+ },
+ {
+  "at": "up.shadow",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你也许把想帮忙的人也拦在了石头底下。一个人守着虽然累，功劳和委屈都很清楚；人一多，就说不清是谁撑住的了。",
+  "new_zh": "你也许把想帮忙的人也拦在了石头底下。一个人守着虽然累，至少不用开口求谁，也不怕欠下人情；这点好处，你可能不太愿意提。",
+  "old_en": "You may be keeping your helpers at the foot of the rock as well. Holding it alone is tiring, but the credit and the grievance are clearly yours. With more people up there, who held on gets blurry.",
+  "new_en": "You may be keeping your helpers at the foot of the rock as well. Holding it alone is tiring, but at least you needn't ask anyone or worry about owing a favour, and that's a convenience you might not care to mention.",
+  "why": "独自陪护的人会读成「你是为了功劳才一个人扛」"
+ },
+ {
+  "at": "up.gravity",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "有一种不服气在拉着你：凭什么要让。跟它一起使劲的还有责任，你总觉得自己一走，这件事就没人替它说话了。",
+  "new_zh": "有一种不服气在拉着你：凭什么要让。跟它一起使劲的还有责任，你总觉得自己一松口，这件事就没人替它说话了。",
+  "old_en": "A certain defiance is pulling at you: why should you be the one to give way. Responsibility pulls alongside it, because you feel that if you left, nobody would speak up for this.",
+  "new_en": "A certain defiance is pulling at you: why should you be the one to give way. Responsibility pulls alongside it, because you feel that if you gave in, nobody would speak up for this.",
+  "why": "「自己一走 / if you left」会被有轻生念头的人按字面读"
+ },
+ {
+  "at": "up.roots",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "家是你会站出来护着的地方。外面的事都可以商量，关上门以后日子怎么过，你想由住在里面的人说了算，灯也照自己喜欢的亮度开。",
+  "new_zh": "住的地方，你会站出来护着。外面的事都可以商量，属于你的那一块，你想自己说了算：谁能进来，几点安静下来，灯开多亮。",
+  "old_en": "Home is a place you'd stand up for. Things outside are open to discussion, but how life goes once the door is shut should be up to whoever lives there, right down to how bright the lamps are.",
+  "new_en": "The place you live is something you'd stand up for. Things outside are open to discussion, but in the part that's yours you want the say: who comes in, when it goes quiet, how bright the lamps are.",
+  "why": "「关上门以后日子怎么过，由住在里面的人说了算」正是家里有人施暴时外人不管的那套话"
+ },
+ {
+  "at": "up.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "名字一响，来比试的人就多，这个价钱你大体愿意付。你守的是自己那一套做法，哪怕有人说它过时，你也讲得出为什么要这样做。",
+  "new_zh": "名字一响，来比试的人就多，这个价钱你大体愿意付。你守的是自己那一套做法，哪怕旧得像画里那两面旗，边角破了，上面的纹章你照样讲得出来历。",
+  "old_en": "The better known your name, the more people come to test it, and on the whole you're willing to pay that price. You're guarding your own way of working, and even if someone calls it dated, you can explain why you do it so.",
+  "new_en": "The better known your name, the more people come to test it, and on the whole you're willing to pay that price. You're guarding your own way of working, and even if it's as worn as the two torn banners in the card, you can still explain the emblem.",
+  "why": "补牌面的破旗和纹章"
+ },
+ {
+  "at": "rev.conscious",
+  "kind": "repeat",
+  "severity": "低",
+  "old_zh": "你直说自己累了，不想再一遍遍解释。眼下你盘算的是怎么退一步又不全丢掉，能把最要紧的那一小块留住就行。",
+  "new_zh": "你直说自己累了，也不怕别人听见。眼下你盘算的是怎么退一步又不全丢掉，能把最要紧的那一小块留住就行。",
+  "old_en": "You say openly that you're tired of explaining. What you're working out now is how to step back without losing everything, and keeping the small part that matters most would be enough.",
+  "new_en": "You say openly that you're tired, and you don't mind who hears it. What you're working out now is how to step back without losing everything, and keeping the small part that matters most would be enough.",
+  "why": "「解释」在逆位 conscious、self、communication、joy 出现四次"
+ },
+ {
+  "at": "rev.gain",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "你也许能学会让出一些地方，而且让得不难堪。手空出来以后，那些一直被防守挤到边上的事，说不定就有了位置。",
+  "new_zh": "你也许能学会挑着让，让哪一块、让到哪里，由你自己定。手空出来以后，那些一直被防守挤到边上的事，说不定就有了位置。",
+  "old_en": "You might learn to give up some ground without feeling humiliated. With your hands free, the things that defending has always pushed to the edges could finally have some room.",
+  "new_en": "You might learn to choose what you yield, deciding for yourself which piece and how far. With your hands free, the things that defending has always pushed to the edges could finally have some room.",
+  "why": "一直在让步的受伤害者会读成「学会让得体面些」"
+ },
+ {
+  "at": "rev.persona",
+  "kind": "harm",
+  "severity": "高",
+  "old_zh": "在人前你还摆着站稳的样子，语气也硬。只是开头几句说得比从前快，像在赶着把事情交代完，好早点从台上下来。",
+  "new_zh": "在人前你还摆着站稳的样子，语气也硬。只是开头几句说得比从前快，像背一段早就背熟的词，心思已经有点跟不上了。",
+  "old_en": "In front of people you still look planted, and your tone is still firm. But your opening lines come faster than they used to, as if you were hurrying through them to get off the stage.",
+  "new_en": "In front of people you still look planted, and your tone is still firm. But your opening lines come faster than they used to, like a passage learned by heart, with your thoughts trailing a little behind.",
+  "why": "「赶着把事情交代完，好早点从台上下来」会被有轻生念头的人读成交代后事、早点离场"
+ },
+ {
+  "at": "rev.shadow",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "有几次让步，可能是因为怕被讨厌，跟大度没多大关系。说起来的时候，你把它们都归到「懒得计较」那一栏里去了。",
+  "new_zh": "有几次让步，可能是因为怕场面难看，也怕被讨厌。说起来的时候，你把它们都归到「懒得计较」那一栏里，没提当时心里其实发紧。",
+  "old_en": "Some of your concessions may have come from fear of being disliked and had little to do with generosity. When they come up, you file them all under “couldn't be bothered to argue.”",
+  "new_en": "Some of your concessions may have come from fear of a scene, or of being disliked. When they come up, you file them all under “couldn't be bothered to argue” and leave out how tense you felt at the time.",
+  "why": "因为害怕才让步的人，被说成「跟大度没多大关系」，像在揭短"
+ },
+ {
+  "at": "rev.disturbance",
+  "kind": "harm",
+  "severity": "中",
+  "old_zh": "一向支持你的人，这回也许没有作声。谁也没反对什么，只是静了一下，「这件事不守了会怎样」，这个念头可能就从那时起留了下来。",
+  "new_zh": "一向支持你的人，这回也许没有作声。谁也没反对什么，只是静了一下，你可能就从那时起，把自己的理由又从头想了一遍。",
+  "old_en": "Someone who normally backs you may have stayed silent this time. Nobody objected; there was only a pause, and the thought of what would happen if you stopped defending this one thing might have stayed with you since.",
+  "new_en": "Someone who normally backs you may have stayed silent this time. Nobody objected; there was only a pause, and since then you may have been going back over your own reasons from the start.",
+  "why": "「不守了会怎样，这个念头留了下来」离轻生的念头太近"
+ },
+ {
+  "at": "rev.resources",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你的时间和钱被零零碎碎地要走，每次都不多，加起来是一大块。真正看重的那样东西，好像总是最后才轮到。",
+  "new_zh": "你的时间和钱被零零碎碎地要走，像细藤一圈一圈绕上来，每次都不多，加起来是一大块。真正看重的那样东西，好像总是最后才轮到。",
+  "old_en": "Your time and money get asked for in small pieces, never much at once, though they add up to a good deal. The thing you truly value always seems to come last in line.",
+  "new_en": "Your time and money get asked for in small pieces, like a thin vine winding on one turn at a time, never much at once, though they add up to a good deal. The thing you truly value always seems to come last in line.",
+  "why": "补缠在杖上的藤"
+ },
+ {
+  "at": "rev.horizons",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "你坚信的一些道理开始松动，这让人不安，也腾出了地方。可以把它当成一次远行，找个没到过的地方听听，那里的人怎么说同一件事。",
+  "new_zh": "你坚信的一些道理开始松动，这让人不安，也腾出了地方。远处的城堡望着是一个样，走到跟前是另一个样；可以去听听，别处的人怎么说同一件事。",
+  "old_en": "Some of the ideas you were sure of are working loose, which is unsettling and also makes room. You could treat it as a trip: go somewhere you haven't been and hear how people there talk about the same thing.",
+  "new_en": "Some of the ideas you were sure of are working loose, which is unsettling and also makes room. A castle looks one way from far off and another up close; you could go and hear how people elsewhere talk about the same thing.",
+  "why": "补远处的城堡"
+ },
+ {
+  "at": "rev.calling",
+  "kind": "flavour",
+  "severity": "低",
+  "old_zh": "想做的事还在那里，劲头却不太跟得上，你偶尔会怀疑当初要争的是不是这个位置。名声可以先搁着，你更想弄明白自己还愿意为哪部分辛苦。",
+  "new_zh": "想做的事还在，像杖头那一簇绿叶，劲头却不太跟得上，你偶尔会怀疑当初要争的是不是这个位置。名声可以先搁着，你更想弄明白自己还愿意为哪部分辛苦。",
+  "old_en": "What you wanted to do is still there but the drive is lagging, and now and then you wonder if this was the place you meant to fight for. Reputation can wait; you'd rather know which part you're still willing to work hard at.",
+  "new_en": "What you wanted to do is still there, like the tuft of green at the top of the staff, but the drive is lagging, and you sometimes wonder if this was the place you meant to fight for. Reputation can wait; you'd rather know which part still deserves your hard work.",
+  "why": "补杖头的绿叶"
+ },
+ {
+  "at": "rev.community",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "撑得久了，你也许开始怀疑，当初那个共同的愿望，只剩自己还当真。可以问问同路的人现在怎么想，他们不出声，未必是已经走了。",
+  "new_zh": "撑得久了，你也许开始怀疑，当初那个共同的愿望，只剩自己还当真。可以问问同路的人现在怎么想，他们不出声，未必是不在意了。",
+  "old_en": "After holding out so long, you may begin to suspect that you're the only one who still takes the shared wish seriously. Ask the others where they stand now; silence doesn't have to mean they've left.",
+  "new_en": "After holding out so long, you may begin to suspect that you're the only one who still takes the shared wish seriously. Ask the others where they stand now; silence doesn't have to mean they've stopped caring.",
+  "why": "刚丧亲的人会把「已经走了 / they've left」按字面读"
+ },
+ {
+  "at": "rev.shared",
+  "kind": "harm",
+  "severity": "低",
+  "old_zh": "跟人共用一样东西，你近来常说「都行」，说多了，里面就没有你的份了。要真正亲近，也得让人听见你说「不行」。",
+  "new_zh": "跟人共用一样东西，你近来常说「都行」，说多了，哪一份是你的就看不清了。真正的亲近，也容得下你说一句「不行」。",
+  "old_en": "When something is shared, you've taken to saying “either is fine,” and after enough of that there's nothing of you left in it. Real closeness includes letting the other person hear you say no.",
+  "new_en": "When something is shared, you've taken to saying “either is fine,” and after enough of that it's hard to see which part is yours. Real closeness has room for you to say no.",
+  "why": "「得让人听见你说不行」把责任压在不敢说不的人身上；英文 nothing of you left 也偏重"
+ }
+]

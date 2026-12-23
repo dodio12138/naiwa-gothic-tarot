@@ -1,0 +1,115 @@
+{
+ "card": "wands_12",
+ "issues": [
+  {
+   "at": "up.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "吵得快，和好也快。这样的日子很过瘾",
+   "why": "在伤害和道歉之间来回的人，会读成这种反复是感情好、是刺激。换掉吵架这一条，也和 conflict 分得更开。",
+   "zh": "火花一直很足，你们说见面就见面，想到什么当天就去做。这样的日子很过瘾，只是一到平平淡淡的时候，好像就有点不知道干什么。",
+   "en": "There's plenty of spark between you: you meet on a whim and do things the day you think of them. It's exhilarating, though when things turn plain and quiet, it seems harder to know what to do together.",
+   "resolution": "fixed",
+   "note": "成立。改稿的「一直很足」替关系下了判断，改成「来得很快」。"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "两个都是急脾气",
+   "why": "被伴侣或家人凶的人，会读成两边各打五十大板、争的不过是小事。不判定两个人的脾气，也不说得太轻。",
+   "zh": "急起来的时候，话赶着话，很难有人先停一停。等气头过去再看，有时争的只是谁先谁后，有时是真有一件事没说开，这两样值得分清楚。",
+   "en": "When things heat up, one remark chases another and it's hard for anyone to pause first. Once it cools, sometimes it was only about who leads, and sometimes there's a real matter nobody has talked through. It's worth telling the two apart.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "钱到你手里可能跑得快，看中了就容易出手",
+   "why": "欠债、手头紧的人，会读成钱不够是你乱花的。改成有余地时的习惯。",
+   "zh": "为一次痛快的体验，你可能很舍得，看中了就想马上去。手头若有余地，给自己留一点备用的，下回想走的时候才走得成。",
+   "en": "You may spend gladly when there's an adventure in it, and once you see one you want to go at once. If there's anything to spare, keep a little in reserve, so that next time you want to leave, you can.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一时兴起的时候，东西买得快，人情也欠得快，等冷静下来才看见账单",
+   "why": "欠债的人（看病、失业欠下的居多）会读成「是你一时兴起花出来的」，而且中英文都没留余地。",
+   "zh": "人一急，东西就容易买得快，人情也容易欠得快，账单要等静下来才看得清。先弄清哪些是你真用得上的，别的可以放一放。",
+   "en": "In a hurry it's easy to buy fast and run up favours fast, and the bill may only come clear once things are calm. Work out which things you truly use; the others can wait.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "你自己倒是痛快了",
+   "why": "刚被迫离职或刚离开一段关系的人，会读成「你图痛快，丢下了别人」；被人丢下的那一方也对不上。改成不指定是谁。",
+   "zh": "可能是一句气头上的「不干了」，或者一个没跟人说的急转弯。说的人也许痛快了一下，听的人还停在上一个路口，不知道该不该跟。",
+   "en": "It may have been an angry “I'm out,” or a sharp turn nobody was told about. Whoever made it might have felt better for a moment, while the rest were still standing at the last crossroads, unsure whether to follow.",
+   "resolution": "fixed",
+   "note": "成立，改稿照用。"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "热情两边都不缺，就是都不太习惯回头看一眼",
+   "why": "被撂狠话、被晾在原地的人，会读成「感情还在，两边都有份」。去掉对感情的判断和各打五十大板。",
+   "zh": "你们处得有点冲，想到就说，说完就走，留下的人还在原地想那句话是什么意思。走开之前先回头看一眼，也许就能少一次这样的猜。",
+   "en": "Things are rather headlong between you: something is thought, said, and off someone goes, while whoever is left stands there wondering what was meant. A look back before leaving might save one round of that guessing.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "清单外，同类说法一并改。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "rev.hidden",
+   "ok": true,
+   "note": "「可能」「也许你自己都没察觉」留了余地，不算指责。"
+  },
+  {
+   "at": "rev.shadow",
+   "ok": true,
+   "note": "写成难为情，语气温和，可以。"
+  },
+  {
+   "at": "rev.body",
+   "ok": true,
+   "note": "「没松开油门」加慢下来的小事，没有病症意味。"
+  },
+  {
+   "at": "rev.roots",
+   "ok": true,
+   "note": "说的是用户自己带回家的火气，没有替伤人的家人开脱。"
+  },
+  {
+   "at": "up.cost",
+   "ok": true,
+   "note": "体力花光、慢慢陪着的人看不见了，和别的牌不重。"
+  },
+  {
+   "at": "rev.community",
+   "ok": true,
+   "note": "没有断言，结尾的建议很轻。"
+  },
+  {
+   "at": "up.resources",
+   "ok": false,
+   "note": "和 swords_12 角度不同，但会被手头紧的人读成怪自己乱花，见 issues（低）。"
+  }
+ ]
+}

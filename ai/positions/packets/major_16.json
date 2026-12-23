@@ -1,0 +1,88 @@
+{
+ "id": "major_16",
+ "name": {
+  "zh": "高塔",
+  "en": "THE TOWER"
+ },
+ "keywords": {
+  "zh": [
+   "崩塌",
+   "惊醒",
+   "突变"
+  ],
+  "en": [
+   "Collapse",
+   "Awakening",
+   "Upheaval"
+  ]
+ },
+ "upright": {
+  "zh": "虚假的确定正在崩塌。突如其来的变化，是让真相显露的闪电。",
+  "en": "False certainty is crumbling. Sudden change is the lightning that reveals the truth."
+ },
+ "reversed": {
+  "zh": "在逃避必然的改变，或余震未平。早点面对，损失更小。",
+  "en": "Avoiding an inevitable change, or aftershocks still rumbling. Face it sooner and lose less."
+ },
+ "advice": {
+  "upright": {
+   "zh": "塌掉的，本来就站不稳。",
+   "en": "What fell was never standing firmly."
+  },
+  "reversed": {
+   "zh": "别等闪电，自己先拆掉危楼。",
+   "en": "Don't wait for lightning — take down the unsafe parts yourself."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "突然的变故或真相揭开，可能让人措手不及。但虚假的东西倒了，才有空间重建。",
+   "work": "计划被打乱、结构重组、意外状况。先保证自己安全，再看废墟里留下了什么。"
+  },
+  "reversed": {
+   "love": "明知有问题却一直回避，裂缝在慢慢变大。早点面对，损失更小。",
+   "work": "危机暂时避开，或者余波还没平息。趁现在加固地基。"
+  }
+ },
+ "picture": {
+  "zh": "暴风雨夜，闪电劈中山顶的哥特高塔，塔顶起火，一顶金冠被掀上半空，石块四散；两缕发光的幽灵状光影坠落。奶蛙站在左前方爬满红藤的石阶上看着这一切。",
+  "en": "On a stormy night, lightning strikes a gothic tower on a hilltop; fire bursts from the top, a gold crown is flung into the air and stones scatter, while two glowing ghostly wisps fall. Naiwa stands on red-vined stone steps at front left, watching."
+ },
+ "symbols_zh": [
+  "一道橙色闪电劈中塔顶",
+  "山顶的哥特高塔，塔顶和窗户里燃着火",
+  "一顶金冠被掀飞到半空",
+  "石块和火星四处飞散",
+  "两缕发光的幽灵状光影向下坠落",
+  "奶蛙站在前景石阶上，表情平静",
+  "爬满红色藤叶的残破拱门",
+  "黑灰色风暴云，边缘透出橙光",
+  "雾中的古拱桥和岩山"
+ ],
+ "light": {
+  "zh": [
+   "解构",
+   "解放"
+  ],
+  "en": [
+   "Deconstruction",
+   "Liberation"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "混乱",
+   "失控"
+  ],
+  "en": [
+   "Chaos",
+   "Loss of control"
+  ]
+ },
+ "states": {
+  "lack": "明知结构早已不合用，仍一再修补维持，裂缝被遮住，却没有被正视。",
+  "balance": "承认地基有误，让不再真实的东西倒下，在空出的地面上重新看清。",
+  "excess": "把所有东西一起推倒，破坏停不下来，连还能用的支撑也被拆掉。",
+  "blocked": "冲击已经到来，却无处释放，旧结构摇摇欲坠又迟迟不倒。"
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "card": "cups_02",
+ "read": 76,
+ "verdict": "画面全部对得上，句子大多顺而具体，没有越界的预测。主要问题是取材窄：正位十来段都在说「平等、公道」，逆位集中在「谁给得多」「等回音」「没人先开口」；有几对该分开的角色说成了同一件事。",
+ "issues": [
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "不要谁照顾谁，也不要谁仰望谁",
+   "why": "「平等」这一层撑了十段以上：message「对等地来往」、past「被平等相待」、support「平起平坐」、conscious、other「站在同一高度」、persona「肯平视别人」、origin「对等的信任」、roots「和你平等说话」，再加 factor、resources、common 的「公道／公平」。超过八段的上限，连着读像同一句话换说法。",
+   "fix": "留 conscious、other、factor 等五六段；message、past、support、origin、roots 改写牌义里另外几层：互相吸引、旧误会和解、合拍的搭档、互信。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "摩擦多半出在太客气",
+   "why": "和 up.obstacle「有不同意见就先咽回去……从没练习过怎么意见不合」是同一个卡点：为了和气不说真话。rev.common「碰到难谈的事就换个话题，气氛保住了」又说了一遍，正逆位也因此分不开。",
+   "fix": "obstacle 保留咽下意见；conflict 换成正位自己的摩擦，例如一个想更近、一个想留点自己的空间。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.self",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "会让你怀疑自己的分量",
+   "why": "rev.self 开头就是「你有些拿不准自己的分量」，正逆位同一角色落在同一件事上；这半句属于失衡的牌义，放在正位偏了。",
+   "fix": "正位只写需要有来有往、有人接话，删掉怀疑分量这一层，留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "你可以找人平起平坐地商量",
+   "why": "助力问的是手边已有、可以借用的力量，这里写成了一条做法，挪到建议也通；up.advice 也是去找一个人说话。",
+   "fix": "改写成已经在的东西，例如信得过的来往、有人肯听你说半截话。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "从第一天起，它就是商量着来的",
+   "why": "起源、根基也用在一个人的事情上，这里没有余地地断定有人提议、有人点头、一直商量着来，等于替用户编了经过。",
+   "fix": "加「也许」，把两个人商量的情节放松成一份信任或一次投契。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shared",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "两个人都敢把杯子递出去，也都留着自己的那一只",
+   "why": "每人只有一只杯子，递出去又留着，字面上打架，要读第二遍才明白是把杯子伸向对方。",
+   "fix": "把「递出去」改成「伸向对方」一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "the closeness you want happens to lead straight past them",
+   "why": "lead past 是从旁边绕过去，中文说的是必须从那里经过；而且通向亲近的是路，不是亲近本身在带路。",
+   "fix": "改成 the way to the closeness you want runs right through them 这类意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.mind",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Reckoning with two people's difficulties is tiring, and more thorough",
+   "why": "reckon with 是应付、正视，中文是把两个人的难处一起算进去；tiring and more thorough 并列也不自然。",
+   "fix": "改成 taking both people's difficulties into account，再说费神但周全。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "已经付出了这么多，你想等到一个相称的回应",
+   "why": "「谁给得多」撑了约十段：hidden「给出去的太多」、conscious「多出来的那份力气」、bond「一个给得多，一个接得少」、factor「让步」、conflict「谁付出得多」、shadow「自己给得比较多」、gravity、resources「谁垫得多」、calling「功劳和出力有些对不上」，origin 的一头急一头犹豫也接近。",
+   "fix": "留 bond、conflict、resources、gravity 等五六段，其余用牌义里没碰过的一层：有心意却被距离、身份或时机隔开，以及合作里意见难统一。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.body",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "等一条回复的时候，你整个人都跟着悬着",
+   "why": "「等回音」和回消息的例子反复：message「总是你先发消息……等你回」、past「躲着不答」、hidden「回得晚了些，答得短了些」、cost「没有回音的话」、conflict「谁忘了回」、communication「隔着屏幕」、body、mind「反复读同几句话」、disturbance「没得到回应的示好」、gravity「等到一个相称的回应」。",
+   "fix": "留 body、communication、message 三四段，其余换成当面的相处、共事、约定。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "碰到难谈的事就换个话题",
+   "why": "「没人把话说开」也过多：present「要紧的部分被绕了过去」、future「一直没人开口」、obstacle「等对方先开口」、bond「还没有人提起」、hopes「宁可不问」、common、shadow「不明说」、origin「当时谁也没提」、resources「谁一直没提」、roots「没摊开说」。",
+   "fix": "obstacle、future、hopes 保留，其余各找一件别的事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "不高兴时也不明说，只把话讲得淡一些",
+   "why": "和 rev.hidden「回得晚了些，答得短了些。可能是觉得给出去的太多」是同一件事：觉得自己给得多，于是悄悄冷下来。阴影和潜意识该分开。",
+   "fix": "hidden 留后退半步；shadow 改写牌的另一面，例如暗自猜疑，或想让对方也尝尝等的滋味。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "一头更急，一头更犹豫，当时谁也没提",
+   "why": "断定了起头时两个人各是什么心思，没有余地；又是全库逆位起源的老骨架（开头有件事没说开，后来一直没补），见 common_cups_02.md。",
+   "fix": "加余地，换一种开头，例如距离或时机一开始就不凑巧。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "名字也常排在后面",
+   "why": "直接断定用户在合作里功劳被压、名字靠后，是编出来的经历，没有任何余地词。",
+   "fix": "改成「也许」的口气，或只写在意自己的那份能不能被看见。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "有传话的，有站队的，各有各的说法",
+   "why": "整段没有余地，断定身边有人传话站队；而且传话、闲话是圣杯三逆位的牌义，cups_03 rev.bond「有人传话，有人出主意」几乎同句。",
+   "fix": "写圣杯二自己的外部阻隔：距离、身份、各自的日程把两边隔开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是一次没得到回应的示好，也许是一句传走了样的话",
+   "why": "说明里点名要避开的「也许是……也许是……」句式；后一句「忽然不灵了」又当成事实写。",
+   "fix": "只写一件事，换个句式。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "安稳可以从一件小事的分工谈起，比如这周谁做饭",
+   "why": "和 up.roots「碗谁洗、灯谁关都可以商量」用的是同一个家务商量，正逆位像同一段。",
+   "fix": "逆位换别的例子，或只写回到家还没松下来的那种感觉。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "再谈往前让几步",
+   "why": "让步是退，「往前让」搭配不当，看不出是进还是退；英文写的是 how far to give way，只有退让。",
+   "fix": "改成「再谈让几步」或「再谈往前走几步」，二选一。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "你反复读同几句话",
+   "why": "「同几句话」不通，应是「同样几句话」或「那几句话」。",
+   "fix": "改顺即可。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "en",
+   "type": "english",
+   "severity": "中",
+   "quote": "reluctance to let it go unanswered",
+   "why": "it 没有所指，前面没出现过要被回应的东西，单看这句不知道在说什么；中文是不甘心。",
+   "fix": "点明是不愿让自己付出的那些没有回应。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "Something may once have run hot on one side",
+   "why": "Something 太空，中文是「某段来往」，后面的 all chasing or all dodging 也就没了主体。",
+   "fix": "换成 Some connection 或 An exchange with someone。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "忽然要多摆一副碗筷",
+   "why": "刚失去伴侣或亲人的人读到「多摆一副碗筷」会刺痛，也把独居写成了事实。",
+   "fix": "扰动改成一句真心话说出口，客气的距离维持不住。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你要让出一些说走就走的自由",
+   "why": "没有余地，像已经定了的代价。",
+   "fix": "加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "这份省心你也许还没留意到",
+   "why": "全库 present 第二句的老骨架。",
+   "fix": "改成说完现状就停。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "只是没提过",
+   "why": "「你没跟人说过」加安抚的老骨架；「忘了原来想说哪一句」又和 up.obstacle 咽下意见是一件事。",
+   "fix": "改写牌的另一面：一头热。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "会为别人让出位置的你，和想守住自己位置的你",
+   "why": "说明点名要避开的「X 的你和 Y 的你」。",
+   "fix": "保留画面，换掉骨架。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意天平往哪边歪了",
+   "why": "message 开头多是「留意」。",
+   "fix": "换开头。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "近来它落了空",
+   "why": "把猜测写成事实。",
+   "fix": "加「可能」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "major_11",
+ "name": {
+  "zh": "正义",
+  "en": "JUSTICE"
+ },
+ "keywords": {
+  "zh": [
+   "平衡",
+   "因果",
+   "公正"
+  ],
+  "en": [
+   "Balance",
+   "Cause & effect",
+   "Fairness"
+  ]
+ },
+ "upright": {
+  "zh": "因果自有衡量。诚实面对事实，做出公正的决定。",
+  "en": "Cause and effect keep their own accounts. Face the facts honestly and decide fairly."
+ },
+ "reversed": {
+  "zh": "不公、逃避责任或偏见。天平倾斜了，需要校正。",
+  "en": "Injustice, dodging responsibility or bias. The scales are tipped and need correcting."
+ },
+ "advice": {
+  "upright": {
+   "zh": "先诚实面对事实，再做决定。",
+   "en": "Face the facts honestly, then decide."
+  },
+  "reversed": {
+   "zh": "天平歪了，先找到是哪一边重。",
+   "en": "The scales are tipping — find which side is heavier."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "平等、坦诚、互相尊重。该说清的事情摊开说，关系会更踏实。",
+   "work": "合同、法律、考核类的事情结果公正。按规则来，你的付出会被看见。"
+  },
+  "reversed": {
+   "love": "付出不对等，或者有人没有说实话。别为了和平委屈自己。",
+   "work": "不公平的待遇、拖延的纠纷，或者你在逃避该负的责任。"
+  }
+ },
+ "picture": {
+  "zh": "深红丝绒帷幕与两根石柱之间，奶蛙披深红斗篷端坐在哥特石座上，一手竖举长剑、一手提天平，身后有金色放射光环；两侧柱上立着蒙眼的女神雕像。",
+  "en": "Between crimson velvet curtains and two stone pillars, Naiwa in a crimson cape sits on a gothic stone throne holding an upright sword and a pair of scales, a golden radiant halo behind; blindfolded goddess statues stand on the pillars."
+ },
+ "symbols_zh": [
+  "一手竖直高举一把双刃长剑",
+  "另一手提着一架金色天平，两盘平衡",
+  "两侧各一根深色石柱",
+  "身后挂着厚重的深红丝绒帷幕",
+  "头后一圈金色放射光环",
+  "柱上立着手持月桂枝、双眼被布条遮住的女神雕像",
+  "带尖拱的哥特石座，立在台阶上，基座刻月桂环绕的八芒星",
+  "两侧点着蜡烛的金色烛台",
+  "帷幕开口处可见满月和废墟"
+ ],
+ "light": {
+  "zh": [
+   "公正",
+   "责任"
+  ],
+  "en": [
+   "Fairness",
+   "Responsibility"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "苛刻",
+   "僵化"
+  ],
+  "en": [
+   "Harshness",
+   "Rigidity"
+  ]
+ },
+ "states": {
+  "lack": "需要判断的事迟迟不下结论，标准随场合摇摆，该由谁负责也说不清。",
+  "balance": "先看清事实再衡量，规则对人对己一致，做出判断后承担它带来的后果。",
+  "excess": "每件事都要算清对错，规则压过了情境，衡量变成审判，不留余地。",
+  "blocked": "是非看得清楚，却缺少说话的位置或可依的规则，判断无处落地。"
+ }
+}

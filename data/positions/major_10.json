@@ -1,0 +1,311 @@
+{
+ "card": "major_10",
+ "up": {
+  "message": {
+   "zh": "看看最近有哪些「刚好」：刚好空出来的位置，刚好碰上的人，刚好取消的安排。单看都是小事，放在一起，像是风向在变。",
+   "en": "Look at the small coincidences lately: a place that happened to open up, someone you happened to run into, a plan that happened to fall through. Each is minor, but side by side they suggest the wind is shifting."
+  },
+  "past": {
+   "zh": "那时候变化来得又密又快，许多事没等你准备就换了样。你只顾得上接，来不及想，哪几样是自己选的，哪几样是正好赶上的，到现在也许还没完全分清。",
+   "en": "Changes came thick and fast back then, and many things altered before you were ready. You could only catch them, with no time to think, and you may still not have sorted out which you chose and which simply happened along."
+  },
+  "present": {
+   "zh": "局面正在换挡，原来推不动的事松了口，原来稳当的事反倒有了变数。日程一改再改，今天定的明天未必作数，你正边走边挪自己的位置。",
+   "en": "Things are changing gear: what wouldn't budge has loosened, and what seemed settled is less certain. Plans get redrawn, today's may not stand tomorrow, and you're adjusting your footing as you go."
+  },
+  "future": {
+   "zh": "事情可能会慢慢转到一个和现在不太一样的位置，也许轻松些，也许只是换了题目。转到哪里不全由你，到时站在哪儿，多少可以选。",
+   "en": "Things may gradually turn towards somewhere different from here, perhaps easier, perhaps just a new set of questions. Where they turn isn't all up to you, but where you stand could be, at least in part."
+  },
+  "obstacle": {
+   "zh": "顺风顺水的时候，你容易把运气当成本事，该打的底子就省了。机会一个接一个地追，手上这件反而没做完。",
+   "en": "When things go your way, you're apt to mistake luck for skill and skip the groundwork. You chase one opening after another, and the thing already in your hands stays unfinished."
+  },
+  "advice": {
+   "zh": "从最近冒出来的机会里挑一个，这周内先试一小步，比如约一次见面，或者要一份资料。不用等到想清楚后面十步才动。",
+   "en": "Pick one of the openings that have come up lately and take a small step this week, such as arranging a meeting or asking for the details. You don't need the next ten steps worked out before you move."
+  },
+  "support": {
+   "zh": "局面在动，原来卡死的几处也跟着松了。从前谈不下来的条件，排不上的位置，这时候再去问一次，也许就有缝可钻。",
+   "en": "Things are in motion, and a few places that were jammed have loosened along with them. Terms you couldn't get, a spot you couldn't reach: asked about again now, there may be a gap to slip through."
+  },
+  "hidden": {
+   "zh": "最近若有人伸手帮了你一把，也许不全是碰巧，可能是你从前顺手帮过的忙，绕了一圈又转回来。至于不好的那些，不必也这样往自己身上找来由。",
+   "en": "If someone has lent you a hand lately, it may not be pure chance; a favour you once did without thinking could have come back round. As for the bad things, there's no need to trace those to yourself in the same way."
+  },
+  "conscious": {
+   "zh": "你知道时机到了就不该再拖，也正盯着那个可以动手的空当。你想要的是一次改变，哪怕眼下还说不准它会变成什么样。",
+   "en": "You know that when the moment comes you shouldn't stall, and you're watching for the gap where you can act. Change is what you want, even if you can't yet say what it would turn into."
+  },
+  "self": {
+   "zh": "你把自己看成能随时调头的人，碰上变动不大会慌，倒是一成不变让你发闷。约定里留一点可以改的地方，你反而待得长久。",
+   "en": "You see yourself as someone who can change course at any time; it's sameness that stifles you, more than change. Leave a little of the arrangement open to revision, and you're the more likely to stay."
+  },
+  "other": {
+   "zh": "这个人在你眼里总在变动中，前几天有个打算，过几天又有新消息。你觉得相处起来不会闷，只是不太敢把约定订得太远。",
+   "en": "This person seems to you always in motion, with one plan one week and fresh news the next. You feel you'd never be bored together, though you hesitate to arrange anything too far ahead."
+  },
+  "bond": {
+   "zh": "你们正走到一个转弯的地方，相处的节奏、见面的理由都在换。这段缘分有几分碰巧，往后要靠两个人一次次愿意，才接得下去。",
+   "en": "The two of you have come to a bend, and both the rhythm between you and your reasons for meeting are changing. Chance had a part in bringing you together; carrying on depends on both of you choosing it again and again."
+  },
+  "environment": {
+   "zh": "你所在的圈子正在洗牌，有人离开，有人加入，原来的规矩松动了。风不是你吹起来的，不过站的位置稍微挪一挪，就能借上一点力。",
+   "en": "The circle you're in is being reshuffled: some leave, others join, and old rules are loosening. You didn't raise this wind, but shift your footing a little and you can borrow some of its push."
+  },
+  "hopes": {
+   "zh": "越是觉得好运来了，你越不敢大声说，生怕一说就停。心里盼的是轮子转起来，怕的也是它转起来以后不听谁的。",
+   "en": "The luckier you feel, the less you dare say it aloud, in case saying it makes it stop. You want the wheel to turn, and what scares you is that once it's turning it answers to no one."
+  },
+  "option": {
+   "zh": "今天的安排，到明天可能已经换了一版。受得住不确定，或许会觉得活络；想要安稳的时候，难免有点晕，像站在一只转个不停的轮盘边上。",
+   "en": "Today's arrangements might be replaced by a new version tomorrow. If you can take uncertainty, it may feel lively; when you want things steady, it could make you dizzy, like standing beside a wheel that won't stop."
+  },
+  "factor": {
+   "zh": "时机也是一项条件。有些好处只在这阵子有，过后就变了；有些过半年再看仍是一样。哪些属于前者，哪些属于后者，分量差很多。",
+   "en": "Timing is one of the conditions. Some advantages exist only for now and change later, while others would look the same in six months. Which ones fall into which group makes a great difference."
+  },
+  "gain": {
+   "zh": "转盘挪一格，坐在旁边的人可能就换了一批，聊的事你从前也没听过。就算结果跟预想的不同，见过一回局面怎么转，心里也许就沉得住气。",
+   "en": "One notch of the wheel, and you could be sitting beside different people, talking of things you'd never heard about. Even if it turns out differently from what you pictured, having seen how a situation turns might leave you steadier."
+  },
+  "cost": {
+   "zh": "你得交出一部分掌控感。日程可能会被打乱，说好的事也许要重谈，刚适应了又变。喜欢把事情提前排妥的那个你，可能会比较辛苦。",
+   "en": "You give up some sense of control. Schedules may get upset, agreements may have to be reopened, and things could change again just as you've adjusted. The part of you that likes everything arranged in advance might have a hard time."
+  },
+  "common": {
+   "zh": "你们好像都不爱把事情定死，说好的计划留着几分余地，临时改了也能接着往下走。在你看来，这种边走边商量的习惯，是你们合得来的地方。",
+   "en": "Neither of you seems to like fixing things too firmly; plans keep some slack, and a late change doesn't stop you. As you see it, this habit of working things out along the way is where the two of you fit."
+  },
+  "conflict": {
+   "zh": "事情顺了算谁的功劳，不顺又算谁的主意，这类话最容易惹恼你们。其实风向说变就变，本来就不归哪一个人管。",
+   "en": "Who gets the credit when things go well, and whose idea it was when they don't: that's the talk that most easily annoys you both. The wind changes when it likes, and neither of you was ever in charge of it."
+  },
+  "communication": {
+   "zh": "把话说成「目前是这样」，比说成「以后都这样」合适。对方上个月的答复，也可能已经过期了，值得再问一遍。",
+   "en": "“This is how it stands for now” serves you better than “this is how it will always be.” Last month's answer from someone else may also be out of date, and it's worth asking again."
+  },
+  "body": {
+   "zh": "你的作息跟着事情跑，忙起来一阵猛，闲下来又收不住。精神也像潮水，涨落都有自己的时辰，低的那几个钟头做不成什么，过后多半又涨回来。",
+   "en": "Your hours follow events, all rush when it's busy and hard to rein in when it's slack. Your alertness is tidal too, with its own times for rising and falling; little gets done at low water, and then it usually comes back in."
+  },
+  "mind": {
+   "zh": "一个消息进来，你脑子里马上推出好几种走向。能想到各种可能是你的长处，只是推到第五步时，前提往往已经换了。",
+   "en": "One piece of news comes in and your mind lays out several ways it could go. Seeing the possibilities is a strength of yours, but by the time you reach step five the premise has often changed."
+  },
+  "spirit": {
+   "zh": "想到四季会轮换、潮水有涨落，你的心里会宽一些。季节从不催人，你在哪一季里多待一阵，也不算落在后头。",
+   "en": "Thinking of seasons that rotate and tides that rise and fall makes more room in you. Seasons never hurry anyone, and staying longer in one of them doesn't mean you've fallen behind."
+  },
+  "persona": {
+   "zh": "你的名片大概印不完，刚做熟这样，又碰上那样。别人问起你是干什么的，你总要先想一想，最近转到了哪一格。",
+   "en": "You'd never finish printing your business cards, because no sooner have you learned one thing than you bump into another. Asked what you do, you have to think where the wheel has stopped lately."
+  },
+  "shadow": {
+   "zh": "机会没来，你就说时候未到；来了没接住，又说没这个命。两句话轮着用，也许是因为这样一来，就轮不到你自己拿主意了。",
+   "en": "If the chance hasn't come, you say it isn't time; if you miss it, you say it wasn't meant to be. Perhaps you take turns with the two because then the decision never has to be yours."
+  },
+  "whole": {
+   "zh": "轮子转了这么多圈，高处低处的位置你大概都坐过，难怪谁的处境你都能懂几分。这份懂跟着你走，不随它转。",
+   "en": "After so many turns of the wheel you've probably had a seat at the top and at the bottom, which is why you can follow nearly anyone's situation. That understanding stays with you, whichever way it goes round."
+  },
+  "origin": {
+   "zh": "事情的开头大概带着几分偶然，一次碰面，一个临时的改动，就这么接上了。底子里没有周密的计划，所以它一直比较活，也比较难预料。",
+   "en": "It probably began partly by accident: a meeting, a last-minute change, and one thing led to another. There was never a careful plan underneath, so it has always been flexible and rather hard to predict."
+  },
+  "disturbance": {
+   "zh": "可能只是早到了五分钟，或者走错了一层楼，碰上了本来碰不到的人和事。当时看不出它有什么分量，回头想想，路就是从那里拐的弯。",
+   "en": "You may only have been five minutes early, or on the wrong floor, and run into someone or something you'd otherwise have missed. It didn't seem to weigh much at the time; looking back, that's where the road bent."
+  },
+  "gravity": {
+   "zh": "吸引你的是「说不定」三个字。眼前的安稳并不差，可新的可能一露头，你的注意力就跟过去了，想看看转过去是什么光景。",
+   "en": "The word that draws you is “maybe.” The calm you have isn't bad, but as soon as a new possibility shows itself your attention goes after it, curious to see what's round the bend."
+  },
+  "resources": {
+   "zh": "钱来得也许有一阵没一阵，你学会了不按最好的那个月过日子。宽裕时把拖着的几样办了，紧的时候，先顾要紧的，别的能缓就缓。",
+   "en": "Money may come in fits and starts, and you've learned not to live by the best month. In a good spell you see to the things you'd put off, and in a lean one the essentials come first and the rest waits if it can."
+  },
+  "roots": {
+   "zh": "家也会跟着日子变，东西挪了位置，吃饭的钟点改了。让你安心的未必是原样不动，是无论怎么变都照做的那几件小事。",
+   "en": "A home changes with the days as well; things get moved around, mealtimes shift. What puts you at ease may have less to do with keeping it all the same than with a few small habits that carry on through every change."
+  },
+  "joy": {
+   "zh": "好玩的事常常不在计划里：临时起意的出门，走错路发现的小店，画坏了索性改成另一张画。给偶然留点空，你会比较有神采。",
+   "en": "The fun is often unplanned: an outing on a whim, a little shop found by taking the wrong turn, a spoiled drawing made over into another one. Leave some room for accident and you brighten up."
+  },
+  "daily": {
+   "zh": "每天的活计很少照着单子走，常有插进来的事。你应付得来，不过最好留一两件雷打不动的，比如早上先收拾桌面，一天就有了轴心。",
+   "en": "Your day rarely follows the list, and something always cuts in. You cope well, but keep one or two things fixed, such as clearing the table first thing, so the day has a hub to turn on."
+  },
+  "shared": {
+   "zh": "和人共有的一段日子，也许正从一个季节转进另一个，聊的事、见面的地方都跟着换。有些东西留在上一季，有些会一起带过去，不必样样挑明。",
+   "en": "A stretch of life you share with someone may be turning from one season into another, with new subjects and new places to meet. Some things stay in the last season and some come along; not all of it has to be spelled out."
+  },
+  "horizons": {
+   "zh": "年景有好有坏，王朝有兴有衰，你总想找出背后那条线。一趟说走就走的远门，一本碰巧翻开的书，往往比正经课程更能带你靠近它。",
+   "en": "Harvests are good and bad, dynasties climb and fall, and you keep looking for the thread behind it. A trip taken on the spur of the moment, or a book opened by chance, often gets you nearer than a proper course."
+  },
+  "calling": {
+   "zh": "你的路不太像梯子，更像一只转盘，在这一格学的东西，到另一格才派上用场。你想成为的，是换了场地也能站稳的人。",
+   "en": "Your path is less a ladder than a wheel, where what you learn in one section comes in handy in another. The person you want to be is one who can find their feet on any ground."
+  },
+  "community": {
+   "zh": "你喜欢的圈子也许是流动的：谁都可以来，聊得投机就多坐一会儿，有事先走也没人见怪。新面孔带来的消息和点子，往往最让你有兴致。",
+   "en": "The kind of circle you like may be a fluid one: anyone can come, stay longer if the talk is good, and leave early without offence. News and ideas brought by new faces tend to interest you most."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "留意自己把哪些事归给了「运气不好」。里面有一部分确实由不得人，不必往身上揽；也许另有一两件，回一封信、打一个电话，就能挪动一点。",
+   "en": "Notice what you've been filing under “bad luck.” Some of it really is out of anyone's hands and isn't yours to take the blame for; perhaps one or two other things would shift a little with a letter answered or a call made."
+  },
+  "past": {
+   "zh": "曾有一段不太顺的日子，计划接连被打乱，你也许学会了先做最坏的打算。这个办法是照着坏天气做的，当时很合身，天气好的时候穿着就有些重。",
+   "en": "There was a rough patch when plans kept getting upset, and you may have learned to prepare for the worst. That way of living was cut for bad weather; it fitted well then, and feels heavy on a fair day."
+  },
+  "present": {
+   "zh": "你像是待在一处低洼里，使了劲却不见动静，日子过得都差不多。原先的计划搁在一边，新的还没有头绪，眼下是走一天看一天。",
+   "en": "It's as if you're sitting in a dip, pushing without anything moving, one day much like the next. The old plan has been set aside, a new one hasn't taken shape, and for now you're taking it a day at a time."
+  },
+  "future": {
+   "zh": "低的这一段可能还没走完，要多久也说不准。往上走的时候未必有什么大消息，也许只是一通电话打通了，一件卡住的手续办下来了。",
+   "en": "This low stretch may not be over, and there's no saying how long it might last. The way up could come without any big news: a call that finally gets through, some stuck paperwork that clears."
+  },
+  "obstacle": {
+   "zh": "局面已经变了，你手里还攥着原来那版计划，逐条去对，越对越恼。绊住你的也许是舍不得，那一版里放过你许多心思，要改它，总得先难受一阵。",
+   "en": "The situation has changed and you're still clutching the original plan, checking it line by line and getting more upset. What holds you may be reluctance: a lot of care went into that version, and changing it takes some time to be sad about it first."
+  },
+  "advice": {
+   "zh": "每天固定做一件不看运气的小事：铺好床，走完那条路，睡前把杯子洗干净。轮子转到哪儿由它去，这一件由你说了算。",
+   "en": "Do one small thing every day that luck has no say in: make the bed, walk the same stretch of road, wash your cup before you turn in. Let the wheel go where it goes; this one is yours to decide."
+  },
+  "support": {
+   "zh": "你熟悉低潮的脾气，知道什么时候该省着力气，哪几样基本的事不能丢。照常吃饭、按时交差、准点睡觉，你靠这些站得稳。",
+   "en": "You know how low spells behave: when to save your strength and which basics mustn't slip. Regular meals, work handed in on time and a fixed bedtime are what keep you on your feet."
+  },
+  "hidden": {
+   "zh": "低处也许不全是停摆。有些磨损的地方，平时转得太快顾不上看，这阵子可能一点点露了出来，不用马上修，知道在哪里就行。",
+   "en": "The low stretch may not be only a standstill. Worn places you moved too fast to notice could be showing themselves bit by bit; they needn't be mended right away, and knowing where they are will do."
+  },
+  "conscious": {
+   "zh": "你想让事情停一停，别再变了。作息照旧，约好的事照旧，能守住的你都在守；至于已经挪走的那些，你还没法认，也不急着认。",
+   "en": "You want things to stop changing for a while. The same hours, the same arrangements: whatever can be held, you're holding. As for what has already shifted, you can't accept it yet, and there's no hurry to."
+  },
+  "self": {
+   "zh": "你觉得自己被推来推去，做主的份儿越来越少。几点关手机，周末接不接活，这样小小的事由你说了算，你心里就稳回来一点。",
+   "en": "You feel pushed around, with less and less that's yours to decide. When the phone goes off, whether weekends are for work: with even small things like these in your own hands, you feel a little steadier again."
+  },
+  "other": {
+   "zh": "你看到的这个人总说「再看吧」，好像在等什么。你听着像推托，也可能只是两边的时机没对上，单凭印象还分不出是哪一种。",
+   "en": "You see someone who keeps saying “we'll see,” as if waiting for something. To you it sounds like an excuse, though it could simply be poor timing on both sides; an impression alone can't tell you which."
+  },
+  "bond": {
+   "zh": "你刚缓过来，那边正低落；你想往前走一步，那边还想停一停。你也说不上谁做错了什么，就是起落没赶在一起。",
+   "en": "You've just picked up when the other is low; you want to take a step while they want to pause. You couldn't say anyone has done wrong; your ups and downs simply don't line up."
+  },
+  "environment": {
+   "zh": "你刚适应一套安排，外面可能又换了一套，像站在转盘边上等它停。在这种时候，说话前后一致的人显得格外可靠，哪怕身边只有一两个。",
+   "en": "You've barely got used to one arrangement when another may replace it, like standing beside a wheel waiting for it to stop. At such times people whose word stays the same seem especially reliable, even if there are only one or two."
+  },
+  "hopes": {
+   "zh": "旁人说「总会变的」，你听了点头，也想让这一段快点转过去。心里还有半句没说：转过来的要真好一些才行，剩下的那几样好的，最好先别动。",
+   "en": "When someone says things always change, you nod, and you do want this stretch to turn. There's half a sentence you keep back: let it turn into something better, and let the few good things left stay where they are."
+  },
+  "option": {
+   "zh": "好几件事可能要做到第二遍、第三遍，才轮到顺的那一次。期待放低半格也许会好受些，不顺的日子里，照常吃饭，照常睡觉。",
+   "en": "Several things may need a second or third go before one runs smoothly. Expecting half a notch less might make it easier, and on the days that don't work out, you'd eat and sleep as usual."
+  },
+  "factor": {
+   "zh": "要掂量的是，你的打算有多少建立在「下次运气会好」上面。拿开这份指望，剩下的条件还撑不撑得住，值得单独算一算。",
+   "en": "What needs weighing is how much of your plan rests on “better luck next time.” With that hope taken away, whether the remaining conditions can hold it up is worth working out on its own."
+  },
+  "gain": {
+   "zh": "慢下来的这一程，也许正好让你把凑合着的几处补结实：欠着没学的，拖着没理的。这些不靠运气，轮子转不转，可能都算你的。",
+   "en": "A slow stretch might be just the time to shore up what you've been making do with: the skill you never quite learned, the pile you never sorted. None of it depends on luck; whichever way the wheel goes, it could stay yours."
+  },
+  "cost": {
+   "zh": "可能要多等几轮，也可能白忙一两回。最磨人的是没有准信，你得在不知道何时见效的情况下，照样把每天的份做完。",
+   "en": "You may have to wait several more rounds, and once or twice the effort may come to nothing. The most wearing part is having no firm word, and still doing each day's share without knowing when it pays off."
+  },
+  "common": {
+   "zh": "在你看来，你们说到以后都有些含糊，宁愿先把眼前过好。这份小心两个人都有，也许是都看重已经到手的安稳，不想轻易拿它去碰运气。",
+   "en": "As you see it, you both go a little vague when the future comes up and would rather see to the present first. You share that caution, perhaps because you both value the calm you have and wouldn't lightly gamble with it."
+  },
+  "conflict": {
+   "zh": "同一件事吵了好几回，每次都停在差不多的地方，过后各自算了。谁先说一句「又来了」，话就断在那里，真正要改的那一步始终没人碰。",
+   "en": "You've fought over the same thing several times, always stopping at about the same point and then letting it drop. Someone says “here we go again,” the talk ends there, and the step that needs changing stays untouched."
+  },
+  "communication": {
+   "zh": "时机常常不对：你要说正事时对方在赶路，对方来问时你正烦着。约一个都方便的时间再谈，比抓住一点空隙硬说要好。",
+   "en": "The timing is often off: you bring up something serious while they're rushing somewhere, or they ask while you're irritated. Agree on a time that suits you both; it beats forcing the talk into a spare minute."
+  },
+  "body": {
+   "zh": "怎么睡都像差一点，怎么歇都赶不上点，你跟自己的作息总是擦肩而过。就当是在等一班晚点的车，先找地方坐下，不必站着等。",
+   "en": "However you sleep it falls a little short, however you rest it comes at the wrong hour; you and your own routine keep missing each other. Think of it as a late bus, and find a seat while you wait."
+  },
+  "mind": {
+   "zh": "接连不顺的时候，你的脑子会到处找原因：是不是起头的日子没挑好，是不是哪句话说错了。找来找去，有些答案只是碰巧站在旁边，算不到你头上。",
+   "en": "When one thing after another goes wrong, your mind hunts for causes: perhaps it started on the wrong day, perhaps something you said was off. Some of the answers it finds only happen to be standing nearby, and can't be laid at your door."
+  },
+  "spirit": {
+   "zh": "运气不帮忙的时候，你更看重那些和运气无关的东西：早上浇了水，土是湿的；说了谢谢，对方点点头。小归小，每一样都作数。",
+   "en": "When luck isn't helping, you care more for what has nothing to do with luck: you watered the plant and the soil is damp; you said thank you and got a nod. Small as they are, every one of them counts."
+  },
+  "persona": {
+   "zh": "你对外常说「随缘」，听着豁达，开口之前先把期待调低。旁人可能以为你不在乎，于是有些机会就没递到你手上。",
+   "en": "“Whatever happens, happens,” you like to say, which sounds easygoing, and you lower your expectations before you even ask. People may assume you don't care, so some chances never get passed to you."
+  },
+  "shadow": {
+   "zh": "不顺的时候，你也许会悄悄信一点小规矩：换一支笔，走另一侧的楼梯，出门先迈左脚。你知道这管不了什么，脚还是照做了。",
+   "en": "When things go badly you may quietly take up small superstitions: a different pen, the other staircase, left foot first. You know they change nothing, and your foot does it anyway."
+  },
+  "whole": {
+   "zh": "把顺的日子和不顺的日子并排放着看，会发现有几样一直没变，比如爱管闲事，比如再忙也要吃早饭。那几样，大概就是你的轮轴。",
+   "en": "Lay the good stretches and the bad ones side by side and a few things never change: you meddle, and you always make time for breakfast. Those are probably the axle of your wheel."
+  },
+  "origin": {
+   "zh": "事情开始的时候，也许正赶上一段低潮，很多条件是将就着来的。因为底子薄一些，每逢变动，你可能会格外想守住已经有的。",
+   "en": "This may have started during a low stretch, when you had to make do with whatever conditions there were. With a thinner base to stand on, you might hold on extra hard to what you have whenever things shift."
+  },
+  "disturbance": {
+   "zh": "也许是你刚刚习惯的东西又换了：新的系统，新的时间，新的一套叫法。一次两次还能笑笑，攒到这一回，你很想让什么东西停在原处。",
+   "en": "Perhaps what you'd only just got used to was changed again: a new system, new hours, new names for everything. Once or twice you could laugh it off; by this time you badly wanted something to stay where it was."
+  },
+  "gravity": {
+   "zh": "老路的吸力很强。你明明想换个方向，一累、一急，又顺着熟悉的那条滑了回去，姿势就像轮盘左边那条往下的蛇。",
+   "en": "The old road pulls hard. You do want to change direction, but the moment you're tired or rushed you slide back along the familiar way, much like the serpent on the wheel's left side, heading down."
+  },
+  "resources": {
+   "zh": "时机不巧的时候，东西像约好了一起坏，该来的款项又偏偏晚到。这一阵先顾吃住和非付不可的几样，其余的可以排到下一轮。",
+   "en": "In a badly timed spell things seem to agree to break together, and the payment you're due is the one that's late. Food, shelter and the bills that can't wait come first for now, and the rest can queue for the next round."
+  },
+  "roots": {
+   "zh": "住处也许换过几回，门牌、邻居、窗外的声音都跟着换了，你还没来得及和哪一处熟起来。根长得慢一点不要紧，可以先从记住楼下那家店的名字开始。",
+   "en": "You may have changed address a few times, along with the neighbours and the sounds outside, before you could get to know any of them. Roots can take their time; learning the name of the shop downstairs is a start."
+  },
+  "joy": {
+   "zh": "玩这件事，最近也许总差点运气：想去的店关着门，约好的人临时有事。计划落空的日子里就地找乐子，也是一门手艺，你说不定很在行。",
+   "en": "Luck may have been against your fun lately: the shop you wanted was shut, the friend had to cancel. Finding amusement on the spot when plans fall through is a skill as well, and you might be rather good at it."
+  },
+  "daily": {
+   "zh": "有几天什么都不凑巧：车刚开走，要去的店偏偏关门，排好的事一件压着一件往后倒。你并没有做错什么，只是撞上了这样的几天，得等它们过去。",
+   "en": "Some days nothing falls into place: the bus has just left, the shop you need is shut, and one delay topples the next. You haven't done anything wrong; you've run into days like that, and they have to be waited out."
+  },
+  "shared": {
+   "zh": "两个人之间，有些事隔一阵就会转回来，同一句话，同一种沉默。也许这一轮可以有一点点不同，哪怕只是有人多停了半拍，没照老样子接下去。",
+   "en": "Between two people, some things come round again every so often: the same remark, the same silence. This turn might go a tiny bit differently, if only because one of you waits half a beat and doesn't answer in the old way."
+  },
+  "horizons": {
+   "zh": "你开始疑心，好坏是不是全凭运气。这个问题问得很深，哲学书、算概率的课、老人的闲谈各有说法，可以一个个听过去，不急着信哪一个。",
+   "en": "You've begun to suspect that how things turn out is all luck. It's a deep question, and philosophy books, a class on probability and old people's talk each have an answer. You can hear them in turn without hurrying to believe one."
+  },
+  "calling": {
+   "zh": "你的进展停在一个不上不下的位置，看着别人往上走，难免怀疑自己选错了行。一时的高低说明不了太多，手上的功夫倒是每天都在。",
+   "en": "Your progress has stalled somewhere in the middle, and watching others rise makes you wonder if you chose the wrong line of work. A momentary high or low doesn't prove much; the skill in your hands is there every day."
+  },
+  "community": {
+   "zh": "从前许的愿，也许因为形势变了，有些已经对不上眼前。朋友们也各走到不同的段落，暂时聊不到一块儿，可以当作错开了班次，不必当作散了伙。",
+   "en": "Some of your old wishes may no longer match how things stand. Friends are at different points too, and talk doesn't quite meet; you could see it as being on different shifts, without calling it a parting."
+  }
+ }
+}

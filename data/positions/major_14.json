@@ -1,0 +1,311 @@
+{
+ "card": "major_14",
+ "up": {
+  "message": {
+   "zh": "话说到七分，茶斟到八分，工作停在还有余力的地方。这种「刚刚好」并不显眼，值得留意，因为它很容易被当成还不够。",
+   "en": "Words that stop in good time, a teacup not quite full, work set down while you still have something left. That point of “just right” is unremarkable and worth noticing, because it's so easily mistaken for not quite enough."
+  },
+  "past": {
+   "zh": "那时很多事都快不起来，你学着不催，两边的话都听一点，两头的事都做一点。进展小得看不出来，不过也没有哪一头被落下。",
+   "en": "Back then many things couldn't be hurried, and you learned not to push, hearing a little from each side and doing a little at each end. Progress was too small to see, but neither end was left behind."
+  },
+  "present": {
+   "zh": "你正同时照看两件要紧的事，像把水从一只杯慢慢倒进另一只。这样的事急不得，每天只匀过去一点，也算在往前。",
+   "en": "You're looking after two important things at once, as if pouring water slowly from one cup into another. It can't be hurried, and moving just a little across each day still counts as getting on."
+  },
+  "future": {
+   "zh": "按这个节奏走，原本各顾各的部分也许会慢慢合到一处。变化大概不显眼，可能要隔一段时间回头看，才觉得出不同。",
+   "en": "At this pace, the parts that used to go their separate ways might gradually come together. It may be hard to spot while it's happening, and only clear when you look back after a while."
+  },
+  "obstacle": {
+   "zh": "凡事你都想调到两边满意，方案改了一版又一版，棱角全磨平了。最后谁都不反对，也没有谁真的想要，包括你自己。",
+   "en": "You want both sides satisfied every time, so the plan goes through one version after another until all its edges are gone. In the end nobody objects and nobody really wants it, including you."
+  },
+  "advice": {
+   "zh": "挑一件占时间太多的事，比如刷手机，或者没必要的加班，减掉两成，把省下的时间给一直晾在旁边的那件。先照这个比例过一个星期。",
+   "en": "Choose something that eats up your hours, such as scrolling on your phone or needless overtime, trim it by a fifth, and give the time to whatever has been left on the side. Live with that ratio for a week."
+  },
+  "support": {
+   "zh": "冷的热的，到你手里能兑成一杯温的。两个人话赶话的时候，两份计划打架的时候，先各取一半放在一起试试，余下的慢慢添。",
+   "en": "Hot and cold, in your hands, can be poured into something warm. When two people are talking past each other or two plans collide, try half of each together first and add the rest little by little."
+  },
+  "hidden": {
+   "zh": "看着风平浪静，底下也许有些细小的波动，像画里那池泛着涟漪的水。你可能一直在悄悄迁就什么，做得太自然，自己也没发觉。",
+   "en": "It looks calm, though there may be small movements underneath, like the rippling pool in the card. You could be quietly accommodating something, so smoothly that you haven't noticed it yourself."
+  },
+  "conscious": {
+   "zh": "你要的是长久，一时痛快打动不了你。这件事你打算慢慢来，宁可多花些日子，也要让各个部分合得到一起。",
+   "en": "You want something that lasts, and a quick thrill doesn't tempt you. You mean to take this slowly, and you'd rather spend extra days than have the parts not fit together."
+  },
+  "self": {
+   "zh": "太满和太空你都待不住，忙过一阵就得静一阵。你需要由自己来定快慢，也看重自己不走极端的这份脾气。",
+   "en": "Too full and too empty are both uncomfortable for you; after a busy spell you need a quiet one. You want to set your own tempo, and you think well of your dislike for extremes."
+  },
+  "other": {
+   "zh": "你急的时候，看到的总是对方那张不急的脸，平和，有分寸。这让你觉得安心，偶尔也想知道，对方是不是在忍着什么。",
+   "en": "When you're agitated, the face you see across from you is always unhurried, even-tempered and measured. It reassures you, and once in a while you wonder whether they're holding something back."
+  },
+  "bond": {
+   "zh": "你们的步子大致合得上，一个话多时另一个就听着，拌了嘴也能慢慢说回来。这份合拍是磨出来的，如今还在一点点调。",
+   "en": "Your steps more or less match: when one of you talks a lot the other listens, and after a spat you find your way back. That ease was worked at, and it's still being adjusted bit by bit."
+  },
+  "environment": {
+   "zh": "周围的气氛温和，规矩留着商量的余地，说话也不必抬高嗓门。待在这里不容易冲动行事，只是什么都要多等一轮。",
+   "en": "The mood around you is mild, the rules leave room for discussion, and nobody has to raise their voice. It's hard to act rashly in such a place, though everything takes one more round than you'd like."
+  },
+  "hopes": {
+   "zh": "日子平稳，是你一直想要的。只是太稳的时候你会闷，想往里加点味道；手刚伸出去，又担心一重就把这碗水弄洒了。",
+   "en": "A steady life is what you've always wanted. When it gets too even, though, you grow bored and want to add some flavour; then, with your hand already out, you worry that one heavy move might spill the bowl."
+  },
+  "option": {
+   "zh": "今天加一点，明天减一点，多半没有哪天特别值得说。吃饭有钟点，脾气也平，要是你喜欢大起大落，可能会觉得淡。",
+   "en": "A little added today, a little taken off tomorrow, and probably no single day worth telling about. Meals would keep their hours and your temper stay even; if you like high drama, it may taste mild."
+  },
+  "factor": {
+   "zh": "有些东西掺在一起正好，有些一掺，两头都变了味。手上这几个条件各属于哪一种，比谁先谁后更值得琢磨。",
+   "en": "Some things blend well, and some spoil each other the moment they're mixed. Which of your conditions belong to which kind deserves more thought than the order you rank them in."
+  },
+  "gain": {
+   "zh": "走这条路，也许能让两样从前搭不到一起的东西合成一样新的，比如一种只有你会用的做法。它可能出得慢，味道却是你自己的。",
+   "en": "This path might let two things that never used to go together turn into something new, perhaps a way of working that only you have. It could be slow to come, but the flavour would be your own."
+  },
+  "cost": {
+   "zh": "每样都留，就可能每样都只得一部分。你也许得放下把一件事做到极致的痛快，还要时常花心思去调，很少有一劳永逸的时候。",
+   "en": "Keeping some of everything may mean having only part of each. You might have to give up the satisfaction of taking one thing all the way, and the adjusting is rarely finished for good."
+  },
+  "common": {
+   "zh": "你们都不喜欢把话说绝，留三分余地是两个人的老习惯。相处久了，口味也互相染了一点，点菜时常常不用多问。",
+   "en": "Neither of you likes to speak in absolutes, and leaving a little room is an old habit you share. After all this time your tastes have rubbed off on each other, and ordering food takes hardly any discussion."
+  },
+  "conflict": {
+   "zh": "一个要浓，一个要淡：周末怎么过，屋里多热闹，话说到几分。每次都退到正中间，看着公平，两个人却都觉得没尽兴。",
+   "en": "One of you likes things strong and the other likes them mild: how to spend a weekend, how lively the house is, how much to say. Meeting exactly in the middle looks fair, and leaves you both unsatisfied."
+  },
+  "communication": {
+   "zh": "一口气说太多，人是接不住的。先讲一小段，等对方有了回应，再看下一段说什么、说多重。",
+   "en": "People can't take in too much at one go. Say a little, wait for a response, and then see what comes next and how strongly to put it."
+  },
+  "body": {
+   "zh": "你的身体喜欢匀着来：三餐按时，走一段坐一段，温水比冰水舒服。不必靠一个周末突击休息，每天都歇一点就很好。",
+   "en": "Your body likes things evenly spread: meals on time, some walking, some sitting, warm water over iced. There's no need to cram all your rest into one weekend; a little every day does nicely."
+  },
+  "mind": {
+   "zh": "两种想法在你脑子里并排坐着，一个讲理想，一个讲条件。你没急着判输赢，正试着把它们写进同一份计划。",
+   "en": "Two ideas are sitting side by side in your head, one talking about ideals, the other about conditions. You haven't rushed to name a winner, and you're trying to write them into the same plan."
+  },
+  "spirit": {
+   "zh": "干活和歇息，独处和有人陪，你总想让它们彼此接得上，哪一头断了都不自在。画中小路绕过山林通向太阳，你信的也是这种弯着走的路。",
+   "en": "Work and rest, solitude and company: you like them to join up, and you're uneasy when either end comes loose. In the card a winding road passes through wooded hills towards the sun, and roads that bend like that are the kind you believe in."
+  },
+  "persona": {
+   "zh": "很烫的人和很冷的人坐到一张桌子上，中间往往隔着一个你。新的局面到了手里，你先倒一小口尝尝，再决定往哪边添。",
+   "en": "When a very hot person and a very cold one share a table, you're usually the one between them. Handed something new, you pour a small sip first, then decide which side needs more."
+  },
+  "shadow": {
+   "zh": "你也许有很偏的喜好，也有不肯让的时候，只是很少让人看见。平日里总说「都好」，可能是怕那一面露出来，把场面弄僵。",
+   "en": "You may have strong preferences, and moments when you won't budge, though few people get to see them. Perhaps you keep saying “either's fine” because you're afraid that side would show and make things awkward."
+  },
+  "whole": {
+   "zh": "你做菜大概不怎么量盐，尝一口，添一点，再尝一口。过日子也是这个手法，没有配方，可熟悉的人一尝就知道是你做的。",
+   "en": "You probably don't measure the salt much: taste, add a little, taste again. You live by the same method. There's no recipe, but anyone who knows you could tell in one mouthful who the cook was."
+  },
+  "origin": {
+   "zh": "开头也许铺得很匀：时间、心力和期待，哪一样都没有压过另一样。后来遇到风浪，你下意识想回去的，可能就是那时的分寸。",
+   "en": "The groundwork may have been evenly laid, with time, effort and expectation all in proportion and none outweighing the rest. In rough weather since, that early sense of measure could be what you instinctively try to get back to."
+  },
+  "disturbance": {
+   "zh": "原来的配比忽然不对了，可能只是因为多了一份责任。别的都没变，只加了这一样，整锅的味道就得重新尝。",
+   "en": "The old proportions suddenly stopped working, possibly just because one duty was added. Nothing else has changed, but with that single ingredient in, the whole pot has to be tasted again."
+  },
+  "gravity": {
+   "zh": "太满的日子，你会往空里调；太静的日子，又会往里添点热闹。你手里像有一把看不见的勺子，尝一口，加一点，总往刚刚好的地方去。",
+   "en": "When life is too full you thin it out, and when it's too quiet you stir in some company. It's as if you held an invisible spoon, tasting and adding a little, always heading for just right."
+  },
+  "resources": {
+   "zh": "钱、时间和力气，你会换着用：这一样紧了，就从另一样里匀一点。也有样样都紧的时候，那就先顾最要紧的，别的慢慢补。",
+   "en": "You trade between money, time and effort: when one is short, you spare a little from another. There are also times when everything is short; then the most pressing thing comes first and the rest is filled in slowly."
+  },
+  "roots": {
+   "zh": "饭桌上有各人爱吃的一样，谁也不用总是将就，这样的地方让你安心。家的暖和，在你看来是一点一点兑出来的。",
+   "en": "A table with one dish for each person's taste, where nobody always has to make do: that's the sort of place that settles you. The warmth of home, as you see it, is mixed a little at a time."
+  },
+  "joy": {
+   "zh": "你的乐趣常在混搭里：两种茶叶拼一壶，老歌配上新编曲，和口味不同的朋友做一顿饭。拼坏了也好笑，再添点别的就是。",
+   "en": "Your fun is often in the mixing: two teas in one pot, an old song in a new arrangement, a meal cooked with friends whose tastes differ. When a mix goes wrong it's funny too, and you just add something else."
+  },
+  "daily": {
+   "zh": "你的日常适合穿插着来，一段费脑子的，接一段动手的。活儿做得不快，胜在天天往前挪一点，月底一看，已经积了不少。",
+   "en": "Your days work best in alternation, a stretch of thinking followed by a stretch with your hands. You aren't fast, but you move a little every day, and by the end of the month it has added up."
+  },
+  "shared": {
+   "zh": "两个人的东西放到一起，总要重新找比例：开销怎么摊，独处留多少，谁的习惯改一点。头一次定的多半不准，过些日子再调一回就是。",
+   "en": "When two lives are put together, new proportions have to be found: how costs are split, how much solitude to keep, whose habits bend a bit. The first attempt is seldom right, and you can always adjust it again later."
+  },
+  "horizons": {
+   "zh": "你喜欢把不同来处的道理放在一起看，找它们说到一块去的地方。远行对你也一样，去过，再带一点回来，才算完整。",
+   "en": "You like to set ideas from different places next to each other and look for where they agree. Travel is the same for you: it's complete once you've gone and brought a little of it back."
+  },
+  "calling": {
+   "zh": "你想做的事常在几个行当的交界处，一时不好介绍。能让说不同话的人合作起来，这本领也许会慢慢成为别人记住你的理由。",
+   "en": "The work you want often sits where several fields meet, which makes it hard to introduce. Getting people who speak different languages to cooperate may gradually become what others remember you for."
+  },
+  "community": {
+   "zh": "不同来路的朋友到了你这里，往往能坐在一起。往后想做的事也不必一次倒满，今年添一点，明年再添一点，味道也许更匀。",
+   "en": "Friends from quite different places can usually sit down together around you. What you hope to do later needn't be poured in all at once either; a little this year and a little next may blend better."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "哪一头太满，哪一头空着，不容易一眼看出来。留意那份只出不进的心意，也留意那件总被挪到下回的事，它说不定是你自己的。",
+   "en": "It isn't easy to see at a glance which side is overfull and which stands empty. Notice the kindness that only ever goes out, and the thing that keeps being moved to next time; it may be something of your own."
+  },
+  "past": {
+   "zh": "那时你做什么都收不住，忙就忙到底，歇又歇过头，中间那一档好像一直没找着。也许并非不懂分寸，只是总在补上一回的缺，补着补着又多了。",
+   "en": "Back then you couldn't do anything by halves, working flat out, then resting far too long, never finding the middle setting. It may not have been poor judgement, only that you were always making up for last time and overshooting."
+  },
+  "present": {
+   "zh": "你同时扶着几头，这边刚稳住，那边又晃起来，哪边都腾不出整只手。这种摇晃也许有一部分来自速度，有一部分只是因为分量本就不轻。",
+   "en": "You're holding up several things at once; one side steadies and the other starts to wobble, and none of them gets a whole hand. Some of the swaying may come from speed, and some simply from how much there is to carry."
+  },
+  "future": {
+   "zh": "日子可能会偏向一头，忙的那几天特别满，闲下来又什么都不想动。这样晃上几个来回，你也许会估出自己一天到底装得下多少。",
+   "en": "Life may tip to one side for a time, with some days packed and others when you don't feel like moving at all. After swinging back and forth a few times, you might get a fair idea of how much one day can hold."
+  },
+  "obstacle": {
+   "zh": "几样东西同时在往里倒，你分不清是哪一样过了量。甜了加水，淡了加糖，每改一次，又多出一个要调的地方。",
+   "en": "Several things are being poured in at once and you can't tell which is too much. Too sweet, so you add water; too thin, so you add sugar, and each correction gives you one more thing to adjust."
+  },
+  "advice": {
+   "zh": "从日程里划掉一件事，只划一件，空出来的时间什么也别填。过几天再看，那一块空白给了你什么。",
+   "en": "Cross one thing off your schedule, only one, and leave the space unfilled. After a few days, see what that bit of blank has given you."
+  },
+  "support": {
+   "zh": "你肯下大力气，这股猛劲并不全是坏事。真有一件事需要集中力气突进去，你是做得到的，只要事先说好做到哪里就收。",
+   "en": "You're willing to throw your full weight behind things, and that force isn't all bad. When something calls for one concentrated push, you can do it, provided you've agreed with yourself beforehand where to stop."
+  },
+  "hidden": {
+   "zh": "总也调不匀，也许是因为有一样东西一直没算进去，比如你自己的喜好，或者一点说不清的累。分量对不上的地方，可能就在那里。",
+   "en": "If it never comes out even, perhaps something has been left out of the count, such as your own preference, or a tiredness you can't quite explain. That could be where the amounts fail to add up."
+  },
+  "conscious": {
+   "zh": "你嘴上常说要平衡，也认真列过计划，想让工作、休息和人都各得其所。眼下最想要的，是别再顾了这头丢那头。",
+   "en": "You often talk about balance, and you've made serious plans to give work, rest and people their due. What you want most at the moment is to stop dropping one thing each time you pick up another."
+  },
+  "self": {
+   "zh": "你觉得自己像一只同时接着几处水的杯子，早就到了边沿。这时候再添一份好意，对你也是分量；最让你松一口气的话，是「不急，先放着」。",
+   "en": "You feel like a cup being filled from several places at once, and you reached the brim some time ago. Even one more kindness has weight just now; the words that relieve you most are “no hurry, leave it for now.”"
+  },
+  "other": {
+   "zh": "这个人的好，在你看来总是一次倒满：来的时候多得接不住，过后又干得见底。你更想要匀一点的，哪怕每天只有一小杯。",
+   "en": "To you, this person's kindness is always poured out all at once: more than you can hold when it comes, bone dry afterwards. You'd rather have it even, though it were only a small cup a day."
+  },
+  "bond": {
+   "zh": "最近什么都放得有点多：话太密，约得太满，关心也来得急。好意是真的，可上一杯还没喝完，下一壶又倒了进来，两个人都有点撑。",
+   "en": "Lately there's been a bit too much of everything: too many words, too many plans, care arriving in a rush. The kindness is real, but the next jug is poured before the last cup is finished, and you're both rather full."
+  },
+  "environment": {
+   "zh": "你所在的地方好像只有两档，要么全都停着，要么一齐赶工。你想匀着来，却常被拖进它的节拍，刚调好的分寸又得重找。",
+   "en": "Where you are there seem to be only two gears: everything stopped, or everyone rushing at once. You'd like to pace yourself, but you keep being pulled into its rhythm and have to find your measure all over again."
+  },
+  "hopes": {
+   "zh": "真到了没事的下午，你又坐立不安。慢下来你念叨了很久，可手一停，总觉得有什么会掉下来，于是坐了一会儿，又站起来找事做。",
+   "en": "Then a free afternoon arrives and you can't sit still. You've been longing to slow down, but once your hands stop it feels as if something is about to fall, so you sit for a bit and get up again to find a job."
+  },
+  "option": {
+   "zh": "早饭站着吃，回消息的时候还惦记着锅里，几样东西可能同时向你伸手。充实是真充实，忽然停下来，人也许反而有点发慌。",
+   "en": "Breakfast standing up, answering messages with one eye on the stove: several things may be reaching for you at once. It would be a full life, and a sudden pause might make you oddly restless."
+  },
+  "factor": {
+   "zh": "杯子就这么大，加进这一样，就得有另一样往外倒一点。打算从哪里匀出来，是睡觉的时间，还是陪人的时间，要一起看。",
+   "en": "The cup is only so big, and adding this means pouring out a little of something else. Where you'd take it from, your sleep or your time with people, has to be looked at along with it."
+  },
+  "gain": {
+   "zh": "跑得太满，也可能逼出一个好问题：哪桩差事减掉了，日子照样过得去。答案也许让你意外，一直以为推不掉的，说不定一推也就推了。",
+   "en": "Running too full could force a good question: which of these jobs could go without life falling apart. The answer might surprise you, and one you thought you couldn't refuse may turn out easy to hand back."
+  },
+  "cost": {
+   "zh": "可能要拿休息和耐心去换速度。先短下去的往往是睡觉和吃饭的时间，再往后，是对身边人好好说话的那点余地。",
+   "en": "You may be trading rest and patience for speed. Sleep and mealtimes usually shrink first, and after them the bit of slack that lets you speak kindly to the people near you."
+  },
+  "common": {
+   "zh": "你们可能都不太会说「够了」：东西买多了一起往柜子里塞，周末排满了一起硬扛。步调倒是一致，只是谁也不习惯先喊停。",
+   "en": "Neither of you may be much good at saying “enough”: you buy too much and cram it into the cupboard together, overbook the weekend and tough it out together. You do move at the same pace; it's just that neither is used to calling a halt."
+  },
+  "conflict": {
+   "zh": "兴头上什么都答应，累了又什么都想推，你们的磕碰多半出在这一上一下里。日子排得最满的时候，往往也是话最冲的时候。",
+   "en": "In high spirits you agree to everything, and once tired you want out of all of it; most of your clashes come from that swing. The weeks that are fullest also tend to be the ones with the sharpest words."
+  },
+  "communication": {
+   "zh": "赶时间或在气头上的时候，话容易挤成一团。挑最要紧的一句先说，其余的留到下一次，听的人反而记得住。",
+   "en": "When you're rushed or angry, words come out in a jumble. Pick the one sentence that matters most and save the rest for another time; the listener is more likely to remember it."
+  },
+  "body": {
+   "zh": "你的作息像跷跷板，前几天欠着，到周末一口气补。身体更吃得消小份的休息，午后闭眼一刻钟，好过硬拖到夜里。",
+   "en": "Your routine works like a seesaw, with several days of debt and a weekend to pay it all back. Your body copes better with rest in small portions; fifteen minutes with your eyes shut after lunch beats dragging on into the night."
+  },
+  "mind": {
+   "zh": "好几个念头同时开着，哪个都没关。第一件事刚想到一半，第二件已经插进来，到头来记得最清楚的只有「来不及」。",
+   "en": "Several thoughts are open at once and none of them has been closed. You're halfway through the first when the second cuts in, and in the end what you remember best is “there isn't time.”"
+  },
+  "spirit": {
+   "zh": "好几种说法你也许都听进去了一点，各有各的道理，还没有哪一种沉下来。像刚倒进杯里的水，得静一会儿，才看得见底。",
+   "en": "You may have taken in a little of several teachings, each with its own sense, and none has settled yet. It's like water just poured into a glass, which has to stand a while before you can see the bottom."
+  },
+  "persona": {
+   "zh": "你看上去从容，像画里那身白袍和羽翼，别人就放心往你这里再添一点。你开头总答应得爽快，到底有多少，是接下来以后才知道的。",
+   "en": "You look as serene as the white robe and wings in the card, so people feel free to hand you a little more. You say yes readily at the start, and only learn how much there is after you've taken it on."
+  },
+  "shadow": {
+   "zh": "说到公平，你也许有一点心虚：有的人你给得很足，有的人只分到剩下的。未必是存心，可能只是谁开口响，你就先顾了谁。",
+   "en": "On the subject of fairness you may feel a little uneasy: some people get plenty from you and others get what's left. It may not be deliberate; perhaps you simply go first to whoever asks loudest."
+  },
+  "whole": {
+   "zh": "你的平衡，是一路歪一下、扶一下走出来的。偏过头的那几回也有用处，它们让你知道杯沿在哪里。",
+   "en": "Your balance comes from walking, with a wobble here and a steadying hand there. Even the times you went too far were useful, because they taught you where the rim of the cup is."
+  },
+  "origin": {
+   "zh": "开头那阵子也许就没有配匀：期待放得很多，时间和心力留得少。像照着抄漏一行的菜谱做菜，后来怎么做，味道都差那么一点。",
+   "en": "The mix may have been uneven from the first, with plenty of expectation and too little time and effort set aside. It's like cooking from a recipe copied with one line missing: however you make it, the taste is slightly off."
+  },
+  "disturbance": {
+   "zh": "也许有件谁也没料到的事打乱了次序。一处改了，处处跟着改，原先调好的分量都不作数了，你到现在可能还在追。",
+   "en": "Something nobody had allowed for may have upset the order of things. One change led to another, the old proportions no longer hold, and you may still be trying to catch up."
+  },
+  "gravity": {
+   "zh": "这头重了，你赶紧往那头添；添过了，又回来补。两边轮流拽着你，你忙着来回跑，没顾上停手看看，是不是倒得太快了。",
+   "en": "One side gets heavy, so you hurry to add to the other; then that's too much and you come back to make up the difference. The two ends take turns tugging, and you've been too busy running to notice how fast you're pouring."
+  },
+  "resources": {
+   "zh": "手头也许紧一阵松一阵，紧得久了，就特别想好好花一回。你想要的可能是那种宽裕的感觉，一顿热饭、一个不用赶的下午，也能给一点。",
+   "en": "Money may be tight for a while, then loose, and after a long tight spell you badly want to spend freely. What you're after may be a feeling of plenty; a hot meal or an unhurried afternoon can give you some."
+  },
+  "roots": {
+   "zh": "水烧开，碗晾干，被子晒过的味道：家里这些很慢的小事，也许最能让你安下心。最近要是总在来去之间，它们可能有些日子没被你留意了。",
+   "en": "A kettle coming to the boil, dishes drying, the smell of sunned bedding: slow little things like these may be what settles you at home. If you've been mostly coming and going lately, they may have gone unnoticed for a while."
+  },
+  "joy": {
+   "zh": "你容易把喜欢的东西一次用到底：新歌听到腻，新游戏玩到不想再打开。快乐也占地方，每回留一小口，味道才散得开。",
+   "en": "You tend to use up what you like in one go: a new song until you're sick of it, a new game until you never want to open it again. Enjoyment takes up room as well; leave a mouthful each time and the flavour can come out."
+  },
+  "daily": {
+   "zh": "上午被消息切成碎片，正事挪到晚上，晚上又占了睡觉的时间。源头也许只是早上那一小时，没有留给最要紧的活。",
+   "en": "Messages chop up the morning, real work moves to the evening, and the evening eats into sleep. It may all go back to that first hour of the day, which wasn't kept for what matters most."
+  },
+  "shared": {
+   "zh": "亲近有时也会倒得太满：什么都要一起，什么都要说尽，反而没了喘气的地方。也许各自关一会儿门，再打开时，共有的那部分会更稳。",
+   "en": "Closeness can be poured too full as well: everything done together, everything told, and no space left to breathe. If you each shut your door for a while, what you share might be steadier when you open it again."
+  },
+  "horizons": {
+   "zh": "热起来一天啃完半本，凉下去几个月不碰，你对学问的兴致像没调好的水温。每周只读几页，反而可能留得住。",
+   "en": "In a hot spell you get through half a book in a day; in a cold one you don't touch it for months. Your appetite for learning is like badly mixed bathwater. A few pages a week might actually stay with you."
+  },
+  "calling": {
+   "zh": "你可能把太多分量放在「做成什么」上，别的几样就被挤到了边上。想成为的那个人，除了工作，也许还会做饭、会闲逛、记得住朋友的生日。",
+   "en": "You may have put so much weight on what you achieve that everything else got pushed to the edge. The person you'd like to become might, apart from the work, also cook, wander about, and remember friends' birthdays."
+  },
+  "community": {
+   "zh": "有一阵天天见面，有一阵谁也不找，你和朋友的来往可能总在两头。愿望也容易这样，要么一口气许十个，要么一个也不想提。",
+   "en": "You may see friends every day for a while, then contact nobody, always at one end or the other. Wishes can go the same way: ten in one breath, or none you care to mention."
+  }
+ }
+}

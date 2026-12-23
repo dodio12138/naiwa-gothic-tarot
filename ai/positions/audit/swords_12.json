@@ -1,0 +1,260 @@
+{
+ "card": "swords_12",
+ "read": 76,
+ "verdict": "画面准确，句子利落，沟通、助力、掂量几段都好用。主要是重复：正位每写一次快，末尾就提醒有人跟不上；逆位建议和家两段跟别的牌几乎一样；共同基础编了两个人的事，思想一段像在数落。",
+ "issues": [
+  {
+   "at": "rev.advice",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "重读的时候只改一处：把最冲的那个词换掉",
+   "why": "和 swords_01 的 rev.advice（写好没发的消息先放一晚、把最冲的那个词换掉、再决定发不发）几乎是同一段；swords_13 的 rev.advice 也是放一晚再删字。英文同样。",
+   "fix": "换成这张牌自己的动作，如「慢下来，听一听再决定」：下次有人反对时，先把对方的意思复述一遍再答。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.roots",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "进屋前在楼下多站两分钟",
+   "why": "和 major_07 的 rev.roots「先在门口站两分钟」、wands_12 的 rev.roots「进门前先在楼下多站一会儿」撞句，major_08 逆位也是火气带进家门。「先挨着的」还让人想到挨打，读来重。",
+   "fix": "换意思：家里的事也被你赶着办，或家是唯一不用抢先的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "能笑着提起上次为一件小事吵翻天",
+   "why": "编了一次具体的争吵，还断言两人已经能笑着说；正在冷战的人读来很假。「你们脾气都急」也替对方下了判断。",
+   "fix": "写共有的脾性并加「在你看来」，不提上次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "夜深时想的，大多是下次怎么吵赢",
+   "why": "断言读者满脑子想赢，加上「忙着替它找理由」「刚冒头就被驳回」，整段是数落，没有余地。",
+   "fix": "保留「结论来得比理由早」，加「也许」，去掉吵赢。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许你不太想承认，自己有点享受赢的感觉",
+   "why": "写作说明点名要避开的 shadow 开头，结尾「说出来并不难堪」也是通用安抚。",
+   "fix": "直接写争赢之后那一下痛快和随后的安静，不说承认，不安抚。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "早上的事做到一半，又被更急的插进来",
+   "why": "病句：「被……插进来」主语和动作对不上。",
+   "fix": "改成「早上的事做到一半，又有更急的插进来」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "偶尔也让慢热的人先发一次言",
+   "why": "正位的收尾反复是「你快，后面的人跟不上」：present（路边想说话的人）、obstacle（没人跟得上）、bond（有人跑得有点喘）、cost（没坐下来听完的谈话）、daily（跟在后面的人）、shared（比你晚一点点头）、calling（一起赶路的人）、community，共八段。",
+   "fix": "留三段左右，其余写果断本身：说清楚之后的轻松、愿意被更好的理由说服、想说却被场合拦着。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "句子说到一半被人接走，谁都会窝火",
+   "why": "和 rev.bond「总被打断、话留了一半的感觉」同一件事，rev.message「快到人家的话还没说完」也是；第七宫和第三宫在同一个牌阵里。",
+   "fix": "communication 写语气和用词，打断只留给 bond。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你手上攥着好几件「马上要做」的事",
+   "why": "逆位「赶」撑了十几段：message、past、present、future、hidden、self、option、body、joy、daily、resources、horizons、calling、environment，其中「停下来返工、补漏洞」在 future、option、cost 三段重复。",
+   "fix": "留六到八段，其余改写出口伤人之后、被流程或场合拦着、听不进意见这几层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "有人说了一句很冲的话，或做了一个没打招呼的决定",
+   "why": "写成别人做下的既成事实，没有余地，也带责怪；和 swords_11 的 rev.disturbance「一句说重了的评语」是同一件事。",
+   "fix": "加「也许」，不指明是别人，换成一次仓促的改动。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一起解决过几次麻烦之后",
+   "why": "编了共同经历和共同的口头禅；和 up.bond「话摊开来说，决定也下得爽利」意思也重。",
+   "fix": "写成「在你看来，你们都……」，去掉往事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "你们的进展很快",
+   "why": "像在说刚开始的恋爱，相处多年的伴侣或老搭档套不进去。",
+   "fix": "写两人之间说话和决定的方式，不说进展。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "也许是谁把话直接挑明了，也许是你自己忽然下了决心",
+   "why": "写作说明点名的 disturbance 骨架「也许是……也许是……」。",
+   "fix": "只取一件事写。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "敢冲的你和懂得收的你",
+   "why": "「X 的你和 Y 的你」骨架，rev.whole「急的是你，事后默默去补救的也是你」也是。画面一手举剑一手握缰已经够用。",
+   "fix": "保留前半句画面，后半句换说法；rev.whole 从一个动作写起。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "far kinder than the “reckless idiot” you call yourself",
+   "why": "idiot 比中文「莽撞的人」重得多，等于替读者骂自己。",
+   "fix": "改成 the “reckless one”。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.gravity",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "连要赢什么都有些模糊",
+   "why": "rev.spirit「跑着跑着有点模糊了」、rev.conflict「起因都模糊了」，三段都是忘了当初为什么。",
+   "fix": "spirit 保留，另两段换收尾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "喜欢一个人也一样，追得太急",
+   "why": "joy 末尾硬接恋爱，跨牌已点名；major_07 的 rev.joy「喜欢一个人就急着要结果」意思也一样。",
+   "fix": "只写玩乐赶场，或整段只写恋爱。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "书只读结尾，旅行只数打卡的地方",
+   "why": "断言读者读书旅行都敷衍，没有余地。",
+   "fix": "加「有时」「容易」，留一个例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "群里争起来，你常是冲得最快的",
+   "why": "说明要求 community 留余地，这里当事实写；后半句「事后想想」又替读者编了一次往事。",
+   "fix": "改成「也许」「有时」，直接写朋友可能只想有人坐在旁边。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "银甲和高举的剑很醒目",
+   "why": "前一句说的是读者出现在人前，这句没有交代就换成牌面，像是读者穿着银甲；英文同样没说 in the card。",
+   "fix": "加「像画里」，把画和人分开。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "哪件都没停稳",
+   "why": "前面是手上攥着事情，「停稳」是说车马，搭不上；英文 none of them steady 也不通顺。",
+   "fix": "改成「哪件都没做完」，英文 none of them finished。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "“Do what you like” is easy to say",
+   "why": "吵架时甩出来的「随便你」，英文通常说 Whatever 或 Suit yourself；Do what you like 听着像许可。",
+   "fix": "换成 “Suit yourself”。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "一口气了断让你向往",
+   "why": "「了断」配上「不留回头的余地」，低落的人可能读成轻生的意思",
+   "fix": "去掉「了断」，只写干脆这一点既吸引人又让人迟疑",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "当时你没有多等",
+   "why": "把猜测的来路当事实写",
+   "fix": "加「可能」「也许」",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "底子因此有几处是空的",
+   "why": "逆位起源的通用骨架「起头没弄好，后来有麻烦」",
+   "fix": "改写火气底下垫着的是什么",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

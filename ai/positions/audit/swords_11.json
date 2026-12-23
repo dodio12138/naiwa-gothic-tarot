@@ -1,0 +1,270 @@
+{
+ "card": "swords_11",
+ "read": 76,
+ "verdict": "画面都对得上（握剑站定、灰鸟、白羽毛、倒伏的长草），大多数段落具体、好读。毛病在两头各靠一件事撑满：正位几乎段段是「多问」，逆位不是「消息不可靠」就是「光说不做」；另有几段编了读者的具体经历，志业一段说得伤人。",
+ "issues": [
+  {
+   "at": "rev.calling",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "能拿出来的作品却还没几件",
+   "why": "断言读者没有成绩，「头头是道」本身带讥讽，再劝「名声少说一点」，合起来是指责。",
+   "fix": "写成一个可能的落差，如「想法也许比作品跑得快」，去掉「头头是道」，不评价作品多少。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "那封回信你迟迟没有点开",
+   "why": "编了一件具体的事；没有这封信的人整段都接不上。",
+   "fix": "改成假设，如「要是答案就在一封没点开的信里，你会……」，或直接写想知道和怕知道。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有些话是从第三个人那里绕回来的",
+   "why": "当事实说对方在背后跟别人讲，没有余地，容易在两人之间种下猜疑。",
+   "fix": "加「也许」「在你听来」，重点放在靠猜代替当面问。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "meaning",
+   "severity": "中",
+   "quote": "问一个你一直装作听懂了的词",
+   "why": "和同牌同向的 up.support「不懂就问，在你这里不算丢脸」、up.self「对没把握的事不愿装懂」相反。五张牌阵、马蹄铁里建议和助力同场，共鸣里建议和自我同场，会自相矛盾。",
+   "fix": "改成「问一个你还没完全弄懂的词」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "看看其中有几条是核实过的，剩下的那些，眼下还只能算传闻",
+   "why": "和 up.factor「有些是你亲眼看到的，有些是听来的，有些只是猜的」是同一件事：掂量消息来源，正逆位没有分开。",
+   "fix": "逆位换成别的考虑，如这件事在嘴上说了多久、动手做过几次。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.shadow",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "可能是怕自己并没有真懂",
+   "why": "和 rev.self「怕说出来显得外行，于是用玩笑带过」同一个意思；rev.hidden 又写挖苦底下压着不服气，三个该分开的角色都是「用嘴遮心虚」。",
+   "fix": "shadow 写光影面里的「爱打探」，或话说重时的那点痛快；self 保留现在这层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "却说不出最早是谁讲的",
+   "why": "逆位「听来的话不可靠」撑了十五段左右：message、past、obstacle、advice、conscious、bond、environment、option、factor、gain、mind、origin、disturbance、gravity、shared、community。message 和 advice「先找到它的出处」几乎是同一条。",
+   "fix": "留六到八段，其余改写牌义里的说话尖刻、问了没人回、身份不方便开口。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "计划跟好几个人讲过了，讲完像是已经做了一半",
+   "why": "rev.joy「故事给朋友讲过三遍，第一页还空着」、rev.calling「作品却还没几件」是同一个例子，rev.persona、resources、horizons 也落在「说得多做得少」。",
+   "fix": "present 或 joy 只留一段讲过没做，另几段换意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.gain",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你有机会大方地问些傻问题，然后真的把它们弄懂",
+   "why": "正位二十段上下都在「问、弄懂」：past、future、obstacle、advice、support、self、option、gain、cost、common、conflict、communication、origin、gravity、shared、roots、joy、daily、calling 等。求知是牌的本意，但撑得太满，option、gain、cost 三段成对出现时像同一段。",
+   "fix": "保留沟通、建议、助力等必要的几段，其余写警觉、站稳了看、新消息到来、年轻人的新鲜劲。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.obstacle",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "问题越问越细，该做的那一步就一直等在门外",
+   "why": "和 up.present「脚下那一步还没迈出去」收在同一处，现状和阻碍同场（多个牌阵）时像重复。",
+   "fix": "present 收在视野或还没拼全的消息上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你在心里补全了前因后果，还配好了语气",
+   "why": "和 up.hidden「已经在心里拆成三种意思」同一个意思，都是过度解读一句话；且当事实说，没有余地。",
+   "fix": "mind 换成停不下来的比较和打听，或加「也许」并换例子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "爱提问的你，底下还有一个怕听错、怕被骗的你",
+   "why": "whole 的通用骨架，两个自己并排再合起来；「怕被骗」又重复了 up.shadow「确认自己没被瞒着」。",
+   "fix": "从站稳、握剑这个姿势写起，不分成两个你。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.shadow",
+   "lang": "zh",
+   "type": "cliche",
+   "severity": "低",
+   "quote": "这一点你不常提起，想要安心，其实也不难懂",
+   "why": "阴影段的通用收尾：先说你不提，再安抚一句。",
+   "fix": "写完那个情形就停，删掉安抚。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一部电影能从散场讨论到下地铁",
+   "why": "替两个人编了共同经历，异地或只是同事的两人套不进去。",
+   "fix": "写成「也许」或换成更通用的习惯，如看到有意思的东西就转给彼此。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "你们正处在互相好奇的阶段",
+   "why": "只适合刚认识的两个人，「彼此还在探底」「聊到很晚」放到多年伴侣、朋友、合作者身上别扭；这个角色三者共用。",
+   "fix": "写两人之间的好奇和试探本身，不说处在哪个阶段。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.calling",
+   "lang": "zh",
+   "type": "position",
+   "severity": "低",
+   "quote": "资历尚浅没关系",
+   "why": "默认读者是新人，有资历的人读来不对。",
+   "fix": "改成「不论做了多久」一类，或直接删去。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "那时的你习惯先观察再开口，待在外围",
+   "why": "替读者说从前的样子，没有余地。",
+   "fix": "加「可能」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "一条新消息打破了原本的说法",
+   "why": "写成既成事实，「谁无意间说漏的半句」在感情问题里容易读成对方有事瞒着。",
+   "fix": "第一句加「也许」，例子换成不牵涉隐瞒的，如一个对不上的日期就够。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "圈子里的闲话跑得比正事快，你有时是听众，有时也递上一句",
+   "why": "把读者的朋友圈和读者自己都说成爱传闲话，没有余地；和 rev.common「一凑到一起就爱聊别人」也撞。",
+   "fix": "加「也许」，改写对群体的愿望：想有人能聊点正事。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.horizons",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "对那个远方的看法却大多是别人的",
+   "why": "断言读者没有自己的见解，后一句「才有自己的答案」像说教；「那个远方」前面没有交代，读着突兀。",
+   "fix": "改成「有些看法也许还是借来的」，收在一个小的尝试上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.joy",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "连喜欢一个人，也常从忍不住想多问两句开始",
+   "why": "跨牌已点名：joy 末尾硬接一句恋爱，全库这个位置有十几段都这样。",
+   "fix": "删掉这句，或整段只写恋爱。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.daily",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "手头的活总在开头",
+   "why": "少了动词，读着像没说完；英文 your work is forever at its beginning 同样别扭。",
+   "fix": "改成「手头的活总是刚开了头又放下」，英文 you never get past the start of anything。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "You still seem to be testing the depth",
+   "why": "「探底」的英文惯用说法是 testing the waters 或 sounding each other out。",
+   "fix": "换成 sounding each other out。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.communication",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "删掉那个用来出气的词",
+   "why": "跨牌清单第 1 条：和 swords_01、12、13 的「换掉一个词」是同一招",
+   "fix": "改成先分清是要说明事情还是只想出气",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "这点含糊留在底下，后来一直跟着",
+   "why": "逆位起源的通用骨架「起头没弄好，后来一直受影响」，也是「消息不可靠」母题",
+   "fix": "改写一句图痛快的话怎样起了头",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们有个共同的小毛病：一凑到一起就爱聊别人",
+   "why": "把两个人的相处当事实写",
+   "fix": "加「也许」「在你看来」",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

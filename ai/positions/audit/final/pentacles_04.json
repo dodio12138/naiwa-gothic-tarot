@@ -1,0 +1,256 @@
+{
+ "card": "pentacles_04",
+ "issues": [
+  {
+   "at": "rev.shadow",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "没留住的东西，你有时会先说成「不想要了」",
+   "why": "「没留住」正是中文里说流产的话，刚流产的人会读成「你说过不想要这个孩子」；英文「couldn't be kept / you never wanted it」同样，而且比中文「不想要了」更重（从来没想要过）。刚被分手的人也会被戳到。",
+   "zh": "送出去又心疼的时候，你有时会说一句「反正也用不上」，这也许是说给自己听的。说的次数多了，哪一样真的舍得，哪一样还惦记着，连自己也不太分得清。",
+   "en": "When you miss something you've given away, you sometimes say you had no use for it anyway, and that may be meant for your own ears. Say it often enough, and it gets hard to tell what you gave gladly from what you still think about.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.factor",
+   "lang": "both",
+   "q": 1,
+   "severity": "高",
+   "quote": "万一真的失去手里这一样，日子会变成什么样，可以想得具体些",
+   "why": "家人重病、正在陪护或等检查结果的人，会读成「把失去他之后的日子想仔细些，其实没那么大」。",
+   "zh": "哪些是缺了就过不下去的，哪些只是留着图个安心，值得分开来看。怕的时候，它们往往混成黑压压一整片，分开以后，各有多大就比较好估了。",
+   "en": "Some of what you're keeping you couldn't do without, and some is there for comfort; it's worth looking at them separately. Fear tends to run them together into one dark mass, and once they're apart, the size of each is easier to judge.",
+   "resolution": "fixed",
+   "note": "成立；改稿的「缺了就过不下去」仍会戳到刚失去亲人的人，换成天天要用的。"
+  },
+  {
+   "at": "up.advice",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "也告诉一个可靠的人它在哪里。安顿好了，就把抱着它的两只手空出来",
+   "why": "把要紧东西安顿好、告诉别人放在哪、然后空出手，很像轻生前交代后事；刚失去亲人的人抱着骨灰或遗物，又会读成「该放下了」。",
+   "zh": "挑最要紧的那一样，收到一个你随时找得到的地方，给自己记一笔放在哪儿。收好以后，先试一个晚上不去查看它。",
+   "en": "Pick the one thing that matters most, put it somewhere you can always find it, and leave yourself a note of where it is. Once it's put away, try going one evening without checking on it.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.message",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "一个位置，一个人，或一个说法",
+   "why": "刚失去亲人或刚分手的人，会把「抱得最紧的一个人」和前半句「别的就拿不了了」连起来，读成「该放下他了」。",
+   "zh": "两只手抱着东西的时候，别的就拿不了了。看一看你把什么抱得最紧：一笔钱，一个位置，或一个说法。",
+   "en": "While both arms are wrapped around something, they can't pick up anything else. See what it is you're holding tightest: a sum of money, a position, an opinion.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.present",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "该有的都在原处，日子没什么大起大落",
+   "why": "刚失去亲人、刚失业的人，日子正塌了一块，读到「该有的都在原处」会很刺；也是把猜测写成事实。",
+   "zh": "你守得很稳，能留在原处的，都尽量留在原处。为了不出差错，你也有一阵没挪过地方了，安稳和发僵，眼下只差一线。",
+   "en": "You're guarding things well, keeping in place whatever can be kept there. To avoid a slip you haven't moved in a while either, and the line between settled and stiff is a thin one just now.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.support",
+   "lang": "both",
+   "q": 3,
+   "severity": "中",
+   "quote": "也存着一点底子，厚薄不论，眼下都能靠一靠",
+   "why": "欠债、没有积蓄的人手里没有底子，助力正好落在他没有的东西上。",
+   "zh": "你清楚自己的底线，这一条本身就能靠一靠。别人催你表态的时候，你可以坐着不动，慢慢想清楚再答。",
+   "en": "You know where your limits are, and that in itself is something to lean on. When people press you for an answer, you can stay seated and think it through before giving one.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "up.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "也不爱欠人。你最看重的是备用的那一份，哪怕不多，它放在那里不动，你才敢安心花其余的",
+   "why": "欠着债的人读到「不爱欠人」像被点名；又默认手里有一份备用钱，还有「其余的」可花。",
+   "zh": "你对钱多半心里有数，进出都记得。你看重的是手里留有一点余地，哪怕眼下还留不出多少，心里记着这件事，花钱时也不那么慌。",
+   "en": "You probably know where you stand with money and remember what goes in and out. What you prize is a little room to spare; even if there isn't much of it just now, keeping it in mind makes spending less unnerving.",
+   "resolution": "fixed",
+   "note": "成立；改稿末句道理不通，也像劝人怎么花钱，重写末句。"
+  },
+  {
+   "at": "rev.past",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "对别人大方，对自己也大方。当时的痛快是真的，过后翻翻口袋的那点心虚，也是真的",
+   "why": "因为生病、失业、家里出事才欠债的人，会读成「是你当时乱花的」。",
+   "zh": "钱和精力，那时大概都在你这里留不久，要用的地方多，开口的人可能也多。有些给得真心，有些是没有办法，过后自己不太够用，也是真的。",
+   "en": "Neither money nor strength probably stayed with you long in those days; there were many calls on both, and perhaps many people asking. Some of it you gave gladly, some you had no choice about, and it's also true that you could end up short yourself.",
+   "resolution": "fixed",
+   "note": "成立；中文照改，英文末句对齐中文。"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "有的是你愿意给的，有的是没拦住的，两样混在一起，你也说不清自己是大方，还是没了主意",
+   "why": "手头紧的人，钱是被房租、账单、药费用掉的；这里只给了「你给掉的」「你没拦住的」两种解释，等于怪他不会管钱。",
+   "zh": "钱到手以后，好像总留不太住。有的是过日子本来就要用的，有的是你愿意给的，有的是一时没拦住的，几样混在一起，光看剩下多少，说明不了你会不会过日子。",
+   "en": "Money doesn't seem to stay long once it arrives. Some of it daily life simply needs, some you meant to give, and some slipped past you. With all of it mixed together, what's left over says little about how well you manage.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "少查一次账",
+   "why": "欠债的人本来就容易躲着不看账，这里像在鼓励他别看；也接近理财建议。",
+   "zh": "你想过得松快一点，先从小处改：出门少回头看一次锁，少囤一样「以后用得上」的东西。你要的，是不用天天守着的日子。",
+   "en": "You'd like life to be easier, and you're starting small: go back to check the lock one time fewer, stock up on one less thing that “might come in useful.” What you want is a life that doesn't need guarding every day.",
+   "resolution": "fixed",
+   "note": "成立；中文照改，英文顺了一下。"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "both",
+   "q": 1,
+   "severity": "中",
+   "quote": "或一份独占的亲近。后来在别人手里看见它，你也许还会心疼一下",
+   "why": "刚分手、被伴侣欺骗的人，会读成「看见他和别人在一起，你心疼一下就过去了」。",
+   "zh": "分出去的东西，可能真的回不来：一笔钱、一个位置，或一件用惯了的旧物。后来在别人手里看见它，你也许还会心疼一下。",
+   "en": "What you share out might really not come back: a sum of money, a position, an old thing you were used to having. Seeing it later in someone else's hands, you may still feel a pang.",
+   "resolution": "fixed",
+   "note": "成立；另把「一个位置」换掉，刚丢了工作的人会想到自己的位子坐了别人。"
+  },
+  {
+   "at": "rev.body",
+   "lang": "both",
+   "q": 2,
+   "severity": "中",
+   "quote": "你也许比平时更懒，胃口和步子都松了些",
+   "why": "乏力、步子变慢的人（包括在等检查结果的），会被告知这只是放松下来，「慢几天也没什么」，等于劝他不用去看；对生病的人说「懒」也伤人。",
+   "zh": "一直绷着的劲也许松了一点，坐下来就不急着起身，吃饭也肯慢慢吃了。从前省掉的休息，可以一点点补回来。",
+   "en": "Some of the tension you've been holding may have eased; once you sit down you're in no hurry to get up, and meals can take their time. The rest you used to skip can be made up little by little.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.common",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "有时一个先松了手，另一个还没跟上",
+   "why": "英文 one lets go before the other is ready 正是说分手或离世的话，被留下的那个人会读成「是你还没学会放手」。",
+   "zh": "你们像在学同一门课：怎么在乎，又不攥得太紧。有时一个已经松快些，另一个还绷着，合适的力道要两个人一起找。",
+   "en": "You seem to be learning the same lesson, how to care without clutching. Sometimes one has already eased up while the other is still tense, and the right amount of pressure is something you have to find together.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.conflict",
+   "lang": "both",
+   "q": 5,
+   "severity": "低",
+   "quote": "学着松手的时候，力道很难一下子对",
+   "why": "和 rev.common「学着不攥太紧，合适的力道一起找」是同一句话；冲突真正的内容在后半段的说一套做一套。",
+   "zh": "磕碰常出在话和手对不上的时候。东西借出去了又惦记，说了「随便用」又去数少了几样，大方和心疼挤在一处，旁边的人不知道该信哪一样。",
+   "en": "Friction tends to come when words and hands disagree. Things are lent and then fretted over; “help yourself” is followed by counting what's gone. With both signals at once, it's hard to know which to believe.",
+   "resolution": "fixed",
+   "note": "成立，照改。"
+  },
+  {
+   "at": "rev.hidden",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "手松得快的时候，也许是想躲开攥着的那份累",
+   "why": "没说是什么东西；送走宠物、把家人送去机构照护的人，会读成「你其实是嫌累，想卸下来」。点明是物件就好。",
+   "zh": "一件东西送得太快的时候，也许是想省掉看管它的那份累，给出去了，就不用再惦记。哪些是真心想给，哪些只是嫌占地方，可能还混在一起。",
+   "en": "When you give your things away very quickly, it may be to spare yourself the work of looking after them: once they're gone, there's nothing to keep an eye on. What you truly wanted to give and what was only taking up space could still be mixed together.",
+   "resolution": "fixed",
+   "note": "成立；英文 give your things away very quickly 像轻生前散东西，改成答应别人来要。"
+  },
+  {
+   "at": "rev.self",
+   "lang": "both",
+   "q": 1,
+   "severity": "低",
+   "quote": "有时觉得终于想开了，有时又觉得是守不住",
+   "why": "没说是什么东西，刚失去亲人或流产的人会读成「你没守住」「该想开了」。",
+   "zh": "你对自己有点拿不准：东西给出去，有时觉得是大方，有时又觉得是不会拒绝。你需要一小块不用分给任何人的地方，其余的才给得安心。",
+   "en": "You're unsure how to see yourself: when you give something away, sometimes it looks like generosity and sometimes like not knowing how to say no. You need one small area that's shared with nobody; then the rest is easier to give.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "全查漏报，通读时补上。"
+  },
+  {
+   "at": "rev.obstacle",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "practiced",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "你在两头之间来回：憋得太久，就一下子全放掉，放完心慌，又抓得比先前更紧。中间那个刚刚好的力道，还没练出来。",
+   "en": "You swing between two ends: after holding back too long you let everything go at once, then panic and grip harder than before. The right amount of pressure in the middle hasn't been practised yet.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  },
+  {
+   "at": "rev.environment",
+   "lang": "en",
+   "q": 4,
+   "severity": "低",
+   "quote": "favor",
+   "why": "美式拼写或用词，统一成英式。",
+   "zh": "周围花钱的理由多，人情也多，东西在你这里过一道手就走了。有人是真的需要，有人只是顺手拿，你一时不好意思细问。",
+   "en": "There are many reasons to spend around you and many favours to return, and things pass through your hands and on. Some people truly need them, others just help themselves, and you feel awkward about asking which.",
+   "by": "fixer",
+   "resolution": "fixed",
+   "note": "只改拼写用词，意思不变。"
+  }
+ ],
+ "doubts": [
+  {
+   "at": "up.other",
+   "ok": true,
+   "note": "写成「在你眼里」，紧的同时写了收好礼物、记得日子，口气不重。"
+  },
+  {
+   "at": "up.bond",
+   "ok": true,
+   "note": "有「也许」，写的是在意，没有说是用户多心。"
+  },
+  {
+   "at": "up.whole",
+   "ok": true,
+   "note": "现在只提集市，没有写城门。"
+  },
+  {
+   "at": "rev.gain",
+   "ok": true,
+   "note": "原来那句套话已经不在了。"
+  },
+  {
+   "at": "rev.*",
+   "ok": false,
+   "note": "松手与留不住的分配没问题，但 rev.past、rev.resources 把留不住钱写成自己的错，已列改法。"
+  },
+  {
+   "at": "up.support",
+   "ok": false,
+   "note": "「没有人催你」已改掉，但「存着一点底子」对没积蓄的人不成立，已列改法。"
+  }
+ ]
+}

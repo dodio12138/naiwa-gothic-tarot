@@ -1,0 +1,283 @@
+{
+ "card": "pentacles_12",
+ "read": 76,
+ "verdict": "画面全部对得上，没有预测和诊断，多数段落具体、位置分得清。主要毛病是母题过满：正位十一段在讲守时守信，逆位十几段在讲照旧不变；个别段落套进关系类牌位会别扭，逆位有两处病句。",
+ "issues": [
+  {
+   "at": "up.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "别人把东西交给你能放心",
+   "why": "正位有十一段落在守时、说到做到上：past（按时到，做完再走）、support（说会做完就真的会做完）、conscious、self（不会掉链子）、other（答应的事都记着，来得准时）、common（说到做到）、persona（守时）、origin（按时做）、gravity（答应过了）、shared（不拖欠）、calling（按时交出去）。其中 conscious 和 calling 的「交给这个人就行」几乎是同一句。",
+   "fix": "留七八段以内，其余改写坚持、耐心、不求快、熟能生巧等别的层次；conscious 与 calling 只留一处「交给你放心」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.option",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "也许觉得踏实，也许有些傍晚会嫌它太平淡",
+   "why": "「踏实，但偶尔嫌平淡」用了四次：other（觉得踏实，偶尔也希望多听到一句心里话）、bond（没觉得少了什么，只是偶尔想添点新鲜）、hopes（一眼望得到头，偶尔让你发慌）、option。关系阵和凯尔特十字里会读到意思相同的段落。",
+   "fix": "hopes 保留，其余三段换掉后半句的转折。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "慢得几乎看不出来",
+   "why": "「进展小得看不出来，回头才知道」在 message、present（天天看着都差不多）、option（每天只往前挪一点，回头才看得出）、cost（看不出成绩的日子）里重复。",
+   "fix": "message 或 option 换一层意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.advice",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "把手上的事切成每天半小时能做完的一份",
+   "why": "advice 也用在双人牌阵的「行动建议：可以先做的一件事」。切成半小时一份、连做七天，只适合任务，放到一段关系里读不通。",
+   "fix": "换成对事、对人都成立的小动作，保留固定、重复、不急着评价的意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.self",
+   "lang": "zh",
+   "type": "position",
+   "severity": "中",
+   "quote": "攒了几天的活儿挤到一天做完，做完又懊恼",
+   "why": "self 还用在「你在这段关系里的状态与需要」「我的需要」。整段只讲赶工，放进关系阵里答非所问。",
+   "fix": "从忽冷忽热、说了没做到这类对事对人都成立的情形写。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "没有把握就先不动",
+   "why": "和 rev.obstacle「没有十成把握，你就不肯动」是同一个意思、同一种说法，正位的来路写成了逆位的毛病。",
+   "fix": "正位只写耐性留下的东西，把「没把握不动」留给逆位。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.disturbance",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "只好去想别的办法",
+   "why": "和 up.disturbance「能不能换个做法」落在同一点：照旧的做法被迫要换。",
+   "fix": "正位改写外来的变化本身，如期限提前，不再落到换做法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "你也许还没发觉它们已经成了行",
+   "why": "正逆位的 present 都用「你也许还没注意到……」收尾（rev：也许你还没注意到，做准备已经悄悄代替了动手）。roles.json 写明不必每段都写这一半。",
+   "fix": "至少一段直接写处境，去掉这个收尾。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.persona",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "低",
+   "quote": "举着星币、目光落在远处的骑士，你不急着让人看手里有什么",
+   "why": "画里星币举在脸旁、与脸齐高、币面朝外，正是让人看得见的姿势；拿它比「不急着让人看」，和画面拧着。画面能支持的只是「自己没有看手里的星币」。",
+   "fix": "落到「自己不去看手里有什么，先看前面的路」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.support",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "That credit is there to draw on",
+   "why": "中文「这份信用是平时攒下的」漏译，少了「平时一点点攒」这层意思。",
+   "fix": "补上 built up over time 一类的说法。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "两样都算进来，才是完整的你",
+   "why": "把人拆成两面再合起来的骨架；rev.whole 也是「画面一紧一松，你也像这样」。正逆位句式雷同。",
+   "fix": "改一段，从具体情形写起，不直接说「完整的你」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "两个人没有吵，也没什么可盼的",
+   "why": "直接断定一段关系没有盼头，没有「你觉得」之类的余地。关系正艰难的人读来会受伤。",
+   "fix": "写成你的感受并留余地，例如近来少了些新话题。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "后来情形变了，规矩还是那几条",
+   "why": "逆位十多段都在讲「照旧、老样子、不肯换」：past、conscious、other、bond、option、cost、mind、origin、roots、daily、shared、horizons、community，advice 和 joy 也从这里出发。牌义里太慢错过时机、拖延、条件不到位几层偏少。",
+   "fix": "留八段左右，其余分给拖延落空、错过时机、条件卡住。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.message",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "留意这句话后面还有没有一个具体的日子",
+   "why": "和 rev.communication「先给一个回话的日子」是同一个提醒。引一句口头话来点题的写法也过密：message、other、communication、persona、shadow、disturbance、gravity、community 都用了。",
+   "fix": "communication 换一个说话的办法，口头话的引用减到三四处。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.mind",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "你先看到的是它哪里行不通",
+   "why": "和 rev.horizons「听到不一样的说法，你容易先挑毛病」意思相同。",
+   "fix": "horizons 只写旧地图要亲自去核对，去掉挑毛病。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.factor",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "会影响快慢各自的分量",
+   "why": "含混，读两遍也不清楚「快慢的分量」指什么。英文 how much weight speed or slowness deserves 同样绕。",
+   "fix": "直说：是哪一种，关系到这件事急不急。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.resources",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "旧东西用到将就",
+   "why": "搭配不当，「用到将就」不成话。",
+   "fix": "改成「旧东西将就着用」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.joy",
+   "lang": "zh",
+   "type": "language",
+   "severity": "中",
+   "quote": "学一样笨手笨脚的新玩意儿",
+   "why": "修饰错位，成了玩意儿笨手笨脚；英文说的是人学得笨拙。",
+   "fix": "把笨手笨脚移到学的人身上。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "听得进风声",
+   "why": "「听得进」配的是意见、劝告；「风声」又容易读成小道消息，意思含混。",
+   "fix": "改成「听得见风声」或「听得进别人的话」，选一个意思。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.spirit",
+   "lang": "zh",
+   "type": "language",
+   "severity": "低",
+   "quote": "也许就在这块地里",
+   "why": "前文没有提过地，「这块地」没有着落，看牌时才能猜出是指田。英文 this same field 同样突兀。",
+   "fix": "先点出画里的田，或直接说「这件事里」。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.past",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "some of what you missed may be a pity",
+   "why": "搭配不自然，英文不说 what you missed is a pity。",
+   "fix": "改成 you may regret some of what you missed 一类。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都把「说到做到」看得很重",
+   "why": "把两个人共有的习惯写成既成事实，没留余地。",
+   "fix": "加「大概」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你们都不爱先拿主意",
+   "why": "同上，把两个人的性子写成事实。",
+   "fix": "加「也许」。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.body",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "你的力气不靠一时冲劲，胜在经用",
+   "why": "断定读者精力经用，生病或疲惫的人读来不符。",
+   "fix": "只写身体多半喜欢规律，不评价力气。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.cost",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "中",
+   "quote": "有人等不及先走了",
+   "why": "正在丧亲、失恋的人容易读成失去了人。",
+   "fix": "换成名额、报名这类时机上的损失。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.future",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "若肯先迈出半步",
+   "why": "和 13、14 逆位 future 同一个骨架：照这样会变糟，松一松也许会好（见 common_pentacles_12 第 6 条）。",
+   "fix": "换成拖成旧事／缺的东西到了反倒接得快。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.conscious",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "别人说你保守，你也认",
+   "why": "「你也认」是把角色说明抄进正文（见 common_pentacles_12 第 4 条）。",
+   "fix": "直接写目标。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}

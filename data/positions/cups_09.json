@@ -1,0 +1,311 @@
+{
+ "card": "cups_09",
+ "up": {
+  "message": {
+   "zh": "有些从前许过的愿，也许已经成了日常，所以不容易被看见。留意手边有没有一样东西，是你当初盼了很久的，它如今未必显眼，你却天天用着。",
+   "en": "Some of your old wishes may have turned into everyday life, which makes them easy to miss. Notice whether something close at hand was once long hoped for; it may not stand out now, though you use it every day."
+  },
+  "past": {
+   "zh": "想要的不多，得到的刚好够，你也许有过这样知足的一段。当时没觉得有多特别，日子照常过着，舒服得让人忘了去数。",
+   "en": "You may have had a contented stretch, not wanting much and getting just enough. It didn't seem special then; the days simply went by, so comfortable that you forgot to count them."
+  },
+  "present": {
+   "zh": "眼下也许有一两样想要的已经在手边，哪怕很小。别的事未必都妥当，得空的时候，先把桌上这一排好好看一遍。",
+   "en": "One or two of the things you wanted may already be here, however small. The rest may not be settled; when you have a moment, take a good look along the row on the table first."
+  },
+  "future": {
+   "zh": "也许会有一段舒服的日子，某个小愿望落了地，心里跟着松快。新的愿望可能隔不了多久就冒出来，中间什么都不缺的那一小段，往往过后才觉得它好。",
+   "en": "There may be a comfortable stretch, with some small wish settling into place and your mood easing with it. A new wish could turn up before long, and the little gap in between, when nothing is lacking, is often appreciated only afterwards."
+  },
+  "obstacle": {
+   "zh": "也许是这张椅子太舒服了，坐垫软，要的东西伸手就能够到。你惦记着有件事该去办，又总觉得再坐一会儿也不耽误。",
+   "en": "Perhaps this seat is a little too comfortable: soft cushions, everything within reach. There's something you've been meaning to see to, yet another few minutes never seem to do any harm."
+  },
+  "advice": {
+   "zh": "挑一件最近做成的事，多小都行，把它摆到看得见的地方，坐到对面，什么都不干，待满一杯茶的工夫。这段时间里，先不谈下一个目标。",
+   "en": "Choose something you've managed lately, however small, and put it where you can see it. Sit down opposite and do nothing for as long as a cup of tea lasts. The next goal can stay out of the room until you've finished."
+  },
+  "support": {
+   "zh": "吃好歇足的人，对付麻烦时手比较稳。那张铺着软垫的长椅先坐一坐，桌上已有的好东西先享用一点，再起身也来得及。",
+   "en": "People who are fed and rested have a steadier hand with trouble. Sit on the cushioned bench a while, enjoy a little of what's already on the table, and there's still time to get up."
+  },
+  "hidden": {
+   "zh": "也许你心里有个很轻的念头：眼下这么顺，最好什么都别动。它可能已经替你推掉了几样新鲜事，用的理由都是「没空」。",
+   "en": "There may be a faint thought at the back of your mind that things are going so well, nothing should be touched. It could already have turned down a few new things for you, always on the grounds of being busy."
+  },
+  "conscious": {
+   "zh": "你要的是实实在在的好日子：睡得足，做的事有回音，愿望一个个划掉。享受在你看来是正经事，和工作一样，值得排进日程。",
+   "en": "What you want is a plainly good life: enough sleep, work that gets a response, wishes crossed off one by one. Enjoyment is a serious matter to you and deserves its place in the diary, just as work does."
+  },
+  "self": {
+   "zh": "你对眼下的自己也许还算满意，像画里那样，往长椅上一坐，坦坦然然的。你需要的，是这份满意不用再向谁证明一遍。",
+   "en": "You may be fairly content with yourself as you are, sitting at ease like the figure on the bench in the card. What you need is not to have to prove that contentment to anybody."
+  },
+  "other": {
+   "zh": "在你看来，对方心满意足，安坐在自己的位置上，不像缺了什么。你替这份自在高兴，偶尔也嘀咕，自己能给的还派不派得上用场。",
+   "en": "In your eyes they are thoroughly content, settled in their place and short of nothing. You're glad of that ease, though now and then you wonder whether what you have to offer is still of any use."
+  },
+  "bond": {
+   "zh": "去哪里，看什么，你们也许都好商量，谁也不太挑。你想从这段相处里得到的，可能有几样已经在手边，得空时可以坐下来，不慌不忙享受一阵。",
+   "en": "Where to go and what to watch may be easily settled, with neither of you fussy. Some of what you'd want from this might already be within reach, and when there's time you can sit back and enjoy it without hurry."
+  },
+  "environment": {
+   "zh": "你身边也许有一处气氛松弛的地方，有人招待，有点好东西可分。待在那里不必逞强，只是人人都很惬意，也就没人提醒你时间。",
+   "en": "There may be somewhere near you where the mood is relaxed, people are hospitable and there's something good to share. You needn't put on a brave front there, though with everyone so comfortable, nobody mentions the time."
+  },
+  "hopes": {
+   "zh": "你盼的是坐下来，踏踏实实地满足一回。有点不安的是别人会怎么看：会不会觉得你在显摆，会不会想，这点事也值得高兴成这样。",
+   "en": "What you want is to sit down and be properly content for once. What makes you uneasy is how it looks: whether people will think you're showing off, or that it's a small thing to be so happy about."
+  },
+  "option": {
+   "zh": "晚饭吃得慢，觉睡得足，喜欢的东西伸手就够得着，可能就是这样一种舒坦。人一顺，说不定话也变多，看谁都顺眼些。",
+   "en": "Slow dinners, enough sleep, the things you like within arm's reach: it could be that sort of comfort. When life goes smoothly you may even grow chattier and find people easier to like."
+  },
+  "factor": {
+   "zh": "先想想，到什么程度对你就算「够」。心里有了这条线，再看眼前的条件，哪些用得上，哪些只是多出来的，会好认一些。",
+   "en": "Consider how much counts as “enough” for you. With that line drawn, it's easier to look at the terms in front of you and tell what you'd use from what is merely extra."
+  },
+  "gain": {
+   "zh": "一样惦记了好久的东西，说不定真能拿到手里。画里九只圣杯在桌上排开，你或许也会有这么一个傍晚：数一数，够了，坐下来慢慢享用。",
+   "en": "Something you've had your eye on for ages might actually come into your hands. Nine cups stand in a row on the table in the card; you could have an evening like that too, counting them, finding it's enough, and sitting down to enjoy it."
+  },
+  "cost": {
+   "zh": "筋骨可能会懒下来。磕碰少了，逼着你长本事的时候也少了，哪天想再拼一把，也许得先花些日子把自己叫醒。",
+   "en": "You may go a little soft. With fewer knocks there are also fewer moments that force you to grow, and if you want to push hard again one day, it might take a while to wake yourself up."
+  },
+  "common": {
+   "zh": "你们可能都懂得享受，肯为一家小馆子绕上半座城。最合拍的时候，往往是吃饱了谁都不说话的那一会儿，也不觉得冷场。",
+   "en": "You may both know how to enjoy yourselves, and would cross half the city for a good little restaurant. You're often most in tune just after eating, when nobody speaks and it doesn't feel awkward."
+  },
+  "conflict": {
+   "zh": "满意这件事，也会惹出不快。你一句「现在这样就很好」，听着可能像「不用再努力了」；反过来问一句「然后呢」，又像在嫌眼前不够。",
+   "en": "Even contentment can cause friction. Your “it's lovely as it is” may sound like “why bother trying,” while a simple “and then what” can come across as saying that this isn't enough."
+  },
+  "communication": {
+   "zh": "高兴就直接说高兴，不用谦虚地补一句「也就那样」。听别人讲喜事也一样，先陪着乐一会儿，再说你的经验和提醒。",
+   "en": "When you're happy, say so, without a modest “oh, it's nothing much” tacked on. The same goes for hearing other people's good news: be glad with them for a bit before offering advice or caution."
+  },
+  "body": {
+   "zh": "你喜欢的舒服大概很具体：软和的靠枕，傍晚的暖光，慢慢嚼的一餐。留意到哪一刻刚刚好，就在那里多待一会儿，余味会比较长。",
+   "en": "The comforts you like are probably quite specific: soft cushions, warm evening light, a meal eaten slowly. When you notice a moment that's just right, stay in it a while; the pleasure tends to linger."
+  },
+  "mind": {
+   "zh": "脑子里也许难得有一小段清静，非想不可的事暂时退到了一边。偶尔转起来，想的也是怎么把好时候留住，要不要囤一点，要不要拍下来。",
+   "en": "There may be a rare quiet spell in your mind, when the things that have to be thought through step aside for a while. When it does stir, it's about how to keep the good moments: whether to stock up a little, whether to take a picture."
+  },
+  "spirit": {
+   "zh": "宏大的道理你不太需要。一个普通的傍晚，听着喷泉的水声坐一会儿，心里冒出一句「够了」，这一天在你看来就有了着落。",
+   "en": "You have little need for grand ideas. On an ordinary evening you sit for a while by the sound of a fountain, think “this is enough,” and the day feels well spent."
+  },
+  "persona": {
+   "zh": "你不太会装忙，心情好就往椅背上一靠，让人看见。跟你谈事得先坐下吃点什么，肚子空着，你不肯进正题。",
+   "en": "You're no good at looking busy. When you're in a good mood you lean back and let it show. Anyone with something to discuss has to eat first, because you won't get to the point on an empty stomach."
+  },
+  "shadow": {
+   "zh": "听人诉苦时，你嘴上安慰着，心里可能闪过一句「幸好没轮到自己」。随后你会格外殷勤些，好像这样就扯平了。",
+   "en": "While you comfort someone, a thought may flicker past: glad it isn't me. Then you turn extra attentive, as if that made things even."
+  },
+  "whole": {
+   "zh": "你不必每次靠下去之前，都先报一遍自己拼过多少。做成事的时候是你，对着一池睡莲发呆、什么也没做成的时候，也是同一个你，分量没有变轻。",
+   "en": "You don't have to recite how hard you've worked each time before leaning back. You're yourself when you've finished something, and just as much yourself gazing at a lily pond with nothing done; you count for no less."
+  },
+  "origin": {
+   "zh": "这件事大概是从一个愿望开始的，愿望很简单，说出来甚至有点孩子气。后来添了许多计划和讲究，底下垫着的还是最初那句「好想要」。",
+   "en": "This probably began with a wish, a simple one that sounded almost childish said aloud. Plans and refinements were added later, but what lies underneath is still that first “oh, I'd love that.”"
+  },
+  "disturbance": {
+   "zh": "打破平衡的，也许是一样惦记已久的东西到了手。原来每天都朝着它使劲，现在那股劲没处放，日子反而不知道怎么排。",
+   "en": "What upset the balance may have been getting hold of something you'd long had your eye on. Every day used to lean towards it, and now that effort has nowhere to go and you're not sure how to arrange your time."
+  },
+  "gravity": {
+   "zh": "事情做成那一刻的痛快，对你很有吸引力：最后一笔落下，后退两步看一看，心里说声「真好」。为了再有一次那样的时刻，麻烦一点你也愿意。",
+   "en": "What pulls you is the pleasure of the moment something is finished: the last stroke goes down, you step back to look, and you think, “lovely.” For another moment like that, you'll gladly take some trouble."
+  },
+  "resources": {
+   "zh": "你舍得把钱花在用得上的地方，好东西买来就是要用的。锁在柜子里不动，在你看来就等于没有；你看重的，是它派上用场、让人高兴的那一刻。",
+   "en": "You're happy to spend on what gets used; good things are bought to be enjoyed. One locked away in a cupboard might as well not exist, as you see it. Its worth lies in the moment it's put to use and pleases someone."
+  },
+  "roots": {
+   "zh": "能让你安心的，也许是一处不催你的地方：钟走得慢，椅子随便坐，窗台上有几盆花。你在那里不必派上什么用场，光是待着，也没人觉得你懒。",
+   "en": "What settles you may be a place that never hurries you, where the clock seems slow, any chair is yours, and there are flowers on the windowsill. You don't have to be of use there; you can just be around and nobody thinks you lazy."
+  },
+  "joy": {
+   "zh": "你很会玩，也舍得为高兴花工夫：选一部片子，调一杯味道刚好的饮料，把灯光弄暗一点。一个人看也很好，要是有谁跟着笑了，快乐又多出一截。",
+   "en": "You're good at fun and willing to take trouble over it: choosing the film, mixing a drink until it's just right, dimming the lamps. It's lovely on your own, and if somebody laughs along, the pleasure grows by another notch."
+  },
+  "daily": {
+   "zh": "手上的事，也许有一两样眼下还算顺，做了多少自己看得见。给一天中间留二十分钟，正经坐下来吃午饭，别再边忙边对付两口。",
+   "en": "One or two of the things on your hands may be going fairly smoothly, and you can see what you've done. Keep twenty minutes in the middle of the day to sit down to a proper lunch, instead of snatching bites while you work."
+  },
+  "shared": {
+   "zh": "让自己高兴，你已经会了，再往前一步，是让人知道你喜欢什么。说得出「这样的下午真好」，亲近的人才有机会和你一起享受。",
+   "en": "You already know how to make yourself happy; the next step is letting someone know what you like. If you can say “I love afternoons like this,” the people close to you get to enjoy them too."
+  },
+  "horizons": {
+   "zh": "你学东西靠亲自尝：到了一个地方，先去找当地人排队的小摊。书上的大道理未必记得住，哪种活法让人舒展，你试一回就有数。",
+   "en": "You learn by tasting. In a new place, you look first for the stall where locals are queuing. Lofty ideas from books may not stick, but let you try a way of living once and you know whether it lets you breathe."
+  },
+  "calling": {
+   "zh": "你也许已经做出过让自己满意的东西，说起来有底气，也有点不想挪窝。往后的路怎么走，可以从「现在还喜欢做什么」想起，不必从缺什么想起。",
+   "en": "You may already have made something you're pleased with; you can speak of it with confidence and don't much want to budge. In thinking about the road ahead, start from what you still love doing, and leave aside what's lacking."
+  },
+  "community": {
+   "zh": "从前许的愿，也许有几样已经悄悄成了，只是没顾上告诉谁。跟朋友说一声，让他们替你高兴，往后的心愿也就比较好意思开口。",
+   "en": "A few of your old wishes may have quietly come true without your getting round to telling anyone. Let your friends be glad for you, and the next wish might be easier to say aloud."
+  }
+ },
+ "rev": {
+  "message": {
+   "zh": "东西刚拿到手，新鲜劲就过去了，这中间隔了多久，值得留意。要是一次比一次短，也许你要的并不在那一类东西里。",
+   "en": "Notice how long it takes for the shine to wear off after you get something. If the gap grows shorter every time, what you're after may not be found among things of that sort."
+  },
+  "past": {
+   "zh": "想要的东西，你也许有一阵子拿到了不少，拆开，看两眼，就摆上了架子。热闹是真热闹，只是一样样数过去，想不起哪一件是真正盼过的。",
+   "en": "For a while you may have got plenty of what you wanted: unwrapped, glanced at, put on the shelf. It was lively enough, but counting them over, you couldn't recall which one you had really longed for."
+  },
+  "present": {
+   "zh": "高兴的事或许也有，只是停在表面，过一会儿就散了。别人问起近况，你也许说得出几件好事，说完自己倒没多大感觉。",
+   "en": "Pleasant things may still happen, but the gladness stays on the surface and soon drifts off. Asked how things are, you may be able to list a few nice things and feel little once you've said them."
+  },
+  "future": {
+   "zh": "下一样想要的东西可能也会到手，高兴的时间或许比上一样还短。也可能有一回你没有再添新的，只把旧的拿出来用，心里那股空劲倒安静了一会儿。",
+   "en": "The next thing you want may come to you as well, and the pleasure might be even shorter than the last. Or there could be one time when you add nothing, use something old instead, and the emptiness goes quiet for a while."
+  },
+  "obstacle": {
+   "zh": "坐垫再软，你也很难安心坐下。一歇着就觉得欠了谁的，或者想起还有人比你更拼，好端端的一个晚上就这样被自己催散了。",
+   "en": "However soft the cushions, you find it hard to sit easy. The moment you rest you feel you owe somebody, or remember that others are working harder, and a perfectly good evening gets chased away."
+  },
+  "advice": {
+   "zh": "下回想买样东西犒劳自己，先放在购物车里过三天。到了第三天再看，你想要的是它本身，还是下单那一下的高兴。",
+   "en": "Next time you feel like buying yourself a treat, leave it in the online basket for three days. On the third, see whether you want the thing itself or just the little thrill of ordering it."
+  },
+  "support": {
+   "zh": "不满足也是一种口味，它分得出什么是真的好吃，什么只是摆得漂亮。下回挑东西，让它先尝一口，能省下不少冤枉钱。",
+   "en": "Dissatisfaction is a kind of palate: it can tell what truly tastes good from what's only arranged nicely. Next time you're choosing, let it have the first bite, and it can save you a few wasted purchases."
+  },
+  "hidden": {
+   "zh": "你的高兴可能要过一道手续：先给人看过，有人点了头，才算真的高兴。没人看见的那些，也许连你自己都没有记上。",
+   "en": "Your happiness may have to pass a checkpoint: somebody sees it, somebody nods, and only then does it count. The moments nobody saw, you perhaps didn't write down even for yourself."
+  },
+  "conscious": {
+   "zh": "你一直在追下一样东西，它叫什么、要花多少，你都说得出来。你认定有了它就能歇下，尽管上一样到手之前，你也是这么说的。",
+   "en": "You're always after the next thing, and you can give its name and its price. You're convinced that once you have it you can rest, although you said the same before the last one arrived."
+  },
+  "self": {
+   "zh": "夸你的话听了不少，落到心里的没几句。你把自己看成一个难满足的人，其实需要的可能很小：有人陪着坐一会儿，不问你近来又做成了什么。",
+   "en": "You've heard plenty of praise, and very little of it has sunk in. You see yourself as someone hard to satisfy, but what you need may be quite small: company for a while, from someone who doesn't ask what you've achieved lately."
+  },
+  "other": {
+   "zh": "你看到的对方什么都有了，又对什么都提不起兴致。挑礼物、选馆子，到了这个人这里你就觉得难，好像怎么做都只换来一句「还不错」。",
+   "en": "You see someone who has everything and can't get excited about any of it. Choosing a present or a restaurant for them feels hard, as if whatever you do earns the same “not bad.”"
+  },
+  "bond": {
+   "zh": "两个人的节目也许排得很满，出游、看戏、见朋友，一静下来反倒不知道说什么。玩得好是真的，散场后那点空落，可能也是真的。",
+   "en": "The two of you may have a full programme of trips, shows and seeing friends, and when it goes quiet you don't know what to say. The fun is genuine, and so, perhaps, is the slight emptiness afterwards."
+  },
+  "environment": {
+   "zh": "你身边劝人「值得拥有」的声音很多：新款，限时，别人都去过了。听久了，很难分出哪些是自己想要的，哪些只是看得多了。",
+   "en": "There are many voices around you saying you deserve this: the new model, the limited offer, the place everyone's been to. After enough of it, it's hard to tell what you want from what you've simply seen too often."
+  },
+  "hopes": {
+   "zh": "你怕那点高兴会用完，所以总想多备几份，备得越多，每一份就越淡。你要的本来是一份能留得久的满足，备到后来，几乎没有一份认真尝过。",
+   "en": "You're afraid the gladness might run out, so you lay in extra, and the more you store the fainter each portion gets. You were after a satisfaction that lasts, and by now hardly any of it has been properly tasted."
+  },
+  "option": {
+   "zh": "热闹可能一场接一场，中间的空当却不太好过。你也许会不停地想下一样要买什么、下一趟去哪里，手里这一样还没捂热。",
+   "en": "One treat might follow another, with the gaps between them harder to sit through. You may keep thinking about the next thing to buy or the next place to go before the present one has warmed in your hands."
+  },
+  "factor": {
+   "zh": "上一样盼来的东西，新鲜劲维持了多久，可以拿来参考。这一次若也差不多，你对它的估价或许会往上走，或许会往下走。",
+   "en": "How long the last thing you'd longed for stayed fresh can serve as a guide. If this one lasted about as long, your estimate of it might go up, or it might come down."
+  },
+  "gain": {
+   "zh": "惦记已久的那样东西，这条路可能让你走近了看清楚。有些向往，隔得远才显得那么大；走近了，它也许就缩回原来的尺寸，心里能空出地方想别的事。",
+   "en": "This road may let you see up close something you've long had your eye on. Some longings look huge only from a distance; nearer to, they might shrink to size and leave room in your mind for other things."
+  },
+  "cost": {
+   "zh": "多出来的那些可能要你慢慢消化：晚睡，超支，第二天没精神。最贵的也许是口味养刁了，从前喜欢的小东西不再能逗你高兴。",
+   "en": "The excess may take some digesting: late nights, overspending, sluggish mornings. Costliest of all might be a spoiled palate, so that the small things you used to like no longer cheer you up."
+  },
+  "common": {
+   "zh": "心情不好就去吃点好的，这一招你们大概都信，也确实管用。用得多了，有些事就只是被一顿饭盖了过去，隔天还坐在原处。",
+   "en": "Something nice to eat for a bad mood: you probably both believe in it, and it does work. Used often enough, though, it means some matters are only covered by a dinner and are still sitting there the next day."
+  },
+  "conflict": {
+   "zh": "样样都有了还在吵，吵的多半就不是东西。「还要怎样」一出口，那点说不清的不满更难启齿，下回只好换个由头：菜咸了，灯太亮了。",
+   "en": "When you have everything and still quarrel, it's probably not over things. Once someone says “what more do you want,” that vague discontent is harder to admit, so next time it borrows an excuse: too much salt, too bright a lamp."
+  },
+  "communication": {
+   "zh": "说「都挺好」之前停一下，把后面那半句也说出来，哪怕只是「就是有点没意思」。先讲明你不是在抱怨谁，听的人就不会急着辩解。",
+   "en": "Before you say “it's all fine,” pause and add the other half, even if it's only “just a bit dull.” Mention first that you aren't blaming anyone, and the listener has less need to defend themselves."
+  },
+  "body": {
+   "zh": "晚上也许总想再撑一会儿，撑到后来，吃了什么、看了什么，都没留下印象。身体想要的可能很简单：一点新鲜空气，早点关灯，还有一顿坐下来慢慢吃的饭。",
+   "en": "At night you may keep staying up a bit longer, until you hardly notice what you're eating or watching. What your body would like could be very simple: some fresh air, lights out early, and a meal eaten slowly at a table."
+  },
+  "mind": {
+   "zh": "你老在心里做一道减法，拿眼前的去减想象里的，答案总是负数。有几样可能从来没被算进去：睡得安稳的一晚，一句顺耳的话，它们也该占一行。",
+   "en": "You keep doing the same subtraction in your head, what's here minus what you'd imagined, and the answer is always negative. A few things may never have been counted: a sound night's sleep, a kind remark. They deserve a line too."
+  },
+  "spirit": {
+   "zh": "让你高兴的事很多，让你觉得值得的事，一时想不起几件。差别也许在于有没有亲手参与：现成的热闹散得快，自己做出来的留得久些。",
+   "en": "Plenty of things please you, but few come to mind that feel worthwhile. The difference may be whether your own hands were in it: ready-made fun is soon gone, while what you made yourself tends to last."
+  },
+  "persona": {
+   "zh": "你把高兴穿得很隆重，像去赴一场天天都有的宴。回到家脱下来，才觉得肩膀发酸，可下回出门前，又顺手披上了。",
+   "en": "You wear your cheerfulness like evening dress, as if there were a banquet every night. At home you take it off and notice your shoulders ache, and next time you go out you reach for it again."
+  },
+  "shadow": {
+   "zh": "有时你可能并不快乐，又怕说出来显得不知好歹，就先替自己数一遍有多幸运。数完了，那点不快乐还在，只是更不好意思开口。",
+   "en": "At times you may be unhappy and afraid that saying so would look ungrateful, so you count up how lucky you are. When you've finished counting, the unhappiness is still there, only harder to mention."
+  },
+  "whole": {
+   "zh": "不满足的那一面，常被你塞到垂地的桌布底下。让它坐上来也好，它胃口大，也最先尝得出敷衍，有它在，你说的「满意」才算数。",
+   "en": "You tend to push your unsatisfied side under the long tablecloth. Let it come and sit at the table; it has a big appetite and is the first to taste a half-hearted effort, so with it there, your “satisfied” means something."
+  },
+  "origin": {
+   "zh": "起步的时候，图的大概是看得见的奖励，做到什么，换来什么，都写得清楚。这个办法很管用，推着你走了很远，只是没教过你拿到之后怎么歇。",
+   "en": "At the start this probably ran on visible rewards, with what to do and what you'd get for it clearly spelled out. It worked well and took you a long way, but it never taught you how to rest once you had the prize."
+  },
+  "disturbance": {
+   "zh": "一次小小的扫兴，也许就够了：盼了很久的一个晚上，过到一半却想回家。事情不大，你却开始疑心，清单上剩下的那些是不是也这样。",
+   "en": "One small letdown may have been enough: an evening long looked forward to, and halfway through you wanted to go home. A minor thing, but it left you suspecting that the rest of the list might be like that too."
+  },
+  "gravity": {
+   "zh": "拉着你的是「再来一点就好」。它说得很轻，也总有道理，一杯、一集、一单，每回只多要一点点，你就这样跟着它走出了好远。",
+   "en": "The pull on you is “just a little more.” It speaks softly and always has a reason, one glass, one episode, one order, asking for only a bit extra each time, and that's how you've followed it so far."
+  },
+  "resources": {
+   "zh": "有些东西，盼的时候很想要，到手以后也许就搁在一边了。你真正舍不得的可能不在账单上，比如一整段没人打扰的时间，它最近被花得最快。",
+   "en": "Some things you badly wanted may have been set aside once they were yours. What you truly hate to part with may not be on any bill, such as a long stretch of undisturbed time, and lately that's what has been going fastest."
+  },
+  "roots": {
+   "zh": "进门先打开屏幕，让声音把屋子填满，这也许已经成了习惯。屋里太静的时候，就让它响着也没关系；哪天有了力气，再添一件愿意慢慢做的小事，比如修一盏旧灯。",
+   "en": "Switching on a screen as you come in, to fill the rooms with sound, may have become a habit. When the place is too quiet, it's all right to leave it on; some day when you have the strength, add a small, slow thing to do there, like mending an old lamp."
+  },
+  "joy": {
+   "zh": "你的快乐多半集中在到手之前：挑颜色，比款式，等门铃响。东西拆开摆好，兴致也就到头了；也许你爱的，本来就是盼着的那几天。",
+   "en": "Most of your fun comes before the thing arrives: choosing the colour, comparing models, listening for the doorbell. Once it's unpacked, the thrill is over. Perhaps what you love is the looking forward."
+  },
+  "daily": {
+   "zh": "你靠小奖励撑过一天，做完一页就刷一会儿手机，刷着刷着忘了回来。奖励没有错，只是来得太勤，活儿反倒像是插播的。",
+   "en": "You get through the day on small rewards, a page of work and then some scrolling, and sometimes forget to come back. Nothing wrong with rewards, but they come so often that the work feels like the interruption."
+  },
+  "shared": {
+   "zh": "你和亲近的人也许什么好的都一起享过，吃的，玩的，用的，近来却有点腻了。少一样，慢一点，两个人反而可能尝出从前那点滋味。",
+   "en": "You and someone close may have enjoyed every good thing together, food, outings, comforts, and lately it has begun to cloy. With one treat fewer and a slower pace, you might find the old taste again."
+  },
+  "horizons": {
+   "zh": "你去过的地方、上过的课，回想起来都有点像，记住的只有招牌。也许下一次可以少走几站，在一处住到认得卖菜的人，再看学到了什么。",
+   "en": "The places you've been and the classes you've taken blur together in memory; only the signboards stand out. Next time, perhaps make fewer stops, and stay in one place until you know the greengrocer by sight."
+  },
+  "calling": {
+   "zh": "九只杯子排齐了，你第二天醒来，觉得和从前没什么两样。名声填不满的那一块，或许要靠一件你真心觉得有用的活儿，慢慢去填。",
+   "en": "The nine cups are all lined up, and you wake the next morning feeling much as you did before. The part that reputation can't fill may need work you honestly find useful, a little at a time."
+  },
+  "community": {
+   "zh": "想要的热闹，有时等得来，有时等不来。来了的那一回，心思要是已经跑到下一场去，眼前这桌人就容易只被你看见一半。",
+   "en": "The good company you wish for turns up some days and not others. When it does, and your mind is already on the next occasion, it's easy to see only half of the people at this table."
+  }
+ }
+}

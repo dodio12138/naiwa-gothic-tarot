@@ -1,0 +1,90 @@
+{
+ "id": "pentacles_04",
+ "name": {
+  "zh": "星币四",
+  "en": "FOUR OF PENTACLES"
+ },
+ "keywords": {
+  "zh": [
+   "守护",
+   "安全感",
+   "吝啬"
+  ],
+  "en": [
+   "Security",
+   "Holding on",
+   "Possessiveness"
+  ]
+ },
+ "upright": {
+  "zh": "紧紧抱着星币、头上顶一枚、脚下踩两枚。守住已有的东西很重要，但抓得太紧也会失去流动。",
+  "en": "Hugging one coin, one on the head, two under the feet. Protecting what you have matters — but grip too hard and nothing can flow."
+ },
+ "reversed": {
+  "zh": "学会放手与分享，或者因为过度紧张反而失去。",
+  "en": "Learning to let go and share — or losing it all by clutching too tight."
+ },
+ "advice": {
+  "upright": {
+   "zh": "想想：你在守护，还是在害怕？",
+   "en": "Ask: are you protecting, or just afraid?"
+  },
+  "reversed": {
+   "zh": "松开一点手，东西才会流进来。",
+   "en": "Loosen your grip so things can flow in."
+  }
+ },
+ "love_work": {
+  "upright": {
+   "love": "占有欲强，或因为害怕失去而不敢投入。",
+   "work": "适合存钱、守住成果，但别太保守。"
+  },
+  "reversed": {
+   "love": "学会信任，给对方空间。",
+   "work": "开始投资或分享资源；也可能是财务失控。"
+  }
+ },
+ "picture": {
+  "zh": "晴朗正午，奶蛙坐在城镇前一张搭着绿色绣金布的石凳上，双手把一枚大金星币抱在胸腹前，头顶稳稳顶着一枚竖立的星币，两只脚各踩在一枚平放在地上的星币上；它眼睛直视前方。背后是城墙塔楼、山上城堡和人潮拥挤的集市帐篷。",
+  "en": "At bright noon, Naiwa sits on a stone bench draped with a green gold-embroidered cloth in front of a town, clasping a large gold pentacle to its chest and belly with both hands, one pentacle balanced upright on its head, and each foot resting on a pentacle lying flat on the ground; it looks straight ahead. Behind are town walls and towers, a hilltop castle, and a crowded market with tents."
+ },
+ "symbols_zh": [
+  "奶蛙正面坐在石凳上，眼睛直视画面前方，嘴是一条平线，表情平静",
+  "一枚金星币竖着顶在头顶上，没有王冠",
+  "双手按着一枚大金星币贴在胸腹前",
+  "两枚金星币平放在石板地上，奶蛙的两只脚各踩一枚",
+  "雕花浅色石凳，奶蛙坐在上面",
+  "石凳靠背左右两侧都搭着深绿色、绣金色葡萄叶、带金流苏的布，右侧那块一直垂到扶手和座面边",
+  "奶蛙身后是带垛口塔楼的城墙、红瓦房屋，山上一座大城堡，城墙上挂着绿底金纹的旗",
+  "城墙前有成排的条纹帐篷集市和许多人群，冒着一股烟",
+  "左侧石柱上和左下角开着暗红近黑的玫瑰",
+  "左侧一朵白百合",
+  "顶上是葡萄叶藤蔓"
+ ],
+ "light": {
+  "zh": [
+   "安全感",
+   "守护"
+  ],
+  "en": [
+   "Security",
+   "Safekeeping"
+  ]
+ },
+ "shadow": {
+  "zh": [
+   "抓得太紧",
+   "自我封闭"
+  ],
+  "en": [
+   "Gripping too tight",
+   "Closing off"
+  ]
+ },
+ "states": {
+  "lack": "钱和精力都留不住，来多少花多少，手里没有一点底，一遇到意外就慌。",
+  "balance": "守住自己的储备和底线，清楚哪些要护着、哪些可以拿出来用，心里有底，也不紧绷。",
+  "excess": "把每一枚都抱得死死的，头上顶着、脚下踩着，不花、不借、不分享，最后连自己也动不了。",
+  "blocked": "想存点底、守住一点东西，可收入不稳或开销太大，怎么护也护不住。"
+ }
+}

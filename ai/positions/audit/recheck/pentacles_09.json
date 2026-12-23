@@ -1,0 +1,152 @@
+{
+ "card": "pentacles_09",
+ "old": {
+  "ok": 17,
+  "not_ok": [
+   {
+    "at": "rev.present",
+    "quote": "外人看着你样样不缺",
+    "why": "对应旧清单 rev.conscious「你在意别人怎么看」那条。conscious 本段已改好，但那条要的是整个逆位「体面、给别人看」最多留七八段。现在从约 20 段降到约 10 段：present、factor、cost、common、persona、whole、spirit、joy、roots、calling；other「光鲜」、community「说一切都好」、environment「爱比较」还在边上。明显好转，仍超。roots「像随时有客人要上门」、spirit「能摆出来给人看的东西」、calling「从外面看很气派」最容易换。",
+    "resolution": "fixed"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "at": "rev.present",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "中",
+   "quote": "东西添了不少，高兴的时间越来越短",
+   "why": "减「体面」时补进来的例子又扎了堆：买东西、添东西、花钱在逆位占了 11 段（message、past、present、future、obstacle、advice、conscious、bond、body、gravity、resources）。present、conscious「一直在照着添」、bond「东西越添越多」、resources「留下的满足不多」说的都是越添越不满足。",
+   "fix": "留六七段，其余换成想自立但条件没跟上、独处时的空这两层。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.hopes",
+   "lang": "zh",
+   "type": "picture",
+   "severity": "中",
+   "quote": "像那只猎鹰，有手托着，身上也系着皮绳",
+   "why": "牌面上的皮绳只系在猎鹰的头罩上，身上和脚上都没有绳子，也没有被拴住；符号清单里皮绳也写在头罩那一句。这段正拿它比「怕被拴住」，用户对着牌看会发现对不上。英文 a leather cord as well 同样。",
+   "fix": "换成画面里有的：有手托着，头上也扣着皮头罩。中英文一起改。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.roots",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你把住处收拾成自己喜欢的样子，一盏灯、一把椅子都有来历",
+   "why": "家这个角色按口径要留余地，这里把用户家里的样子当事实写，与人合住、暂住的人会对不上；逆位同一段有「也许」。",
+   "fix": "加「也许」，或写成让人安心的是什么样的地方。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.community",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "朋友来你这里，总能吃好坐好",
+   "why": "同上，把朋友常来做客当成既成事实，没有余地。",
+   "fix": "加「也许」，或只留后半段向往的圈子。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.past",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你曾经下过一段慢功夫，很多事是一个人扛下来的",
+   "why": "past 按口径是猜测，这句直接断言用户的经历，「也许」只管到最后半句。",
+   "fix": "把「也许」提到第一句。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.whole",
+   "lang": "zh",
+   "type": "repeat",
+   "severity": "低",
+   "quote": "偶尔想赖着别人的你",
+   "why": "和 up.whole「也有想被人照顾一回的时候」是同一层意思，两段又都用一件穿戴收尾（月桂冠可戴可摘、斗篷照样披着），正逆位同一角色分不太开。",
+   "fix": "逆位只留体面和手头发紧两面，或换掉收尾的画面。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.conflict",
+   "lang": "en",
+   "type": "english",
+   "severity": "低",
+   "quote": "easily rub over whether something needed discussing first",
+   "why": "rub over 不是「起摩擦」的说法，读不通。",
+   "fix": "改成 can easily clash over whether something needed discussing first。",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.hopes",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "高",
+   "quote": "对面没有人……又确实是你一直想要的",
+   "why": "对正在丧亲、失恋的人不合适：刚失去伴侣的人会读成「一个人正是你想要的」。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.bond",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "两个人各有各的天地，在一起是出于愿意",
+   "why": "把猜测写成事实：没有写成用户的角度。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.common",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "你们都懂得给彼此留空间",
+   "why": "把猜测写成事实：没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "这件事的地基是你自己打的",
+   "why": "把猜测写成事实：没有余地。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "up.disturbance",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "日子本来过得很顺，一个念头忽然冒出来",
+   "why": "把猜测写成事实：没有余地，正遇上难事的人对不上。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  },
+  {
+   "at": "rev.origin",
+   "lang": "zh",
+   "type": "boundary",
+   "severity": "低",
+   "quote": "后来的不自在也多少从这里来",
+   "why": "把猜测写成事实；而且落在「后来的麻烦从这来」的老骨架上。",
+   "fix": "已改，中英一起。",
+   "by": "fixer",
+   "resolution": "fixed"
+  }
+ ]
+}
