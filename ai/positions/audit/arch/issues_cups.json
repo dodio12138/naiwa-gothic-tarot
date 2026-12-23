@@ -1,0 +1,251 @@
+[
+ {
+  "card": "cups_02",
+  "at": "states.blocked",
+  "q": 3,
+  "severity": "低",
+  "why": "刚分手或单恋的人点开，读到「两边都有心意」，等于替对方表了态，会接着等",
+  "zh": "有心靠近，却被距离、身份或时机隔开，杯子伸出去了，就是碰不到一起。",
+  "en": "You want to come closer, but distance, roles or timing stand between; the cup is held out and still can't touch the other."
+ },
+ {
+  "card": "cups_04",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "抑郁或刚失去亲人、对什么都提不起劲的人，会读成「机会给你了，是你自己不看」",
+  "zh": "抱着手臂坐得太久，什么都觉得没意思，真正合适的机会递到身边，也提不起力气抬眼。",
+  "en": "Arms folded for too long, nothing seeming worth the trouble — even when the right chance is held out beside you, there's no strength to look up."
+ },
+ {
+  "card": "cups_04",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "低",
+  "why": "抑郁或处境确实变糟的人，会把「东西没有变差」读成研究在说自己没事、只是腻了",
+  "zh": "布里克曼与坎贝尔在 1971 年提出「享乐跑步机」：人对好事会逐渐习惯，满足感回落到原来的水平。圣杯四面前的三只杯可以这样类比：有时东西没有变差，只是不再新鲜。",
+  "en": "In 1971 Brickman and Campbell described the \"hedonic treadmill\": people grow used to good things and satisfaction drifts back to its usual level. The three cups before the Four can be read this way — sometimes nothing got worse, it just stopped being new."
+ },
+ {
+  "card": "cups_05",
+  "at": "shadow",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲的人单看这个词，会读成难过是自己沉溺，该停了",
+  "zh": [
+   "困在遗憾里",
+   "自责"
+  ],
+  "en": [
+   "Caught in regret",
+   "Self-blame"
+  ]
+ },
+ {
+  "card": "cups_05",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "刚丧亲或流产的人读到「难过一阵」「哭完之后」，像悲伤有期限，到点就该去数剩下的",
+  "zh": "允许自己为倒掉的杯难过，不给它定期限；哪天愿意了，再回头看看还剩下什么。",
+  "en": "Letting yourself be sad over the spilled cups, with no deadline set; whenever you feel ready, you can turn and see what still stands."
+ },
+ {
+  "card": "cups_05",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "高",
+  "why": "丧亲或受过创伤、画面自己反复闪回的人，会读成「是你非要回放，还不珍惜剩下的」",
+  "zh": "那一刻一遍遍地自己重演，眼里全是洒掉的部分，还立着的两只杯，怎么也看不进去。",
+  "en": "The moment keeps replaying itself, and what spilled fills the whole view; the two cups still standing just don't register."
+ },
+ {
+  "card": "cups_06",
+  "at": "shadow",
+  "q": 1,
+  "severity": "低",
+  "why": "想念逝者的人单看「沉溺」，会读成怀念是毛病",
+  "zh": [
+   "困在过去",
+   "美化回忆"
+  ],
+  "en": [
+   "Stuck in the past",
+   "Gilding memories"
+  ]
+ },
+ {
+  "card": "cups_06",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲、离婚或生病后，以前确实更好的人，会把「不肯出来」读成「你该放下了」",
+  "zh": "总觉得以前什么都更好，拿回忆去比较今天，人还留在旧庭院里，一时找不到出来的路。",
+  "en": "Everything was better before; today is always measured against memory, and you are still in the old courtyard, not yet finding the way out."
+ },
+ {
+  "card": "cups_07",
+  "at": "states.lack",
+  "q": 4,
+  "severity": "低",
+  "why": "英文漏了「也不问自己还想要什么」；「不敢」也会把被生计压着、顾不上想的人说成胆小",
+  "zh": "觉得做梦是浪费时间，也顾不上问自己还想要什么，眼前只剩现成的那一条路。",
+  "en": "Dreaming seems a waste of time, what you still want goes unasked, and only the ready-made road is left in view."
+ },
+ {
+  "card": "cups_08",
+  "at": "name",
+  "q": 2,
+  "severity": "中",
+  "why": "「离去者」是对逝者的说法，the departing 在英文里也指临终的人；丧亲或有轻生念头的人抽到，这个名字会直接指向死亡，也给整张牌定了调。这个名字除 data/archetypes.json 外只在 docs/design-cosmos.md 出现",
+  "zh": "寻路者",
+  "en": "The Seeker"
+ },
+ {
+  "card": "cups_08",
+  "at": "light",
+  "q": 1,
+  "severity": "中",
+  "why": "「放下」单独列成光明面，丧亲或刚分手的人会读成「该放下了」；和「离去者」「安静走开」连起来更重",
+  "zh": [
+   "诚实",
+   "寻找"
+  ],
+  "en": [
+   "Honesty",
+   "Seeking"
+  ]
+ },
+ {
+  "card": "cups_08",
+  "at": "shadow",
+  "q": 1,
+  "severity": "中",
+  "why": "从伤害里逃出来的人，会看到「逃离」被列成缺点；「一走了之」也会刺到有轻生念头的人和自杀者的家属",
+  "zh": [
+   "回避",
+   "有头无尾"
+  ],
+  "en": [
+   "Avoidance",
+   "Leaving things half done"
+  ]
+ },
+ {
+  "card": "cups_08",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣伤害或被生计困住的人，会读成「你明明知道，是你自己舍不得走」",
+  "zh": "隐约觉得这里不再滋养自己了，可投入过那么多，要走谈何容易，就这样一天天留着。",
+  "en": "You sense this place no longer feeds you, but so much has gone into it that leaving is no simple thing, and so you stay, day after day."
+ },
+ {
+  "card": "cups_08",
+  "at": "states.balance",
+  "q": 2,
+  "severity": "高",
+  "why": "有轻生念头的人会把「收拾好、安静地走开」读成对告别的认可；被伤害的人还会读到「眼前的没有错」",
+  "zh": "眼前的就算没有错，也不再是自己要的；想好要去找什么，跟信得过的人说一声，再动身。",
+  "en": "Even if nothing here is wrong, it isn't what you need anymore; you work out what you're looking for, tell someone you trust, and then set out."
+ },
+ {
+  "card": "cups_08",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "低",
+  "why": "凭直觉离开危险关系的人，会读成「一觉得不对劲就走」是自己的毛病",
+  "zh": "一不顺心就离开，什么都不收尾，换了很多地方，带着的空缺却还是同一个。",
+  "en": "Leaving at the first disappointment without closing anything; many places later, the same emptiness is still in your pack."
+ },
+ {
+  "card": "cups_08",
+  "at": "states.blocked",
+  "q": 2,
+  "severity": "高",
+  "why": "有轻生念头或重病的人会读成「心已准备好走，只是被责任拖着」，这正是危险时的想法",
+  "zh": "想换个地方重新开始，却被责任、经济或承诺绑着，走不开，只能在原地望着远处的山。",
+  "en": "You want to start afresh somewhere else, but duty, money or promises hold you in place, and the far mountains can only be watched."
+ },
+ {
+  "card": "cups_08",
+  "at": "domains.astral.text",
+  "q": 2,
+  "severity": "中",
+  "why": "「消融与超越」紧接「主动放下、转身远行」，有轻生念头或丧亲的人会读成主动离世",
+  "zh": "圣杯八对应双鱼座第一旬与土星，黄金黎明称「放弃成功之主」。土星象征界限、时间与取舍，双鱼是变动水象，指向消融与超越。严肃的土星落进流动的水里，呼应离开已有的成果，去走另一条路。",
+  "en": "The Eight of Cups is the first decan of Pisces under Saturn — the Golden Dawn's Lord of Abandoned Success. Saturn speaks of limits, time and hard choices; Pisces, mutable water, of dissolving and going beyond. Sober Saturn in moving water echoes leaving a success behind to take another road."
+ },
+ {
+  "card": "cups_08",
+  "at": "domains.psyche.text",
+  "q": 2,
+  "severity": "低",
+  "why": "长期治疗或陪护中的人，会把「前景已不值得」接「不让付出的代价决定」读成研究支持自己放弃",
+  "zh": "阿克斯与布卢默在 1985 年的研究描述了这种倾向：因为已经投入很多，就继续投入，即使前景已不值得。圣杯八的转身可以这样类比：投入过多少是一回事，接下来想走哪条路是另一回事。",
+  "en": "Arkes and Blumer's 1985 studies described the tendency to keep investing because so much has already gone in, even when the prospects no longer justify it. The Eight's turning away can be read as keeping two questions apart: how much has been spent, and which road you want next."
+ },
+ {
+  "card": "cups_08",
+  "at": "domains.symbol.text",
+  "q": 2,
+  "severity": "中",
+  "why": "「离开不是因为这里不好」像在替告别辩解，自杀者家属和有轻生念头的人都会往那边读",
+  "zh": "左下岩石上，八只银金杯排成整齐的两排，每排四只，看不出缺了什么。奶蛙拄着钩头木杖，背对它们沿湖边小路走开。八只杯都好好的，只是奶蛙要找的东西不在里面。",
+  "en": "On the rocks at lower left, eight silver-gold cups stand in two neat rows of four, nothing visibly missing. Naiwa, leaning on a hook-topped staff, walks away from them along the lakeside path. The cups are all fine; what Naiwa is looking for just isn't in them."
+ },
+ {
+  "card": "cups_09",
+  "at": "states.lack",
+  "q": 3,
+  "severity": "低",
+  "why": "欠债、失业或生病的人点开「不足」，读到「想要的大多已经到手」，既不是事实，又像在说自己不知足",
+  "zh": "有些想要的已经到手，却总在数还差什么，坐不下来好好享受一会儿。",
+  "en": "Some of what you wanted has arrived, yet you keep counting what's missing and can't sit still long enough to enjoy it."
+ },
+ {
+  "card": "cups_09",
+  "at": "states.blocked",
+  "q": 3,
+  "severity": "低",
+  "why": "手头紧或在陪护的人，会读到「该有的都有了」这句不成立的断言",
+  "zh": "眼前有可以享用的东西，却因为忙碌、愧疚或在意别人的眼光，没法安心坐下来。",
+  "en": "There is something here to enjoy, but busyness, guilt or worry about how it looks keeps you from sitting down to it in peace."
+ },
+ {
+  "card": "cups_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "被家人伤害过或独居的人，会把「明明有人」「不敢」读成「是你自己不肯融入」",
+  "zh": "身边有人，却总觉得自己是外人，不知道能把心放进哪个家、哪个群体里。",
+  "en": "There are people around, yet you always feel like the outsider, unsure which family or group you could set your heart down in."
+ },
+ {
+  "card": "cups_12",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "被拒绝过或受过伤、一时迈不出去的人，会被「不肯」说成不愿意努力",
+  "zh": "心动了也只放在心里，等对方先开口，朝想要的人或事走的那一步，总也迈不出去。",
+  "en": "The heart is stirred but the feeling stays inside; you wait for the other to speak first, and the step toward what you want never quite gets taken."
+ },
+ {
+  "card": "cups_14",
+  "at": "states.blocked",
+  "q": 1,
+  "severity": "中",
+  "why": "夹在家庭争吵或暴力里的人，会读成「坐着忍一忍，等它过去」",
+  "zh": "想居中调和，却没人愿意听，或者处境不允许表明立场；浪还在打，单凭一个人压不平。",
+  "en": "You'd like to mediate, but no one will listen, or your position won't let you take a side; the waves keep coming, and one person can't calm them alone."
+ },
+ {
+  "card": "cups_14",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "低",
+  "why": "正在崩溃或哀伤的人，会读成撑不住就是情绪不成熟",
+  "zh": "扇贝靠背的石王座直接立在翻滚的海浪里，白浪拍打底座，远处帆船起伏，戴金冠的奶蛙平静地坐着。风浪并没有停，只是没能把奶蛙冲走，像情绪很大的时候，人还坐得住。",
+  "en": "A scallop-backed stone throne stands right in the rolling sea, white surf beating at its base and a ship pitching in the distance, while Naiwa, crowned, sits calmly upon it. The storm hasn't stopped; it just isn't carrying Naiwa away — like feelings running high while you still keep your seat."
+ }
+]

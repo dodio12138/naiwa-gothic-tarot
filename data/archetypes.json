@@ -34,16 +34,16 @@
    },
    "states": {
     "lack": {
-     "zh": "停在熟悉的地方不肯动身，每一步都要先确认安全，新的可能还没开始就被放下。",
-     "en": "Staying where things are familiar, needing every step to be safe first; new possibilities are set down before they begin."
+     "zh": "留在熟悉的地方，每一步都想先确认安全，新的可能还没开始就被放下。",
+     "en": "Staying where things are familiar, wanting each step to be safe first; new possibilities are set down before they begin."
     },
     "balance": {
      "zh": "带着好奇出发，不必知道终点，边走边看，随时愿意调整路线。",
      "en": "Setting out with curiosity, not needing to know the destination, watching along the way and willing to change course."
     },
     "excess": {
-     "zh": "只顾往前跳，不看脚下，把出发本身当成目的，一路留下没收尾的事。",
-     "en": "Leaping ahead without looking down, treating departure as the goal itself and leaving unfinished things along the road."
+     "zh": "只顾往前赶，不看脚下，把出发本身当成目的，一路留下没收尾的事。",
+     "en": "Rushing ahead without watching the road, treating departure as the goal itself and leaving unfinished things along the way."
     },
     "blocked": {
      "zh": "想出发却被处境拦住，责任、条件或时机都不允许，包袱收好了却迈不出门。",
@@ -152,8 +152,8 @@
    },
    "states": {
     "lack": {
-     "zh": "想法很多却停在脑中，手边的工具迟迟没有拿起，事情一直停在「也许可以」。",
-     "en": "Many ideas that stay in the head; the tools at hand are never picked up, and things remain at \"maybe\"."
+     "zh": "想法很多却还停在脑中，手边的工具一时没有拿起，事情一直停在「也许可以」。",
+     "en": "Many ideas that stay in the head for now; the tools at hand are not yet picked up, and things remain at \"maybe\"."
     },
     "balance": {
      "zh": "把知识、工具和意图对准同一处，让想法一步步落成看得见的东西。",
@@ -270,8 +270,8 @@
    },
    "states": {
     "lack": {
-     "zh": "只信摆在明处的信息，忽略细微的感受与迹象，答案出现了也认不出来。",
-     "en": "Trusting only what is in plain sight and passing over faint feelings and signs, so an answer goes unrecognized when it appears."
+     "zh": "只看得到摆在明处的信息，细微的感受与迹象从旁边滑过，答案出现了也当成平常事。",
+     "en": "Seeing only what is in plain sight; faint feelings and signs slip by, and when an answer appears it passes for something ordinary."
     },
     "balance": {
      "zh": "安静地观察，允许未知暂时保持未知，到合适的时候才把看到的说出口。",
@@ -388,8 +388,8 @@
    },
    "states": {
     "lack": {
-     "zh": "照顾总是顾不上，自己和身边的人都缺少养分，生长停在了半途。",
-     "en": "Care keeps falling through; oneself and those nearby go without nourishment, and growth stops halfway."
+     "zh": "照顾总被别的事挤到后面，自己和身边的人都有些缺养分，许多事长得很慢。",
+     "en": "Care keeps getting crowded out by other things; oneself and those nearby run short of nourishment, and many things are slow to grow."
     },
     "balance": {
      "zh": "给出足够的温暖与空间，让人和事按照自己的节奏慢慢长出来。",
@@ -742,16 +742,16 @@
    },
    "states": {
     "lack": {
-     "zh": "与人保持着安全距离，不愿投入也不愿决定，关系一直停在若即若离。",
-     "en": "Keeping a safe distance, unwilling to commit or to decide; the bond stays half-near, half-far."
+     "zh": "与人保持着安全距离，还没准备好投入，也还没拿定主意，关系一直停在若即若离。",
+     "en": "Keeping a safe distance, not ready to commit or to decide; the bond stays half-near, half-far."
     },
     "balance": {
      "zh": "真诚地靠近对方，也清楚自己看重什么，在联结之中做出自己的选择。",
      "en": "Drawing close sincerely while knowing what one values, and making one's own choice within the bond."
     },
     "excess": {
-     "zh": "把全部重心放在关系上，离开对方就失去方向，选择也交给了别人。",
-     "en": "Putting all one's weight on the relationship; without the other there is no direction, and choices are handed away."
+     "zh": "把全部重心放在关系上，朋友和自己的打算都往后挪，选择也交给了别人。",
+     "en": "Putting all one's weight on the relationship; friends and one's own plans slide back, and choices are handed away."
     },
     "blocked": {
      "zh": "有想靠近的人或想做的选择，却被距离、处境或他人的意愿隔开。",
@@ -990,8 +990,8 @@
      "en": "Pushing instinct down and holding calm by sheer effort; it looks like restraint but is a constant struggle."
     },
     "blocked": {
-     "zh": "想安抚内心的躁动，却一直处在紧张的处境里，找不到喘息的余地。",
-     "en": "Wanting to soothe inner unrest while staying in tense circumstances, with no room to breathe."
+     "zh": "想安抚内心的躁动，却被紧张的处境困住，找不到喘息的余地。",
+     "en": "Wanting to soothe inner unrest but caught in tense circumstances, with no room to breathe."
     }
    },
    "domains": {
@@ -1104,8 +1104,8 @@
      "en": "Stepping aside at the right time to sort through what was seen and thought, then bringing the understanding back."
     },
     "excess": {
-     "zh": "越走越远，不再回来，把独处变成了隔绝，觉得别人都不会懂。",
-     "en": "Going further and further without returning, until solitude becomes separation and others seem unable to understand."
+     "zh": "独处的时间越拉越长，和人的来往渐渐少了，心里的话也觉得没人会懂。",
+     "en": "Time alone stretches on, contact with others thins out, and it comes to seem that no one would understand."
     },
     "blocked": {
      "zh": "需要一段独处和思考的时间，却被事务与人情围住，灯一直点不起来。",
@@ -1131,8 +1131,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "北欧神话中，奥丁以一只眼睛为代价，换得饮用密米尔泉水的机会，从而获得智慧。它帮助理解智者：真正的理解往往需要付出与舍弃。",
-      "en": "In Norse myth, Odin gave one eye for a drink from Mímir's well and gained wisdom by it. The story helps frame the Sage: real understanding often asks for something to be given up."
+      "zh": "北欧神话中，奥丁以一只眼睛为代价，换得饮用密米尔泉水的机会，从而获得智慧。借它看智者对理解的看重；这代价属于神话，不是说理解都要拿失去换。",
+      "en": "In Norse myth, Odin gave one eye for a drink from Mímir's well and gained wisdom by it. The story shows how much the Sage values understanding; the price belongs to the myth, not to everyone who wants to understand."
      }
     },
     "psyche": {
@@ -1214,8 +1214,8 @@
    },
    "states": {
     "lack": {
-     "zh": "把局面当成固定不变，计划一成不变，变化来了只觉得意外和措手不及。",
-     "en": "Treating the situation as fixed and the plan as unchangeable, so change arrives only as a shock."
+     "zh": "局面看上去一直安稳，计划也就没留别的余地，变化来时格外措手不及。",
+     "en": "The situation has looked settled and the plan left little slack, so change arrives as a shock."
     },
     "balance": {
      "zh": "看见事情的起落自有节奏，在变化中调整位置，顺势而行而不随波逐流。",
@@ -1450,8 +1450,8 @@
    },
    "states": {
     "lack": {
-     "zh": "始终用同一个角度看问题，不肯停下来，越用力越绕回原处。",
-     "en": "The problem is always viewed from the same angle; there is no pausing, and the harder the push, the more it circles back."
+     "zh": "始终用同一个角度看问题，连停一停的空当都没有，越用力越绕回原处。",
+     "en": "The problem is always viewed from the same angle; there is no chance to pause, and the harder the push, the more it circles back."
     },
     "balance": {
      "zh": "主动停一停，把惯常的视角倒过来，在等待里让新的理解慢慢浮现。",
@@ -1474,8 +1474,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明传统把倒吊人配给水元素（现代另配海王星）。水象征承纳与随形，呼应倒悬时放下对抗、让视角自己转过来。",
-      "en": "The Golden Dawn assigns the Hanged Man to elemental Water (modern astrology adds Neptune). Water symbolises receiving and yielding to shape — like hanging still, resistance set down, the view turning by itself."
+      "zh": "黄金黎明传统把倒吊人配给水元素（现代另配海王星）。水象征承纳与随形，呼应这张牌换了位置、视角也随之转过来的样子。",
+      "en": "The Golden Dawn assigns the Hanged Man to elemental Water (modern astrology adds Neptune). Water symbolises receiving and yielding to shape — like the card's view, which turns once the position changes."
      }
     },
     "mythos": {
@@ -1485,8 +1485,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "北欧诗篇《高人的箴言》里，奥丁在树上悬挂九夜，献祭于自己，得到卢恩文字。借它理解主动的悬停怎样换来领悟。",
-      "en": "In the Norse Hávamál, Odin hangs nine nights on a tree, sacrificed to himself, and wins the runes. The story shows how a chosen suspension can pay out in understanding."
+      "zh": "北欧诗篇《高人的箴言》里，奥丁在树上悬挂九夜，献祭于自己，得到卢恩文字。倒吊人只借它的停顿与换位，不是说受苦才有领悟。",
+      "en": "In the Norse Hávamál, Odin hangs nine nights on a tree, sacrificed to himself, and wins the runes. The card borrows only the pause and the changed view, not the idea that insight must be paid for in pain."
      }
     },
     "psyche": {
@@ -1496,8 +1496,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "认知重评指换一种方式理解同一处境，从而改变感受。事情没变，看法变了——与倒吊人的换位相近，只作对照。",
-      "en": "Cognitive reappraisal means reading the same situation differently, which changes how it feels. The facts stay; the reading shifts — close to the Hanged Man's reversal, offered only as a comparison."
+      "zh": "认知重评指换一种方式理解同一处境，从而改变感受。它与倒吊人的换位相近，只作对照；难受并不等于看法有错。",
+      "en": "Cognitive reappraisal means reading the same situation differently, which changes how it feels. It is close to the Hanged Man's reversal, offered only as a comparison; feeling bad does not mean you are seeing it wrongly."
      }
     },
     "logos": {
@@ -1543,45 +1543,45 @@
     "en": "The Transformer"
    },
    "drive": {
-    "zh": "结束并更新",
-    "en": "Ending and renewing"
+    "zh": "在变化里更新",
+    "en": "Renewing through change"
    },
    "light": {
     "zh": [
-     "放下",
+     "留住要紧的",
      "转化"
     ],
     "en": [
-     "Letting go",
+     "Keeping what matters",
      "Transformation"
     ]
    },
    "shadow": {
     "zh": [
      "毁灭",
-     "抗拒改变"
+     "卡在旧处"
     ],
     "en": [
      "Destruction",
-     "Resisting change"
+     "Caught in the old"
     ]
    },
    "states": {
     "lack": {
-     "zh": "该结束的事一拖再拖，旧形式已经空了仍被留着，新的东西进不来。",
-     "en": "What should end keeps being postponed; the old form is hollow but kept, and nothing new can come in."
+     "zh": "旧的安排已经不合用，日子却还照着它过，新的东西一时进不来。",
+     "en": "An old arrangement no longer fits, yet the days still run by it, and for now little that is new can come in."
     },
     "balance": {
-     "zh": "承认一个阶段已经走完，好好收尾，把空出的位置留给接下来的东西。",
-     "en": "A chapter is acknowledged as finished, closed with care, and the space it leaves is held open for what comes next."
+     "zh": "承认一个阶段已经过去，要紧的留下，其余的慢慢换，给往后的日子留出地方。",
+     "en": "A phase is acknowledged as over; what matters is kept, the rest changes bit by bit, and there is room for the days ahead."
     },
     "excess": {
-     "zh": "一不顺就推倒重来，切断得太快太彻底，连还有用的部分也一起舍去。",
-     "en": "At the first setback everything is torn down; cuts come too fast and too deep, and what still works is thrown out too."
+     "zh": "一不顺就推倒重来，换得太快太彻底，连还有用的部分也一起舍去。",
+     "en": "At the first setback everything is torn down; change comes too fast and goes too far, and what still works is thrown out too."
     },
     "blocked": {
-     "zh": "已经准备好结束，外在条件却迟迟不允许，人悬在旧与新之间。",
-     "en": "The ending is ready, but outer conditions will not allow it yet, leaving things suspended between old and new."
+     "zh": "想换一种过法，外在条件却还不允许，人卡在旧与新之间。",
+     "en": "A change is wanted, but outer conditions do not allow it yet, leaving things caught between old and new."
     }
    },
    "domains": {
@@ -1603,8 +1603,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "古典传说中的不死鸟在寿命尽头死去，又从自身遗骸或灰烬中重生。借它理解死神牌：终结不是句号，而是更新的前提。",
-      "en": "The phoenix of classical legend dies at the end of its life and is reborn from its own remains or ashes. It helps read Death: an ending not as a full stop, but as the condition for renewal."
+      "zh": "古典传说中的不死鸟在寿命尽头死去，又从自身遗骸或灰烬中重生。死神牌借这个传说讲生活阶段的更替，不是讲人的生死。",
+      "en": "The phoenix of classical legend dies at the end of its life and is reborn from its own remains or ashes. Death borrows the legend to speak of phases of life changing over, not of dying."
      }
     },
     "psyche": {
@@ -1614,8 +1614,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "施特勒贝与舒特的双程模型认为，面对丧失，人会在「面对失去」与「重建生活」间来回摆动。借它看：放下与更新常交替进行。",
-      "en": "Stroebe and Schut's dual process model holds that people facing loss move between attending to the loss and rebuilding life. Through it, letting go and renewal tend to alternate."
+      "zh": "施特勒贝与舒特的双程模型认为，面对丧失，人会在「面对失去」与「重建生活」间来回摆动。借它看：难过和过日子可以交替着来。",
+      "en": "Stroebe and Schut's dual process model holds that people facing loss move between attending to the loss and rebuilding life. Through it, grieving and getting on with the day can take turns."
      }
     },
     "logos": {
@@ -1625,8 +1625,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "赫拉克利特说，人不能两次踏进同一条河流：河还在，水已不同。借它理解死神牌：结束本身就是延续的一部分。",
-      "en": "Heraclitus held that no one steps into the same river twice: the river remains, the water does not. Through it, ending is part of continuing."
+      "zh": "赫拉克利特说，人不能两次踏进同一条河流：河还在，水已不同。借它理解死神牌：日子还在继续，样子会变。",
+      "en": "Heraclitus held that no one steps into the same river twice: the river remains, the water does not. Through it, the Death card says that days go on, though their shape changes."
      }
     },
     "genesis": {
@@ -1636,8 +1636,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "水结冰时，分子还是那些分子，排列方式却整体改变，这是相变。可借来比喻死神牌：形态彻底变了，构成并未消失。",
-      "en": "When water freezes the molecules stay the same, but their arrangement changes as a whole — a phase transition. It serves as a comparison for Death: the form changes entirely, the substance remains."
+      "zh": "水结冰时，分子还是那些分子，排列方式却整体改变，这是相变。可借来比喻生活换了样子：有时变的不是一两处，是整个排法。",
+      "en": "When water freezes the molecules stay the same, but their arrangement changes as a whole — a phase transition. It serves as a comparison for a life that changes shape: sometimes not one piece but the whole arrangement shifts."
      }
     },
     "symbol": {
@@ -1647,8 +1647,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "韦特传统里，死神骑白马，举着绘白玫瑰的黑旗：黑是终结，白玫瑰是生命，结束里藏着新生。奶蛙版中，奶蛙骑小白马举着同样的旗。",
-      "en": "In the Waite tradition Death rides a white horse with a black banner bearing a white rose: black for ending, the rose for life — renewal held within the close. On the Naiwa card, Naiwa rides a small white horse with the same banner."
+      "zh": "韦特传统里，死神骑白马，举着绘白玫瑰的黑旗：黑是终结，白玫瑰是生命，两样画在同一面旗上。奶蛙版中，奶蛙骑小白马举着同样的旗。",
+      "en": "In the Waite tradition Death rides a white horse with a black banner bearing a white rose: black for ending, the rose for life, both on one banner. On the Naiwa card, Naiwa rides a small white horse with the same banner."
      }
     }
    }
@@ -1800,12 +1800,12 @@
    },
    "states": {
     "lack": {
-     "zh": "察觉不到或不敢承认自己想要什么，欲望被压在底下，反而在暗中牵引。",
-     "en": "What is wanted goes unnoticed or unadmitted; desire is pushed down and pulls from underneath instead."
+     "zh": "还没察觉，或还没法说出自己想要什么，欲望被压在底下，反而在暗中牵引。",
+     "en": "What is wanted goes unnoticed or cannot yet be said; desire is pushed down and pulls from underneath instead."
     },
     "balance": {
-     "zh": "认得清欲望从哪里来、有多重，能够享受，也知道哪一刻该松手。",
-     "en": "The source and weight of a desire are recognised; it can be enjoyed, and the moment to let go is known."
+     "zh": "认得清欲望从哪里来、有多重，能享受的就享受，碰不得的也认得出来。",
+     "en": "The source and weight of a desire are recognised; what can be enjoyed is enjoyed, and what is better left alone is known too."
     },
     "excess": {
      "zh": "一种满足接着下一种，越抓越紧，被想要的东西反过来牵着走。",
@@ -1857,8 +1857,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "斯宾诺莎在《伦理学》里把无力节制情感称为「奴役」，认为理解情感的成因能带来自由。借它看那条松锁链：先看清，才能取下。",
-      "en": "In the Ethics, Spinoza calls the inability to govern the emotions 'bondage', and holds that understanding their causes frees us. It sheds light on the loose chain: seen first, then lifted."
+      "zh": "斯宾诺莎在《伦理学》里把无力节制情感称为「奴役」，认为理解情感的成因能带来自由。借它看那条锁链：看清是开始，未必马上取得下。",
+      "en": "In the Ethics, Spinoza calls the inability to govern the emotions 'bondage', and holds that understanding their causes frees us. It sheds light on the chain: seeing it is a start, even if it does not come off at once."
      }
     },
     "genesis": {
@@ -1879,8 +1879,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "韦特传统里，一男一女被锁在恶魔台座下，锁链却很松，暗示束缚多出于自身。奶蛙版中，台下两个小影子的锁链也是松的。",
-      "en": "In the Waite tradition a man and a woman are chained below the Devil's pedestal, yet the chains are loose — bondage largely self-held. On the Naiwa card the two small shadows below wear loose chains too."
+      "zh": "韦特传统里，一男一女被锁在恶魔台座下，锁链却很松，也可以读作欲望的束缚仍有松动的余地。奶蛙版中，台下两个小影子的锁链也是松的。",
+      "en": "In the Waite tradition a man and a woman are chained below the Devil's pedestal, yet the chains are loose — which can be read as desire's hold having some give in it. On the Naiwa card the two small shadows below wear loose chains too."
      }
     }
    }
@@ -1918,12 +1918,12 @@
    },
    "states": {
     "lack": {
-     "zh": "明知结构早已不合用，仍一再修补维持，裂缝被遮住，却没有被正视。",
-     "en": "The structure is known to be failing, yet it is patched again and again; the cracks are covered, never faced."
+     "zh": "结构已经很吃力，还在一处处修补，裂缝先被遮住，底下的问题还没摊开来看。",
+     "en": "The structure is under strain and patched again and again; the cracks are covered, and what lies beneath is not yet looked at."
     },
     "balance": {
-     "zh": "承认地基有误，让不再真实的东西倒下，在空出的地面上重新看清。",
-     "en": "A flawed foundation is admitted; what is no longer true is allowed to fall, and the cleared ground is seen anew."
+     "zh": "看清哪里已经撑不住，不再硬扶，先站到安全处，尘土落下后再看留下了什么。",
+     "en": "What can no longer hold is recognised and not propped up; from somewhere safe, one looks at what is left once the dust settles."
     },
     "excess": {
      "zh": "把所有东西一起推倒，破坏停不下来，连还能用的支撑也被拆掉。",
@@ -1953,8 +1953,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "《创世记》里，人们合力建通天之塔，语言却被变乱，众人四散，塔没有建成。借它理解高塔：过高的确信会在某刻失去根基。",
-      "en": "In Genesis, people build a tower to reach heaven; their language is confused, they scatter, and it is never finished. Through it, overreaching certainty loses its footing at some moment."
+      "zh": "《创世记》里，人们合力建通天之塔，语言却被变乱，众人四散，塔没有建成。借它理解高塔：一起搭起来的东西，也可能在某一刻停住、散开。",
+      "en": "In Genesis, people build a tower to reach heaven; their language is confused, they scatter, and it is never finished. Through it, even something built together can stop and come apart at some moment."
      }
     },
     "psyche": {
@@ -1975,8 +1975,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "库恩描述：反常累积到旧范式无法解释时，危机出现，最终被新范式取代。这有助于理解高塔：崩塌常是长期累积的结果。",
-      "en": "Kuhn described anomalies piling up until the old paradigm cannot explain them, bringing crisis and a new paradigm. It helps read the Tower: collapse is often the end of a long build-up."
+      "zh": "库恩描述：反常累积到旧范式无法解释时，危机出现，最终被新范式取代。这有助于理解高塔：有些崩塌累积已久，当时未必看得出。",
+      "en": "Kuhn described anomalies piling up until the old paradigm cannot explain them, bringing crisis and a new paradigm. It helps read the Tower: some collapses build for a long time, not always visibly."
      }
     },
     "genesis": {
@@ -1986,8 +1986,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "沙堆模型里，沙粒一颗颗落下，多数只引起小滑落，偶尔一颗就引发大崩塌。可借来比喻高塔：一瞬间的事，早已累积很久。",
-      "en": "In the sandpile model, grains fall one by one; most cause small slides, but now and then one sets off a large avalanche. A comparison for the Tower: the sudden moment was long in the making."
+      "zh": "沙堆模型里，沙粒一颗颗落下，多数只引起小滑落，偶尔一颗就引发大崩塌。可借来比喻高塔：一瞬间的事可能累积已久，怪不到最后那一颗头上。",
+      "en": "In the sandpile model, grains fall one by one; most cause small slides, but now and then one sets off a large avalanche. A comparison for the Tower: a sudden moment may be long in the making, and the last grain is not to blame."
      }
     },
     "symbol": {
@@ -1997,8 +1997,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "韦特传统里，闪电击中高塔，掀落冠形塔顶，象征立在虚假基础上的骄傲被击穿。奶蛙版中，金冠被掀飞，奶蛙在远处石阶上抬头看。",
-      "en": "In the Waite tradition lightning strikes the tower and throws off its crown-shaped top — pride on false ground pierced. On the Naiwa card the golden crown flies off while Naiwa looks up from a stone stair far away."
+      "zh": "韦特传统里，闪电击中高塔，掀落冠形塔顶，象征虚假基础上的骄傲被击穿；突来的打击却未必是谁的错。奶蛙版中，金冠被掀飞，奶蛙在远处石阶上抬头看。",
+      "en": "In the Waite tradition lightning strikes the tower and throws off its crown-shaped top — pride on false ground pierced, though a sudden blow need not be anyone's fault. On the Naiwa card the golden crown flies off while Naiwa looks up from a stone stair far away."
      }
     }
    }
@@ -2036,8 +2036,8 @@
    },
    "states": {
     "lack": {
-     "zh": "看不见值得朝向的东西，只顾应付眼前，日子过得平而灰。",
-     "en": "Nothing ahead seems worth turning toward; only the present is managed, and days pass flat and grey."
+     "zh": "光是应付眼前就很费力，暂时看不见可以朝向的东西，日子过得平而灰。",
+     "en": "Getting through the present takes most of the strength; nothing to turn toward is in sight yet, and days are flat and grey."
     },
     "balance": {
      "zh": "受损之后仍保留一个朝向，安静地补给自己，也愿意把所余分给别人。",
@@ -2145,7 +2145,7 @@
    "shadow": {
     "zh": [
      "恐惧",
-     "幻觉"
+     "错觉"
     ],
     "en": [
      "Fear",
@@ -2154,16 +2154,16 @@
    },
    "states": {
     "lack": {
-     "zh": "只信看得见的东西，不肯在模糊处多停一下，直觉与梦被当作噪音略过。",
-     "en": "Only the visible is trusted; there is no lingering in the unclear, and intuition and dreams are dismissed as noise."
+     "zh": "只信看得见的东西，很少在模糊处多停一下，直觉与梦被当作噪音略过。",
+     "en": "Only the visible is trusted; there is little lingering in the unclear, and intuition and dreams are dismissed as noise."
     },
     "balance": {
      "zh": "在看不清的路上慢慢走，留意浮上来的感受与想象，不急着下定论。",
      "en": "The unclear path is walked slowly; rising feelings and images are noticed, and conclusions are not rushed."
     },
     "excess": {
-     "zh": "想象一路扩大，每个影子都像危险，猜测叠着猜测，难分真假。",
-     "en": "Imagination keeps expanding until every shadow looks dangerous; guess piles on guess, and true and false blur."
+     "zh": "想象一路扩大，许多影子都像危险，猜测叠着猜测，真的警讯也难分辨出来。",
+     "en": "Imagination keeps expanding until many shadows look dangerous; guess piles on guess, and real warnings are hard to pick out."
     },
     "blocked": {
      "zh": "察觉到有东西藏在暗处，却找不到语言或时机去看清，只能绕着走。",
@@ -2200,8 +2200,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "在云朵或墙纹里看见脸孔，叫空想性错视，是知觉在信息不足时的自动补全。借它看：想象能补出意义，也能补出不存在的危险。",
-      "en": "Seeing faces in clouds or wall stains is pareidolia — perception filling gaps when information is thin. Through it, imagination can supply meaning, and also dangers that are not there."
+      "zh": "在云朵或墙纹里看见脸孔，叫空想性错视，是知觉在信息不足时的自动补全。借它看：想象能补出意义，也能补出危险，是真是假还要核实。",
+      "en": "Seeing faces in clouds or wall stains is pareidolia — perception filling gaps when information is thin. Through it, imagination can supply meaning or danger, and whether either is real still needs checking."
      }
     },
     "logos": {
@@ -2307,8 +2307,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "古埃及神话里，太阳神拉白天乘船横越天空，夜里穿过冥界，清晨再度升起。借它理解太阳牌在月亮之后到来：光明会重新出现。",
-      "en": "In Egyptian myth the sun god Ra sails the sky by day, crosses the underworld by night and rises again at dawn. It frames the Sun coming after the Moon: light returns."
+      "zh": "古埃及神话里，太阳神拉白天乘船横越天空，夜里穿过冥界，清晨再度升起。借它理解太阳牌排在月亮之后：故事里，夜航接着日出。",
+      "en": "In Egyptian myth the sun god Ra sails the sky by day, crosses the underworld by night and rises again at dawn. It frames the Sun coming after the Moon: in the story, dawn follows the night voyage."
      }
     },
     "psyche": {
@@ -2390,8 +2390,8 @@
    },
    "states": {
     "lack": {
-     "zh": "很少回头看自己走过的路，同样的模式一再出现，却没有停下来认出它。",
-     "en": "The road behind is rarely looked at; the same pattern keeps returning without being recognised."
+     "zh": "一路少有余力回头看，有些情形来回出现，每次都像头一回碰上。",
+     "en": "There is little chance to look back along the road; some patterns keep returning, and each time they seem new."
     },
     "balance": {
      "zh": "听见内在的召唤，诚实地回看过去，把经历重新理解，再站起来往前走。",
@@ -2436,8 +2436,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "麦克亚当斯提出，人通过讲述人生故事形成身份，而故事可以重讲。借它看觉醒者：重新理解自己，常是换一种方式讲过去。",
-      "en": "Dan McAdams proposed that people form identity through the life stories they tell, and stories can be retold. Through it, understanding oneself anew is often telling the past another way."
+      "zh": "麦克亚当斯提出，人通过讲述人生故事形成身份，而故事可以重讲。借它看觉醒者：重新理解自己，有时是换个讲法，但发生过的事不必改口。",
+      "en": "Dan McAdams proposed that people form identity through the life stories they tell, and stories can be retold. Through it, understanding oneself anew is sometimes a new telling, without denying what happened."
      }
     },
     "logos": {
@@ -2447,8 +2447,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "柏拉图《申辩篇》记下苏格拉底的话：未经省察的人生不值得过。借它理解审判牌的反思：省察是为了看清，不是给自己定罪。",
-      "en": "Plato's Apology records Socrates saying the unexamined life is not worth living. Through it, Judgement's reflection is examining in order to see clearly, not to pass sentence on oneself."
+      "zh": "柏拉图《申辩篇》里，苏格拉底把省察看作人生不可缺少的事。借它理解审判牌的反思：省察是为了看清，不是给自己定罪。",
+      "en": "In Plato's Apology, Socrates treats examining one's life as something no one should go without. Through it, Judgement's reflection is examining in order to see clearly, not to pass sentence on oneself."
      }
     },
     "genesis": {
@@ -2543,8 +2543,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "衔尾蛇咬着自己的尾巴，可上溯到古埃及，后在希腊炼金术文献中与「一即全」并列。借这个图像看世界牌：终点也是起点。",
-      "en": "The ouroboros, a serpent biting its own tail, goes back to ancient Egypt and later appears in Greek alchemical texts beside 'the All is One'. Through it, the World's end is also a beginning."
+      "zh": "衔尾蛇咬着自己的尾巴，可上溯到古埃及，后在希腊炼金术文献中与「一即全」并列。借这个图像看世界牌：一圈走完，又接着下一圈。",
+      "en": "The ouroboros, a serpent biting its own tail, goes back to ancient Egypt and later appears in Greek alchemical texts beside 'the All is One'. Through it, the World completes one round and moves into the next."
      }
     },
     "psyche": {
@@ -2626,7 +2626,7 @@
    },
    "states": {
     "lack": {
-     "zh": "想法在脑子里转了很多圈，总觉得还没准备好，迟迟不肯做第一件小事。",
+     "zh": "想法在脑子里转了很多圈，总觉得还没准备好，第一件小事就一直没能开始。",
      "en": "The idea circles in your head for weeks; it never feels ready, so the first small step never happens."
     },
     "balance": {
@@ -2830,8 +2830,8 @@
      "en": "Spreading too wide too fast — betting on several routes at once, unable to tend any of them, and annoyed that returns are slow."
     },
     "blocked": {
-     "zh": "船已经出港，风向或市场却不配合，消息迟迟不回，只能站在崖上干等。",
-     "en": "The ships have sailed, but the wind or the market won't cooperate; no word comes back, and all you can do is wait on the cliff."
+     "zh": "船已经出港，风向或市场却不配合，消息迟迟不回，眼下只能在岸边先等着。",
+     "en": "The ships have sailed, but the wind or the market won't cooperate; no word comes back, and for now you can only wait on the shore."
     }
    },
    "domains": {
@@ -2972,7 +2972,7 @@
      "kind": "image",
      "text": {
       "zh": "四根缠着暗红丝带的权杖立在石座上，顶上挂着玫瑰、白百合和白纱编成的花环；奶蛙站在门下，两手各举一束花。门是一道界线：走进来，就算到了。",
-      "en": "Four wands wound with dark red ribbon stand on stone plinths, a garland of roses, white lilies and white cloth strung across their tops. Naiwa stands beneath with a bouquet in each hand. A gate is a threshold: step through, and you have arrived."
+      "en": "Four wands wound with dark red ribbon stand on stone plinths, a garland of roses, white lilies and white cloth strung across their tops. Naiwa stands beneath with a bouquet in each hand. A gate is a threshold: come in, and you have arrived."
      }
     }
    }
@@ -3014,8 +3014,8 @@
      "en": "Disagreement gets swallowed for fear of spoiling the mood, and in the end nobody actually says what they think."
     },
     "balance": {
-     "zh": "把分歧摆上桌面，用力推一推对方的观点，也让自己的被推一推，散场后还能一起吃饭。",
-     "en": "Differences go on the table; you push hard on others' ideas and let yours be pushed too — and afterwards you can still share a meal."
+     "zh": "在说得开的场合，把分歧摆上桌面，用力推一推对方的观点，也让自己的被推一推，散场后还能一起吃饭。",
+     "en": "Where it's safe to speak up, differences go on the table; you push hard on others' ideas and let yours be pushed too — and afterwards you can still share a meal."
     },
     "excess": {
      "zh": "什么都要争个高下，小事也拉成比赛，力气都花在顶撞上，事情本身没往前走。",
@@ -3202,8 +3202,8 @@
    },
    "states": {
     "lack": {
-     "zh": "别人一质疑就让步，好不容易占住的位置拱手让出，事后又后悔没坚持。",
-     "en": "At the first challenge you give way, handing over ground that was hard won, and regret it afterwards."
+     "zh": "一听到质疑，话先软了下来，好不容易占住的位置一点点让出去，事后心里还是不甘。",
+     "en": "When challenged, your voice gives first; ground that was hard won slips away bit by bit, and afterwards it still rankles."
     },
     "balance": {
      "zh": "清楚自己守的是什么，站稳脚，一根一根应对挑战，不必把每个人都当成敌人。",
@@ -3298,7 +3298,7 @@
    },
    "states": {
     "lack": {
-     "zh": "消息来了也压着不回，今天能推进的事拖到下周，好时机在犹豫里慢慢冷掉。",
+     "zh": "消息来了一直没回，今天能推进的事拖到下周，好时机在犹豫里慢慢冷掉。",
      "en": "Messages sit unanswered and what could move today gets pushed to next week; the good moment cools while you hesitate."
     },
     "balance": {
@@ -3394,16 +3394,16 @@
    },
    "states": {
     "lack": {
-     "zh": "受过一次伤就不再设防，或者干脆让出这个位置，没力气再守最后一段。",
-     "en": "After one injury you stop guarding at all, or simply give up the post, with no strength left for the last stretch."
+     "zh": "受过伤以后力气还没回来，该留心的地方没留心，守着的位置也渐渐顾不上了。",
+     "en": "Since the injury your strength hasn't come back; things go unwatched, and the post you were keeping slowly slips from your care."
     },
     "balance": {
-     "zh": "记得上次的伤，留着该有的警觉，靠着杖歇一口气，再守住剩下这一程。",
-     "en": "You remember the last wound and keep a sensible watch, lean on the staff to catch your breath, and see the final stretch through."
+     "zh": "记得上次的伤，留着该有的警觉，靠着杖歇够了，再想剩下这一程怎么守。",
+     "en": "You remember the last wound and keep a sensible watch, lean on the staff until you've caught your breath, then work out how to hold what's left."
     },
     "excess": {
-     "zh": "把每个靠近的人都当成下一次伤害，栅栏越围越密，明明可以休息了也不敢放下。",
-     "en": "Everyone who comes near looks like the next blow; the palisade grows denser, and even when rest is possible you can't let your guard down."
+     "zh": "上次的伤还记得太清楚，靠近的人都像会带来下一次，栅栏越围越密，能歇的时候也歇不下来。",
+     "en": "The last blow is still so vivid that everyone who comes near looks like the next one; the palisade grows denser, and rest won't come even when there's room for it."
     },
     "blocked": {
      "zh": "很想停下来疗伤，却没有人能换班，局面也不让你离开，只好带着伤继续站着。",
@@ -3419,7 +3419,7 @@
      "kind": "traditional",
      "text": {
       "zh": "权杖九对应射手座第二旬的月亮，黄金黎明称「强大力量之主」。月亮关联情绪、记忆和身体的节律，落在一路向前的射手座里，像带着旧伤和疲惫，仍撑着最后的力气。",
-      "en": "The Nine of Wands is the Moon in the second decan of Sagittarius, the Golden Dawn's Lord of Great Strength. The Moon is tied to feeling, memory and the body's rhythms; in forward-driving Sagittarius it suggests old wounds and fatigue carried along, with strength still held in reserve."
+      "en": "The Nine of Wands is the Moon in the second decan of Sagittarius, the Golden Dawn's Lord of Great Strength. The Moon is tied to feeling, memory and the body's rhythms; in forward-driving Sagittarius it suggests old wounds and fatigue carried along, still going on the last of its strength."
      }
     },
     "number": {
@@ -3481,17 +3481,17 @@
    "shadow": {
     "zh": [
      "大包大揽",
-     "不会求助"
+     "卸不下来"
     ],
     "en": [
      "Taking on everything",
-     "Never asking for help"
+     "Unable to set it down"
     ]
    },
    "states": {
     "lack": {
-     "zh": "该自己扛的那份也往外推，事情到最后没人接，答应过的事总差一截才完成。",
-     "en": "Even your own share gets pushed away; in the end nobody picks it up, and promised things always fall a little short."
+     "zh": "自己那一份没能接稳，也没说清楚谁来接，事情到最后悬在中间，答应过的事总差一截才完成。",
+     "en": "Your own share isn't quite picked up, nor is it clear who will take it; things are left hanging, and promises always fall a little short."
     },
     "balance": {
      "zh": "知道哪几根杖是自己的，扛得动就扛，扛不动就分出去，一步一步走到门口。",
@@ -3536,8 +3536,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "组织心理学里的角色过载，指一个人身上各种角色的要求，超出了能用的时间和精力。权杖十可以这样类比：每根杖单拿都不算重，全抱在一起，就挡住了视线。",
-      "en": "Role overload, in organizational psychology, describes the demands of someone's various roles exceeding the time and energy available. The Ten of Wands is like that: no single staff is heavy, but all of them together block the view."
+      "zh": "组织心理学里的角色过载，指一个人身上各种角色的要求，超出了能用的时间和精力。权杖十可以这样类比：有的杖单拿也许还拿得动，全抱在一起，就挡住了视线。",
+      "en": "Role overload, in organizational psychology, describes the demands of someone's various roles exceeding the time and energy available. The Ten of Wands is like that: some of the staves might be manageable alone, but all of them together block the view."
      }
     },
     "symbol": {
@@ -3547,8 +3547,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "一大捆权杖用两道粗麻绳捆在一起，上端散成左右两把，奶蛙的脸夹在中间露出来。它没有弯腰，表情也平静，可绳子捆得很紧，像这些担子早已和它分不开。",
-      "en": "A great bundle of wands is bound with two thick ropes, fanning into two sprays above, Naiwa's face peering out between them. It isn't stooping and looks calm, but the ropes are tight, as if the load and the bearer can no longer be told apart."
+      "zh": "一大捆权杖用两道粗麻绳捆在一起，上端散成左右两把，奶蛙的脸夹在中间露出来。它没有弯腰，表情也平静，可绳子捆得很紧，像是抱得太久，手已经忘了怎么松开。",
+      "en": "A great bundle of wands is bound with two thick ropes, fanning into two sprays above, Naiwa's face peering out between them. It isn't stooping and looks calm, but the ropes are tight, as if it has carried them so long that its arms have forgotten how to put them down."
      }
     }
    }
@@ -3586,8 +3586,8 @@
    },
    "states": {
     "lack": {
-     "zh": "对什么都提不起兴趣，新消息刷过去就算了，总觉得没必要亲自去试一次。",
-     "en": "Nothing quite catches; news is skimmed and forgotten, and trying something yourself never seems worth the bother."
+     "zh": "有意思的东西刷过去就算了，好奇刚冒头又被搁下，已经很久没有亲自去试过什么。",
+     "en": "Interesting things scroll past; curiosity stirs and gets set aside, and it's been a long while since you tried something for yourself."
     },
     "balance": {
      "zh": "遇到有意思的东西就去试一下，边学边问，不急着证明自己已经懂了。",
@@ -4078,8 +4078,8 @@
      "en": "In a hurry to make someone \"the other half\", giving way again and again to stay in tune, until it's hard to tell what you yourself want."
     },
     "blocked": {
-     "zh": "两边都有心意，却被距离、身份或时机隔开，杯子伸出去了，就是碰不到一起。",
-     "en": "The feeling is mutual, but distance, roles or timing stand between; both cups are held out and still can't touch."
+     "zh": "想平等地相处，却被距离、身份或时机压着一头，杯子举起来了，高低总对不齐。",
+     "en": "You want to meet as equals, but distance, roles or timing tilt the ground; the cup is raised, yet the two never come level."
     }
    },
    "domains": {
@@ -4249,11 +4249,11 @@
    "shadow": {
     "zh": [
      "倦怠",
-     "视而不见"
+     "错过眼前"
     ],
     "en": [
      "Weariness",
-     "Looking past what's offered"
+     "Missing what's offered"
     ]
    },
    "states": {
@@ -4266,8 +4266,8 @@
      "en": "When what's at hand stops stirring you, sit down and rest, work out what's actually missing, and only then look at what's newly offered."
     },
     "excess": {
-     "zh": "抱着手臂坐得太久，什么都觉得没意思，连真正合适的机会递到身边也没抬眼。",
-     "en": "Arms folded for too long, finding nothing worth the trouble — even the right chance, held out right beside you, doesn't get a glance."
+     "zh": "抱着手臂坐得太久，什么都觉得没意思，真正合适的机会递到身边，也提不起力气抬眼。",
+     "en": "Arms folded for too long, nothing seeming worth the trouble — even when the right chance is held out beside you, there's no strength to look up."
     },
     "blocked": {
      "zh": "想停下来理一理，日程却不允许，只能带着倦意继续应付，心思早已不在这里。",
@@ -4304,8 +4304,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "布里克曼与坎贝尔在 1971 年提出「享乐跑步机」：人对好事会逐渐习惯，满足感回落到原来的水平。圣杯四面前的三只杯可以这样类比：东西没有变差，只是不再新鲜。",
-      "en": "In 1971 Brickman and Campbell described the \"hedonic treadmill\": people grow used to good things and satisfaction drifts back to its usual level. The three cups before the Four can be read this way — nothing got worse, it just stopped being new."
+      "zh": "布里克曼与坎贝尔在 1971 年提出「享乐跑步机」：人对好事会逐渐习惯，满足感回落到原来的水平。圣杯四面前的三只杯可以这样类比：有时东西没有变差，只是不再新鲜。",
+      "en": "In 1971 Brickman and Campbell described the \"hedonic treadmill\": people grow used to good things and satisfaction drifts back to its usual level. The three cups before the Four can be read this way — sometimes nothing got worse, it just stopped being new."
      }
     },
     "symbol": {
@@ -4344,11 +4344,11 @@
    },
    "shadow": {
     "zh": [
-     "沉溺遗憾",
+     "困在遗憾里",
      "自责"
     ],
     "en": [
-     "Dwelling in regret",
+     "Caught in regret",
      "Self-blame"
     ]
    },
@@ -4358,12 +4358,12 @@
      "en": "Saying \"I'm fine\" after a loss and hurrying to move on; the sorrow goes unclaimed and resurfaces some other day."
     },
     "balance": {
-     "zh": "允许自己为倒掉的杯难过一阵，也知道哭完之后，可以回头看看还剩下什么。",
-     "en": "Letting yourself be sad over the spilled cups for a while, knowing that afterward you can turn and see what still stands."
+     "zh": "允许自己为倒掉的杯难过，不给它定期限；哪天愿意了，再回头看看还剩下什么。",
+     "en": "Letting yourself be sad over the spilled cups, with no deadline set; whenever you feel ready, you can turn and see what still stands."
     },
     "excess": {
-     "zh": "一遍遍回放那一刻，只盯着洒掉的部分，把还立着的两只杯也当成不存在。",
-     "en": "Replaying the moment over and over, eyes only on what spilled, as if the two cups still standing weren't there at all."
+     "zh": "那一刻总在眼前重演，眼里全是洒掉的部分，还立着的两只杯，怎么也看不进去。",
+     "en": "The moment keeps replaying itself, and what spilled fills the whole view; the two cups still standing just don't register."
     },
     "blocked": {
      "zh": "心里很痛，却没有时间和空间去难过，还得撑着照常上班、照顾别人、过日子。",
@@ -4440,11 +4440,11 @@
    },
    "shadow": {
     "zh": [
-     "沉溺过去",
+     "困在过去",
      "美化回忆"
     ],
     "en": [
-     "Living in the past",
+     "Stuck in the past",
      "Gilding memories"
     ]
    },
@@ -4458,8 +4458,8 @@
      "en": "Revisiting old times and bringing back their warmth and simple giving, to tend the life you're living now."
     },
     "excess": {
-     "zh": "总觉得以前什么都更好，拿回忆去比较今天，人一直留在旧庭院里不肯出来。",
-     "en": "Everything was better before; today is always measured against memory, and you stay in the old courtyard, unwilling to come out."
+     "zh": "总觉得以前什么都更好，拿回忆去比较今天，人还留在旧庭院里，一时找不到出来的路。",
+     "en": "Everything was better before; today is always measured against memory, and you are still in the old courtyard, not yet finding the way out."
     },
     "blocked": {
      "zh": "想联系旧友、回到故地，却发现人已散、地方已改，能去的只剩记忆。",
@@ -4546,8 +4546,8 @@
    },
    "states": {
     "lack": {
-     "zh": "不敢多想，觉得做梦是浪费时间，也不问自己还想要什么，眼前只剩现成的那一条路。",
-     "en": "Not daring to dream, as if it were a waste of time, so only the ready-made road is left in view."
+     "zh": "觉得做梦是浪费时间，也顾不上问自己还想要什么，眼前只剩现成的那一条路。",
+     "en": "Dreaming seems a waste of time, what you still want goes unasked, and only the ready-made road is left in view."
     },
     "balance": {
      "zh": "允许自己想出很多种可能，再一只只看清杯里装的是什么，挑出值得去做的那个。",
@@ -4613,49 +4613,49 @@
    "id": "arc_cups_departing",
    "card": "cups_08",
    "name": {
-    "zh": "离去者",
-    "en": "The Departing"
+    "zh": "寻路者",
+    "en": "The Wayfinder"
    },
    "drive": {
-    "zh": "离开去寻找意义",
-    "en": "Leaving in search of meaning"
+    "zh": "动身去寻找意义",
+    "en": "Setting out in search of meaning"
    },
    "light": {
     "zh": [
-     "放下",
+     "诚实",
      "寻找"
     ],
     "en": [
-     "Letting go",
+     "Honesty",
      "Seeking"
     ]
    },
    "shadow": {
     "zh": [
-     "逃离",
-     "一走了之"
+     "回避",
+     "有头无尾"
     ],
     "en": [
-     "Escape",
-     "Walking out on everything"
+     "Avoidance",
+     "Leaving things half done"
     ]
    },
    "states": {
     "lack": {
-     "zh": "明知这里已经不再滋养自己，却舍不得投入过的一切，日复一日地留着。",
-     "en": "Knowing this place no longer feeds you, yet unable to part with all that's been put into it, so you stay, day after day."
+     "zh": "隐约觉得这里不再滋养自己了，可投入过那么多，要走谈何容易，就这样一天天留着。",
+     "en": "You sense this place no longer feeds you, but so much has gone into it that leaving is no simple thing, and so you stay, day after day."
     },
     "balance": {
-     "zh": "承认眼前的东西没有错，只是不再是自己要的，于是好好收拾，安静地走开。",
-     "en": "Accepting that nothing here is wrong — it simply isn't what you need anymore — then packing up properly and quietly walking on."
+     "zh": "眼前的就算没有错，也不再是自己要的；想好要去找什么，跟信得过的人说一声，再动身。",
+     "en": "Even if nothing here is wrong, it isn't what you need anymore; you work out what you're looking for, tell someone you trust, and then set out."
     },
     "excess": {
-     "zh": "一觉得不对劲就离开，什么都不收尾，换了很多地方，带着的空缺却还是同一个。",
-     "en": "Leaving at the first unease without closing anything; many places later, the same emptiness is still in your pack."
+     "zh": "哪里都待不长，刚熟起来就又动身，什么都不收尾，带着的空缺却还是同一个。",
+     "en": "Never staying long, setting out again just as a place grows familiar, closing nothing; the same emptiness is still in your pack."
     },
     "blocked": {
-     "zh": "心早已准备好离开，却被责任、经济或承诺绑着，只能在原地望着远处的山。",
-     "en": "The heart is ready to go, but duty, money or promises hold you in place, and the far mountains can only be watched."
+     "zh": "想换个地方重新开始，却被责任、经济或承诺绑着，走不开，只能在原地望着远处的山。",
+     "en": "You want to start afresh somewhere else, but duty, money or promises hold you in place, and the far mountains can only be watched."
     }
    },
    "domains": {
@@ -4666,8 +4666,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "圣杯八对应双鱼座第一旬与土星，黄金黎明称「放弃成功之主」。土星象征界限、时间与取舍，双鱼是变动水象，指向消融与超越。严肃的土星落进流动的水里，呼应主动放下、转身远行。",
-      "en": "The Eight of Cups is the first decan of Pisces under Saturn — the Golden Dawn's Lord of Abandoned Success. Saturn speaks of limits, time and hard choices; Pisces, mutable water, of dissolving and going beyond. Sober Saturn in moving water echoes a chosen release and a turning away."
+      "zh": "圣杯八对应双鱼座第一旬与土星，黄金黎明称「放弃成功之主」。土星象征界限、时间与取舍，双鱼是变动水象，指向消融与超越。严肃的土星落进流动的水里，呼应离开已有的成果，去走另一条路。",
+      "en": "The Eight of Cups is the first decan of Pisces under Saturn — the Golden Dawn's Lord of Abandoned Success. Saturn speaks of limits, time and hard choices; Pisces, mutable water, of dissolving and going beyond. Sober Saturn in moving water echoes leaving a success behind to take another road."
      }
     },
     "number": {
@@ -4688,8 +4688,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "阿克斯与布卢默在 1985 年的研究描述了这种倾向：因为已经投入很多，就继续投入，即使前景已不值得。圣杯八的转身可以这样类比：不让已经付出的代价决定接下来的路。",
-      "en": "Arkes and Blumer's 1985 studies described the tendency to keep investing because so much has already gone in, even when the prospects no longer justify it. The Eight's turning away can be read as refusing to let what's been spent decide the road ahead."
+      "zh": "阿克斯与布卢默在 1985 年的研究描述了这种倾向：因为已经投入很多，就继续投入，即使前景已不值得。圣杯八的转身可以这样类比：投入过多少是一回事，接下来想走哪条路是另一回事。",
+      "en": "Arkes and Blumer's 1985 studies described the tendency to keep investing because so much has already gone in, even when the prospects no longer justify it. The Eight's turning away can be read as keeping two questions apart: how much has been spent, and which road you want next."
      }
     },
     "symbol": {
@@ -4699,8 +4699,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "左下岩石上，八只银金杯排成整齐的两排，每排四只，看不出缺了什么。奶蛙拄着钩头木杖，背对它们沿湖边小路走开。离开不是因为这里不好，而是这里装不下想找的东西。",
-      "en": "On the rocks at lower left, eight silver-gold cups stand in two neat rows of four, nothing visibly missing. Naiwa, leaning on a hook-topped staff, walks away from them along the lakeside path. It isn't that this place is bad — it just can't hold what's being sought."
+      "zh": "左下岩石上，八只银金杯排成整齐的两排，每排四只，看不出缺了什么。奶蛙拄着钩头木杖，背对它们沿湖边小路走开。八只杯都好好的，只是奶蛙要找的东西不在里面。",
+      "en": "On the rocks at lower left, eight silver-gold cups stand in two neat rows of four, nothing visibly missing. Naiwa, leaning on a hook-topped staff, walks away from them along the lakeside path. The cups are all fine; what Naiwa is looking for just isn't in them."
      }
     }
    }
@@ -4738,8 +4738,8 @@
    },
    "states": {
     "lack": {
-     "zh": "想要的大多已经到手，却总在数还差什么，坐不下来好好享受一会儿。",
-     "en": "Most of what you wanted has arrived, yet you keep counting what's missing and can't sit still long enough to enjoy it."
+     "zh": "有些想要的已经到手，却总在数还差什么，坐不下来好好享受一会儿。",
+     "en": "Some of what you wanted has arrived, yet you keep counting what's missing and can't sit still long enough to enjoy it."
     },
     "balance": {
      "zh": "看着桌上排开的杯，承认「够了」，放松地靠在椅背上，享受这得来不易的一刻。",
@@ -4750,8 +4750,8 @@
      "en": "Contentment turns into pleasure that won't stop, or into comfort too deep to move from, as if what you hold will never change."
     },
     "blocked": {
-     "zh": "该有的都有了，却因为忙碌、愧疚或在意别人的眼光，没法安心坐下来享用。",
-     "en": "Everything's in place, but busyness, guilt or worry about how it looks keeps you from sitting down to enjoy it in peace."
+     "zh": "眼前有可以享用的东西，却因为忙碌、愧疚或在意别人的眼光，没法安心坐下来。",
+     "en": "There is something here to enjoy, but busyness, guilt or worry about how it looks keeps you from sitting down to it in peace."
     }
    },
    "domains": {
@@ -4834,8 +4834,8 @@
    },
    "states": {
     "lack": {
-     "zh": "身边明明有人，却总觉得自己是外人，不敢把心放进一个家或一个群体里。",
-     "en": "There are people around, yet you always feel like the outsider, afraid to set your heart down in any family or group."
+     "zh": "身边有人，却总觉得自己是外人，不知道能把心放进哪个家、哪个群体里。",
+     "en": "There are people around, yet you always feel like the outsider, unsure which family or group you could set your heart down in."
     },
     "balance": {
      "zh": "和亲近的人各站各的位置，又一起庆祝；彼此不必黏在一起，也能感到同属一处。",
@@ -5026,8 +5026,8 @@
    },
    "states": {
     "lack": {
-     "zh": "心动了也只放在心里，等对方先开口，不肯为想要的人或事走出一步。",
-     "en": "The heart is stirred but the feeling stays inside; you wait for the other to speak first and won't take a step toward what you want."
+     "zh": "心动了也只放在心里，等对方先开口，朝想要的人或事走的那一步，总也迈不出去。",
+     "en": "The heart is stirred but the feeling stays inside; you wait for the other to speak first, and the step toward what you want never quite gets taken."
     },
     "balance": {
      "zh": "带着心意慢慢靠近，把话说得真诚，也愿意看清对方和现实本来的样子。",
@@ -5230,8 +5230,8 @@
      "en": "Calm becomes a mask; every feeling is pushed down, the surface unmoved while currents churn beneath."
     },
     "blocked": {
-     "zh": "想居中调和，却没人愿意听，或者处境不允许表明立场，只能稳稳坐着，等浪过去。",
-     "en": "You'd like to mediate, but no one will listen, or your position won't let you take a side; all you can do is sit steady and wait for the waves to pass."
+     "zh": "想居中调和，却没人愿意听，或者处境不允许表明立场；浪还在打，单凭一个人压不平。",
+     "en": "You'd like to mediate, but no one will listen, or your position won't let you take a side; the waves keep coming, and one person can't calm them alone."
     }
    },
    "domains": {
@@ -5275,8 +5275,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "扇贝靠背的石王座直接立在翻滚的海浪里，白浪拍打底座，远处帆船起伏，戴金冠的奶蛙平静地坐着。风浪并没有停，只是没能把奶蛙冲走，像情绪成熟时的样子。",
-      "en": "A scallop-backed stone throne stands right in the rolling sea, white surf beating at its base and a ship pitching in the distance, while Naiwa, crowned, sits calmly upon it. The storm hasn't stopped; it just isn't carrying Naiwa away — what emotional maturity looks like."
+      "zh": "扇贝靠背的石王座直接立在翻滚的海浪里，白浪拍打底座，远处帆船起伏，戴金冠的奶蛙平静地坐着。风浪并没有停，只是没能把奶蛙冲走，像情绪很大的时候，人还坐得住。",
+      "en": "A scallop-backed stone throne stands right in the rolling sea, white surf beating at its base and a ship pitching in the distance, while Naiwa, crowned, sits calmly upon it. The storm hasn't stopped; it just isn't carrying Naiwa away — like feelings running high while you still keep your seat."
      }
     }
    }
@@ -5496,11 +5496,11 @@
    },
    "shadow": {
     "zh": [
-     "沉溺",
+     "困在痛里",
      "压抑"
     ],
     "en": [
-     "Wallowing",
+     "Stuck in the hurt",
      "Bottling it up"
     ]
    },
@@ -5510,12 +5510,12 @@
      "en": "Clearly hurt, you say \"I'm fine\" and swallow the tears; the pain doesn't leave, it just moves somewhere else."
     },
     "balance": {
-     "zh": "允许自己难过，哭一场、说出来，承认这件事确实伤人，然后慢慢让它过去。",
-     "en": "You let yourself be sad — cry, say it out loud, admit that it really did hurt — and then, slowly, let it pass."
+     "zh": "允许自己难过，哭一场、说出来，承认这件事确实伤人；哪天又疼起来，也不算退步。",
+     "en": "You let yourself be sad — cry, say it out loud, admit that it really did hurt — and if it aches again some day, that isn't going backwards."
     },
     "excess": {
-     "zh": "反复回到那个场景，一遍遍重读那些话，伤口一直不让它结痂，痛成了每天的日常。",
-     "en": "You keep going back to the scene and rereading the words; the wound never gets to close, and the ache becomes part of every day."
+     "zh": "那几句话总在脑子里响，夜里又响一轮，伤口总是来不及结痂，痛成了每天的日常。",
+     "en": "Those few words keep sounding in your head, and start up again at night; the wound never has time to close, and the ache becomes part of every day."
     },
     "blocked": {
      "zh": "很想好好哭一场，可眼下的处境不允许，还得撑着工作、照顾别人，只能先把伤收起来。",
@@ -5597,7 +5597,7 @@
     ],
     "en": [
      "Stagnation",
-     "Shutting the world out"
+     "Cut off from the world"
     ]
    },
    "states": {
@@ -5606,12 +5606,12 @@
      "en": "Running on empty and still pushing; even at rest you're answering messages and turning things over. The body stops, the mind never clocks off."
     },
     "balance": {
-     "zh": "知道这一仗已经打完，把剑挂回墙上，好好睡、少说话，等力气一点点回来。",
-     "en": "Knowing the fight is over, you hang the swords back on the wall, sleep properly, say little, and let your strength return bit by bit."
+     "zh": "知道可以先从这一仗里退下来，把剑挂回墙上，好好睡、少说话，等力气一点点回来。",
+     "en": "Knowing you can step back from the fight for now, you hang the swords back on the wall, sleep properly, say little, and let your strength return bit by bit."
     },
     "excess": {
-     "zh": "休息慢慢变成了躲着，怕再受伤，就一直不肯回到外面，门关着，剑也一直挂着。",
-     "en": "Rest slowly turns into hiding; afraid of being hurt again, you won't go back out — the door stays shut and the swords stay on the wall."
+     "zh": "休息慢慢变成了躲着，怕再受伤，回到外面这一步越来越难，门关着，剑也一直挂着。",
+     "en": "Rest slowly turns into hiding; with the fear of being hurt again, going back out gets harder — the door stays shut and the swords stay on the wall."
     },
     "blocked": {
      "zh": "很想停下来歇一歇，可手上的事没人接，责任一件接一件，只能带着疲惫继续走。",
@@ -5698,8 +5698,8 @@
    },
    "states": {
     "lack": {
-     "zh": "明明有理也不敢争，一遇到冲突就先让，委屈攒在心里，对方并不知道你在意。",
-     "en": "Even when you're in the right you won't argue; at the first sign of conflict you give way, and the resentment builds while the other side never learns you cared."
+     "zh": "心里有理，话到嘴边又收回去，一遇到冲突就先让，委屈一件件攒着，自己的那份总排在最后。",
+     "en": "You know you're in the right, but the words go back down; at the first sign of conflict you give way, the resentment builds, and your own side always comes last."
     },
     "balance": {
      "zh": "该争的地方据理力争，也看得见对方的处境，赢了不赶尽杀绝，给彼此留出余地。",
@@ -5774,40 +5774,40 @@
    },
    "light": {
     "zh": [
-     "向前走",
+     "一篙一篙往前",
      "护送同行者"
     ],
     "en": [
-     "Moving on",
+     "Stroke by stroke",
      "Carrying others through"
     ]
    },
    "shadow": {
     "zh": [
      "带着旧包袱",
-     "一走了之"
+     "一不顺就换地方"
     ],
     "en": [
      "Hauling old baggage",
-     "Leaving instead of facing"
+     "Bolting at every setback"
     ]
    },
    "states": {
     "lack": {
-     "zh": "明知这里待不下去了，却一直没有动身，在熟悉的困境里打转，觉得走了也一样。",
-     "en": "You know you can't stay, yet you never set off; you circle inside a familiar trouble, telling yourself leaving would change nothing."
+     "zh": "这里已经不好待了，日子还在熟悉的困境里打转，换个地方会不会好一点，心里也没底。",
+     "en": "Staying has got hard, yet the days keep circling inside a familiar trouble, and you're not sure another place would be any better."
     },
     "balance": {
-     "zh": "不再和风暴硬碰，收拾好真正要带的东西，一篙一篙撑向更平静的地方，不急也不停。",
-     "en": "No longer fighting the storm head-on, you pack only what you truly need and push, stroke by stroke, toward calmer water — unhurried, unstopping."
+     "zh": "不再和风暴硬碰，带上对自己要紧的东西，一篙一篙撑向风浪小一点的水面，累了就停下来歇歇。",
+     "en": "No longer fighting the storm head-on, you take what matters to you and push, stroke by stroke, toward water with smaller waves, stopping to rest when you tire."
     },
     "excess": {
      "zh": "一有不顺就想换个地方重来，船一直在走，旧问题也被装在船上，一起带走了。",
      "en": "At every setback you want a fresh start somewhere else; the boat keeps moving, and the old problems ride along in it."
     },
     "blocked": {
-     "zh": "已经决定要离开，可条件还没备齐，船、钱或者时机都还差一点，只能先在岸边等。",
-     "en": "You've decided to go, but things aren't ready — the boat, the money or the timing is still a little short — so you wait at the shore."
+     "zh": "已经决定要离开，可条件还没备齐，船、钱或者时机都还差一点，只能先在岸边一样样地凑。",
+     "en": "You've decided to go, but things aren't ready — the boat, the money or the timing is still a little short — so for now you gather it bit by bit on the shore."
     }
    },
    "domains": {
@@ -5851,8 +5851,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "在这张牌里撑船的是奶蛙自己：它站在船尾，双手握着一根长木篙，斜斜插进水里，平静的水面只有篙入水处一圈涟漪。离开困境不是被谁送走，是一篙一篙自己撑出来的。",
-      "en": "In this card the one poling the boat is Naiwa itself: it stands at the stern gripping a long wooden pole angled into the water, the calm surface broken only where the pole goes in. Leaving the trouble isn't being carried off — it's pushed out stroke by stroke."
+      "zh": "在这张牌里撑船的是奶蛙自己：它站在船尾，双手握着一根长木篙，斜斜插进水里，平静的水面只有篙入水处一圈涟漪。离开困境很少一下子就成，是一篙一篙慢慢撑出来的。",
+      "en": "In this card the one poling the boat is Naiwa itself: it stands at the stern gripping a long wooden pole angled into the water, the calm surface broken only where the pole goes in. Leaving trouble behind rarely happens all at once — it goes slowly, stroke by stroke."
      }
     }
    }
@@ -5961,8 +5961,8 @@
     "en": "The Captive"
    },
    "drive": {
-    "zh": "守在已知的边界里",
-    "en": "Staying inside known limits"
+    "zh": "摸清边界在哪里",
+    "en": "Finding out where the limits are"
    },
    "light": {
     "zh": [
@@ -5976,11 +5976,11 @@
    },
    "shadow": {
     "zh": [
-     "自我设限",
+     "蒙眼",
      "无力感"
     ],
     "en": [
-     "Self-limitation",
+     "Blindfolded",
      "Helplessness"
     ]
    },
@@ -5994,8 +5994,8 @@
      "en": "You know which limits are real; you stand steady, feel out where the swords are on each side, then find the open way ahead."
     },
     "excess": {
-     "zh": "把松松的布带当成铁链，觉得哪条路都走不通，其实手是空着的，前面也没有剑。",
-     "en": "Loose bands feel like iron chains and every path seems closed — yet your hands are free, and there are no swords in front of you."
+     "zh": "怕得久了，松的布带也像铁链，觉得哪条路都走不通，一时分不清哪里动得了、哪里动不了。",
+     "en": "After so long being afraid, even a loose band feels like an iron chain and every path seems closed; it's hard to tell what will give and what won't."
     },
     "blocked": {
      "zh": "限制确实存在：合同、身体、家里的情况，一时挣不开，只能先在原地找能动的地方。",
@@ -6010,8 +6010,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明把宝剑八配给双子座第一旬的木星，称为「受限力量之主」。木星象征扩展与机会，双子是变动风象，念头多、方向多。扩展的力量落进纷乱的念头，反而散成一圈圈顾虑，像这张牌的布带。",
-      "en": "The Golden Dawn gives the Eight of Swords to Jupiter in the first decan of Gemini, titled the Lord of Shortened Force. Jupiter is expansion and opportunity; Gemini, mutable air, all thoughts and directions. Expansion poured into scattered thinking frays into loops of doubt — like the bands on this card."
+      "zh": "黄金黎明把宝剑八配给双子座第一旬的木星，称为「受限力量之主」。木星象征扩展与机会，双子是变动风象，念头多、方向多。扩展的力量落进纷乱的念头，一时伸展不开，像这张牌里被布带缠着的身体。",
+      "en": "The Golden Dawn gives the Eight of Swords to Jupiter in the first decan of Gemini, titled the Lord of Shortened Force. Jupiter is expansion and opportunity; Gemini, mutable air, all thoughts and directions. Expansion poured into scattered thinking can't stretch to its full reach — like the body wrapped in bands on this card."
      }
     },
     "number": {
@@ -6021,8 +6021,8 @@
      },
      "kind": "structure",
      "text": {
-      "zh": "8 是「变化」：原有的局面开始松动。落在风元素里，变化先发生在想法上：外面的处境未必变了，但只要换一个看法，布带就松了。同样是 8，权杖八是飞快推进，这里是从原地开始。",
-      "en": "Eights are Change: the old situation starts to loosen. In Air change begins in the mind — the circumstances may be the same, but a new way of seeing loosens the bands. The Eight of Wands is swift momentum; this change starts from standing still."
+      "zh": "8 是「变化」：原有的局面开始松动。落在风元素里，变化常从看清开始：外面的处境未必变了，但摸出哪一处是松的，就有了下手的地方。同样是 8，权杖八是飞快推进，这里是从原地开始。",
+      "en": "Eights are Change: the old situation starts to loosen. In Air change often begins with seeing — the circumstances may be the same, but finding where there's slack gives you a place to start. The Eight of Wands is swift momentum; this change starts from standing still."
      }
     },
     "psyche": {
@@ -6032,8 +6032,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "塞利格曼等人在 1960 年代的实验中发现，反复经历无法控制的处境后，动物在可以逃开时也可能不再尝试，这被称为习得性无助。可以类比这张牌：布带松着，却以为自己被绑住了。",
-      "en": "In 1960s experiments Martin Seligman and colleagues found that after repeated uncontrollable situations, animals might stop trying to escape even when escape became possible — learned helplessness. The card resembles it: the bands are loose, yet it feels like being tied."
+      "zh": "塞利格曼等人在 1960 年代的实验中发现，反复经历无法控制的处境后，动物在可以逃开时也可能不再尝试，这被称为习得性无助。可以类比这张牌：被困得久了，哪怕布带松了一处，也很难马上相信自己动得了。",
+      "en": "In 1960s experiments Martin Seligman and colleagues found that after repeated uncontrollable situations, animals might stop trying to escape even when escape became possible — learned helplessness. The card resembles it: after being trapped so long, even when a band gives, it's hard to believe at once that you can move."
      }
     },
     "symbol": {
@@ -6043,8 +6043,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "一条半透明的银灰布带蒙住奶蛙的眼睛，同样的布带松松地绕在它的肩膀、肚子和腿上，双手却垂在身侧，没有被绑住。身上的束缚很轻，真正让它不动的，可能是蒙住眼睛的那一条。",
-      "en": "A translucent silver-grey band covers Naiwa's eyes, and the same band winds loosely round its shoulders, belly and legs — but its hands hang free at its sides. The bindings are light; what really keeps it still may be the one across its eyes."
+      "zh": "一条半透明的银灰布带蒙住奶蛙的眼睛，同样的布带松松地绕在它的肩膀、肚子和腿上，双手却垂在身侧，没有被绑住。布带没有绑死，可它蒙着眼，看不见哪里是松的，也看不见剑立在哪里。",
+      "en": "A translucent silver-grey band covers Naiwa's eyes, and the same band winds loosely round its shoulders, belly and legs — but its hands hang free at its sides. The bands aren't tied fast, but with its eyes covered it can't see where there's slack, or where the swords stand."
      }
     }
    }
@@ -6086,8 +6086,8 @@
      "en": "Risks barely cross your mind; plans only show the bright side, nothing is prepared, and panic starts once something goes wrong."
     },
     "balance": {
-     "zh": "把担心的事写下来，分清哪些能做点什么、哪些只是想象，做完能做的，然后去睡觉。",
-     "en": "You write the worries down, sort what you can act on from what's only imagined, do what can be done — and go to sleep."
+     "zh": "把担心的事写下来，分清哪些现在能做点什么、哪些暂时做不了，做完能做的，剩下的先留在纸上。",
+     "en": "You write the worries down, sort what you can act on now from what you can't yet, do what can be done — and leave the rest on paper."
     },
     "excess": {
      "zh": "夜里一个念头接一个念头，把最坏的情况想了十遍，越想越清醒，天亮时比昨晚还累。",
@@ -6106,8 +6106,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明把宝剑九配给双子座第二旬的火星，称为「绝望与残酷之主」。双子是念头和言语，火星象征攻击与刺痛。火星的锋芒落进念头里，就像一个人在夜里拿自己的想法反复刺自己。",
-      "en": "The Golden Dawn assigns the Nine of Swords to Mars in the second decan of Gemini, titled the Lord of Despair and Cruelty. Gemini is thought and speech; Mars, attack and sting. Mars's edge turned inward on thought is like lying awake at night, stabbing yourself with your own ideas."
+      "zh": "黄金黎明把宝剑九配给双子座第二旬的火星，称为「绝望与残酷之主」。双子是念头和言语，火星象征攻击与刺痛。火星的锋芒落进念头里，夜里的想法就变得又尖又急，一个接一个，让人睡不着。",
+      "en": "The Golden Dawn assigns the Nine of Swords to Mars in the second decan of Gemini, titled the Lord of Despair and Cruelty. Gemini is thought and speech; Mars, attack and sting. Mars's edge, brought into thought, is like lying awake at night while ideas turn sharp and come one after another."
      }
     },
     "number": {
@@ -6128,8 +6128,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "认知疗法里常提到一种思维偏差叫灾难化：把一件还不确定的事自动推到最坏的结果，并且觉得它很可能发生。可以类比这张牌：恐惧在夜里被放大，墙上的剑比现实里的多。",
-      "en": "Cognitive therapy describes a thinking bias called catastrophizing: jumping from an uncertain situation straight to the worst outcome and treating it as likely. The card is like that: fear swells at night, and there are more swords on the wall than in real life."
+      "zh": "认知疗法里常提到一种思维偏差叫灾难化：把一件还不确定的事自动推到最坏的结果，并且觉得它很可能发生。可以类比这张牌：到了夜里，哪把剑是真的、哪把是怕出来的，很难分清。",
+      "en": "Cognitive therapy describes a thinking bias called catastrophizing: jumping from an uncertain situation straight to the worst outcome and treating it as likely. The card is like that: at night it is hard to tell which swords are real and which ones fear has added."
      }
     },
     "symbol": {
@@ -6139,8 +6139,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "奶蛙在床上坐起，双手捂住两只眼睛，只露出一条平直的嘴；右边尖拱窗外，云里挂着一轮满月，月光斜照进屋。它捂着眼，看不见那片月光，眼前只剩自己心里的那九把剑。",
-      "en": "Naiwa sits up in bed with both hands over its eyes, only its straight mouth showing; through the pointed window on the right a full moon hangs in the clouds and moonlight slants into the room. With its eyes covered it can't see that light — only the nine swords of its own mind."
+      "zh": "奶蛙在床上坐起，双手捂住两只眼睛，只露出一条平直的嘴；右边尖拱窗外，云里挂着一轮满月，月光斜照进屋。它捂着眼，看不见那片月光，心里只剩下那九把剑。",
+      "en": "Naiwa sits up in bed with both hands over its eyes, only its straight mouth showing; through the pointed window on the right a full moon hangs in the clouds and moonlight slants into the room. With its eyes covered it can't see that light — all it has in mind is the nine swords."
      }
     }
    }
@@ -6150,7 +6150,7 @@
    "card": "swords_10",
    "name": {
     "zh": "崩溃者",
-    "en": "The Fallen"
+    "en": "The Collapsed"
    },
    "drive": {
     "zh": "承认已经到底",
@@ -6168,26 +6168,26 @@
    },
    "shadow": {
     "zh": [
-     "一蹶不振",
-     "不肯放手"
+     "被击倒",
+     "拼命挽回"
     ],
     "en": [
-     "Staying down",
-     "Refusing to let go"
+     "Knocked flat",
+     "Fighting to undo it"
     ]
    },
    "states": {
     "lack": {
-     "zh": "事情明明已经结束，还在想办法挽回，一次次爬起来再撞上去，迟迟不肯躺下来歇一歇。",
-     "en": "It's already over, yet you keep trying to rescue it, getting up only to crash again, never letting yourself lie down and rest."
+     "zh": "事情已经结束了，心里还停不下来，还在想办法挽回，一次次爬起来再撞上去，累了也没顾上歇。",
+     "en": "It has ended, but you can't stop yet: you keep trying to rescue it, getting up only to crash again, with no chance to notice how tired you are."
     },
     "balance": {
      "zh": "承认这一段走到头了，允许自己累，允许自己趴一会儿，等太阳升起来再起身。",
      "en": "You admit this stretch has reached its end, let yourself be tired and lie still a while, and get up once the sun has risen."
     },
     "excess": {
-     "zh": "把一次失败当成全部，觉得自己彻底完了，趴在地上不想起来，连远处升起的光也不看。",
-     "en": "One failure becomes everything; you decide you're finished, stay face-down, and won't even look at the light rising in the distance."
+     "zh": "一次重击盖住了所有别的事，觉得自己彻底完了，趴在地上起不来，远处升起的光一时也照不到这里。",
+     "en": "One blow covers everything else; it feels as if you're finished, you can't get up off the ground, and the light rising in the distance doesn't reach you yet."
     },
     "blocked": {
      "zh": "已经准备好重新开始，可后果还在一件件落下来，债务、手续、别人的反应，一时起不了身。",
@@ -6202,8 +6202,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明把宝剑十配给双子座第三旬的太阳，称为「毁灭之主」。双子的念头走到尽头，而太阳象征生命力与新的一天。最后一个念头落下时，地平线上也正有光：结束和重新开始挨在一起。",
-      "en": "The Golden Dawn gives the Ten of Swords to the Sun in the third decan of Gemini, titled the Lord of Ruin. Gemini's thinking has run out, while the Sun stands for vitality and a new day. As the last thought falls, light is already on the horizon: ending and beginning sit side by side."
+      "zh": "黄金黎明把宝剑十配给双子座第三旬的太阳，称为「毁灭之主」。双子的念头转到转不动了，而太阳象征生命力与新的一天。这两样都在牌面上：最难的一天还没过完，地平线上已经有光。",
+      "en": "The Golden Dawn gives the Ten of Swords to the Sun in the third decan of Gemini, titled the Lord of Ruin. Gemini's thoughts have worn themselves out, while the Sun stands for vitality and a new day. Both are in the picture: the hardest day isn't over, and there is already light on the horizon."
      }
     },
     "number": {
@@ -6213,8 +6213,8 @@
      },
      "kind": "structure",
      "text": {
-      "zh": "10 是「极限」：一轮走到尽头，下一轮还没开始。落在风元素里，极限是想法再也撑不下去、只能放手的时刻。同样是 10，星币十是一点点累积成的家业，这里则是清零。",
-      "en": "Tens mark the Limit: one cycle ends before the next begins. In Air it is the point where thinking can hold on no longer and has to let go. The Ten of Pentacles is a legacy built up over time; this is a reset to zero."
+      "zh": "10 是「极限」：一轮走到尽头，下一轮还没开始。落在风元素里，极限是脑子转到转不动、得先停下来歇一歇的时刻。同样是 10，星币十是一点点累积成的家业，这里则是清零。",
+      "en": "Tens mark the Limit: one cycle ends before the next begins. In Air it is the point where a mind has turned things over for so long that it needs to stop and rest. The Ten of Pentacles is a legacy built up over time; this is a reset to zero."
      }
     },
     "psyche": {
@@ -6224,8 +6224,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "特德斯基与卡尔霍恩在 1990 年代提出创伤后成长，指一部分人在重大困境之后，在人际关系、生活重心等方面出现积极变化。可以类比这张牌：触底之后仍有光，但这不是说痛苦值得。",
-      "en": "Richard Tedeschi and Lawrence Calhoun described posttraumatic growth in the 1990s: positive change some people report after a major crisis, in relationships or life priorities. The card can be read alongside it — there is light after rock bottom — without implying the suffering was worth it."
+      "zh": "特德斯基与卡尔霍恩在 1990 年代提出创伤后成长，指一部分人在重大困境之后，在人际关系、生活重心等方面出现积极变化。可以类比牌面天边那道光；没有这样的变化也很正常，更不是说痛苦值得。",
+      "en": "Richard Tedeschi and Lawrence Calhoun described posttraumatic growth in the 1990s: positive change some people report after a major crisis, in relationships or life priorities. The light on the card's horizon can be compared to it; not feeling any such change is normal too, and none of this says the suffering was worth it."
      }
     },
     "symbol": {
@@ -6461,13 +6461,13 @@
     ],
     "en": [
      "Aloofness",
-     "Bitterness"
+     "Harshness"
     ]
    },
    "states": {
     "lack": {
-     "zh": "分不清哪些是事实、哪些是别人的情绪，谁说得动情就跟着谁走，事后才觉得不对劲。",
-     "en": "You can't tell facts from other people's feelings, follow whoever speaks most movingly, and only later sense something was off."
+     "zh": "事实和别人的情绪混在一起，一时分不开，听到动情的话就先信了，事后才觉得不对劲。",
+     "en": "Facts and other people's feelings come tangled together; whatever is said most movingly gets believed first, and only later does something seem off."
     },
     "balance": {
      "zh": "听完、看完，再把事实和感受分开放，说话直接但不伤人，该拒绝的地方清楚地拒绝。",
@@ -6946,8 +6946,8 @@
    },
    "states": {
     "lack": {
-     "zh": "钱和精力都留不住，来多少花多少，手里没有一点底，一遇到意外就慌。",
-     "en": "Money and energy slip away as fast as they come; there's no cushion at all, and any surprise brings panic."
+     "zh": "钱和精力随手就散出去，哪些该给自己留着，还没划过线，一遇到意外就慌。",
+     "en": "Money and energy go out freely, with no line drawn yet around what to keep for oneself, and any surprise brings panic."
     },
     "balance": {
      "zh": "守住自己的储备和底线，清楚哪些要护着、哪些可以拿出来用，心里有底，也不紧绷。",
@@ -7032,25 +7032,25 @@
    },
    "shadow": {
     "zh": [
-     "只看见缺口",
-     "羞于求助"
+     "被困境淹没",
+     "难以求助"
     ],
     "en": [
-     "Seeing only what's missing",
-     "Too ashamed to ask"
+     "Swamped by hardship",
+     "Finding it hard to ask"
     ]
    },
    "states": {
     "lack": {
-     "zh": "困难一来就觉得撑不住，好像什么都没有了，连身边还在的人和东西都看不见。",
-     "en": "At the first hardship it feels unbearable, as if everything is gone — even the people and things still close by drop out of sight."
+     "zh": "难处压下来，一时觉得什么都没有了；就算还有人或东西可以靠一靠，眼下也看不见。",
+     "en": "When hardship presses down, it can feel for a while as if everything is gone; even if there is someone or something to lean on, it can't be seen just now."
     },
     "balance": {
      "zh": "承认眼下确实难，和身边的人互相靠着，留意哪里有光、哪里有门，需要时就开口求助。",
      "en": "Admitting things really are hard, leaning on whoever is alongside, watching for light and doors, and asking for help when it's needed."
     },
     "excess": {
-     "zh": "把苦撑当成本事，越难越不肯开口，站在亮着的窗下也不去敲门，硬扛成了习惯。",
+     "zh": "把苦撑当成本事，越难越开不了口，站在亮着的窗下也不去敲门，硬扛成了习惯。",
      "en": "Enduring becomes a point of pride: the harder it gets, the less one asks — standing beneath a lit window without knocking, until bearing it alone is a habit."
     },
     "blocked": {
@@ -7066,8 +7066,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明称星币五为「物质困境之主」，对应金牛座第一旬与水星。金牛是固定土象，看重拥有与安稳；水星管沟通与交换。安稳一旦动摇，难处常在于能不能开口、能不能交换，正是雪夜窗下的处境。",
-      "en": "The Golden Dawn calls the Five of Pentacles the Lord of Material Trouble, assigned to Mercury in the first decan of Taurus. Taurus, fixed earth, values having and security; Mercury governs speech and exchange. When security shakes, the hard part is often whether one can speak up and trade — the very situation beneath the snowy window."
+      "zh": "黄金黎明称星币五为「物质困境之主」，对应金牛座第一旬与水星。金牛是固定土象，看重拥有与安稳；水星管沟通与交换。安稳一旦动摇，难处不只是缺东西，还有开了口有没有人应，正是雪夜窗下的处境。",
+      "en": "The Golden Dawn calls the Five of Pentacles the Lord of Material Trouble, assigned to Mercury in the first decan of Taurus. Taurus, fixed earth, values having and security; Mercury governs speech and exchange. When security shakes, the trouble is not only what is missing but whether anyone answers when one asks — the very situation beneath the snowy window."
      }
     },
     "number": {
@@ -7088,8 +7088,8 @@
      },
      "kind": "analogy",
      "text": {
-      "zh": "穆来纳森与沙菲尔在2013年的《稀缺》中提出，长期缺钱或缺时间，会让注意力收窄到眼前的缺口上，像隧道视野。星币五可以这样类比：困境占满视线时，近在身边的那扇窗就容易看不见。",
-      "en": "In Scarcity (2013), Sendhil Mullainathan and Eldar Shafir argue that an ongoing shortage of money or time narrows attention onto the immediate gap, like tunnel vision. The Five can be read this way: when hardship fills the view, the window close by is easy to miss."
+      "zh": "穆来纳森与沙菲尔在2013年的《稀缺》中提出，长期缺钱或缺时间，会让注意力收窄到眼前的缺口上，像隧道视野。星币五可以这样类比：困境占满视线时，很难再分出心力看别处；这是处境压出来的，不是人的毛病。",
+      "en": "In Scarcity (2013), Sendhil Mullainathan and Eldar Shafir argue that an ongoing shortage of money or time narrows attention onto the immediate gap, like tunnel vision. The Five can be read this way: when hardship fills the view, little attention is left for anything else — the weight of circumstance, not a personal failing."
      }
     },
     "symbol": {
@@ -7099,8 +7099,8 @@
      },
      "kind": "image",
      "text": {
-      "zh": "右上方一扇哥特尖拱花窗透出暖金色的光，彩色玻璃上画着五枚星币和白百合，光落在湿亮的石板和雪上。两只奶蛙就站在墙边，却都望着前方，让人想到帮助常比想象中近。",
-      "en": "At upper right a gothic lancet window glows warm gold, its stained glass showing five coins and white lilies, its light spilling onto wet stones and snow. The two Naiwas stand right by the wall, yet both look straight ahead — help is often nearer than it seems."
+      "zh": "右上方一扇哥特尖拱花窗透出暖金色的光，彩色玻璃上画着五枚星币和白百合，光落在湿亮的石板和雪上。两只奶蛙就站在墙边，却都望着前方。光离得这样近，门在哪里，这张画没有说。",
+      "en": "At upper right a gothic lancet window glows warm gold, its stained glass showing five coins and white lilies, its light spilling onto wet stones and snow. The two Naiwas stand right by the wall, yet both look straight ahead. The light is this close; where the door is, the picture does not say."
      }
     }
    }
@@ -7258,8 +7258,8 @@
      },
      "kind": "traditional",
      "text": {
-      "zh": "黄金黎明称星币七为「未竟成功之主」，对应金牛座第三旬与土星。金牛重视耕种与收获，土星象征时间、限制和慢慢成熟。两者放在一起，正是「已经种下，还没长成」：成果要拿时间来换。",
-      "en": "The Golden Dawn calls the Seven of Pentacles the Lord of Success Unfulfilled, assigned to Saturn in the third decan of Taurus. Taurus prizes sowing and harvest; Saturn stands for time, limits and slow ripening. Together they describe planted but not yet grown: results bought with time."
+      "zh": "黄金黎明称星币七为「未竟成功之主」，对应金牛座第三旬与土星。金牛重视耕种与收获，土星象征时间、限制和慢慢成熟。两者放在一起，正是「已经种下，还没长成」：时间已经给了出去，成果还没有定数。",
+      "en": "The Golden Dawn calls the Seven of Pentacles the Lord of Success Unfulfilled, assigned to Saturn in the third decan of Taurus. Taurus prizes sowing and harvest; Saturn stands for time, limits and slow ripening. Together they describe planted but not yet grown: the time has been given, the result is not settled."
      }
     },
     "number": {
@@ -7281,7 +7281,7 @@
      "kind": "analogy",
      "text": {
       "zh": "阿玛比尔与克雷默在2011年的《进步原则》中，根据员工工作日记指出：在有意义的事上取得进展，哪怕很小，也最能提振情绪和干劲。星币七可以类比：收成还远，先看看已经长出来的那一点。",
-      "en": "In The Progress Principle (2011), Teresa Amabile and Steven Kramer drew on thousands of employees' daily work diaries to argue that making progress in meaningful work, even in small steps, does more than anything else to lift mood and motivation. The Seven can be compared to this: the harvest is still far off, so look first at what has already grown."
+      "en": "In The Progress Principle (2011), Teresa Amabile and Steven Kramer drew on employees' daily work diaries to argue that making progress in meaningful work, even in small steps, does more than anything else to lift mood and motivation. The Seven can be compared to this: the harvest is still far off, so look first at what has already grown."
      }
     },
     "symbol": {
@@ -7365,8 +7365,8 @@
      },
      "kind": "structure",
      "text": {
-      "zh": "「变化」在土元素里很慢，不是一夜翻转，而是练习带来的一点点改变。宝剑八困在念头里，星币八困不住，因为手一直在动；每一枚都和上一枚有些不同，变化就藏在重复里。",
-      "en": "In Earth, \"Change\" is slow — not an overnight reversal but the small shifts that practice brings. The Eight of Swords is trapped in thought; the Eight of Pentacles can't be, because its hands keep moving. Each coin differs a little from the last; change hides inside repetition."
+      "zh": "「变化」在土元素里很慢，不是一夜翻转，而是练习带来的一点点改变。宝剑八蒙着眼停在原地，星币八的手一直在动；每一枚都和上一枚有些不同，变化就藏在重复里。",
+      "en": "In Earth, \"Change\" is slow — not an overnight reversal but the small shifts that practice brings. The Eight of Swords stands still, blindfolded; the Eight of Pentacles keeps its hands moving. Each coin differs a little from the last; change hides inside repetition."
      }
     },
     "psyche": {
@@ -7426,16 +7426,16 @@
    },
    "states": {
     "lack": {
-     "zh": "总觉得要靠别人才过得下去，不敢相信自己撑得起一份好生活，花钱也心虚。",
-     "en": "Feeling unable to get by without others, not trusting oneself to build a good life, uneasy even when spending."
+     "zh": "自己撑起来的那部分，总觉得不算数，像随时会被收回去，给自己花一点钱也心虚。",
+     "en": "Whatever one has managed alone never quite seems to count, as if it could be taken back at any time; even spending a little on oneself brings unease."
     },
     "balance": {
      "zh": "靠自己的努力过上踏实的日子，享受得心安理得，也不需要别人来证明自己的价值。",
      "en": "Living steadily from one's own effort, enjoying it with a clear conscience, needing no one else to prove one's worth."
     },
     "excess": {
-     "zh": "把独立当成谁也不需要，或者靠排场和收藏撑起自我价值，园子很大，身边却没有人。",
-     "en": "Treating independence as needing no one, or propping up self-worth with display and possessions — a large garden with no one else in it."
+     "zh": "把独立当成谁也不需要，或者靠排场和收藏撑起自我价值，园子很大，有人来敲门也不开。",
+     "en": "Treating independence as needing no one, or propping up self-worth with display and possessions — a large garden whose gate stays shut when someone knocks."
     },
     "blocked": {
      "zh": "想自立、想过自己选的生活，可经济、身份或环境还把人拴在别人那里。",
@@ -7522,8 +7522,8 @@
    },
    "states": {
     "lack": {
-     "zh": "只顾眼前这一代，不留积蓄也不留经验，或者对家里传下来的东西毫无兴趣。",
-     "en": "Living only for the present — no savings, no know-how passed on — or caring nothing for what was handed down."
+     "zh": "家里传下来的渐渐断了线，自己摸索出的本事也多半只留在自己手里。",
+     "en": "What the family handed down has gradually lost its thread, and one's own know-how mostly stays in one's own hands."
     },
     "balance": {
      "zh": "守住家里和自己攒下的根基，把有用的传下去，也给下一代留出改动它的空间。",
@@ -7714,8 +7714,8 @@
    },
    "states": {
     "lack": {
-     "zh": "事情一开头就拖，今天的推到明天，没有固定的步调，答应的事常常落空。",
-     "en": "Things drag from the start; today's work slides to tomorrow, there's no steady pace, and promises often fall through."
+     "zh": "步调还没立起来，事情开了头又停下，今天的挪到明天，答应的事也容易落空。",
+     "en": "No steady pace has formed yet; things start and then stall, today's work slides to tomorrow, and promises easily fall through."
     },
     "balance": {
      "zh": "定好步骤，按部就班地做完，不求快也不偷懒，别人知道交给它就可以放心。",
@@ -7818,8 +7818,8 @@
      "en": "Keeping food, home and routine in good order, caring for those nearby and remembering oneself too — warm, without self-neglect."
     },
     "excess": {
-     "zh": "什么都揽过来照顾，别人的事比自己的还上心，忙得停不下来，累了也不好意思说。",
-     "en": "Taking on all the caring, minding others' affairs more than one's own, too busy to stop and too shy to admit being tired."
+     "zh": "照顾的事全落到一双手里，别人的事排在自己前面，忙得停不下来，累了也说不出口。",
+     "en": "All the caring ends up in one pair of hands; others' needs come before one's own, there's no stopping, and being tired is hard to say aloud."
     },
     "blocked": {
      "zh": "想好好照顾家人和自己，可钱、时间或身体不允许，心里有那份温暖，手上却腾不出来。",

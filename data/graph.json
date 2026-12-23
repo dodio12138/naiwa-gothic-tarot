@@ -9,8 +9,8 @@
         "en": "Thresholds"
       },
       "desc": {
-        "zh": "从一个阶段跨进下一个阶段的时刻：出发、告别、被唤醒，或渡到对岸。",
-        "en": "Moments of crossing from one stage into the next: setting out, letting go, being called awake, or reaching the far shore."
+        "zh": "从一个阶段跨进下一个阶段的时刻：出发、告别、被唤醒，或乘船驶向平静些的水面。",
+        "en": "Moments of crossing from one stage into the next: setting out, parting, being called awake, or being ferried towards calmer water."
       },
       "members": [
         "major_00",
@@ -111,8 +111,8 @@
         "en": "Choice"
       },
       "desc": {
-        "zh": "面前不止一条路：要做决定，或者迟迟不肯决定。",
-        "en": "More than one road ahead: a decision to make, or one put off again and again."
+        "zh": "面前不止一条路：要做决定，或者一时还定不下来。",
+        "en": "More than one road ahead: a decision to make, or one that cannot be settled yet."
       },
       "members": [
         "major_06",
@@ -128,8 +128,8 @@
         "en": "Binding & Attachment"
       },
       "desc": {
-        "zh": "被锁住的感觉：有时锁在外面，有时是自己不肯松开的手。",
-        "en": "The feeling of being bound: sometimes the lock is outside, sometimes it is a hand that will not let go."
+        "zh": "被锁住的感觉：有时锁在外面，有时是手攥得太久，一时松不开。",
+        "en": "The feeling of being bound: sometimes the lock is outside, sometimes it is a hand that has gripped so long it can hardly open."
       },
       "members": [
         "major_15",
@@ -144,8 +144,8 @@
         "en": "Upheaval"
       },
       "desc": {
-        "zh": "旧的东西倒下、触底，然后才有重新开始的空间。",
-        "en": "What is old falls and hits bottom, and that clears room to begin again."
+        "zh": "原本撑着的东西倒下、触底；重建从还剩下的那些开始。",
+        "en": "What held things up falls and hits bottom; rebuilding starts from what is left."
       },
       "members": [
         "major_16",

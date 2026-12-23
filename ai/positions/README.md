@@ -45,4 +45,15 @@ npm run check                                        # 角色与完整性，构�
 - 清单和每次改动的新旧原文在 `audit/base/`。`issues_swords_pentacles.json` 里有 17 条和最后用的文字略有出入，以 `changes.jsonl` 和 `data/cards.json` 为准
 
 读和改用 `base_tool.py show|apply`。AI 知识库里早先从这里抄过去的副本（`ai/knowledge_base/cards_minor.json` 等）没有跟着改。
-**没查的**：原型神殿的文字 `data/archetypes.json`。已经看到一句同类的：圣杯八「于是好好收拾，安静地走开」。
+
+## 原型神殿的同一遍检查（2026-12-23）
+
+`data/archetypes.json`（名称、核心动力、光影面、四种表达状态、知识节点），标准见 `ARCH_PASS.md`，读和改用 `arch_tool.py show|apply`。
+
+- 5 个 Agent 分头读完 78 张，报 123 处（高 24、中 59、低 40），全改；知识节点只改类比那一句，人名、年份、书名没动
+- 另一个没参与的 Agent 整张复读 27 张高风险牌，再读其余改动，又报 33 处（高 0、中 7、低 26），全改
+- 最后共改 137 段，涉及 52 张牌
+- 改了名称的：圣杯八「离去者 / The Departing」→「寻路者 / The Wayfinder」；宝剑十英文 The Fallen → The Collapsed。改了核心动力的：圣杯八、宝剑八、死神。`docs/design-cosmos.md` 是当初的设计稿，保留原文
+- 清单和新旧原文在 `audit/arch/`；个别条目写回时又调过，以 `changes.jsonl` 和 `data/archetypes.json` 为准
+
+知识星座 `data/graph.json` 的 4 条主题说明（`themes[0]`、`[6]`、`[7]`、`[8]`）也一起改了，新文字的来源在 `audit/arch/issues_pentacles.json` 末尾。

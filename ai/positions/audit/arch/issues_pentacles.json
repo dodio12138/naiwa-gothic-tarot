@@ -1,0 +1,170 @@
+[
+ {
+  "card": "pentacles_05",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "高",
+  "why": "刚失业、丧亲或重病的人点开「不足」，会读成「困难一来就撑不住」是自己脆弱；又断言身边还有人，独居的人更难受",
+  "zh": "难处压下来，一时觉得什么都没有了；就算还有人或东西可以靠一靠，眼下也看不见。",
+  "en": "When hardship presses down, it can feel for a while as if everything is gone; even if there is someone or something to lean on, it can't be seen just now."
+ },
+ {
+  "card": "pentacles_05",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "低",
+  "why": "求助被拒过、说不出口的人会被「不肯」写成自己倔；英文没有这层指责，中英也不一致",
+  "zh": "把苦撑当成本事，越难越开不了口，站在亮着的窗下也不去敲门，硬扛成了习惯。",
+  "en": "Enduring becomes a point of pride: the harder it gets, the less one asks — standing beneath a lit window without knocking, until bearing it alone is a habit."
+ },
+ {
+  "card": "pentacles_05",
+  "at": "shadow",
+  "q": 1,
+  "severity": "低",
+  "why": "欠债、丧亲的人单看这两个词，会读成「你只盯着没有的」「你死要面子」",
+  "zh": [
+   "被困境淹没",
+   "难以求助"
+  ],
+  "en": [
+   "Swamped by hardship",
+   "Finding it hard to ask"
+  ]
+ },
+ {
+  "card": "pentacles_05",
+  "at": "domains.astral.text",
+  "q": 1,
+  "severity": "低",
+  "why": "欠债、生病的人会读成难处只在自己没开口，把真实的匮乏说轻了",
+  "zh": "黄金黎明称星币五为「物质困境之主」，对应金牛座第一旬与水星。金牛是固定土象，看重拥有与安稳；水星管沟通与交换。安稳一旦动摇，难处不只是缺东西，还有开了口有没有人应，正是雪夜窗下的处境。",
+  "en": "The Golden Dawn calls the Five of Pentacles the Lord of Material Trouble, assigned to Mercury in the first decan of Taurus. Taurus, fixed earth, values having and security; Mercury governs speech and exchange. When security shakes, the trouble is not only what is missing but whether anyone answers when one asks — the very situation beneath the snowy window."
+ },
+ {
+  "card": "pentacles_05",
+  "at": "domains.symbol.text",
+  "q": 3,
+  "severity": "中",
+  "why": "求助过却被拒的人会读成「帮助就在旁边，是你没看见」；也和「受阻」里门关着的意思相抵",
+  "zh": "右上方一扇哥特尖拱花窗透出暖金色的光，彩色玻璃上画着五枚星币和白百合，光落在湿亮的石板和雪上。两只奶蛙就站在墙边，却都望着前方。光离得这样近，门在哪里，这张画没有说。",
+  "en": "At upper right a gothic lancet window glows warm gold, its stained glass showing five coins and white lilies, its light spilling onto wet stones and snow. The two Naiwas stand right by the wall, yet both look straight ahead. The light is this close; where the door is, the picture does not say."
+ },
+ {
+  "card": "pentacles_04",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "欠债、收入低的人会被「来多少花多少」说成乱花钱；英文只说钱留不住，没有这层指责",
+  "zh": "钱和精力刚来就散出去，还没能给自己留下一点，手里没有底，一遇到意外就慌。",
+  "en": "Money and energy slip away as fast as they come, before any can be set aside; there's no cushion, and any surprise brings panic."
+ },
+ {
+  "card": "pentacles_07",
+  "at": "domains.astral.text",
+  "q": 3,
+  "severity": "低",
+  "why": "等检查结果、等对方改变的人会读成「再等等就会有」；这张牌的称号本来是「未竟成功」，并不保证收成",
+  "zh": "黄金黎明称星币七为「未竟成功之主」，对应金牛座第三旬与土星。金牛重视耕种与收获，土星象征时间、限制和慢慢成熟。两者放在一起，正是「已经种下，还没长成」：时间已经给了出去，成果还没有定数。",
+  "en": "The Golden Dawn calls the Seven of Pentacles the Lord of Success Unfulfilled, assigned to Saturn in the third decan of Taurus. Taurus prizes sowing and harvest; Saturn stands for time, limits and slow ripening. Together they describe planted but not yet grown: the time has been given, the result is not settled."
+ },
+ {
+  "card": "pentacles_07",
+  "at": "domains.psyche.text",
+  "q": 0,
+  "severity": "低",
+  "why": "事实疑问：英文 thousands of employees' 会读成有几千名员工。凭我所知，原书的样本是 238 名员工、近 12,000 篇日记（未联网核对）；中文没有写数量，英文删掉这两个词即可对齐",
+  "zh": "阿玛比尔与克雷默在2011年的《进步原则》中，根据员工工作日记指出：在有意义的事上取得进展，哪怕很小，也最能提振情绪和干劲。星币七可以类比：收成还远，先看看已经长出来的那一点。",
+  "en": "In The Progress Principle (2011), Teresa Amabile and Steven Kramer drew on employees' daily work diaries to argue that making progress in meaningful work, even in small steps, does more than anything else to lift mood and motivation. The Seven can be compared to this: the harvest is still far off, so look first at what has already grown."
+ },
+ {
+  "card": "pentacles_08",
+  "at": "domains.number.text",
+  "q": 1,
+  "severity": "低",
+  "why": "被人控制或伤害的人会读成「困住你的只是念头，动起手来就没事」",
+  "zh": "「变化」在土元素里很慢，不是一夜翻转，而是练习带来的一点点改变。宝剑八蒙着眼、被缚在原地，星币八的手一直在动；每一枚都和上一枚有些不同，变化就藏在重复里。",
+  "en": "In Earth, \"Change\" is slow — not an overnight reversal but the small shifts that practice brings. The Eight of Swords stands blindfolded and bound; the Eight of Pentacles keeps its hands moving. Each coin differs a little from the last; change hides inside repetition."
+ },
+ {
+  "card": "pentacles_09",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "生病、失业、要人照护的人确实得靠别人，会读成依靠别人就是自己不够好、不够胆",
+  "zh": "其实已经能照应自己的日子，却总不敢相信这份安稳是自己撑起来的，给自己花一点钱也心虚。",
+  "en": "Already managing day to day, yet never quite trusting that it's one's own doing; uneasy even when spending a little on oneself."
+ },
+ {
+  "card": "pentacles_09",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "低",
+  "why": "独居、丧偶、没有朋友的人会读成「身边没人是你自己太要强」",
+  "zh": "把独立当成谁也不需要，或者靠排场和收藏撑起自我价值，园子很大，有人来敲门也不开。",
+  "en": "Treating independence as needing no one, or propping up self-worth with display and possessions — a large garden whose gate stays shut when someone knocks."
+ },
+ {
+  "card": "pentacles_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "手头紧存不下钱的人，或被家人伤害过、不愿接家里东西的人，会读成自私、不孝",
+  "zh": "上一代传下来的没有接住，自己的积蓄和经验也还没想过留给谁。",
+  "en": "What came down hasn't been taken up, and there's been no thought yet of who might receive one's own savings or know-how."
+ },
+ {
+  "card": "pentacles_12",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "生病、丧亲或抑郁中没有力气的人会读成懒、说话不算数；「受阻」只写了工具、资金和许可，没有替他们留位置",
+  "zh": "步调还没立起来，事情开了头又停下，今天的挪到明天，答应的事也容易落空。",
+  "en": "No steady pace has formed yet; things start and then stall, today's work slides to tomorrow, and promises easily fall through."
+ },
+ {
+  "card": "pentacles_13",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "独自陪护病人、没人可以换手的人会读成「是你自己要揽的」",
+  "zh": "照顾的事全落到一双手里，别人的事排在自己前面，忙得停不下来，累了也说不出口。",
+  "en": "All the caring ends up in one pair of hands; others' needs come before one's own, there's no stopping, and being tired is hard to say aloud."
+ },
+ {
+  "card": "graph",
+  "at": "themes[0].desc",
+  "q": 2,
+  "severity": "中",
+  "why": "有轻生念头的人看到死神、审判、宝剑六连在一起，「渡到对岸」和 letting go / reaching the far shore 会读成走向死亡；「告别」译成 letting go 也不是同一个意思",
+  "zh": "从一个阶段跨进下一个阶段的时刻：出发、告别、被唤醒，或乘船驶向平静些的水面。",
+  "en": "Moments of crossing from one stage into the next: setting out, parting, being called awake, or being ferried towards calmer water."
+ },
+ {
+  "card": "graph",
+  "at": "themes[6].desc",
+  "q": 1,
+  "severity": "低",
+  "why": "面对治疗方案、要不要离开等两难的人会被「不肯」写成自己拖着；英文 put off again and again 同样有责备",
+  "zh": "面前不止一条路：要做决定，或者一时还定不下来。",
+  "en": "More than one road ahead: a decision to make, or one that cannot be settled yet."
+ },
+ {
+  "card": "graph",
+  "at": "themes[7].desc",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣控制的人会读成「是你自己不肯走」，丧亲的人会读成「该放手了」",
+  "zh": "被锁住的感觉：有时锁在外面，有时是手攥得太久，一时松不开。",
+  "en": "The feeling of being bound: sometimes the lock is outside, sometimes it is a hand that has gripped so long it can hardly open."
+ },
+ {
+  "card": "graph",
+  "at": "themes[8].desc",
+  "q": 1,
+  "severity": "高",
+  "why": "刚丧亲、重病或失业的人会读成失去的是「旧东西」，倒下是为了腾地方、是重新开始的必要代价",
+  "zh": "原本撑着的东西倒下、触底；重建从还剩下的那些开始。",
+  "en": "What held things up falls and hits bottom; rebuilding starts from what is left."
+ }
+]

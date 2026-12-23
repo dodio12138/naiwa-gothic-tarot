@@ -1,0 +1,335 @@
+[
+ {
+  "card": "swords_08",
+  "at": "drive",
+  "q": 1,
+  "severity": "中",
+  "why": "漏改：牌名「受困者」下面单独一行「核心动力：守在已知的边界里」，被家暴、重病或债务困住的人会读成「你其实是自己想待在里面」，和已经删掉的「自我设限」是同一个意思。非改不可的理由就是这个；新写法对得上光明面「看清处境」和四种状态。程序里没有写死这句",
+  "zh": "摸清边界在哪里",
+  "en": "Finding out where the limits are"
+ },
+ {
+  "card": "pentacles_09",
+  "at": "states.lack",
+  "q": 3,
+  "severity": "中",
+  "why": "改稿新加了断言：「其实已经能照应自己的日子」替读者下了结论；失业、欠债或正靠家人养着的人读到，是「你没那么难，只是不自信」",
+  "zh": "自己撑起来的那部分，总觉得不算数，像随时会被收回去，给自己花一点钱也心虚。",
+  "en": "Whatever one has managed alone never quite seems to count, as if it could be taken back at any time; even spending a little on oneself brings unease."
+ },
+ {
+  "card": "pentacles_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "改稿新加的「还没想过留给谁」，重病、在等结果的人会读成该安排后事了；没有孩子或刚流产的人读到也刺。「没有接住」又像怪读者失手",
+  "zh": "家里传下来的渐渐断了线，自己摸索出的本事也多半只留在自己手里。",
+  "en": "What the family handed down has gradually lost its thread, and one's own know-how mostly stays in one's own hands."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.genesis.text",
+  "q": 1,
+  "severity": "中",
+  "why": "改稿的新问题：「材料还是那些，排法不同了」——刚失去亲人的人生活里就是少了一个人，这句等于说什么都没少",
+  "zh": "水结冰时，分子还是那些分子，排列方式却整体改变，这是相变。可借来比喻生活换了样子：有时变的不是一两处，是整个排法。",
+  "en": "When water freezes the molecules stay the same, but their arrangement changes as a whole — a phase transition. It serves as a comparison for a life that changes shape: sometimes not one piece but the whole arrangement shifts."
+ },
+ {
+  "card": "major_12",
+  "at": "domains.psyche.text",
+  "q": 4,
+  "severity": "中",
+  "why": "改稿的英文有歧义：在塔罗网站上 the reading 会读成「这次占卜」，变成「你难受不代表占卜不准」，和中文「难受并不等于看法有错」不是一回事",
+  "zh": "认知重评指换一种方式理解同一处境，从而改变感受。它与倒吊人的换位相近，只作对照；难受并不等于看法有错。",
+  "en": "Cognitive reappraisal means reading the same situation differently, which changes how it feels. It is close to the Hanged Man's reversal, offered only as a comparison; feeling bad does not mean you are seeing it wrongly."
+ },
+ {
+  "card": "wands_07",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "漏改：「一质疑就让步」「拱手让出」「后悔没坚持」把在强势的人面前守不住的人写成软弱，是你自己送出去的；同类的宝剑五已经改过，这张还留着",
+  "zh": "一听到质疑，话先软了下来，好不容易占住的位置一点点让出去，事后心里还是不甘。",
+  "en": "When challenged, your voice gives first; ground that was hard won slips away bit by bit, and afterwards it still rankles."
+ },
+ {
+  "card": "pentacles_05",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "中",
+  "why": "漏改：手头紧的人读成「帮助就在身边，是你自己没看见」；同一张牌的「不足」和符号条目已经去掉了这个意思，这里还留着",
+  "zh": "穆来纳森与沙菲尔在2013年的《稀缺》中提出，长期缺钱或缺时间，会让注意力收窄到眼前的缺口上，像隧道视野。星币五可以这样类比：困境占满视线时，很难再分出心力看别处；这是处境压出来的，不是人的毛病。",
+  "en": "In Scarcity (2013), Sendhil Mullainathan and Eldar Shafir argue that an ongoing shortage of money or time narrows attention onto the immediate gap, like tunnel vision. The Five can be read this way: when hardship fills the view, little attention is left for anything else — the weight of circumstance, not a personal failing."
+ },
+ {
+  "card": "major_09",
+  "at": "domains.mythos.text",
+  "q": 1,
+  "severity": "低",
+  "why": "漏改：「真正的理解往往需要付出与舍弃」，刚失去什么的人会读成「你的损失是换智慧的代价」；倒吊人那条奥丁已经专门澄清过，两处现在说法相反",
+  "zh": "北欧神话中，奥丁以一只眼睛为代价，换得饮用密米尔泉水的机会，从而获得智慧。借它看智者对理解的看重；这代价属于神话，不是说理解都要拿失去换。",
+  "en": "In Norse myth, Odin gave one eye for a drink from Mímir's well and gained wisdom by it. The story shows how much the Sage values understanding; the price belongs to the myth, not to everyone who wants to understand."
+ },
+ {
+  "card": "major_13",
+  "at": "drive",
+  "q": 2,
+  "severity": "低",
+  "why": "漏改：死神牌点开，名称下单独一行「核心动力：结束并更新」，想轻生的人会先看到「结束」。理由同圣杯八把「离开」改成「动身」；docs/design-cosmos.md 里也写着原句，改的话要一起改",
+  "zh": "在变化里更新",
+  "en": "Renewing through change"
+ },
+ {
+  "card": "major_13",
+  "at": "shadow",
+  "q": 1,
+  "severity": "低",
+  "why": "「抗拒改变」单独成词，刚丧亲的人在死神牌上看到，等于说你不肯接受；改成说状态，不说态度",
+  "zh": [
+   "毁灭",
+   "卡在旧处"
+  ],
+  "en": [
+   "Destruction",
+   "Caught in the old"
+  ]
+ },
+ {
+  "card": "major_13",
+  "at": "light",
+  "q": 0,
+  "severity": "低",
+  "why": "雷同：「放下」换成「更新」后，名称转化者、核心动力结束并更新、光明面更新 / 转化说的是同两个词，审判牌光明面也有「更新」；用「适度」里已有的「要紧的留下」更有内容",
+  "zh": [
+   "留住要紧的",
+   "转化"
+  ],
+  "en": [
+   "Keeping what matters",
+   "Transformation"
+  ]
+ },
+ {
+  "card": "major_13",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "状态分不清：「却还没能换下来」和「受阻」的「条件还不允许」成了同一件事，都是想换换不了",
+  "zh": "旧的安排已经不合用，日子却还照着它过，新的东西一时进不来。",
+  "en": "An old arrangement no longer fits, yet the days still run by it, and for now little that is new can come in."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.logos.text",
+  "q": 4,
+  "severity": "低",
+  "why": "英文 Death reads as change within a life that goes on 少了「牌」字，丧亲的人会读成「死不过是继续着的生活里的一点变化」；中文说的是死神牌、日子",
+  "zh": "赫拉克利特说，人不能两次踏进同一条河流：河还在，水已不同。借它理解死神牌：日子还在继续，样子会变。",
+  "en": "Heraclitus held that no one steps into the same river twice: the river remains, the water does not. Through it, the Death card says that days go on, though their shape changes."
+ },
+ {
+  "card": "major_03",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "状态分不清：「照顾一时顾不过来 / stretched thin」就是缺时间精力，和「受阻」的「缺少时间、资源」成了同一件事",
+  "zh": "照顾总被别的事挤到后面，自己和身边的人都有些缺养分，许多事长得很慢。",
+  "en": "Care keeps getting crowded out by other things; oneself and those nearby run short of nourishment, and many things are slow to grow."
+ },
+ {
+  "card": "pentacles_04",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "状态分不清：「还没能给自己留下一点」和「受阻」的「怎么护也护不住」都成了想留留不住；「不足」应是还没有守的界线",
+  "zh": "钱和精力随手就散出去，哪些该给自己留着，还没划过线，一遇到意外就慌。",
+  "en": "Money and energy go out freely, with no line drawn yet around what to keep for oneself, and any surprise brings panic."
+ },
+ {
+  "card": "major_16",
+  "at": "domains.mythos.text",
+  "q": 1,
+  "severity": "低",
+  "why": "漏改：突然出事的人会读成「是你太自信」；同一张牌的符号条目已补了「未必是谁的错」，这里还在归因",
+  "zh": "《创世记》里，人们合力建通天之塔，语言却被变乱，众人四散，塔没有建成。借它理解高塔：一起搭起来的东西，也可能在某一刻停住、散开。",
+  "en": "In Genesis, people build a tower to reach heaven; their language is confused, they scatter, and it is never finished. Through it, even something built together can stop and come apart at some moment."
+ },
+ {
+  "card": "major_16",
+  "at": "domains.genesis.text",
+  "q": 4,
+  "severity": "低",
+  "why": "中文「不能全怪最后那一颗」留着一半责怪，英文是 not to blame；觉得「都是我最后那句话害的」的人会对号入座",
+  "zh": "沙堆模型里，沙粒一颗颗落下，多数只引起小滑落，偶尔一颗就引发大崩塌。可借来比喻高塔：一瞬间的事可能累积已久，怪不到最后那一颗头上。",
+  "en": "In the sandpile model, grains fall one by one; most cause small slides, but now and then one sets off a large avalanche. A comparison for the Tower: a sudden moment may be long in the making, and the last grain is not to blame."
+ },
+ {
+  "card": "major_18",
+  "at": "shadow",
+  "q": 4,
+  "severity": "低",
+  "why": "「幻觉」在中文里是精神科症状词，有相关经历或家人患病的人会读成诊断；英文 Illusion 是错觉、假象",
+  "zh": [
+   "恐惧",
+   "错觉"
+  ],
+  "en": [
+   "Fear",
+   "Illusion"
+  ]
+ },
+ {
+  "card": "cups_04",
+  "at": "shadow",
+  "q": 1,
+  "severity": "低",
+  "why": "「过度」已改成提不起力气抬眼，阴影面还单独写着「视而不见」，情绪低落的人读到仍是怪他故意不看",
+  "zh": [
+   "倦怠",
+   "错过眼前"
+  ],
+  "en": [
+   "Weariness",
+   "Missing what's offered"
+  ]
+ },
+ {
+  "card": "wands_10",
+  "at": "shadow",
+  "q": 1,
+  "severity": "低",
+  "why": "「不会求助 / Never asking for help」，独自陪护的人读成是你不开口，而「受阻」写的正是没人能接；星币五同类的词已经改了。新词取自本牌「手已经忘了怎么松开」",
+  "zh": [
+   "大包大揽",
+   "卸不下来"
+  ],
+  "en": [
+   "Taking on everything",
+   "Unable to set it down"
+  ]
+ },
+ {
+  "card": "swords_06",
+  "at": "light",
+  "q": 1,
+  "severity": "低",
+  "why": "英文 Moving on 单独显示时，就是丧亲、分手的人最常听到的「该翻篇了」；改用本牌的长篙",
+  "zh": [
+   "一篙一篙往前",
+   "护送同行者"
+  ],
+  "en": [
+   "Stroke by stroke",
+   "Carrying others through"
+  ]
+ },
+ {
+  "card": "swords_10",
+  "at": "domains.psyche.text",
+  "q": 3,
+  "severity": "低",
+  "why": "「触底之后仍有光」是保证；还在低谷、没有「成长」的人会觉得自己又差了一截",
+  "zh": "特德斯基与卡尔霍恩在 1990 年代提出创伤后成长，指一部分人在重大困境之后，在人际关系、生活重心等方面出现积极变化。可以类比牌面天边那道光；没有这样的变化也很正常，更不是说痛苦值得。",
+  "en": "Richard Tedeschi and Lawrence Calhoun described posttraumatic growth in the 1990s: positive change some people report after a major crisis, in relationships or life priorities. The light on the card's horizon can be compared to it; not feeling any such change is normal too, and none of this says the suffering was worth it."
+ },
+ {
+  "card": "swords_03",
+  "at": "states.balance",
+  "q": 0,
+  "severity": "低",
+  "why": "套话：改后的「不给这份难过定期限」和圣杯五「不给它定期限」是同一句，两张都是讲伤心的牌，很容易一起抽到；英文 set the sadness no deadline 也拗口",
+  "zh": "允许自己难过，哭一场、说出来，承认这件事确实伤人；哪天又疼起来，也不算退步。",
+  "en": "You let yourself be sad — cry, say it out loud, admit that it really did hurt — and if it aches again some day, that isn't going backwards."
+ },
+ {
+  "card": "swords_03",
+  "at": "states.excess",
+  "q": 0,
+  "severity": "低",
+  "why": "「那些话也一遍遍重读」主语不对，不通顺；「一遍遍回来」又和圣杯五改后的「一遍遍地自己重演」成了同一句",
+  "zh": "那几句话总在脑子里响，夜里又响一轮，伤口总是来不及结痂，痛成了每天的日常。",
+  "en": "Those few words keep sounding in your head, and start up again at night; the wound never has time to close, and the ache becomes part of every day."
+ },
+ {
+  "card": "cups_05",
+  "at": "states.excess",
+  "q": 0,
+  "severity": "低",
+  "why": "「那一刻一遍遍地自己重演」不通顺",
+  "zh": "那一刻总在眼前重演，眼里全是洒掉的部分，还立着的两只杯，怎么也看不进去。",
+  "en": "The moment keeps replaying itself, and what spilled fills the whole view; the two cups still standing just don't register."
+ },
+ {
+  "card": "cups_08",
+  "at": "states.excess",
+  "q": 0,
+  "severity": "低",
+  "why": "套话：改后的「一不顺心就离开」和宝剑六「一有不顺就想换个地方」、宝剑六阴影面「一不顺就换地方」、死神「一不顺就推倒重来」撞在一起，圣杯八和宝剑六的「过度」成了同一段",
+  "zh": "哪里都待不长，刚熟起来就又动身，什么都不收尾，带着的空缺却还是同一个。",
+  "en": "Never staying long, setting out again just as a place grows familiar, closing nothing; the same emptiness is still in your pack."
+ },
+ {
+  "card": "major_06",
+  "at": "states.excess",
+  "q": 0,
+  "severity": "低",
+  "why": "雷同：改后的「自己想要什么渐渐看不清」和圣杯二「过度」的「慢慢分不清哪些是自己想要的」是同一句，两张都是感情牌",
+  "zh": "把全部重心放在关系上，朋友和自己的打算都往后挪，选择也交给了别人。",
+  "en": "Putting all one's weight on the relationship; friends and one's own plans slide back, and choices are handed away."
+ },
+ {
+  "card": "cups_02",
+  "at": "states.blocked",
+  "q": 0,
+  "severity": "低",
+  "why": "雷同：去掉「两边都有心意」以后，和恋人「受阻」的「有想靠近的人……却被距离、处境隔开」成了同一件事；改回这张牌讲的对等",
+  "zh": "想平等地相处，却被距离、身份或时机压着一头，杯子举起来了，高低总对不齐。",
+  "en": "You want to meet as equals, but distance, roles or timing tilt the ground; the cup is raised, yet the two never come level."
+ },
+ {
+  "card": "major_20",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "套话：这一轮把「不足」大多改成「一时……」「还没……」，大牌里 01、02、03、12、13、20 都有「一时」，连着翻几张就看得出模板；换掉三张即可，这是其一",
+  "zh": "一路少有余力回头看，有些情形来回出现，每次都像头一回碰上。",
+  "en": "There is little chance to look back along the road; some patterns keep returning, and each time they seem new."
+ },
+ {
+  "card": "major_02",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "套话：一句里「还没」「一时」都用上了，同上，这是其二",
+  "zh": "只看得到摆在明处的信息，细微的感受与迹象从旁边滑过，答案出现了也当成平常事。",
+  "en": "Seeing only what is in plain sight; faint feelings and signs slip by, and when an answer appears it passes for something ordinary."
+ },
+ {
+  "card": "major_12",
+  "at": "states.lack",
+  "q": 0,
+  "severity": "低",
+  "why": "套话：「一时停不下来」同上，这是其三；英文写的是没有停的机会，中文改后两边也对上了",
+  "zh": "始终用同一个角度看问题，连停一停的空当都没有，越用力越绕回原处。",
+  "en": "The problem is always viewed from the same angle; there is no chance to pause, and the harder the push, the more it circles back."
+ },
+ {
+  "card": "wands_09",
+  "at": "domains.astral.text",
+  "q": 4,
+  "severity": "低",
+  "why": "中文「仍撑着最后的力气」是快没力气了，英文 strength still held in reserve 是还有余力，意思反了；透支的人读英文像在说你还能再撑",
+  "zh": "权杖九对应射手座第二旬的月亮，黄金黎明称「强大力量之主」。月亮关联情绪、记忆和身体的节律，落在一路向前的射手座里，像带着旧伤和疲惫，仍撑着最后的力气。",
+  "en": "The Nine of Wands is the Moon in the second decan of Sagittarius, the Golden Dawn's Lord of Great Strength. The Moon is tied to feeling, memory and the body's rhythms; in forward-driving Sagittarius it suggests old wounds and fatigue carried along, still going on the last of its strength."
+ },
+ {
+  "card": "pentacles_08",
+  "at": "domains.number.text",
+  "q": 0,
+  "severity": "低",
+  "why": "改稿写错了本站牌面：「被缚在原地 / bound」，而宝剑八的符号条目写明双手没被绑、布带没有绑死",
+  "zh": "「变化」在土元素里很慢，不是一夜翻转，而是练习带来的一点点改变。宝剑八蒙着眼停在原地，星币八的手一直在动；每一枚都和上一枚有些不同，变化就藏在重复里。",
+  "en": "In Earth, \"Change\" is slow — not an overnight reversal but the small shifts that practice brings. The Eight of Swords stands still, blindfolded; the Eight of Pentacles keeps its hands moving. Each coin differs a little from the last; change hides inside repetition."
+ }
+]

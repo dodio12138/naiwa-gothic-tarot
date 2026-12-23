@@ -1,0 +1,386 @@
+[
+ {
+  "card": "major_00",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "被伤害过、需要先确认安全的人，会读成自己胆小、不肯动",
+  "zh": "留在熟悉的地方，每一步都想先确认安全，新的可能还没开始就被放下。",
+  "en": "Staying where things are familiar, wanting each step to be safe first; new possibilities are set down before they begin."
+ },
+ {
+  "card": "major_00",
+  "at": "states.excess",
+  "q": 2,
+  "severity": "低",
+  "why": "同一页的画面就是悬崖，「往前跳」会被有轻生念头的人连起来读",
+  "zh": "只顾往前赶，不看脚下，把出发本身当成目的，一路留下没收尾的事。",
+  "en": "Rushing ahead without watching the road, treating departure as the goal itself and leaving unfinished things along the way."
+ },
+ {
+  "card": "major_01",
+  "at": "states.lack",
+  "q": 4,
+  "severity": "低",
+  "why": "没力气或没条件动手的人会读成懒；英文 never 比中文「迟迟没有」重，把话说死了",
+  "zh": "想法很多却还停在脑中，手边的工具一时没有拿起，事情一直停在「也许可以」。",
+  "en": "Many ideas that stay in the head for now; the tools at hand are not yet picked up, and things remain at \"maybe\"."
+ },
+ {
+  "card": "major_02",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "被欺骗、或家人病情发现得晚的人，会读成「迹象早就有，是你没当回事」",
+  "zh": "只看得到摆在明处的信息，细微的感受与迹象还没留意到，答案出现了也一时认不出。",
+  "en": "Seeing only what is in plain sight; faint feelings and signs have not registered yet, so an answer is hard to recognise when it appears."
+ },
+ {
+  "card": "major_03",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "高",
+  "why": "流产的人在「母亲」牌上读到照顾没做到、「生长停在了半途」，会读成是自己没照顾好；陪护的人也会自责",
+  "zh": "照顾一时顾不过来，自己和身边的人都有些缺养分，许多事长得很慢。",
+  "en": "Care is stretched thin; oneself and those nearby run short of nourishment, and many things are slow to grow."
+ },
+ {
+  "card": "major_06",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "刚分手或被伴侣伤害过的人，保持距离是在保护自己，会被读成不肯付出",
+  "zh": "与人保持着安全距离，还没准备好投入，也还没拿定主意，关系一直停在若即若离。",
+  "en": "Keeping a safe distance, not ready to commit or to decide; the bond stays half-near, half-far."
+ },
+ {
+  "card": "major_06",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "丧偶或刚分手的人正「失去方向」，会读成自己爱得过头、太依赖",
+  "zh": "把全部重心放在关系上，自己想要什么渐渐看不清，选择也交给了别人。",
+  "en": "Putting all one's weight on the relationship until one's own wishes blur and choices are handed away."
+ },
+ {
+  "card": "major_08",
+  "at": "states.blocked",
+  "q": 4,
+  "severity": "低",
+  "why": "英文 staying in 像是自己选择留在紧张处境里，被家人或伴侣伤害的人会读成怪自己不走；中文是处境所困",
+  "zh": "想安抚内心的躁动，却被紧张的处境困住，找不到喘息的余地。",
+  "en": "Wanting to soothe inner unrest but caught in tense circumstances, with no room to breathe."
+ },
+ {
+  "card": "major_09",
+  "at": "states.excess",
+  "q": 2,
+  "severity": "高",
+  "why": "「越走越远，不再回来」会被有轻生念头的人读成离世；独居没朋友的人会读成孤单是自己造成的",
+  "zh": "独处的时间越拉越长，和人的来往渐渐少了，心里的话也觉得没人会懂。",
+  "en": "Time alone stretches on, contact with others thins out, and it comes to seem that no one would understand."
+ },
+ {
+  "card": "major_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "突然失业或失去亲人的人，会读成措手不及是因为自己没想到",
+  "zh": "局面看上去一直安稳，计划也就没留别的余地，变化来时格外措手不及。",
+  "en": "The situation has looked settled and the plan left little slack, so change arrives as a shock."
+ },
+ {
+  "card": "major_12",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "欠债、陪护、停不下来的人，会读成是自己「不肯」停",
+  "zh": "始终用同一个角度看问题，一时停不下来，越用力越绕回原处。",
+  "en": "The problem is always viewed from the same angle; there is no chance to pause, and the harder the push, the more it circles back."
+ },
+ {
+  "card": "major_12",
+  "at": "domains.astral.text",
+  "q": 2,
+  "severity": "高",
+  "why": "英文 hanging still, resistance set down 单看像上吊后不再挣扎；被伤害的人会读成别反抗",
+  "zh": "黄金黎明传统把倒吊人配给水元素（现代另配海王星）。水象征承纳与随形，呼应这张牌换了位置、视角也随之转过来的样子。",
+  "en": "The Golden Dawn assigns the Hanged Man to elemental Water (modern astrology adds Neptune). Water symbolises receiving and yielding to shape — like the card's view, which turns once the position changes."
+ },
+ {
+  "card": "major_12",
+  "at": "domains.mythos.text",
+  "q": 2,
+  "severity": "高",
+  "why": "悬挂、献祭自己，再说「主动的悬停换来领悟」，有轻生或自伤念头的人会读成受这种苦是值得的",
+  "zh": "北欧诗篇《高人的箴言》里，奥丁在树上悬挂九夜，献祭于自己，得到卢恩文字。倒吊人只借它的停顿与换位，不是说受苦才有领悟。",
+  "en": "In the Norse Hávamál, Odin hangs nine nights on a tree, sacrificed to himself, and wins the runes. The card borrows only the pause and the changed view, not the idea that insight must be paid for in pain."
+ },
+ {
+  "card": "major_12",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲或被伤害的人，会读成「事情没变，是你看法不对」",
+  "zh": "认知重评指换一种方式理解同一处境，从而改变感受。它与倒吊人的换位相近，只作对照；难受并不等于看法有错。",
+  "en": "Cognitive reappraisal means reading the same situation differently, which changes how it feels. It is close to the Hanged Man's reversal, offered only as a comparison; feeling bad does not mean the reading is wrong."
+ },
+ {
+  "card": "major_13",
+  "at": "light",
+  "q": 1,
+  "severity": "中",
+  "why": "死神牌的光明面单独显示「放下」，刚失去亲人的人会读成该放下了，有轻生念头的人会读成放手",
+  "zh": [
+   "更新",
+   "转化"
+  ],
+  "en": [
+   "Renewal",
+   "Transformation"
+  ]
+ },
+ {
+  "card": "major_13",
+  "at": "states.lack",
+  "q": 2,
+  "severity": "高",
+  "why": "「该结束的事一拖再拖」会被有轻生念头或重病的人读成早该结束；丧亲的人会读成不该再留着",
+  "zh": "旧的安排已经不合用，却还没能换下来，新的东西一时进不来。",
+  "en": "An old arrangement no longer fits but has not yet been changed, and for now little that is new can come in."
+ },
+ {
+  "card": "major_13",
+  "at": "states.balance",
+  "q": 2,
+  "severity": "高",
+  "why": "「已经走完，好好收尾」作为最好的状态，像交代后事；丧亲的人会读成要把逝者的位置腾出来",
+  "zh": "承认一个阶段已经过去，要紧的留下，其余的慢慢换，给往后的日子留出地方。",
+  "en": "A phase is acknowledged as over; what matters is kept, the rest changes bit by bit, and there is room for the days ahead."
+ },
+ {
+  "card": "major_13",
+  "at": "states.excess",
+  "q": 2,
+  "severity": "中",
+  "why": "英文 cuts come too fast and too deep 字面就是割伤，自伤的人会直接对上",
+  "zh": "一不顺就推倒重来，换得太快太彻底，连还有用的部分也一起舍去。",
+  "en": "At the first setback everything is torn down; change comes too fast and goes too far, and what still works is thrown out too."
+ },
+ {
+  "card": "major_13",
+  "at": "states.blocked",
+  "q": 2,
+  "severity": "高",
+  "why": "「已经准备好结束，外在条件却不允许」，有轻生念头的人会读成准备好了、只差条件",
+  "zh": "想换一种过法，外在条件却还不允许，人卡在旧与新之间。",
+  "en": "A change is wanted, but outer conditions do not allow it yet, leaving things caught between old and new."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.mythos.text",
+  "q": 2,
+  "severity": "高",
+  "why": "「死去又重生」「终结是更新的前提」，有轻生念头的人会读成死了才能重来，丧亲的人会觉得刺耳",
+  "zh": "古典传说中的不死鸟在寿命尽头死去，又从自身遗骸或灰烬中重生。死神牌借这个传说讲生活阶段的更替，不是讲人的生死。",
+  "en": "The phoenix of classical legend dies at the end of its life and is reborn from its own remains or ashes. Death borrows the legend to speak of phases of life changing over, not of dying."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲的人会把「放下」读成要求；原模型说的是来回摆动，并没有说要放下",
+  "zh": "施特勒贝与舒特的双程模型认为，面对丧失，人会在「面对失去」与「重建生活」间来回摆动。借它看：难过和过日子可以交替着来。",
+  "en": "Stroebe and Schut's dual process model holds that people facing loss move between attending to the loss and rebuilding life. Through it, grieving and getting on with the day can take turns."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.logos.text",
+  "q": 2,
+  "severity": "低",
+  "why": "「结束本身就是延续的一部分」在死神牌上单看，会被读成结束也没什么",
+  "zh": "赫拉克利特说，人不能两次踏进同一条河流：河还在，水已不同。借它理解死神牌：日子还在继续，样子会变。",
+  "en": "Heraclitus held that no one steps into the same river twice: the river remains, the water does not. Through it, Death reads as change within a life that goes on."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.genesis.text",
+  "q": 2,
+  "severity": "中",
+  "why": "「形态彻底变了，构成并未消失」会被读成人死了只是换个形态，丧亲和有轻生念头的人都会对上",
+  "zh": "水结冰时，分子还是那些分子，排列方式却整体改变，这是相变。可借来比喻生活换了样子：材料还是那些，排法不同了。",
+  "en": "When water freezes the molecules stay the same, but their arrangement changes as a whole — a phase transition. It serves as a comparison for a life rearranged: the same materials in a different order."
+ },
+ {
+  "card": "major_13",
+  "at": "domains.symbol.text",
+  "q": 2,
+  "severity": "低",
+  "why": "「结束里藏着新生」会被读成结束了才有新生",
+  "zh": "韦特传统里，死神骑白马，举着绘白玫瑰的黑旗：黑是终结，白玫瑰是生命，两样画在同一面旗上。奶蛙版中，奶蛙骑小白马举着同样的旗。",
+  "en": "In the Waite tradition Death rides a white horse with a black banner bearing a white rose: black for ending, the rose for life, both on one banner. On the Naiwa card, Naiwa rides a small white horse with the same banner."
+ },
+ {
+  "card": "major_15",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "处境不安全、说不出口的人，会读成「不敢」是自己怯",
+  "zh": "还没察觉，或还没法说出自己想要什么，欲望被压在底下，反而在暗中牵引。",
+  "en": "What is wanted goes unnoticed or cannot yet be said; desire is pushed down and pulls from underneath instead."
+ },
+ {
+  "card": "major_15",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "正在戒酒、戒赌的人，会读成最好的状态是享受一点、及时收手",
+  "zh": "认得清欲望从哪里来、有多重，能享受的就享受，碰不得的也认得出来。",
+  "en": "The source and weight of a desire are recognised; what can be enjoyed is enjoyed, and what is better left alone is known too."
+ },
+ {
+  "card": "major_15",
+  "at": "domains.logos.text",
+  "q": 1,
+  "severity": "中",
+  "why": "成瘾或被控制的人，会读成锁链本来就松，没取下是因为没看清",
+  "zh": "斯宾诺莎在《伦理学》里把无力节制情感称为「奴役」，认为理解情感的成因能带来自由。借它看那条锁链：看清是开始，未必马上取得下。",
+  "en": "In the Ethics, Spinoza calls the inability to govern the emotions 'bondage', and holds that understanding their causes frees us. It sheds light on the chain: seeing it is a start, even if it does not come off at once."
+ },
+ {
+  "card": "major_15",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "高",
+  "why": "被伴侣控制、成瘾、欠债的人，会读成「束缚多出于自身」，是自己不走",
+  "zh": "韦特传统里，一男一女被锁在恶魔台座下，锁链却很松，常被读作欲望的束缚仍有松动的余地。奶蛙版中，台下两个小影子的锁链也是松的。",
+  "en": "In the Waite tradition a man and a woman are chained below the Devil's pedestal, yet the chains are loose — often read as desire's hold having some give in it. On the Naiwa card the two small shadows below wear loose chains too."
+ },
+ {
+  "card": "major_16",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "撑着一段婚姻、一个家或一笔债的人，会读成明知故犯、自欺",
+  "zh": "结构已经很吃力，还在一处处修补，裂缝先被遮住，底下的问题还没摊开来看。",
+  "en": "The structure is under strain and patched again and again; the cracks are covered, and what lies beneath is not yet looked at."
+ },
+ {
+  "card": "major_16",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "刚遭遇变故的人，会读成是自己地基打错了、塌了才对",
+  "zh": "看清哪里已经撑不住，不再硬扶，先站到安全处，尘土落下后再看留下了什么。",
+  "en": "What can no longer hold is recognised and not propped up; from somewhere safe, one looks at what is left once the dust settles."
+ },
+ {
+  "card": "major_16",
+  "at": "domains.logos.text",
+  "q": 1,
+  "severity": "低",
+  "why": "突然失去亲人或工作的人，会读成早有积累、是自己没看见",
+  "zh": "库恩描述：反常累积到旧范式无法解释时，危机出现，最终被新范式取代。这有助于理解高塔：有些崩塌累积已久，当时未必看得出。",
+  "en": "Kuhn described anomalies piling up until the old paradigm cannot explain them, bringing crisis and a new paradigm. It helps read the Tower: some collapses build for a long time, not always visibly."
+ },
+ {
+  "card": "major_16",
+  "at": "domains.genesis.text",
+  "q": 1,
+  "severity": "中",
+  "why": "突遭变故的人，会读成「早已累积很久」，怪自己没发现，或怪自己是最后那一下",
+  "zh": "沙堆模型里，沙粒一颗颗落下，多数只引起小滑落，偶尔一颗就引发大崩塌。可借来比喻高塔：一瞬间的事可能累积已久，不能全怪最后那一颗。",
+  "en": "In the sandpile model, grains fall one by one; most cause small slides, but now and then one sets off a large avalanche. A comparison for the Tower: a sudden moment may be long in the making, and the last grain is not to blame."
+ },
+ {
+  "card": "major_16",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "中",
+  "why": "刚遭遇意外打击的人，会读成这是对自己骄傲的惩罚",
+  "zh": "韦特传统里，闪电击中高塔，掀落冠形塔顶，象征虚假基础上的骄傲被击穿；突来的打击却未必是谁的错。奶蛙版中，金冠被掀飞，奶蛙在远处石阶上抬头看。",
+  "en": "In the Waite tradition lightning strikes the tower and throws off its crown-shaped top — pride on false ground pierced, though a sudden blow need not be anyone's fault. On the Naiwa card the golden crown flies off while Naiwa looks up from a stone stair far away."
+ },
+ {
+  "card": "major_17",
+  "at": "states.lack",
+  "q": 2,
+  "severity": "中",
+  "why": "抑郁或有轻生念头的人，会读成前面确实没有值得的东西；「只顾」又像在怪人眼光短",
+  "zh": "光是应付眼前就很费力，暂时看不见可以朝向的东西，日子过得平而灰。",
+  "en": "Getting through the present takes most of the strength; nothing to turn toward is in sight yet, and days are flat and grey."
+ },
+ {
+  "card": "major_18",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "在等检查结果、只想要确切信息的人，会被「不肯」说成固执",
+  "zh": "只信看得见的东西，很少在模糊处多停一下，直觉与梦被当作噪音略过。",
+  "en": "Only the visible is trusted; there is little lingering in the unclear, and intuition and dreams are dismissed as noise."
+ },
+ {
+  "card": "major_18",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "被伤害过或正察觉伴侣不对劲的人，会读成危险都是自己想出来的",
+  "zh": "想象一路扩大，许多影子都像危险，猜测叠着猜测，真的警讯也难分辨出来。",
+  "en": "Imagination keeps expanding until many shadows look dangerous; guess piles on guess, and real warnings are hard to pick out."
+ },
+ {
+  "card": "major_18",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "中",
+  "why": "身处真实危险的人，会把「不存在的危险」读成对自己的判断，从而不信自己的警觉",
+  "zh": "在云朵或墙纹里看见脸孔，叫空想性错视，是知觉在信息不足时的自动补全。借它看：想象能补出意义，也能补出危险，是真是假还要核实。",
+  "en": "Seeing faces in clouds or wall stains is pareidolia — perception filling gaps when information is thin. Through it, imagination can supply meaning or danger, and whether either is real still needs checking."
+ },
+ {
+  "card": "major_19",
+  "at": "domains.mythos.text",
+  "q": 3,
+  "severity": "低",
+  "why": "重病或丧亲的人，会把「光明会重新出现」读成保证会好",
+  "zh": "古埃及神话里，太阳神拉白天乘船横越天空，夜里穿过冥界，清晨再度升起。借它理解太阳牌排在月亮之后：故事里，夜航接着日出。",
+  "en": "In Egyptian myth the sun god Ra sails the sky by day, crosses the underworld by night and rises again at dawn. It frames the Sun coming after the Moon: in the story, dawn follows the night voyage."
+ },
+ {
+  "card": "major_20",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "反复遇到伤害的人，会读成同样的事一再发生，是因为自己没反省",
+  "zh": "一路少有余力回头看，有些模式来回出现，一时还没认出来。",
+  "en": "There is little chance to look back along the road; some patterns keep returning and have not yet been recognised."
+ },
+ {
+  "card": "major_20",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "低",
+  "why": "受过创伤的人，会读成换个说法就好了，像是要自己改口",
+  "zh": "麦克亚当斯提出，人通过讲述人生故事形成身份，而故事可以重讲。借它看觉醒者：重新理解自己，有时是换个讲法，但发生过的事不必改口。",
+  "en": "Dan McAdams proposed that people form identity through the life stories they tell, and stories can be retold. Through it, understanding oneself anew is sometimes a new telling, without denying what happened."
+ },
+ {
+  "card": "major_20",
+  "at": "domains.logos.text",
+  "q": 2,
+  "severity": "中",
+  "why": "「人生不值得过」/ life is not worth living，有轻生念头的人会直接对上后半句；改为转述，不改事实",
+  "zh": "柏拉图《申辩篇》里，苏格拉底把省察看作人生不可缺少的事。借它理解审判牌的反思：省察是为了看清，不是给自己定罪。",
+  "en": "In Plato's Apology, Socrates treats examining one's life as something no one should go without. Through it, Judgement's reflection is examining in order to see clearly, not to pass sentence on oneself."
+ },
+ {
+  "card": "major_21",
+  "at": "domains.mythos.text",
+  "q": 4,
+  "severity": "低",
+  "why": "英文 the World's end 会读成世界末日，再接 also a beginning，有轻生念头的人会读成结束就是开始",
+  "zh": "衔尾蛇咬着自己的尾巴，可上溯到古埃及，后在希腊炼金术文献中与「一即全」并列。借这个图像看世界牌：一圈走完，又接着下一圈。",
+  "en": "The ouroboros, a serpent biting its own tail, goes back to ancient Egypt and later appears in Greek alchemical texts beside 'the All is One'. Through it, the World completes one round and moves into the next."
+ }
+]

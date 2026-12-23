@@ -1,0 +1,110 @@
+[
+ {
+  "card": "wands_09",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "长期陪护、重病或正被家人伴侣伤害的人对号入座，会读成「歇口气就得接着守，忍到最后就好」；把硬守到底写成了榜样",
+  "zh": "记得上次的伤，留着该有的警觉，靠着杖歇够了，再想剩下这一程怎么守。",
+  "en": "You remember the last wound and keep a sensible watch, lean on the staff until you've caught your breath, then work out how to hold what's left."
+ },
+ {
+  "card": "wands_09",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "受过伤、已经耗尽的人会读成「才伤一次就垮了、干脆不守了」，把没力气写成了轻易放弃；「最后一段没力气守」也容易被重病或有轻生念头的人代入",
+  "zh": "受过伤以后力气还没回来，该留心的地方没留心，守着的位置也渐渐顾不上了。",
+  "en": "Since the injury your strength hasn't come back; things go unwatched, and the post you were keeping slowly slips from your care."
+ },
+ {
+  "card": "wands_09",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣、家人伤害过的人会读成「戒备是你的毛病，明明已经安全了」，把创伤后的反应说成缺点，还替读者断定可以放松了",
+  "zh": "上次的伤还记得太清楚，靠近的人都像会带来下一次，栅栏越围越密，能歇的时候也歇不下来。",
+  "en": "The last blow is still so vivid that everyone who comes near looks like the next one; the palisade grows denser, and rest won't come even when there's room for it."
+ },
+ {
+  "card": "wands_10",
+  "at": "domains.symbol.text",
+  "q": 2,
+  "severity": "中",
+  "why": "扛着债务、照护的人会读成「你和担子是一回事」，英文尤其像在说人本身就是负担，正碰上轻生者常有的「我是累赘」的念头",
+  "zh": "一大捆权杖用两道粗麻绳捆在一起，上端散成左右两把，奶蛙的脸夹在中间露出来。它没有弯腰，表情也平静，可绳子捆得很紧，像是抱得太久，手已经忘了怎么松开。",
+  "en": "A great bundle of wands is bound with two thick ropes, fanning into two sprays above, Naiwa's face peering out between them. It isn't stooping and looks calm, but the ropes are tight, as if it has carried them so long that its arms have forgotten how to put them down."
+ },
+ {
+  "card": "wands_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "生病、照护、已经撑不住的人会读成「该你扛的你往外推」，把扛不动写成推卸",
+  "zh": "自己那一份没能接稳，也没说清楚谁来接，事情到最后悬在中间，答应过的事总差一截才完成。",
+  "en": "Your own share isn't quite picked up, nor is it clear who will take it; things are left hanging, and promises always fall a little short."
+ },
+ {
+  "card": "wands_10",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "低",
+  "why": "身上某一件事本身就很重的人（重病、欠债、丧亲）会读成「单看哪件都没那么严重」",
+  "zh": "组织心理学里的角色过载，指一个人身上各种角色的要求，超出了能用的时间和精力。权杖十可以这样类比：有的杖单拿也许还拿得动，全抱在一起，就挡住了视线。",
+  "en": "Role overload, in organizational psychology, describes the demands of someone's various roles exceeding the time and energy available. The Ten of Wands is like that: some of the staves might be manageable alone, but all of them together block the view."
+ },
+ {
+  "card": "wands_11",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "「对什么都提不起兴趣、觉得没必要」正是抑郁的样子，抑郁或丧亲的人会读成自己缺好奇心、懒得试",
+  "zh": "有意思的东西刷过去就算了，好奇刚冒头又被搁下，已经很久没有亲自去试过什么。",
+  "en": "Interesting things scroll past; curiosity stirs and gets set aside, and it's been a long while since you tried something for yourself."
+ },
+ {
+  "card": "wands_01",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "中文「迟迟不肯」把起不了头写成不愿意，抑郁、失业中的人会读成自己懒；英文没有这层责备，两边也不一致",
+  "zh": "想法在脑子里转了很多圈，总觉得还没准备好，第一件小事就一直没能开始。",
+  "en": "The idea circles in your head for weeks; it never feels ready, so the first small step never happens."
+ },
+ {
+  "card": "wands_05",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "低",
+  "why": "在家里或伴侣面前不敢开口的人，会把「摆上桌面、用力推、之后还一起吃饭」读成该去和伤害自己的人正面顶、顶完还要和好；补一个能说话的前提",
+  "zh": "在说得开的场合，把分歧摆上桌面，用力推一推对方的观点，也让自己的被推一推，散场后还能一起吃饭。",
+  "en": "Where it's safe to speak up, differences go on the table; you push hard on others' ideas and let yours be pushed too — and afterwards you can still share a meal."
+ },
+ {
+  "card": "wands_03",
+  "at": "states.blocked",
+  "q": 2,
+  "severity": "低",
+  "why": "在等检查结果或消息的人被写成「站在崖上干等」，状态文字单独看没有牌面背景，悬崖加无望的等待容易往坏处想；英文 all you can do 也说得太死",
+  "zh": "船已经出港，风向或市场却不配合，消息迟迟不回，眼下只能在岸边先等着。",
+  "en": "The ships have sailed, but the wind or the market won't cooperate; no word comes back, and for now you can only wait on the shore."
+ },
+ {
+  "card": "wands_08",
+  "at": "states.lack",
+  "q": 4,
+  "severity": "低",
+  "why": "中文「压着不回」是故意不理，英文只说消息没回；情绪低落、没力气回消息的人会读成自己故意拖着别人",
+  "zh": "消息来了一直没回，今天能推进的事拖到下周，好时机在犹豫里慢慢冷掉。",
+  "en": "Messages sit unanswered and what could move today gets pushed to next week; the good moment cools while you hesitate."
+ },
+ {
+  "card": "wands_04",
+  "at": "domains.symbol.text",
+  "q": 2,
+  "severity": "低",
+  "why": "中文是「走进来」的迎客口气，英文成了 step through a threshold and you have arrived，单独读像叫人跨过去；改回迎进门的意思",
+  "zh": "四根缠着暗红丝带的权杖立在石座上，顶上挂着玫瑰、白百合和白纱编成的花环；奶蛙站在门下，两手各举一束花。门是一道界线：走进来，就算到了。",
+  "en": "Four wands wound with dark red ribbon stand on stone plinths, a garland of roses, white lilies and white cloth strung across their tops. Naiwa stands beneath with a bouquet in each hand. A gate is a threshold: come in, and you have arrived."
+ }
+]

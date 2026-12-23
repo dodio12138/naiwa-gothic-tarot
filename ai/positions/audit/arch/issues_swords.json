@@ -1,0 +1,308 @@
+[
+ {
+  "card": "swords_03",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "高",
+  "why": "刚失去亲人的人会读成「该让它过去了」，把放下写成了榜样",
+  "zh": "允许自己难过，哭一场、说出来，承认这件事确实伤人，也不给这份难过定期限。",
+  "en": "You let yourself be sad — cry, say it out loud, admit that it really did hurt — and set the sadness no deadline."
+ },
+ {
+  "card": "swords_03",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲或受过伤害、画面自己往回闯的人，会读成伤口不好是自己不让它好",
+  "zh": "那个场景一遍遍回来，那些话也一遍遍重读，伤口总是来不及结痂，痛成了每天的日常。",
+  "en": "The scene keeps coming back and the words get read again and again; the wound never has time to close, and the ache becomes part of every day."
+ },
+ {
+  "card": "swords_03",
+  "at": "shadow",
+  "q": 1,
+  "severity": "中",
+  "why": "「沉溺 / Wallowing」单独显示，丧亲和刚分手的人会读成「你是在自己泡在里面」",
+  "zh": [
+   "困在痛里",
+   "压抑"
+  ],
+  "en": [
+   "Stuck in the hurt",
+   "Bottling it up"
+  ]
+ },
+ {
+  "card": "swords_04",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "还在治疗的病人或家属读到「这一仗已经打完」，会读成别再治了，或者被说成已经没事了",
+  "zh": "知道可以先从这一仗里退下来，把剑挂回墙上，好好睡、少说话，等力气一点点回来。",
+  "en": "Knowing you can step back from the fight for now, you hang the swords back on the wall, sleep properly, say little, and let your strength return bit by bit."
+ },
+ {
+  "card": "swords_04",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "中",
+  "why": "被伤害过、不敢出门的人被写成「不肯」回到外面",
+  "zh": "休息慢慢变成了躲着，怕再受伤，回到外面这一步越来越难，门关着，剑也一直挂着。",
+  "en": "Rest slowly turns into hiding; with the fear of being hurt again, going back out gets harder — the door stays shut and the swords stay on the wall."
+ },
+ {
+  "card": "swords_04",
+  "at": "shadow",
+  "q": 4,
+  "severity": "低",
+  "why": "中文是「隔绝」的状态，英文成了主动把世界关在门外；养病、独居的人会读成是自己造成的",
+  "zh": [
+   "停滞",
+   "与外界隔绝"
+  ],
+  "en": [
+   "Stagnation",
+   "Cut off from the world"
+  ]
+ },
+ {
+  "card": "swords_05",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "对着会伤人的伴侣或家人只能先让的人，会读成自己胆小，还被断言「对方并不知道」",
+  "zh": "心里有理，话到嘴边又收回去，一遇到冲突就先让，委屈一件件攒着，自己的那份总排在最后。",
+  "en": "You know you're in the right, but the words go back down; at the first sign of conflict you give way, the resentment builds, and your own side always comes last."
+ },
+ {
+  "card": "swords_06",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "高",
+  "why": "走不掉的受暴者会读成「明知道还不走」；有轻生念头的人会把「这里待不下去、却没动身」读成催促",
+  "zh": "这里已经不好待了，日子还在熟悉的困境里打转，换个地方会不会好一点，心里也没底。",
+  "en": "Staying has got hard, yet the days keep circling inside a familiar trouble, and you're not sure another place would be any better."
+ },
+ {
+  "card": "swords_06",
+  "at": "states.balance",
+  "q": 2,
+  "severity": "中",
+  "why": "收拾好、去更平静的地方、不停，写成榜样后可能被读成轻生，丧亲的人会读成催自己往前走",
+  "zh": "不再和风暴硬碰，带上对自己要紧的东西，一篙一篙撑向风浪小一点的水面，累了就停下来歇歇。",
+  "en": "No longer fighting the storm head-on, you take what matters to you and push, stroke by stroke, toward water with smaller waves, stopping to rest when you tire."
+ },
+ {
+  "card": "swords_06",
+  "at": "states.blocked",
+  "q": 1,
+  "severity": "低",
+  "why": "想离开却缺钱缺住处的人，读到的只有「等」；保住外部条件没齐，去掉干等",
+  "zh": "已经决定要离开，可条件还没备齐，船、钱或者时机都还差一点，只能先在岸边一样样地凑。",
+  "en": "You've decided to go, but things aren't ready — the boat, the money or the timing is still a little short — so for now you gather it bit by bit on the shore."
+ },
+ {
+  "card": "swords_06",
+  "at": "shadow",
+  "q": 1,
+  "severity": "中",
+  "why": "「一走了之 / Leaving instead of facing」单独显示，逃离伤害的人会读成自己是在逃避",
+  "zh": [
+   "带着旧包袱",
+   "一不顺就换地方"
+  ],
+  "en": [
+   "Hauling old baggage",
+   "Bolting at every setback"
+  ]
+ },
+ {
+  "card": "swords_06",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "中",
+  "why": "靠别人帮忙才能脱身、或还没脱身的人，会读成「得靠你自己，没出来是没使劲」",
+  "zh": "在这张牌里撑船的是奶蛙自己：它站在船尾，双手握着一根长木篙，斜斜插进水里，平静的水面只有篙入水处一圈涟漪。离开困境很少一下子就成，是一篙一篙慢慢撑出来的。",
+  "en": "In this card the one poling the boat is Naiwa itself: it stands at the stern gripping a long wooden pole angled into the water, the calm surface broken only where the pole goes in. Leaving trouble behind rarely happens all at once — it goes slowly, stroke by stroke."
+ },
+ {
+  "card": "swords_08",
+  "at": "shadow",
+  "q": 1,
+  "severity": "高",
+  "why": "「自我设限」就是基础牌义已经拿掉的「自我限制」，单独显示等于说是你困住自己；换成同一个关键词「蒙眼」",
+  "zh": [
+   "蒙眼",
+   "无力感"
+  ],
+  "en": [
+   "Blindfolded",
+   "Helplessness"
+  ]
+ },
+ {
+  "card": "swords_08",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "高",
+  "why": "被控制、被债或病困住的人会读成「其实没人绑你，是你自己不走」，和基础牌义相反",
+  "zh": "怕得久了，松的布带也像铁链，觉得哪条路都走不通，一时分不清哪里动得了、哪里动不了。",
+  "en": "After so long being afraid, even a loose band feels like an iron chain and every path seems closed; it's hard to tell what will give and what won't."
+ },
+ {
+  "card": "swords_08",
+  "at": "domains.number.text",
+  "q": 1,
+  "severity": "高",
+  "why": "「只要换一个看法，布带就松了」把真实的困境说成想法问题",
+  "zh": "8 是「变化」：原有的局面开始松动。落在风元素里，变化常从看清开始：外面的处境未必变了，但摸出哪一处是松的，就有了下手的地方。同样是 8，权杖八是飞快推进，这里是从原地开始。",
+  "en": "Eights are Change: the old situation starts to loosen. In Air change often begins with seeing — the circumstances may be the same, but finding where there's slack gives you a place to start. The Eight of Wands is swift momentum; this change starts from standing still."
+ },
+ {
+  "card": "swords_08",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "高",
+  "why": "受过长期伤害的人会把研究读成对自己的判断：你没被绑住，是你以为",
+  "zh": "塞利格曼等人在 1960 年代的实验中发现，反复经历无法控制的处境后，动物在可以逃开时也可能不再尝试，这被称为习得性无助。可以类比这张牌：被困得久了，哪怕布带松了一处，也很难马上相信自己动得了。",
+  "en": "In 1960s experiments Martin Seligman and colleagues found that after repeated uncontrollable situations, animals might stop trying to escape even when escape became possible — learned helplessness. The card resembles it: after being trapped so long, even when a band gives, it's hard to believe at once that you can move."
+ },
+ {
+  "card": "swords_08",
+  "at": "domains.astral.text",
+  "q": 1,
+  "severity": "中",
+  "why": "把布带说成自己的顾虑变的，还是「自己困住自己」那层意思",
+  "zh": "黄金黎明把宝剑八配给双子座第一旬的木星，称为「受限力量之主」。木星象征扩展与机会，双子是变动风象，念头多、方向多。扩展的力量落进纷乱的念头，一时伸展不开，像这张牌里被布带缠着的身体。",
+  "en": "The Golden Dawn gives the Eight of Swords to Jupiter in the first decan of Gemini, titled the Lord of Shortened Force. Jupiter is expansion and opportunity; Gemini, mutable air, all thoughts and directions. Expansion poured into scattered thinking can't stretch to its full reach — like the body wrapped in bands on this card."
+ },
+ {
+  "card": "swords_08",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "中",
+  "why": "「身上的束缚很轻」会被读成「你的处境没那么严重」",
+  "zh": "一条半透明的银灰布带蒙住奶蛙的眼睛，同样的布带松松地绕在它的肩膀、肚子和腿上，双手却垂在身侧，没有被绑住。布带没有绑死，可它蒙着眼，看不见哪里是松的，也看不见剑立在哪里。",
+  "en": "A translucent silver-grey band covers Naiwa's eyes, and the same band winds loosely round its shoulders, belly and legs — but its hands hang free at its sides. The bands aren't tied fast, but with its eyes covered it can't see where there's slack, or where the swords stand."
+ },
+ {
+  "card": "swords_09",
+  "at": "domains.astral.text",
+  "q": 2,
+  "severity": "高",
+  "why": "「拿自己的想法反复刺自己 / stabbing yourself」是自伤的画面，夜里难受的人会读到",
+  "zh": "黄金黎明把宝剑九配给双子座第二旬的火星，称为「绝望与残酷之主」。双子是念头和言语，火星象征攻击与刺痛。火星的锋芒落进念头里，夜里的想法就变得又尖又急，一个接一个，让人睡不着。",
+  "en": "The Golden Dawn assigns the Nine of Swords to Mars in the second decan of Gemini, titled the Lord of Despair and Cruelty. Gemini is thought and speech; Mars, attack and sting. Mars's edge, brought into thought, is like lying awake at night while ideas turn sharp and come one after another."
+ },
+ {
+  "card": "swords_09",
+  "at": "states.balance",
+  "q": 1,
+  "severity": "中",
+  "why": "等检查结果的人，担心是真的却做不了什么，会被归进「只是想象」；失眠的人被叫去睡觉",
+  "zh": "把担心的事写下来，分清哪些现在能做点什么、哪些暂时做不了，做完能做的，剩下的先留在纸上。",
+  "en": "You write the worries down, sort what you can act on now from what you can't yet, do what can be done — and leave the rest on paper."
+ },
+ {
+  "card": "swords_09",
+  "at": "domains.psyche.text",
+  "q": 1,
+  "severity": "中",
+  "why": "真的在面对坏消息的人，会读成「是你想多了」，也像在下诊断",
+  "zh": "认知疗法里常提到一种思维偏差叫灾难化：把一件还不确定的事自动推到最坏的结果，并且觉得它很可能发生。可以类比这张牌：到了夜里，哪把剑是真的、哪把是怕出来的，很难分清。",
+  "en": "Cognitive therapy describes a thinking bias called catastrophizing: jumping from an uncertain situation straight to the worst outcome and treating it as likely. The card is like that: at night it is hard to tell which swords are real and which ones fear has added."
+ },
+ {
+  "card": "swords_09",
+  "at": "domains.symbol.text",
+  "q": 1,
+  "severity": "低",
+  "why": "「自己心里的那九把剑」会被读成事情都是你心里想出来的",
+  "zh": "奶蛙在床上坐起，双手捂住两只眼睛，只露出一条平直的嘴；右边尖拱窗外，云里挂着一轮满月，月光斜照进屋。它捂着眼，看不见那片月光，心里只剩下那九把剑。",
+  "en": "Naiwa sits up in bed with both hands over its eyes, only its straight mouth showing; through the pointed window on the right a full moon hangs in the clouds and moonlight slants into the room. With its eyes covered it can't see that light — all it has in mind is the nine swords."
+ },
+ {
+  "card": "swords_10",
+  "at": "name",
+  "q": 4,
+  "severity": "中",
+  "why": "The Fallen 在英文里通常指阵亡者、死者，丧亲或有轻生念头的人抽到会读成死；中文「崩溃者」没有这层意思。名称在别处被引用，只改英文，要改得同步",
+  "zh": "崩溃者",
+  "en": "The Collapsed"
+ },
+ {
+  "card": "swords_10",
+  "at": "shadow",
+  "q": 1,
+  "severity": "高",
+  "why": "丧亲、抑郁的人单独看到「一蹶不振 / 不肯放手」，就是「你怎么还不起来、还不放下」",
+  "zh": [
+   "看不到以后",
+   "拼命挽回"
+  ],
+  "en": [
+   "Can't see past this",
+   "Fighting to undo it"
+  ]
+ },
+ {
+  "card": "swords_10",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "中",
+  "why": "刚分手或刚失去的人被说成「明明结束了还不肯」；英文「已经结束、躺下歇息」还可能被读成轻生",
+  "zh": "事情已经结束了，心里还停不下来，还在想办法挽回，一次次爬起来再撞上去，累了也没顾上歇。",
+  "en": "It has ended, but you can't stop yet: you keep trying to rescue it, getting up only to crash again, with no chance to notice how tired you are."
+ },
+ {
+  "card": "swords_10",
+  "at": "states.excess",
+  "q": 1,
+  "severity": "高",
+  "why": "抑郁或刚遭重创的人，起不来被写成「不想起来」，看不到希望被写成「连光也不看」",
+  "zh": "一次重击盖住了所有别的事，觉得自己彻底完了，趴在地上起不来，远处升起的光一时也照不到这里。",
+  "en": "One blow covers everything else; it feels as if you're finished, you can't get up off the ground, and the light rising in the distance doesn't reach you yet."
+ },
+ {
+  "card": "swords_10",
+  "at": "domains.number.text",
+  "q": 2,
+  "severity": "高",
+  "why": "「再也撑不下去、只能放手 / hold on no longer and has to let go」，有轻生念头的人会直接对号入座",
+  "zh": "10 是「极限」：一轮走到尽头，下一轮还没开始。落在风元素里，极限是脑子转到转不动、得先停下来歇一歇的时刻。同样是 10，星币十是一点点累积成的家业，这里则是清零。",
+  "en": "Tens mark the Limit: one cycle ends before the next begins. In Air it is the point where a mind has turned things over for so long that it needs to stop and rest. The Ten of Pentacles is a legacy built up over time; this is a reset to zero."
+ },
+ {
+  "card": "swords_10",
+  "at": "domains.astral.text",
+  "q": 2,
+  "severity": "高",
+  "why": "「念头走到尽头、最后一个念头落下，结束和重新开始挨在一起」会被读成死了就是新开始",
+  "zh": "黄金黎明把宝剑十配给双子座第三旬的太阳，称为「毁灭之主」。双子的念头转到转不动了，而太阳象征生命力与新的一天。这两样都在牌面上：最难的一天还没过完，地平线上已经有光。",
+  "en": "The Golden Dawn gives the Ten of Swords to the Sun in the third decan of Gemini, titled the Lord of Ruin. Gemini's thoughts have worn themselves out, while the Sun stands for vitality and a new day. Both are in the picture: the hardest day isn't over, and there is already light on the horizon."
+ },
+ {
+  "card": "swords_13",
+  "at": "shadow",
+  "q": 4,
+  "severity": "中",
+  "why": "刻薄是说话伤人，Bitterness 是心里有怨；丧偶、离婚、受过伤的人会读成「你怨气重」",
+  "zh": [
+   "冷淡",
+   "刻薄"
+  ],
+  "en": [
+   "Aloofness",
+   "Harshness"
+  ]
+ },
+ {
+  "card": "swords_13",
+  "at": "states.lack",
+  "q": 1,
+  "severity": "低",
+  "why": "被骗过、被情绪操控过的人会读成「是你分不清、谁都跟」",
+  "zh": "事实和别人的情绪混在一起，一时分不开，听到动情的话就先信了，事后才觉得不对劲。",
+  "en": "Facts and other people's feelings come tangled together; whatever is said most movingly gets believed first, and only later does something seem off."
+ }
+]
