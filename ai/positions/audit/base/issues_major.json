@@ -1,0 +1,650 @@
+[
+ {
+  "card": "major_00",
+  "at": "up",
+  "q": 2,
+  "severity": "高",
+  "why": "有轻生念头的人读到「在悬崖边等你，先迈出那只脚」，是叫人往悬崖外走",
+  "zh": "新的旅程还没有地图。不必想清楚每一步，带上小包袱，先往踩得实的地方走。",
+  "en": "A new journey has no map yet. You don't need every step figured out — pick up your little bundle and start where the ground is firm."
+ },
+ {
+  "card": "major_00",
+  "at": "rev",
+  "q": 2,
+  "severity": "高",
+  "why": "「再决定是跳还是等」把跳当成两个选项之一给了读者",
+  "zh": "冲动或犹豫都在拖住你。看清脚下的路，再决定往哪边走。",
+  "en": "Recklessness or hesitation is holding you back. Look at the ground beneath you, then decide which way to go."
+ },
+ {
+  "card": "major_00",
+  "at": "facets.rev.advice",
+  "q": 2,
+  "severity": "高",
+  "why": "单独一句「跳之前看一眼悬崖有多高」，有轻生念头的人会读成在教人估高度",
+  "zh": "出发之前，先低头看看鞋带。",
+  "en": "Before you set off, look down and check your shoelaces."
+ },
+ {
+  "card": "major_00",
+  "at": "facets.up.love",
+  "q": 4,
+  "severity": "低",
+  "why": "中文叫人「放下顾虑」去认识新人，英文没有这句；刚分手或受过伤害的人的顾虑往往有道理",
+  "zh": "适合认识新的人，或给一段关系一个轻松的新开始。不必急着定义它，有顾虑就慢一点。",
+  "en": "A good time to meet someone new, or give a relationship a light, fresh start. No need to define it yet; if in doubt, go slower."
+ },
+ {
+  "card": "major_00",
+  "at": "whispers.2",
+  "q": 2,
+  "severity": "中",
+  "why": "牌面就是悬崖边，听见警告还是抬脚，有轻生念头的人会读成踏出去；画面上其实是狗抬着脚，奶蛙站得很稳",
+  "zh": "黑狗在提醒我。我听见了。它抬了脚，我没有。",
+  "en": "The black dog is warning me. I heard. It lifted a paw. I didn't."
+ },
+ {
+  "card": "major_01",
+  "at": "facets.up.love",
+  "q": 3,
+  "severity": "中",
+  "why": "保证「会得到回应」，还说你有能力经营好；刚分手或被骗的人会读成没成是自己没做好",
+  "zh": "想说的话主动说出来，才有机会得到回应。你有魅力，也懂得怎么表达。",
+  "en": "Speak up, and you give them something to answer. You have the charm, and you know how to put it into words."
+ },
+ {
+  "card": "major_02",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "低",
+  "why": "在家里受伤害的人把话直接说给对方听可能不安全，原文一概说「说出来比憋着好」",
+  "zh": "隐瞒、猜疑，或者你在压抑真实的感受。找个信得过的人说，会比憋着好。",
+  "en": "Secrets, suspicion, or feelings you're holding down. Telling someone you trust beats keeping it in."
+ },
+ {
+  "card": "major_03",
+  "at": "up",
+  "q": 3,
+  "severity": "中",
+  "why": "皇后讲孕育，刚流产或怀不上的人读到「照顾好自己，自然会结果」，等于没结果是没照顾好",
+  "zh": "丰盛是慢慢长出来的。照顾好自己与身边的人，给创造力和美好留一块地。",
+  "en": "Abundance grows slowly. Care for yourself and those around you, and leave creativity and beauty some ground."
+ },
+ {
+  "card": "major_03",
+  "at": "rev",
+  "q": 1,
+  "severity": "高",
+  "why": "刚流产的人读到「疏于自我照顾，生长被卡住了」，会读成孩子没留住是自己的错",
+  "zh": "你可能给出去太多，留给自己的太少。先别管成果，给自己一点养分。",
+  "en": "You may be giving a great deal and keeping little for yourself. Leave results aside for now; nourish yourself."
+ },
+ {
+  "card": "major_05",
+  "at": "facets.up.love",
+  "q": 3,
+  "severity": "低",
+  "why": "保证见家长、定约定「都顺利」；和家里关系受过伤的人会被推着去",
+  "zh": "适合认真、传统、有家人祝福的关系。想见家长、定下约定，可以先好好商量。",
+  "en": "Good for serious, traditional relationships with family blessing. If you're thinking of meeting the parents or making promises, talk it over first."
+ },
+ {
+  "card": "major_06",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "低",
+  "why": "「有承诺就兑现」会让想离开伤害关系的人觉得走就是自己失信",
+  "zh": "彼此信任时，心意自然相通。有好感就表达，承诺要两个人一起兑现。",
+  "en": "With trust on both sides, hearts fall in tune. If you like someone, say so; promises take both of you to keep."
+ },
+ {
+  "card": "major_07",
+  "at": "facets.up.love",
+  "q": 3,
+  "severity": "中",
+  "why": "保证「主动争取会有结果」，刚分手的人会一直去追不想回头的人",
+  "zh": "想要什么就先说出来。两个人目标一致时，关系会前进得很快。",
+  "en": "Be first to say what you want. When you share a goal, things move fast."
+ },
+ {
+  "card": "major_07",
+  "at": "facets.up.work",
+  "q": 3,
+  "severity": "中",
+  "why": "直接预言「你会赢」，等考试、等面试结果的人会当真",
+  "zh": "竞争、考试、冲业绩的好时机。目标清楚、节奏坚定，赢面会更大。",
+  "en": "Great for competition, exams, sales pushes. A clear goal and a steady pace improve your odds."
+ },
+ {
+  "card": "major_07",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "低",
+  "why": "被伴侣控制的人读到「控制欲作祟，先对齐方向」，像是要自己去迁就",
+  "zh": "各拉各的、想法不一致，或者一方控制欲太强。先看方向是谁定的。",
+  "en": "Pulling different ways, or one side too controlling. First see who's steering."
+ },
+ {
+  "card": "major_08",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "高",
+  "why": "被伴侣伤害的人读到「耐心化解、包容让关系更牢」，就是叫人忍",
+  "zh": "有小摩擦时，耐心比争赢有用。温柔里也要有底线，包容得是相互的。",
+  "en": "With small frictions, patience does more than winning. Gentleness can have limits, and acceptance has to go both ways."
+ },
+ {
+  "card": "major_08",
+  "at": "facets.rev.love",
+  "q": 3,
+  "severity": "低",
+  "why": "直接说「你可能在冷战、发脾气」，正被冷战的一方会读成问题出在自己",
+  "zh": "有人情绪起伏大、不安全感重，可能在用冷战或发脾气来试探。",
+  "en": "Mood swings and insecurity; one of you may be testing the other with silence or anger."
+ },
+ {
+  "card": "major_09",
+  "at": "up",
+  "q": 1,
+  "severity": "中",
+  "why": "独居、没有朋友的人读到「离开人群，独处会带来智慧」，会被推得更孤立",
+  "zh": "从喧闹里退出来一会儿，提灯向内寻找。想清楚了，再带着灯回来。",
+  "en": "Step out of the noise for a while and search inward by lantern light. When it's clearer, bring the lamp back with you."
+ },
+ {
+  "card": "major_09",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "低",
+  "why": "刚分手或丧偶的人读到「单身先和自己相处好」，像在说单着是因为自己没修好",
+  "zh": "需要一点个人空间来想清楚。单身也不急，想想你要什么样的陪伴。",
+  "en": "You need some space to think. If single, no rush: ask what kind of company you'd like."
+ },
+ {
+  "card": "major_09",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "低",
+  "why": "没有朋友的人读到「拒人千里」「不肯开口」，孤单被说成自己不愿意",
+  "zh": "封闭自己、和人隔得太远，或者觉得孤单却说不出口。",
+  "en": "Closing yourself off, keeping people at a distance, or lonely and unable to say so."
+ },
+ {
+  "card": "major_10",
+  "at": "up",
+  "q": 3,
+  "severity": "中",
+  "why": "预言「转机将至」，等检查结果或欠债的人会当成保证，甚至去赌一把",
+  "zh": "命运之轮正在转动，局面可能会变。顺势而为，留意出现的机会。",
+  "en": "The wheel of fortune is turning and things may shift. Go with the flow and watch for an opening."
+ },
+ {
+  "card": "major_10",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "刚失去亲人或重病的人读到「暂时的低谷，总会再转上来」，是没那么严重加上保证会好",
+  "zh": "轮子转到低处，或你在抗拒变化。低处是一段，不是全部。",
+  "en": "A low point on the wheel, or resisting change. It's part of the turn, not the whole."
+ },
+ {
+  "card": "major_10",
+  "at": "facets.up.work",
+  "q": 1,
+  "severity": "低",
+  "why": "欠债、手头紧的人读到「好运气，抓住，别犹豫」，容易借钱去搏或上当",
+  "zh": "转机、机会、好运气。时机到了就抓住，牵涉到钱就先算清楚。",
+  "en": "Turning points, openings, luck. When the moment comes, take it — but if money's involved, do the sums first."
+ },
+ {
+  "card": "major_10",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "中",
+  "why": "刚分手或丧偶的人读到「别把一切都推给命运」，就是在说是你的错",
+  "zh": "时机不对、反复错过。别强求，运气占一部分，剩下的你还能选。",
+  "en": "Wrong timing, missed chances. Don't force it: part of it is luck, part is still yours to choose."
+ },
+ {
+  "card": "major_11",
+  "at": "up",
+  "q": 1,
+  "severity": "高",
+  "why": "重病或刚失去亲人的人读到「因果自有衡量」，会读成这是报应",
+  "zh": "把前因后果摆清楚，诚实面对事实，做出公正的决定。",
+  "en": "Set out what led to what, face the facts honestly, and decide fairly."
+ },
+ {
+  "card": "major_11",
+  "at": "facets.up.work",
+  "q": 3,
+  "severity": "中",
+  "why": "保证合同、法律的事「结果公正」，正在打官司或做劳动仲裁的人会当真",
+  "zh": "适合处理合同、法律、考核类的事情。按规则来，付出和证据都留好记录。",
+  "en": "A good time for contracts, legal matters and reviews. Play by the rules, and keep records of your work and evidence."
+ },
+ {
+  "card": "major_11",
+  "at": "whispers.3",
+  "q": 1,
+  "severity": "中",
+  "why": "被骗或被伤害的人抽到正义，却读到「大家都没有错」，等于替对方开脱",
+  "zh": "判决：改天再判。（主要是我不想写判决书）",
+  "en": "Verdict: adjourned. (Mostly I don't want to write it up.)"
+ },
+ {
+  "card": "major_12",
+  "at": "up",
+  "q": 1,
+  "severity": "低",
+  "why": "重病或失业的人被断言停滞「其实是在酝酿顿悟」，难处被说成好事",
+  "zh": "先停一停，换个角度看世界。停着的时候，也许会看见平时漏掉的。",
+  "en": "Pause and see the world from another angle. While things stand still, you may notice what you usually miss."
+ },
+ {
+  "card": "major_12",
+  "at": "rev",
+  "q": 1,
+  "severity": "高",
+  "why": "陪护的人读到「无谓的牺牲」，丧亲的人读到「该放下的就放下吧」，倒吊人牌上的「放下」还可能被读成轻生",
+  "zh": "付出很多却没有回音，或者一直拖着。试着少扛一点。",
+  "en": "Giving much for little return, or letting things drag on. Try carrying a little less."
+ },
+ {
+  "card": "major_12",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "高",
+  "why": "刚分手的人会读成再等等就有希望，被伴侣伤害的人会读成该多体谅对方",
+  "zh": "暂时没有进展。换个角度看看这段关系，也看看自己在里面过得好不好。",
+  "en": "No progress for now. Look at the relationship from another angle, including how you are doing in it."
+ },
+ {
+  "card": "major_12",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "中",
+  "why": "等检查结果、陪护临终家人的人读到「等待要有期限」很刺；有轻生念头的人会读成给自己定期限",
+  "zh": "别只是等，问一声。",
+  "en": "Don't just wait; ask."
+ },
+ {
+  "card": "major_12",
+  "at": "scene",
+  "q": 2,
+  "severity": "高",
+  "why": "吊在树上「没有痛苦，只有安静」，有轻生念头的人会读成上吊不疼；画面上丝带系的是脚",
+  "zh": "魔法森林里，一条发光的丝带系住一只脚，让奶蛙安全地倒挂在 T 形古树下，另一条腿弯着，小手放松，脑后亮起金色光环。它睁着眼，正把森林倒着看一遍。",
+  "en": "In an enchanted forest, a glowing ribbon tied round one foot holds Naiwa safely upside down beneath a T-shaped tree, the other leg bent, hands relaxed, a golden halo behind its head. Its eyes are open, looking the forest over the wrong way up."
+ },
+ {
+  "card": "major_12",
+  "at": "whispers.2",
+  "q": 2,
+  "severity": "高",
+  "why": "单独一句「丝带很结实，我已经挂了三天，很舒服」，会被读成上吊",
+  "zh": "我已经倒着看了三天。哪边是上，我忘了。",
+  "en": "I've been looking at things upside down for three days. I forget which way is up."
+ },
+ {
+  "card": "major_13",
+  "at": "up",
+  "q": 1,
+  "severity": "高",
+  "why": "刚失去亲人或在等检查结果的人抽到死神，读到「为新生腾出空间，不必害怕，这是蜕变」，像在说人走了是好事",
+  "zh": "一个阶段正在结束，有些东西会变得不一样。不用急着开始下一段。",
+  "en": "A chapter is ending, and some things will be different. No need to rush into the next one."
+ },
+ {
+  "card": "major_13",
+  "at": "rev",
+  "q": 2,
+  "severity": "高",
+  "why": "「放手才能重生」会被轻生的人读成死了才能重来，丧亲的人读到的是该放下了",
+  "zh": "旧的已经结束，日子却还照老样子过。一次改一小处。",
+  "en": "Something has ended, yet you're living by the old pattern. Change one small thing at a time."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "高",
+  "why": "丧偶的人读到「结束是为了更好的开始」，像在说伴侣的死是给下一个人让位",
+  "zh": "一段关系或一种相处模式可能走到了尽头。先看清结束的是哪一样，再做决定。",
+  "en": "A relationship, or a way of relating, may have reached its end. See clearly which of the two it is before deciding anything."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.up.work",
+  "q": 3,
+  "severity": "中",
+  "why": "刚被裁的人被断言「方向是对的」，没有依据，也像在说丢工作是好事",
+  "zh": "告别旧岗位、旧项目、旧习惯。转型不舒服，先理一理哪些带走、哪些留下。",
+  "en": "Saying goodbye to an old role, project or habit. Transition is uncomfortable; sort out what to take and what to leave."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.up.advice",
+  "q": 2,
+  "severity": "高",
+  "why": "单独一句「好好告别，然后转身」，有轻生念头的人会读成去道别，丧亲的人会读成该走出来了",
+  "zh": "事情变了，不用装作没变。",
+  "en": "Things have changed. No need to pretend otherwise."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "高",
+  "why": "丧亲或刚分手的人读到「舍不得放手，困在过去」，是在怪他们还没放下",
+  "zh": "心里舍不得，反复回头看。想念可以留着，今天的饭也要吃。",
+  "en": "You keep looking back, and it's hard to part with. You can miss it and still eat dinner today."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.rev.work",
+  "q": 3,
+  "severity": "低",
+  "why": "断言「你明知该变却拖着」，失业或情绪低落、动不了的人会读成怪自己",
+  "zh": "有些事该变却一直没变，这种停滞让人越来越累。",
+  "en": "Something needs to change and hasn't, and the standstill is wearing you down."
+ },
+ {
+  "card": "major_13",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "高",
+  "why": "照顾临终家人或宠物的人会读成别再照顾了，情绪低落的人会把自己当成那朵枯掉的花",
+  "zh": "旧地图用不上了，就画张新的。",
+  "en": "The old map no longer fits. Draw a new one."
+ },
+ {
+  "card": "major_13",
+  "at": "whispers.2",
+  "q": 1,
+  "severity": "中",
+  "why": "刚失去亲人或重病的人抽到死神，读到「不用怕，我只是路过」，像死神在说自己来过、还不当回事",
+  "zh": "旗子破了。马说不是它啃的。",
+  "en": "The flag is torn. The horse says it didn't chew it."
+ },
+ {
+  "card": "major_14",
+  "at": "up",
+  "q": 3,
+  "severity": "中",
+  "why": "保证「事情会慢慢变好」，病情未必会好的人和陪护的人读到会很难受",
+  "zh": "在两端之间找到平衡。耐心调和，多了减一点，少了添一点。",
+  "en": "Find balance between the extremes. Blend patiently: a little less here, a little more there."
+ },
+ {
+  "card": "major_14",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣伤害的人读到「互相迁就，争执也能慢慢调和」，会读成再忍忍就好了",
+  "zh": "相处平和，节奏刚刚好。有分歧时两边都让一点，别总是同一个人让。",
+  "en": "Calm, with a good rhythm. When you disagree, both of you give a little, not always the same one."
+ },
+ {
+  "card": "major_15",
+  "at": "up",
+  "q": 1,
+  "severity": "高",
+  "why": "成瘾、欠债或困在伤害关系里的人读到「锁链其实是松的」，等于说走不掉是自己不走",
+  "zh": "可能有某种欲望或执念在牵着你。先看清锁链拴在哪里，哪一节能动。",
+  "en": "A desire or obsession may have hold of you. See where the chain is fixed, and which link gives."
+ },
+ {
+  "card": "major_15",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "中",
+  "why": "成瘾或被控制的人读到「你自己就能解开」，解不开时更怪自己，也更不会去求助",
+  "zh": "看看是什么在拴着你，解不开就叫人来帮忙。",
+  "en": "Look at what's holding you. If you can't untie it, call someone over to help."
+ },
+ {
+  "card": "major_15",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "高",
+  "why": "被伴侣伤害的人读到「只需要走出去」，离开的难处和危险被说没了；单独看「走出去」也可能被读成轻生",
+  "zh": "锁链松了一点。往外走，可以找人陪。",
+  "en": "The chains are a little looser. You can ask someone to walk out with you."
+ },
+ {
+  "card": "major_15",
+  "at": "whispers.3",
+  "q": 1,
+  "severity": "低",
+  "why": "成瘾或被控制的人问怎么解，答「抬手」就行，像在笑他们不肯动",
+  "zh": "小影子问我锁链怎么解。我说：我也在找说明书。",
+  "en": "The little shadows asked how to undo the chains. I said: I'm looking for the manual too."
+ },
+ {
+  "card": "major_16",
+  "at": "up",
+  "q": 1,
+  "severity": "中",
+  "why": "突然失去亲人或查出重病的人，被说成原来的安稳是「虚假的」",
+  "zh": "原本以为稳的东西可能正在塌。来得很突然，先站到安全处，再看清真相。",
+  "en": "Something that seemed solid may be giving way. It's sudden: get to safety first, then see what's true."
+ },
+ {
+  "card": "major_16",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "中",
+  "why": "突然丧偶或被分手的人读到「虚假的东西倒了，才有空间重建」，像在说这段感情是假的、该重来了",
+  "zh": "突然的变故或真相揭开，可能让人措手不及。先顾好自己，再看还剩下什么是真的。",
+  "en": "A sudden upheaval or a truth revealed may catch you off guard. Look after yourself first, then see what is still true."
+ },
+ {
+  "card": "major_16",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "高",
+  "why": "丧亲、重病、被裁、被离婚的人单独读到「塌掉的本来就站不稳」，等于说活该",
+  "zh": "先躲开掉下来的砖，再清点。",
+  "en": "Dodge the falling bricks, then take stock."
+ },
+ {
+  "card": "major_16",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "已经出了事的人读到「早点面对，损失更小」，会读成怪自己拖晚了；「必然的改变」也会吓到在等检查结果的人",
+  "zh": "裂缝已经在了，或者余震还没停。一处一处检查，先修最要紧的。",
+  "en": "Cracks have appeared, or aftershocks are still rumbling. Check them one at a time, most urgent first."
+ },
+ {
+  "card": "major_16",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "中",
+  "why": "被欺骗或被伤害的人读到「明知有问题却回避」，是在怪受害的一方",
+  "zh": "有个问题一直没说开，裂缝在慢慢变大。先弄清裂在哪里，再想怎么办。",
+  "en": "A problem has gone unspoken while the crack widens. Find out where it runs, then decide what to do."
+ },
+ {
+  "card": "major_16",
+  "at": "whispers.2",
+  "q": 1,
+  "severity": "低",
+  "why": "刚被骗或刚出事的人读到「我早就觉得歪了」，像事后说风凉话",
+  "zh": "那座塔歪了很久。我一直以为是我歪。",
+  "en": "That tower had been leaning for ages. I thought it was me."
+ },
+ {
+  "card": "major_17",
+  "at": "up",
+  "q": 3,
+  "severity": "中",
+  "why": "断言「你正在被疗愈」，病情没有好转或刚失去亲人的人会觉得不被看见",
+  "zh": "风暴之后，星光降临。希望可以很小，一点光也算。",
+  "en": "After the storm, starlight descends. Hope can be small; even a little light counts."
+ },
+ {
+  "card": "major_17",
+  "at": "facets.up.love",
+  "q": 3,
+  "severity": "中",
+  "why": "断言伤口正在愈合，还保证真诚会有回应；刚分手或被骗的人会读成该好了，或再等等对方",
+  "zh": "伤口需要时间，新的期待可以慢慢来。真诚的人，也值得被温柔对待。",
+  "en": "Wounds take time, and new hope can come slowly. Sincerity deserves gentleness in return."
+ },
+ {
+  "card": "major_17",
+  "at": "facets.rev.advice",
+  "q": 3,
+  "severity": "中",
+  "why": "「云会散的」单独看就是保证会好，重病或丧亲的人用不上",
+  "zh": "云挡着的时候，星星也没有走。",
+  "en": "Even behind the clouds, the stars haven't left."
+ },
+ {
+  "card": "major_18",
+  "at": "up",
+  "q": 1,
+  "severity": "中",
+  "why": "在恐惧和幻象里叫人「相信直觉」，等检查结果或正疑神疑鬼的人会把害怕当成真的",
+  "zh": "前路朦胧，幻象与恐惧交织。看不清的时候走慢一点，先分清哪些是真的。",
+  "en": "The road is hazy; illusion and fear intertwine. Go slowly while you can't see well, and check what is real."
+ },
+ {
+  "card": "major_18",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "中",
+  "why": "已经察觉被骗或被伤害的人读到「误会」「别凭想象」，会怀疑是自己多想",
+  "zh": "关系里有看不清的地方。别急着下结论，也别急着说服自己没事，多确认。",
+  "en": "Something in the relationship is unclear. Don't rush to a conclusion, or to telling yourself it's fine. Check."
+ },
+ {
+  "card": "major_18",
+  "at": "facets.rev.advice",
+  "q": 3,
+  "severity": "低",
+  "why": "「天快亮了」是预言，还在难处里的人会读成忍一忍就到了",
+  "zh": "先等眼睛适应，看清以后再迈步。",
+  "en": "Let your eyes adjust, then step forward once you can see."
+ },
+ {
+  "card": "major_19",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲或重病的人读到快乐只是「暂时被遮蔽，等云散」，是没那么严重、等等就好",
+  "zh": "快乐被云遮住了，或者乐观得早了一点。没有太阳的日子，也照样算数。",
+  "en": "Joy is behind cloud, or optimism came a little early. Days without sun still count."
+ },
+ {
+  "card": "major_19",
+  "at": "facets.up.love",
+  "q": 4,
+  "severity": "低",
+  "why": "中文是「表白」，英文 confessing 单独用会读成坦白过错",
+  "zh": "坦诚、温暖、充满活力。适合公开、表白、一起出游。",
+  "en": "Open, warm and full of life. Good for going public, saying how you feel, or a trip together."
+ },
+ {
+  "card": "major_19",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣伤害的人读到「小摩擦」「期待太理想化」，是说没那么严重、是你要求高",
+  "zh": "有些事让快乐打了折扣，或者期待和现实差了一截。",
+  "en": "Something is dimming the joy, or hopes and reality don't quite match."
+ },
+ {
+  "card": "major_20",
+  "at": "up",
+  "q": 2,
+  "severity": "低",
+  "why": "「清算」加「回应内心的召唤」，自责很重或有轻生念头的人会读成该受审、该应召而去",
+  "zh": "号角响起，该诚实地回头看一遍，也听听自己想往哪里去。",
+  "en": "The trumpet sounds. Look back honestly at what has been, and listen for where you want to go."
+ },
+ {
+  "card": "major_20",
+  "at": "rev",
+  "q": 1,
+  "severity": "高",
+  "why": "被家人或伴侣伤害过的人读到「原谅过去，才能重生」，是在逼人原谅；「重生」还可能被轻生的人读成死后重来",
+  "zh": "自我批判过重，或忽视了召唤。过去要看清，但不必判自己重刑。",
+  "en": "Too much self-judgement, or ignoring the call. See the past clearly, but don't pass the heaviest sentence."
+ },
+ {
+  "card": "major_20",
+  "at": "facets.up.love",
+  "q": 1,
+  "severity": "高",
+  "why": "被伤害过的人遇上旧人回头，读到「给彼此一次重新开始的机会」，会被推回去",
+  "zh": "旧事重提、旧人重逢，或者终于想清楚自己要什么。要不要重新开始，看做法变没变，别只听话。",
+  "en": "Old matters return, old faces reappear, or you finally know what you want. Before starting again, judge by changes, not promises."
+ },
+ {
+  "card": "major_20",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "中",
+  "why": "被欺骗或被伤害的人读到「放不下，对对方太苛刻」，错又回到自己身上",
+  "zh": "过去的错还压在心里。分清是谁的，别一个人全背。",
+  "en": "Past mistakes still weigh on you. Work out whose they were; don't carry them all."
+ },
+ {
+  "card": "major_20",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲或受过伤害的人读到「原谅过去的自己」，等于先认定自己有错",
+  "zh": "别用现在知道的事，审判那时候的自己。",
+  "en": "Don't judge your past self by what you only know now."
+ },
+ {
+  "card": "major_20",
+  "at": "whispers.2",
+  "q": 1,
+  "severity": "低",
+  "why": "刚办完丧事的人读到石棺打开、里面的说早上好，会想到真的棺木；画面一段用的本来就是「石匣」",
+  "zh": "石匣打开了。里面的小光灵说：早上好。",
+  "en": "The stone chests opened. The little spirits inside said good morning."
+ },
+ {
+  "card": "major_21",
+  "at": "rev",
+  "q": 2,
+  "severity": "中",
+  "why": "「还差最后一步」「画上句号」连着读，有轻生念头的人会读成去了结",
+  "zh": "还差一点，或迟迟无法收尾。挑一件没做完的事，把它做完。",
+  "en": "Nearly there, or you can't quite finish. Pick one undone thing and see it through."
+ },
+ {
+  "card": "major_21",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "低",
+  "why": "刚失去亲人或刚离婚的人单独读到「好好庆祝，开启下一轮」会很刺",
+  "zh": "做完一件事，先停一停，再开始下一件。",
+  "en": "When something's finished, pause before you start the next."
+ },
+ {
+  "card": "major_21",
+  "at": "facets.rev.advice",
+  "q": 2,
+  "severity": "高",
+  "why": "单独一句「把最后一步走完，圆才会闭合」，有轻生念头的人会读成去走完最后一步",
+  "zh": "圆还缺一小截，今天补一点。",
+  "en": "The circle has a small gap. Fill in a bit today."
+ },
+ {
+  "card": "major_21",
+  "at": "whispers.3",
+  "q": 2,
+  "severity": "低",
+  "why": "单独一句「结束了」，情绪很低的人会停在前半句",
+  "zh": "转完一圈，晕。再转。",
+  "en": "One full turn. Dizzy. Once more."
+ }
+]

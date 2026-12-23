@@ -1,0 +1,218 @@
+[
+ {
+  "card": "cups_01",
+  "at": "up",
+  "q": 3,
+  "severity": "低",
+  "why": "刚失去亲人或刚离婚的人读到「新的爱正在到来」，是一句没有余地的预言",
+  "zh": "一只圣杯满溢而出，情感的源头被打开了。可能是新的爱、新的友谊，也可能是一次深深的感动。",
+  "en": "A cup overflows — the wellspring of feeling opens. It may be new love, friendship or a deep moment of being moved."
+ },
+ {
+  "card": "cups_02",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "中",
+  "why": "被欺骗或被伴侣伤害过的人单独读到，会听成「别怪对方」",
+  "zh": "先说自己的感受，再说对方做了什么。",
+  "en": "Name your feelings first, then what they did."
+ },
+ {
+  "card": "cups_03",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "低",
+  "why": "独居、没有朋友的人单独读到「约上朋友」，等于被提醒没人可约",
+  "zh": "好好吃一顿，几个人都算聚。",
+  "en": "Have a good meal — any number counts as a gathering."
+ },
+ {
+  "card": "cups_04",
+  "at": "origin",
+  "q": 4,
+  "severity": "低",
+  "why": "中文是「沉浸在不满中」，英文 sulking 是「赌气」，情绪低落的人会读成被责备",
+  "zh": "传统画面中，一个年轻人抱臂坐在树下，凝视面前三只杯子，云中伸出的手递来第四只，他却视而不见。它讲的是厌倦、内省，以及因沉浸在不满中而错过的机会。",
+  "en": "Traditionally a young man sits arms crossed beneath a tree, staring at three cups while a hand from a cloud offers a fourth he ignores. It is boredom, introspection, and the chance missed while absorbed in discontent."
+ },
+ {
+  "card": "cups_05",
+  "at": "up",
+  "q": 1,
+  "severity": "中",
+  "why": "刚失去亲人或流产的人会把「只顾看着」读成责怪，把「还有两只」读成「你又不是什么都没了」",
+  "zh": "三只杯子倒了，你还看着洒掉的部分。悲伤是真实的。旁边有两只杯子立着，不用急着去看。",
+  "en": "Three cups have spilled and your eyes are still on the loss. The grief is real. Two cups stand beside you; no hurry to look."
+ },
+ {
+  "card": "cups_05",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "高",
+  "why": "刚失去亲人或流产的人单独读到「一点时间，然后数数剩下的」，就是「难过一下就好，往好处想」",
+  "zh": "悲伤要多久，就给它多久。剩下的杯子可以等。",
+  "en": "Give grief as long as it needs. The cups still standing can wait."
+ },
+ {
+  "card": "cups_05",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "被家人或伴侣伤害过的人会读成「该原谅了」，丧亲的人会读成「该走出来了」",
+  "zh": "慢慢从失落中缓过来，能接受它发生过，偶尔也看得见还剩下的。",
+  "en": "Slowly recovering from loss, accepting that it happened, at times seeing what remains."
+ },
+ {
+  "card": "cups_05",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "低",
+  "why": "丧偶的人会读成「该放下了」；英文 start over 还会被读成和伤害过自己的前任重来",
+  "zh": "前任或过去的伤占的地方小了，开始容得下新的东西。",
+  "en": "An ex or old wound takes up less room; something new can fit."
+ },
+ {
+  "card": "cups_05",
+  "at": "facets.rev.advice",
+  "q": 2,
+  "severity": "高",
+  "why": "有轻生念头的人单独读到「桥一直在，过去吧」/ cross it，会读成叫自己去桥上或去对岸",
+  "zh": "慢慢转过身，还有杯子立着。",
+  "en": "Turn around slowly; some cups are still standing."
+ },
+ {
+  "card": "cups_06",
+  "at": "up",
+  "q": 1,
+  "severity": "低",
+  "why": "小时候被家人伤害过的人，会觉得被认定有一个温暖的童年",
+  "zh": "小时候的花园、旧日的朋友、单纯的善意。有些回忆是暖的，提醒你保留那份纯真。",
+  "en": "A childhood garden, old friends, simple kindness. Some memories are warm, and remind you to keep that innocence."
+ },
+ {
+  "card": "cups_06",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "丧亲的人读到「不肯往前」是被责怪；英文只说 stuck，没有「不肯」",
+  "zh": "还被过去牵着，一时走不开，或者把回忆美化得太过。",
+  "en": "Still held by the past, or remembering it as better than it was."
+ },
+ {
+  "card": "cups_06",
+  "at": "facets.rev.advice",
+  "q": 4,
+  "severity": "中",
+  "why": "中文是「不必」，英文成了命令 don't，丧亲的人会读成「别再活在回忆里」",
+  "zh": "回忆可以带走，不必住在里面。",
+  "en": "Carry memories with you — you needn't live inside them."
+ },
+ {
+  "card": "cups_08",
+  "at": "up",
+  "q": 2,
+  "severity": "中",
+  "why": "有轻生念头的人会把「选择离开、去找更深的东西」往死上读；从伤害里离开的人会听成「其实它们不坏」",
+  "zh": "八只杯子码得整整齐齐，你却换了条路走。未必是它们不好，而是你想在别处找到更深的东西。",
+  "en": "Eight cups stacked neatly — and you take another road. Not necessarily because they're bad, but to find something deeper elsewhere."
+ },
+ {
+  "card": "cups_08",
+  "at": "rev",
+  "q": 1,
+  "severity": "低",
+  "why": "走不掉的受伤害者会读成「走不了是因为你内心空虚」，漏了外面的牵绊",
+  "zh": "想走却走不了，或走了又回头；可能是现实牵着，也可能是害怕面对内心的空缺。",
+  "en": "Wanting to leave but unable, or leaving and coming back; held by circumstance, perhaps, or fearing the emptiness inside."
+ },
+ {
+  "card": "cups_08",
+  "at": "facets.rev.love",
+  "q": 1,
+  "severity": "中",
+  "why": "被伴侣伤害、一时走不掉的人会读成「明知故犯，是你舍不得」；英文是 unable，两边意思也不同",
+  "zh": "知道不合适，却还走不了。",
+  "en": "Knowing it's wrong but still unable to leave."
+ },
+ {
+  "card": "cups_08",
+  "at": "facets.rev.advice",
+  "q": 2,
+  "severity": "高",
+  "why": "有轻生念头的人单独读到「离开不是失败」，会当成对离开人世的认可",
+  "zh": "换条路走不算失败，你还在找。",
+  "en": "Changing course isn't failing — you're still searching."
+ },
+ {
+  "card": "cups_08",
+  "at": "whispers.0",
+  "q": 2,
+  "severity": "高",
+  "why": "「摆好才走、走也要走得整齐」单独看很像轻生前收拾后事，等于夸这样做得体",
+  "zh": "我把杯子摆好才出门。回来要是少一个，我会知道。",
+  "en": "I stacked the cups before going out. If one's missing when I'm back, I'll know."
+ },
+ {
+  "card": "cups_09",
+  "at": "up",
+  "q": 3,
+  "severity": "中",
+  "why": "欠债、重病或刚失去亲人的人被告知「想要的大多已经得到」，是把猜测当事实，也像在说「你该知足」",
+  "zh": "俗称「愿望牌」。九只杯子摆成一排，坐着的人很满意。你手里要是也有一件盼来的东西，好好享受它。",
+  "en": "Known as the 'wish card'. Nine cups in a row and a contented sitter. If something you wished for is here, enjoy it."
+ },
+ {
+  "card": "cups_09",
+  "at": "facets.rev.work",
+  "q": 4,
+  "severity": "低",
+  "why": "中文「贪多」是要得太多，英文 greed 是贪婪，欠债的人会读成人品审判",
+  "zh": "过度消费、贪多，或满足来得太浅。",
+  "en": "Overspending, wanting too much, or shallow satisfaction."
+ },
+ {
+  "card": "cups_10",
+  "at": "rev",
+  "q": 1,
+  "severity": "中",
+  "why": "被家人伤害过的人会读成「是你对家要求太高」",
+  "zh": "家庭不和、价值观冲突，或被「完美家庭」的样子压着。",
+  "en": "Family discord, clashing values, or the weight of looking like the perfect family."
+ },
+ {
+  "card": "cups_10",
+  "at": "facets.up.advice",
+  "q": 1,
+  "severity": "中",
+  "why": "被家人伤害过的人单独读到，是被叫去联系伤害自己的人；刚失去家人的人也会被刺到",
+  "zh": "今天给一个让你安心的人打个电话。",
+  "en": "Call someone you feel safe with today."
+ },
+ {
+  "card": "cups_10",
+  "at": "facets.rev.advice",
+  "q": 1,
+  "severity": "低",
+  "why": "在家里受伤害的人单独读到，会听成「别太挑，将就一下」",
+  "zh": "幸福不用演给谁看。",
+  "en": "Happiness doesn't have to be a performance."
+ },
+ {
+  "card": "cups_11",
+  "at": "facets.up.advice",
+  "q": 2,
+  "severity": "中",
+  "why": "想着「他会变好」或「药可以停了」的人单独读到「相信那个念头」，会当成许可",
+  "zh": "把那个看似天真的念头画下来。",
+  "en": "Sketch the idea that seems naïve."
+ },
+ {
+  "card": "cups_14",
+  "at": "up",
+  "q": 1,
+  "severity": "中",
+  "why": "正被悲伤或病情压垮的人会读成「被淹没就是不成熟」",
+  "zh": "王座立在汹涌的海里，他却平静地坐着。情绪成熟不是从没被淹过，是慢慢学会在浪里坐稳。",
+  "en": "The throne stands in a rough sea, yet he sits calmly. Emotional maturity isn't never being swamped; it's slowly learning to sit steady in the waves."
+ }
+]

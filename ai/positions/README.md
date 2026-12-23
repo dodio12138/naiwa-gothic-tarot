@@ -34,3 +34,15 @@ npm run check                                        # 角色与完整性，构�
 ```
 
 加新牌阵：在 `data/spreads.json` 给每个牌位选一个现成的 `role`。38 种都不合适时才加角色，加了就要补 156 段。
+
+## 基础牌义的同一遍检查（2026-12-23）
+
+网站上更早写的通用文字（`data/cards.json`：牌义、感情 / 事业 / 建议、画面、来历、奶蛙低语）用同样的标准补查了一遍，标准见 `BASE_PASS.md`。
+
+- 4 个 Agent 分头读完 78 张，报 165 处（高 40、中 77、低 48），全改
+- 另一个没参与的 Agent 整张复读 24 张高风险牌，再读其余牌的改动，又报 21 处（高 0、中 8、低 13），全部处理
+- 最后共改 176 段，涉及 59 张牌，另把宝剑八的关键词「自我限制」换成「蒙眼」
+- 清单和每次改动的新旧原文在 `audit/base/`。`issues_swords_pentacles.json` 里有 17 条和最后用的文字略有出入，以 `changes.jsonl` 和 `data/cards.json` 为准
+
+读和改用 `base_tool.py show|apply`。AI 知识库里早先从这里抄过去的副本（`ai/knowledge_base/cards_minor.json` 等）没有跟着改。
+**没查的**：原型神殿的文字 `data/archetypes.json`。已经看到一句同类的：圣杯八「于是好好收拾，安静地走开」。

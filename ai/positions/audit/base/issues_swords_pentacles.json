@@ -1,0 +1,398 @@
+[
+  {
+    "card": "swords_01",
+    "at": "facets.up.love",
+    "q": 3,
+    "severity": "低",
+    "why": "被伴侣伤害过的人会读成：只要把话说开，关系就一定会变好。",
+    "zh": "把话说清楚，至少知道彼此站在哪里。",
+    "en": "Say it plainly, and at least you'll both know where you stand."
+  },
+  {
+    "card": "swords_03",
+    "at": "rev",
+    "q": 1,
+    "severity": "中",
+    "why": "刚失去亲人或被背叛的人会读成该原谅、该放下了，哭不出来还是自己「不肯」。",
+    "zh": "伤口在慢慢愈合，痛没有起初那么尖；也可能是一直压着，还没能哭出来。",
+    "en": "The wound is slowly healing, the pain less sharp than at first — or it's been held down, and the tears haven't come yet."
+  },
+  {
+    "card": "swords_03",
+    "at": "facets.rev.love",
+    "q": 1,
+    "severity": "中",
+    "why": "被欺骗或被伴侣伤害过的人会读成：你该学会原谅对方。",
+    "zh": "伤口慢慢收拢，原不原谅先不急。",
+    "en": "The hurt is slowly closing; forgiving, or not, can wait."
+  },
+  {
+    "card": "swords_03",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "高",
+    "why": "单独显示；刚丧亲、流产、分手的人直接读成「该放下了」，自伤过的人还会读到「留着伤疤」。",
+    "zh": "痛不用急着赶走，先把伤口包好。",
+    "en": "Don't rush the pain out; dress the wound first."
+  },
+  {
+    "card": "swords_05",
+    "at": "rev",
+    "q": 1,
+    "severity": "中",
+    "why": "被欺骗、被家暴的人会读成：你终于该承认自己也有错。",
+    "zh": "争执平息，愿意和解；或者回头看，各人的责任分清了。",
+    "en": "The conflict settles and you're ready to reconcile — or, looking back, it's clear who was responsible for what."
+  },
+  {
+    "card": "swords_05",
+    "at": "facets.up.love",
+    "q": 1,
+    "severity": "低",
+    "why": "被伴侣伤害的人会读成双方都有份，各打五十大板。",
+    "zh": "争吵中有人非赢不可，结果谁都受了伤。",
+    "en": "Someone has to win the fight; everyone ends up hurt."
+  },
+  {
+    "card": "swords_05",
+    "at": "facets.up.advice",
+    "q": 4,
+    "severity": "低",
+    "why": "英文 be well 是「身体好」，病人会读成自己选了不好起来；和中文的「好」不是一回事。",
+    "zh": "想想这一场，值不值得「赢」。",
+    "en": "Ask whether this one is really worth winning."
+  },
+  {
+    "card": "swords_05",
+    "at": "facets.rev.love",
+    "q": 1,
+    "severity": "中",
+    "why": "刚离开施暴者或被骗的人会读成：放下面子，回去求和。",
+    "zh": "有人先低头，和不和好还能选。",
+    "en": "Someone swallows their pride; making up is still a choice."
+  },
+  {
+    "card": "swords_05",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示，等于默认错在读者；被伤害过的人会读成该由自己去道歉。",
+    "zh": "真是你错了，道歉也不算输。",
+    "en": "If you were wrong, saying sorry isn't losing."
+  },
+  {
+    "card": "swords_06",
+    "at": "up",
+    "q": 2,
+    "severity": "高",
+    "why": "有轻生念头的人会把「安静地离开、驶向彼岸、一点点变好」连起来读；同时也保证了会变好。",
+    "zh": "小船载着六把剑，在平静的水面上划向远处的岸边。走出困境要花时间，剑还在船上，但水已经没有先前那么急了。",
+    "en": "A small boat carries six swords over calm water toward a distant shore. Getting through trouble takes time; the swords are still aboard, but the water is less rough than it was."
+  },
+  {
+    "card": "swords_06",
+    "at": "facets.up.advice",
+    "q": 2,
+    "severity": "低",
+    "why": "单独显示时是「到岸」「离开」的指令，低落的人可能读偏。",
+    "zh": "不必一下子到岸，先划到水缓的地方。",
+    "en": "You don't have to reach shore at once — row to calmer water first."
+  },
+  {
+    "card": "swords_06",
+    "at": "whispers.1",
+    "q": 2,
+    "severity": "中",
+    "why": "单独显示，「对岸」加「我们慢慢过去」，有轻生念头或刚丧亲的人会读成一起去那边。",
+    "zh": "水面很平，岸还很远。我撑一下，歇一下。",
+    "en": "The water is calm; the shore is still a long way off. I pole a bit, then I stop a bit."
+  },
+  {
+    "card": "swords_07",
+    "at": "facets.up.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示；正在躲开或离开施暴者的人会被质问是不是在逃避。",
+    "zh": "要是有事瞒着，想清楚瞒谁、为什么。",
+    "en": "If you're hiding something, be clear who from, and why."
+  },
+  {
+    "card": "swords_07",
+    "at": "facets.rev.advice",
+    "q": 3,
+    "severity": "低",
+    "why": "单独显示，默认读者拿了别人的东西；欠债的人会读成指责。",
+    "zh": "要是拿了不该拿的，还回去，心会轻些。",
+    "en": "If you took what wasn't yours, return it; your heart will feel lighter."
+  },
+  {
+    "card": "swords_08",
+    "at": "up",
+    "q": 1,
+    "severity": "高",
+    "why": "被家暴、欠债、重病的人会读成：没人困住你，是你自己想出来的，一挣就开。",
+    "zh": "奶蛙被丝带松松地缠着，两边插着八把剑。剑是真的，丝带却没有绑死——人害怕的时候，很难看清哪里动得了、哪里动不了。",
+    "en": "Naiwa is loosely wrapped in ribbon, flanked by eight swords. The swords are real, but the ribbon isn't tied fast — when you're afraid, it's hard to see what will give and what won't."
+  },
+  {
+    "card": "swords_08",
+    "at": "rev",
+    "q": 2,
+    "severity": "中",
+    "why": "「其实可以离开」没说离开什么，低落的人会读偏；被困在暴力关系里的人会读成早该走了。",
+    "zh": "发现有一处其实没绑紧，开始一点点挣脱束缚。",
+    "en": "Finding that one loop was never tight, and starting to work it free."
+  },
+  {
+    "card": "swords_08",
+    "at": "facets.up.love",
+    "q": 1,
+    "severity": "中",
+    "why": "被伴侣控制或伤害的人会读成：困在里面是因为你不敢。",
+    "zh": "觉得被困在关系里，不知怎么动才安全。",
+    "en": "Feeling stuck in the relationship, unsure which move is safe."
+  },
+  {
+    "card": "swords_08",
+    "at": "facets.up.work",
+    "q": 1,
+    "severity": "低",
+    "why": "失业或靠工作签证、还债走不开的人会读成：明明有得选，是你没看见。",
+    "zh": "工作上感到受限、无路可走，也许还有没看到的选择。",
+    "en": "Feeling boxed in at work; there may be options out of sight."
+  },
+  {
+    "card": "swords_08",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示；被控制、欠债、生病的人会读成动动手就解决了，你怎么不动。",
+    "zh": "先动动手指，看哪里是松的。",
+    "en": "Wiggle a finger first; see where there's slack."
+  },
+  {
+    "card": "swords_09",
+    "at": "up",
+    "q": 1,
+    "severity": "中",
+    "why": "在等检查结果或刚丧亲的人会读成：是你夜里想多了，没那么严重。",
+    "zh": "深夜在床上坐起，双手捂脸，墙上挂着九把剑。很多恐惧在夜里会被放大；有些天亮了也还在，只是看得清楚些。",
+    "en": "Sitting up in bed at night, hands over your face, nine swords on the wall. Fears grow large at night; some are still there by day, only easier to see clearly."
+  },
+  {
+    "card": "swords_09",
+    "at": "facets.up.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示；等检查结果的人会被要求判断坏事会不会发生，中文「真的会」也比英文 could 重。",
+    "zh": "把担心写下来，圈出今天能做点什么的。",
+    "en": "Write the worries down and circle any you can act on today."
+  },
+  {
+    "card": "swords_09",
+    "at": "facets.rev.love",
+    "q": 3,
+    "severity": "中",
+    "why": "还在受伤害或关系没稳下来的人会读成保证：最坏的已经过去了。",
+    "zh": "焦虑慢慢平复，担心终于能说出口。",
+    "en": "Anxiety slowly settles; the worries can be said aloud."
+  },
+  {
+    "card": "swords_09",
+    "at": "origin",
+    "q": 1,
+    "severity": "中",
+    "why": "病人、丧亲的人会读成「痛苦是你脑子里的，不是真的」，中文「而非现实」比英文更重。",
+    "zh": "韦特牌中，一个人深夜从床上坐起掩面哭泣，墙上横挂九把剑，被子上绣着玫瑰与星座符号。它是焦虑、噩梦与自责，是夜里反复想、停不下来的那种苦。",
+    "en": "In the Rider–Waite card a figure sits up in bed weeping into their hands, nine swords on the wall, a quilt patterned with roses and astrological signs. It is anxiety, nightmares and guilt — the pain that goes round and round at night."
+  },
+  {
+    "card": "swords_10",
+    "at": "up",
+    "q": 3,
+    "severity": "高",
+    "why": "刚丧亲、在等检查结果、病情还在变的人读到保证：最糟的已经发生，接下来只会变好。",
+    "zh": "奶蛙趴在岸边，十把剑插在身旁，天边已经透出金色的光。有件事结束了，而且很痛，不用假装没事。光还很远，但看得见。",
+    "en": "Naiwa lies face-down on the shore with ten swords beside it, golden light already on the horizon. Something has ended, and it hurts; no need to pretend otherwise. The light is far off, but you can see it."
+  },
+  {
+    "card": "swords_10",
+    "at": "rev",
+    "q": 1,
+    "severity": "中",
+    "why": "刚失去亲人的人会读成：你在拒绝承认，是你的问题。",
+    "zh": "从低谷慢慢爬起来，或者还没法接受一件事已经结束。",
+    "en": "Slowly climbing out of the low point, or not yet able to accept that something has ended."
+  },
+  {
+    "card": "swords_10",
+    "at": "facets.up.work",
+    "q": 3,
+    "severity": "低",
+    "why": "刚失业的人会读成：先摔到底，就一定会反弹。",
+    "zh": "项目失败或职业低谷，先清点损失，再谈下一步。",
+    "en": "A failed project or career low — count the losses, then plan the next step."
+  },
+  {
+    "card": "swords_10",
+    "at": "facets.up.advice",
+    "q": 1,
+    "severity": "高",
+    "why": "单独显示；刚丧亲的人、在等结果的病人被命令「承认它结束了」，英文 it's over 对有轻生念头的人更危险。",
+    "zh": "承认这件事很糟，然后给自己一个新的早晨。",
+    "en": "Admit how bad this is, then give yourself a new morning."
+  },
+  {
+    "card": "swords_10",
+    "at": "facets.rev.work",
+    "q": 1,
+    "severity": "低",
+    "why": "刚丢了工作或生意的人会读成：痛这么久是因为你不肯放手。",
+    "zh": "做不下去的项目还在硬撑，越拖越累。",
+    "en": "Propping up a project that's done; the longer, the more tiring."
+  },
+  {
+    "card": "swords_10",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示；丧亲、重病、抑郁的人会读成催促：不管怎样你得开始好起来。",
+    "zh": "站起来不用很快，先翻个身也算。",
+    "en": "You needn't stand up fast — rolling over counts."
+  },
+  {
+    "card": "swords_13",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "高",
+    "why": "单独显示；被家人或伴侣伤害过的人被劝放下防备，等于说是你防得太过。",
+    "zh": "防备可以留着，给信得过的人开扇小窗。",
+    "en": "Keep your guard, and open a small window to someone you trust."
+  },
+  {
+    "card": "pentacles_01",
+    "at": "facets.up.love",
+    "q": 3,
+    "severity": "低",
+    "why": "刚分手的人会读成预言；英文 lasting 还把「可以长久」说成了一定长久。",
+    "zh": "有机会开始一段踏实、能长久的关系。",
+    "en": "A chance to begin something grounded that could last."
+  },
+  {
+    "card": "pentacles_02",
+    "at": "up",
+    "q": 3,
+    "severity": "低",
+    "why": "在陪护、打几份工还债的人被断言「你还应付得来」，像在说没那么严重。",
+    "zh": "一边跳舞一边抛接两枚星币，身后船只在大浪里起伏。生活很忙，眼下还没有哪枚掉下来，保持灵活和节奏。",
+    "en": "Dancing while juggling two coins as ships ride big waves behind. Life is busy, and so far neither coin has dropped — stay flexible and keep the rhythm."
+  },
+  {
+    "card": "pentacles_04",
+    "at": "rev",
+    "q": 4,
+    "severity": "低",
+    "why": "英文 losing it all 比中文「失去」重得多，刚分手或破产的人会读成全丢了、都怪你抓太紧。",
+    "zh": "学会放手与分享，或者因为过度紧张反而失去。",
+    "en": "Learning to let go and share — or losing something by clutching too tight."
+  },
+  {
+    "card": "pentacles_04",
+    "at": "facets.up.advice",
+    "q": 4,
+    "severity": "低",
+    "why": "英文多了个 just，手头紧或受过伤的人会读成「你不过是害怕」，中文没有这层轻视。",
+    "zh": "想想：你在守护，还是在害怕？",
+    "en": "Ask: are you protecting, or are you afraid?"
+  },
+  {
+    "card": "pentacles_04",
+    "at": "facets.rev.love",
+    "q": 1,
+    "severity": "中",
+    "why": "被欺骗或被控制过的人会读成：是你不够信任，该给对方空间。",
+    "zh": "抓得没那么紧，两人都能喘口气。",
+    "en": "A looser hold; both of you have room to breathe."
+  },
+  {
+    "card": "pentacles_04",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "中",
+    "why": "单独显示；欠债、手头紧的人会读成把钱松手，钱就会进来。",
+    "zh": "先留够要用的，剩下的再松手。",
+    "en": "Keep what you need, then loosen your grip on the rest."
+  },
+  {
+    "card": "pentacles_05",
+    "at": "up",
+    "q": 1,
+    "severity": "中",
+    "why": "欠债、失业、独居的人，尤其求助过却被拒的，会读成：没人帮是因为你没敲门。",
+    "zh": "两只奶蛙在雪夜里相依站在一扇透着暖光的窗下。困难是真的，冷也是真的。窗里也许有人能帮忙；这扇敲不开，还可以敲别的。",
+    "en": "Two Naiwas huddle in the snowy night beside a warmly lit window. The hardship is real, and so is the cold. Someone inside may help; if this door stays shut, there are others to try."
+  },
+  {
+    "card": "pentacles_05",
+    "at": "rev",
+    "q": 3,
+    "severity": "高",
+    "why": "还在欠债、重病、失业里的人读到断言：最难的已经过去了。",
+    "zh": "开始接受帮助、慢慢恢复。难处还没完，但担子轻了一点。",
+    "en": "You begin accepting help and recovering. It isn't over, but the load is a little lighter."
+  },
+  {
+    "card": "pentacles_05",
+    "at": "facets.rev.love",
+    "q": 3,
+    "severity": "中",
+    "why": "刚离婚的人会等复合，受伴侣伤害的人会读成熬过去他就会变好。",
+    "zh": "低谷过后重新靠近，或从别处得到温暖。",
+    "en": "Drawing closer after the low, or finding warmth elsewhere."
+  },
+  {
+    "card": "pentacles_05",
+    "at": "facets.rev.work",
+    "q": 3,
+    "severity": "低",
+    "why": "欠债、失业的人会读成保证：钱很快会好转。",
+    "zh": "手头松动一点，或找到能帮忙的人。",
+    "en": "Money eases a little, or you find people who can help."
+  },
+  {
+    "card": "pentacles_07",
+    "at": "facets.up.love",
+    "q": 1,
+    "severity": "中",
+    "why": "在糟糕或暴力关系里的人会读成：再等等，他会变好，别急。",
+    "zh": "关系需要时间培养，也看看是不是只有你在浇水。",
+    "en": "The relationship needs time to grow; check you're not the only one watering it."
+  },
+  {
+    "card": "pentacles_07",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "高",
+    "why": "单独显示；刚流产或求子不成的人读到「不是所有种子都会发芽，换一块地」，非常伤人。",
+    "zh": "先放下锄头歇会儿，再想力气往哪块地使。",
+    "en": "Rest your hoe a while, then decide which plot gets your effort."
+  },
+  {
+    "card": "pentacles_09",
+    "at": "facets.up.advice",
+    "q": 1,
+    "severity": "低",
+    "why": "单独显示；欠债、失业的人会读成鼓励花钱，英文 you've earned it 也和「你值得」不同。",
+    "zh": "奖励自己一样好东西，不花钱的也算。",
+    "en": "Treat yourself to something good — free things count too."
+  },
+  {
+    "card": "pentacles_10",
+    "at": "facets.up.advice",
+    "q": 2,
+    "severity": "高",
+    "why": "单独显示；重病或有轻生念头的人会读成想想身后留下什么，英文 leave behind 尤其像交代后事。",
+    "zh": "挑一样值得长久留着的，照看好它。",
+    "en": "Pick one thing worth keeping for years, and tend it."
+  }
+]

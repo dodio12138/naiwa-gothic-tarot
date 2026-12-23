@@ -1,0 +1,191 @@
+[
+  {
+    "card": "swords_08",
+    "at": "origin",
+    "q": 1,
+    "severity": "中",
+    "why": "被伴侣或家人控制的人读到「自我设限 / self-imposed limits」就是「是你自己困住自己」，正位已经改掉这层意思，来历里漏了；另外中文「松绑的女子」字面是已经解开了，和英文 loosely bound 相反。",
+    "zh": "传统画面中，一位蒙着眼、被松松绑住的女子站在泥地里，周围立着八把剑，远处是城堡。绳索并不牢固，剑也没有完全围住她，但蒙着眼的人看不见——它讲的是无力感，和害怕画出来的界线。",
+    "en": "Traditionally a blindfolded, loosely bound woman stands in mud surrounded by eight swords, a castle beyond. The bonds are loose and the swords don't fully enclose her, but blindfolded she can't see that — it is about helplessness, and the limits that fear draws."
+  },
+  {
+    "card": "major_15",
+    "at": "origin",
+    "q": 1,
+    "severity": "中",
+    "why": "正在戒瘾或走不出控制关系的人读到锁链「随时可以取下」，等于说留下来是自己选的；中文也比英文 loose enough to lift off 说得更满。",
+    "zh": "长着山羊角和蝠翼的恶魔蹲在台座上，倒举火炬，台下一男一女戴着锁链——锁链套得很松，只是戴着的人未必知道。这张牌的构图特意呼应「恋人」，讲的是被欲望与执念束缚的那一面。",
+    "en": "A horned, bat-winged devil squats on a pedestal holding a torch downward; below, a man and a woman wear chains — loose ones, though the wearers may not know it. The composition deliberately mirrors the Lovers, showing the side of us bound by desire and attachment."
+  },
+  {
+    "card": "major_08",
+    "at": "facets.rev.love",
+    "q": 1,
+    "severity": "中",
+    "why": "常被伴侣吼或冷暴力的人读到，会把对方发脾气理解成「TA 只是没安全感、在试探我」，替对方开脱。这是上一轮改出来的新问题。",
+    "zh": "情绪起伏大，用冷战或发脾气代替说话。再不安，也不该拿对方出气。",
+    "en": "Moods swing, and silence or anger replaces talking. Insecurity is no excuse to lash out."
+  },
+  {
+    "card": "major_21",
+    "at": "up",
+    "q": 1,
+    "severity": "中",
+    "why": "刚失去亲人、或明明什么都没成的人读到「你已抵达，享受这份完整」，既刺人，也是把猜测写成事实。",
+    "zh": "一个循环走完了。要是有做成的事，停下来享受这份完整。",
+    "en": "A cycle comes full circle. If you've finished something, enjoy the wholeness."
+  },
+  {
+    "card": "major_21",
+    "at": "facets.rev.love",
+    "q": 4,
+    "severity": "中",
+    "why": "中文是结还没解开，英文 one knot remains untied 读作「有个结一直是散开的」，意思反了，还会联想到 tie the knot（结婚）。",
+    "zh": "差一点就圆满，却总有一个结没解开。",
+    "en": "So close to whole, but one knot still won't come undone."
+  },
+  {
+    "card": "swords_05",
+    "at": "facets.rev.advice",
+    "q": 4,
+    "severity": "中",
+    "why": "建议单独显示，「真是你错了」第一眼会读成「真的是你错了」，被伤害过、总被要求道歉的人看到就是定罪；英文是条件句，没有这个问题。",
+    "zh": "要是真做错了，道歉也不算输。",
+    "en": "If you were wrong, saying sorry isn't losing."
+  },
+  {
+    "card": "swords_09",
+    "at": "facets.up.love",
+    "q": 1,
+    "severity": "中",
+    "why": "怀疑被骗、或害怕伴侣的人读到「胡思乱想 / overthinking」，就是对方常说的那句「你想多了」。",
+    "zh": "为关系睡不着，猜的和真的搅成一团。",
+    "en": "Losing sleep over the relationship, guesses and facts in a tangle."
+  },
+  {
+    "card": "cups_09",
+    "at": "facets.up.love",
+    "q": 3,
+    "severity": "中",
+    "why": "等前任回头的人抽到「愿望牌」再读到「心愿成真 / wishes come true」，会当成他会回来的保证；正位主文已经改成有余地，这句漏了。",
+    "zh": "感情里甜蜜、满足的那一面。",
+    "en": "The sweet, contented side of love."
+  },
+  {
+    "card": "major_13",
+    "at": "rev",
+    "q": 1,
+    "severity": "低",
+    "why": "刚失去亲人或宠物的人照旧摆着碗筷，读到会觉得在催自己改掉；加一句由自己决定何时动。",
+    "zh": "旧的已经结束，日子却还照老样子过。想改的时候，一次改一小处。",
+    "en": "Something has ended, yet the old pattern runs on. When you want to change it, do one small thing at a time."
+  },
+  {
+    "card": "major_15",
+    "at": "rev",
+    "q": 3,
+    "severity": "低",
+    "why": "还困在瘾或控制关系里的人读到 You're breaking free and regaining your freedom，是在断言一件没发生的事；「觉察是解放的开始」又和事业那段整句重复。",
+    "zh": "可能正在从束缚里往外挣。觉察是个开始，全出来要久一点。",
+    "en": "You may be working your way out of what bound you. Noticing it is a start; getting all the way out takes longer."
+  },
+  {
+    "card": "cups_05",
+    "at": "facets.rev.advice",
+    "q": 1,
+    "severity": "低",
+    "why": "流产或丧亲的人单独读到「还有杯子立着」，像那句「你至少还有……」；让读者自己决定什么时候转身。",
+    "zh": "想转身的时候再转，杯子不会走。",
+    "en": "Turn around when you want to; the cups aren't going anywhere."
+  },
+  {
+    "card": "swords_03",
+    "at": "whispers.1",
+    "q": 3,
+    "severity": "低",
+    "why": "「雨会停的」就是「会好的」，单独显示像安慰话，也不好笑；星星正逆位、太阳逆位里同类的保证已经改掉，这句漏了。",
+    "zh": "雨还在下。伞有点小，还好我也小。",
+    "en": "It's still raining. The umbrella is small. Luckily, so am I."
+  },
+  {
+    "card": "swords_03",
+    "at": "up",
+    "q": 4,
+    "severity": "低",
+    "why": "中文「哭出来也是疗愈的开始」留了余地，英文 is where healing begins 说成只有这一处，哭不出来的人会觉得自己好不了。",
+    "zh": "三把剑穿过一颗心，大雨落下。心碎是真实的痛，但哭出来也是疗愈的开始。",
+    "en": "Three swords pierce a heart as rain falls. Heartbreak is real pain — but letting it out can also be a start to healing."
+  },
+  {
+    "card": "swords_08",
+    "at": "rev",
+    "q": 4,
+    "severity": "低",
+    "why": "英文 was never tight 比中文「其实没绑紧」重，刚逃出来的人会读成「本来早就能走」。",
+    "zh": "发现有一处其实没绑紧，开始一点点挣脱束缚。",
+    "en": "Finding that one loop isn't tied tight, and starting to work it free."
+  },
+  {
+    "card": "cups_09",
+    "at": "rev",
+    "q": 1,
+    "severity": "低",
+    "why": "抑郁的人读到 Having it all yet still unsatisfied，像在说「你什么都有了还不知足」；中文只说得到了，没说什么都有。",
+    "zh": "想要的到手了，心里却没有满；或者过度沉溺于享乐。",
+    "en": "What you wanted is here, yet it doesn't fill you; or indulging too much."
+  },
+  {
+    "card": "wands_09",
+    "at": "facets.rev.work",
+    "q": 4,
+    "severity": "低",
+    "why": "中文是快撑不住了，英文 close to giving up 成了快要放弃，把累说成意志问题，低谷里的人也容易读重。",
+    "zh": "筋疲力尽，快要撑不住了。",
+    "en": "Exhausted, barely holding on."
+  },
+  {
+    "card": "major_08",
+    "at": "facets.up.love",
+    "q": 4,
+    "severity": "低",
+    "why": "中文是「也要有底线」，英文 can have limits 只是「可以有」，对总在忍让的人少了一层提醒。",
+    "zh": "有小摩擦时，耐心比争赢有用。温柔里也要有底线，包容得是相互的。",
+    "en": "With small frictions, patience does more than winning. Gentleness needs limits too, and acceptance has to go both ways."
+  },
+  {
+    "card": "wands_03",
+    "at": "facets.rev.advice",
+    "q": 4,
+    "severity": "低",
+    "why": "中文是到了那天再看航线，英文 then look again 读成定完日子马上看，漏了「到了」。",
+    "zh": "给等待定个日子，到了再看航线。",
+    "en": "Set a date for the waiting; when it comes, check the course again."
+  },
+  {
+    "card": "major_16",
+    "at": "facets.up.love",
+    "q": 0,
+    "severity": "低",
+    "why": "改稿后雷同：正位主文、感情、事业三段连着都是「先保证自己安全，再看……」，同一张牌上读起来像同一句说了三遍。",
+    "zh": "突然的变故或真相揭开，可能让人措手不及。今天不用想通，还有什么是真的，晚点再看。",
+    "en": "A sudden upheaval or a truth revealed may catch you off guard. You needn't make sense of it today; what is still true can wait."
+  },
+  {
+    "card": "major_17",
+    "at": "up",
+    "q": 0,
+    "severity": "低",
+    "why": "改稿后的套话：「……也算 / counts」这一轮同时出现在星星、太阳逆位、圣杯三、宝剑十、星币九五张牌上，留三处，这里换掉。",
+    "zh": "风暴之后，星光降临。希望可以很小，小到只有一颗星。",
+    "en": "After the storm, starlight descends. Hope can be small, as small as a single star."
+  },
+  {
+    "card": "pentacles_09",
+    "at": "facets.up.advice",
+    "q": 0,
+    "severity": "低",
+    "why": "同上，「……也算 / count too」的第五处，换个说法，仍然照顾到手头紧的人。",
+    "zh": "奖励自己一样好东西，不用贵。",
+    "en": "Treat yourself to something good; it needn't cost much."
+  }
+]
