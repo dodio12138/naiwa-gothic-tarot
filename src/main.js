@@ -12,7 +12,7 @@ import { dailyFate, recordDaily, streak, drawnToday, collect, collected } from '
 import { t, getLang, setLang, titleCase } from './i18n.js';
 import { sayStage, hush, setEnabled as setNaiwa } from './naiwa.js';
 import { openGame, closeGame, isGameOpen, relabelGame } from './game.js';
-import { inCrisis } from './safety.js';
+import { inCrisis, loadSafety } from './safety.js';
 import { layers } from './reading.js';
 import { loadPositions, positionText } from './positions.js';
 
@@ -541,6 +541,7 @@ function slotGeomFor(g, ring = false) {
 }
 
 /* ════════ 流程 ════════ */
+(window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() => loadSafety());
 // 问题里有危机内容：先停下仪式，平实地提醒一句，去留由用户决定（返回 true = 继续）
 const careEl = $('#care');
 let careDone = null;
