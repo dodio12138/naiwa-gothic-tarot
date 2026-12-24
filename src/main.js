@@ -12,6 +12,7 @@ import { dailyFate, recordDaily, streak, drawnToday, collect, collected } from '
 import { t, getLang, setLang, titleCase } from './i18n.js';
 import { sayStage, hush, setEnabled as setNaiwa } from './naiwa.js';
 import { openGame, closeGame, isGameOpen, relabelGame } from './game.js';
+import { inCrisis } from './safety.js';
 import { layers } from './reading.js';
 import { loadPositions, positionText } from './positions.js';
 
@@ -202,7 +203,8 @@ function buildIntro() {
     const b = e.target.closest('[data-spread]');
     if (b) { audio.unlock(); audio.click(); start(b.dataset.spread); }
   });
-  $('#question').addEventListener('keydown', (e) => { if (e.key === 'Enter') start('three'); });
+  // 输入法选字时的回车不算（Safari 选字那一下 isComposing 已经是 false，只能看 keyCode 229）
+  $('#question').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) start('three'); });
 
   // 悬浮小牌：不断翻面展示不同的牌
   const hc = $('#hero-card');
@@ -244,7 +246,7 @@ function introIn() {
     .from(['.lede', '.question'], { y: 20, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1 }, 0.6)
     .from('.spread-btn', { y: 30, opacity: 0, scale: 0.94, duration: 0.9, ease: 'expo.out', stagger: 0.08 }, 0.8)
     .from('.auto-toggle', { y: 30, opacity: 0, duration: 0.9, ease: 'expo.out' }, 0.96)
-    .add(() => { if (S.phase === 'intro') sayStage('opening'); }, 1.8);
+    .add(() => { if (S.phase === 'intro' && careEl.hidden) sayStage('opening'); }, 1.8);
   heroTl?.play();
   return tl;
 }
@@ -539,8 +541,46 @@ function slotGeomFor(g, ring = false) {
 }
 
 /* ════════ 流程 ════════ */
+// 问题里有危机内容：先停下仪式，平实地提醒一句，去留由用户决定（返回 true = 继续）
+const careEl = $('#care');
+let careDone = null;
+function careFirst() {
+  const from = document.activeElement;
+  hush();
+  $('#care-lead').textContent = t('careLead');
+  $('#care-text').textContent = t('careText');
+  $('#care-stop').textContent = t('careStop');
+  $('#care-go').textContent = t('careGo');
+  careEl.hidden = false;
+  gsap.fromTo(careEl, { opacity: 0 }, { opacity: 1, duration: 0.3, overwrite: true });
+  $('#care-body').focus({ preventScroll: true });   // 不直接落在按钮上：按着回车进来时不会误触
+  return new Promise((resolve) => {
+    careDone = (go) => {
+      careDone = null;
+      gsap.to(careEl, { opacity: 0, duration: 0.25, overwrite: true, onComplete() { careEl.hidden = true; gsap.set(careEl, { clearProps: 'opacity' }); } });
+      if (!go) {
+        $('#question').value = '';
+        // 从牌阵面板进来时原来的按钮已经收起，焦点回到打开面板的入口
+        (from !== document.body && from.getClientRects().length ? from : $('#more-link')).focus({ preventScroll: true });
+      }
+      resolve(go);
+    };
+  });
+}
+$('#care-stop').addEventListener('click', () => careDone?.(false));
+$('#care-go').addEventListener('click', () => careDone?.(true));
+careEl.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') careDone?.(false);
+  if (e.key !== 'Tab') return;
+  e.preventDefault();   // 只有两个按钮，Tab 在它们之间来回
+  $(document.activeElement === $('#care-stop') || (e.shiftKey && document.activeElement !== $('#care-go')) ? '#care-go' : '#care-stop').focus();
+});
+// 能离开这一屏的问题（手记、分享图）：危机内容不带出去
+const keepableQuestion = () => (inCrisis(S.question) ? '' : S.question);
+
 async function start(key) {
-  if (S.busy || S.phase !== 'intro') return;
+  if (S.busy || S.phase !== 'intro' || !careEl.hidden) return;
+  if (inCrisis($('#question').value) && !(await careFirst())) return;
   S.busy = true;
   S.key = key;
   S.spread = SPREADS[key];
@@ -1466,7 +1506,8 @@ addEventListener('keydown', (e) => { if (e.key === 'Escape') closePicker(); });
 
 /* ════════ 奶蛙牌局（src/game.js） ════════ */
 async function enterGame() {
-  if (S.busy || S.phase !== 'intro') return;
+  if (S.busy || S.phase !== 'intro' || !careEl.hidden) return;
+  if (inCrisis($('#question').value) && !(await careFirst())) return;
   S.busy = true;
   S.phase = 'game';
   audio.unlock(); audio.click();
@@ -1498,7 +1539,7 @@ async function keepInChronicle(btn) {
   try {
     const ch = await loadChronicle();
     const e = await ch.saveEntry({
-      id: S.chronicleId, key: S.key, question: S.question, note: S.note,
+      id: S.chronicleId, key: S.key, question: keepableQuestion(), note: S.note,
       cards: S.picked.map((c) => ({ id: c.data.id, reversed: c.reversed, slot: c.slot, wi: c.wi })),
     });
     S.chronicleId = e.id;
@@ -1578,22 +1619,38 @@ const shareEl = $('#share');
 const shareImg = $('#share-img');
 const shareMaking = $('#share-making');
 const shareSend = $('#share-send');
-let shareBlob = null, shareUrl = null, shareData = null;
+const shareAsk = $('#share-ask');
+const shareAskOn = $('#share-ask-on');
+let shareBlob = null, shareUrl = null, shareData = null, shareRun = 0, shareFrom = null;
 const shareName = () => `naiwa-tarot-${new Date().toISOString().slice(0, 10)}.jpg`;
 
 async function openShare() {
   if (!shareEl.hidden) return;
   audio.click();
+  shareFrom = document.activeElement;
   shareEl.hidden = false;
+  shareEl.setAttribute('aria-label', t('share'));
+  // 默认不印问题；每次打开都从关开始，不记住上次的选择
+  shareAsk.hidden = !keepableQuestion();
+  shareAskOn.checked = false;
+  shareAsk.querySelector('span').textContent = t('shareAsk');
   $('#share-save').textContent = t('shareSave');
   shareSend.textContent = t('shareSend');
   $('#share-close').textContent = t('shareClose');
   $('#share-tip').textContent = t('shareTip');
+  gsap.fromTo('.share-backdrop', { opacity: 0 }, { opacity: 1, duration: 0.4 });
+  gsap.fromTo('.share-frame', { y: 30, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.6, ease: 'expo.out' });
+  $('#share-close').focus({ preventScroll: true });
+  makeShare();
+}
+async function makeShare() {
+  // 重画期间先收走旧图，免得存到、发出和开关不一致的那张；连点开关时只认最后一次
+  const run = ++shareRun;
+  if (shareUrl) URL.revokeObjectURL(shareUrl);
+  shareBlob = shareUrl = shareData = null;
   shareImg.removeAttribute('src');
   shareMaking.textContent = t('shareMaking');
   shareSend.hidden = true;
-  gsap.fromTo('.share-backdrop', { opacity: 0 }, { opacity: 1, duration: 0.4 });
-  gsap.fromTo('.share-frame', { y: 30, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.6, ease: 'expo.out' });
   try {
     const now = new Date();
     const date = isEn()
@@ -1609,7 +1666,12 @@ async function openShare() {
     });
     const abs = (u) => new URL(u, document.baseURI).href;
     // B 站版：玩家问题先过内容安全检测（不通过就不印在图上）；二维码指向 Toy 本身
-    const question = S.question && (await textIsSafe(S.question)) ? S.question : '';
+    let question = shareAskOn.checked ? keepableQuestion() : '';
+    if (question && !(await textIsSafe(question))) {
+      if (run !== shareRun) return;
+      question = '';
+      shareAskOn.checked = false;
+    }
     const qr = BILI ? await toyQr(264) : null;
     const cv = await renderShare({
       lang: getLang(), layout: ({ 1: 'one', 3: 'three', 5: 'five' })[S.picked.length] || 'grid', cards,
@@ -1620,27 +1682,33 @@ async function openShare() {
         divider: abs(UI('divider.webp')), starchart: abs(UI('starchart.webp')),
       },
     });
-    shareBlob = await new Promise((r) => cv.toBlob(r, 'image/jpeg', 0.92));
-    if (shareUrl) URL.revokeObjectURL(shareUrl);
+    const blob = await new Promise((r) => cv.toBlob(r, 'image/jpeg', 0.92));
+    if (run !== shareRun) return;
+    shareBlob = blob;
     shareUrl = URL.createObjectURL(shareBlob);
     shareImg.src = shareUrl;
     shareMaking.textContent = '';
     const file = new File([shareBlob], shareName(), { type: 'image/jpeg' });
-    shareData = null;
     if (BILI && (await canAppSave() || await canAppShare())) {
+      if (run !== shareRun) return;
       // B 站 App 内：浏览器下载不可用，改用 SDK 存相册 / 拉起分享面板（图片 base64 需 ≤2MB）
       shareData = cv.toDataURL('image/jpeg', 0.86);
       if (shareData.length > 1.9e6) shareData = cv.toDataURL('image/jpeg', 0.7);
-      shareSend.hidden = !(await canAppShare());
-    } else {
+      const canSend = await canAppShare();
+      if (run === shareRun) shareSend.hidden = !canSend;
+    } else if (run === shareRun) {
       shareSend.hidden = !(navigator.canShare && navigator.canShare({ files: [file] }));
     }
   } catch (err) {
     console.error(err);
+    if (run !== shareRun) return;
     shareMaking.textContent = t('shareFail');
   }
 }
+shareAskOn.addEventListener('change', () => { audio.click(); makeShare(); });
 function closeShare() {
+  shareRun++;
+  shareFrom?.focus?.({ preventScroll: true });
   gsap.to('#share', { opacity: 0, duration: 0.25, onComplete() { shareEl.hidden = true; gsap.set('#share', { clearProps: 'opacity' }); } });
 }
 $('#share-save').addEventListener('click', async () => {

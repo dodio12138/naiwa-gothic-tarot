@@ -578,7 +578,7 @@ html.bili .st-about { display: none; }   /* B 站 Toy 版不放外链 */
 .seg button:hover { color: var(--text); }
 .seg button[aria-checked="true"] { color: #1a1015; background: linear-gradient(180deg, #f2d496, #c88a45); font-weight: 700; }
 /* 开关：古金滑块 */
-input[data-k] { position: absolute; opacity: 0; pointer-events: none; }
+input[data-k], .sw-in { position: absolute; opacity: 0; pointer-events: none; }
 .sw {
   position: relative; flex: none; width: 40px; height: 20px; border-radius: 10px;
   background: #1a1218; border: 1px solid rgba(200,138,69,.5);
@@ -589,9 +589,9 @@ input[data-k] { position: absolute; opacity: 0; pointer-events: none; }
   background: radial-gradient(circle at 35% 35%, #8a7a6c, #4a3d34);
   transition: transform .35s var(--ease-out), background .3s;
 }
-input[data-k]:checked + .sw { background: linear-gradient(180deg, #7a4216, #c88a45); border-color: var(--gold-hi); }
-input[data-k]:checked + .sw::after { transform: translateX(20px); background: radial-gradient(circle at 35% 35%, #fff1cf, #ecc98a 60%, #b8782f); }
-input[data-k]:focus-visible + .sw { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+input[data-k]:checked + .sw, .sw-in:checked + .sw { background: linear-gradient(180deg, #7a4216, #c88a45); border-color: var(--gold-hi); }
+input[data-k]:checked + .sw::after, .sw-in:checked + .sw::after { transform: translateX(20px); background: radial-gradient(circle at 35% 35%, #fff1cf, #ecc98a 60%, #b8782f); }
+input[data-k]:focus-visible + .sw, .sw-in:focus-visible + .sw { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
 #settings-btn svg { width: 18px; height: 18px; transition: transform .6s var(--ease-out); }
 #settings-btn[aria-expanded="true"] svg { transform: rotate(90deg); }
 
@@ -746,6 +746,20 @@ body.calm .lt-flash, body.calm .lt-flame { animation: none; opacity: .7; }
 .share-making:empty { display: none; }
 .share-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
 .share-tip { margin: 0; font-size: 12px; color: var(--muted); letter-spacing: .08em; }
+.share-ask { position: relative; margin-top: 0; padding: 6px 8px; }
+.share-body:has(.share-ask:not([hidden])) .share-frame { height: min(74vh, 900px, calc(100vh - var(--top-safe) - var(--sa-b) - 200px)); }
+
+/* ───────── 问题里有危机内容时的提示：只有字和按钮，不加装饰 ───────── */
+#care { position: fixed; inset: 0; z-index: 60; }
+.care-body {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(440px, calc(100% - 32px)); max-height: calc(100% - 48px - var(--top-safe) - var(--sa-b)); overflow-y: auto;
+  padding: 28px 26px 24px; border-radius: 6px; background: var(--plum); border: 1px solid var(--line); outline: none; user-select: text;
+}
+.care-body p { margin: 0; text-wrap: pretty; font-size: 15px; line-height: 1.85; color: var(--text); }
+.care-body .care-lead { margin-bottom: 8px; font-size: 17px; font-weight: 600; }
+.care-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; margin-top: 24px; }
+.care-actions .codex-link { margin-top: 0; }
 
 /* ───────── 每日一签入口 ───────── */
 .daily-btn {

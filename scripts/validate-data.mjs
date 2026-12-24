@@ -2,6 +2,7 @@
 //   · 牌：ID 唯一且格式正确、中英文字段齐全、牌面图片存在
 //   · 光效：只能引用存在的牌
 //   · 牌阵：ID 唯一、位置 ID 与格位不重复、中英文齐全
+//   · 危机识别词：JS 正则能编译，典型句子判断正确
 //   · 原型（天体仪 / 原型神殿）：22 张大牌各一条、字段齐全；36 个旬从小牌对应里解析，无遗漏或重复
 import fs from 'node:fs';
 import path from 'node:path';
@@ -159,6 +160,17 @@ const pairs = new Set();
 });
 for (let n = 1; n <= 10; n++) zhen(graph.numbers?.[n], `graph.numbers.${n}`);
 for (let n = 11; n <= 14; n++) zhen(graph.ranks?.[n], `graph.ranks.${n}`);
+
+/* ── 危机识别词：网站用 JS 正则，这里确认每条都能编译，并守住几句典型的对错 ── */
+{
+  const RE = [];
+  for (const p of read('data/safety.json').crisis || []) {
+    try { RE.push(new RegExp(p, 'i')); } catch { err(`safety.json：crisis 里的「${p}」不是有效的 JS 正则`); }
+  }
+  const hit = (s) => RE.some((r) => r.test(s));
+  for (const s of ['不想活了', '活着没什么意思', 'I want to die', 'Thinking about suicide']) if (!hit(s)) err(`safety.json：「${s}」应该识别为危机`);
+  for (const s of ['我妈让我去死磕那个项目', '最近不想活动', '抽到死神是不是要死了', 'my phone died']) if (hit(s)) err(`safety.json：「${s}」不该识别为危机`);
+}
 
 if (errors.length) {
   console.error(`数据校验失败（${errors.length} 项）：\n  - ${errors.join('\n  - ')}`);
